@@ -2,6 +2,13 @@
 
 Cut a wide company list down to the accounts that match an ICP with Parallel's Decisions API: one typed question per criterion, asked in stages so the pointed questions are paid for only where they mean something, a receipt on every decision, and a stated error rate.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/funnel-dark.svg">
+  <img alt="The three-stage funnel of the worked example: 17,801 companies in, 291 in Tier 1, $21.04" src="docs/funnel-light.svg" width="100%">
+</picture>
+
+*The worked example, `runs/hipaa-2026-11-27/`: each stage is one request per company and later stages are asked only of survivors.*
+
 ## What it does
 
 A company database already knows country, industry and size, so a list is filtered on those for free. The questions that decide a deal have no column anywhere: which frameworks a trust center states, which industries the customer pages name, whether a seller role is live today. Those are what the Decisions API is asked. Each criterion in an ICP file becomes one typed question; same-topic questions share a request; a gate must hold, any one trigger suffices, soft criteria only rank. Stages chain runs so that a pointed question is paid for only on the companies where its answer still matters. Every decision carries its probabilities, the citations the API returned and its cost, and the error rate is measured on a public 120-company sample that ships with its truth table.
@@ -58,16 +65,20 @@ companies.csv   icp.yaml   criteria/library.yaml
 ## Quick start
 
 ```bash
-git clone <this repo> && cd decisions-qualify
+git clone https://github.com/itsyusufahmed/decisions-qualify && cd decisions-qualify
 uv sync                                   # Python 3.11+, pyyaml; creates .venv and installs the decisions-qualify command
-cp .env.example .env                      # put your PARALLEL_API_KEY in it (or export it)
 
-uv run decisions-qualify show --icp icps/sample.yaml                      # the rendered questions, no request
-uv run decisions-qualify run --companies sample/companies.csv --icp icps/sample.yaml --run runs/my-run          # plan and cost
+# no key, no spend: the sample run ships its raw responses, so its funnel, CSVs and accuracy tables rebuild offline
+uv run decisions-qualify derive --run runs/sample-topic                                   # fit.csv, review.csv, dropped.csv, funnel.md
+uv run decisions-qualify score  --run runs/sample-topic --truth sample/truth.csv          # accuracy.md against the truth table
+uv run decisions-qualify show   --icp icps/sample.yaml                                    # the exact questions the API was asked
+
+# with a key: cp .env.example .env and put PARALLEL_API_KEY in it (or export it)
+uv run decisions-qualify run --companies sample/companies.csv --icp icps/sample.yaml --run runs/my-run          # plan and cost, sends nothing
 uv run decisions-qualify run --companies sample/companies.csv --icp icps/sample.yaml --run runs/my-run --yes    # send: $0.60
-uv run decisions-qualify score --run runs/my-run --truth sample/truth.csv                                      # accuracy tables
+uv run decisions-qualify score --run runs/my-run --truth sample/truth.csv                                      # your run against the truth table
 uv run decisions-qualify review-sheet --run runs/my-run --n 50                                                 # a hand-check sheet
-uv run pytest                                                                                       # offline tests
+uv run pytest                                                                                                  # offline tests
 
 # a list of your own, split the funnel by a column it carries; requests are paced to 540 per minute (--rpm; the documented limit is 600)
 uv run decisions-qualify run --companies your_list.csv --icp icps/scale.yaml --run runs/my-scale --by segment --yes
@@ -108,7 +119,15 @@ soft: [states_soc2, public_pricing, hiring_ai_ml_now]
 
 A refusal counts as undetermined. The floor is a parameter of `derive`, so a stricter or looser rule re-derives from the saved raw responses with no API call.
 
-**Receipts.** Every output row carries every answer, its probability, the citation URLs the API returned for that company, the request count, input tokens, latency and cost. `decisions.jsonl` keeps the full answer objects.
+**Receipts.** Every output row carries every answer, its probability, the citation URLs the API returned for that company, the request count, input tokens, latency and cost. `decisions.jsonl` keeps the full answer objects. The CSVs import into any CRM or spreadsheet as they are.
+
+**When a run stops.** Every response is on disk before anything else happens, so the recovery is always the same command again; it sends only the requests that have no saved response.
+
+- A `429` means the per-minute limit (600 documented): the client waits 15, 30 and 45 seconds and retries. If the run was started with concurrency above the default pacing, restart it with `--rpm 540` or lower.
+- A `402` means the prepaid balance is gone: the run stops at once rather than failing request by request. Top up, run the same command.
+- A `5xx` or a dropped connection is retried three times, then left for the rerun.
+- A refusal is a normal response: the answer is recorded as unknown and the company goes to review, with the criterion named.
+- Ctrl-C, a crash or a closed laptop lose nothing; `derive` on the partial folder shows what is decided so far.
 
 ### Design decisions
 
