@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lob",
+  "website": "https://lob.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lob",
+   "website": "https://lob.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.531,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9838388577446603
+   }
+  },
+  "usage": {
+   "input_tokens": 2259,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.lob.com/security",
+    "title": "Security and Compliance - Lob",
+    "excerpts": [
+     "We regularly audit our nationwide network of printers to meet our strict security, privacy, and operational standards\nCompliance support\nWe align with leading frameworks like SOC 2 and HIPAA, and are assessed regularly through independent reviews\n\n...\n\nWe also complete annual SOC 2 Type 2 audits across all five Trust Services Criteria, which may help you meet your legal and contractual obligations.\nSECURE MAIL FOR HEALTHCARE\n\nNeed support for HIPAA compliance? We’ve got your back.\n\nIf your organization handles protected health information (PHI), Lob combines industry-standard processes with vetted facilities to give you confidence in the secure handling of sensitive information.\nBusiness Associate Agreements (BAA)\nHIPAA/HITECH privacy audits\nDedicated printing facilities\nLob Trust & Security Center\nExplore our documentation, review compliance reports, and get answers to your security questions."
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "Industry-Leading Security & Compliance\n\n* SOC 2 Type 2 Compliance – We complete an annual audit against all five Trust Services Criteria (security, availability, processing integrity, confidentiality, and privacy) to demonstrate our commitment to security and compliance.\n\n...\n\nCompliance\n· Published Tue, Oct 28, 2025\nLob has completed its annual SOC 2 Type 2 and HIPAA audit for the 2024-2025 period. The final report is currently in progress with our independent auditors and is expected to be delivered before the end of the year. Once received, the updated report will be published here in the Trust Center for customer access.\nRead more Read more about Audit Status Update\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/trust-and-security",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "* SOC 2 Type 2 Compliance – We complete an annual audit against all five Trust Services Criteria (security, availability, processing integrity, confidentiality, and privacy) to demonstrate our commitment to security and compliance.\n\n...\n\nLob has completed its annual SOC 2 Type 2 and HIPAA audit for the 2024-2025 period, and the final report has been published here in the Trust Center for customer access.\nCompliance\n\nAudit Status Update\n\nPublished October 28, 2025\nLob has completed its annual SOC 2 Type 2 and HIPAA audit for the 2024-2025 period. The final report is currently in progress with our independent auditors and is expected to be delivered before the end of the year. Once received, the updated report will be published here in the Trust Center for customer access.\nRead more Read more about Audit Status Update\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/updates",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "Lob.com, Inc. logo Opens in new tab\n|\nLob Trust & Security Center\nSubscribe to updates Request access\n\nLob Trust & Security Center\n\n...\n\nUpdates\n\n|Compliance\n\n2025 Audit Reports Available\n\nPublished December 2, 2025\n* Lob has completed its annual SOC 2 Type 2 and HIPAA audit for the 2024-2025 period, and the final report has been published here in the Trust Center for customer access.\n* Compliance\n\nAudit Status Update\n\nPublished October 28, 2025\nLob has completed its annual SOC 2 Type 2 and HIPAA audit for the 2024-2025 period. The final report is currently in progress with our independent auditors and is expected to be delivered before the end of the year. Once received, the updated report will be published here in the Trust Center for customer access.\nRead more Read more about Audit Status Update |\n1-2 of 2 results"
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/security",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "2025 Type 2 SOC2 + HIPAA\n2025 Type 2 SOC 3\n\nSecurity Assessments\n\n2025 Penetration Test Summary\n2026 Penetration Test\n\nPolicies & Procedures\n\nPrimary Information Security Policy [Table of Contents]"
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/controls",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "Lob.com, Inc. logo Opens in new tab\n|\nLob Trust & Security Center\nSubscribe to updates Request access\n\nLob Trust & Security Center\n\n...\n\nControls\n\nUpdated about 4 hours ago\n* Infrastructure Security\n* Organizational Security\n* Internal Security Procedures\n* Product Security\n* Data Security and Privacy\n\nInfrastructure Security\n\n...\n\n* Remote access MFA enforced The company's production systems can only be remotely accessed by authorized employees possessing a valid multi-factor authentication (MFA) method. | \n* Data encrypted at-rest The company's datastores housing sensitive customer data are encrypted at rest at AES-256 or similar. |\n\n...\n\n* Zero Trust Network Access (ZTNA) All remote access to Company's infrastructure secured through a Zero Trust Network Access (ZTNA) solution, which enforces strong user authentication, device posture verification, and encrypted connections."
+    ]
+   },
+   {
+    "url": "https://www.lob.com/blog/why-lob-is-the-best-direct-mail-platform-for-compliance-heavy-programs",
+    "title": "Why Lob Is the Best Direct Mail Platform for Compliance-Heavy Programs",
+    "excerpts": [
+     "The applicable requirements depend on the industry, jurisdiction, data involved, and type of communication.\n\n...\n\nLob completes annual SOC 2 Type 2 audits across all five Trust Services Criteria. These independent assessments evaluate defined controls related to security, availability, processing integrity, confidentiality, and privacy.\nLob’s security and compliance practices also support requirements involving HIPAA, HITECH, GDPR, and CCPA/CPRA.\n\n...\n\nCan the provider supply current security documentation?\n\nRequest the current SOC 2 report and any HIPAA, privacy, or industry-specific materials relevant to your program.\n\n...\n\nThe BAA should be completed before PHI is submitted to the platform.\nIs Lob SOC 2 Type 2 certified?\nLob completes an annual SOC 2 Type 2 audit across all five Trust Services Criteria."
+    ]
+   },
+   {
+    "url": "https://trust.lob.com/resources",
+    "title": "Trust Center - Lob.com, Inc.",
+    "excerpts": [
+     "Compliance Reports\n\n|#### 2025 Type 2 SOC2 + HIPAA\nCopy link for 2025 Type 2 SOC2 + HIPAA\n* Request access 2025 Type 2 SOC2 + HIPAA\n* #### 2025 Type 2 SOC 3\nCopy link for 2025 Type 2 SOC 3\nRequest access 2025 Type 2 SOC 3 |\n\nSecurity Assessments\n\n|#### 2025 Penetration Test Summary\nCopy link for 2025 Penetration Test Summary\n3rd Party Network and Web App/API Penetration Test Summary. Performed in July 2025\n* Request access 2025 Penetration Test Summary\n* #### 2026 Penetration Test\nCopy link for 2026 Penetration Test\nThird-party API penetration test performed by BreachLock in September 2026. The assessment identified no critical, high, or medium-severity findings. The four low-severity findings and one informational finding are being addressed as part of our regular remediation cycle."
+    ]
+   },
+   {
+    "url": "https://www.lob.com/blog/what-certifications-should-you-look-for-in-a-direct-mail-provider",
+    "title": "What Certifications to Look for in a Direct Mail Provider - Lob",
+    "excerpts": [
+     "Without proper documentation, you are trusting a provider’s word instead of verified controls.\n\nSOC 2 Type II certification\n\nSOC 2 Type II means an independent auditor has reviewed a provider’s security controls over a defined period of time, not just at one moment. The audit typically evaluates areas like data access, encryption, incident response, system monitoring, and internal processes.\nThe Type II distinction is important. SOC 2 Type I evaluates whether controls are designed properly at a specific point in time. SOC 2 Type II evaluates whether those controls operate effectively over time.\nFor direct mail programs that involve customer data, SOC 2 Type II is one of the most important certifications to ask about.\n\nHIPAA compliance"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/lob/",
+    "title": "Lob Trust Center Profile: SOC 2, HIPAA - Synergetic Solutions",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* HIPAA\nPublic claim of compliance with US health-data privacy and security rules. HIPAA has no certification; compliance is self-attested.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n\n...\n\nFour public signals on lob.com, one point each, checked at the November 3, 2026 refresh.\n1/4 ahead of 3% of the Trust Center Directory.\n* ✗ security.txt : a contact file at /.well-known/security.txt\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls Lob chose to publish on its trust center .\n\n...\n\n* Infrastructure Security\n* Organizational Security\n* Internal Security Procedures\n* Product Security\n* Data Security and Privacy\n\nCompliance timeline\n\n1. February 2025"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0c96d1deb0614cf3c4aaea3702d2f0c9"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Luciq",
+  "website": "https://instabug.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luciq",
+   "website": "https://instabug.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.615,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9984754560622284
+   }
+  },
+  "usage": {
+   "input_tokens": 2442,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.luciq.ai/trust-center",
+    "title": "Trust Center: Security and Compliance | Luciq",
+    "excerpts": [
+     "description: \"How Luciq (formerly Instabug) protects your data: SOC 2 Type II and ISO 27001:2022 certified, GDPR compliant, with privacy-by-design architecture.\" title: Trust Center | Luciq (formerly Instabug)\n\n...\n\nLuciq (formerly Instabug) is built with a security-first approach, combining strong architecture, privacy-by-design principles, and independently validated controls to protect customer data and ensure platform resilience.\nGet in touch\n\nCertifications & Reports\n\n<SOC 2 Type II certification badge> SOC 2 Type II Report <ISO 27001:2022 certification badge> ISO 27001:2022<Independent third-party penetration test badge> Independent 3rd Party Pen-Testing<GDPR compliance badge> GDPR, DPA & Privacy\n\nSecurity Policies\n\n...\n\n* ﻿﻿SOC 2 Type Il report\n* ﻿﻿ISO 27001 certificate\n* ﻿﻿Penetration test report\n* ﻿﻿Security whitepaper\n* ﻿﻿Policies and procedures\n\nData Protection & Privacy"
+    ]
+   },
+   {
+    "url": "https://www.luciq.ai/faq",
+    "title": "Luciq FAQ | Agentic Mobile Observability for Enterprise ...",
+    "excerpts": [
+     "Instabug became Luciq in 2025, as the platform grew from bug and crash reporting into agentic mobile observability. Same company, same team, now built for mobile teams working with AI agents.\n\n...\n\nLuciq's SDK is lightweight (under 1MB) and optimized for minimal impact. It runs efficiently in the background, even in high-volume apps.\nIs Luciq secure and compliant?\nYes. Luciq is SOC 2 Type II and ISO 27001:2022 certified, GDPR compliant with a DPA, and third-party penetration tested.\n\n...\n\n\"@type\": \"Question\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Luciq is SOC 2 Type II and ISO 27001:2022 certified, GDPR compliant with a DPA, and third-party penetration tested. Built-in controls include SSO/SAML, audit logs, role-based access, per-customer encryption and on-device PII masking."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/luciq.ai/scorecard.pdf?v=ub79ha",
+    "title": "Luciq: Present of AI Spotlight Scorecard",
+    "excerpts": [
+     "THE TEN DIMENSIONS AND THE REASON FOR EACH\n01 Founder-Market Fit\nOmar Gabr and Moataz Soliman founded the company and have led it through its years as Instabug, building mobile bug reporting and\n\n...\n\nLuciq's specific difference, per the company, is capturing 100% of sessions without sampling and structuring that data into agent-ready context for AI-driven root cause analysis, rather than only surfacing raw crash logs.\n03 AI Leverage\nThe rebrand from Instabug to Luciq centres the product on structuring mobile signals into context built for AI agents, with\n\n...\n\nLuciq runs a public trust centre (luciq.ai/trust-center) stating, per the company, SOC 2 Type II and ISO 27001:2022 certification, GDPR and DPA compliance, and third-party penetration testing. SOC 2 and ISO 27001 cover information security controls, not how the AI itself performs."
+    ]
+   },
+   {
+    "url": "https://instabug.com/faq",
+    "title": "Luciq FAQ | Agentic Mobile Observability for Enterprise Teams",
+    "excerpts": [
+     "Frequently asked questions\n\nLearn how Luciq’s Agentic AI delivers mobile observability, proactive issue detection, and enterprise-grade performance.\nBook a demo See how it works\nWhat is Luciq?\nLuciq is the first and leading Agentic Mobile Observability platform built exclusively for mobile. Powered by AI agents, Luciq autonomously detects, diagnoses, and resolves mobile app issues—transforming maintenance from a reactive chore into an automated process.\n\n...\n\nLuciq closes the loop with autonomous detection, triage, and resolution, making it essential for mobile-first enterprises.\nClick here to learn more!\nHow is Luciq different from traditional monitoring tools?\nLuciq is not just another observability tool. It’s a system of AI-powered agents that act on your behalf.\n\n...\n\nExplore Integrations\nExplore Platforms\nIs Luciq secure and compliant?\nYes. Luciq is built with enterprise-grade security, including encryption, access controls, and support for regulatory standards."
+    ]
+   },
+   {
+    "url": "https://www.instabug.com/pricing",
+    "title": "Luciq Pricing | Transparent Mobile Observability Plans",
+    "excerpts": [
+     "Pricing that scales with you\n\nGet full platform access with one transparent plan, priced on DAU and Seats. No hidden fees. No surprise overages.\nBook a demo See how it works\n\n...\n\nLuciq provides the security, compliance, and global infrastructure required to scale with confidence. Every Enterprise plan includes our core \"Foundation\" support, with the option to upgrade to \"Premier\" for teams requiring an accelerated engineering partnership.\n\nSecurity & Governance\n\n* SSO, SAML, & SCIM for automated provisioning\n* SOC 2 Type II Certified and regularly audited\n* Role-Based Access Control and full audit logs\n* Global Data Hosting with optional regional pinning\n\nScalability & Support\n\n* Around-the-clock support with rapid response\n* Unlimited apps and cross-platform integrations\n* Advanced Alerting and agentic automation\n* Custom Retention and data-retention controls"
+    ]
+   },
+   {
+    "url": "https://docs.instabug.com/docs/enterprise-plan",
+    "title": "Enterprise Plans | Luciq Docs",
+    "excerpts": [
+     "{% hint style=\"warning\" %} Important Notice\nLuciq has officially deprecated its self-serve pricing plans.\n\n...\n\nLuciq’s Enterprise Plan is designed to meet the needs of organizations looking for advanced mobile app monitoring, enhanced security, and dedicated support. Our Enterprise offering includes:\n* Full access to Luciq’s suite of products, including Bug Reporting, Crash Reporting, Performance Monitoring, and Surveys.\n* Advanced team management and access control, including SSO, and SCIM.\n\n...\n\nIn addition to unlocking all of the Luciq features available on other plans, Enterprise plans are custom-tailored to your workflow needs.\n\nEnterprise Features\n\nImproved Data Retention\n\nAny data you receive on your dashboard (such as bug reports, crash reports, APM events, chats, etc.) can be retained for a period that matches your needs and is not deleted unless you request the data to be removed.\n\n...\n\nOur Enterprise plan is completely customized depending on your needs of features stated on our pricing page, with an annual commitment deal for the Standard plan.\n\nSession Calculation"
+    ]
+   },
+   {
+    "url": "https://www.luciq.ai/pricing",
+    "title": "Luciq Pricing | Transparent Mobile Observability Plans",
+    "excerpts": [
+     "Luciq provides the security, compliance, and global infrastructure required to scale with confidence. Every Enterprise plan includes our core \"Foundation\" support, with the option to upgrade to \"Premier\" for teams requiring an accelerated engineering partnership.\n<Illustration: Built for the world's most demanding mobile teams>\n<Security and governance icon>\n\nSecurity & Governance\n\n* SSO, SAML, & SCIM for automated provisioning\n* SOC 2 Type II Certified and regularly audited\n* Role-Based Access Control and full audit logs\n* Global Data Hosting with optional regional pinning\n<Scalability and support icon>\n\nScalability & Support\n\n* Around-the-clock support with rapid response"
+    ]
+   },
+   {
+    "url": "https://www.instabug.com/product/luciq",
+    "title": "Luciq Platform | Agentic AI Mobile Observability",
+    "excerpts": [
+     "Powered by intelligent agents that detect, diagnose, and resolve issues, before users feel them, so your team can ship confidently and your app just works.\nBook a demo See how it works\nTrusted by the world's most beloved brands.\nplatform\n\nWhere mobile data meets autonomous action.\n\nObservability Detect & Understand\nCapture everything: from code errors touser voice\n\n...\n\nLuciq combines mobile-first observability with agentic AI to capture every crash and visual bug, automating the path from discovery to resolution for a flawless mobile experience.\n\nMobile teams need more than dashboards.\n\nTraditional dashboards stop at surface-level metrics. Luciq goes further, embedding directly in your app to capture real-time signals from every user session, turning raw data into automated actions that resolve issues, protect revenue, and elevate mobile experiences.\nBook a demo See how it works\nPlatform\n\nAgentic observability built exclusively for mobile."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/instabug",
+    "title": "Luciq | LinkedIn",
+    "excerpts": [
+     "* Discover all 281 employees\n* Report this company\n\nAbout us\n\nLuciq is the Agentic Observability Platform for Mobile. Our intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters.\nWebsite http://luciq.ai\nExternal link for Luciq\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, CA\nType Privately Held\nSpecialties Mobile Performance Platform and Mobile Observability\n\nProducts\n\nLuciq\n\nLuciq\n\nIssue Tracking Software\n\nWhat is Luciq? Luciq is the Agentic Observability Platform for Mobile, empowering teams to fix nothing and build what matters."
+    ]
+   },
+   {
+    "url": "http://instabug.com/",
+    "title": "Instabug: Boost Mobile Growth with AI-Powered Insights and Mobile Observability",
+    "excerpts": [
+     "Bug Reporting Icon Bug Reporting Crash Reporting Icon Crash Reporting\nImprove Your App Stability and Performance\n\nImprove Your App Stability\n\nand Performance\nAPM Icon App Performance Release Management Release Management Session Replay Icon Session Replay Crash Reporting Icon Crash Reporting Flows Feature Flags\nCollect Actionable Feedback From Users\n\n...\n\nInstabug is proudly recognized as a G2 industry leader, earning top ratings for enterprise market presence, user adoption, and customer satisfaction\nSee Reviews Balance Between Performance Improvements and New Features\n\nWhy Instabug\n\nBalance Stability, Performance, and Feature Development\n\n...\n\nAccelerate Your Business With a Secure Solution.\nInstabug applies the highest security standards, as well as high availability and redundancy to ensure your data security and maximize business uptime\nSOC2 Compliance\n\nSOC2 Compliance\n\nSOC2 Type II attestation and secure hosting on AWS\nUser Data Protection\n\nUser Data Protection\n\nGDPR compliant ensuring user data privacy and protection"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f65a9fb1b1221a894e1cada5e6812ffb"
+ }
+}

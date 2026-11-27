@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Envoy",
+  "website": "https://envoy.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Envoy",
+   "website": "https://envoy.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.613,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9970263560646864
+   }
+  },
+  "usage": {
+   "input_tokens": 2499,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://envoy.com/legal/compliance",
+    "title": "Compliance | Envoy",
+    "excerpts": [
+     "policies and procedures, including operational activities.SOC 2 specifically focuses on data security compliance around five trust service principles: security, availability, processing integrity, confidentiality, and privacy.\n‍\n\nDoes Envoy have a SOC 2 certification?\n\nYes! Envoy hires an independent auditor annually to review Envoy’s organizational controls. That auditor issues a report attesting that Envoy meets the particular SOC 2 criteria being evaluated. We currently have a SOC 2, Type 2 report. This report describes our systems and whether their design is suitable to meet relevant trust principles. Here’s what that means for you:\n* Our SOC 2, Type 2 report validates that our security controls are appropriately designed to effectively mitigate risk."
+    ]
+   },
+   {
+    "url": "https://www.envoy.com/security",
+    "title": "Data Security & Privacy | Envoy",
+    "excerpts": [
+     "description: Learn how Envoy protects your privacy and secures your data. We take your trust very seriously and provide a secure infrastructure that protects your visitor data and company information.\n\n...\n\nWe seek out and proactively address vulnerabilities and exposures in Envoy’s code and dependencies through automated tools, peer-review, penetration tests, and a public bug bounty program. All public access to our applications is proxied through Cloudflare which detects and automatically blocks unexpected traffic. To submit a vulnerability please request access to our bug bounty program, or contact us directly.\nService Organization Controls (SOC)\nOur security processes and controls are verified to meet SOC 2 Type II security standards.\n\n...\n\nAs currently defined in those regulations, Envoy will operate as a Service Provider to its customers. Envoy processes personal information as provided in its California Privacy Rights Act Addendum."
+    ]
+   },
+   {
+    "url": "https://envoy.help/en/articles/3450292-envoy-compliance-certifications",
+    "title": "Envoy Compliance Certifications | Envoy Help Center",
+    "excerpts": [
+     "Envoy Compliance Certifications\n\nWe understand the impact that compliance requirements have on your business. Here's how we can help.\nMay 1, 2026\nTable of contents\nAt Envoy, we take the security and privacy of your data seriously. Envoy adheres to GDPR, CPRA, and other privacy and security regulations. We also have policies and controls to help you manage security threats, protect your data, and meet your compliance obligations.\nYou can trust Envoy to help you meet high security standards and compliance requirements, including:\n* General Data Protection Regulation (GDPR)\n* Service Organization Controls (SOC 2)\n\n...\n\nHow to request the latest SOC 2 report from the Trust Center"
+    ]
+   },
+   {
+    "url": "http://envoy.com/workplace-compliance-security-safety/visitor-management-and-soc-2-compliance-what-you-need-to-know",
+    "title": "Visitor management and SOC 2 compliance: What you need to know | Envoy",
+    "excerpts": [
+     "For SaaS providers, and IT professionals in general, the answer to that question must be, “Yes, because our systems are SOC 2 certified.”\nWhether you know SOC stands for System and Organization Controls or not, software exists to support your SOC 2 compliance.\n\n...\n\n* Type 1: focuses on the design of controls.\n* Type 2: covers both the design and operating effectiveness of controls.\n\n...\n\nBecause SOC 2 Type 2 reports cover both design and operations in practice, SOC 2 Type 2 is considered the most comprehensive certification.\n\n...\n\nWe are both compliant ourselves, and our products are geared toward ensuring your SOC 2 Type 1 and Type 2 compliance.\n\n...\n\n\"url\": \"https://cdn.prod.website-files.com/6509fe179d7033a278a05268/65276abf0f644d671d7b15f3_SOC2-compliance.png\",\n      \"width\": 1200,\n      \"height\": 630\n    }\n  ],\n  \"datePublished\": \"Feb 04, 2026\",\n  \"dateModified\": \"Feb 04, 2026\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Envoy\","
+    ]
+   },
+   {
+    "url": "https://envoy.com/legal/security-and-privacy",
+    "title": "Data Security & Privacy | Envoy",
+    "excerpts": [
+     "description: Learn how Envoy protects your privacy and secures your data. We take your trust very seriously and provide a secure infrastructure that protects your visitor data and company information.\n\n...\n\nTo submit a vulnerability please request access to our bug bounty program, or contact us directly.\nService Organization Controls (SOC)\nOur security processes and controls are verified to meet SOC 2 Type II security standards. This includes using two-factor authentication, encrypting computers, logging administrator actions, tracking access grants using verified policies, and following repeatable processes for a consistent and secure customer experience.\nSubprocessors Technical and Organisational Security Measures\nAWS\nDatadog\nOmni Analytics\nDatabricks\n\n...\n\nAs currently defined in those regulations, Envoy will operate as a Service Provider to its customers. Envoy processes personal information as provided in its California Privacy Rights Act Addendum."
+    ]
+   },
+   {
+    "url": "https://trust.envoy.com/",
+    "title": "Envoy Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Envoy Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nGet access\n​\nControl K\n​\n\nOverview\n\nWelcome to Envoy's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* CCPA\n* CPRA\n* GDPR\n* HIPAA\n* ISO/IEC 27001\n* SOC 2 Type 2\n\nDocuments\n\nAll Public Private\nGet access Bulk download\nDOCUMENTS Vulnerability & Patch Management Policy\nREPORTS HIPAA Report\nREPORTS ISO 27001 Certificate\nREPORTS Network Diagram\nREPORTS Pentest Report\nREPORTS SOC 2 Report\nCOMPLIANCE HIPAA\nCOMPLIANCE ISO/IEC 27001\nCOMPLIANCE SOC 2 Type 2\nAPP SECURITY Application Penetration Testing\nLEGAL Certificate of Insurance (COI)\nLEGAL W-9\nView all documents\n\nLegal\n\n* Certificate of Insurance (COI)"
+    ]
+   },
+   {
+    "url": "https://www.envoyhq.com/security",
+    "title": "Security — Envoy",
+    "excerpts": [
+     "Enterprise-grade security\n\nWe’ve made security our core focus from day one to safeguard your company data, IP and workspace privacy.\nVisit our trust center\n\nCompliant by design\n\nGDPR In force\nSOC 2 Type II Certification in process\nISO 27001 Certification in process\nEU hosting In place today\n\nHow your data is held, reached and used\n\nTrusted data storage\n\nEach customer runs in their own tenant, in the region you choose, encrypted on the way in and out, on infrastructure that is itself SOC 2 and ISO 27001 compliant.\n* Single-tenant isolation\n* Data residency by region\n* Data encryption in transit\n* Hosted on SOC 2 & ISO 27001 compliant infrastructure\n\nAccess on your terms\n\nYour identity provider stays the source of truth. Sensitive data is detected before it moves, and every action is written to an audit log.\n* SSO / SCIM provisioning\n* Sensitive-data detection\n* Audit logging\n* Advanced RBAC on roadmap"
+    ]
+   },
+   {
+    "url": "https://envoy.com/ai-information",
+    "title": "AI Information | Envoy",
+    "excerpts": [
+     "description: Trusted visitor management, workplace management, emergency notifications, and digital signage solutions to help your company run a better and safer workplace.\n\n...\n\nToday, Envoy supports more than 16,000 workplaces worldwide and reached unicorn status in 2022 following a $111 million Series C round, valuing the company at $1.4 billion.\n\n...\n\n- MDM Support: Enterprise deployment via Jamf, Microsoft Intune, VMware Workspace ONE\n\nSecurity & Architecture\n\n- Cloud Infrastructure: 100% AWS-hosted with Cloudflare CDN and firewall\n- Encryption: TLS v1.2+ in transit, AES256 at rest\n- Compliance: SOC 2 Type II, GDPR, CCPA/CPRA certified. Envoy has completed an independent attestation for the HIPAA Security and HITECH Breach Notification Rules.\n- Availability: Global deployment with offline capability and sync"
+    ]
+   },
+   {
+    "url": "https://envoy.com/products/visitor-management-regulated-industries",
+    "title": "Visitor management for regulated facilities | Envoy",
+    "excerpts": [
+     "That’s the gap Envoy found by surveying 1,000 security and compliance leaders for  The State of Physical Security & Compliance report.\n\n...\n\n\"keywords\": \"visitor management for regulated industries, governed visitor access\",\n      \"citation\": \"https://envoy.com/research/state-of-physical-security-compliance-2026\",\n\n...\n\n\"name\": \"Is Visitors Critical SOC 2 and ISO 27001 compliant?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. Envoy is SOC 2 Type 2 compliant and ISO/IEC 27001 certified, and also supports HIPAA, GDPR, CCPA, and CPRA requirements. You can request our SOC 2 report and ISO 27001 certificate in the Envoy Trust Center.\"\n          }\n        },\n        {\n          \"@type\": \"Question\","
+    ]
+   },
+   {
+    "url": "https://envoy.com/industries/data-centers",
+    "title": "Data center workplace management | Envoy",
+    "excerpts": [
+     "description: Manage secure data center workplaces with Envoy—visitor tracking, access approvals, and reporting that support SOC 2, GDPR, HIPAA, ITAR, PCI-DSS, and compliance workflows.\n\n...\n\n\"description\": \"Manage secure data center workplaces with Envoy—visitor tracking, access approvals, and reporting that support SOC 2, GDPR, ISO 27001, PCI DSS, and compliance workflows.\",\n\n...\n\n{\n          \"@type\": \"Question\",\n          \"name\": \"Can Envoy support compliance requirements like SOC 2, GDPR, ISO 27001 / ISO 27002, PCI DSS and NERC CIP?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n\n...\n\nThis can include SOC 2, GDPR, ISO 27001 / ISO 27002, PCI DSS, and NERC CIP requirements where applicable. Your compliance team determines which controls and records apply to your environment.\""
+    ]
+   }
+  ],
+  "decision_id": "decisions_daefee369397f6544795df38e05520a0"
+ }
+}

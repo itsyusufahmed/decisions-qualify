@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Harmony Healthcare IT",
+  "website": "https://harmonyhit.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Harmony Healthcare IT",
+   "website": "https://harmonyhit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.585,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9923173342137976
+   }
+  },
+  "usage": {
+   "input_tokens": 2391,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.harmonyhit.com/harmony-healthcare-it-earns-fifth-hitrust-r2-certification-demonstrating-the-highest-level-of-information-protection-assurance/",
+    "title": "Harmony Healthcare IT Earns Fifth HITRUST r2 Certification, Demonstrating the Highest Level of Information Protection Assurance",
+    "excerpts": [
+     "Harmony Healthcare IT is HITRUST Certified\nHarmony Healthcare IT (HHIT), a leading provider of health data management and archiving solutions, today announced that it has earned its fifth HITRUST r2 Certification for its ETL Environment, HealthData Platform ™ , Data Center, and Workstations. This certification demonstrates the organization’s continued excellence in safeguarding protected health information and maintaining the industry’s highest standards for information protection and risk management.\n\n...\n\nHITRUST r2 Certification demonstrates that the organization’s systems, products and infrastructure have met demanding regulatory compliance and industry-defined requirements and is appropriately managing risk. This achievement places Harmony Healthcare IT in an elite group of organizations worldwide that have earned this certification.\nBy including federal and state regulations, standards, and frameworks and incorporating a risk-based"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/?requestAccessOpen=true&requestedResources=6a2301486919c4365eb27a43",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "HHIT operates within a mature security and compliance framework aligned to industry standards, including HITRUST CSF®.\n\n...\n\nThis is supported by robust information security controls, including access management, encryption, monitoring and logging, secure data handling, and incident response processes. Controls are routinely validated through independent assessments to ensure the confidentiality, integrity, and availability of customer data.\n\nCompliance\n\nHITRUST R2\nSOC 2\nHIPAA\nPIPEDA\n\nResources\n\nView all\nCONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\nAunalytics SOC 2 Type II Bridge Letter 2025\n\nControls\n\nUpdated 24 minutes ago\nView all\n### Infrastructure security\n* Encryption and decryption controls implemented\n* Data transmission encrypted\n* Data transmission integrity maintained\nView 15 more Infrastructure security controls"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/resources",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Copy link for CONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\nHarmony Healthcare IT (HHIT) has achieved HITRUST r2 Certification, demonstrating that its security and privacy controls have been independently validated against the HITRUST CSF, which incorporates requirements from standards such as HIPAA, NIST, and ISO. This certification reflects HHIT’s commitment to managing risk and protecting sensitive healthcare data.\n* Request access CONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\n* #### Aunalytics SOC 2 Type II Bridge Letter 2025\nCopy link for Aunalytics SOC 2 Type II Bridge Letter 2025\nAunalytics provides Harmony Healthcare IT (HHIT) with hosted infrastructure services and maintains a SOC 2 Type II attestation."
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/controls",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Privacy Policy Opens in new tab\nOverview Resources Controls FAQ\n\nControls\n\nUpdated 15 minutes ago\n* Infrastructure security\n* Organizational security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n* Encryption and decryption controls implemented The company has implemented a mechanism to encrypt and decrypt electronic protected health information (ePHI).\n\n...\n\n| \n* Workforce authorized and/or supervised The company has implemented procedures for the authorization and/or supervision of workforce members who work with electronic protected health information (ePHI) or in locations where it might be accessed. | \n* Log-off automated The company has implemented electronic procedures that terminate an electronic session after a predetermined time of inactivity.\n\n...\n\n* Workstation security implemented The company has implemented physical safeguards for all workstations that access electronic protected health information (ePHI), to restrict access to authorized users."
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/security",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Harmony Healthcare IT logo Opens in new tab\n|\nHarmony Healthcare IT's Trust Center\nRequest access\n\nHarmony Healthcare IT\n\ninformationsecurity@harmonyhit.com\n\n...\n\nHHIT operates within a mature security and compliance framework aligned to industry standards, including HITRUST CSF®.\n\n...\n\nControls are routinely validated through independent assessments to ensure the confidentiality, integrity, and availability of customer data.\n\nCompliance\n\nHITRUST R2\nSOC 2\nHIPAA\nPIPEDA\n\nResources\n\nView all\nCONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\nAunalytics SOC 2 Type II Bridge Letter 2025\n\nControls\n\nUpdated 4 minutes ago\nView all\n### Infrastructure security\n* Encryption and decryption controls implemented\n* Data transmission encrypted\n* Data transmission integrity maintained\nView 14 more Infrastructure security controls"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/certifications",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "migrated and secured onto one of our HITRUST CSF®-certified cloud-based storage solutions: HealthData Archiver®, HealthData Locker™ or HealthData AR Manager®. Then, activated for interoperability.\nHHIT operates within a mature security and compliance framework aligned to industry standards, including HITRUST CSF®.\n\n...\n\nControls are routinely validated through independent assessments to ensure the confidentiality, integrity, and availability of customer data.\n\nCompliance\n\nHITRUST R2\nSOC 2\nHIPAA\nPIPEDA\n\nResources\n\nView all\nCONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\nAunalytics SOC 2 Type II Bridge Letter 2025\n\nControls\n\nUpdated 21 minutes ago\nView all\n### Infrastructure security\n* Encryption and decryption controls implemented\n* Data transmission encrypted\n* Data transmission integrity maintained\nView 14 more Infrastructure security controls"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/faq",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Harmony Healthcare IT logo Opens in new tab\n|\nHarmony Healthcare IT's Trust Center\nRequest access\n\nHarmony Healthcare IT\n\ninformationsecurity@harmonyhit.com\n\n...\n\nHow do you manage network security? Copy link for FAQ: How do you manage network security?\n\nHow do you manage individual identification and authentication?\n\n...\n\nWhat facility physical security controls are in place? Copy link for FAQ: What facility physical security controls are in place?\n\nWant to report a potential security issue?\n\n...\n\nhttps://trust.harmonyhit.com/faq?s=s6xsld7ztx87n3bszrbm\nHow do you manage network security?\nHarmony Healthcare IT provides defensive measures through a layered security architecture by utilizing firewall and network filtering technology and 24/7 endpoint and managed detection and response (EDR and MDR).\n\n...\n\nAccess is overseen by the Security and the HR team and monitored/audited by both the internal security team and external security providers."
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Harmony Healthcare IT logo Opens in new tab\n|\nHarmony Healthcare IT's Trust Center\nRequest access\n\nHarmony Healthcare IT\n\ninformationsecurity@harmonyhit.com\n\n...\n\nHHIT operates within a mature security and compliance framework aligned to industry standards, including HITRUST CSF®. Our governance program emphasizes data protection, defined ownership, retention management, and defensible deletion practices.\n\n...\n\nControls are routinely validated through independent assessments to ensure the confidentiality, integrity, and availability of customer data.\n\nCompliance\n\nHITRUST R2\nSOC 2\nHIPAA\nPIPEDA\n\nResources\n\nView all\nCONFIDENTIAL Harmony Healthcare IT 2025 HITRUST r2 Certification Letter\nAunalytics SOC 2 Type II Bridge Letter 2025\n\nControls\n\nUpdated 23 minutes ago\nView all"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/faq?s=090tlarrryxlbt7rmde09",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Privacy Policy Opens in new tab\nOverview Resources Controls FAQ\n1 result available\n\nFAQ\n\nCollapse all Expand all\n\nHow do you manage network security? Copy link for FAQ: How do you manage network security?\n\nAll FAQs\nDo you support Single Sign-On (SSO)?\n\n...\n\nSSO is available for most major EMR brands. Advanced Encryption Standard (AES), Security Assertion Markup Language (SAML 2.0) and other formats supported.\nhttps://trust.harmonyhit.com/faq?s=s6xsld7ztx87n3bszrbm\nHow do you manage network security?\nHarmony Healthcare IT provides defensive measures through a layered security architecture by utilizing firewall and network filtering technology and 24/7 endpoint and managed detection and response (EDR and MDR).\nhttps://trust.harmonyhit.com/faq?s=090tlarrryxlbt7rmde09"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/security",
+    "title": "Electronic Health Data Records Security - Harmony Healthcare IT",
+    "excerpts": [
+     "Cold storage offers a secure, compliant solution for the long-term preservation of data that requires minimal to no access. HealthData Locker ™ Tiers 1 & 2 minimize storage costs while ensuring access.\nLearn More\n#### Managed Care Oversight\n\n...\n\nAnd so, every single year when we attest, we find additions to controls, you know, new verbiage between controls and we find that it’s not just about the policies\n\n...\n\nTransparency\n\nOur security policies transparently outline how we manage and protect data within HealthData Platform ™ . Every team member is accountable for upholding these standards. Our trust center provides real-time access to our certifications and materials for security and compliance management.\nVidyard lightbox thumbnail\nRead Transcript\n\n...\n\nAnonymously and securely report an incident or vulnerability to Harmony Healthcare IT.\nREPORT NOW\nBest Places to Work in Indiana\nHarmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant"
+    ]
+   }
+  ],
+  "decision_id": "decisions_120230f937726ac8d851fa1d3727d1b5"
+ }
+}

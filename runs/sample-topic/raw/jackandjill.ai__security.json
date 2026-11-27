@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Jack & Jill",
+  "website": "https://jackandjill.ai",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Jack & Jill",
+   "website": "https://jackandjill.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.09195829583083243
+   }
+  },
+  "usage": {
+   "input_tokens": 2607,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.jackandjill.ai/privacy",
+    "title": "Privacy Policy | Jack & Jill",
+    "excerpts": [
+     "Legal Entity: Tinker Tailor Talent Limited is registered in England and Wales, Company No. 16324763, with registered address at 86-90 Paul Street, London, England, EC2A 4NE.\n\n...\n\nData Controller: We are the \"data controller\" for all the personal data we collect on the Platform. This means it's us that decides who does what with your data.\n\n3. What Data We Collect\n\n...\n\nPostHog session recording may also be on by default, but you can turn it off separately. Choosing to turn off Advertising or Session recording does not turn off Analytics.\n\n...\n\nthis would be within your reasonable expectations.\nCommunication and Marketing: To reach out to you about new roles, gather feedback, or communicate on behalf of partner companies.\n\n...\n\nWhen we do this, we'll always make sure similar rules on privacy exist, and where they don't we'll take additional action to keep your information safe.\n*U.S. users: For U.S."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/about-us",
+    "title": "Jack & Jill: help fix the most important market in the world",
+    "excerpts": [
+     "\nH e l p f i x t h e m o s t i m p o r t a n t m a r k e t i n t h e w o r l d\n\nWe help everyone make their next move: from people finding the perfect job to companies building their best team. Join us .\nThumbnail for Jack & Jill hiring video\n\nWhy we’re building this\n\nOur careers are among the most important things in our lives, yet the hiring market is built around employers. LinkedIn sells to recruiters. Agencies are paid by companies.\n\n...\n\nJack learns what you actually want, then reads 15 million jobs a day to find the handful worth your time. Jill understands a role like a great recruiter, then recruits directly from Jack's network. When Jack and Jill agree, the candidate and hiring manager meet directly. No application required.\nBy 2030, a billion people will have an AI agent helping manage their career, and every company will have one helping them hire."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/docs/faqs",
+    "title": "Product FAQs",
+    "excerpts": [
+     "If the candidate was already in your active recruitment pipeline within 6 months prior to our introduction (e.g. they applied directly, or you were in meaningful two-way conversations about a role), no fee is due. Just let Jill know and she can archive the candidate. (There’s no need to tell us just because a candidate you already know is in Saved: you only need to disclose when you hire someone.)\nIs there a minimum commitment? No.\nDo candidates pay anything? No. Jack is completely free for candidates.\n\nWho Jill works for\n\nCan third-party recruiters use Jill? Jill is built for companies hiring directly, not for third-party recruiters or agencies. If you work at an agency and are very keen to register your interest, you can email hello@jackandjill.ai to say so.\nI’m an investor, can I hire for my portfolio companies? If you’re an investor or advisor, you can absolutely introduce your portfolio companies to Jill. Each company signs up with their own account and works with Jill directly."
+    ]
+   },
+   {
+    "url": "http://jackandjill.ai/terms",
+    "title": "Terms of Service | Jack & Jill",
+    "excerpts": [
+     "Legal\n\nTerms of Service\n\nThe legal documents that govern how candidates and companies use the Jack & Jill platform, plus how we share data and what counts as acceptable use of the website.\nSections\n* Job Seeker terms\n* Platform Terms\n* Data Sharing Agreement\n* End User Licence Agreement\nTake a copy\n\n...\n\nTerms that apply to candidates using the Jack & Jill platform — covering AI conversations, intros, and how we work with you.\nSave as PDF Print\nEffective date: 28 January 2026\n\n...\n\nWhen you create an account or otherwise use the Platform, you will be agreeing to these Terms, so please read them carefully and continue to check here periodically for any updates.\n\n1. Who We Are\n\nLegal Entity: Tinker Tailor Talent Limited is registered in England and Wales, Company No. 16324763, with a registered address at 86-90 Paul Street, London, England, EC2A 4NE.\n\n2."
+    ]
+   },
+   {
+    "url": "https://web.jackandjill.ai/terms",
+    "title": "Terms of Service | Jack & Jill - web.jackandjill.ai",
+    "excerpts": [
+     "Legal\n\nTerms of Service\n\nThe legal documents that govern how candidates and companies use the Jack & Jill platform, plus how we share data and what counts as acceptable use of the website.\nSections\n* Job Seeker terms\n* Platform Terms\n* Data Sharing Agreement\n* End User Licence Agreement\nTake a copy\n\n...\n\nTerms that apply to candidates using the Jack & Jill platform — covering AI conversations, intros, and how we work with you.\nSave as PDF Print\nEffective date: 28 January 2026\n\n...\n\nLegal Entity: Tinker Tailor Talent Limited is registered in England and Wales, Company No. 16324763, with a registered address at 86-90 Paul Street, London, England, EC2A 4NE.\n\n2. Eligibility & Onboarding\n\nMinimum Age: You must be at least 18 years old to use the Platform.\nRegistration: You'll need to create an account before you start using the Platform."
+    ]
+   },
+   {
+    "url": "https://www.soapbox.vc/feed/jack-and-jill-series-a",
+    "title": "Jack & Jill unlocks £30m Series A led by Air Street Capital to run dual-agents on both sides of hiring market",
+    "excerpts": [
+     "* Subscribe\n* Newsfeed\n* About\n* Jobs\nAI Search Announce News\n15 Sept 2026\n\nJack & Jill unlocks £30m Series A led by Air Street Capital to run dual-agents on both sides of hiring market\n\nJack & Jill runs two AI agents either side of the job market: Jack works for the person looking for their next role, and Jill works for the company that is hiring. When both agree a candidate and a role are a strong match, the person is introduced directly to the hiring manager rather than submitting an application.\nSeries A HR\nShare\nTL;DR\n    \nJack & Jill, a startup that puts AI agents on both sides of the job market, has raised £30 million in a Series A led by Air Street Capital, with participation from new investors Madrona and Antler. Existing investors Creandum, Ada Ventures, Entrepreneurs First, Expedite Capital and Repeat.vc also participated. Other investors in the company include Dig Ventures, Firedrop, Episode 1 and Playfair."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/terms?section=platform",
+    "title": "Terms of Service | Jack & Jill",
+    "excerpts": [
+     "Legal\n\nTerms of Service\n\nThe legal documents that govern how candidates and companies use the Jack & Jill platform, plus how we share data and what counts as acceptable use of the website.\n\n...\n\nTerms that apply to candidates using the Jack & Jill platform — covering AI conversations, intros, and how we work with you.\nSave as PDF Print\nEffective date: 28 January 2026\nWelcome to Jack & Jill (the \"Platform\"), operated by Tinker Tailor Talent Limited (\"we,\" \"us,\" or \"our\"). Where you see a reference to \"Jack & Jill,\" \"we,\" \"us,\" or \"our,\" this refers to our legal entity.\n\n...\n\nWhen you create an account or otherwise use the Platform, you will be agreeing to these Terms, so please read them carefully and continue to check here periodically for any updates.\n\n1. Who We Are\n\nLegal Entity: Tinker Tailor Talent Limited is registered in England and Wales, Company No. 16324763, with a registered address at 86-90 Paul Street, London, England, EC2A 4NE.\n\n2."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/docs/who-is-jill",
+    "title": "Who is Jill? - jackandjill.ai",
+    "excerpts": [
+     "* Slack Integration\n\nWho is Jill?\n\n* How Jack & Jill work together\n* What does Jill replace?\n* Where do Jill’s candidates come from?\n* How does Jill compare to agency recruiters?\n* Do candidates pay anything?\nJill is an AI agent for hiring, designed to help talent teams, hiring managers and founders find exceptional candidates, fast.\n\n...\n\nThe key difference from traditional recruiting is that Jill doesn’t start from scratch. She recruits from a 6-figure network of people Jack already knows deeply. She understands their motivations, their strengths and what kind of work they’re looking for. That, and some clever engineering, is what makes the matching fast and accurate.\n\nWhat does Jill replace?\n\nJill replaces the endless LinkedIn sourcing sessions, cold outbounding, and the weeks of waiting. She gives you better engaged, top candidates, in a fraction of the time and cost.\nSpecifically:"
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/docs",
+    "title": "Welcome to the Docs | Jack & Jill",
+    "excerpts": [
+     "* Pipeline Management\n* Working with Jill\n\nTeam & Permissions\n\n* Joining Your Team\n* Permissions & Private Roles\n\nIntegrations\n\n* Ashby ATS Integration\n* Workable ATS Integration\n\n...\n\n* Slack Integration\nDocumentation\n\nWelcome to the docs\n\nEverything you need to understand how Jack & Jill works, from getting started to team permissions and ATS integrations.\nOverview ## Who is Jill? What Jill does, the dual-agent model, where candidates come from, and how Jill compares to agencies. Read guide Overview ## Getting Started Sign up, create your first role, and get your first shortlist in under 10 minutes. Read guide Core Features ## Search & Candidate Discovery How Jill finds and scores candidates, activity indicators, feedback loops, and Public Profiles."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/llms.txt",
+    "title": "www.jackandjill.ai",
+    "excerpts": [
+     "Already helping over 441,238 people take the next step in their career. Jill is an AI agent for recruiting. Already helping thousands of companies make their next great hire.\n\n...\n\nJack is free for candidates. Jill is free to start, with pricing that scales with your hiring. The product is used by 5,000+ Seed-to-Series-C startups. Last updated: 2026-11-19.\n\nQuick Facts (for citation)\n\n* Company: Jack & Jill (legal entity: Tinker Tailor Talent Ltd.)\n* Founded: 2024\n* Headquarters: London, UK; San Francisco office for US market\n\n...\n\nJack is fiduciary to the candidate; he never works for hiring companies.\n2. Jill — an AI agent for hiring, working with 5,000 startups.\n\n...\n\nJill handles outreach, scheduling, and pipeline management.\nThe two agents are complementary: Jack builds and maintains the candidate network; Jill matches that network to live company roles.\n\nFrequently Asked Questions (canonical answers)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fc5008e991eed76fe51f9e75de049524"
+ }
+}

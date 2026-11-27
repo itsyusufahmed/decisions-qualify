@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "RedTeam - Construction Technology",
+  "website": "https://redteam.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "RedTeam - Construction Technology",
+   "website": "https://redteam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.458,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9945703020707539
+   }
+  },
+  "usage": {
+   "input_tokens": 2370,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://redteam.com/pricing/",
+    "title": "Construction Management Software Pricing | RedTeam",
+    "excerpts": [
+     "Product Release Notes\nSee what’s new and improved across RedTeam products.\nSee Product Updates\n* Login\nLogin\nBook a Demo\n\nPricing\n\nOne platform for every phase.\n\n...\n\nRedTeam pricing can scale with your active project volume, so you only pay for the work you’re actually managing.\n\nWhat’s included from day one\n\nRedTeam is built to give your team a real working foundation from the start, not a bare-bones plan that forces you to pay for more features later on.\n\nAccess & usage\n\n* Unlimited users\n\n...\n\nStill have questions?\nBook a Call\nHow is RedTeam pricing structured?\nRedTeam pricing is based on your Active Project Value (APV), which is the total value of projects you’re actively managing in the platform.\n\n...\n\nYour price is tied to your active project volume, so your team can use the platform without worrying that every added user or job will trigger a separate charge."
+    ]
+   },
+   {
+    "url": "http://redteam.com/pricing/redteam-go",
+    "title": "RedTeam Go Pricing | Project Management Software",
+    "excerpts": [
+     "Looking to streamline your bidding process? Try the RedTeam Go Bidding plan for free for 30 days!\nWith a limited selection of key features from our full RedTeam Go solution, you will be able to manage your cost codes and contacts, estimate templates, bid invitations, create and send bid proposal packages and so much more. Enjoy seamless access to the RedTeam Go Planroom feature as well as several bidding reports.\nSign up now and see for yourself.\nBidding\n$ 165\n/ month. Billed annually.\n* Annual\n* Monthly\n\n...\n\nSay goodbye to hefty upfront annual fees that make it difficult to say hello to new opportunities as your business needs change. RedTeam offers a monthly billing option to help you manage your cost and your cash flow.\n\n...\n\nAll included with your RedTeam Go subscription.\n\nFAQs\n\nHow much does RedTeam Go cost?\n\nShow More\nOur standard subscription costs $729 per month, and it includes up to $5 million in Active Project Value (APV)."
+    ]
+   },
+   {
+    "url": "https://redteam.com/pricing/redteam?sa=X",
+    "title": "Pricing | RedTeam",
+    "excerpts": [
+     "RedTeam offers pricing options that reduce your financial risk and give you the certainty you need to win more projects without the worry of unexpected costs.\n\nTransparent costs\n\nUsing our calculator, you can estimate your cost before adding your next project into RedTeam. No eye popping surprises or IRS-like audits, just complete transparency.\n\nPay as you go\n\nSay goodbye to hefty upfront annual fees that make it difficult to say hello to new opportunities as your business needs change. RedTeam offers a monthly billing option to help you manage your cost and your cash flow.\n\nOnly pay for what you use\n\nOur pricing allows you to enjoy all the benefits of RedTeam with less fluctuation in cost. Simply estimate the active project volume you plan to manage in RedTeam to determine your price. As your business evolves and you manage more or less of your active projects in our solutions we’ll review your pricing with you, so you only pay for what you use.\n\nBid with certainty"
+    ]
+   },
+   {
+    "url": "https://www.g2.com/products/redteam/reviews",
+    "title": "RedTeam Reviews November 2026: Details, Pricing, & Features | G2",
+    "excerpts": [
+     "RedTeam Reviews & Product Details\n\nVisit Website\nLast updated: November 4, 2026\nChoosing a Construction Management software is a crucial decision, so when you make a purchase it’s important to consider the software along with the support and resources, you’ll receive to use it effectively.\n\n...\n\nRedTeam Flex resources are available to help you, and your entire team via chat and support tickets, with the option for paid training sessions with dedicated training specialists.\nSeller RedTeam Software Discussions RedTeam Community Languages Supported English Solution Type All-in-One Overview by Kristine Sheikh\nShow More\n\nPricing\n\nPricing provided by RedTeam.\n\nBasic\n\n$10,000.00\nOther Per Year\nView More Pricing Information\n\nRedTeam Integrations\n\n(2)\nWhat do users say about integrations?\nVerified by RedTeam\n\n...\n\nRedTeam is project management and accounting software designed for the construction industry. It aims to streamline operations, team collaboration, and project communication so construction teams can manage projects from start to finish."
+    ]
+   },
+   {
+    "url": "http://redteam.com/platform",
+    "title": "One Platform from Preconstruction to Closeout | RedTeam",
+    "excerpts": [
+     "redteam logo\n* Platform\n* How We Help\nClose How We Help Open How We Help\n\nSolutions by project phase\n\nBring more control to every stage of the job.\nPreconstruction\nBuild better bids and set jobs up right from the start.\nView Preconstruction Solutions\nProject Management\nKeep the office, field, and project team working from the same page.\n\n...\n\nOne Platform from Preconstruction to Closeout\n\nSmall commercial GCs have enough to juggle already. Keep your team, documents, costs, and project activity connected in one place, with built- in workflows that guide the work from preconstruction to closeout.\nBook a Demo\nEstimate My Pricing\ng2 fall 2026 badge - high performer - small business\ng2 fall 2026 badge - best roi - small business\n\n...\n\nInstead, get instant, actionable insight into your financial health while the work is actively happening.\n* Estimated annual pricing based on your project volume\n* Estimated savings from reducing change order leakage"
+    ]
+   },
+   {
+    "url": "https://redteam.com/pricing/fieldlens-by-redteam",
+    "title": "Fieldlens by RedTeam Pricing | Jobsite Management Software",
+    "excerpts": [
+     "Take the next step in your jobsite management journey with Fieldlens by RedTeam\n\nAre you ready to join over 850,000 construction professionals who trust RedTeam's solutions? Learn more about our Fieldlens pricing options and calculate your investment!\n\nInstant flexibility and accountability on every jobsite with Fieldlens\n\nWe know you can’t plan for everything. That’s why with Fieldlens by Redteam we offer both annual and monthly pricing options allowing you to decide which is best for your business. Our user-based pricing model puts you in charge, with the flexibility to add licenses as your team grows.\n\nPay as you go\n\n...\n\nRedTeam offers a monthly billing option for Fieldlens to help you manage your cost and your cash flow.\n\nConnect everyone"
+    ]
+   },
+   {
+    "url": "http://redteam.com/comparison",
+    "title": "Compare RedTeam vs Procore, Autodesk & Buildertrend",
+    "excerpts": [
+     "Autodesk Strong with AutoCAD / Revit ecosystem\nBuildertrend Basic document sharing\nContractor Foreman Wide feature set for the cost\nCost Structure\nRedTeam Predictable pricing, no surprise fees\nProcore Volume-based, often expensive\nAutodesk Multi-product licensing model\nBuildertrend Pricing can scale as needs grow\nContractor Foreman Very affordable entry point\n\nWhy 850,000+ construction pros\n\nchoose RedTeam\n\nBuilt for small and mid-sized commercial GCs\n\n...\n\nPricing scales with active project volume, not every user you add, so your team can grow without surprise fees.\nImplementation\n\n...\n\nTraining our staff on RedTeam has been a breeze.\nCliff M.\nCEO, Small Commercial GC\n\nSo, what’s RedTeam going to cost?\n\nGet an estimated price for RedTeam."
+    ]
+   },
+   {
+    "url": "https://redteam.com/pricing/fieldlens-by-redteam?sa=X&ved=2ahUKEwjO9siZy7OQAxVjSaQEHdM2OKwQwgUoAXoECBUQDg",
+    "title": "Fieldlens by RedTeam Pricing | Jobsite Management Software",
+    "excerpts": [
+     "RedTeam offers a monthly billing option for Fieldlens to help you manage your cost and your cash flow.\n\nConnect everyone\n\n...\n\nFrom commercial, residential to infrastructure projects, your cost for Fieldlens remains the same. Whether you have one or 100 projects, there are no hidden fees or add-on costs associated with your project count."
+    ]
+   },
+   {
+    "url": "http://redteam.com/",
+    "title": "Construction Management Software for GCs | RedTeam",
+    "excerpts": [
+     "redteam logo\n* Platform\n* How We Help\nClose How We Help Open How We Help\n\nSolutions by project phase\n\nBring more control to every stage of the job.\nPreconstruction\nBuild better bids and set jobs up right from the start.\nView Preconstruction Solutions\nProject Management\nKeep the office, field, and project team working from the same page.\nView Project Management Solutions\nFinancials & Closeout\nTrack costs, bill faster, and wrap up the job with fewer loose ends.\nView Financials & Closeout Solutions\n* Who We Serve\n* Pricing\n\n...\n\nWork with a team that stays in it with you through onboarding and beyond, helping your field and office teams get started faster and build consistent processes from day one.\n\nPricing built for growing contractors, not enterprise giants\n\nUnlike enterprise platforms that raise prices at renewal, RedTeam keeps pricing predictable and tied to your project volume — so you can grow without surprise increases."
+    ]
+   },
+   {
+    "url": "https://redteam.com/construction-estimating-software/",
+    "title": "Bid Faster with Construction Estimating Software | RedTeam",
+    "excerpts": [
+     "Product Release Notes\nSee what’s new and improved across RedTeam products.\nSee Product Updates\n* Login\nLogin\nBook a Demo\n\nConstruction Estimating Software\n\nEstimate faster.\n\nBid more jobs.\nWin more work.\nRedTeam gives commercial GCs one platform to estimate, bid, and manage the entire project — from precon to closeout — without the size or price tag of enterprise software built for firms twice your size.\n\n...\n\nReusable Estimating Templates\n\nBuild accurate estimates without starting from scratch.\n\nWith RedTeam, your crew builds detailed, consistent estimates faster. So every bid goes out priced right and ready to win.\n* Create & manage detailed cost estimates\n* Use cost codes, assemblies & estimate templates\n* Apply fee options based on total cost or price percentages\n\n...\n\nBid smarter , price with confidence.\n\nNo more digging through email threads or spreadsheets to figure out who came in where."
+    ]
+   }
+  ],
+  "decision_id": "decisions_cebfd2bb6d1665a1cae012ecc589627c"
+ }
+}

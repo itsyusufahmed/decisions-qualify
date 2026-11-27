@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vertical Insure",
+  "website": "https://verticalinsure.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vertical Insure",
+   "website": "https://verticalinsure.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:05-05:00",
+ "http_status": 200,
+ "latency_s": 0.509,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.7425825373801964
+   }
+  },
+  "usage": {
+   "input_tokens": 2416,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://verticalinsure.com/insurance-solutions/gap-medical-insurance/",
+    "title": "Gap Medical Insurance - Vertical Insure",
+    "excerpts": [
+     "* Careers\n* Contact Us\nSelect Page\n* Vertical Insure\n* 5\n* Insurance Solutions\n* 5\n* Gap Medical Insurance\n\nExtra coverage for unexpected medical bills.\n\nGap Medical Insurance reimburses up to $5,000 of out-of-pocket medical costs resulting from an accident or an injury that occurs during a covered activity.\nLet's Talk\n\nWithout Gap Medical\n\nER Visit: $6,000\nPrimary Health Insurance Covers: $2,800 (80% after $2,500 deductible)\nOut-of-Pocket Costs: $2,500 deductible + $700 coinsurance\nYOU PAY: $3,200\n\nWith Gap Medical\n\nER Visit: $6,000\nPrimary Health Insurance Covers: $2,800 (80% after $2,500 deductible)\nGap Medical Covers: $2,500 deductible + $700 coinsurance\nYOU PAY: $0\n\nNo deductibles or copays.\n\nThe average deductible for employer-provided family health plans is $2,700, with high-deductible plans averaging about $4,500."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/insurance-solutions/",
+    "title": "Insurance Solutions - Vertical Insure",
+    "excerpts": [
+     "Insurance Solutions\n\nDon’t see what you’re looking for? Contact us.\n\nRegistration Cancellation Insurance\n\nRegistration Cancellation Insurance\n\nReimburses up to 100% of registration fees if a participant is forced to withdraw due to unforeseen circumstances.\nLearn More\n\nGap Medical Coverage\n\nGap Medical Coverage\n\n...\n\nEvent Host Liability Insurance\n\nStandard general liability insurance that protects event hosts from the financial risks associated with property damage, accidents, or injuries.\nLearn More\n\nEvent Host Cancellation Insurance\n\nEvent Host Cancellation Insurance\n\nProvides up to a 100% reimbursement if the event host or planner is forced to cancel the event for reasons beyond their control.\nLearn More\n\nTravel Insurance\n\nTravel Insurance\n\nThree customizable tiers of coverage to protect travelers from point A to point B - and everywhere in between."
+    ]
+   },
+   {
+    "url": "https://docs.verticalinsure.com/docs/overview/getting-started",
+    "title": "Getting Started | Vertical Insure",
+    "excerpts": [
+     "Vertical Insure is an embedded insurance software solution with a flexible RESTful API that can be accessed using any server-side programming language, and in some situations, client-side langauges such as javascript. The Vertical Insurance API allows you to provide insurance offers to your customers in a customizable format to fit the needs of your platform or website. Along with a RESTful API, Vertical Insure offers customizable W3C-standard web components to make it easier to provide your customers with insurance offers directly within your user interface without the heavy burden of developing your own user interface for our API.\n\n...\n\nInsurance Quote & Purchase Flow ​\n\nThe general flow is to retrieve a quote either by using our quote API directly, or by displaying our Web Component. If your user wants to purchase the quote, create a payment for our sub merchant account in your payment processor, then send a request to our purchase API with the quote id.\n1."
+    ]
+   },
+   {
+    "url": "https://landing.verticalinsure.com/verticalinsure",
+    "title": "When you plan for the unexpected, everyone wins. - Vertical Insure",
+    "excerpts": [
+     "Vertical Insure\n\nWhen you plan for the unexpected, everyone wins.\n\nDon't sweat the what-ifs. Secure coverage that protects your investment and your peace of mind.\nGet a Trip Protection Quote\nWhere do you currently live? *\nSelect an option\nDestination Country *\nSelect an option United States of America Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla\n\n...\n\nWallis and Futuna Western Sahara Yemen Zambia Zimbabwe\nInitial Trip Payment Date *\nTrip Cost *\n$\nUSD\nBirth Date *\nDeparture Date *\nReturn Date *\nGet Personalized Quote\n\nTrip Protection\n\nTrip Protection\n\n...\n\nThere are three types of coverage to help you protect what matters most: Trip Protection, Trip Protection Plus, and Cancel For Any Reason.\nLearn More\n\nExhibitor Liability Insurance"
+    ]
+   },
+   {
+    "url": "http://verticalinsure.com/company",
+    "title": "Company - Vertical Insure",
+    "excerpts": [
+     "By combining technology and insurance expertise, we’re making coverage accessible at the moment it matters most – directly within the platforms users are already familiar with.\nTalk to our Team\n\n...\n\n10 2nd Street NE #103 Minneapolis, MN 55413\nContact Us\n\nProduct\n\nPlatform Overview Developer Docs ViCoverage\n\nCompany\n\nAbout Vi Careers\n\nResources\n\nThe Hidden Growth Lever News Insights Partner Stories\nVertical Insure, Inc. is a licensed insurance producer in the states where it transacts insurance.\nVertical Insure, Inc. is doing business as Vertical Insurance Services in New York and as Vertical Software Insurance Services in California state.\nVertical Insure operates as Saas Insure Services Inc. in Canada, BN 718834146.\nNext Wave Insurance Services, LLC is a wholly owned subsidiary of Vertical Insure, Inc., and operates as Vertical Insure, Inc."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/news/",
+    "title": "News - Vertical Insure",
+    "excerpts": [
+     "news & updates\n\nThe latest from Vertical Insure.\n\nStay up to date on company announcements, partner launches, product updates, industry insights, and the innovations shaping the future of embedded insurance.\nVertical Insure and Built Partner to Reduce Coverage Gaps and Delays with Embedded Builder’s Risk Insurance\n\nVertical Insure and Built Partner to Reduce Coverage Gaps and Delays with Embedded Builder’s Risk Insurance\n\nNov 12, 2026\n\n...\n\nread more\nVertical Insure Recognized in 2026 Insurtech100\n\nVertical Insure Recognized in 2026 Insurtech100\n\nResearch firm FinTech Global recognizes Vertical Insure as one of the 2026 Insurtech100, acknowledging innovation and leadership within the insurance technology landscape.\nread more"
+    ]
+   },
+   {
+    "url": "https://landing.verticalinsure.com/verticalinsure?kref=qDChY0ILiFCp&kuid=fd3ad36f-2c36-4153-b2bb-5615a3ca05ff-1759513483",
+    "title": "Vertical Insure + Vertical Insure",
+    "excerpts": [
+     "Vertical Insure\n\nWhen you plan for the unexpected, everyone wins.\n\nDon't sweat the what-ifs. Secure coverage that protects your investment and your peace of mind.\nGet a Trip Protection Quote\nWhere do you currently live? *\nSelect an option\nDestination Countries *\nInitial Trip Payment Date *\nTrip Cost *\n$\nUSD\nBirth Date *\nDeparture Date *\nReturn Date *\nGet Personalized Quote\n\nTrip Protection\n\nTrip Protection\nTravel involves a lot of planning, but even the best laid plans can change due to reasons beyond your control. You need a back-up plan to ensure you can travel with confidence. Trip Protection can provide that peace of mind, covering the cost of travel, accommodations, medical emergencies, lost luggage, and more. There are three types of coverage to help you protect what matters most: Trip Protection, Trip Protection Plus, and Cancel For Any Reason.\nLearn More\n\nExhibitor Liability Insurance"
+    ]
+   },
+   {
+    "url": "https://www.verticalinsure.com/",
+    "title": "Protection, Built Into Your Platform - Vertical Insure",
+    "excerpts": [
+     "* Let's Talk\nSelect Page\n\nembedded insurance\n\nBuilt-in protection for vertical SaaS.\n\nVertical Insure gives software platforms everything needed to launch and scale embedded protection, from implementation and optimization to insurance operations, claims, and customer support.\nLet's Talk\nWhy Now\n\n...\n\nBuilt-in protection helps customers complete transactions with confidence while improving conversion, reducing refunds, and creating measurable business value – without adding operational complexity.\n\n...\n\nAssociations Construction Education Events Exam Registration Legal Software Programs & Activities Rentals Sports Travel\n\nProduct\n\nPlatform Overview Developer Docs ViCoverage\n\nCompany\n\nAbout Vi Careers\n\nResources\n\nThe Hidden Growth Lever News Insights Partner Stories\nVertical Insure, Inc. is a licensed insurance producer in the states where it transacts insurance."
+    ]
+   },
+   {
+    "url": "http://verticalinsure.com/about",
+    "title": "About Our Company - Vertical Insure",
+    "excerpts": [
+     "Say hello to Vertical Insure.\n\nOur mission is to make coverage accessible on every purchase by building active partnerships with platforms to provide tailored embedded insurance solutions.\nSay Hello\n\nLike most good ideas, it all started with a pontoon.\n\nBrock Noland, the Vertical Insure CEO and co-founder, decided to buy a pontoon in 2021.\n\n...\n\n10 2nd Street NE #103, Minneapolis, MN 55413 hello@verticalinsure.com\nContact Us\nAsk AI about embedded insurance.\nVertical Insure, Inc. is a licensed insurance producer in the states where it transacts insurance.\nVertical Insure, Inc. is doing business as Vertical Insurance Services in New York and as Vertical Software Insurance Services in California state.\n\n...\n\nNext Wave Insurance Services, LLC is a wholly owned subsidiary of Vertical Insure, Inc., and operates as Vertical Insure, Inc. licensed insurance producer in the states where it transacts insurance."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/documents/FAQ-Player-Registration-Protection.pdf",
+    "title": "[PDF] Player Registration Protection - Vertical Insure",
+    "excerpts": [
+     "For a detailed list of covered perils, please refer to your policy.\nSUPPORT@VICOVERAGE.COM\n© 2025 Vertical Insure, Inc., ALL RIGHTS RESERVED\n\n...\n\nRegistration Protection helps take the stress out of those situations by refunding your fees if the player can’t participate for a covered reason. It’s an easy way to add a little extra peace of mind when signing up.\n\nHow do I know if my reason for cancellation is covered?\n\nCovered reasons include illnesses, injuries, job loss, and more. Please refer to your policy at customers.vicoverage.com for a detailed list of covered reasons. If you are unable to acess your policy, contact our customer support team at support@vicoverage.com\n\nWhat is the duration of my policy?\n\nCoverage starts the day after the policy is purchased. Any covered peril that occurs from that point until and through the end of season would be covered."
+    ]
+   }
+  ],
+  "decision_id": "decisions_977b0ca2f12bab276318525dc76103fa"
+ }
+}

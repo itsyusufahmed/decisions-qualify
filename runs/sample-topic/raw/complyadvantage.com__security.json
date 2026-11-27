@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "ComplyAdvantage",
+  "website": "https://complyadvantage.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "ComplyAdvantage",
+   "website": "https://complyadvantage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.61,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9963643362797703
+   }
+  },
+  "usage": {
+   "input_tokens": 4450,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://complyadvantage.com/products",
+    "title": "Mesh",
+    "excerpts": [
+     "ComplyAdvantage Mesh\n\nA single, AI-driven financial crime platform\n\nA cloud-based compliance platform, ComplyAdvantage Mesh combines industry-leading AML risk intelligence with actionable risk signals to screen customers and monitor their behavior in near real time.\nGet a demo\n\nManage financial crime risk on a single platform\n\nComplyAdvantage Mesh is an industry-leading and trusted SaaS-based risk intelligence platform that unites global intelligence to beat financial crime.\n### Financial crime risk applications Streamline risk management across the customer lifecycle with a unified suite of AI-native applications.\n### Financial crime risk intelligence Power your compliance engine with full-stack proprietary risk intelligence designed for risk-based decisioning.\n### Agentic workflows Use agentic AI to resolve up to 85% of routine alerts autonomously while maintaining total regulatory defensibility.\n\nDifferentiated by insights\n\n...\n\n* Pre-configured business metric dashboards.\n* Improve operational performance by monitoring customer and usage data in a single platform.\n* Slice and download risk data by AML type, country, and customer risk level.\n\nSecurity\n\nComplyAdvantage maintains comprehensive compliance certifications and attestations with bank-grade online security to ensure your data is managed and stored securely.\n* SOC 2 Type II certified.\n* ISO 27001 certification.\n* GDPR aligned.\n* Encryption at rest and in transit.\n* Configurable role-based permissions.\n\nIntegration\n\nDesigned to be integrated lightning-fast with flexibility.\n* Leverage APIs alongside existing platforms and processes.\n* Real-time API, batch, and SFTP options.\n* Development experience team to assist with best practices."
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/products/mesh",
+    "title": "Mesh",
+    "excerpts": [
+     "ComplyAdvantage Mesh\n\nA single, AI-driven financial crime platform\n\nA cloud-based compliance platform, ComplyAdvantage Mesh combines industry-leading AML risk intelligence with actionable risk signals to screen customers and monitor their behavior in near real time.\nGet a demo\n\nManage financial crime risk on a single platform\n\nComplyAdvantage Mesh is an industry-leading and trusted SaaS-based risk intelligence platform that unites global intelligence to beat financial crime.\n### Customer Screening Streamline onboarding with advanced AI to swiftly detect and assess risk from individual clients.\n### Company Screening Enhance your risk management by quickly evaluating the risk profiles of company entities."
+    ]
+   },
+   {
+    "url": "https://support.complyadvantage.com/articles/7270089879-what-is-complyadvantage-mesh",
+    "title": "What is ComplyAdvantage Mesh? | ComplyAdvantage Knowledge Base",
+    "excerpts": [
+     "Mesh's application programming interface (API) and modern design enable you to tailor the solution to your needs. ComplyAdvantage Mesh covers all of your compliance and financial crime use cases, including customer screening, ongoing monitoring and other compliance needs.\n\nRisk solutions\n\nAs an online platform with bank-grade security, ComplyAdvantage Mesh can be accessed anytime, anywhere through an intuitive browser-based interface. It also offers APIs, so you can connect Mesh's capabilities into existing platforms and workflows.\nComplyAdvantage Mesh powers risk detection across the client lifecycle, including the flexibility to implement solutions that are aligned to your policies and business needs.\n\nPerson and company screening\n\n...\n\nSecurity\n\nComplyAdvantage maintains a comprehensive set of compliance certifications and attestations with bank-grade online security to ensure your data is managed and stored securely.\nOur security features include:\n* SOC 2 Type I and Type II certified.\n* ISO 27001 certified.\n* GPDR compliant.\n* Encryption at rest and in transit.\n* Configurable role-based permissions.\n\nIntegration\n\nWe provide everything you need to integrate Mesh quickly and with flexibility:\n* APIs to use alongside existing platforms and processes.\n* Real-time API, batch, and secure file transfer protocol (SFTP) options.\n* Development experience team to help you with best practices.\nHow helpful was this article?\n😞 😕 😐 🙂 😊\nComplyAdvantage Knowledge Base Powered by Pylon"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/mesh/",
+    "title": "Mesh",
+    "excerpts": [
+     "ComplyAdvantage Mesh\n\nA 360-degree view of financial crime risk\n\nA cloud-based compliance platform, ComplyAdvantage Mesh combines industry-leading AML risk intelligence with actionable risk signals to screen customers and monitor their behavior in near real time.\nGet a demo\n\nThe full-stack AML solution you won't find anywhere else\n\nAgentic AI built into your workflow, not bolted-on Spot sophisticated threats and take action with total confidence The only platform that natively integrates world-class, proprietary risk intelligence with the applications that use it\nAGENTIC WORKFLOWS\n\n...\n\nInsights\n\nGain visibility into key risk and performance metrics through interactive dashboards providing an overview of the compliance program’s effectiveness.\n* Pre-configured business metric dashboards.\n* Improve operational performance by monitoring customer and usage data in a single platform.\n* Slice and download risk data by AML type, country, and customer risk level.\n\nSecurity\n\nComplyAdvantage maintains comprehensive compliance certifications and attestations with bank-grade online security to ensure your data is managed and stored securely.\n* SOC 2 Type II certified.\n* ISO 27001 certification.\n* GDPR aligned.\n* Encryption at rest and in transit.\n* Configurable role-based permissions.\n\nIntegration\n\nDesigned to be integrated lightning-fast with flexibility.\n* Leverage APIs alongside existing platforms and processes.\n* Real-time API, batch, and SFTP options.\n\n...\n\nIf you use any of our services, you agree not to use them, or the data, for any purpose authorized under the FCRA or in relation to taking an adverse action relating to a consumer application.\nAll names included on this page are fictitious and intended to demonstrate our product functionality. Any resemblance to real-world people or events is coincidental.\n© 2026 ComplyAdvantage"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/aml-compliance-solutions",
+    "title": "Mesh",
+    "excerpts": [
+     "If you use any of any of our services, you agree not to use them, or the data, for any purpose authorized under the FCRA or in relation to taking an adverse action relating to a consumer application.\nAll names included on this page are fictitious and intended to demonstrate our product functionality. Any resemblance to real-world people or events is coincidental.\n© 2025 ComplyAdvantage\nCookiebot session tracker icon loaded"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/terms-of-service/",
+    "title": "Direct FR EN Customer Agreement",
+    "excerpts": [
+     "2.6 Risk Scoring Tool. The Risk Scoring Tool is available only on the ComplyAdvantage Mesh platform and includes:\n2.6.1 customisable risk scoring calculations; and\n2.6.2 risk scoring models that assess entity risk based on multiple data points, configured by the Client to align with the Client’s specific risk appetite and regulatory requirements.\n2.7 Integration and Security. The Services ensure integration and security through:\n2.7.1 providing an API allowing integration with the Client’s existing systems and workflows; and\n2.7.2 compliance with leading industry security standards, including ISO 27001 and SOC 2 certifications, ensuring secure data management and storage. The security standards are further detailed in Appendix II (Technical and Organisational Measures) and such other documents as may be supplied to the Client upon request from time to time, including the ComplyAdvantage Information Security Policy.\n\n...\n\n4 Requests for Documentation\n4.1 Upon the written request of the Client or a Regulator, ComplyAdvantage shall share with the Client or a Regulator documentation and evidence reasonably required to satisfy the requirements of the Client’s or the Regulator’s due diligence required by Applicable Law. Such documentation may include, without limitation:\n4.1.1 written reports of ComplyAdvantage’s performance with respect to agreed service levels and details of failures thereto;\n4.1.2 summaries of any reports derived from ComplyAdvantage’s testing, assessment and evaluation of the effectiveness of its information security management; and/or\n4.1.3 third-party security audit certifications (including non-conformities) held by ComplyAdvantage from time to time, such as ISO27001 and SOC2 Type II.\n4.2 ComplyAdvantage may redact sections of any documents and evidence provided in order to maintain the confidentiality of trade secrets or the confidential information of persons other than the Client."
+    ]
+   },
+   {
+    "url": "https://fintech-index.com/companies/complyadvantage/",
+    "title": "ComplyAdvantage Rating And Review | The Fintech Index",
+    "excerpts": [
+     "Rating by criterion\n\nHow the eight criteria that form the rating for ComplyAdvantage are each scored out of 100.\n\nSector criteria\n\nVerification coverage 64\nDeep AML data: sanctions from OFAC, HM Treasury and the EU, with 60+ further jurisdictions, and adverse media across 11,000+ sources, but without identity or document verification.\nFraud and risk signals 74\nA knowledge graph covering 24 million+ entities, configurable scores of customer risk, and adverse media in 34 financial crime categories, but no signals of identity fraud.\nCase management and workflow 88\nCase management in Mesh, with prioritization and an audit trail, agentic workflows using confidence thresholds, and a builder for natural-language rules with sandbox testing.\nRegulatory fit 90\nScreening includes PEP, sanctions and adverse media, together with ongoing monitoring, transaction monitoring and payment screening. Holds certification to SOC 2 Type II and ISO 27001.\n\n...\n\n* Certifications | ISO 27001 and SOC 2 Type II\nRipjar is the closest screening rival for sanctions, PEP, and adverse media checks, and Strise focuses on ownership and risk checks at business onboarding. Hawk and Napier AI sell AI-led monitoring and screening to banks, while Salv and Flagright suit fintechs and smaller institutions that want faster setup.\n\nComparisons\n\n* Hawk vs ComplyAdvantage\n* Napier AI vs ComplyAdvantage\n* Salv vs ComplyAdvantage\n* Strise vs ComplyAdvantage\n\nKey leadership\n\n* Vatsa Narasimha Vatsa Narasimha\n* Charles Delingpole Charles Delingpole\nVatsa Narasimha is chief executive. Founder Charles Delingpole is executive chair.\n\nHow this review was created\n\n...\n\nFour address buyer needs in this sector, and four address the company together with its commercial terms.\nRatings are our editorial judgment, made from public information: pricing and legal pages, product documentation, compliance disclosures, and filings. Fact-checking took place on September 23, 2026.\nEditor’s sign-off\nReviewed by Benjamin Margolis , Founder and Managing Editor of The Fintech Index.\nNo sponsorship, paid placement or affiliate arrangement with this company.\nCorrections: contact page\nSource pages\n1. ComplyAdvantage Mesh: complyadvantage.com/mesh/ (As of September 23, 2026)\n2. ComplyAdvantage pricing: complyadvantage.com/pricing/ (As of September 23, 2026)\n3. ComplyAdvantage KYC solutions: complyadvantage.com/kyc-solutions/ (As of September 23, 2026)"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/product/data/",
+    "title": "Data privacy and security essentials in ComplyAdvantage Mesh",
+    "excerpts": [
+     "* [](facebook.com/sharer/sharer.php?display=popup&u=https%3A%2F%2Fcomplyadvantage.com%2Finsights%2Fdata-privacy-and-security-essentials-in-complyadvantage-mesh%2F&t=Data privacy and security essentials in ComplyAdvantage Mesh \"Share this on Facebook\")\n* \nNo compliance professional gets up in the morning to assess the privacy and security credentials of their RegTech vendors. Yet ensuring that data is properly stored alongside clear and effective data governance procedures are in place is an essential foundation that must be established before a financial crime risk management partnership can begin.\nThis article outlines the data privacy and security work that underpins the ComplyAdvantage Mesh platform. It is designed to provide an overview of our security credentials that compliance leaders can share with IT and information security stakeholders, enabling them to focus on the core compliance capabilities and value-adds ComplyAdvantage offers that will help them improve the efficiency and efficacy of their compliance program.\nThis article is part of a series on the capabilities of the ComplyAdvantage Mesh platform. Rather than being a dedicated privacy and security solution, Mesh is designed to provide a 360-degree view of risk in a single platform. Links to the rest of the series are available at the end of this article.\n\nThe role of data privacy and security in financial crime compliance\n\nWhile every RegTech vendor will need to meet key data privacy and security requirements to credibly offer services to customers, the nature and history of their technology stack play an important role in the ease with which they can deliver the best possible data protection.\nComplyAdvantage’s software stack is cloud-native , running largely in short-lived containers that are regularly recycled and updated, making them harder to attack. In addition to effective automation procedures, we have a dedicated InfoSec team that provides security training to our engineers and regularly reviews our processes.\n\nAML regulations on data privacy and security\n\nWhereas AML regulations are typically set at the national level or by a regional body such as the European Union, data security and data privacy standards are often international. The key requirements many firms will look to be certified against are:\n* ISO 27001 : This international security standard provides a framework for “establishing, implementing, operating, monitoring, reviewing, maintaining and improving an information security management system.” It is designed to help companies protect key information assets and comply with legal and regulatory requirements.\n* SOC 2: While ISO 27001 and SOC 2 overlap, some analysts have argued that SOC 2 takes a more flexible approach, built around five key criteria: security, availability, processing integrity, confidentiality, and privacy.\n\n...\n\nHow ComplyAdvantage Mesh approaches data security and privacy\n\nThe ComplyAdvantage Mesh platform meets these core global security standards, offering a number of certifications and capabilities, including:\n* ISO27001 compliance.\n* SOCII compliance.\n* OAuth2 is built into our REST API.\n* GDPR-compliant solutions and data handling practices.\n* Encryption at rest.\n* Encryption in transit.\n* The ability to separate and segregate data geographically.\n* Identity authentication.\n* Single sign-on (SSO) across a range of identity providers.\n* Configurable passwords.\n* Configurable roles-based permissions.\nFind out more about ComplyAdvantage Mesh by reading the other articles in the series:\n* Case management\n* Insights and data\n* Software integration\n* Risk scoring\n\nExplore how ComplyAdvantage Mesh gives firms a 360-degree view of risk\n\nFind out more about how Mesh combines industry-leading AML risk intelligence with actionable risk signals to screen customers and monitor their behavior in near real-time.\nLearn more\nOriginally published 21 January 2025, updated 27 January 2025\nRelated Content"
+    ]
+   },
+   {
+    "url": "https://beverified.org/providers/complyadvantage/",
+    "title": "ComplyAdvantage Review 2026: Pricing, Features & Alternatives | BeVerified",
+    "excerpts": [
+     "5. ComplyAdvantage\nComplyAdvantage logo\n\nComplyAdvantage Review 2026: Pricing, Features & Alternatives\n\n...\n\n6 weighted criteria from our methodology v3.1 .\nCriterion · weight Sub-score Evidence\nScreening data and match quality 25% stated list update frequency, PEP tiers, adverse media, configurable fuzzy matching, ongoing re-screening 5.0 ◇ Vendor-stated\nPricing and total cost 20% published, monthly minimum 4.0 ◇ Vendor-stated\nInvestigation and audit workflow 15% case management, match reasons shown, audit trail, risk scoring, batch screening 5.0 ◇ Vendor-stated\nPlatform breadth 15% 5 of 6 modules: sanctions screening, adverse media, monitoring, case management, KYB 4.0 ◇ Vendor-stated\nIntegration and time to launch 15% public API docs, no-code or hosted flow 3.0 ◇ Vendor-stated\nTrust and track record 10% ISO 27001 or SOC 2 vendor-stated, operating since 2014 3.0 ◇ Vendor-stated\n\nPricing\n\n...\n\nCertifications & independent tests\n\n\"Confirmed\" means we found the certificate or register entry ourselves.\nISO/IEC 27001\nInformation security (BSI, per G-Cloud listing)\n◇ Vendor-stated Vendor claim [4]\nSOC 2 Type 2\nSecurity controls report\n◇ Vendor-stated Vendor claim [4]\n\nKey features\n\n* Customer and company screening against sanctions, watchlists, PEPs, RCAs and adverse media, on all plans.\n* Real-time transaction monitoring and payment screening, listed on the Enterprise plan only.\n* Agentic workflows that the vendor says resolve up to 85% of routine alerts autonomously, on the Starter Agentic and Enterprise plans.\n* Ongoing monitoring of screened customers, on all plans.\n* Built-in reporting support for SAR and CTR reports, per the vendor.\n* The vendor states up to 70% fewer false positives in transaction monitoring (company-reported figure).\n\n...\n\nSources\n\nShow all 16 sources\n1. [1] ComplyAdvantage pricing (ComplyAdvantage) Accessed Nov 2026\n2. [2] About us (ComplyAdvantage) Accessed Oct 2026\n3. [3] IVXS UK LIMITED, company 08964733 (Companies House) Accessed Oct 2026\n4. [4] ComplyAdvantage Transaction Monitoring (G-Cloud 14 service listing) (UK Digital Marketplace) Accessed Oct 2026\n5. [5] ComplyAdvantage homepage (ComplyAdvantage) Accessed Oct 2026\n6. [6] Transaction monitoring (ComplyAdvantage) Accessed Oct 2026\n7. [7] Vatsa Narasimha replaces Charles Delingpole as ComplyAdvantage CEO (Finance Magnates) Accessed Oct 2026\n8. [8] ComplyAdvantage reviews (G2) Accessed Oct 2026\n9. [9] Company Screening (ComplyAdvantage) Accessed Oct 2026"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/solutions/case-studies/comply-advantage-data-protection/",
+    "title": "ComplyAdvantage Tackles Fraud & Financial Crime Using AWS",
+    "excerpts": [
+     "ComplyAdvantage Helps Customers Tackle Fraud and Financial Crime Using AWS\n\nOverview\n\nAs a software provider for fraud and money laundering monitoring, ComplyAdvantage helps regulated organizations manage risk and combat financial crime. Data protection—for the business and its customers—is paramount. As chief technology officer Mark Watson says, ComplyAdvantage uses Amazon Web Services (AWS) so it can meet SOC 2 and ISO 27001 compliance requirements and deliver the essential data security and controls its customers demand.\nPlay\nMissing alt text value\nMissing alt text value\n\"The most important part for us working with AWS is that it gives us the ability to provide what our customers need. They want to be able to partition data by geographical region. They want controls on their data […] All these facilities exist in AWS.\"\nMark Watson\nChief Technology Officer, ComplyAdvantage\n\nLeading Cloud Innovators in Europe"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f56e9c0b72c03831cb010908212917bb"
+ }
+}

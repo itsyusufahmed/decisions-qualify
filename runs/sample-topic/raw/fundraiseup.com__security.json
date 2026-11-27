@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Fundraise Up",
+  "website": "https://fundraiseup.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fundraise Up",
+   "website": "https://fundraiseup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.636,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9997494745300953
+   }
+  },
+  "usage": {
+   "input_tokens": 4624,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.fundraiseup.com/",
+    "title": "Fundraise Up's Trust Center",
+    "excerpts": [
+     "tc-company-image\n\nTrust Center\n\nRequest Access\nfundraiseup.com\nUpdated on November 02, 2026\nOverview Documents Controls Subprocessors\n\nOverview\n\nWelcome to Fundraise Up's Trust Center. Our commitment to earning your trust is embedded in every part of our business. Use this portal to learn about our governance posture as well as request access to our documentation.\nivan.yarikov@fundraiseup.com\nPrivacy Policy\nTerms of Service\n\nCompliance\n\nCCPA Logo\nG D P R Logo\nISO27001:2022 Logo\nPCI DSS Level 1 Logo\nPIPEDA Logo\nSOC 2 Logo\nSOC2 Type II Logo\nWCAG Logo\n\nDocuments\n\nView all 11 documents\nFundraise up - CCPA Compliance Report - Self Assessment - August 2026\nRequest\nFundraise Up - HECVAT - October 2026\nRequest\nFundraise Up - ISO27001 - February 2024\nRequest\nFundraise Up - PCI DSS - AoC - 4.0.1 - May 2026\nRequest\nFundraise Up - PCI DSS - RoC - 4.0.1 - May 2026\nRequest\nFundraise Up - SOC 2 Type 2 - March 2026\nRequest\nFundraise Up - VPAT2.5 - WCAG 2.2 - June2025\nRequest\nFundraise Up - Web Application and Network Security Assessment 2026 - Final Technical Report\nRequest\n\nControls"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/security",
+    "title": "Fundraising Protection and Security | Fundraise Up",
+    "excerpts": [
+     "SOC 2 Type II\n\nFundraise Up adheres to the strictest security practices, protecting your nonprofit from the negative effects of breaches, such as regulatory action and reputational damage.\nLearn more\n\nISO 27001\n\nISO 27001 compliance ensures that Fundraise Up has appropriate policies, procedures and safeguards in place as part of its information security management system.\nLearn more\nView all compliances\n<Protect your nonprofit from fraudulent activity>\n\nSecurity Measures for Nonprofits: A Fundraise Up Guide\n\nDownload this guide for a detailed breakdown of our security measures. Learn how we secure donor payments, protect sensitive information, and ensure a secure working environment for your team.\nDownload guide\n\nHow we stay on top\n\nof your security\n\nData security\n\nEnsures top security and transparency for nonprofits and donors.\n\n...\n\nHow does Fundraise Up keep donor data secure?\nFundraise Up protects donor data with 256-bit AES encryption at rest and TLS 1.2+ in transit, tokenized payments processed through Stripe (so card details never touch our servers), and a globally distributed infrastructure that eliminates single-point-of-failure attacks. We also run daily backups with one-year retention, regular penetration testing, and AI-powered DDoS monitoring.\nWhat security certifications does Fundraise Up have?\nFundraise Up is PCI DSS Level 1 (4.0.1) certified for payment data, SOC 2 Type II certified for secure data handling, and ISO 27001 certified for information security management. Full audit reports are available in our Trust Center."
+    ]
+   },
+   {
+    "url": "http://fundraiseup.com/platform/security",
+    "title": "Fundraising Protection and Security | Fundraise Up",
+    "excerpts": [
+     "Security certifications\n\nand compliances\n\nPCI DSS Level 1 4.0.1\n\nPCI DSS Level 1 4.0.1 compliance ensures that Fundraise Up meets over 300 security control requirements to safeguard your donor’s transactional data.\nLearn more\n\nSOC 2 Type II\n\nFundraise Up adheres to the strictest security practices, protecting your nonprofit from the negative effects of breaches, such as regulatory action and reputational damage.\nLearn more\n\nISO 27001\n\nISO 27001 compliance ensures that Fundraise Up has appropriate policies, procedures and safeguards in place as part of its information security management system.\nLearn more\nView all compliances\n<Protect your nonprofit from fraudulent activity>\n\nSecurity Measures for Nonprofits: A Fundraise Up Guide\n\nDownload this guide for a detailed breakdown of our security measures. Learn how we secure donor payments, protect sensitive information, and ensure a secure working environment for your team.\nDownload guide"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/docs/security",
+    "title": "Fundraise Up Security and Compliance Measures | Fundraise Up Documentation",
+    "excerpts": [
+     "Compliance certifications and standards\n\n \nFundraise Up holds certifications that demonstrate our commitment to security and compliance across multiple frameworks.\n\nGlobal standards\n\n \n* ISO 27001 confirms our comprehensive approach to managing information security risks across all organizational levels.\n* SOC 2 Type II demonstrates that our data management practices meet strict industry standards for security, availability, processing integrity, confidentiality, and privacy.\n* PCI DSS Level 1 4.0.1 verifies secure handling of credit card information by our system and partners.\n* WCAG 2.2 AA confirms that our web platforms are accessible to all users, including those with disabilities.\n\n...\n\nAccess to your data\n\n \nAccess to your data follows role-based permissions that align with our Privacy Policy and Data Protection and Handling policy requirements. These policies are mandated and monitored under SOC 2 protocols.\nFor comprehensive security documentation, compliance certificates, and legal agreements including our Data Processing Addendum, visit the Fundraise Up Trust Center.\n\nReady to elevate your fundraising efforts?\n\nConnect with our sales team to explore how our innovative tools can transform your online giving experience.\nRequest a demo"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/platform/compliances",
+    "title": "Enterprise-Level GDPR Compliance Software For Nonprofit Fundraising | Fundraise Up",
+    "excerpts": [
+     "Security\nPCI DSS Level 1 4.0.1 compliance ensures that Fundraise Up meets over 300 security control requirements to safeguard your donor’s transactional data.\n\nSOC 2 Type II\n\nSecurity\nFundraise Up adheres to the strictest security practices, protecting your nonprofit from the negative effects of breaches, such as regulatory action and reputational damage.\n\nISO 27001\n\nSecurity\nISO 27001 compliance ensures that Fundraise Up has appropriate policies, procedures and safeguards in place as part of its information security management system.\n\nGDPR\n\nPrivacy\nGDPR is a legal framework that sets guidelines for the collection and processing of personal information from individuals who live in the European Union (EU).\n\nPIPEDA\n\nPrivacy\nPIPEDA is a Canadian privacy law that governs how private sector organizations collect, use, and disclose personal information in order to carry out their business.\n\n...\n\nFAQ\n\nWhat compliance certifications does Fundraise Up hold?\nFundraise Up meets leading security, privacy, and accessibility standards, including PCI DSS Level 1 v4.0.1, SOC 2 Type II, ISO 27001, GDPR, PIPEDA, and WCAG 2.2 AA. Together, these standards support secure payment processing, information security management, EU and Canadian data privacy, and accessible donor experiences. Audit reports and policy documents are available in our Trust Center.\nIs Fundraise Up PCI DSS compliant?\nYes — Fundraise Up maintains PCI DSS Level 1 v4.0.1 compliance, the highest level of payment-card security validation. This means Fundraise Up meets more than 300 security control requirements designed to protect transactional data.\n\n...\n\nFundraise Up holds SOC 2 Type II certification, which validates that our security controls operate effectively over a sustained period — not just at a point in time. The certification covers security, availability, processing integrity, confidentiality, and privacy. Annual audits are performed by an independent third-party auditor, and reports are available from our Trust Center.\nWhere can our IT and legal team review Fundraise Up’s audit reports?\nAll certifications, policy documents, audit reports, and compliance attestations are published in the Fundraise Up Trust Center at trust.fundraiseup.com. The Trust Center is updated continuously and is the single source of truth for legal, IT, and finance teams reviewing Fundraise Up."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/docs/gdpr",
+    "title": "GDPR Compliance at Fundraise Up: Data Protection and Privacy | Fundraise Up Documentation",
+    "excerpts": [
+     "Certifications and audits\n\n \nFundraise Up holds the following certifications:\n* SOC 2 Type II: Evaluates controls related to security, availability, processing integrity, confidentiality, and privacy. This independent audit verifies that Fundraise Up maintains appropriate safeguards for customer data.\n* PCI DSS Level 1 4.0.1: Ensures compliance with over 300 security control requirements to safeguard transactional data.\n* ISO 27001: Fundraise Up is ISO 27001 certified, demonstrating that we maintain appropriate policies, procedures, and safeguards as part of our information security management system (ISMS).\nFundraise Up undergoes annual GDPR-related audits conducted by Thoropass to verify ongoing compliance with data protection standards.\n\nLegal and compliance documentation\n\n \nFundraise Up provides the following legal agreements and compliance materials to support your organization’s data protection and procurement requirements:\n\nLegal agreements\n\n \n* Data Processing Addendum (DPA): Outlines the responsibilities of Fundraise Up and your organization in relation to processing personal data, clarifying the Data Controller and Data Processor relationship. It’s available on our Trust Center page.\n* Standard Contractual Clauses (SCCs): Included in the DPA to ensure lawful international data transfers from the EU/EEA.\n* UK International Data Transfer Addendum (UK IDTA): Included in the DPA to ensure lawful data transfers from the UK.\n\nCompliance documentation\n\n \n* Data Protection Impact Assessments (DPIA): Documentation, mappings, and responses to support your DPIA process.\n* Vendor due diligence: Comprehensive documentation for procurement and security reviews.\n* SOC 2 reports: Available under non-disclosure agreement for detailed security and compliance verification.\nTo request any of these materials, email legal@fundraiseup.com or visit our Trust Center page.\n\n...\n\nInternational data transfers\n\n \nFundraise Up utilizes cloud computing infrastructure to create a scalable and reliable platform. The nature of our services requires us to provide data access to teams based outside of the EU/EEA and the UK.\nTo enable compliant data transfers, Fundraise Up executes a Data Processing Addendum that includes the UK International Data Transfer Addendum and EU Standard Contractual Clauses. These frameworks ensure that international data transfers comply with GDPR and UK GDPR requirements.\nFundraise Up operates SOC 2, PCI DSS Level 1, and ISO 27001 certified data servers in the United States, European Union, and Canada to store supporter data for EU/EEA and UK organizations."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/compliance",
+    "title": "Enterprise-Level GDPR Compliance Software For Nonprofit Fundraising | Fundraise Up",
+    "excerpts": [
+     "PCI DSS Level 1 4.0.1\n\nSecurity\nPCI DSS Level 1 4.0.1 compliance ensures that Fundraise Up meets over 300 security control requirements to safeguard your donor’s transactional data.\n\nSOC 2 Type II\n\nSecurity\nFundraise Up adheres to the strictest security practices, protecting your nonprofit from the negative effects of breaches, such as regulatory action and reputational damage.\n\nISO 27001\n\nSecurity\nISO 27001 compliance ensures that Fundraise Up has appropriate policies, procedures and safeguards in place as part of its information security management system.\n\nGDPR\n\nPrivacy\nGDPR is a legal framework that sets guidelines for the collection and processing of personal information from individuals who live in the European Union (EU).\n\nPIPEDA\n\nPrivacy\nPIPEDA is a Canadian privacy law that governs how private sector organizations collect, use, and disclose personal information in order to carry out their business.\n\nWCAG 2.2 AA\n\nAccessibility\nBy adhering to these Web Content Accessibility Guidelines (WCAG), we ensure that your donation platform meets any regulatory or compliance requirements for accessibility.\n\nTransparency you can rely on\n\nSecurity, privacy, and compliance are built into every part of Fundraise Up. Our Trust Center provides full visibility into certifications, policies, and safeguards protecting your organization and donors.\nExplore the Trust Center\n\nRegion-specific features\n\nFor global fundraising, localization is essential, especially when it comes to meeting regional laws. Fundraise Up helps you stay compliant, so you can rest easy knowing every requirement is handled, wherever you fundraise.\nLearn more"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/blog/security-is-part-of-the-donor-experience",
+    "title": "Security is part of the donor experience",
+    "excerpts": [
+     "* Tokenization | Card numbers are replaced with a random token that’s useless if stolen. | Full card numbers never sit in your systems or your platform’s database.\n* Encryption at rest and in transit | Data is scrambled while stored and while moving between systems. | Copied or intercepted data can’t be read without the keys.\n* SOC 2 Type II | An independent audit of how a company runs its security controls over several months. | It shows the controls work in practice, beyond a written policy.\n* ISO 27001 | An international standard for managing information security across an entire company. | Security is run as an ongoing program with clear ownership and regular review.\n* Penetration testing | Security specialists try to break in the way an attacker would. | Weaknesses get found and fixed before someone else finds them.\n\n...\n\n8. Audit your connected apps. Review which apps and integration users can access your CRM, and remove any you no longer use. Check login history for activity you don’t recognize.\n9. Ask your vendors for evidence. Request current audit reports, such as SOC 2 Type II and a PCI attestation. Ask which direction data flows in each integration, and what keeps working if a connected system goes down. Ask how much traffic they test for, and whether they’ve ever turned away a donation because of load.\n\nHow Fundraise Up manages security\n\nWe monitor security continuously, and independent auditors verify our standards every year. Here’s what that looks like in practice.\n* Area | What we do\n* Payments | PCI DSS Level 1 certified (v4.0.1). Card payments are tokenized through Stripe, and we store only the card’s last four digits, expiry date, and brand.\n* Independent audits | SOC 2 Type II and ISO 27001, with annual penetration testing. Our Trust Center holds the SOC 2 Type II report (covering security, availability, and confidentiality), our PCI DSS attestation, our ISO 27001 certificate, a HECVAT, our latest penetration test, and a data processing agreement.\n* Encryption | 256‑bit AES encryption at rest and TLS 1.2+ in transit.\n* Fraud and card testing | Layered screening that combines behavior analysis, proxy detection, background bot checks, Stripe Radar, and human review. Supports 3D Secure where banks require it. Our fraud protection blocks 98.8% of fraudulent donation attempts."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/docs/pii",
+    "title": "Supporter Data Protection FAQ: How We Secure PII | Fundraise Up Documentation",
+    "excerpts": [
+     "What controls does Fundraise Up have in place to protect sensitive client data?\nFundraise Up is SOC 2 Type II, PCI-DSS Level 1 4.0.1, and ISO27001 compliant. Under these frameworks, we use data encryption, role-based access controls, and Fundraise Up policy protocols to protect all client data, including all supporter PII.\nHow does Fundraise Up use data encryption to secure my data?\nFundraise Up uses full disk encryption for all data-at-rest so that all data stored in our systems is only accessible through encryption keys. These encryption keys are tightly controlled by engineering personnel and rotated on a scheduled basis. All data-in-transit for PII is handled by a private network exclusively and can only be accessed through the Dashboard.\n\n...\n\nIs UK or EU supporter data transferred outside of the UK or EU?\nYes. Fundraise Up uses cloud computing infrastructure and our services require us to provide data access to teams based outside the EU. We operate SOC 2, PCI DSS Level 1, and ISO 27001–compliant data servers primarily in the United States, with additional servers in the EU and Canada.\nWhere does Fundraise Up data reside?"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/blog/SOC-2-Type-II-certification/",
+    "title": "SOC 2 Type II: a nonprofit compliance essential | Fundraise Up Blog",
+    "excerpts": [
+     "Blog\nProduct\n\nSOC 2 Type II: a nonprofit compliance essential\n\nIvan Yarikov Lead Compliance Analyst, Business Operations\nJul 1, 2024\nIn a perfect world, a nonprofit’s tech stack would automatically uphold the highest standards of security and reliability. But often, it’s up to each nonprofit to determine credibility. So how can you be sure that your software is secure and compliant? Check for specific compliance certificates. They’re the key indicators to rely on.\nAmong crucial certificates, SOC 2 Type II is essential (along with PCI, ISO 27001, and others). For enterprise nonprofits especially, comprehensive risk assessment and management requires a step further than the standard compliances many software solutions offer.\nFundraise Up is ISO 27001 certified: it’s a big differentiator among donation platforms.\n\n...\n\nWhat is SOC 2 Type II nonprofit compliance?\n\nSOC 2, or Service Organization Control 2, is a framework developed by the American Institute of CPAs (AICPA). It helps organizations, especially those in the tech sector, demonstrate their commitment to data security through stringent security controls known as Trust Services Principles. These principles cover five key areas:\n* Security: protecting systems against unauthorized access\n* Availability: ensuring systems are operational and accessible as agreed\n\n...\n\nContinuous security assurance\n\nSOC 2 certification is an ongoing process with annual audits. This continuous oversight provides nonprofits with the assurance that their platform’s security controls are effective and up-to-date, helping to identify and mitigate any potential security threats promptly.\n\nFuture-proofing operations\n\nSOC 2 certification ensures adherence to industry standards, maintaining long-term, robust internal practices to secure your organization’s information. Partnering with a SOC 2 Type II compliant solution means you can rest assured you won’t need to change your technical provider anytime soon, as you can be confident in its security and operational excellence.\nExpert talks: Watch Fundraise Up’s latest webinar on tech and nonprofit compliance.\n\nTakeaways on nonprofit compliance\n\nIt’s crucial for nonprofit technology providers, especially those that help process donations, to signal to customers and partners that robust security policies and procedures are in place to protect their data.\nAt Fundraise Up, we’re SOC 2 Type II compliant because we understand that nonprofits deserve the highest level of security for their organizational and donor data. This level of commitment to information security and compliance sets us apart from other software solutions for nonprofits that may lack such rigorous certifications.\nExpert-reviewed security checklist: Make it easier to assess software solutions based on security, privacy, and compliance with this resource.\nCompliance"
+    ]
+   }
+  ],
+  "decision_id": "decisions_cd21ec83f38ed6dbb68c0859fd120045"
+ }
+}

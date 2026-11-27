@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Jack & Jill",
+  "website": "https://jackandjill.ai",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Jack & Jill",
+   "website": "https://jackandjill.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.507,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.24670451232882581
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.14742352006422738
+   }
+  },
+  "usage": {
+   "input_tokens": 3113,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-60k-120k-100k-240k-at-model-ml-6dc68ab4-5fd9-433c-9693-dc6f204b54c0",
+    "title": "Sales Development Representative (£60k-£120k / $100k-$240k) at Model ML | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "Model ML has built the most advanced AI-based agentic systems across all the data sources, applications, and information you need to complete your work, enabling seamless analysis and automated workflows across multiple data sources simultaneously.\nBacked by FT Partners, Y Combinator, QED Investors, 13Books Capital, Latitude, LocalGlobe.\nOpen roles at Model ML\n\nWhat you will do\n\n* Prospect into high-level finance professionals at top-tier institutions to generate interest and book strategic meetings for the senior sales team.\n\n...\n\nWho this is a fit for\n\n* Background as an investment banking analyst or intern who understands the finance buyer persona and wants to pivot into high-growth tech.\n* Alternatively, an experienced SDR or BDR from a VC-backed B2B SaaS scaleup with a proven track record of meeting or exceeding quotas."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/jack-jill",
+    "title": "Jack & Jill careers: 8 open roles | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Jack & Jill\nJack & Jill\nAI native\n\nJack & Jill careers\n\nOfficial careers page: jobs.ashbyhq.com/jack-jill-external-ats ↗\nJack & Jill is hiring: 8 open roles as of November 22, 2026, none listed as remote, 50% of them mid level.\n8 open roles · updated 22 Nov 2026\nMarketing & growth 2 open\n\n...\n\nMarketing & growth · 2 open Sales & business development · 2 open Design & research · 1 open Software engineering · 1 open Finance & accounting · 1 open\n\n...\n\nOpen roles at Jack & Jill\n\nChecked on Jack & Jill’s careers page Nov 22, 2026\nJack & Jill Founding Community and Events Lead Jack & Jill San Francisco, CA Founding Community and Events Lead San\n\n...\n\nJack & Jill has 8 open roles live on its own careers page today, and the list above refreshes daily."
+    ]
+   },
+   {
+    "url": "https://jobsbylevel.com/companies/jack-jill",
+    "title": "Jack & Jill careers: 9 open jobs, AI level and salaries",
+    "excerpts": [
+     "Jack & Jill careers\n\n8 open roles · 3 work on AI, 5 involve little AI · 1 remote\n\nKey numbers\n\nAs of November 24, 2026, Jack & Jill has 8 open roles listed on Level. 3 of Jack & Jill's open roles work on AI (AI Level 3). 5 of Jack & Jill's open roles involve little AI (AI Level 1). Jack & Jill's open roles are most often located in United Kingdom and United States. 1 of Jack & Jill's open roles (12.5%) are marked remote. The median advertised salary at Jack & Jill is £125k a year, across 5 open roles with annual pay listed in GBP.\n\nOpen roles\n\n* CFO: AI centrality 10 out of 100.\n* Designer: AI centrality 65 out of 100.\n* Founding Community and Events Lead: AI centrality 27 out of 100.\n* Founding Community and Events Lead: AI centrality 28 out of 100."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/enterprise-sales-development-representative-at-ai-native-insurtech-saas-b56bcfe2-77d4-4be5-96c3-58f422492074",
+    "title": "Enterprise Sales Development Representative at AI-native insurtech SaaS | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "Leveraging AI tools for personalized outreach, you’ll conduct high-volume outbound prospecting and qualify leads to reshape how claims are managed at scale.\n\nAbout the company\n\nAI-native insurtech SaaS\n\nWhat you will do\n\n* Research accounts and build targeted lead lists of key decision-makers at global organizations.\n* Execute high-volume outbound campaigns across email, LinkedIn, and phone to qualify prospects.\n* Collaborate with Product and Claims teams to refine market positioning and messaging strategy.\n\nWho this is a fit for\n\n* At least one year of experience in a communications-intensive role like SDR, recruiting, or customer success.\n* Exceptional written and verbal communication skills with a proven ability to engage strangers effectively.\n* A disciplined, AI-fluent professional who treats enterprise prospecting as a structured and repeatable process."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-sdr-equity-at-seed-stage-ai-saas-startup-fce21229-0726-4c7e-a968-0652b033f186",
+    "title": "Sales Development Representative (SDR) (+ Equity) at Seed-stage AI SaaS startup | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "You will work directly alongside experienced founders, gaining exposure to the full sales cycle and enjoying a clear path toward closing your own deals. With a competitive base, uncapped commission, and early-employee equity, this is a unique opportunity to build a career at the forefront of the AI revolution.\n\nWhat's the next step?\n\n...\n\nAs an SDR, you will drive growth by identifying target companies and building relationships with key decision-makers. You’ll use our proprietary AI platform to prioritize prospects and run personalized outreach. This role offers a clear path toward closing deals and owning the full sales cycle.\n\nAbout the company\n\nSeed-stage AI-native GTM platform\n\nWhat you will do\n\n* Identify and research target companies using an AI-native platform to build a prioritized pipeline."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-at-vc-backed-ai-customer-operations-platform-3eac994d-3241-4622-bfac-acd5e518f857",
+    "title": "Sales Development Representative at VC-backed AI customer operations platform | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "Confidential company are hiring from Jack's network. Talk to Jack for free and get a direct introduction to the team, if a good fit.\nTalk to Jack\nConfidential company\nNew York, United States · Not Disclosed\nTalk to Jack\n\nRole overview\n\nJoin a high-growth startup revolutionizing how global organizations manage complex customer support operations. As an SDR, you will drive the top of the funnel by identifying key stakeholders and initiating strategic conversations. You will leverage cutting-edge AI tools to personalize outreach and streamline workflows while building the foundation for a closing career.\n\nAbout the company\n\n...\n\n* Utilize advanced AI-driven research tools to identify pain points and tailor messaging for leaders at complex organizations."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-outbound-na-70k-100k-equity-at-leapsome-48924cea-18a9-4207-a9bc-7b1d5084e511",
+    "title": "Sales Development Representative Outbound NA ($70k-$100k + Equity) at Leapsome | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "New York, United States · $70k-$100k + Equity\nTalk to Jack\n\nRole overview\n\nJoin Leapsome as the third member of a brand-new outbound SDR team in New York.\n\n...\n\nLeapsome is an AI-powered, all-in-one people platform and HR software solution that helps companies run all core HR processes across the entire employee lifecycle, from onboarding to performance\n\n...\n\ndesigned for CEOs, HR, and People Operations teams in forward-thinking organizations to drive employee engagement, alignment, performance, and learning, while automating and simplifying HR workflows\n\n...\n\n* Research and reach out to HR and People leaders using personalized messaging across LinkedIn, email, and phone to generate high-quality pipeline.\n* Partner directly with Marketing and RevOps to design and execute outbound campaigns that identify and qualify new business opportunities.\n* Maintain CRM accuracy and contribute to the development of a repeatable, data-informed outbound methodology to scale the North American market.\n\nWho this is a fit for"
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/companies/jack-and-jill",
+    "title": "Jack helps you find roles at companies like Jack & Jill. | Jack & Jill",
+    "excerpts": [
+     "Jack & Jill logo\n\nJack finds you roles at companies like Jack & Jill\n\nJack scans 15 million jobs daily and introduces you directly to hiring managers. Join 4 4 4 , 7 8 4 professionals today →\nTalk to Jack Browse open roles\nJobs in 10 minutes\nJack & Jill\n\nJack & Jill\n\nWebsite\nLondon\nMeet Jack and Jill. Two AI agents that introduce remarkable people to remarkable companies. Jack is an AI agent that finds your next job and helps you land it.\n\n...\n\nNo black hole. Just warm introductions that work.\nIndustry AI, Software Development\nTeam size 25\nHeadquarters Austin, United States\nFunding Seed (VC-backed)\n\n...\n\nPosted 7h ago #### Backend Engineer Jack & Jill London, United Kingdom Not Disclosed Backend Engineer responsible for owning the core systems and agent orchestration powering the Jack & Jill platform."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-95k-35k-bonus-equity-at-series-a-fintech-ai-pla-b86b6531-966f-48f4-9edb-6874803abc94",
+    "title": "Sales Development Representative ($95k + $35k Bonus + Equity) at Series A fintech AI platform | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "New York, United States · $95k + $35k Bonus + Equity\nTalk to Jack\n\nRole overview\n\nJoin a high-growth AI startup revolutionizing data workflows for the alternative investment industry.\n\n...\n\nThis role offers an accelerated path to an AE position for performers who thrive in fast-paced environments.\n\nAbout the company\n\nSeries A fintech AI platform\n\nWhat you will do\n\n...\n\n* Conduct initial discovery calls to qualify opportunities and gather market intelligence that informs the broader GTM strategy.\n\nWho this is a fit for\n\n* Proven track record in a BDR/SDR role at a technology or data vendor selling into the financial services sector.\n* Deep understanding of investment firm workflows or experience working within high-stakes financial environments.\n* High-ownership mindset with the ability to leverage AI tools to maximize outreach efficiency and personalization."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/jobs/sales/sales-development-representative-38k-commission-equity-at-lua-ai-9de4ba1b-3ab2-4e2a-af33-4ab41729b5c0",
+    "title": "Sales Development Representative ($38k + Commission + Equity) at Lua AI | Sales & GTM jobs | Jack & Jill",
+    "excerpts": [
+     "This job is no longer actively hiring.\nTalk to Jack to find live roles.\n\nSimilar open roles\n\n* Sr. Sales Manager at Geomiq London, United Kingdom · Not Disclosed\n\n...\n\nLua AI\nLondon, United Kingdom · $38k + Commission + Equity\nSee Open Roles\n\nRole overview\n\nJoin Lua AI as the founding European SDR to build our UK and EU revenue funnel from scratch.\n\n...\n\nThis high-impact role offers a direct path to a closing Account Executive position.\n\nAbout Lua AI\n\nLua is the Agent OS. We build digital employees — agents that do a real job end to end: they read a company’s own systems, make the decision, take the action, and get a little better every time they run.\n\n...\n\n* Direct and refine the AI-native outbound stack, managing automated sequences and data enrichment while applying human judgment to ensure high-quality, personalized outreach."
+    ]
+   }
+  ],
+  "decision_id": "decisions_660f5a3379a35578eae6ebf16cdae9fd"
+ }
+}

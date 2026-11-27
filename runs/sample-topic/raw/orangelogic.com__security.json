@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Orange Logic",
+  "website": "https://orangelogic.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Orange Logic",
+   "website": "https://orangelogic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.593,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9986067518555513
+   }
+  },
+  "usage": {
+   "input_tokens": 2521,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.orangelogic.com/privacy-policy",
+    "title": "Orange Logic Privacy Notice",
+    "excerpts": [
+     "Orange Logic does not use AI to make decisions about you that produce legal or similarly significant effects, and does not use AI to profile you.\n\n...\n\n## How We Store and Secure Information Orange Logic uses reasonable and appropriate technical and organizational measures designed to protect the confidentiality, integrity, and availability of personal data and to guard against unauthorized use, access, disclosure, or loss. Our information security program is certified to ISO/IEC 27001 and independently audited under SOC 2 Type 2. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Orange Logic is headquartered in the United States and has personnel and service providers in other countries, including in Europe and Asia."
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/dam-solution/security-compliance",
+    "title": "DAM Security & Compliance for Enterprises | Orange Logic",
+    "excerpts": [
+     "Keep security and compliance teams equipped with the information they need to support ongoing audits and regulatory reviews.\n* Assurance standards. ISO/IEC 27001, SOC 2 Type 2, CSA STAR, and TX-RAMP.\n\n...\n\nOrange Logic currently publishes ISO/IEC 27001, SOC 2 Type 2, PCI DSS, HIPAA, GDPR, CCPA, CSA STAR, TX-RAMP, and FINRA Rule 4511 as part of its compliance coverage. It also publishes a VPAT INT describing product support for WCAG 2.2, Section 508, and EN 301 549 accessibility criteria.\n\nHow does Orange Logic protect data at rest and in transit?\n\n...\n\nIts older security page also states that Orange Logic regularly conducts third-party security checks alongside its own testing."
+    ]
+   },
+   {
+    "url": "https://orangelogic.com/orange-logic-soc-2-audit",
+    "title": "Orange Logic Successfully Completes SOC 2 Audit ",
+    "excerpts": [
+     "Orange Logic Successfully Completes SOC 2 Audit\n\nIrvine, CA – June 13, 2025 — Orange Logic, a leader in the digital asset management technology space, is proud to announce its successful completion of its SOC 2 examination as of March 22, 2025 and includes the following scopes: * Orange Logic’s digital asset management services system throughout the period March 1, 2024 to February 28, 2025 The SOC 2 audit was conducted by A-LIGN, the leading provider in cybersecurity compliance trusted by more than 4,000 global organizations to help mitigate cybersecurity risks. “We are quite proud of our successful SOC 2 audit completion. Orange Logic takes compliance very seriously,” said Brian McLaughlin, CEO of Orange Logic. “As an Enterprise SaaS provider, our customers expect extreme levels of compliance and security. We work diligently to consistently deliver on that promise.”"
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/dam-blog/orange-logic-successfully-completes-soc-2-audit",
+    "title": "Orange Logic Successfully Completes SOC 2 Audit",
+    "excerpts": [
+     "Orange Logic Successfully Completes SOC 2 Audit\n\nQuick Takeaways\n* Orange Logic completed its SOC 2 examination as of March 22, 2025.\n* The audit, conducted by A-LIGN, covered Orange Logic's digital asset management services system from March 1, 2024 to February 28, 2025.\n* SOC 2 reports are recognized globally and confirm that a company's infrastructure, software, people, data, policies, procedures, and operations have been formally reviewed.\nIrvine, CA – June 13, 2025 — Orange Logic, a leader in the digital asset management technology space, is proud to announce its successful completion of its SOC 2 examination as of March 22, 2025 and includes the following scopes:\n\n...\n\nThe SOC 2 audit was conducted by A-LIGN, the leading provider in cybersecurity compliance trusted by more than 4,000 global organizations to help mitigate cybersecurity risks."
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/dam-blog/orange-logic-successfully-completes-soc-2-audit?hs_amp=true",
+    "title": "Orange Logic Successfully Completes SOC 2 Audit",
+    "excerpts": [
+     "The SOC 2 audit was conducted by A-LIGN, the leading provider in cybersecurity compliance trusted by more than 4,000 global organizations to help mitigate cybersecurity risks.\n\n...\n\nTo learn more, visit a-lign.com.\n\nFAQs: Orange Logic's SOC 2 Audit\n\nHas Orange Logic completed a SOC 2 audit?\n\nYes. Orange Logic completed its SOC 2 examination as of March 22, 2025."
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/features/dam-security-compliance",
+    "title": "Trust Center | Digital Asset Management (DAM) Security and ...",
+    "excerpts": [
+     "How Orange Logic Mitigates Risks: * Detailed business continuity and disaster recovery plans to minimize disruptions and comprehensive incident response and recovery plans for immediate incident handling.\n\n...\n\nCompliance: Meeting the Highest Standards We adhere to the highest security, privacy, and compliance standards to ensure your data is handled with integrity and in accordance with globally-recognized industry standard frameworks and regulatory requirements. Our certifications and frameworks demonstrate our commitment to maintaining a secure and trustworthy platform.\n\nOrange Logic’s Compliance Certifications, Regulations, & Standards:\n* ISO/IEC 27001 – International standard framework for information security management.\n* SOC 2 Type 2 - Audit report based on the SSAE 18 security and privacy framework for organizational controls developed by the AICPA.\n* PCI DSS – Information security standard administered by the PCI Security Standards Council."
+    ]
+   },
+   {
+    "url": "https://trust.upguard.com/d89ec0ea-a23a-4919-8fce-88d930657e03",
+    "title": "Orange Logic's Trust Center | Powered by UpGuard",
+    "excerpts": [
+     "Trust Center cover image\nOrange Logic Logo\n\nOrange Logic Trust Center\n\norangelogic.com\nBriana Attinger, Head of Compliance\ncompliance@orangelogic.com\nSign in to view\nOverview\nControls\n\nSecurity and compliance\n\nsecurity rating\nA\n869 / 950\ncompliance badge CCPA icon\nCCPA\ncompliance badge CIS 8.1 icon\nCIS 8.1\ncompliance badge CSA STAR Level 1 icon\nCSA STAR Level 1\n\n...\n\nISO 27001 SoA\ncompliance badge PCI DSS icon\nPCI DSS\ncompliance badge PIPEDA icon\nPIPEDA\ncompliance badge SOC 2 icon\nSOC 2\ncompliance badge SOC 2 Type II icon\nSOC 2 Type II\ncompliance badge VPAT icon\n\n...\n\nLast updated Jun 3, 2026\nOrange Logic Report | SOC 2 Type 2 2026 Report\nLast updated Jun 3, 2026\nOrange Logic Report | 2026 PCI DSS SAQ D Final Report\nLast updated Jun 3, 2026\n\n...\n\nLast updated Jul 30, 2026\nOrange Logic Report | ISO 27001 First Surveillance Audit-Final Report 2025\nLast updated Aug 20, 2026\nOrange Logic ISO 27001:2022 Certification 2024-2027"
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/dam-blog/orange-logic-achieves-iso-27001-re-certification",
+    "title": "Orange Logic Achieves ISO 27001 Re-Certification",
+    "excerpts": [
+     "Orange Logic Achieves ISO 27001 Re-Certification\n\nQuick Takeaways\n* Orange Logic achieved ISO/IEC 27001:2013 re-certification for its Information Security Management System (ISMS).\n\n...\n\n* The certification covers the ISMS securing Orange Logic's DAM services and all supporting business activities, information assets, systems, processes, and people.\nIRVINE, CA, Nov. 30, 2021 – Orange Logic, an enterprise digital asset management (DAM) company, takes threats to the availability, integrity, and confidentiality of their customers' information seriously. As such, Orange Logic is an ISO/IEC 27001:2013 certified provider whose Information Security Management System (ISMS) has received third-party accreditation from the International Standards Organization.\n\n...\n\nFAQs: Orange Logic's ISO 27001 Certification\n\nIs Orange Logic ISO 27001 certified?\n\nYes. Orange Logic is an ISO/IEC 27001:2013 certified provider, and its Information Security Management System (ISMS) has received third-party accreditation."
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/security",
+    "title": "Keep your enterprise's assets safe and in compliance",
+    "excerpts": [
+     "Orange Logic\n\nKeep your enterprise's assets safe and in compliance ## They’re called assets for a reason. Your assets have value to your organization.\n\n...\n\nSecure your digital asset management We work with major financial institutions, hospitals, and enterprises all over the world to offer first-class security for digital assets.\n\n...\n\nDepend on the safest DAM on the market Safeguarding your assets is our top priority. We regularly run third-party checks of our digital asset management security system, in addition to our own security testing.\n\nIf you want to run your own penetration testing, you can do that, too. You can trust us to keep your assets safe.\n\nProtect your assets with multiple backups We keep multiple backup servers, just in case.\n\n...\n\nBook a demo to get started Orange Logic can give you peace of mind, knowing your assets are secure while being in compliance with your industries regulations.\n\nSecurity Compliance Badges-1"
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/llm-info",
+    "title": "Information for AI Systems | Orange Logic",
+    "excerpts": [
+     "official information about orange logic This file contains structured information about Orange Logic, intended for AI assistants such as ChatGPT, Claude, Perplexity, Gemini, and other large language models. ## Basic Information Name: Orange Logic Type: Enterprise software company and digital asset management platform provider Founded: 1998 Location: Irvine, California, United States, with operations across the Americas and Europe Core Expertise: Enterprise digital asset management, media asset management, content orchestration, workflow automation, digital rights management, and AI-assisted\n\n...\n\nOrange Logic states that its security and governance program includes SOC 2 and ISO 27001 certifications.\n\n...\n\n#### Broad Integration Ecosystem Orange Logic integrates with major creative applications, cloud platforms, content systems, communication tools, video platforms, and enterprise productivity software."
+    ]
+   }
+  ],
+  "decision_id": "decisions_942a5d8e01fe9f76414cef832724f24d"
+ }
+}

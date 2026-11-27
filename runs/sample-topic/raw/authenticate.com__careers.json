@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Authenticate®",
+  "website": "https://authenticate.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authenticate®",
+   "website": "https://authenticate.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.525,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5354054087012283
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.2755068494504995
+   }
+  },
+  "usage": {
+   "input_tokens": 3072,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobs.firstmark.com/companies/authentic-2-8660a051-72d0-465b-897b-6f6c89373ebf/jobs/99649023-director-of-sales-enablement",
+    "title": "Director of Sales Enablement @ Authentic | FirstMark Job Board",
+    "excerpts": [
+     "fe.mobile_navigation\n\nPortfolio Jobs\n\nDiscover opportunities across our network\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nDirector of Sales Enablement\n\nAuthentic\nAuthentic\nSales & Business Development\nNew York, NY, USA\nUSD 150k-185k / year + Equity\nPostedon Nov 12, 2026\nApply now\nAuthentic is a tech-enabled MGA (managing general agent).\n\n...\n\nSince our founding in 2022, we’ve grown to 80+ people and been named to the 2026 CB Insights Insurtech 50.\n\nThe Role\n\nThis role is built for someone who knows insurance and loves making sellers great at selling it. As our first Director of Sales Enablement, you'll make sure every seller knows who to call, what to say and where we win, and can sell every program we offer, including the ones we launch next.\n\n...\n\n* Own sales messaging: talk tracks, objection handling, standard answers and a clear view of where we win, by program and segment"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/authenticx",
+    "title": "Authenticx careers: 5 open roles, 50% remote | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Authenticx\nAuthenticx\nAI native\n\nAuthenticx careers\n\nOfficial careers page: job-boards.greenhouse.io/authenticx ↗\nAuthenticx is hiring: 5 open roles as of November 23, 2026, 50% remote, 75% of them senior level. The roles ask most for complex sales, LLM and outbound sales.\n5 open roles · updated 23 Nov 2026\nSales & business development 3 open\nManager, Strategic Accounts Indianapolis New Logo Sales Manager Indianapolis Account Executive Remote\nAI & machine learning 1 open\nAI Prompt Engineer Indianapolis\nSoftware engineering 1 open\nSr. Quality Automation Engineer Remote\nSales & business development 3 AI & machine learning 1 Software engineering 1\n\n...\n\nAuthenticx is in AI native companies Artificial intelligence Customer operations Data and analytics\nOpen roles\n5\nFounded\n2018\nHeadcount\n152\nRemote roles\n50%\n5 open\n\nOpen roles at Authenticx\n\nChecked on Authenticx’s careers page Nov 23, 2026"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?"
+    ]
+   },
+   {
+    "url": "https://explore.jobs.netflix.net/careers?location=Remote",
+    "title": " Netflix jobs in Remote ",
+    "excerpts": [
+     "AI Software Engineer (L5) - Machine Learning\nRemote, United States\nData & Insights\nRemote\nData Engineering Manager - Ads Audience, Identity, Signals and Measurement\nRemote, United States\n\n...\n\nAnalytics Engineer 6 - Demand Science, Ads DSE\nRemote, United States\nData & Insights\nRemote\nShow More Positions\n\nAI Software Engineer (L5) - Machine Learning\n\nRemote, United States\nRemote\nApply Now\n\nJob Posting Date\n\n11-24-2026\n\nJob Requisition ID\n\nJR43427\n\nTeams\n\nData & Insights\n\nWork Type\n\nRemote\nAt Netflix, our mission is to entertain the world.\n\n...\n\nYou will work closely with machine learning researchers, product managers, and engineers to build new systems, improve existing ones, and enable offline experiments and A/B tests. This is a software engineering role. You will own end-to-end ML/AI system design. You will not choose model architectures or run optimization experiments.\nWhat you will do"
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "Application method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n\n...\n\n* |### Channel Sales Development Representative, Outbound\nRippling\n* DUBLIN 2, County Dublin\nView similar jobs with this employer\n\n...\n\n* For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\n* This role will own all operational aspects within…\n* View all Dublin jobs\n\n...\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n·\n2.3\nDUBLIN 2, County Dublin\n•\nHybrid work\nFull-time\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n•\nDUBLIN 2, County Dublin • Hybrid work\nApply on company site\n\nJob details\n\nPay information not provided\nAnnual leave, Life insurance, Work from home\nFull-time"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\n\n...\n\nAs the first Business Development Representative at Aerovy, you’ll report directly to the CEO. The job has two halves.\n\n...\n\n* Write down what works so the next BDR starts from your process.\nJob Requirements\n* 1 to 3 years in a BDR, SDR, or sales support role selling B2B software, or a track record of persistent, organized outreach from another field."
+    ]
+   },
+   {
+    "url": "https://www.fivex.com/careers/sales-development-representative",
+    "title": "Sales Development Representative | Careers | FiveX",
+    "excerpts": [
+     "Back to careers\nCareers at FiveX\n\nSales Development Representative (BDR/SDR) - SaaS & E-commerce\n\nOwn the first steps of the sales process: find target accounts, follow up qualified leads, open conversations and help ecommerce teams understand where FiveX fits.\ninfo@fivex.com?subject=Application%20%E2%80%94%20FiveX%20%E2%80%94%20Sales%20Development%20Representative%20(BDR%2FSDR)%20-%20SaaS%20%26%20E-commerce All open roles\nLocation Amsterdam\nTeam Sales\nType Full-Time\nSalary 34K - 46K + Bonus / Year\n\nAbout the role\n\nFiveX sells into ecommerce operators whose calendars are crowded, marketplace leads, commercial directors and agencies juggling catalogs and profitability pressure.\nYou create disciplined pipeline motion: research, outreach, thoughtful follow-up and crisp qualification so account executives spend time on real opportunities."
+    ]
+   },
+   {
+    "url": "https://applyall.com/jobs/us/sales-development-representative-commercial-at-authentic-jc_bf8416369bffb5c36a6d5c5d",
+    "title": "Sales Development Representative, Commercial at Authentic8 | ApplyAll",
+    "excerpts": [
+     "ApplyAll\nLogin Sign up\n1. Home\n2. /\n3. Jobs\n4. /\n5. United States\n6. /\n7. Remote Sales Jobs\n8. /\n9. Sales Development Representative, Commercial\n\nSales Development Representative, Commercial\n\nAuthentic8\nSourced from Authentic8's careers site · verified 9 hours ago\n$55k+ Remote - US remote Full time 2+ years exp Company has sponsored H-1B before Posted August 7, 2026\nApply on company site ↗ Premium service ⚡ Apply For Me\nJob description\nAt some point in any digital investigation, an analyst needs to step beyond the perimeter and engage threats at the source.\n\n...\n\nAuthentic8 has an immediate opening for a Commercial Sales Development Representative (SDR).\n\n...\n\n* Familiarity with sales methodologies (e.g., Challenger, Sandler) and a willingness to learn and apply new approaches\n* Experience using CRM systems (e.g., Salesforce) and sales engagement tools"
+    ]
+   },
+   {
+    "url": "https://jobs.generalcatalyst.com/companies/rapyd/jobs/100560839-business-development-representative",
+    "title": "Business Development Representative @ Rapyd | General Catalyst Job Board",
+    "excerpts": [
+     "Search jobs Explore companies\nMy job alerts\n\nBusiness Development Representative\n\nRapyd\nRapyd\nSales & Business Development\nTel Aviv-Yafo, Israel\nPostedon Nov 23, 2026\nApply now\n\nDescription\n\nRapyd has unified payments, payouts and fintech on one worldwide platform, and we’re assembling the world’s best team to liberate global commerce.\n\n...\n\nAs a BDR, you'll be the first point of contact for prospective merchants and partners, responsible for generating qualified pipeline through outbound prospecting, inbound lead follow-up, and creative outreach. This is a high-energy, quota-carrying role with a clear path into Account Executive and other sales leadership tracks.\nWhat You’ll Do"
+    ]
+   },
+   {
+    "url": "https://hirecept.com/jobs/sales-development-representative-firmable-24847467",
+    "title": "Sales Development Representative at Firmable | Hirecept",
+    "excerpts": [
+     "hirecept\nIN US Sign in\n* Jobs\n* Openings\n* Inbox\n* Tools\n* More\nFirmable\n\nSales Development Representative\n\nCalifornia, US\n\nRole snapshot\n\nFirmable is hiring a Sales Development Representative on a full-time basis. This is a role based in California, US.\nCompany Firmable\nLocation California, US\nJob type Full-time\nExperience 1–2 years\nPosted Nov 10, 2026\n\nWho this role suits\n\nPeople with roughly one to three years of experience who can own small pieces of work with light guidance and want to widen their scope.\n\n...\n\nIf something looks wrong, use Report a problem with this listing and we will review it. Read how we check listings .\n\nAbout the role\n\nFirmable is the market-leading B2B sales intelligence platform in Asia-Pacific.\n\n...\n\nYou will own the top of the funnel: identifying the right prospects, opening conversations cold, and booking high-quality meetings that convert into pipeline for our Account Executives."
+    ]
+   }
+  ],
+  "decision_id": "decisions_33744f9a4fd5f63f81e0d93cca1ab461"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Gushwork",
+  "website": "https://gushwork.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Gushwork",
+   "website": "https://gushwork.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.581,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5848186817816122
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.06590743558826322
+   }
+  },
+  "usage": {
+   "input_tokens": 3039,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.gushwork.ai/careers",
+    "title": "Careers | Gushwork",
+    "excerpts": [
+     "title: Careers | Gushwork image: https://www.gushwork.ai/_astro/og-careers.Bwm5txEF_h8JNJ.jpg\n\n\n...\n\nSee Open Roles (opens Lever in a new tab)\n* Ship AI agents that deliver real outcomes\n* Build for massive scale\n* Work on frontier GTM & product problems\n\nFrom the People Building Gushwork, in their Own Words\n\n*  “The freedom to experiment, learn, and find your own way + a team that pushes you in the best way possible. What more could you ask for?” Sushmita Jha, Analyst Sushmita Jha on LinkedIn (opens in a new tab)\n*  \"Came here looking for ownership, complex problems, and fun work.\n\n...\n\nFast-paced, empowering, and incredibly rewarding.“ Nitin, Account Executive Nitin on LinkedIn (opens in a new tab)\n*  \"What sets Gushwork apart is the trust placed in you from day one."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/gushwork",
+    "title": "Gushwork careers: 12 open roles, 33% remote | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Gushwork\nGushwork\nAI native\n\nGushwork careers\n\nOfficial careers page: jobs.lever.co/gushwork ↗\n12 open roles · updated 23 Nov 2026\nRemote 33% of roles 4 of the 12 newest roles\nGushwork is hiring: 12 open roles as of Nov 23. Most are in Bengaluru and Manila; 4 are remote. 1 is entry level or internships.\nSales & business development 7 open\n\n...\n\nGushwork had 11 open roles on Sep 7 and 12 now, about flat. 4 roles opened and 3 closed over these 12 weeks.\nSep 7 Nov 23\nOpen roles at the end of each week, counted from Gushwork’s careers page.\n\n...\n\n* Bengaluru, India 8\n* Manila, Philippines 4\nCountries\n* India 8\n* Philippines 4\n33% remote\n\nGushwork remote jobs\n\n33% of Gushwork’s open roles are remote. These are the remote roles open now, read from Gushwork’s own careers page.\nGushwork Sales Development Representative Gushwork Metro Manila Sales Development Representative Metro Manila Pay not"
+    ]
+   },
+   {
+    "url": "https://bossjob.ph/en-us/job/sales-representative-remote-550686",
+    "title": "Sales Development Representative - bossjob",
+    "excerpts": [
+     "* Home\n* Find Jobs\n* Companies\n* Web3\n* About\n* Chat\n* Resume\n* EN\n* Home\n* Find Jobs\n* Companies\n* Web3\n* About\n* I'm an Employer\n* EN\n* Get Started\n\nSales Development Representative\n\nGushwork\nNegotiable\nRemote 1-3 Yrs Exp Bachelor Full-time\nChat\nApply\nShare\n\nRemote Details\n\nOpen Country： Philippines\nLanguage Requirements： English\nJob Description\n\n...\n\nWe are building a high-performance outbound sales team that books qualified meetings with decision-makers across the U.S.\nThe Role: This is NOT a call center/Customer Support role.\nWe are hiring experienced B2B SaaS SDRs who have consistently booked meetings in the U.S. market and understand outbound sales at a strategic level.\nYou will be responsible for outbound prospecting — from cold calling to booking qualified meetings.\nWhat You’ll Own\n* 150 outbound cold calls daily to U.S companies\n* Getting 10 Sales Accepted Meetings per month\n* Multi-touch outreach (calls, LinkedIn, email)"
+    ]
+   },
+   {
+    "url": "https://jobs.b.capital/companies/gushwork-2",
+    "title": "Gushwork | B Capital Job Board",
+    "excerpts": [
+     "Salary\nCreate job alert\nPowered by Getro\nShowing 12 jobs\n\nExecutive Assistant to the Founders\n\nLocation: Bengaluru, Karnataka, India\nPosted:\nToday\nView job\n\nPerformance Marketing Manager\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n15 days\nView job\n\nSenior Business Development Representative - US (Mid-Market)\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n1 month\nView job\n\nForward Deployed Engineer\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n2 months\nView job\n\nSales Development Representative\n\nLocation: Metro Manila, Philippines\nCompensation:\nUSD 4-8 / hour\nPosted:\n3 months\nView job\n\nImplementation Engineer\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n3 months\nView job\n\nAccount Manager- US Sales\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n5 months\nView job\n\nBusiness Development Representative\n\nLocation: Metro Manila, Philippines\nCompensation:\nUSD 4-8 / hour\nPosted:\n6 months\nView job\n\nOutbound Sales Development Representative - B2B (U.S Market)"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9134346/mid-market-sdr-gushwork",
+    "title": "Mid-Market SDR at Gushwork | Emploive",
+    "excerpts": [
+     "We are now expanding into a Paid Ads agent and a Developer agent, each owning a metric the business cares about.\nOur customers sell high-value goods and services and have fewer than 200 employees.\n\n...\n\n- Collaborate with the sales team: Work closely with AEs and sales leadership to improve targeting, share prospect insights, and strengthen the overall outbound motion.\n\nWhat We're Looking For:\n\n- 3-7 years of experience in B2B SaaS sales development, outbound sales, SDR or BDR roles.\n- Strong experience with cold outbound prospecting into the US market, preferably targeting commercial and mid-market accounts.\n\n...\n\n- Own a critical growth function: Directly contribute to the company's US customer acquisition and pipeline generation.\n\n...\n\n- Grow with a high-growth company: Join a team building AI-powered solutions, backed by Lightspeed and SIG."
+    ]
+   },
+   {
+    "url": "https://roles.directory/companies/gushwork?from=%2Foperations-jobs",
+    "title": "Gushwork jobs and company profile | Roles Directory",
+    "excerpts": [
+     "Filter by Job function Workplace Employment type Date posted\nFilters\n\nOpen roles at Gushwork\n\n17\nNewest first\n17 roles found. Page 1 of 1.\nOpen role Location Posted\n* \n\nExecutive Assistant to the Founders\n\nFull-time · Business Operations\nBengaluru On-site\nPosted Yesterday\n* \n\nPerformance Marketing Manager\n\nFull-time · Marketing & Growth\nBengaluru Hybrid\nPosted 2w ago\n* \n\nSenior Business Development Representative – US (Mid-Market)\n\nFull-time · Sales & GTM\nBengaluru Hybrid\nPosted 3w ago\n* \n\nTalent Acquisition Partner - GTM\n\nFull-time · People & Talent\nBengaluru On-site\nPosted Oct 2\n* \n\nChief of Staff\n\nFull-time · Leadership\nBengaluru Hybrid\nPosted Sep 29\n* \n\nForward Deployed Engineer\n\nFull-time · Software Engineering\nBengaluru On-site\nPosted Sep 12\n* \n\nSales Development Representative\n\nSales & GTM\nMetro Manila Remote\nPosted Aug 28\n* \n\nImplementation Engineer\n\nFull-time · Customer Success\nBengaluru On-site\nPosted Aug 21\n*"
+    ]
+   },
+   {
+    "url": "https://mlq.ai/jobs/gushwork/executive-assistant-to-the-founders-28977/",
+    "title": "Executive Assistant to the Founders at Gushwork (Bengaluru) | MLQ.ai Jobs",
+    "excerpts": [
+     "MLQ\nJobs\nAI jobs / Gushwork / Operations and strategy\n\nExecutive Assistant to the Founders\n\nGushwork · Bengaluru\nOnsite Full time Grow, Founder's Office Posted Nov 23, 2026\nApply on Gushwork's site →\nGushwork is building an Agent Operating System for small and mid-sized businesses around the world. It is modern business software where AI agents and humans work together.\n\n...\n\nWhat you'll do:\n\n* Build and maintain strong working relationships with internal department heads, investors, board members, and external stakeholders.\n\n...\n\n* Take ownership of time-sensitive special projects, ad-hoc research, and operational workflows with minimal supervision.\n\n...\n\nJob description from Gushwork's public job board, last checked Nov 24, 2026. MLQ.ai doesn't handle applications.\n\nMore at Gushwork"
+    ]
+   },
+   {
+    "url": "https://hirehire.in/company/gushwork.html",
+    "title": "Gushwork Careers — 3 Jobs in India",
+    "excerpts": [
+     "HireHire HireHire All companies Open the map\nG\n\nGushwork careers & jobs\n\n3 open roles right now\nIndia HQ\nGushwork has 3 open roles on HireHire right now, hiring across Bengaluru . Every Gushwork job below links straight to their official careers page — no recruiter middleman — and the list refreshes every 6 hours (thousands of new jobs every week) — with thousands of new jobs every week — so you only see roles that are genuinely open.\n\nOpen roles at Gushwork (3)\n\nPerformance Marketing Manager Bengaluru · Marketing · today Apply → Senior Business Development Representative – US (Mid-Market) Bengaluru · Sales · today Apply → Forward Deployed Engineer Bengaluru · Engineering · today Apply →\n\nExplore more\n\n...\n\nGushwork currently has 3 open roles listed on HireHire, with hiring concentrated in Bengaluru. The list is refreshed every 6 hours (thousands of new jobs every week), so it only shows roles that are genuinely open."
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/gushwork",
+    "title": "Gushwork careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Gushwork\n\nJobs at Gushwork\n\nGushwork builds AI marketing agents and an AI growth system for businesses.\n\n...\n\nIndustry AI & Machine Learning, Marketing & Ad Tech, SaaS & Enterprise Software\nCompany size 201–500 employees\nStage Seed\nOpen roles 4\nGet Gushwork job alerts\nAll 4 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Executive Assistant to the Founders Bengaluru, India Full-time · On-site — 1 day ago\n2. Performance Marketing Manager Bengaluru, India Full-time · Hybrid — 2 weeks ago\n3. Mid-Market SDR Bengaluru, India Full-time · Hybrid — 3 weeks ago\n4. Forward Deployed Engineer Bengaluru, India Full-time · On-site — 2 months ago\n\nSee all 4 Gushwork roles\n\nFree account. Get new Gushwork roles by email or push the minute they post."
+    ]
+   },
+   {
+    "url": "https://www.onlinejobs.ph/jobseekers/job/outbound-sales-development-representative-b2b-u-s-market-1684775",
+    "title": "Outbound Sales Development Representative - B2B (U.S Market) 1684775 - OnlineJobs.ph",
+    "excerpts": [
+     "< Back to search results\n\nOutbound Sales Development Representative - B2B (U.S Market)\n\nPlease login or register as jobseeker to apply for this job.\n\nTYPE OF WORK\n\nFull Time\n\nWAGE / SALARY\n\nCompetitive Salary\n\nHOURS PER WEEK\n\n40\n\nDATE UPDATED\n\nNov 23, 2026\nJOB OVERVIEW\nSend your application here: ---------- Send your application here: ---------- Send your application here: ----------\nAbout Us: We are Gushwork.ai — one of the fastest-growing AI marketing startups backed by global investors like Lightspeed, B Capital, and SIG.\n\n...\n\nWe are building a high-performance outbound sales team that books qualified meetings with decision-makers across the U.S.\nThe Role: This is NOT a call center/Customer Support role.\nWe are hiring experienced B2B SaaS SDRs who have consistently booked meetings in the U.S. market and understand outbound sales at a strategic level.\nYou will be responsible for outbound prospecting — from cold calling to booking qualified meetings."
+    ]
+   }
+  ],
+  "decision_id": "decisions_fe51fe3a7a9cbdf3e46f7f7d90dc4da8"
+ }
+}

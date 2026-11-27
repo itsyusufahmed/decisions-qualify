@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "nudge",
+  "website": "https://nudge-global.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "nudge",
+   "website": "https://nudge-global.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.501,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 8.910917899350433e-06,
+     "canada": 1.0638149803570916e-05,
+     "united_kingdom": 0.999817518009181,
+     "germany": 2.0403831253354572e-05,
+     "france": 1.2526767216819004e-05,
+     "netherlands": 3.7983148330122624e-05,
+     "israel": 1.9708329616722437e-05,
+     "india": 8.425872765588624e-06,
+     "australia": 9.965612246585527e-06,
+     "singapore": 6.0077724664834984e-06,
+     "other": 1.599054910458591e-05,
+     "unknown": 3.192104011613377e-05
+    },
+    "confidence": 0.9998009287372883
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0016797603693977732,
+     "51_200": 0.975840829037615,
+     "201_1000": 0.0006810234941611547,
+     "1001_plus": 0.00038555756131010736,
+     "unknown": 0.021412829537516127
+    },
+    "confidence": 0.9698010362970189
+   }
+  },
+  "usage": {
+   "input_tokens": 3001,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://nudge-global.com/contact-us",
+    "title": "Contact us | nudge Global",
+    "excerpts": [
+     "Ask us anything about financial wellbeing\n\nReal people, ready to talk\n\nWant to see the platform in action, talk through your financial wellbeing strategy, or just ask a few questions? Leave your details below and we'll call you back whenever suits you. If you need technical support or assistance with accessing the nudge platform, please email support@nudge-global.com.\n\nContact us\n\nContact us\n\nGlobal HQ address\n\n(+44) 020 3574 4380 FORA 6-8 Greencoat Place London SW1P 1PL United Kingdom\n\nFollow us\n\n  \nNudge\nCopyright nudge Global Ltd. All rights reserved.\nFind out more\nPlatform Benefits education Employer insights nudge for brokers Careers About nudge\nMore info\nT&Cs Privacy policy Information security\nGet in touch\nhello@nudge-global.com\n  \nStay up to date\nRegistered company number 08711475. Registered in England & Wales. Data Protection Registration Number ZA046765."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/nudge-global-ltd",
+    "title": "nudge | LinkedIn",
+    "excerpts": [
+     "Helping every employee make great financial decisions, when it matters\n\nSee jobs Follow\n* View all 116 employees\n* Report this company\n\nAbout us\n\nnudge is the global financial health platform helping every employee make great financial decisions, when it matters.\n\n...\n\nOne connected platform, delivered at enterprise scale with genuinely local expertise.\nWebsite https://www.hello-nudge.com\nExternal link for nudge\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London, England\nType Privately Held\nFounded 2013\nSpecialties Financial Wellbeing, Financial Education, SaaS, Software, Return on Investment, Employee Benefits, Reward Strategy, Pensions, reward, personal finances, Financial Wellness, Communications, EmployeeEngagement, Rewards and Benefits, Financial inclusion, and impartial\n\nLocations\n\n* Primary"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/nudge-global/employees",
+    "title": "nudge Global Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at nudge Global?\n\nnudge Global Ltd. has approximately134 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.nudge Global’s total headcount has grown16.2% from 115 employees in 2023 to 134 in 2026.\n\n...\n\nnudge Global had19 active job postings in 2026, a 115.6% decline from 2025— see job openings & hiring trends .\n\nAbout nudge Global’s Workforce\n\nnudge Global Ltd. is an Information Technology Services company that employs 134 people worldwide as of March 2026. It is the 11th-largest by headcount among its peers . Founded in 2013, the company is headquartered in London, United Kingdom.\nnudge Global's workforce has grown 16.2% from 2023 to 2026, though it is down 2.7% year over year in 2026. Its workforce is concentrated most in Northern Europe ( 84.9% ), followed by Southeast Asia ( 3.9% ) and North America ( 2.3% )."
+    ]
+   },
+   {
+    "url": "https://www.nudge-global.com/faq",
+    "title": "Frequently asked questions | nudge Global",
+    "excerpts": [
+     "Available in 195 countries, nudge is available via a sponsoring organization for their employees.\n\nQ3. What countries is nudge available in?\n\n...\n\n40 countries are in local language, or languages where they are multilingual, e.g Canada (English and French), India (English and Hindi) and the U.S (English and Spanish).\n\nQ4. Does nudge sell financial products or services?\n\nNo. nudge is 100% impartial, personalized financial education – free from product or provider bias.\n\n...\n\nImportantly, your program is tailored to fit your available time and resources. And continuously refined using insights to drive greater impact on better decision making, benefits uptake and employee financial health.\n\nQ6. How much does nudge cost?\n\nnudge pricing is based on factors including the number of employees, the number of countries, your chosen term and the extent to which you want to use nudge for bespoke financial education, unique to your organization."
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/0000nc9/nudge-global",
+    "title": "Nudge Global company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "Nudge sends each employee roughly 10–15 personalized nudges per year, adapting to profile, life stage, and market events.\nThe company operates a multi-year enterprise SaaS subscription model priced on employee count, geographic footprint, contract term, and customization depth.\n\n...\n\nHeadcount range band\n101–250\nakta.pro rank int\nHeadquarters London, United Kingdom\nHQ city string\nLondon\nHQ country string\nUnited Kingdom\nHQ region string\nEurope\nMarkets served\nServes global market\n\n...\n\n1 Enterprise subscription with custom pricing based on employee count and deployment scope\nModel Subscription Billing cadence Multi-year contract\nNotes\n\n...\n\nThe platform integrates with Workday, SAP, and Oracle to deliver personalized, behavioral-science-driven financial guidance to employees.\n* Company type Private\n* Founded 2013\n* Headquarters London, United Kingdom\n* Headcount 101–250\n* GTM type B2B\n\n...\n\nNudge Global is a London-headquartered B2B SaaS company, founded in 2013 by Tim Perkins and Jeremy Beament, that operates an impartial, AI-powered financial education platform for multinational employers and their workforces."
+    ]
+   },
+   {
+    "url": "https://reveliolabs.vercel.app/companies/nudge-global/employees",
+    "title": "nudge Global Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Companies\n3. nudge Global Ltd.\n5. Employees\n\nHow many employees does nudge Global have?\n\nnudge Global Ltd. has approximately134 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.nudge Global’s total headcount has grown16.2% from 115 employees in 2023 to 134 in 2026.\n\n...\n\nnudge Global Ltd. is an Information Technology Services company that employs 134 people worldwide as of March 2026. It is the 11th-largest by headcount among its peers . Founded in 2013, the company is headquartered in London, United Kingdom .\nnudge Global's workforce has grown 16.2% from 2023 to 2026, though it is down 2.2% year over year in 2026.\n\n...\n\nSourced from Revelio Labs workforce data.\nHeadquarters London, United Kingdom\nFounded 2013\nIndustry Information Technology Services\nEmployees 134\nYoY -2.2% (-3)\nAs of March 2026"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/nudge_global",
+    "title": "Nudge Global company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Financial Education software for employers.\nHQ location\nLondon, United Kingdom\nWebsite\nhello-nudge.com\nLaunch date\nOct 2013\nEmployees\n51-200people\nCompany register number\n08711475\nhttps://twitter.com/nudgeglobal https://www.linkedin.com/company/nudge-global-ltd/\nSomething missing? Suggest an update\n* fintech\n* education\n* financial management solutions\n* uk is8 financial services\nOverview Similar companies\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Mar 2021 | * Kennet Partners | £5.0m | Series A\n* Total Funding |  | 000k |\n\n...\n\nNudge Global is a leading financial wellness platform dedicated to improving financial futures through education and data-driven insights.\n\n...\n\nFounded by Jeremy Beament and Tim Perkins, Nudge supports a global community of over 1.5 million users, united by a shared purpose of creating brighter financial futures for everyone, everywhere."
+    ]
+   },
+   {
+    "url": "https://www.nudge-global.com/?s=%2Fpage%2F2%2F",
+    "title": "Financial Wellbeing Platform | nudge Global",
+    "excerpts": [
+     "Helping employees make great financial decisions, when it matters\nnudge partners with the world’s leading organizations to design and deliver global financial wellbeing programs with our impartial, personalized financial education platform at the heart.\nGET IN TOUCH See nudge in action\nMicrosoft Logo (2012) 2 Pepsico Logo GSK Accenture Logo Jun 2026 Siemens Jun 2026 Intuit Jun 2026\n\nYour global financial wellbeing program partner\n\nHow we partner\n\nWe combine strategy, delivery, and insight to help organizations run financial wellbeing as a coordinated initiative, rather than one-off activities.\nOur solutions\n\nThe nudge platform\n\nnudge gives every employee a personalized financial education experience that understands them, their organization, and their benefits.\n\n...\n\n**Proactive ** We anticipate needs and make confident action effortless.\n**Personalized ** Powerful data integrations deliver timely, relevant experiences."
+    ]
+   },
+   {
+    "url": "http://nudge-global.com/",
+    "title": "Financial Wellbeing Platform | nudge Global",
+    "excerpts": [
+     "nudge partners with the world’s leading organizations to design and deliver global financial wellbeing programs with our impartial, personalized financial education platform at the heart.\nGET IN TOUCH See nudge in action\nMicrosoft Logo (2012) 2 Pepsico Logo GSK Accenture Logo Jun 2026 Siemens Jun 2026 Intuit Jun 2026\n\nYour global financial wellbeing program partner\n\nHow we partner\n\nWe combine strategy, delivery, and insight to help organizations run financial wellbeing as a coordinated initiative, rather than one-off activities.\nOur solutions\n\nThe nudge platform\n\nnudge gives every employee a personalized financial education experience that understands them, their organization, and their benefits.\n\n...\n\nExperienced 10+ years of longitudinal data drives action and improves outcomes.\nGet started and book your demo today.\nSubmit\nGet started and book your demo today.\n300+\nGlobal clients\n160+\nCountries"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/nudge-global",
+    "title": "Nudge Global - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Legal Name Nudge Global Limited Also Known As nudge Operating Status Active Company Type For-profit Founders Jeremy Beament , Timothy Perkins\nAbout the Company\nIn today’s complex financial world, ignorance isn’t bliss. For billions of people, it’s hardship, hassle and lost opportunity.\n\n...\n\nHeadcount 101-250 Employee Profiles 3 Board Members and Advisors 2 Contacts 48 ## Employee Profiles\n* Photo of Timothy Perkins\nTimothy Perkins Co-Founder & CEO\n* Photo of Jeremy Beament\n\n...\n\nView All Sub-Organizations Frequently Asked Questions\nWhere is Nudge Global 's headquarters? Nudge Global is located in London , England , United Kingdom . Who invested in Nudge Global ? Nudge Global is funded by Kennet Partners . When was the last funding round for Nudge Global ? Nudge Global closed its last funding round on obfuscated\nobfuscation from a Series A round."
+    ]
+   }
+  ],
+  "decision_id": "decisions_55a47c088d2e75362553b9b920b74630"
+ }
+}

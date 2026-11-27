@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Horizon3",
+  "website": "https://horizon3.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Horizon3",
+   "website": "https://horizon3.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.646,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9952859282096913
+   }
+  },
+  "usage": {
+   "input_tokens": 2592,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://horizon3.ai/news/press-release/horizon3-achieves-cmmc-level-2-certification/",
+    "title": "Horizon3 Achieves CMMC Level 2 Certification | Horizon3",
+    "excerpts": [
+     "Milestone reflects Horizon3’s commitment to protecting controlled unclassified information in its federal environment and supporting defense customers.\nSAN FRANCISCO – November 19, 2026 – Horizon3, the AI-Native Proactive Security Company behind NodeZero ® , today announced that it has achieved Cybersecurity Maturity Model Certification (CMMC) Final Level 2 (Self) status. Horizon3 completed a Level 2 self-assessment against the 110 security requirements of NIST SP 800-171 Revision 2, submitted the results to the Supplier Performance Risk System (SPRS), and affirmed compliance in SPRS.\nThe milestone reflects the safeguards Horizon3 assessed within its federal product and sales environment to protect Controlled Unclassified Information (CUI) and Federal Contract Information (FCI).\n\n...\n\nHorizon3’s status gives customers and partners a specific result to reference when evaluating suppliers for work that requires CMMC Level 2 (Self)."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/horizon3/",
+    "title": "Horizon3 Trust Center Profile: SOC 2, GDPR and Subprocessors",
+    "excerpts": [
+     "This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n* CMMC\n\n...\n\nFour public signals on horizon3.ai, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory.\n* ✗ security.txt : a contact file at /.well-known/security.txt\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls Horizon3 chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n34\nControls published\n31\nMarked passing by the platform"
+    ]
+   },
+   {
+    "url": "https://horizon3.ai/press-release/",
+    "title": "Press Releases: Official Announcements | Horizon3",
+    "excerpts": [
+     "\nPress Releases\n\nHorizon3 Achieves CMMC Level 2 Certification\n\nBusiness Wire , November 19, 2026  | Press Releases\nHorizon3 achieved CMMC Final Level 2 (Self) status after completing a self-assessment against all 110 security requirements in NIST SP 800-171 Revision 2. The milestone reflects the safeguards Horizon3 uses to protect controlled unclassified information in its federal environment.\nRead More →\n\nHorizon3 Brings Autonomous Pentesting to Defense Customers Through IL4 Authorization\n\nBusiness Wire , November 18, 2026  | Press Releases\n\n...\n\nHorizon3 plans to nearly quadruple its Middle East and Africa team, hire regional sales leads in the UAE, Saudi Arabia, and South Africa, and scale its MSSP programme to meet rising demand for proactive cybersecurity."
+    ]
+   },
+   {
+    "url": "https://trust.horizon3.ai/faq",
+    "title": "FAQ - Horizon3 Trust Center",
+    "excerpts": [
+     "Copy link for FAQ: Hows does Horizon3.ai store PII data with regards to GDPR Data Privacy?\n\nDoes anyone from the US Horizon3.ai team access data that is within NodeZero EU? Copy link for FAQ: Does anyone from the US Horizon3.ai team access data that is within NodeZero EU?\n\nGeneral Questions\n\nI see policies referencing \"FY\" for fiscal year. When is your fiscal year? Copy link for FAQ: I see policies referencing \"FY\" for fiscal year. When is your fiscal year?\n\nHow does your product work and is it safe to run in production?\n\n...\n\nThis includes information required to facilitate the support ticket, such as names and contact details.\nhttps://trust.horizon3.ai/faq?s=cmcm4vbvlsojiaqqtndlw\n\n...\n\nHow does your product work and is it safe to run in production?\nHorizon3.ai’s autonomous penetration testing as-a-service (APTaaS) solution, NodeZero, is an on-demand, self-service pentesting platform that is safe to run in production and requires no persistent or credentialed agents."
+    ]
+   },
+   {
+    "url": "https://trust.horizon3.ai/?requestAccessOpen=true&requestedResources=6a6cf7c1f2060a06edccff02",
+    "title": "Trust Center - Horizon3.ai",
+    "excerpts": [
+     "See your enterprise through the eyes of the attacker, identify your ineffective security controls, and ensure your limited resources are spent fixing problems that can actually be exploited.\n\n...\n\nSupport - https://support.horizon3.ai/ Opens in new tab\nContact - grc@horizon3.ai\n\nCompliance\n\nSOC 2 Type II\nGDPR\nCMMC 2.0\n\nResources\n\nView all\n\nCompliance Reports\n\nFY26 - SOC 2 Type II\nFY26 - SOC2 Type II Bridge Letter\nFY26 - Business Continuity Test Result\nFY25 - SOC 2 Type II\n\nPolicies\n\nInformation Security Policy (AUP)\nAccess Control Policy\nRisk Management Policy\nCode of Conduct\nView 11 more\n\nPenetration Tests\n\n2025 - Penetration Test\n2024 - Penetration Test.pdf\n\n...\n\nNotice of New Sub-Processor: Elastic Security (elastic.co)\n\nPublished July 25, 2025\nAs part of our ongoing commitment to transparency and GDPR compliance, we are providing notice of an upcoming change to our sub-processor list."
+    ]
+   },
+   {
+    "url": "https://trust.horizon3.ai/updates",
+    "title": "Trust Center - Horizon3.ai",
+    "excerpts": [
+     "Horizon3.ai logo Opens in new tab\n|\nHorizon3 Trust Center\nSubscribe to updates Request access\nOverview Resources Controls Subprocessors FAQ Updates Media\n\n...\n\nAs part of this milestone, we have published the following resources in our Trust Center:\n* EU AI Act Adherence Statement — describing how our practices, processes, and controls map to the requirements of the EU AI Act.\n* NIST RMF Adherence Statement — describing how our practices, processes, and controls map to the requirements of NIST AI RMF.\n\n...\n\nNotice of New Sub-Processor: Elastic Security (elastic.co)\n\nPublished July 25, 2025\nAs part of our ongoing commitment to transparency and GDPR compliance, we are providing notice of an upcoming change to our sub-processor list.\nEffective Date: July 25, 2025\nSub-Processor Added:\n* Name: Elastic Security (elastic.co)\n* Location: United States"
+    ]
+   },
+   {
+    "url": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/712354/779912806954198-terms-and-conditions-2026-01-27-1529.pdf",
+    "title": "HORIZON 3 AI, INC. TERMS OF SERVICE AND LICENSE AGREEMENT AGREE TO ACCESS AND USE THE SERVICES (AS DEFINED BELOW)",
+    "excerpts": [
+     "IF YOU DO NOT AGREE TO THE TERMS AND CONDITIONS OF THIS AGREEMENT YOU MAY NOT ACCESS OR USE THE SERVICES.\n\n...\n\nPage 4 of 8 June 2025\nhttps://www.horizon3.ai/support-policy/ as updated from time-to-time by Horizon 3 AI in its sole discretion.\n\n...\n\nHorizon 3 AI will also comply with the terms of the Information Security Policies and its Data Privacy Agreement located at https://trust.horizon3.ai/, which governs the processing of any personal data and the Privacy Policy located at https://www.horizon3.ai/privacy-policy/. Horizon 3 AI shall, at Customer’ request and no more than once per year, provide Customer with a copy of its SOC-2 report (or any successor report)."
+    ]
+   },
+   {
+    "url": "https://horizon3.ai/news/press-release/horizon3-earns-cyber-essentials-certification-covering-nodezero-eu-network/",
+    "title": "Horizon3 Earns Cyber Essentials Certification | Horizon3",
+    "excerpts": [
+     "Horizon3 Earns Cyber Essentials Certification Covering NodeZero EU Network\n\nBusiness Wire\nSeptember 28, 2026\nPress Releases\nCertification provides a defined security baseline for the network supporting Horizon3’s EU data sovereignty site in Germany\nSAN FRANCISCO, September 28, 2026 — Horizon3, the AI-Native Proactive Security Company, today announced that it has earned Cyber Essentials Plus certification covering its NodeZero AWS EU network. The network supports Horizon3’s EU data sovereignty site in Germany.\nOrganizations use NodeZero® to test production environments and find weaknesses attackers can exploit.\n\n...\n\nAchievement of UK Cyber Essentials Demonstrates:\n* Independently assessed and verified Information Security Controls\n* Proactive protection against common attack vectors"
+    ]
+   },
+   {
+    "url": "https://trust.horizon3.ai/controls",
+    "title": "Trust Center - Horizon3.ai",
+    "excerpts": [
+     "| \n* Network segmentation implemented The company's network is segmented to prevent unauthorized access to customer data. | \n* Network firewalls reviewed The company reviews its firewall rulesets at least annually. Required changes are tracked to completion. | \n1 to 10 of 12 results\n\nOrganizational security\n\n* Control | Status\n* Confidentiality Agreement acknowledged by contractors The company requires contractors to sign a confidentiality agreement at the time of engagement.\n\n...\n\nProduct security\n\n* Control | Status\n* Data encryption utilized The company's datastores housing sensitive customer data are encrypted at rest. |\n\n...\n\n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://trust.horizon3.ai/",
+    "title": "Trust Center - Horizon3.ai",
+    "excerpts": [
+     "NodeZero, our autonomous pentesting solution, is a true self-service SaaS that is safe to run in production and requires no persistent or credentialed agents.\n\n...\n\nSupport - https://support.horizon3.ai/ Opens in new tab\nContact - grc@horizon3.ai\n\nCompliance\n\nSOC 2 Type II\nGDPR\nCMMC 2.0\n\nResources\n\nView all\n\nCompliance Reports\n\nFY26 - SOC 2 Type II\nFY26 - SOC2 Type II Bridge Letter\nFY26 - Business Continuity Test Result\nHorizon3 EU Cyber Resilience Act Statement.pdf\nView 1 more\n\nPolicies\n\nInformation Security Policy (AUP)\nAccess Control Policy\nRisk Management Policy\nCode of Conduct\nView 11 more\n\nPenetration Tests\n\n2025 - Penetration Test\n\n...\n\nNotice of New Sub-Processor: Elastic Security (elastic.co)\n\nPublished July 25, 2025\nAs part of our ongoing commitment to transparency and GDPR compliance, we are providing notice of an upcoming change to our sub-processor list."
+    ]
+   }
+  ],
+  "decision_id": "decisions_89074c0a29e47533b5c70a5daffec4de"
+ }
+}

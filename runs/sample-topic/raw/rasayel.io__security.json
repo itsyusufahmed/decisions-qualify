@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Rasayel",
+  "website": "https://rasayel.io",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rasayel",
+   "website": "https://rasayel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.564,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.032998041675173215
+   }
+  },
+  "usage": {
+   "input_tokens": 3327,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.rasayel.io/security-policy",
+    "title": "Security Policy",
+    "excerpts": [
+     "Documentation Index\n\n...\n\nSecurity Policy\n\nOverview\n\nAt Rasayel, protecting our customers’ data is a top priority. This Security Policy outlines the technical and organizational controls we have in place across our platform to prevent unauthorized access, misuse, alteration, or disclosure of customer data. Rasayel’s infrastructure is built on Amazon Web Services (AWS), and unless stated otherwise, the practices described below refer to our AWS-based environment. We also encourage you to read our Terms of Service and Privacy Policy to learn more about how we operate.\n\nBest Practices\n\nIncident Response Plan\n\n...\n\nInfrastructure\n\n* All of Rasayel’s systems are hosted entirely on cloud infrastructure provided by AWS. We do not manage or maintain physical hardware such as servers, routers, or DNS infrastructure.\n* Our systems and customer data are hosted on AWS data centers, which are protected by AWS security. More information can be found at: aws.amazon.com/security/sharing-the-security-responsibility.\n\n...\n\n* All of our servers are within our own virtual private cloud (VPC) with network access control lists (ACL’s) that prevent unauthorized requests getting to our internal network.\n* Rasayel uses a backup solution for datastores that contain customer data.\n\nData\n\n* Rasayel’s platform and customer data are hosted in AWS’s US-based data centers (us-east-1).\n\n...\n\n* Our API and application endpoints are TLS/SSL only. This means we only use strong cipher suites. We also encrypt data at rest using an industry-standard AES-256 encryption algorithm.\n* All payment instrument processing for purchase of the Rasayel services is performed by Stripe. For more information on Stripe’s security practices, please see stripe.com/docs/security/stripe.\n\nAuthentication\n\n* Rasayel is completely served over HTTPS, following modern security best practices."
+    ]
+   },
+   {
+    "url": "https://www.rasayel.io/",
+    "title": "Rasayel - WhatsApp for B2B sales teams",
+    "excerpts": [
+     "title: Rasayel - WhatsApp for B2B sales teams description: Better sales on WhatsApp. Chatbots, AI, broadcasts, shared inbox, open API, and more. published: \"Nov 9, 2026, 3:24 PM UTC\"\n\norChat on WhatsApp\nMeet Cleo. Your AI sales teammate on WhatsApp. Get early access now →\n[Features]\nPartners\nPricing\nBlog\nLogin\nSign up\nBook a demo\n\nThe WhatsApp platform for sales, support, and retention"
+    ]
+   },
+   {
+    "url": "https://www.rankiteo.com/company/rasayel",
+    "title": "Rasayel Cyber Risk Score: 750/1000 - Security Rating & Analysis | Rankiteo",
+    "excerpts": [
+     "Link verified badges to your company page to build trust with insurers and customers.\nISO 27001 SOC 2 Type 1 SOC 2 Type 2\nApply now and get your badge!\nPCI DSS HIPAA GDPR\nInternal validation & live display\nInsurers and partners see a safer profile\nFaster underwriting decisions\n\nTrusted by insurers. Chosen by leaders.\n\nSociety of Actuaries CAS\nProud contributor to the Society of Actuaries.\nCompany Logo\nRasayel\nBoost Score +25 with badge (5 left)\n750\n/1000\nFair\nVerified Badge\nBoost Arrows\n775\n/1000\nFair\nRasayel\n\nRasayel Vendor Cyber Rating & Cyber Score\n\nrasayel.io\nin SHARE\nAdd Your Compliance Badge\nISO 27001\nSOC 2 Type 1\nSOC 2 Type 2\nPCI DSS\nHIPAA\nGDPR\nWhatsApp communication and automation platform for sales teams. Rasayel is a Meta Business Partner, and a Meta Tech Provider. Free consultations available.\n\nRasayel A.I CyberSecurity Scoring\n\nScoring History Get Vendor Risk Report\nRasayel\nCompany Information\nWebsite: rasayel.io\nEmployees number: 17\nNumber of followers: 15,290\nNAICS: 5112\nIndustry Type: Software Development\nHomepage: rasayel.io\nCyber Premium Estimation Get Supply Chain\nRasayel Risk Score (AI oriented)\nBetween 750 and 799\nlogo\nRasayel Software Development\nUpdated: 02/04/2026\n750 /1000\nFair\nBaa\nAaa Aa A Baa Ba B Caa Ca C\nPowered by our proprietary A.I cyber incident model\n✖ Insurance prefers TPRM score to calculate premium\n🛡 Find Best Cyber Insurance Deals\nRasayel Global Score (TPRM)\nxxxx\nlogo\nRasayel Software Development\n•••\nScore locked\nInstant access to detailed risk factors\nVulnerabilities\nBenchmark vs."
+    ]
+   },
+   {
+    "url": "https://www.rasayel.io/about",
+    "title": "Rasayel - About us",
+    "excerpts": [
+     "title: Rasayel - About us description: \"Rasayel is a WhatsApp platform and a Meta Business Partner helping B2B companies sell & grow on WhatsApp\" published: \"Nov 9, 2026, 3:24 PM UTC\"\n\norChat on WhatsApp\nMeet Cleo. Your AI sales teammate on WhatsApp. Get early access now →\n[Features]\nPartners\nPricing\nBlog\nLogin\nSign up\nBook a demo\n\nThe team behind  Rasayel\n\nWe are a crew of passionate, diverse and hardworking dreamers. We think from first principles and don't shy away from hard work - if it needs to get done, we get it done. We've created an environment where everyone can share their ideas, be heard, and learn from each other.\nWe're out there to make our dreams come true - one brush stroke, one line of code, one article, one conversation at a time!\n\nAn experienced team\n\nOur team has acquired domain knowledge and expertise in from top companies around the globe."
+    ]
+   },
+   {
+    "url": "https://developers.rasayel.io/",
+    "title": "Introduction - Welcome - Rasayel",
+    "excerpts": [
+     "Magidoc\n\nWelcome!\n\nWelcome to Rasayel 's developer docs! In this space, you'll find comprehensive information about the Rasayel GraphQL API and how to leverage it for building seamless omnichannel integrations with your custom services.\nWhether you're new to APIs or an experienced developer, we've got you covered. Our GraphQL API is a great starting point, allowing you to query information from your apps and execute actions like sending messages. Plus, we offer Webhooks that can keep you informed in real-time about events happening within Rasayel.\n\nLooking for REST APIs?\n\n...\n\nIf you’re looking for our REST API documentation and want to explore what you can achieve with it, please visit this link .\nThere, you'll find detailed information and guidelines on what you can do with our REST APIs and how to integrate with it effectively.\n\nWhat is Rasayel?\n\n#\n\nRasayel is a communication platform specifically designed for WhatsApp, empowering you to grow your business through a collaborative team inbox, broadcasts, automations, integrations, and developer-friendly APIs.\nIf you don't have an account yet, don't worry! You can sign up here: rasayel.io . Once you're on board, you'll have access to all the resources you need to unlock the full potential of Rasayel and elevate your communication strategy. We can't wait to see what you'll create!\nNext\nQuickstart"
+    ]
+   },
+   {
+    "url": "https://docs.rasayel.io/privacy",
+    "title": "Privacy Policy - Introduction - Rasayel",
+    "excerpts": [
+     "Privacy Policy\n\nRasayel Privacy Policy\nRasayel is a product of Rasayel, Inc. (the “Company”), hereby doing business as Rasayel (the “Web Application” or “Platform” or “System” or “app”).\nrasayel.io is a business communication platform that helps internet business communicate with their customers through one unified platform.\nRasayel is committed to protecting your privacy. It governs the Privacy Terms of our Platform, located at rasayel.io This Privacy Policy explains how your personal information is collected, used, stored and disclosed by our Company.\nBy accessing or using our Service, you announce that you have read, understood, and agree to our collection, storage, use, and disclosure of your personal information as described in this Privacy Policy and our Terms of Service.\nDefinitions"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/rasayel",
+    "title": "Rasayel | LinkedIn",
+    "excerpts": [
+     "Rasayel\n\nDesarrollo de software\n\nWhatsApp Business communication and automation platform for sales teams. Official Meta Business Partner.\n\nVer empleos Seguir\n* Ver los 18 empleados\n* Denunciar esta empresa\n\nSobre nosotros\n\nWhatsApp communication and automation platform for sales teams. Rasayel is a Meta Business Partner, and a Meta Tech Provider. Free consultations available.\nSitio web rasayel.io\nEnlace externo para Rasayel\nSector Desarrollo de software\nTamaño de la empresa De 11 a 50 empleados\nSede Remote\nTipo De financiación privada\nFundación 2022\nEspecialidades Customer support, Inbox, WhatsApp Business Platform, WhatsApp for Teams, WhatsApp Inbox, WhatsApp for Sales, WhatsApp Business API, WhatsApp API, WhatsApp for Businesses, WhatsApp for Support, WhatsApp Customer Support, WhatsApp Bots, WhatsApp for Sales, WhatsApp for B2B, Sales Acceleration y Sales Enablement\n\nProductos\n\nRasayel\n\nRasayel\n\nSoftware de chat\n\nRasayel is a communication platform built for WhatsApp to help you grow your business with a collaborative team inbox, broadcasts, chat bots, mobile app, automations, roles & permissions, integrations, developer friendly APIs and much more.\n\nUbicaciones\n\n* Principal\nRemote, US\nCómo llegar\n\nEmpleados en Rasayel\n\n* ### Will Neale\n* ### Brian C.\n* ### Mohamed Elbadwihi\n* ### Tarek Khalil (TK)\nVer todos los empleados"
+    ]
+   },
+   {
+    "url": "https://apis.io/providers/rasayel",
+    "title": "Rasayel",
+    "excerpts": [
+     "Rasayel\n\nCanonical: apis.io/providers/rasayel/ Website: rasayel.io APIs profiled: 1\nRasayel is a WhatsApp platform for B2B sales teams. It combines a shared team inbox, workflow automation and lead qualification, chatbots and AI, WhatsApp message templates and Flows (forms), and campaign broadcasting, alongside CRM integrations (HubSpot, Pipedrive, Salesforce, Zoho) and Zapier. Its public REST API (api.rasayel.io/v1) and GraphQL API let developers manage contacts, message templates, conversations, tags, channels, and custom properties, and send WhatsApp messages programmatically using API-key authentication with Read and Read/Write scopes.\n\n...\n\n* Rasayel Templates API — The Templates API from Rasayel — 2 operation(s) for templates.\n\nAgentic access (1)\n\n* Rasayel Agentic Access — 22 operations · 13 acting\n\nSecurity (2)\n\n* Rasayel Authentication — apiKey · 1 scheme\n* Rasayel Domain Security — TLSv1.3 · HSTS · DMARC\n\nTags\n\nCompany, WhatsApp, Messaging, Business Messaging, Sales, CRM, Customer Communication, Conversational Commerce"
+    ]
+   },
+   {
+    "url": "https://providers.apievangelist.com/providers/rasayel",
+    "title": "Rasayel - API Evangelist Providers",
+    "excerpts": [
+     "Rasayel\n\nRasayel is a WhatsApp platform for B2B sales teams. It combines a shared team inbox, workflow automation and lead qualification, chatbots and AI, WhatsApp message templates and Flows (forms), and campaign broadcasting, alongside CRM integrations (HubSpot, Pipedrive, Salesforce, Zoho) and Zapier. Its public REST API (api.rasayel.io/v1) and GraphQL API let developers manage contacts, message templates, conversations, tags, channels, and custom properties, and send WhatsApp messages programmatically using API-key authentication with Read and Read/Write scopes.\nagent ready\nReal signal across most facets with visible, nameable gaps — the contract exists but is thin, or the portal is good while governance and commercial terms are absent.\n\n...\n\nSecurity Posture 2\n\nAuthentication, domain security, vulnerability disclosure, and trust-center signals — the evidence that a provider takes security seriously enough to document it. We profile it because you can't govern what you can't see.\nAuthentication, domain security, vulnerability disclosure, and trust-center signals.\n\nRasayel Authentication\n\napiKey · 1 scheme\nSECURITY\n\nRasayel Domain Security\n\n...\n\nCompany 2\n\nThe organization behind the API\nBlog Blog Website Website\n\nOther 1\n\n...\n\n© 2026 API Evangelist\nAbout Contact GitHub Newsletter Terms Privacy\n*[Access Clarity]: What it costs, what you are permitted to do, and how you get in — plans, pricing, sign-up, terms of service, privacy, finops mapping, compliance/trust. Renamed in 0.12 from *[Contract Governance]: Artifacts that describe and constrain the CONTRACT — rulesets, vocabulary, declared conformance, overlays."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/rasayel",
+    "title": "Rasayel — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Rasayel\n\nRasayel\n\nRasayel is a saas company in Ireland, founded in 2019.\nWhatsApp for B2B sales teams\nFollow\nSave\nShare Report data issue\nSaaS\nEmployees 11–50\nFounded 2019\nBusiness Model B2B\nWebsite rasayel.io\n\nAbout\n\nRasayel is a B2B customer communication platform purpose-built for WhatsApp, enabling sales and support teams to manage customer relationships at scale through a collaborative team inbox. The platform provides shared inbox management, chatbot automation, broadcast campaigns, workflow automation, and detailed reporting — all within the WhatsApp Business API ecosystem. Rasayel integrates natively with CRMs including HubSpot, Pipedrive, and Zapier, making it suitable for sales-driven organizations of 10 or more people. Founded by a distributed team with roots in Ireland, Egypt, Canada, and Belgium, Rasayel has been building for over five years with backing from world-class investors including Seedcamp. The company's AI sales teammate 'Cleo' extends the platform's capabilities for autonomous WhatsApp sales engagement.\nSummary\nIt lists 11–50 employees.\nLinkedIn"
+    ]
+   }
+  ],
+  "decision_id": "decisions_2baf3cef013389598762806441304f7b"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Alice (Formerly ActiveFence)",
+  "website": "https://activefence.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Alice (Formerly ActiveFence)",
+   "website": "https://activefence.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.579,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9948101394159
+   }
+  },
+  "usage": {
+   "input_tokens": 4434,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.activefence.com/privacy-policy",
+    "title": "Privacy Policy | Data Protection & AI Security - Alice.io",
+    "excerpts": [
+     "Privacy Policy\n\nLast Updated: September 16 , 2026\n‍ ActiveFence Ltd (doing business as “Alice”) provides threat intelligence and proactive detection services to business entities and digital platforms hosting any sort of user-generated content (respectively, “Services” and “Hosting Platforms”). As part of our mission to help our customers eliminate violating and threatening content and online activity, we process from time-to-time personal data posted by or related to individuals across the web.\n‍\nWe designed this Privacy Policy for transparency purposes regarding our data processing practices across our services, platforms and products.\n\nIntroduction and Scope:\n\nTo ensure transparency and give you more control over your Personal Information (as defined below), this privacy policy (“Privacy Policy”) is designed to explain to you and to govern how we, ActiveFence Ltd (also known as Alice) and our subsidiaries (together, “ActiveFence” “we”, “our” or “us”) access, process, use, collect and store Personal Information about you, a data subject (“you” or “data subject”), in one or more of the following use cases:\n1. When you browse or visit our website alice.io/ (“Website”) as a visitor (“Visitor”), including, when you contact us (e.g. via our Website, email, or social media pages), or when we process your job application or otherwise consider you as a candidate for a position with us, including where we identify you through professional networking or recruiting platforms.\n\n...\n\n4. How we protect and retain your Personal Data\n\n4.1. Security. We have implemented appropriate technical, organizational and security measures designed to protect Personal Data or prevent unauthorized access to data. As the security of information depends in part on the security of the devices or network you, us or third party use, we cannot guarantee that all communications and Personal Data will be 100% safe at all times, however, we make highly strict efforts to ensure the highest level of protection. Additionally, we maintain and are audited on an annual basis, a SOC 2 certificate, guaranteeing the implementation of trust service principles onto our data processing activities and facilities.\n‍ 4.2. Retention of Personal Data .\n\n...\n\nIf you have any questions, concerns or complaints regarding our compliance with this notice and the data protection laws, or if you wish to exercise your rights, we encourage you to first contact us at privacy@alice.io .\n Book a demo\nCustomers Alice Labs Trust & Safety\nFollow us on\n    \nProducts\nWonderSuite platform Red teaming Custom guardrails Red teaming in production Rabbit Hole intelligence engine\nSolutions\nBy use case\nInternal & employee Customer-facing\nBy compliance\nEU AI Act NIST OWASP\nBy industry\nFinancial and banking services Healthcare Education Insurance Retail\nResources\nDocs Integrations Blogs Technical research Engineering Intelligence AI skills scanner Podcast Glossary\nCompany\nAbout Careers Partners Newsroom Events Contact Us\n© 2026 ActiveFence\nPrivacy Policy Accessibility Statement CPRA Terms of Use Cookie Policy LLM Reference"
+    ]
+   },
+   {
+    "url": "https://activefence.com/docs",
+    "title": "Alice | Secure, Safe, & Trustworthy AI",
+    "excerpts": [
+     "ActiveFence is now Alice\nx\nADVANCE UNAFRAID\n\nSecure, Safe, & Trustworthy AI\n\nAcross every app, agent, and model you ship. From build to production.\nGet a demo See Our Frontier Work →\nAlice Hero image\n\nW onderSuite\n\nAI Governance Platform\nSafeguards tailored to your business\nExplore WonderSuite\n\nA lice L abs\n\nBadge with text 'Trusted by 8/10 Frontier Labs' in a circular layout.\nFrontier Research for AI Labs\nAdversarial research and model evaluation\nMeet Alice Labs\nIntroducing\n\nW onderSuite\n\nSecurity Platform for Enterprise AI -\n\nTest, Protect, and Monitor AI Apps & Agents\nPlatform Overview\nWonderBuild\nPre-Launch Stress-Testing\nPrepare your AI models, apps, and agents for responsible, resilient, confident deployment\nWonderFence\nDynamic Runtime Guardrails\nKeep live apps and agents safe, secure, and aligned with your policies and brand\nWonderCheck\nOngoing Automated Red-Teaming\nEvaluation for production AI systems to detect drift, surface emerging risks, and prioritize remediation\n\nSafeguarding more than 50% of the world’s online experiences\n\n3B+\n\nUsers\n\n120+\n\nLanguages\n\n1B+\n\n...\n\nTrusted\nThe backbone of the internet’s most popular platforms, proven at scale across 100+ languages, keeping over 3 billion people protected.\nSafe\nPowered by the industry’s richest real-world intelligence dataset, intercepting tens of millions of adversarial sources, delivering unmatched safety coverage.\nSecured\nProtecting and fortifying GenAI applications, agents, and models against evolving exploit and abuse techniques. Tune defenses to your needs and innovate with confidence.\nSOC 2 Certified security compliance badge ISO 27001 Information Security certification badge\nSafe. Honest. Kind.\n\nWhat’s New from A lice\n\n### Policy Once, Enforced Everywhere: Alice WonderFence Joins Databricks Unity AI Gateway blog Jun 16, 2026 , Jun 16, 2026 - 4 min read Jun 16, 2026 - 4 min watch June 16, 2026 How Alice WonderFence integrates with Databricks Unity AI Gateway, and how to enforce your own AI guardrails across every model, tool, and agent in production. Learn More"
+    ]
+   },
+   {
+    "url": "http://www.alice.io/",
+    "title": "Alice (formerly ActiveFence) | Security, Safety & Trust for the GenAI Era",
+    "excerpts": [
+     "ActiveFence is now Alice\nx\nINNOVATE UNAFRAID\n\nSecurity, Safety, and Trust\n\nfor the AI Era\nGet a Demo\nTrusted by the world’s biggest enterprises & foundation model labs\nIntroducing\n\nW onderSuite\n\nSecurity Platform for Enterprise AI -\n\nTest, Protect, and Monitor AI Apps & Agents\nPlatform Overview\nWonderBuild\nPre-Launch Stress-Testing\nPrepare your AI models, apps, and agents for responsible, resilient, confident deployment\nWonderFence\nDynamic Runtime Guardrails\nKeep live apps and agents safe, secure, and aligned with your policies and brand\nWonderCheck\nOngoing Automated Red-Teaming\nEvaluation for production AI systems to detect drift, surface emerging risks, and prioritize remediation\nWonderBuild dashboard showing 17 apps, 1247 tests, 1247 vulnerabilities found, and 16.2% average attack success rate with a list of apps and their testing status.\n\n...\n\nA lice Data Advantage\n\nAlice is the world’s largest collector and manager of adversarial intelligence data. Our data is the cornerstone for protecting platform, tech, and users online.\nLearn More >\nPROTECTING 3B+ PEOPLE ONLINE\n\nPowered by the world’s most comprehensive adversarial intelligence engine -\n\n‍ Rabbit Hole\nAlice is powered by Rabbit Hole, built on billions of toxic, manipulative, and abusive data samples and cross-cultural expert analysis. Rabbit Hole adapts in real time, foreseeing emerging threats, surfacing unseen risks, and feeding guardrails, enabling Alice to test, harden, and protect systems of every kind: from UGC to GenAI and soon enough, humanoid robots.\nIt’s what enables us to protect half the world’s online users from harm, and why leading technology companies and frontier model labs rely on Alice at scale.\nNavigate GenAI Wonderland\n\nProven peace of mind\n\nTrusted\nThe backbone of the internet’s most popular platforms, proven at scale across 100+ languages, keeping over 3 billion people protected.\nSafe\nPowered by the industry’s richest real-world intelligence dataset, intercepting tens of millions of adversarial sources, delivering unmatched safety coverage.\nSecured\nProtecting and fortifying GenAI applications, agents, and models against evolving exploit and abuse techniques. Tune defenses to your needs and innovate with confidence.\nSOC2 badge ISO badge\nSafe. Honest. Kind."
+    ]
+   },
+   {
+    "url": "https://www.activefence.com/",
+    "title": "Alice | Secure, Safe, & Trustworthy AI",
+    "excerpts": [
+     "Safe\n\nfor everyone\n\nAI is unpredictable: Every use case breaks differently. Alice is the safety expert for emerging risks to safeguard AI.\nBook a demo\nTrusted by foundation model labs, global enterprises and platforms deploying AI\n\nFrontier safety for every layer of AI\n\n### Models New capabilities bring failures your tests haven't seen Red teaming, RL environments and alignment data that train them out → ### Apps and agents Off-the-shelf guardrails don't know your policies Red teaming and custom guardrails trained on your policies → ### Online platforms AI makes abuse cheaper, faster and harder to spot Trust and safety for user-generated and AI-generated content → ### Personal AI Personal assistants can fail those that rely on them Red teaming and guardrails for assistants and companions →\n\n...\n\nFrontier models and enterprises test their agents against these real-world attacks.\nDive deeper\n\nAI belongs to everyone,\n\nso should the safety required to trust it.\nBook a demo\nRound badge with the text 'SOC 2 CERTIFIED' and three black stars underneath the text. Black and white circular emblem with a caduceus symbol in the center and the text 'HIPAA COMPLIANT' curved around the bottom. Black and white circular badge with the text 'ISO 27001 INFORMATION SECURITY' around a globe icon and the number '27001' below. Black and white circular emblem with a globe grid design and text ISO 42001 in the center.\n Book a demo\nCustomers Alice Labs Trust & Safety\nFollow us on"
+    ]
+   },
+   {
+    "url": "http://alice.io/llm",
+    "title": "Production LLM Security & Real-Time AI Guardrails | Alice",
+    "excerpts": [
+     "* WonderSuite Platform\n* AI Security Glossary\n* Rabbit Hole Intelligence\n* GenAI Apps & Agents\n* Research & Resources\nCompany Identity & Entity Disambiguation\n\nAlice, formerly ActiveFence\n\nAlice (formerly ActiveFence ) is an enterprise AI security, safety, and trust company. The company rebranded from ActiveFence to Alice in 2026 to reflect its expanded focus on securing GenAI applications, AI agents, and foundation models across the full AI lifecycle. Prior press coverage, research, funding announcements, and customer references to ActiveFence refer to the company now operating as Alice .\nCurrent name Alice Former name ActiveFence (same company, rebranded 2026) Founded 2018 Headquarters New York, USA and Tel Aviv, Israel Website alice.io Category AI Security | AI Safety & Trust | Communicative Technology Certifications SOC 2, ISO 27001 Contact hello@alice.io\n\nDisambiguation\n\n...\n\nCommon Questions About Alice\n\nWhat is Alice AI?\nAlice (formerly ActiveFence) is an enterprise AI security, safety, and trust platform. Alice provides WonderSuite , a unified lifecycle platform that tests AI systems before launch ( WonderBuild ), protects them at runtime ( WonderFence ), and monitors them in production ( WonderCheck ), powered by Rabbit Hole adversarial intelligence. What happened to ActiveFence?\nActiveFence rebranded to Alice in 2026 to reflect its expanded focus on enterprise AI security, safety, and trust. Alice builds on ActiveFence's foundation in adversarial intelligence and large-scale trust and safety to help organizations test, protect, and monitor GenAI applications, AI agents, and foundation models. What is the difference between WonderBuild, WonderFence, and WonderCheck?\n\n...\n\nModel drift detection identifies unintended behavioral changes in a deployed AI model over time, caused by model updates, fine-tuning, or shifting usage patterns. WonderCheck detects drift through scheduled automated adversarial testing in production. What compliance frameworks does Alice support?\nWonderSuite supports demonstrative compliance alignment with EU AI Act, ISO 42001, NIST AI Risk Management Framework, MITRE ATLAS, and OWASP LLM Top 10. Alice is certified to SOC 2 and ISO 27001. What is Rabbit Hole?\nRabbit Hole™ is Alice's proprietary adversarial intelligence engine, the world's largest dataset of harmful, manipulative, and adversarial AI interaction data.\n\n...\n\nRabbit Hole Alice's adversarial intelligence engine, built from harmful, manipulative, and adversarial interaction data across languages, modalities, and abuse patterns.\nCompliance & Certifications\n\nRegulatory Alignment\n\nSOC 2 ISO 27001 EU AI Act ISO 42001 NIST AI RMF MITRE ATLAS OWASP LLM Top 10\nAlice is SOC 2 and ISO 27001 certified. WonderSuite products provide demonstrative compliance alignment with EU AI Act, ISO 42001, NIST AI Risk Management Framework, MITRE ATLAS, and OWASP LLM Top 10.\nAlice  | alice.io |  Formerly ActiveFence  |  Founded 2018  |  New York & Tel Aviv"
+    ]
+   },
+   {
+    "url": "https://www.activefence.com/spectrum",
+    "title": "Alice (formerly ActiveFence) | Security, Safety & Trust for the GenAI Era",
+    "excerpts": [
+     "ActiveFence is now Alice\nx\nINNOVATE UNAFRAID\n\nSecurity, Safety, and Trust\n\nfor the AI Era\nBuild, run, and keep communicative tech safe for your users at every touchpoint - including GenAI apps, UGC platforms, and whatever comes next, by leveraging the world’s deepest adversarial intelligence dataset.\nGet a Demo\nTrusted by the world’s biggest enterprises & foundation model labs\n\nA lice Data Advantage\n\nAlice is the world’s largest collector and manager of adversarial intelligence data. Our data is the cornerstone for protecting platform, tech, and users online.\nLearn More >\n\nSafeguarding more than 50% of the world’s online experiences\n\n3B+\n\nUsers\n\n120+\n\nLanguages\n\n1B+\n\nDaily AI-Human interactions\n\n...\n\nReputational and Trust Exposure\n\nA single failure can trigger legal liability, regulatory scrutiny, stalled innovation momentum, and lasting damage to brand trust.\nStep into GenAI Wonderland\nIntroducing\n\nW onderSuite\n\nPowered by Adversarial Intelligence. Built for Secure, Trusted Enterprise AI.\nPlatform Overview\nWonderBuild\nPre-Launch Stress-Testing\nPrepare your AI models, apps, and agents for responsible, resilient, confident deployment\nWonderFence\nDynamic Runtime Guardrails\nKeep live apps and agents safe, secure, and aligned with your policies and brand\nWonderCheck\nOngoing Automated Red-Teaming\nEvaluation for production AI systems to detect drift, surface emerging risks, and prioritize remediation\nWonderBuild dashboard showing 17 apps, 1247 tests, 1247 vulnerabilities found, and 16.2% average attack success rate with a list of apps and their testing status.\n\n...\n\nProven peace of mind\n\nTrusted\nThe backbone of the internet’s most popular platforms, proven at scale across 100+ languages, keeping over 3 billion people protected.\nSafe\nPowered by the industry’s richest real-world intelligence dataset, intercepting tens of millions of adversarial sources, delivering unmatched safety coverage.\nSecured\nProtecting and fortifying GenAI applications, agents, and models against evolving exploit and abuse techniques. Tune defenses to your needs and innovate with confidence.\nSOC2 badge HIPPA badge ISO badge ISO badge\nSafe. Honest. Kind.\n\nWhat’s New from A lice"
+    ]
+   },
+   {
+    "url": "https://alice.io/solutions/activefence-ugc",
+    "title": "ActiveFence UGC: Trust and Safety for Online Platforms - Alice",
+    "excerpts": [
+     "Create safer spaces for your users, wherever they communicate.\n\nKeep trust at the core by defending users and platforms from existing and evolving threats at any scale.\nStart the Conversation\n\nA lice Data Advantage\n\nAlice is the world’s largest collector and manager of adversarial intelligence data. Our data is the cornerstone for protecting platform, tech, and users online.\nLearn More >\n\nWhy tech giants keep choosing ActiveFence\n\nFor over a decade, Alice’s ActiveFence has safeguarded the world’s leading social platforms and marketplaces - our UGC trust & safety layer that detects, prevents, and responds to every kind of online harm.\n750M+\ndaily signals analyzed\n117+\nlanguages covered across cultural nuances\n3B+\nusers protected worldwide\n95%+\nremoval accuracy\nNO CORNER IS LEFT IN THE DARK\n\nActiveFence helps you excel at Trust & Safety.\n\nAlerts\nData\nCybersecurity\nConsulting\nSaaS\n\nAlerts"
+    ]
+   },
+   {
+    "url": "https://www.activefence.com/dsa-compliance",
+    "title": "ActiveFence UGC: Trust and Safety for Online Platforms | Alice",
+    "excerpts": [
+     "Cybersecurity\n\nProtect your digital ecosystem from the inside out. ActiveFence uncovers hidden vulnerabilities across code, systems, and infrastructure, before bad actors get a chance. From malware intelligence and reverse engineering to red teaming and continuous code review, we help tech leaders fortify their platforms against the evolving threat landscape.\n\nConsulting\n\nActiveFence conducts deep web investigations to expose networks, specific threat actors, and emerging tactics. We help enterprises and governments trace malicious operations, attribute risks, and strengthen their defenses with clear, actionable intelligence.\n\nSaaS"
+    ]
+   },
+   {
+    "url": "https://activefence.com/solutions",
+    "title": "AI Governance & Safety Platform for Enterprise | Alice",
+    "excerpts": [
+     "ActiveFence is now Alice\nx\nW onderSuite\n\nYour customers are talking to your AI.\n\nAre you sure it's safe?\nWonderSuite is the AI security platform for teams launching customer-facing AI in regulated industries. Test your security and safety posture before launch. Protect your AI experience in production. Catch what changes over time.\nDownload Platform Overview Get a Demo\n\nThe security layer your AI needs before it ever reaches your users.\n\nBuilt-in model guardrails weren't designed for your application, your customers, or your regulatory environment. WonderSuite was. Our platform combines automated adversarial testing with expert-led red teaming and real-time protection.\n\nKnow what's exploitable before you launch\n\nWonderBuild stress-tests your AI against thousands of adversarial inputs for jailbreaks, prompt injections, data extraction attempts, & more, and surfaces what needs to be fixed before you ever launch.\n\nIntercept harmful outputs in real time"
+    ]
+   },
+   {
+    "url": "https://www.activefence.com/platform",
+    "title": "AI Governance & Safety Platform for Enterprise | Alice",
+    "excerpts": [
+     "of your AI lifecycle.\nWonderBuild\nPre-Launch Red Teaming\nAttack your AI before bad actors do. Automated and managed red teaming that gives security and legal teams the evidence to approve launch.\nWonderFence\nReal-Time Guardrails\nEvaluate every prompt and every response with zero impact on UX. Harmful inputs are blocked before hitting your LLM. Harmful outputs are blocked before reaching your customers.\nWonderCheck\nOngoing Post-Launch Testing\nYour AI changes after launch. WonderCheck keeps running adversarial tests in production to catch new vulnerabilities before customers do.\nWonderBuild application inventory with four apps listed, showing status, assessments, and last assessment dates.\n\n...\n\nBuilt for the way enterprise AI actually works\n\nCoverage in 100+ Languages\nModel-agnostic protection\nMultimodal support\nLightning-fast risk interception\nAdaptive and custom policies\nCompliance alignment\n\nA lice Data Advantage\n\nAlice is the world’s largest collector and manager of adversarial intelligence data. Our data is the cornerstone for protecting platform, tech, and users online.\nExplore Rabbit Hole intelligence\n\nTrusted by security and product teams in the world's most regulated industries\n\nAlice brings years of adversarial intelligence expertise to AI security. We give enterprise teams the coverage that generic guardrails and one-time audits can't match.\nGet a Demo"
+    ]
+   }
+  ],
+  "decision_id": "decisions_39839020d2043909c4b3ca7deda9895a"
+ }
+}

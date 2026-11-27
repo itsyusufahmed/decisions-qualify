@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "SiMa.ai",
+  "website": "https://sima.ai",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiMa.ai",
+   "website": "https://sima.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.575,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.33636937096368563
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.5993193460779858
+   }
+  },
+  "usage": {
+   "input_tokens": 3122,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://sima.ai/careers",
+    "title": "Careers - SiMa AI",
+    "excerpts": [
+     "SiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\n\n...\n\nIf you thrive on hard problems and want to see your work deployed across the wide array of autonomous systems, you belong here.\nAbout SiMa.ai\nOur DNA\n\nPeople join— and stay —to help drive our innovative approach to scale physical AI .\n\n01.\n\nEnd-to-End Ownership\n\nWe tackle complex challenges alongside the industry's top talent, with full ownership of hardware and software development from concept through production.\n02.\n\nManiacal Execution\n\n...\n\nEnd-to-end ownership of the most innovative software and silicon platform for physical AI. From concept through deployment with tier 1 customers, come join the best technologists in the industry."
+    ]
+   },
+   {
+    "url": "https://www.thejobsmap.com/company/sima-ai",
+    "title": "SiMa.ai Jobs & Careers (28 Open Roles) | TheJobsMap",
+    "excerpts": [
+     "As of November 21, 2026, SiMa.ai has 28 open roles in 2 cities.\nsima.ai LinkedIn @SiMa_Inc\nSee 28 open roles\nHiring in 2 cities\n28 Open roles\n\nAbout SiMa.ai\n\n...\n\nIs SiMa.ai hiring right now? Yes. SiMa.ai has 28 open roles listed as of November 21, 2026.\nWhere is SiMa.ai hiring? SiMa.ai is hiring in 2 cities. The most open roles are in San Jose (16) and Bengaluru (12).\nWho leads SiMa.ai? Krishna Rangasayee, Founder, CEO & Board Member, is at the top of SiMa.ai's org chart.\nHow do I apply for a job at SiMa.ai? Pick a role on SiMa.ai's TheJobsMap page and select Apply. Every listing links to the original posting on SiMa.ai's own careers site, so you apply directly with the employer.\nHiring at SiMa.ai?\nPost a role on TheJobsMap for a flat $99."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/sim",
+    "title": "Sim careers: 10 open roles, pay from $150k | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Sim\nSim\nAI native Y Combinator\n\nSim careers\n\nOfficial careers page: jobs.ashbyhq.com/sim ↗\nSim is hiring: 10 open roles as of November 23, 2026, none listed as remote, 50% of them entry level. Posted pay runs $150k–$250k. The roles ask most for AI agents, React and TypeScript.\n\n...\n\nSales & business development 3 open\nFounding Sales San Francisco Founding Account Executive San Francisco Founding Account Executive San Francisco\nMore open roles\n\n...\n\n11-50\nRemote roles\n0%\nOpen roles Salary FAQ\n10 open\n\nOpen roles at Sim\n\nChecked on Sim’s careers page Nov 23, 2026\nSim Founding Sales Sim San Francisco Founding Sales San Francisco $100k–$110k 2w ago Sim Forward Deployed Engineer Sim San Francisco Forward Deployed Engineer San Francisco $190k–$250k 8w ago Sim"
+    ]
+   },
+   {
+    "url": "https://jobspipe.dev/hiring/sima.ai",
+    "title": "SiMa.ai Careers & Jobs: 27 Open Roles (Nov 2026) - JobsPipe",
+    "excerpts": [
+     "title: \"SiMa.ai Careers & Jobs: 27 Open Roles (Nov 2026)\" description: \"SiMa.ai has 27 open jobs as of 18 Nov 2026, with 4 added in the last 30 days. The company employs about 245 employees and is headquartered in San Jose, United\" canonical: https://jobspipe.dev/hiring/sima.ai\n\nSiMa.ai Careers & Jobs: 27 Open Roles (Nov 2026)\n\n...\n\nSiMa.ai has 27 open jobs as of 18 Nov 2026, with 4 added in the last 30 days. The company employs about 245 employees and is headquartered in San Jose, United States.\n\n...\n\n* Headquarters: San Jose, United States\n* Industry: Electronics manufacturing\n* LinkedIn: https://www.linkedin.com/company/sima-ai\n* Advertised pay (median): $250,453 (p25 $171,700, p75 $259,850, 13 postings)\n* As of: 18 Nov 2026\n\nHiring trend\n\n* Month | New postings\n* 2026-06 | 0\n* 2026-07 | 0\n* 2026-08 | 1\n* 2026-09 | 8\n* 2026-10 | 16\n* 2026-11 | 2\n\nWhat SiMa.ai is hiring for\n\n* Cut | Open roles\n* Engineering | 16"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/sima-ai",
+    "title": "SiMa.ai — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "SiMa.ai is a startup that operates in the technology sector, specifically in the field of machine learning (ML).\n\n...\n\nThe company's product is built on its own MLSoC (Machine Learning System on Chip) silicon, a type of computer chip designed specifically for machine learning tasks. This chip is designed to be used in edge computing, which is a type of computing that takes place close to the source of the data, rather than in a centralized data-processing warehouse. This can reduce latency and increase speed.\nSiMa.ai's business model is based on selling its MLSoC silicon and providing access to its no-code ML development platform.\n\n...\n\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 235\nOpen positions 11\nDealroom signal 84.4 /100"
+    ]
+   },
+   {
+    "url": "https://sima.ai/our-story/",
+    "title": "Our Story - SiMa AI",
+    "excerpts": [
+     "Scaling Physical AI across robotics, drones, automotive, and beyond.\n“We believe Physical AI will define the next decade of computing.”\nKrishna Rangasayee — CEO and Founder, SiMa.ai\nCompany One Pager\nSiMa.ai — The Future of Physical AI\nWe started SiMa.ai with a conviction: that the next era of AI wouldn't be won in the cloud, but at the edge — in the machines that see, move, and act in the physical world. That belief has driven every decision we've made since 2018.\nToday, from our headquarters in San Jose to offices across eight countries, a team of silicon architects, ML researchers, and systems engineers is turning that conviction into the platform physical AI is built on.\nOur Journey\n\nFrom Thesis to Industry Leader\n\nGovernance\n\nBoard of Directors\n\nMoshe Gavrielov\n\nMoshe Gavrielov\n\nChairman\nKrishna Rangasayee\n\nKrishna Rangasayee\n\nFOUNDER & CEO, SiMa.ai\nHarry Kroeger"
+    ]
+   },
+   {
+    "url": "https://careers.wing.vc/companies/sima-ai/jobs/86489276-sr-manager-sales-revenue-operations-ai2507-san-jose-california",
+    "title": "Sr. Manager - Sales & Revenue Operations (AI2507) San Jose, California @ SiMa.ai | Wing Venture Capital Job Board",
+    "excerpts": [
+     "Search jobs Explore companies Join talent network Talent\nMy job alerts\n\nSr. Manager - Sales & Revenue Operations (AI2507) San Jose, California\n\nSiMa.ai\nSiMa.ai\nThis job is no longer accepting applications\nSee open jobs at SiMa.ai. See open jobs similar to \"Sr. Manager - Sales & Revenue Operations (AI2507) San Jose, California\" Wing Venture Capital.\nSales & Business Development, Operations\nSan Jose, CA, USA\nUSD 195k-235k / year + Equity\nPostedon Jul 16, 2026\n\nDescription\n\nJob Title: Sr. Manager – Sales & Revenue Operations\nJob Location: San Jose, CA (This position requires a full-time, on-site presence in our San Jose, CA office)\nJob ID: AI2507\nJob Description:\nompany: SiMa.ai is the software-centric, embedded edge machine learning system-on-chip (MLSoC) company. SiMa.ai delivers ONE Platform for Edge AI that flexibly adjusts to any framework, network, model, sensor, or modality."
+    ]
+   },
+   {
+    "url": "https://careers.wing.vc/companies/sima-ai/jobs/87921884-sr-engineer-ai-ml-apps-engineering-ai2525-san-jose-california",
+    "title": "Sr. Engineer, AI/ML Apps Engineering (AI2525) San Jose, California @ SiMa.ai | Wing Venture Capital Job Board",
+    "excerpts": [
+     "Search jobs Explore companies Join talent network Talent\nMy job alerts\n\nSr. Engineer, AI/ML Apps Engineering (AI2525) San Jose, California\n\nSiMa.ai\nSiMa.ai\nThis job is no longer accepting applications\nSee open jobs at SiMa.ai. See open jobs similar to \"Sr. Engineer, AI/ML Apps Engineering (AI2525) San Jose, California\" Wing Venture Capital.\nSoftware Engineering, Data Science\nSan Jose, CA, USA\nUSD 120,800-193,300 / year + Equity\nPostedon Jul 29, 2026\n\nDescription\n\nJob Title: Sr. Engineer, AI/ML Apps Engineering\nJob Location: San Jose, CA (This position requires a full-time, on-site presence in our San Jose, CA office)\nJob ID: AI2525\nJob Description:\nSiMa.ai is seeking a Senior Applications Engineer to work closely with strategic customers building next-generation robotics, autonomous systems, industrial automation, drones, and edge AI solutions."
+    ]
+   },
+   {
+    "url": "https://sima.ai/robotic",
+    "title": "Robotics - SiMa AI",
+    "excerpts": [
+     "* Newsroom\n* Blogs\n* Events\n* Partners\n* Resources\nResources\n* Developer Center\n* Model Browser\n* Contact Us\n* Buy\nSiMa.ai in Robotics\n\nFrom Perception to\n\nAction, On-Device .\nSiMa.ai enables a new class of intelligent robots — from autonomous mobile platforms to humanoid systems — with real-time on-device AI inference under 10W.\nGet Started Today\nCustomer and Partner Stories\nVirya Autonomous Technologies\nAutonomous Mobile Robots STIGA S.p.A.\nAutonomous Robotic Lawn Mowers\nCustomer/Partner Story\n\nApplications\n\nAutonomous Mobile Robots\n\n...\n\n* Multi-sensor fusion: LiDAR, cameras, and IMU on one chip\n* Compact, fanless platforms for indoor and outdoor deployment\nWhy SiMa.ai\n\n...\n\nConversational HMI\n\nConversational HMI\n\nConversational HMI\n\nWe Enable\n* On-device LLM inference for operator guidance and Q&A\n* Voice and text interfaces without cloud connectivity"
+    ]
+   },
+   {
+    "url": "https://siliconvalleyinvestclub.com/companies/sima/",
+    "title": "SiMa AI — founder & CEO Krishna Rangasayee · $1.45B",
+    "excerpts": [
+     "Companies Data · Company profile\nSiMa AI logo\n\nSiMa AI\n\nDownload PDF\nSiMa.ai builds purpose-built silicon and software for Physical AI inference at the edge.\nFounded 2018 HQ San Jose, California Employees 200 Website sima.ai\nPhysical AI Edge AI Semiconductors Machine learning Robotics\nSiMa AI — video\nFounded 2018\nLast-round valuation (Sep 28, 2026) $1.45B\nTotal raised $573M\nHeadquarters San Jose, California\nEmployees 200\nOverview\nSiMa.ai, legally SiMa Technologies, Inc., develops purpose-built silicon and software for machine learning and Physical AI inference at the edge.\n\n...\n\nMLSoC and Modalix Purpose-built machine-learning systems-on-chip for low-power edge inference, including the Modalix SoM and development kit.\n\n...\n\nSee the company careers page for current openings."
+    ]
+   }
+  ],
+  "decision_id": "decisions_81c74f796c10eae119fda022eca92460"
+ }
+}

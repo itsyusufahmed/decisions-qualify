@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Dengage",
+  "website": "https://dengage.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Dengage",
+   "website": "https://dengage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.647,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5450104576769282
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.02340516036377897
+   }
+  },
+  "usage": {
+   "input_tokens": 3071,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://dengage.zohorecruit.com/jobs/Careers/609095000014987032/Business-Development-Representative-Lebanon",
+    "title": "D·engage - Business Development Representative- Lebanon in Beirut",
+    "excerpts": [
+     "Accept all Decline non-essential\nD·engage | Full time\n\nBusiness Development Representative- Lebanon\n\nBeirut, Lebanon | Posted on 08/31/2026\nI'm interested Share job via email\nShare this job with your network * \n* \n* \n* \n* \n* \n* Job listing\n* Job details\n\nJob Information\n\n* Department Name Sales\n* Date Opened 08/31/2026\n* Job Type Full time\n* Industry Sales Development\n* Work Experience 4-5 years\n* City Beirut\n* State/Province Baalbek-Hermel\n* Country Lebanon\n* Zip/Postal Code 1100\n\nJob Description\n\n...\n\nWe’re looking for a motivated, results-driven Business Development Representative (BDR) to join our growing SaaS sales team. As the first point of contact with potential customers, you’ll generate pipeline by finding prospects, engaging decision-makers, and qualifying opportunities for the Account Executive (AE) team. Ideal for someone curious, resilient, and passionate about technology and sales."
+    ]
+   },
+   {
+    "url": "https://www.founditgulf.com/job/business-development-representative-ksa-dengage-saudi-arabia-64811319",
+    "title": "Business Development Representative-KSA with 2 - 3 Years of Experience at Dengage in Saudi Arabia,Riyadh | Position Closed",
+    "excerpts": [
+     "Login Register\nDengage\nBusiness Development Representative-KSA\nDengage\nApply Now\nDengage\n\nBusiness Development Representative-KSA\n\nDengage\n2-3 Years\nNot Disclosed\nSaudi Arabia, Riyadh\nThis job is no longer accepting applications\n\nJob Description\n\nD•Engage is a multinational SaaS company dedicated to delivering innovative solutions that drive digital engagement and enhance customer experiences.\n\n...\n\nWe’re looking for a motivated, results-driven Business Development Representative (BDR) to join our growing SaaS sales team.\n\n...\n\n* Research accounts and signals — study each company’s CRM marketing, martech stack, news, and the decision-maker’s activity to craft a relevant angle.\n\n...\n\n* Follow up and convert — nurture leads, answer questions, handle objections, and book qualified meetings for the AE team."
+    ]
+   },
+   {
+    "url": "https://dengage.zohorecruit.com/jobs/Careers",
+    "title": "Careers at D•engage",
+    "excerpts": [
+     "Your Future Begins Here\n\nJoin the D•engage Team: Innovate, Collaborate, and Grow with Us\n\nExplore exciting opportunities at D•engage and be part of a dynamic, forward-thinking team. At D•engage, we value innovation, collaboration, and growth. Start your career journey with us today and contribute to cutting-edge projects in a supportive and inspiring environment. Join us in shaping the future of marketing software.\nView Openings\n\nJoin us\n\nCurrent Openings\nFilter by All\n\nFinance 1 Job\n\n* Full time\n\nVP- Global Finance.\n\nLahore, Pakistan\n\nTechnology 1 Job\n\n* Contract\n\nSoftware Engineering Intern- Pakistan\n\nIslamabad, Pakistan\n* Visit website\n* Terms of use\n* Privacy Policy\n* Manage cookies\nPowered by"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/dengage",
+    "title": "Dengage | LinkedIn",
+    "excerpts": [
+     "* ### SmartMessage Technology, Information and Internet İstanbul , Ümraniye\n* ### Contour Software IT Services and IT Consulting Karachi, Sindh\n* ### Edge Human Resources Services Mountain View, CA\nShow more similar pages Show fewer similar pages\n\nBrowse jobs\n\n* ### Human Resources Specialist jobs 34,340 open jobs\n* ### System Administrator jobs 51,093 open jobs\n* ### Cyber Security Specialist jobs 20,744 open jobs\n* ### Human Resources Business Partner jobs 19,788 open jobs\n* ### Recruiter jobs 243,016 open jobs\n* ### Specialist jobs 768,666 open jobs\n* ### Human Resources Manager jobs 31,339 open jobs\n* ### Intern jobs 71,196 open jobs\n\n...\n\n* ### Project Manager jobs 253,048 open jobs\n* ### Sales Specialist jobs 129,703 open jobs\n* ### Talent Acquisition Specialist jobs 20,363 open jobs\n* ### Assistant jobs 711,811 open jobs"
+    ]
+   },
+   {
+    "url": "https://jobs.graduate.nl/companies/engaige/jobs/97264985-sales-development-representative-sdr",
+    "title": "Sales Development Representative (SDR) @ Engaige | Graduate Ventures Job Board",
+    "excerpts": [
+     "Sales Development Representative (SDR)\n\nEngaige\nEngaige\nSales & Business Development·Full-time\nUtrecht, Netherlands\nEUR 36k-48k / year\nPostedon Oct 16, 2026\nApply now\nAll open positions\nSales\n\nSales Development Representative (SDR)\n\nFirst step in our sales process: build the pipeline, qualify the brands worth talking to, and grow into an Account Executive role.\nApply for this role\nUtrecht, The Netherlands Full-time\n\nAbout Engaige\n\nE-commerce brands drown in repetitive support tickets while their teams burn out on the same questions, over and over.\n\n...\n\nCompanies like MR MARVIS, All4Running, Dore & Rose, Baskèts and Otrium already run on Engaige, and we are growing fast, expanding internationally.\n\nAbout the role\n\nAs an SDR, you are the first step in our sales process. You are responsible for generating and qualifying new leads, and booking qualified meetings for our Account Executives."
+    ]
+   },
+   {
+    "url": "https://jobs.workable.com/view/9EUGhzvgbZDxbD1pKTsj14/sales-development-representative-in-charlotte-at-engagetech",
+    "title": "Sales Development Representative | EngageTech | Jobs by Workable",
+    "excerpts": [
+     "We empower SDRs and Sales Teams to connect with prospects more effectively—helping businesses accelerate growth and build high-qu... title: Sales Development Representative | EngageTech | Jobs by Workable image: https://workablehr.s3.amazonaws.com/uploads/account/open_graph_logo/578400/social\n\n{\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"title\":\"Sales Development Representative\",\"description\":\"<p>🚀 About EngageTech</p><p>EngageTech is an award-winning international tech organisation transforming the B2B prospecting process.\n\n...\n\nSmall Companies to Work For.</p><p></p><p>💼 About The Role</p><p>As an SDR at EngageTech, you’ll sit at the top of the sales funnel, helping drive new business opportunities for our clients.\n\n...\n\nprovided</li></ul></ul>\",\"identifier\":{\"@type\":\"PropertyValue\",\"name\":\"id\",\"value\":\"4637d8c3-560c-4843-a3de-cb44914dfd6b\"},\"datePosted\":\"2023-11-01T10:22:04.000Z\",\"employmentType\":\"FULL_TIME\",\"hiringOrganization"
+    ]
+   },
+   {
+    "url": "https://letsengaige.com/careers/sales-development-representative",
+    "title": "Sales Development Representative (SDR) | Careers | Engaige",
+    "excerpts": [
+     "WISMO Damaged & missing items Subscriptions Product advice Refunds & returns\nAll open positions\nSales\n\nSales Development Representative (SDR)\n\nFirst step in our sales process: build the pipeline, qualify the brands worth talking to, and grow into an Account Executive role.\nApply for this role\nUtrecht, The Netherlands Full-time\n\nAbout Engaige\n\nE-commerce brands drown in repetitive support tickets while their teams burn out on the same questions, over and over.\nEngaige builds AI that automates 70 to 90% of those requests, integrated with Shopify, ERP, WMS and returns platforms, so support teams can focus on what actually needs a human.\n\n...\n\nAs an SDR, you are the first step in our sales process. You are responsible for generating and qualifying new leads, and booking qualified meetings for our Account Executives."
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\nWith Aerovy, OEMs:\n* Launch an AI ecosystem for their hardware: branded apps a manufacturer puts in front of its own customers, from the app that comes with the machine to connected services and subscription tiers\n\n...\n\n* Write down what works so the next BDR starts from your process.\nJob Requirements\n* 1 to 3 years in a BDR, SDR, or sales support role selling B2B software, or a track record of persistent, organized outreach from another field."
+    ]
+   },
+   {
+    "url": "https://www.fivex.com/careers/sales-development-representative",
+    "title": "Sales Development Representative | Careers | FiveX",
+    "excerpts": [
+     "Back to careers\nCareers at FiveX\n\nSales Development Representative (BDR/SDR) - SaaS & E-commerce\n\nOwn the first steps of the sales process: find target accounts, follow up qualified leads, open conversations and help ecommerce teams understand where FiveX fits.\ninfo@fivex.com?subject=Application%20%E2%80%94%20FiveX%20%E2%80%94%20Sales%20Development%20Representative%20(BDR%2FSDR)%20-%20SaaS%20%26%20E-commerce All open roles\nLocation Amsterdam\nTeam Sales\nType Full-Time\nSalary 34K - 46K + Bonus / Year\n\nAbout the role\n\nFiveX sells into ecommerce operators whose calendars are crowded, marketplace leads, commercial directors and agencies juggling catalogs and profitability pressure.\nYou create disciplined pipeline motion: research, outreach, thoughtful follow-up and crisp qualification so account executives spend time on real opportunities."
+    ]
+   }
+  ],
+  "decision_id": "decisions_aa7f89f6c78609ca30c575674f1e266a"
+ }
+}

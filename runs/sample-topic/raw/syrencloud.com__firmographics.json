@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Syren",
+  "website": "https://syrencloud.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Syren",
+   "website": "https://syrencloud.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:00-05:00",
+ "http_status": 200,
+ "latency_s": 0.55,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9969349373989584,
+     "canada": 0.0004299787883963504,
+     "united_kingdom": 6.174947139433488e-05,
+     "germany": 3.468695732891335e-05,
+     "france": 2.5061897847875016e-05,
+     "netherlands": 3.295435106062823e-05,
+     "israel": 8.540338219864333e-05,
+     "india": 0.001688836377061279,
+     "australia": 3.755113964782919e-05,
+     "singapore": 3.114279173353643e-05,
+     "other": 0.0003406372378875993,
+     "unknown": 0.0002970602064848637
+    },
+    "confidence": 0.9966562953443183
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0003763516203972824,
+     "51_200": 0.0027263991702990366,
+     "201_1000": 0.9656057436902673,
+     "1001_plus": 0.0008316070688935278,
+     "unknown": 0.030459898450142887
+    },
+    "confidence": 0.957007179612834
+   }
+  },
+  "usage": {
+   "input_tokens": 2873,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://syrencloud.com/who-we-are/",
+    "title": "About Syren - Leading Supply Chain Optimization Solution",
+    "excerpts": [
+     "We’re committed to the transformation of supply chains and commercial operations with AI-powered insights to drive efficiency, collaboration, and resilience for businesses worldwide.\n\nOur Vision\n\nTo empower enterprises with data-driven commercial intelligence and seamless supply chain operations, fully optimized for efficiency, collaboration, and resilience.\n\nOur Mission\n\nTo leverage advanced AI-driven technologies to deliver data-driven commercial intelligence and seamless supply chain processes at every tier, enhancing efficiency, collaboration, and resilience to drive superior business performance.\n\nShape the future of supply chain and commercial innovation with us\n\nTalk to our team\n\nMeet Our Leaders\n\nFounder\nKiran Meduri\nFOUNDER & CEO\nCoFounder\nVasim M\nCO-FOUNDER & COO\nSyren Logo\n\nSmarter Decisions\n\nPowered By AI Agents\nISO 27001:2013 Service Organization GDPR Health Insurance Portability & Accountability"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/syrencloud",
+    "title": "Syren | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nSyren’s cover photo\n\nSyren\n\nBusiness Consulting and Services\n\nBellevue, Washington 46,637 followers\n\nSmarter Decisions Powered By AI Agents\n\nSee jobs Follow\n* View all 392 employees\n* Report this company\n\nAbout us\n\nSyren is a data & AI solutions provider focused on closing the last-mile gap between enterprise data and business outcomes. Headquartered in Bellevue, Washington, Syren takes an industry-first, outcome-driven approach, helping clients across BFSI, manufacturing, technology, media, CPG, and retail modernize their data foundations and move from AI experimentation to enterprise-scale execution. Syren is a Databricks partner across North America, APAC, and India, and holds ISO 27001, SOC 2, and GDPR/HIPAA certifications, with development centers across the US and India serving Fortune 100 clients across these industries.\n\n...\n\nWebsite https://syrencloud.com\nExternal link for Syren\nIndustry Business Consulting and Services\nCompany size 501-1,000 employees"
+    ]
+   },
+   {
+    "url": "http://syrencloud.com/",
+    "title": "Agentic AI & Data Engineering Solutions | Syren",
+    "excerpts": [
+     "A trusted Databricks Partner across North America, Asia Pacific, and India\n\nExplore Databricks Partnership\n\nGenieBoost: Our latest Databricks accelerator for enterprise-ready Genie Spaces\n\nExplore GenieBoost\n\nMake Supply Chain decisions 3X faster, smarter, and fully explainable\n\nExplore Supply Chain Management\n\nSee you at the\n\nSyren Partnership - Data Bricks\n\nDATA+AI WORLD TOUR\n\n...\n\nWho we are\n\nIndustry Leader in Enterprise Data & AI Solutions\n\nMove from insight to action, across every industry that matters.\n\nAction\n\nAccelerated execution through migration & modernization with Syren accelerators.\n\nValue\n\nDeep industry & domain expertise driving focused, measurable impact.\n\nScale\n\n...\n\nProven at Scale\n\nMove beyond AI experimentation and unlock measurable outcomes. We help organizations modernize data platforms, accelerate AI adoption, and deliver intelligent solutions that create lasting value across every industry."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/syren/employees",
+    "title": "Syren Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Companies\n3. Syren Technologies Pvt Ltd.\n5. Employees\n\nHow many employees does Syren have?\n\nSyren Technologies Pvt Ltd. has approximately551 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Syren’s total headcount has grown15.0% from 479 employees in 2023 to 551 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\nIs Syren hiring right now?\n\n...\n\nis an IT Consulting Services company that employs 551 people worldwide as of June 2026. It is the 9th-largest by headcount among its peers . Founded in 2020, the company is headquartered in Bellevue, Washington.\nSyren's workforce has grown 15.0% from 2023 to 2026, up 3.2% year over year in 2026."
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/contact/",
+    "title": "Contact Us | Syren",
+    "excerpts": [
+     "\nWe’re all ears!\n\nDrop us a message, and let’s start the conversation\n\nTell us about your goals, and we’ll connect you with a Syren solutions expert to discuss how we can help.\nLooking to join our team? Submit your CV via our Careers Page\n\nUSA - Bellevue\n\n2018 156th Avenue NE, Suite 100, Building F, Bellevue, WA 98007 - 3825\n\nINDIA - Hyderabad\n\nFloor 22, Orbit by Auro Realty, Knowledge City Road, Hyderabad, Telangana 500032\n\nCANADA - Mississauga\n\nOffice 45, Mississauga Rd, 700-6733, Mississauga, ON, L5N 6J5 Canada\nSyren Logo\n\nSmarter Decisions\n\nPowered By AI Agents\nISO 27001:2013 Service Organization GDPR Health Insurance Portability & Accountability\n* Cookie Policy\n* Privacy Policy\n* Licence Agreement\n© 2026  SyrenCloud Inc\n  \nScroll to Top"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/syrencloud-inc/509491099",
+    "title": "SyrenCloud - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for SyrenCloud\n\nSyrenCloud\n\nBusiness Services · Washington, United States · 201-500 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n2018 156th Ave NE Bldg F Ste 100, Bellev...\n\nPhone Number\n\n(619) 279-5727\n\nWebsite\n\nwww.syrencloud.com\n\nRevenue\n\n<$5 Million\n\nIndustry\n\nBusiness Services Software Testing\n* About\n* Org Chart ## About SyrenCloud\n\n...\n\nSee more top companies ## Frequently Asked Questions Regarding SyrenCloud\nWhat is SyrenCloud's official website? SyrenCloud's official website is www.syrencloud.com\n\n..."
+    ]
+   },
+   {
+    "url": "http://syrencloud.com/licence-agreement",
+    "title": "License Agreement | Syren Cloud",
+    "excerpts": [
+     "Headquartered in Bellevue, Washington, with a key office in Hyderabad, India, SYREN operates across the Americas and APAC regions.\n\n...\n\nOur headquarters\n\nSyren Cloud 230, 2018, 156th Ave, Building F Suite 100 Bellevue, WA, Washington 98007 United States of America\n\nThe “Syrencloud.com” web site\n\n...\n\nIt also serves as a platform to showcase our expertise, innovations, and services in supply chain optimization.\nThe content on this Site is owned and operated by SYREN, headquartered in Bellevue, Washington, United States. SYREN oversees all global operations and is the central entity driving our mission to deliver transformative supply chain solutions."
+    ]
+   },
+   {
+    "url": "https://github.com/SyrenCloud",
+    "title": "Syren Technologies Private Limited · GitHub",
+    "excerpts": [
+     "Organization: Syren Technologies Private Limited (@SyrenCloud)\n\n* Page: GitHub organization profile\n* URL: https://github.com/SyrenCloud\n* Location: Hyderabad, India\n* Website: https://syrencloud.com\n* Links: https://twitter.com/syrenco, https://www.linkedin.com/company/syrencloud/\n* Top languages: HTML, JavaScript, TypeScript\nSyren is an expert product and services organization with expertise in supply chain and data engineering - Syren Technologies Private Limited\n\nRepositories\n\n* SyrenCloud/Talksmith\n* SyrenCloud/react-votingapp\n* SyrenCloud/EmployeeApp: This is a Two-Tier Architecture application developed in dot net Core MVC and SQL server DB as backend with entity frame work."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/31334310",
+    "title": "Syren | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Articles\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nJoin now Sign in\nSyren’s cover photo\n\nSyren\n\nSoftware Development\n\nBellevue, Washington 35,663 followers\n\nWhere Data Meets Dynamic Supply Chains\n\nSee jobs Follow\n* Discover all 321 employees\n* Report this company\n\nAbout us\n\nSyren is a specialist data engineering and supply chain solutions company. With over 400 employees, development centers in USA and India within 3 years of starting operations, Syren serves F500 or high-technology clients such as Johnson & Johnson, eBay, Microsoft, GitHub among others. Leveraging our specialist capabilities in supply chain, data consulting, data science and AI and software design and engineering, we help clients realize their goals and be ready for the future.\n\n...\n\nExternal link for Syren\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Bellevue, Washington\nType Privately Held\nFounded 2020\n\nLocations\n\n* Primary\n2018 156th Ave NE\nF Suite 100"
+    ]
+   },
+   {
+    "url": "https://clodura.ai/directory/company/syren-cloud-inc",
+    "title": "Syren Cloud Inc Overview, Competitors, News, and Employees | Clodura.AI",
+    "excerpts": [
+     "Last Updated: November 20, 2025\n Sign Up to View More\nRevenue\n$55.50M\nTotal Funding\n--\nSize\n201 - 500\nAbout Us\nOrg Charts\nEmployees\nBuyer Intent\nTech Stack\nJobs\nRecent News\n\nAbout Us\n\nSyren is a specialist data engineering and supply chain solutions company. With over 400 employees, development centers in USA and India within 3 years of starting operations, Syren serves F500 or high-technology clients such as Johnson & Johnson, eBay, Microsoft, GitHub among others.\n\n...\n\nSign Up to View More\n\nContact Information\n\nBellevue , Washington , United States\nmarketing@syrencloud.com\n syrencloud.com \n Sign Up to View in Detail\n\nSyren Cloud Inc Org Chart\n\n<Logo>\n\nLegal\n\n(Software Development)\n\n201 - 500\n\nVenkata Meduri\nChief Executive Officer\n View Email\n View Contact\n \nSign Up to View More Org Chart\n\nEmployees\n\nTotal Employees: 171\nTop Contacts: 39\n* C-Level 4 | VP - Level4\n* Director4 | Manager27\n* Others92 | \n\nEmployees Working At Syren Cloud Inc\n\n<user-icon>\nEdward Clark\nVice President of New Business Development"
+    ]
+   }
+  ],
+  "decision_id": "decisions_dcac3d4a8479512a70b3bea066080fba"
+ }
+}

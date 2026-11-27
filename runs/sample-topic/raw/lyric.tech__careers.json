@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Lyric",
+  "website": "https://lyric.tech",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lyric",
+   "website": "https://lyric.tech",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.648,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.18238740734665582
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.14469929006367976
+   }
+  },
+  "usage": {
+   "input_tokens": 3200,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://hirq.ai/companies/lyric",
+    "title": "Lyric Jobs: 20 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. AI & Machine Learning\n4. Lyric\nL\nAI & Machine Learning\n\nLyric jobs\n\n20 open roles on Lyric's own careers site, read daily by HirQ.\nSlowing Hires via Ashby Careers site\n47 Weak\nSlowing\nClearly fewer new roles than in the previous 30 days.\nHiring Score 47/100\nOverview Hiring trend Score Jobs FAQ Similar\nOpen roles\n20\n\n...\n\nQuestions about Lyric\n\nHow many jobs does Lyric have open?\n\n+\nLyric has 20 open roles as of Nov 23, 2026, mostly in software engineering, sales and product management. 0 were posted in the last 7 days. ### Where is Lyric hiring?\n+\n75% of open roles are listed as remote. ### Does Lyric post salaries?\n+\n\n...\n\n* Read from Lyric's Ashby job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 29 roles seen in total.\n* Counts updated Nov 23, 2026."
+    ]
+   },
+   {
+    "url": "https://jobbeacon.app/companies/lyric",
+    "title": "Lyric jobs and hiring activity",
+    "excerpts": [
+     "JobBeacon found 20 active jobs at Lyric across 17 locations, based on its validated career source.\nAlert me to new Lyric jobs\nActive jobs 20\nLocations 17\nLast validated November 23, 2026\nLatest active roles\n\nOpen jobs at Lyric\n\n20 shown\n\nProduct Manager - Supply Planning\n\nIndia | Bengaluru\nFirst detected by JobBeacon on October 31, 2026\nApply\n\nEnterprise Account Executive (Benelux)\n\nAmsterdam | Benelux\nFirst detected by JobBeacon on October 16, 2026\nApply\n\nEnterprise Account Executive (DACH)\n\nDACH\nFirst detected by JobBeacon on October 16, 2026\nApply\n\n...\n\nApplied AI / GTM Engineer\n\nBengaluru\nFirst detected by JobBeacon on October 2, 2026\nApply\n\nForward Deployed Engagement Lead (Canada)\n\nCanada\nFirst detected by JobBeacon on September 17, 2026\nApply\n\n...\n\nJobBeacon records active roles from Lyric's canonical career source. This snapshot was last validated on November 23, 2026 and contains 40 roles observed over time.\nView Ashby career source"
+    ]
+   },
+   {
+    "url": "https://www.lyric.ai/careers",
+    "title": "Lyric.ai | Careers",
+    "excerpts": [
+     "health plans trust us, and more than half the U.S. population is covered by what we deliver.\nView Open Positions\n\nWhy This Work Matters\n\nWe believe AI should augment human decision-making\n\n...\n\nThe hiring process is your first experience of our THRIVE values in action. Each step gives you a clear picture of the role, and lets us get to know you better.\n\n* 01.\nCandidate review and verification: we review every application for fit and verify your ID.\n* 02.\nRecruiter phone screening: we’ll discuss your experience, and you can ask questions about the role and Lyric.\n* 03.\nInterview loop: loops vary by role. Engineers code live and share design work; non-technical candidates do STAR-based interviews.\n* 04.\nFinal selection: we review feedback across every step, and selected candidates receive an offer."
+    ]
+   },
+   {
+    "url": "https://nextplay.so/jobs/a32d0129-5235-417c-9375-8071582162d8",
+    "title": "Applied AI / GTM Engineer at Lyric | Next Play",
+    "excerpts": [
+     "The Mission: We’re building a new era in supply chain with the team best equipped to lead it. With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. Since our inception in December 2021, that conviction has been validated time and time again.\n\n...\n\nThis is one of the most important GTM hires we’ll make in 2026. We’re building the most data-driven, AI-native organization in enterprise supply chain, and we need an applied AI operator to help us go even faster. We’re looking for a motivated IC who builds AI-powered products, ships them into production, and uses them to drive real GTM impact. What you need to know about this role: This role isn’t about running reports. You will build the products and systems that drive internal GTM operations at Lyric.\nApplied AI is the job."
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/lyric",
+    "title": "Lyric Jobs",
+    "excerpts": [
+     "* Lyric\nLyric - A Bold New Approach to Orchestrate an AI-First Supply Chain\nWe're problem solvers and optimists who are genuinely, unapologetically obsessed with math for supply chains.\n\n...\n\nLike, #mach10 fast. If you thrive in an environment where ambiguity is a feature, speed is a value, and the work actually matters — you'll fit right in.\n\nOpen Positions (20)\n\nFilters:\nReset filters\nAll Departments Content / Science (1)  Operations Research (1) Customer Success / Professional Services (7)  Customer Success (1)  Customer Support (1)  Professional Services (5) Engineering (3)  Data Engineering (1)  Frontend Dev (1) GTM (6)  Sales (5) People (1) Product (2)  Planning (2)\nAll Employment Types Full time (20)\n\n...\n\n### Forward Deployed Engagement Lead (Canada) Professional Services • Canada • Full time • Remote ### Forward Deployed Engagement Lead (US) Professional Services • US • Full time • Remote ### Forward"
+    ]
+   },
+   {
+    "url": "https://nextplay.so/jobs/a5faf105-375e-40cf-8a15-e0ef257908fa",
+    "title": "Forward Deployed Engagement Lead (Canada) at Lyric | Next Play",
+    "excerpts": [
+     "Canada Full-time $180K-$240K/yr\nAbout the role\nAbout the Company Why We Built Lyric: Supply chains are more critical and complex than ever.\n\n...\n\nCome build with us!\nAbout The Role Lyric is hiring a Forward Deployed Engagement Lead to own the hands-on, technical delivery of complex supply chain analytics implementations. This is a senior, customer-facing role for someone who wants to stay close to the platform - configuring, modeling, and troubleshooting directly - while running a defined statement of work with program-management discipline from kickoff through go-live and adoption. The ideal candidate is T-shaped: broad enough to engage across customer strategy, analytics, and technology, and deep enough to lead solution design and implementation."
+    ]
+   },
+   {
+    "url": "https://tools.yukai.uk/hiring/company/lyric.tech",
+    "title": "Lyric jobs: 20 open roles, hiring by role and location (2026-11-18)",
+    "excerpts": [
+     "As of 2026-11-18, Lyric has 20 open roles on its career site, mostly sales & business development (5), customer success & support (3) and logistics, warehouse & driving (3), in India (11), United States (3) and Canada (2). 11 roles are remote.\n* Website | lyric.tech\n* Applicant tracking system | Ashby ( careers page ): 20 roles\n* Open roles | 20 (11 remote)\n* New this week | 0\n* Roles with a salary range | 5 (25%)\n* Newest posting date | 2026-10-29\n* In our index since | 2026-10-02\n\nOpen roles by role family\n\nSales & business development 5\nCustomer success & support 3\n\n...\n\nCustomer Success / Professional Services / Customer Success 1\nCustomer Success / Professional Services / Customer Support 1\nEngineering / Data Engineering 1\nEngineering / Engineering 1\n\nMost common job titles\n\n* Title | Openings\n* Applied AI / GTM Engineer | 1\n* Customer Support Engineer | 1\n* Enterprise Account Executive | 1\n* Enterprise Account Executive (Benelux) | 1"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/lyric",
+    "title": "Lyric careers: 19 open roles, 88% remote, pay from $100k",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Lyric\nLyric\nAI native\n\nLyric careers\n\nOfficial careers page: jobs.ashbyhq.com/lyric ↗\nLyric is hiring: 19 open roles as of November 20, 2026, 88% remote, 84% of them senior level. Posted pay runs $100k–$240k. The roles ask most for Python, SQL and go.\n19 open roles · updated 20 Nov 2026\nSales & business development 5 open\nEnterprise Account Executive (DACH) Remote Enterprise Account Executive (Spain) Remote Enterprise Account Executive (Benelux) Remote\n\n...\n\nlanded reads each role against your resume and applies to the ones that fit.\nSales & business development · 5 open Software engineering · 3 open Product management · 2 open Customer success & support · 2 open Program & project management · 2 open Research & science · 1 open\n\n...\n\nOpen roles at Lyric\n\nChecked on Lyric’s careers page Nov 20, 2026\nLyric Product Manager - Supply Planning Lyric India Product Manager - Supply Planning India Pay not posted 3w ago Lyric Enterprise"
+    ]
+   },
+   {
+    "url": "https://jobera.com/job/apply-associate-district-sales-manager-lyric-enterprise-accounts-1c20c038/",
+    "title": "Associate District Sales Manager | Lyric | Enterprise Accounts | apply | Az Home Office Az (n",
+    "excerpts": [
+     "ADP is hiring an Associate District Sales Manager | Lyric HCM\n* Are you ready to control your financial future with unlimited upside earnings potential?\n\n...\n\nCompany-paid time off for volunteering for causes you care about.\nWhat are you waiting for? Apply today!\n\nLocation & Eligibility\n\nWhere is the job\nAz Home Office Az (n\nOn-site at the office\nWho can apply\nSame as job location\n\nAbout this job\n\nPosted Today\nEmployer apply  has 971 open jobs on Jobera in 23 countries.\n\nListing Details\n\nFirst seen November 24, 2026\nLast seen November 24, 2026\n\nPosting Health\n\nDays active 0\nRepost count 0\nTrust Level 57%\nScored at November 24, 2026\nSignal breakdown\nfreshness source trust content trust employer trust\nApply for this position\napply \napply \nJobs\nView 971 jobs\nView company profile\nSign in to see company details\nApply now Save\nExternal application"
+    ]
+   },
+   {
+    "url": "https://jobera.com/job/adpinternalcareers-associate-district-sales-manager-lyric-enterprise-accounts-1c20c038/",
+    "title": "Associate District Sales Manager | Lyric | Enterprise Accounts | adpinternalcareers | Az Home Office Az (n",
+    "excerpts": [
+     "ADP is hiring an Associate District Sales Manager | Lyric HCM\n* Are you ready to control your financial future with unlimited upside earnings potential?\n\n...\n\nLocation & Eligibility\n\nWhere is the job\nAz Home Office Az (n\nOn-site at the office\nWho can apply\nSame as job location\n\nAbout this job\n\nPosted Today\nEmployer adpinternalcareers  has 1,042 open jobs on Jobera in 20 countries.\n\nListing Details\n\nPosted November 24, 2026\nFirst seen November 24, 2026\nLast seen November 24, 2026\n\nPosting Health\n\nDays active 0\nRepost count 0\nTrust Level 57%\nScored at November 24, 2026\nSignal breakdown\nfreshness source trust content trust employer trust\nApply for this position\nadpinternalcareers\n\n...\n\nadpinternalcareers  Associate District Sales Manager | Lyric | Enterprise Accounts\nApply Now\nJobera\nSmarter job search, powered by transparency.\nFor Employers\nPost a Job Pricing Employer Dashboard\nCompany\nContact"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1a2739e679dcf9b94917b99af60bd670"
+ }
+}

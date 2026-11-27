@@ -1,0 +1,112 @@
+{
+ "company": {
+  "name": "Malachyte",
+  "website": "https://malachyte.com",
+  "band": "thin"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Malachyte",
+   "website": "https://malachyte.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.545,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9996126239560141
+   }
+  },
+  "usage": {
+   "input_tokens": 2464,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.malachyte.com/blog/behavior-intelligence-for-cold-start-retail",
+    "title": "Behavior Intelligence for \"Cold Start\" Retail | Malachyte Blog",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\nBack\n\nBehavior Intelligence for \"Cold Start\" Retail\n\nAugust 6, 2026  •  Sidd Motwani\nBehavior Intelligence for \"Cold Start\" Retail\n\n...\n\nWe soon realized that what was needed was new infrastructure for tracking users' preferences and making real-time predictions about their intent based on their behavior. At the time, we were confident that, if this “behavior intelligence” infrastructure solved the personalization\n\n...\n\nToday, I'm excited to announce that we've raised $10M in seed funding, co-led by Bessemer Venture Partners and Gradient Ventures, with participation from Harpoon Ventures, to bring this vision to life.\n\nLearning From History: From Steel to Intelligence\n\nWe believed we were on the precipice of a new revolution, so we looked to the past for inspiration."
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/08/06/ex-spotify-employees-raise-10m-to-bring-the-ai-behind-its-recommendations-to-e-commerce",
+    "title": "Ex-Spotify employees raise $10M to bring the AI behind its recommendations to e-commerce | TechCrunch",
+    "excerpts": [
+     "Called Vector AI, the system is designed to predict a person’s intent and next actions instead of relying only on their past behavior. It powers about 90% of Spotify’s recommendations to its 800 million users.\nNow, the three are bringing a similar system to e-commerce with their new startup, Malachyte . The company on Thursday said it had raised $10 million in seed funding to scale distribution and hire more product and commercial leaders.\nMalachyte was formed from the belief that most online stores treat shoppers the same way: Personalization is largely dictated by historical purchases, demographic segmentation, or logged-in customer profiles.\n\n...\n\nThe funding round was co-led by Bessemer Venture Partners and Gradient, with participation from Harpoon Ventures.\nTopics\nAI , Bessemer Venture Partners , Commerce , e-commerce software , Fundraising , Gradient Ventures , recommendation engines"
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/ex-spotify-team-raises-10m-for-malachyte-to-bring-behavior-intelligence-to-consumer-commerce-302844962.html",
+    "title": "Ex-Spotify Team Raises $10M for Malachyte to Bring Behavior Intelligence to Consumer Commerce",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nEx-Spotify Team Raises $10M for Malachyte to Bring Behavior Intelligence to Consumer Commerce\n\nNews provided by\n\nMalachyte\nAug 06, 2026, 08:38 ET\n\nShare this article\n\n     \nShare this article\n* * * * *\nBacked by Bessemer Venture Partners and Gradient, Spotify's Recommendation Tech Comes for E-commerce\nNEW YORK , Aug. 6, 2026 /PRNewswire/ -- Malachyte, a behavior intelligence company, today announced the close of a $10 million seed funding round co-led by Bessemer Venture Partners and Gradient Ventures with participation from Harpoon Ventures. Malachyte"
+    ]
+   },
+   {
+    "url": "https://cloud.google.com/blog/products/data-analytics/solving-retails-cold-start-problem-malachytes-recommendation-reinvention",
+    "title": "Solving retail’s cold-start problem: Malachyte's recommendation reinvention | Google Cloud Blog",
+    "excerpts": [
+     "Data Analytics\n\nHow Malachyte solves retail’s cold-start problem with managed real-time AI\n\nAugust 10, 2026\n* \n* \n* \n* \n\nSidd Motwani\n\nCEO, Malachyte\n\nVicki Boykis\n\n...\n\nWe’ve spent our careers trying to solve this problem for major companies like Spotify and Priceline, and it’s why Sidd founded Malachyte , an AI-powered ecommerce recommendation platform. These days, consumers have come to expect content that feels personalized and relevant, and online services competing for their attention have no choice but to do this exceptionally well.\n\n...\n\nThis more sophisticated method has delivered dramatic results — both for the proliferation of gen AI in general, and for Malachyte’s application of the technology.\n\n...\n\nMalachyte’s recommendation and search agents populate the next page’s search results or recommendation carousels based on what users clicked on previous pages."
+    ]
+   },
+   {
+    "url": "https://www.pymnts.com/news/investment-tracker/2026/spotify-vets-ecommerce-focused-ai-startup-raises-10-million/",
+    "title": "PYMNTS | Spotify Vets’ eCommerce-Focused AI Startup Raises $10 Million",
+    "excerpts": [
+     "Spotify Vets’ eCommerce-Focused AI Startup Raises $10 Million\n\nBy PYMNTS | August 6, 2026\n    | Listen to Article Listen\nBehavior intelligence company Malachyte has closed a $10 million seed funding round.\n\nGet the Full Story\n\n...\n\nThe company was co-founded by the team behind the behavioral intelligence infrastructure that powers the bulk of Spotify ’s recommendations and aims to bring the same technology to retail and eCommerce brands, Malachyte said in a Thursday (Aug. 6) news release .\n“The raise comes as consumer e-commerce faces a conversion problem,” the release said.\n\n...\n\n“Brands are paying more than ever to acquire customers, then trying to convert them with a stack that only understands the fraction it already recognizes,” Malachyte CEO Sidd Motwani said in the release."
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/malachyte",
+    "title": "Malachyte funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "Copy link Link copied\nTop investors\nBessemer Venture Partners logo Gradient logo Harpoon logo\nFunding summary Updated 22 Nov 2026\n$10M raised across 1 round since 2026, from 3 sources\nLatest round Seed, $10M Aug 2026\nLed by Bessemer Venture Partners and Gradient\nInvestors 3 (2 led)\nSee who backed them ↓\n\nThe rounds\n\n1. Aug 2026\nSeed $10M\n* Bessemer Venture Partners logo Bessemer Venture Partners Lead\n* Gradient logo Gradient Lead\n* Harpoon logo Harpoon\nReported by TechCrunch and 2 others\n\nPitch the investors who backed them\n\n...\n\nQuick answers about Malachyte\n\nQ Who invested in Malachyte?\n\nMalachyte's investors include Bessemer Venture Partners, Gradient and Harpoon. Bessemer Venture Partners led its latest round.\n\nQ How much has Malachyte raised?\n\nMalachyte has raised $10M across 1 round since 2026.\n\nQ When did Malachyte last raise?\n\nMalachyte's most recent round was a Seed of $10M in Aug 2026, led by Bessemer Venture Partners."
+    ]
+   },
+   {
+    "url": "https://gradient.com/blog/posts/investing-in-malachyte",
+    "title": "Malachyte: Behavior Intelligence for Commerce  | Gradient Ventures",
+    "excerpts": [
+     "That works well when you have a specific need to fulfill. But much of shopping is discovery. People browse, compare, change their minds, and develop preferences as they go.\n\n...\n\nNow, Sidd and Ian have teamed up with Shivaditya Sinha to build Malachyte , the missing intent layer for commerce.\nToday, Malachyte announced $10 million in funding co-led by Gradient and Bessemer Venture Partners.\n\nWhere the intelligence went\n\nFor the past decade, most of the machine learning investment in commerce went toward finding shoppers, not understanding them once they arrived.\n\n...\n\nMalachyte trains a model on each brand’s first-party behavioral data and updates its understanding of a shopper in under 200 milliseconds, using the clicks, dwell time, comparisons, and abandoned carts from the session underway."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/malachyte",
+    "title": "Malachyte — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Business model Marketplace & ecommerce, SaaS\nClient focus B2B\nLinks Website LinkedIn\nLocal ecosystem ↗\nValuation $50–100M Last recorded · 2026\nHeadcount <100 Current team size\nTotal funding $10–50M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Malachyte and the history behind them.\nSimilar companies\n\n...\n\nMarket map AI Tech Stack: Enterprise AI Platforms & Automation Landscape 2026 Nov 11, 2026 Market map State of Consumer AI 2026 Sep 21, 2026 Market map Intelligent Applications 40 (IA40) 2026 Sep 4, 2026\n\nFunding history\n\n1 recorded event\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n* SEED Other financing | Aug 2026 | $10M | $40M | Harpoon · Bessemer Venture Partners · Gradient Ventures | ↗\nShowing the latest 1 of 1 recorded events Book a demo for the full funding history →\n\nGrowth signals\n\nMalachyte website traffic"
+    ]
+   },
+   {
+    "url": "https://www.finsmes.com/2026/08/malachyte-raises-10m-in-seed-funding.html",
+    "title": "Malachyte Raises $10M in Seed Funding",
+    "excerpts": [
+     "Home USA Malachyte Raises $10M in Seed Funding\nUSA\n\nMalachyte Raises $10M in Seed Funding\n\nFinSMEs\nBy FinSMEs\n-\nAugust 6, 2026\nFacebook Twitter WhatsApp Linkedin\nMalachyte , a NYC-based provider of an intelligence platform developing real time individualization solutions, raised $10M in Seed funding.\nThe round was co-led by Bessemer Venture Partners and Gradient Ventures with participation from Harpoon Ventures.\nThe company intends to use the funds to scale distribution of the existing infrastructure and hire senior commercial and product leadership.\nLed by CEO Sidd Motwani, CTO Ian Anderson, and COO Shivaditya Sinha, Malachyte provides a provider of an intelligence platform that improve revenue per visitor for consumer e-commerce brands, across every channel, from the first session."
+    ]
+   }
+  ],
+  "decision_id": "decisions_06c2ef2b1e04704c462bfdf56fe994bf"
+ }
+}

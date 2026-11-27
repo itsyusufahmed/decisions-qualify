@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Owl.co",
+  "website": "https://owl.co",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Owl.co",
+   "website": "https://owl.co",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.575,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9962335700810031
+   }
+  },
+  "usage": {
+   "input_tokens": 2554,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://owl.co/security",
+    "title": "Security | Data Protection and Compliance",
+    "excerpts": [
+     "Owl reads it inside your perimeter, encrypts it end to end, cites every answer back to the page, and never uses it to train a shared model.\nExplore Security Portal\n02 Compliance\nSOC 2 Type II\nHIPAA\nGDPR\nCCPA\n03 Data handling\n\nOur Security Principles\n\n...\n\nProduction access is restricted, reviewed, and revoked when it is no longer required.\n\nAudit logs\n\nEvery page accessed and every answer produced is logged. Each extracted value and every output is auditable back to its source page, so a reviewer or a regulator can reconstruct exactly what was read and when.\n\n...\n\n* — Zero-trust architecture, only authorized users can access information.\n* — Strict data anonymization protects identities and claim details.\n\nCompliance & Regulations\n\n...\n\nOwl's security program is assessed against SOC 2 Type II, HIPAA and ISO 27001, with standard GDPR and CCPA handling where applicable.\nSOC 2 Type II\nAudited annually. Report available under NDA.\nHIPAA\nBAA available for covered customers.\nISO 27001\nInformation security management.\nGDPR and CCPA"
+    ]
+   },
+   {
+    "url": "https://owl.co/privacy",
+    "title": "Privacy Policy, Owl",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\nLegal Privacy Policy\n\nPrivacy Policy\n\nLast updated\nMay 14, 2026\nVersion\n4.2\nOwl processes some of the most sensitive records that exist: the medical, financial and personal files behind insurance claims.\n\n...\n\nWe maintain a security program independently assessed against SOC 2 Type II, HIPAA, and ISO 27001. Data is encrypted in transit and at rest, access is least-privilege and logged, and claim files are processed in isolated single-tenant VPCs. The full posture is described on our Security page .\n08\n\nYour rights and choices\n\nFor claimant data, rights requests are directed to the carrier or program that controls the file; we support our customers in fulfilling them."
+    ]
+   },
+   {
+    "url": "http://trust.owl.co/",
+    "title": "Trust Center - Owl.co",
+    "excerpts": [
+     "Owl.co logo\n|\nTrust Center\nRequest access\n\nEnterprise AI Solutions for Insurance\n\nUtilize AI that fuels creativity, empowers human ingenuity, and liberates insurance teams to act with accuracy, speed, and compassion.\nOverview Resources Controls Subprocessors\n\nCompliance\n\nSOC 2\nHIPAA\nCCPA\nGDPR\n\nResources\n\nView all\nSOC 2 Type II fa-lock alpaca-fa-regular\nPenetration test fa-lock alpaca-fa-regular\nAccess Control Policy (EN) fa-lock alpaca-fa-regular\n\n...\n\nIncident Response Plan (EN) fa-lock alpaca-fa-regular\n\nControls\n\nUpdated 11 minutes ago\nView all\n### Infrastructure security\n* fa-circle-check alpaca-fa-solid\nUnique production database authentication enforced\n\n...\n\nData encryption utilized\n* fa-circle-check alpaca-fa-solid\nControl self-assessments conducted\n* fa-circle-check alpaca-fa-solid\nPenetration testing performed\nView 2 more Product security controls"
+    ]
+   },
+   {
+    "url": "https://owl.co/about",
+    "title": "About | Mission and Philosophy",
+    "excerpts": [
+     "Behind every claim is a file of 800 to 2,400 pages no single examiner can read in full. Owl is the company that decided that wait is the problem worth solving.\n02 In production\n0.0 M\nclaimants helped in 2025\n0.0 B\nclaim pages read\n0\ncarriers in production\n0\ndays saved per file, median\n01 Our mission\n\nWe Strive to Provide Knowledge\n\n...\n\nEach one gates a release, sits in a contract, or both.\n01 AI never denies a claim. –\nOwl never makes the adverse decision. Adverse determinations require a licensed human reviewer and a written rationale. Our software surfaces the evidence, supports the decision and audits the outcome. It does not issue the denial. This is a product principle, contractually enforced and externally audited.\n02 Every output is sourced. +\n03 We measure what claimants feel. +\n04 Disparate-impact audited before release. +"
+    ]
+   },
+   {
+    "url": "https://trust.owl.co/?requestAccessOpen=true&requestedResources=67b53737ec270cf7c813cef5",
+    "title": "Owl.co Trust Center - trust.owl.co",
+    "excerpts": [
+     "Owl.co logo Opens in new tab\n|\nTrust Center\nRequest access\n\nEnterprise AI Solutions for Insurance\n\nUtilize AI that fuels creativity, empowers human ingenuity, and liberates insurance teams to act with accuracy, speed, and compassion.\nOverview Resources Controls Subprocessors\n\nCompliance\n\nSOC 2\nHIPAA\nCCPA\nGDPR\n\nResources\n\nView all\nSOC 2 Type II\nPenetration test\nAccess Control Policy (EN)\nAsset Management Policy (EN)\nBusiness Continuity and Disaster Recovery Plan (EN)\nCode of Conduct (EN)\nCryptography Policy (EN)\nData Management Policy (EN)\nHuman Resource Security Policy (EN)\nIncident Response Plan (EN)\n\nControls\n\nUpdated 5 minutes ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Encryption key access restricted\n* Unique account authentication enforced\nView 17 more Infrastructure security controls"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/owl/",
+    "title": "Owl Trust Center Profile: SOC 2, HIPAA and 1 Subprocessor",
+    "excerpts": [
+     "This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* HIPAA\nPublic claim of compliance with US health-data privacy and security rules.\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls Owl chose to publish on its trust center , last updated November 3, 2026.\n\n...\n\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nCompliance timeline\n\n1. February 2025\nTrust center first observed in public web archives\n\n...\n\nAbout this data\n\nThe Trust Center Directory reports only what organizations publicly advertise. A missing framework here means no public claim was observed as of November 3, 2026; it never means an organization is non-compliant."
+    ]
+   },
+   {
+    "url": "https://owl.co/products",
+    "title": "Owl: The products",
+    "excerpts": [
+     "Built for insurance, not adapted to it.\n\nA platform trained on the claim file — its documents, its taxonomies, its regulatory shape — not a prompt over a general model.\nInsurance-native\nTrained on claims documents and insurance taxonomies, not generic web text.\nLive in weeks\nSits above your claims system and reads what lands — no rip-and-replace.\nFits your stack\n\n...\n\nAuto, WC, property, health, disability — one platform, every book.\nSecure by design\nSOC 2 Type II, HIPAA, encryption in transit and at rest.\nCited and auditable\nEvery output traces to the page it came from.\n\n...\n\nIt reads what lands and writes cited evidence back where your team already works.\nGuidewire ClaimCenter\nDuck Creek\nOrigami Risk\nSnapsheet\nSapiens\nFileNet / ECM\n07 Built on trust\nSOC 2 Type II\nHIPAA\nCCPA\nGDPR\n\n...\n\nSSO / SAML\nNo training on your data\nSOC 2 Type II\nHIPAA\nCCPA\nGDPR\nEncryption at rest\nSSO / SAML\nNo training on your data\n\nThe questions platform buyers ask first.\n\n01 Is this one product or four? –"
+    ]
+   },
+   {
+    "url": "https://owl.co/documentation",
+    "title": "Documentation, Owl",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\nDocumentation\n\nBuild on Owl.\n\nEverything your team needs to deploy Owl on your claims systems: concepts, API reference, integrations, and the security model behind it.\n01 Documentation\n\nStart where you are.\n\nEight categories, from the first connection to the model cards behind every output. Pick the one that matches the question in front of you.\n01\n\nGetting started\n\nProvision your single-tenant VPC, connect your first claims system, and read your first file with Owl in under a day.\n\n...\n\nFirst-party connectors for Guidewire, FINEOS, Origami, DXC, and Majesco, plus a generic ingestion path for the rest.\nView →\n05\n\nSecurity & compliance\n\nThe data-handling, tenancy, and audit model: SOC 2, single-tenant processing, and the controls behind every release.\nView →\n06\n\nData taxonomy"
+    ]
+   },
+   {
+    "url": "https://owl.co/about?sa=X&ved=2ahUKEwip2t-6iOKSAxWZEFkFHfk6JsgQwgUoA3oECBAQEg",
+    "title": "About | Mission and Philosophy | Owl.co",
+    "excerpts": [
+     "Empowering Insurance Teams\n\nOwl.co is a forward-thinking AI company committed to helping claims leaders transform insurance.\nOur technology equips insurers with human-first intelligence for ethical, informed, and swift decisions.\nOur Mission\n\nWe Strive to Provide Knowledge\n\nWith every claim, insurers have the possibility to make a positive difference in someone’s life.\nWe aim to liberate claims teams with intelligence so they can do their best work helping claimants and you can build a human-first future for insurance.\nOur Philosophy\n\nWe Care About Truth\n\nWith clarity and knowledge, insurers have the confidence they need to make impactful claims decisions.\n\n...\n\nOwl Labs Inc. Helping insurers make faster and better decisions.\nSOC2 TYPE II COMPLIANT HIPAA COMPLIANT CCPA COMPLIANT GDPR COMPLIANT\nCompany\n* About Owl.co\n* Careers\n* Claims Intelligence\nLegal"
+    ]
+   },
+   {
+    "url": "https://trust.owl.co/controls",
+    "title": "Trust Center - Owl.co",
+    "excerpts": [
+     "Updated 5 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n\n...\n\n* Confidentiality Agreement acknowledged by contractors The company requires contractors to sign a confidentiality agreement at the time of engagement. | \n* Confidentiality Agreement acknowledged by employees The company requires employees to sign a confidentiality agreement during onboarding. |\n\n...\n\n* Data encryption utilized The company's datastores housing sensitive customer data are encrypted at rest. | \n* Control self-assessments conducted The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively.\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1850bf026a8edac6e8a35f45fabf598a"
+ }
+}

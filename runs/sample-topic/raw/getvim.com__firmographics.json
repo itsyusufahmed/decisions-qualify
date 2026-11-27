@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Vim",
+  "website": "https://getvim.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vim",
+   "website": "https://getvim.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.548,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9933240945387819,
+     "canada": 0.0003739668973624951,
+     "united_kingdom": 0.00018134710061154863,
+     "germany": 8.317479368587699e-05,
+     "france": 6.205791722734558e-05,
+     "netherlands": 8.47111117090537e-05,
+     "israel": 0.002831275627878289,
+     "india": 7.778074324517667e-05,
+     "australia": 9.014269570430296e-05,
+     "singapore": 7.559340234266138e-05,
+     "other": 0.0006263639050813531,
+     "unknown": 0.0021894912663700064
+    },
+    "confidence": 0.9927171940423075
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0021118844835235776,
+     "51_200": 0.3160548525595733,
+     "201_1000": 0.6464850856553447,
+     "1001_plus": 0.0018850928502763312,
+     "unknown": 0.03346308445128211
+    },
+    "confidence": 0.5581063570691808
+   }
+  },
+  "usage": {
+   "input_tokens": 5803,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/getvim",
+    "title": "Vim | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nVim’s cover photo\n\nVim\n\nSoftware Development\n\nNew York, NY 25,605 followers\n\nThe AI operating system for healthcare. AI agents live inside your EHRs and workflows, in weeks.\n\nFollow\n* View all 410 employees\n* Report this company\n\nAbout us\n\nVim is the AI operating system for healthcare. Healthcare runs on systems that don't talk to each other: EHRs, payer portals, legacy tools and spreadsheets. Vim connects them, then puts AI agents to work on real clinical and administrative workflows, live inside the systems your teams already use. Our platform and forward-deployed engineers work side by side with health systems, ACOs and MSOs, and payers. We map the work, build on the platform, go live in weeks, then expand. What our customers run on Vim: • Closing care gaps during the visit, with an agent in the chart that prepares evidence and drafts the note for clinician approval • Closing every referral loop, from finding an in-network specialist and booking the visit to getting the consult note back into the chart • Scheduling, prior authorization, risk adjustment and medication reconciliation • Clean, matched data from every EHR, every day Human-in-the-loop by design. You decide where agents act on their own and where a person signs off. Every step is sourced and audited, and every recommendation has a clear source and an undo. No PHI training. HITRUST CSF certified, SOC 2 Type II and HIPAA compliant. 10+ years inside the EHR · 13,000+ provider organizations · 50,000+ clinical users · 15M patient encounters a year · all 50 states Founded in 2015. Headquartered in New York. Backed by Sequoia Capital, Optum Ventures, Elevance Health, Walgreens Boots Alliance and others.\nWebsite getvim.ai\nExternal link for Vim\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2015\nSpecialties Healthcare AI, AI Agents, Agentic AI, EHR Integration, Care Gap Closure, Closed-Loop Referrals, Referral Management, Scheduling, Prior Authorization, Risk Adjustment, Medication Reconciliation, Value-Based Care, Payer-Provider Collaboration, Point of Care, Healthcare Interoperability, Clinical Workflow Automation, Health Data, and Forward Deployed Engineering\n\nEmployees at Vim\n\n* ### Oron Afek\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 410 employees at Vim\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n109 W 27th St\nFloor 11\nNew York, NY 10001, US\nGet directions\n* 8 HaShalom\nTel-Aviv, Tel-Aviv District 6789210, IL\nGet directions\n\nUpdates\n\n* \nVim\n25,605 followers\n1mo\n* Report this post\nWe’re exhibiting at NAACOS Fall 2026 Conference on Oct 14 – 16, 2026. Come stop by our booth! 🎉 - via #Whova event app lnkd.in/gxujXybx\nNAACOS Fall 2026 Conference whova.com\n1\nLike Comment Share\n* \nVim\n25,605 followers\n1mo Edited"
+    ]
+   },
+   {
+    "url": "https://getvim.com/about-us",
+    "title": "About Us - Vim's Mission, Story & Leadership",
+    "excerpts": [
+     "Introducing AgentFlow : the Vim platform service where agents, code and your people run the work together.\nVim\nPlatform How we work Use cases\nCompany\nAbout Vim Who we are, and what we stand for. Careers Join the team building the future of healthcare. Newsroom Announcements, press and media kit. Trust Center Security, compliance and data protection. Contact us Talk to our team about your workflow.\nTalk to us Menu\n\nRebuilding healthcare from the inside out.\n\nA company built on a simple belief — the people who deliver care deserve better tools. We started in 2015 to make healthcare work the way it always should have: connected, intelligent, and human-centered. Ten years in, we're the connective tissue between every clinician, every payer, and every app in the chart.\nEst. 2015 HQ NYC Network 150K+ providers\nWhat we believe\n\n...\n\nJan 1, 1990 — Nov 1, 2019\nVim\nAgentic AI for the healthcare enterprise.\n* HITRUST\n* SOC 2 Type II\n* HIPAA\n\nPlatform\n\n* Connect\n* Vocabulary\n* Data Store\n* AgentFlow\n* Hub\n* Console\n* Developers\n\nWho it's for\n\n* Health systems\n* ACOs and MSOs\n* Payers\n* Health tech companies\n\nCompany\n\n* How we work\n* About\n* Careers\n* Newsroom\n* Contact\n\nTrust\n\n* Trust Center\n* Security\n* Privacy policy\n* Terms\n© 2026 Vim LinkedIn"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/vim/__fuLXsMlvI9aH__0ak9AzXf5WWA-7IQkctqhWGrG-JOY",
+    "title": "Vim - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website getvim.com\nSocial X\nPhone Number +1 **********\nKey Metrics\nFounded Year\n2014\nLocation\nLos Angeles, United States\nStage\nSeries C\nTotal Funding\n$95.1M in 3 rounds\nLatest Funding Round\nSeries C, May 05, 2021, $*****\nInvestors\nAnthem & 10 more\nRanked\n1 st among 47 active competitors\nEmployee Count\n419 as on Sep 30, 2026\nSimilar Companies\nSanCor Salud & 240 more\nView Vim's full profile"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/vim-7934801",
+    "title": "Vim Overview, Revenue & Tech Stack | ContactOut",
+    "excerpts": [
+     "At our core, Vim and its employees, are working to change the future of healthcare by impacting how care is delivered. By giving physician teams the tools and resources they need to operate more efficiently and succeed under value-based care models, Vim is helping providers improve the quality of care for their patients.\nDownload Vim Employee Directory\nGet Vim Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 297 Employees Found San Francisco, United States Founded 2015 10 Similar Companies\n297 Employees Found\n89% Email Coverage\n$10.0M Est Revenue\n+13% YoY Headcount Growth\n2 Office HQ\n10 Similar Companies\nSep '26 Last Verified\nCompany Overview Email Format Employees Technology Stack Buying Signals Headcount Decision Makers News\n\nVim Email Format\n\nThe widely used Vim email format is {first}@getvim.com (e.g. john@getvim.com), which is used 100% of the time.\n* {first} | john@getvim.com | 100%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nVim – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2015 2015\nEmployees\n201-500 employees [View all View all Vim employees]()\nHQ\n575 5th Ave, New York, New York 10017, US 575 5th Ave, New York, New York 10017, US\nContact Number\n[(415) 555-0199](tel:4155550199) [(415) 555-0199](tel:4155550199)\nWebsite\n[getvim.com](getvim.com/) [getvim.com](getvim.com/)\nTech Stack\nWordPress React Next.js GitHub Docker Kubernetes Node.js Python Salesforce Zendesk\nView all\n\nVim Alternatives\n\nView all\nGNU Project GNU Project Software Development • 11-50 employees • N/A Sublime Text Sublime Text 2-10 employees • Andor utca 21. C. ép., Hungary\nView all\n\nRecent News\n\nFind Vim contacts\nAug 2026\nVim Revenue 2025: $30.3M Est. ARR\nGetLatka profile reports Vim reached an estimated $30.3 million in annual recurring revenue with around 275 employees.\nFind Vim contacts\n\n...\n\nThe decision makers in Vim are Oron Afek , Yael Peled Adam , Asaf David , etc. Click to Find Vim decision makers emails .\nWhere is Vim headquarters located?\nVim headquarters is located at 575 5th Ave, New York, New York 10017, US.\nWhat is Vim's annual revenue?\nVim generates an estimated $10M–$50M annually, based on industry analysis and publicly available market data.\nHow can I contact Vim?\nYou can contact Vim by calling (415) 555-0199.\nWhat is Vim Contact number?\nYou can contact Vim at (415) 555-0199 . For faster support, we recommend reaching out via email or the contact form on their website.\n\nBuying Signals\n\nVim Connect Expansion\nWorkflow integration scaling • Q4 2025\nARR and Revenue Growth\n$30.3M ARR est. • 2025\nGet company intelligence data using ContactOut API"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/166321-18",
+    "title": "Vim 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nVim Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2015\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 150\nEmployees\n\n* Latest Deal Type\n\n* Series C\n\n* Latest Deal Amount\n\n* $24.7M\n\n* Investors\n\n* 13\n\nVim General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://getlatka.com/companies/getvim.com/contacts",
+    "title": "Vim Employees & Team Size (2025) - getlatka.com",
+    "excerpts": [
+     "description: Vim has 275 employees as of 2025. See headcount growth by year, team composition, how Vim hires, and how to contact the company. title: Vim Employees & Team Size (2025) image: getlatka.com/companies/getvim.com/opengraph-image.png\n\nVim Employees & Team Size\n\nLast updated Aug 10, 2026\nVim has 275 employees as of 2025. GetLatka tracks Vim headcount by year, alongside the company's revenue, funding and contact details.\n\nVim team size and headcount\n\nVim has 275 employees as of 2025.\n* Team size (2025)\n* 275\n\nHow to contact Vim\n\n* Headquarters\n* New York, New York, United States\n* Website\n* getvim.com\nVerified work emails and direct contacts for Vim are available to GetLatka members. The Vim profile covers revenue, funding and team data.\n\nFrequently asked questions about Vim\n\nHow many employees does Vim have?\n\nVim has 275 employees as of 2025.\n\nWhere is Vim headquartered?\n\nVim is headquartered in New York, New York, United States.\n\nHow do I contact Vim?\n\nYou can reach Vim through its website at getvim.com or at its New York, New York, United States office. GetLatka members can also view verified work emails for the people listed on this page.\nGet verified emails, headcount history and revenue for Vim and 90,000+ other SaaS companies.\nSign Up to View Contacts Log In"
+    ]
+   },
+   {
+    "url": "http://craft.co/vim",
+    "title": "Vim Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* / Vim\n\nVim\n\nTotal Funding\n$94.6 M\n\nVim Summary\n\nCompany Summary\n\nOverview Vim is a technology company that develops a content delivery and provider engagement platform. It provides digital connectivity infrastructure to health plans, providers, and health services companies.\nType Private\nStatus Active\nFounded 2015\nHQ New York, NY, US | view all locations\nWebsite getvim.com/\nCybersecurity rating\nSectors * Technology\n* enterprise software\n* healthtech\n* medical records\n* platform\n* Homepage\n* Linkedin\n* facebook\n* twitter\n\nTable of Contents\n\n* Key People\n* Operating Metrics\n* Locations\n* Competitors\n\nKey People\n\n* Oron Afek\n\nOron Afek, CEO\n\n* Linkedin\n* Asaf David\n\nAsaf David, President & CTO\n\n* Linkedin\n* Anat Badt\n\nAnat Badt, Vice President of Finance\n\n* Moran Shemesh\n\nMoran Shemesh, Vice President of Engineering\n\n* Brigham Hamlin\n* Jonas Goldstein\n* and 2 others\n\nOperating Metrics View all\n\nTrademarks (US)\n1\nMar, 2022\n\nLocations View all\n\n2 locations detected\n\n* \n\nNew York, NY HQ\n\nUnited States\n575 5th Ave\n* \n\nTel Aviv-Yafo, Tel Aviv District\n\nIsrael\nYehuda HaMakkabbi St 15\n\nCompetitors and Similar Companies\n\n* DoseSpot Technology- Private\n* MatrixCare Technology- Subsidiary\n* Loyale Healthcare Technology- Subsidiary\n* StoriiCare Technology- Private\nCompare competitors"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/getvim",
+    "title": "Vim - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nVim company logo\n\nVim\n\nAnalyst Briefing Submitted\ngetvim.com\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n* Customers\n\nFounded Year\n\n2015\n\nStage\n\nSeries C | Alive\n\nTotal Raised\n\n$71.06M\n\nValuation\n\n$0000 View\n\nAbout Vim\n\nVim provides healthcare integration solutions within the health technology sector. The company offers a platform that integrates data, insights, and applications into electronic health record (EHR) workflows. It provides solutions to various sectors including value-based care, point-of-care services, ACOs, provider enablers, payers, providers, EHRs, and developers. Vim was formerly known as BookMD. It was founded in 2015 and is based in San Francisco, California.\n\nHeadquarters Location\n\n575 Market Street Suite 3200\nSan Francisco, California, 94105,\nUnited States\n844-843-5381\nLoading...\n\n...\n\nPR Contact:\nMar 18, 2026\nVim to Spotlight How Payer-Provider Collaboration Moves from Intent to Action at RISE National 2026\nMar 18, 2026\nVim to Spotlight How Payer-Provider Collaboration Moves from Intent to Action at RISE National 2026\nNov 5, 2025\nDiverge Health Selects Vim to Accelerate Value-Based Care Performance Across Medicaid Populations\nNov 5, 2025\nDiverge Health Selects Vim to Accelerate Value-Based Care Performance Across Medicaid Populations\nLearn more by requesting a demo\n\nVim Frequently Asked Questions (FAQ)\n\n* When was Vim founded?\nVim was founded in 2015.\n* Where is Vim's headquarters?\nVim's headquarters is located at 575 Market Street, San Francisco.\n* What is Vim's latest funding round?\nVim's latest funding round is Series C."
+    ]
+   },
+   {
+    "url": "https://getlatka.com/companies/getvim.com",
+    "title": "Vim Revenue 2025: $30.3M ARR, $90.8M Valuation",
+    "excerpts": [
+     "description: \"Vim 2025 estimated revenue: $30.3M. 275 employees. Industry: Healthcare Integration Engines. Founded 2015. HQ: United States. Updated Oct 30, 2026.\" title: \"Vim Revenue 2025: $30.3M Est.\" image: getlatka.com/companies/getvim.com/opengraph-image.png\n\n<Vim logo>\n\nVimrevenue\n\nHealthcare Integration Engines · New York · Founded 2015\nVim is a middleware platform for healthcare.\ngetvim.com LinkedInUpdated Oct 30, 2026\n* Annual revenue\n* $30.3M\n* Sep 2025EST\n* Employees\n* 275\n* Sep 2025\n\nVim revenue\n\nVim has not published its revenue. GetLatka estimates it at about $30.3M a year (September 2025).\n$0\n$10M\n$20M\n$30M\n$0\n–\n$30.3M\n20152016–242025\nReportedEstimateFounded 2015 at $0; every reading has its own bar\n* As of | Revenue | Source\n* Sep 2025 | $30.3MEST | GetLatka estimate\n\nVim employees\n\nVim has 275 employees (September 2025, LinkedIn).\n0\n100\n200\n275\n2025\nReportedOne figure per year; a reported figure wins over an estimate\n\nVim FAQ\n\nWhat is Vim's revenue?\n\nGetLatka estimates Vim's revenue at about $30.3M a year (September 2025). The company hasn't published its own figure.\n\nHow many employees does Vim have?\n\nVim has 275 employees as of September 2025, according to LinkedIn.\n\n...\n\nCompanies in\n\n* New York\n* New York\n* United States\n\nHow this page is sourced\n\n1 from public sources · 1 estimate. Founder figures link to the second they were said; public figures name their source; estimates are marked EST and say whose they are. Not financial advice.\nUpdated Oct 30, 2026 Data disclaimer Report a correction Claim this profileRun Vim? Join the podcast\nFigures on this page\n1 from public sources · 1 estimate\nHow we source and estimate Report a correction\n\nAI-Powered SaaS Search\n\n×\nSearch\nTry these AI-powered queries:\nShow me AI companies with high growthFind startups founded after 2020Companies with revenue over 50MMarketing and social media toolsLarge teams with 100+ employees\n{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"@id\":\"getlatka.com/companies/getvim.com#organization\",\"name\":\"Vim\",\"description\":\"Vim is a middleware platform for healthcare.\",\"url\":\"getvim.com\",\"logo\":\"storage.getlatka.com/images/getvim.com.png\",\"sameAs\":[\"linkedin.com/company/getvim\"],\"foundingDate\":\"2015\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"New York\",\"addressCountry\":\"United States\"},\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"value\":275}}\n{\"@context\":\"schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"SaaS Database\",\"item\":\"getlatka.com/saas-companies\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Healthcare Integration Engines\",\"item\":\"getlatka.com/companies/industries/i-healthcare-integration-engines\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Vim\",\"item\":\"getlatka.com/companies/getvim.com\"}]}\n{\"@context\":\"schema.org\",\"@type\":\"WebPage\",\"@id\":\"getlatka.com/companies/getvim.com\",\"url\":\"getlatka.com/companies/getvim.com\",\"name\":\"Vim Revenue 2025: $30.3M Est.\",\"description\":\"Vim 2025 estimated revenue: $30.3M. 275 employees. Industry: Healthcare Integration Engines. Founded 2015. HQ: United States.\n\n...\n\nThe company hasn't published its own figure.\"}},{\"@type\":\"Question\",\"name\":\"How many employees does Vim have?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Vim has 275 employees as of September 2025, according to LinkedIn.\"}}]}\n{\"@context\":\"schema.org\",\"@type\":\"Dataset\",\"name\":\"Vim revenue\",\"description\":\"Vim revenue figures with their sources and dates, from GetLatka. Vim 2025 estimated revenue: $30.3M. 275 employees. Industry: Healthcare Integration Engines. Founded 2015. HQ: United States. Updated Oct 30, 2026.\",\"url\":\"getlatka.com/companies/getvim.com\",\"creator\":{\"@type\":\"Organization\",\"@id\":\"getlatka.com/#organization\",\"name\":\"GetLatka\",\"url\":\"getlatka.com\"},\"license\":\"getlatka.com/tos\",\"isAccessibleForFree\":true,\"dateModified\":\"2026-10-30\",\"about\":{\"@id\":\"getlatka.com/companies/getvim.com#organization\"},\"variableMeasured\":[{\"@type\":\"PropertyValue\",\"name\":\"Annual revenue\",\"value\":30250000,\"unitText\":\"USD\",\"description\":\"As of Sep 2025 (estimate)\",\"measurementTechnique\":\"Estimate\"},{\"@type\":\"PropertyValue\",\"name\":\"Employees\",\"value\":275}]}"
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/vim",
+    "title": "Vim | Valuation, Funding Rounds & Stock Price",
+    "excerpts": [
+     "Caplight Logo\nProducts\nSolutions\nResources\nLog in Book a demo\nCompanies Vim\nVim\n\nVim\n\nPrivate\nNew York City, New York Healthcare & Life Sciences getvim.com\nLast Round\nSeries C\nMay 5, 2021\nTotal Funding Raised\n$97.7M\nMomentum\nTop 50%\nof companies Caplight tracks\n\nCompany Overview\n\nVim operates in Healthcare & Life Sciences and is based in New York City, New York. Its latest recorded funding round was a Series C round in May 2021.\nVim is a healthcare technology company that provides a cloud-based infrastructure platform to connect payers, providers, and EHRs, enabling data exchange and workflow integration at the point of care.\nSector\nHealthcare & Life Sciences\nVerticals\nEHR & EMR, Data Integration, Workflow Automation, Healthcare Analytics\nBusiness Model\nB2B2C\nCustomer Profile\nUsage-Based SaaS, Subscription SaaS\nAI Layer\nInfrastructure\n\n...\n\nKey investors in Vim include GreatPoint Ventures, Frist Cressey Ventures, GreatPoint Ventures, Sequoia Capital, Optum Ventures. Will Vim IPO soon?\nNo public IPO plans have been announced for Vim. How can I track Vim secondary market activity?\nCaplight tracks bids, offers, and trades in Vim's shares on secondary markets.\n\nFirmographic Details\n\nHeadquarters New York City, New York\nEmployee Range 118\nYear Founded 2015\nLast Funding May 5, 2021\n\nInstitutional Data Access"
+    ]
+   }
+  ],
+  "decision_id": "decisions_19504e541135fb70ca5673b3c7906f63"
+ }
+}

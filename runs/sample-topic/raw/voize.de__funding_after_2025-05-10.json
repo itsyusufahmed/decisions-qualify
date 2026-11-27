@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "voize",
+  "website": "https://voize.de",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "voize",
+   "website": "https://voize.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:11:05-05:00",
+ "http_status": 200,
+ "latency_s": 0.626,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9996087435720241
+   }
+  },
+  "usage": {
+   "input_tokens": 5519,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.balderton.com/news/voize-raises-50-million-to-power-the-ai-companion-transforming-nursing-care",
+    "title": "voize raises $50 million to power the AI companion transforming nursing care - Balderton Capital",
+    "excerpts": [
+     "* Portfolio News\n* 17 November, 2025\n\nvoize raises $50 million to power the AI companion transforming nursing care\n\n* Balderton\nvoize , the company building the AI companion redefining nursing care, has raised $50 million in Series A funding led by Balderton Capital, with participation from existing investors HV Capital, Redalpine and Y Combinator. The investment will accelerate voize’s expansion in Europe and entry into the US, and advance its mission to eliminate administrative burden in healthcare, giving nurses more time for what matters most: care.\nThe global nursing shortage has reached crisis point. The WHO predicts a global deficit of 4.5 million nurses by 2030 , as aging populations and rising care demands stretch teams thin. Europe alone is short 1.2 million healthcare workers , whilst the US has an expected deficit of up to 450,000 nurses a year . Nurses lose 30% of their time to admin work, costing $246 billion in labor across the US and Europe. The result: burnout, high turnover, and less time for patients – the heart of care.\nWhile many companies have built AI scribes for physicians, nurses — the backbone of healthcare — have been left behind. Their workflows are fundamentally different and too often overlooked, leaving them jotting vital notes on scraps of paper mid-shift. voize is changing that.\nNurses are the backbone of every healthcare system — yet too often, they’re overwhelmed by administrative tasks that pull them away from patients. voize recognised this disconnect and built a solution born from listening and understanding. Their AI companion doesn’t replace human care; it restores it, removing friction from documentation and empowering nurses to spend more time where they’re needed most. Care homes are even using it as a recruitment tool, such is the power of what voize has built. This blend of empathy and execution reflects the best kind of innovation. We’re excited to support voize as they scale this mission globally.\n\nDaniel Waterhouse General Partner , Balderton\n\nAmbient speech AI companion for care\n\nFounded in 2020 by twin brothers Fabio (CEO) and Marcel Schmidberger (COO), alongside Erik Ziegler (CTO), voize was inspired by the brothers’ experience when their grandfather entered a nursing home. Seeing firsthand how much time nurses lost to admin sparked a mission to return time to frontline care."
+    ]
+   },
+   {
+    "url": "https://www.axios.com/pro/health-tech-deals/2025/11/17/voize-50m-ai-nurse-scribing-ambient",
+    "title": "Voize raises $50 million Series A for AI nurse scribing",
+    "excerpts": [
+     "* facebook (opens in new window) twitter (opens in new window) linkedin (opens in new window) bluesky (opens in new window)\nIllustration of a medical professional's pocked with a stethoscope and a cursor inside Illustration: Natalie Peeples/Axios Exit Content Preview\nVoize, an ambient AI voice company focused on skilled nursing facilities (SNF), raised a $50 million Series A round, CEO Fabio Schmidberger tells Axios Pro exclusively. Why it matters: While ambient scribes are quickly becoming a commodity in hospitals, fewer companies are bringing the tools to the post-acute realm."
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/voize",
+    "title": "voize: We build the AI companion for nurses, to create time for care. | Y Combinator",
+    "excerpts": [
+     "Y Combinator Open menu\nAbout\nWhat Happens at YC? Apply YC Interview Guide FAQ People YC Software YC Blog\nCompanies\nStartup Directory Founder Directory Launch YC\nLibrary\nY Combinator\nPartners\nResources\nStartup School Newsletter Requests for Startups For Investors Verify Founders Hacker News Bookface SAFE Find a Co-Founder Events\nStartup Jobs\nLog in Apply\nvoize\nWe build the AI companion for nurses, to create time for care.\nWinter 2022\nActive\nMachine Learning Speech Recognition Healthcare NLP\nCompany\nJobs 0\nNews\nvoize.de/\n\nWe build the AI companion for nurses, to create time for care.\n\nAt voize, we believe the greatest gift to frontline workers is time - time to care, connect, and be present. Today, that time is lost to admin work that pulls nurses away from what matters most: people. We’re changing that by building the AI companion that frees nurses from admin, giving them back up to 30% of time. We don’t replace humans - we support and amplify their impact. Today, 1,500+ care facilities trust voize, and over 100,000 nurses rely on our AI companion** to ease their daily workload. Our mission is backed with a $50M Series A funding led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs.\nActive Founders\nFabio Schmidberger\nFabio Schmidberger\nFounder\nCEO @ voize studied Software Engineering at the University of Stuttgart and Entrepreneurship at San Jose State University I love road/gravel cycling, sailing, and running.\nFabio Schmidberger\nFabio Schmidberger\nFounder\nCEO @ voize studied Software Engineering at the University of Stuttgart and Entrepreneurship at San Jose State University I love road/gravel cycling, sailing, and running.\nMarcel Schmidberger\nMarcel Schmidberger\nFounder\nMarcel Schmidberger\nMarcel Schmidberger\nFounder\nErik Ziegler\nErik Ziegler\nFounder\nErik Ziegler\nErik Ziegler\nFounder\nLatest News\nVoize raises $50 million Series A for AI nurse scribing\nNov 17, 2025\nVoize raises $9M to streamline healthcare admin with AI - Tech.eu\nMar 31, 2025\nYC Photos\nCompany photo\nHear from the founders"
+    ]
+   },
+   {
+    "url": "https://funding.tech.eu/companies/voize-d35e9593",
+    "title": "voize funding: €51M, 3 rounds, 5 investors · Poznan",
+    "excerpts": [
+     "voize\n\nApp for care documentation via voice input\nvoize has raised €51M across 3 funding rounds from 5 investors, most recently a Series A round in Nov 2025. Based in Poznan, Germany; active in Software. Data as of Nov 2026.\nPoznan, Germany voize.de ↗\nSoftware\n← All companies\nTotal raised\n€51M\n€51,451,250\nFunding rounds\n3\nInvestors\n5\ndistinct backers\nActive since\n2022-05\nlatest 2025-11\n\nFunding by year\n\nEUR raised per year\nPNG\nvoize — funding by year — interactive chart.\nData table\n*  | voize — funding by year\n* 2022 | €0\n* 2025 | €51M\n\nSignals\n\nHigh confidence\nRaise-next likelihood 65\nbase rate 44% for Series A\n* ▲In typical raise window\n* ▲Up-round momentum\nExit likelihood 24\nbase rate 11% (2+ rounds)\n* ▲€30M+ raised\n* ▲Recently backed by strong-exit-track investors\nTiming: in window vs cohort gap · momentum up. Funding-only estimates, not predictions and not investment advice — see signals .\n\nFunding rounds\n\n3 rounds\n* 2025-11-17 Series A €43M\nBalderton Capital , HV Capital , Redalpine , Y Combinator\n* 2025-03-31 Seed €8.3M\nHPI Ventures , HV Capital , Redalpine , Y Combinator\n* 2022-05-04 Other —\nY Combinator\n* Date | Stage | Amount | Investors | \n* 2025-11-17 | Series A | €43M | Balderton Capital , HV Capital , Redalpine , Y Combinator | View deal →\n* 2025-03-31 | Seed | €8.3M | HPI Ventures , HV Capital , Redalpine , Y Combinator | View deal →\n* 2022-05-04 | Other | — | Y Combinator | View deal →\n\nInvestors\n\n5\nBalderton Capital HPI Ventures HV Capital Redalpine Y Combinator\n\nRelated news\n\n* #DealMonitor - Nordic Capital übernimmt ProGlove (Bewertung 500 Millionen) – Gropyus sammelt 30 Millionen ein\ndeutsche-startups.de · 2022-05"
+    ]
+   },
+   {
+    "url": "https://fundraisebase.com/company/voize",
+    "title": "voize funding and investors: $50M Series A (Nov 2025)",
+    "excerpts": [
+     "voize\n\n$59M raised across 2 rounds tracked here. Latest: Series A, $50M on 17 November 2025.\nTotal raised $59M\nRounds 2\nLatest round Series A Country 🇩🇪 Germany Sector AI\nSponsor MediaBoost Get featured in media → Your announcement in 500+ top media, for SEO, AI visibility and social proof. Sponsor The Labs Company Reserve your .labs domain → .labs, the new domain for the people who build what comes next.\nSponsor? Get your ad here →\n\nRounds 2\n\n$50M Series A, 17 November 2025\n\nFunds expansion in Europe, a US launch and development of its on-device AI assistant.\nAmount $50M Stage Series A Announced 17 November 2025 Lead Balderton Capital Other investors HV Capital , Redalpine , Y Combinator , HPI Ventures Use of funds Funds expansion in Europe, a US launch and development of its on-device AI assistant. Checked Amount and date matched across 3 press sources Sources Berlin's voize raises €43 million to use their AI companion to give nurses time for what matters most; care - startbase.de Berlin's voize raises €43 million to use their AI companion to give nurses time for what matters most; care - news.google.com Berlin's voize raises €43 million to use their AI companion to give nurses time for what matters most; care - funding.tech.eu\n\n$9M Seed, 1 April 2025\n\nFunds the expansion from elderly care into hospitals, starting with discharge management with partner Recare.\nAmount $9M Stage Seed Announced 1 April 2025 Lead HV Capital Other investors redalpine , Y Combinator , HPI Ventures Use of funds Funds the expansion from elderly care into hospitals, starting with discharge management with partner Recare.\n\n...\n\nCompany\n\nVoice AI companion that automates documentation for nurses and care staff\nBased in Berlin, 🇩🇪 Germany Sector AI Website voize.de ↗\n\nLinks\n\nWebsite voize.de ↗\n\nQuestions\n\nHow much has voize raised?\nvoize has raised $59M across 2 rounds tracked by FundraiseBase. The latest is Series A of $50M, announced on 17 November 2025. Who invested in voize?\nBalderton Capital and HV Capital led. Investors include Balderton Capital, HV Capital, Redalpine, Y Combinator, HPI Ventures and redalpine.\n\nShare this card\n\nvoize raised $50M in a Series A round, announced on 17 November 2025\nvoize raised $50M in a Series A round, announced on 17 November 2025. Free to reuse with credit to Fundraisebase. Download\nFinal closes, extensions and grants excluded. Amounts in USD at the announcement date. Not exhaustive, may contain errors. Terms and privacy FundraiseBase by MediaBoost"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/438114-16",
+    "title": "voize 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "voize Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 7. Later Stage VC (Series A) | 17-Nov-2025 | $50M |  |  | Completed | Generating Revenue\n* 6. Seed Round | 31-Mar-2025 |  |  |  | Completed | Generating Revenue\n* 5. Seed Round | 07-Feb-2022 |  |  |  | Completed | Generating Revenue\n* 4. Accelerator/Incubator | 05-Feb-2022 |  |  |  | Completed | Generating Revenue\n* 3. Accelerator/Incubator | 28-Apr-2020 |  |  |  | Completed | Generating Revenue\n* 2. Seed Round |  | $58.5K | $58.5K |  | Completed | Startup"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/voize/financials",
+    "title": "voize Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nvoize company logo\n\nvoize\n\nUnclaimed\nvoize.de\n* Overview & Products\n* Financials\n* People\n\nTotal Raised\n\n$59.5M\n\nInvestors Count\n\n5\n\nFunding, Valuation & Revenue\n\n3 Fundings\nvoize has raised $59.5M over 3 rounds .\nvoize's latest funding round was a Series A for $50M on November 17, 2025 .\n* Date | Round | Amount | Investors | Valuation Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model. | Revenue | Sources\n* 11/17/2025 | Series A | $50M | Balderton Capital , HPI Ventures , HV Capital , Redalpine Venture Partners , and Y Combinator | $XXM | 0 FY undefined | 4\n* 3/31/2025 | Seed VC | $XXM | Subscribe to see more | $XXM | 0 FY undefined | 10\n* 1/1/2022 | Convertible Note | $XXM | Subscribe to see more | $XXM | 0 FY undefined | 10\n* Date | 11/17/2025 | 3/31/2025 | 1/1/2022\n* Round | Series A | Seed VC | Convertible Note\n* Amount | $50M | $XXM | $XXM\n\n...\n\nvoize Investors\n\n5 Investors\nvoize has 5 investors . Y Combinator invested in voize's Series A funding round .\n* First funding | Last Funding | Investor | Rounds | Board Seats | Type | Location\n* 1/1/2022 | 11/17/2025 | Y Combinator | 3 Convertible Note, Seed VC (2025), Series A (2025) |  | Incubator/Accelerator | California\n* 00/00/0000 | 00/00/0000 | HV Capital | Subscribe to see more |  | Venture Capital | Germany\n* 00/00/0000 | 00/00/0000 | Redalpine Venture Partners | Subscribe to see more |  | Venture Capital | Switzerland\n* 00/00/0000 | 00/00/0000 | HPI Ventures | Subscribe to see more |  | Venture Capital | Germany\n* 00/00/0000 | 00/00/0000 | Balderton Capital | Subscribe to see more |  | Venture Capital | United Kingdom\n* First funding | 1/1/2022 | 00/00/0000 | 00/00/0000 | 00/00/0000 | 00/00/0000\n* Last Funding | 11/17/2025 | 00/00/0000 | 00/00/0000 | 00/00/0000 | 00/00/0000\n* Investor | Y Combinator | HV Capital | Redalpine Venture Partners | HPI Ventures | Balderton Capital"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/voize-gmbh",
+    "title": "voize — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "At a glance\n\nStatus Operational\nEmployees 130\nOpen positions 30\nDealroom signal 93.8 /100\nIndustry Health\nSub-industry Health Platform\nSector Core AI, Virtual Assistant, Tech for Hospitals and Clinics, Tech for Medical Professionals, Physician Support Tools, Health Office Tools, Hard Tech, AI Applications, Health It\nTechnology Artificial Intelligence\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn\nLocal ecosystem ↗\nValuation $250–500M Last recorded · 2025\nRevenue $1–10M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $50–100M Disclosed equity funding\nUnlock exact values This page shows ranges.\n\n...\n\nFunding history\n\n4 recorded events\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n* SERIES A Other financing | Nov 2025 | $50M | $200M | Balderton Capital · HV Capital · Redalpine · Y Combinator | ↗\n* SEED Other financing | Mar 2025 | $9M | $36M | Redalpine · Y Combinator · HV Capital · HPI Ventures | ↗\n*  |  |  |  |  | \n*  |  |  |  |  | \nShowing the latest 2 of 4 recorded events Book a demo for the full funding history →"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/voize-de",
+    "title": "voize — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "voize\n\nWe build the AI companion for nurses, to create time for care.\nSave\nFollow\nvoize is an artificial intelligence company in Berlin, Germany, founded in 2020. It has raised $59.0M across 2 rounds, most recently a $50.0M Series A in November 2025.\nArtificial Intelligence Healthcare Natural Language Processing\nYC W22\nShare Claim or update this profile Report data issue\nHeadquarters Berlin, Berlin\nEmployees 11–50\nFounded 2020\nBusiness Model B2B\nWebsite voize.ai\nTotal Funding $59.0M\nLast Round $50.0M Series A Nov 2025\nRounds 2\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 2 funding rounds and 3 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nAt voize, we believe the greatest gift to frontline workers is time - time to care, connect, and be present. Today, that time is lost to admin work that pulls nurses away from what matters most: people. We’re changing that by building the AI companion that frees nurses from admin, giving them back up to 30% of time. We don’t replace humans - we support and amplify their impact. Today, 1,500+ care facilities trust voize, and over 100,000 nurses rely on our AI companion** to ease their daily workload. Our mission is backed with a $50M Series A funding led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs.\nLinkedIn GitHub\n\nFunding History\n\nData from Indexed.vc · Updated November 19, 2026 · Cite\nSeries A Series A Nov 2025\n$50.0M\nNov 2025\n\n1 morefunding event\n\n* Seed 2025 3 investors\nFunding: Seed through Series A. Amounts, valuations, and investors where available.\nCreate Free Account\n\nInvestors\n\nHV Capital Lead 1 round Y Combinator 1 round Redalpine 1 round\n\nTech & App Stack\n\n11 technologies & apps tracked\nEvery product and vendor across these categories, with where each signal came from.\n* Other ×3\n* Cloud/Infrastructure ×2\n* Marketing & SEO ×2\n* Backend ×1"
+    ]
+   },
+   {
+    "url": "https://www.eu-startups.com/2025/11/berlins-voize-raises-e43-million-to-use-their-ai-companion-to-give-nurses-time-for-what-matters-most-care",
+    "title": "Berlin's voize raises €43 million to use their AI companion to give nurses time for what matters most; care | EU-Startups",
+    "excerpts": [
+     "Home Funding Berlin's voize raises €43 million to use their AI companion to give...\nFunding Germany-Startups\n\nBerlin’s voize raises €43 million to use their AI companion to give nurses time for what matters most; care\n\nDavid Cendon Garcia\nBy David Cendon Garcia\nNovember 17, 2025\nShare\nFacebook X WhatsApp Linkedin\nvoize , a company out of Germany building an AI companion for the nursing care sector, has raised €43 million ($50 million) in Series A funding to expand in Europe and enter the US – advancing its mission to eliminate administrative burdens in healthcare.\nThe round was led by Balderton Capital, with participation from existing investors HV Capital, Redalpine and Y Combinator.\nFabio Schmidberger , co-founder and CEO of voize, says: “ Nurses enter the profession to care for people, and leave it because of all the admin work. For too long, they’ve had little technology designed to truly support them. At voize, we’re building AI that redefines what it means to care, where technology works in the background, and people come first.”\nIn 2025, European investment into digital healthcare tools has been steady, with several companies raising capital in areas adjacent to voize’s focus on reducing administrative burdens in nursing care.\nAustria’s XUND secured €6 million to expand its AI-powered SaMD platform, while Germany-based aiomics raised €2 million to advance its clinical documentation automation tools. In elder care, Spain’s Qida brought in €37 million to scale its technology-enabled home-care services. Meanwhile, Germany’s Clinomic closed a €23 million Series B to grow its AI-supported ICU assistant solution.\nWith roughly €68 million in sector-adjacent funding this year – and two notable rounds coming from fellow German startups – voize’s €43 million raise sits within a clearly active and well-capitalised European HealthTech landscape.\n“Seeing this come to life already across care homes and hospitals and hearing how nurses rediscover the joy in their jobs has been incredible. With the backing of Balderton and our brilliant investors, we’re ready to bring this technology to nurses across the world, ” adds Schmidberger.\nFounded in 2020 by twin brothers Fabio Schmidberger (CEO) and Marcel Schmidberger (COO), alongside Erik Ziegler (CTO), voize was inspired by the brothers’ experience when their grandfather entered a nursing home. Seeing firsthand how much time nurses lost to admin sparked a mission to return time to frontline care.\nDeveloped hand-in-hand with nurses over tens of thousands of hours in care homes, voize’s AI companion documents and assists nurses. Seamlessly integrated with Electronic Health Records, voize fits into nursing workflows, keeping nurses focused on patients, not paperwork."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3db7d5e05a9fb4c478c4af58f2406a65"
+ }
+}

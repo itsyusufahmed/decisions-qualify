@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Quantum Metric",
+  "website": "https://quantummetric.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Quantum Metric",
+   "website": "https://quantummetric.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.501,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9969471593330982,
+     "canada": 0.00024271926008239422,
+     "united_kingdom": 0.00017697905060818516,
+     "germany": 8.024327431200722e-05,
+     "france": 5.87110688790786e-05,
+     "netherlands": 7.304805016594046e-05,
+     "israel": 0.000431314312950529,
+     "india": 7.057819714514776e-05,
+     "australia": 6.014966469970693e-05,
+     "singapore": 4.963959238409959e-05,
+     "other": 0.0004311728374747003,
+     "unknown": 0.0013782853582000952
+    },
+    "confidence": 0.9966696283633798
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0002510647455331676,
+     "51_200": 0.000434858454737535,
+     "201_1000": 0.982891296592858,
+     "1001_plus": 0.000533852303622674,
+     "unknown": 0.01588892790324833
+    },
+    "confidence": 0.9786141207410726
+   }
+  },
+  "usage": {
+   "input_tokens": 5142,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/3877505",
+    "title": "Quantum Metric | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nQuantum Metric’s cover photo\n\nQuantum Metric\n\nSoftware Development\n\nColorado Springs, CO 29,950 followers\n\nOptimize your digital strategy with Quantum Metric's agentic digital analytics platform.\n\nSee jobs Follow\n* View all 456 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nQuantum Metric is the customer-centered digital analytics platform for today’s leading organizations. We provide a simplified approach to monitor, diagnose, and optimize the digital journeys that matter most. Our platform delivers in-depth customer understanding that is quantified and directly tied to core business objectives. By capturing insights from 50% of the world’s internet users, we empower global brands in every industry to get to the heart of their customer's needs with greater speed and efficiency.\nWebsite quantummetric.com\nExternal link for Quantum Metric\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Colorado Springs, CO\nType Privately Held\nFounded 2015\nSpecialties Continuous Product Design, Product Analytics, Session Replay, and Performance Metrics\n\nLocations\n\n* Primary\n10807 New Allegiance Dr\n#155\nColorado Springs, CO 80921, US\nGet directions\n\nEmployees at Quantum Metric\n\n* ### Robert Riccio\n* ### Brian Strauss\n* ### Don Fotsch\n* ### Benjamin Child\nSee all employees\n\nUpdates\n\n* \nQuantum Metric\n29,950 followers\n1d\n* Report this post\nTwo nominations, one big thank you. Quantum Metric has been named a 2027 Vendors in Partnership (VIP) Awards nominee for The Retailer’s Favorite and Best Retail Intelligence Solution. Retail teams are under pressure to understand shoppers and respond in real time. We’re proud to help them see what customers are experiencing and act on it, faster."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/quantum-metric",
+    "title": "Quantum Metric | LinkedIn",
+    "excerpts": [
+     "\nQuantum Metric\n\nSoftware Development\n\nColorado Springs, CO 28,828 followers\n\nThe Gen-AI powered digital analytics platform.\n\nSee jobs Follow\n* Discover all 451 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nQuantum Metric is the customer-centered digital analytics platform for today’s leading organizations. We provide a simplified approach to monitor, diagnose, and optimize the digital journeys that matter most. Our platform delivers in-depth customer understanding that is quantified and directly tied to core business objectives. By capturing insights from 50% of the world’s internet users, we empower global brands in every industry to get to the heart of their customer's needs with greater speed and efficiency.\nWebsite quantummetric.com\nExternal link for Quantum Metric\nIndustry Software Development\nCompany size 501-1,000 employees\nHeadquarters Colorado Springs, CO\nType Privately Held\nFounded 2015\nSpecialties Continuous Product Design, Product Analytics, Session Replay, and Performance Metrics\n\nLocations\n\n* Primary\n10807 New Allegiance Dr\n#155\nColorado Springs, CO 80921, US\nGet directions\n\nEmployees at Quantum Metric\n\n* ### Robert Riccio\n* ### Joe Megibow\n* ### Brian Strauss\n* ### Don Fotsch\nSee all employees\n\nUpdates\n\n* \nQuantum Metric\n28,828 followers\n23h\n* Report this post\nWhat does it take to scale truly relevant digital experiences across regions? At LEAP London, Radisson Hotel Group's Jorge J. and Miguel Molina Alén will share how they are evolving beyond traditional localization to better understand how users engage with content, layout, and UX in different markets. In this session: • How behavioral insights and UX signals reveal what resonates regionally • How a custom KPI measures engagement and conversion across markets • How their team identifies where experiences are working and where to optimize Powered by Quantum Metric, this approach gives teams a clearer path to delivering high-performing, locally relevant digital journeys at a global scale. Join us at LEAP London to hear the full story, May 12-13: lnkd.in/eSnVjEuR\n12\nLike Comment Share\n* \nQuantum Metric\n28,828 followers\n1w Edited"
+    ]
+   },
+   {
+    "url": "https://quantummetric.com/contact-us",
+    "title": "Connect with Us for Digital Analytics Solutions Today",
+    "excerpts": [
+     "We'd love to hear from you.\n\nWe’re available to quickly answer any questions you might have. Here are a few ways to get in touch with us.\n\nContact sales\n\n##### Support Submit a case to the Quantum Metric support team. ##### Press Reach out for press inquiries. ##### Careers See open roles at Quantum Metric.\n\nWhere to find us.\n\nMonument (HQ)\n\n16055 Old Forest Point, Suite 103-E Monument, CO 80132\n\nDenver\n\n3660 Blake Street, Ste 620 Denver, CO 80205, USA"
+    ]
+   },
+   {
+    "url": "https://quantummetric.com/about/",
+    "title": "Discover Our Journey | Innovating Digital Experiences",
+    "excerpts": [
+     "Our story.\n\nLearn more about the team building better digital customer experiences.\n\nAt a glance.\n\n4B+ sessions each month.\n40% of worldwide internet users.\n$251M amount of funding.\n500+ employees.\n\nAbout us.\n\nQuantum Metric began with one simple mission: to improve how organizations use their data to understand their customers and build customer-defined digital products faster. It’s a process called Continuous Product Design, and we strive every day to enable our clients on their customer-centric journey. While this mission continues to be a primary driver behind the platform, we want companies to do more than just understand their customers. We want companies to build cultures maniacally focused on winning the hearts of their customers. And we won’t stop until every organization puts people at the heart of everything they do.\nLearn more about CPD\n\nMeet Mario.\n\nSpeak with Mario Ciabarra for a minute and you’ll realize he is a wearer of many hats. In addition to his role as Quantum Metric’s CEO, he’s an entrepreneur, a father of three, a world traveler, an avid skier, and a piano lover. With so many hats, it would be easy to focus solely on product and revenue, but that’d be neglecting one of Mario’s other great passions: people. More than anything, Mario defines Quantum Metric’s success by how he can continuously invest in its employees because at the end of the day, it’s people that are Quantum Metric’s greatest legacy.\n\nQuantum Metric milestones.\n\n2015\nMario Ciabarra and David Wang found Quantum Metric\n2018\nReceive $25M Series A funding\n2019\nSurpass 100 employees\n2021\nAchieve unicorn status\n2022\nCustomer base includes 20% of Fortune 500\n2023\n$100M ARR\n2024\nLaunch Felix AI\n2025\nRelease agentic AI\n\nLed by example.\n\nMario Ciabarra\nFOUNDER, CEO & BOARD MEMBER\nGlenn Trattner\nChief Operating Officer\nCaitlin Tucker\nChief Marketing Officer\nScott Southwood\nChief Revenue Officer\nJake Canaan\nChief Product Officer\nDan Villano\nInterim Chief Financial Officer\nKate Whittington\nChief Customer Officer\nAdam Dille\nChief Technology Officer\nMark Treschl\nGeneral Manager of VOC\nErica Atwell\nGeneral Counsel & SVP of Legal\nDavid Wang\nChief Architect\nReza Zaheri\nChief Information Security Officer\n\n...\n\nAs a global company that helps companies put people at the heart of everything they do, we must put people at the heart of everything we do. It’s our collective responsibility to champion diversity, equality, and inclusion within our organization, our communities, and our industry. Our Employee Resource Groups (ERGs) not only hold us accountable, but provide feedback, shape policies, and monitor our progress so we learn from our blind spots and further our goals.\n\nJoin our team."
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/company/",
+    "title": "Discover Our Journey | Innovating Digital Experiences",
+    "excerpts": [
+     "Meet Mario.\n\nSpeak with Mario Ciabarra for a minute and you’ll realize he is a wearer of many hats. In addition to his role as Quantum Metric’s CEO, he’s an entrepreneur, a father of three, a world traveler, an avid skier, and a piano lover. With so many hats, it would be easy to focus solely on product and revenue, but that’d be neglecting one of Mario’s other great passions: people. More than anything, Mario defines Quantum Metric’s success by how he can continuously invest in its employees because at the end of the day, it’s people that are Quantum Metric’s greatest legacy.\n\nQuantum Metric milestones.\n\n2015\nMario Ciabarra and David Wang found Quantum Metric\n2018\nReceive $25M Series A funding\n2019\nSurpass 100 employees\n2021\nAchieve unicorn status\n2022\nCustomer base includes 20% of Fortune 500\n2023\n$100M ARR\n2024\nLaunch Felix AI\n2025\nRelease agentic AI"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/quantum-metric/__R71Oxr1eysW-TkpgIyFtdXDhSCchIEEgMytKm7qkAdc",
+    "title": "Quantum Metric - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website quantummetric.com/\nSocial X Facebook\nEmail ID *****@quantummetric.com\nPhone Number +1 **********\nRegistered Address Monument, Colorado\nKey Metrics\nFounded Year\n2015\nLocation\nColorado Springs, United States\nStage\nSeries B\nTotal Funding\n$250M in 5 rounds\nLatest Funding Round\nSeries B, Jan 07, 2021, $200M\nPost Money Valuation\n$1B as on Jan 01, 2022\nInvestors\nInsight Partners & 8 more\nRanked\n21 st among 811 active competitors\nEmployee Count\n462 as on Sep 30, 2026\nSimilar Companies\nUser Testing & 446 more\nView Quantum Metric's full profile\n\nLegal entities associated with Quantum Metric"
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/our-story",
+    "title": "Discover Our Journey | Innovating Digital Experiences",
+    "excerpts": [
+     "Our story.\n\nLearn more about the team building better digital customer experiences.\nThe Quantum Metric executive team posing together in a modern office space.\n\nAt a glance.\n\n4B+ sessions each month.\n40% of worldwide internet users.\n$251M amount of funding.\n500+ employees.\nClient Logo\nClient Logo\nClient Logo\nClient Logo\nClient Logo\n\nAbout us.\n\nQuantum Metric began with one simple mission: to improve how organizations use their data to understand their customers and build customer-defined digital products faster. It’s a process called Continuous Product Design, and we strive every day to enable our clients on their customer-centric journey. While this mission continues to be a primary driver behind the platform, we want companies to do more than just understand their customers. We want companies to build cultures maniacally focused on winning the hearts of their customers. And we won’t stop until every organization puts people at the heart of everything they do.\nLearn more about CPD\nAbout us.\n\nMeet Mario.\n\nSpeak with Mario Ciabarra for a minute and you’ll realize he is a wearer of many hats. In addition to his role as Quantum Metric’s CEO, he’s an entrepreneur, a father of three, a world traveler, an avid skier, and a piano lover. With so many hats, it would be easy to focus solely on product and revenue, but that’d be neglecting one of Mario’s other great passions: people. More than anything, Mario defines Quantum Metric’s success by how he can continuously invest in its employees because at the end of the day, it’s people that are Quantum Metric’s greatest legacy.\nMeet Mario.\n\nQuantum Metric milestones.\n\n2015\nMario Ciabarra and David Wang found Quantum Metric\n2018\nReceive $25M Series A funding\n2019\nSurpass 100 employees\n2021\nAchieve unicorn status\n2022\nCustomer base includes 20% of Fortune 500\n2023\n$100M ARR\n2024\nLaunch Felix AI\n2025\nRelease agentic AI\n\n...\n\nAs a global company that helps companies put people at the heart of everything they do, we must put people at the heart of everything we do. It’s our collective responsibility to champion diversity, equality, and inclusion within our organization, our communities, and our industry. Our Employee Resource Groups (ERGs) not only hold us accountable, but provide feedback, shape policies, and monitor our progress so we learn from our blind spots and further our goals.\nAll are welcome.\nAll are welcome.\nAll are welcome.\nAll are welcome.\nAll are welcome.\n\nJoin our team.\n\nSee why Quantum Metric is one of the best places to work.\nExplore open roles\n  \nPrivacy Policy Term of Use EULA Patents Subprocessors Legal Information Modern Slavery Statement Do Not Share My Information\n© 2026 Quantum Metric, Inc. All rights reserved. Third-party names and logos are trademarks of their respective owners."
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/quantum-metric",
+    "title": "Quantum Metric — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "/ Companies Search funds, people, docs ⌘K\nSign in\nHome Investor DB Saved investors Your network Fox Link\nTeam API keys Settings\n1. Home\n2. / Companies\n3. / Quantum Metric\nQU\n\nQuantum Metric Unicorn · $1B\n\nMonument, US · Founded 2015 · Delaware corporation · 466 employees on LinkedIn · 5 known investors\n\nFind your way into Quantum Metric\n\nEach arrow is one introduction. Sign up to fill in the first one.\n1,071people can intro you to Mario\nAsk Neil Sadaranganey to introduce you to Mario Ciabarra\nYou → Neil · together at Quantum Metric → Mario\n? You sign up to see who can introduce you NS Neil together at Quantum Metric MC Mario\nSign up to find every way you can get introduced to Quantum Metric\n* Your email : who you already know at Quantum Metric, and who your contacts know\n* 2nd- and 3rd-degree connections : people you know who worked, studied or invested with the Quantum Metric team\n* Your LinkedIn : the connections who can make the intro for you\nWe rank every route by how warm it is, so you raise on warm intros instead of cold emails.\nSign up with Google Already have an account? Log in\nQuantum Metric provides real-time monitoring, anomaly detection, and root cause analysis for digital experiences across web, mobile, and kiosk platforms. The platform serves technology and development teams seeking to identify and resolve production issues proactively.\nAlso known as Quantum Metric, Inc.\nAI & Machine Learning Data & Infrastructure Developer Tools Enterprise Software Marketing Tech SaaS\n\nFounders & leadership\n\n...\n\nValuation · disclosed\n\nDisclosed events\n$1B valuation at Series B Jan 2021\nfiling ↗\nSource: SEC prospectus filings, and round valuations the company or its investors disclosed — follow each entry's link for the claim.\n\nCompany profile\n\nresearched Aug 2026\nQuantum Metric operates a digital analytics platform for enterprises that captures first-party customer experience data across web and mobile channels, including behavioral, friction, and technical signals, without sampling or manual tagging. The platform combines digital analytics, product analytics, experience analytics, journey analytics, and web analytics in a single product, with capabilities that include session replay, autocapture, user and mobile app analytics, journeys, interaction heatmaps, monitoring and alerts, opportunity analysis, data activation and enrichment, and page performance measurement.\n\n...\n\nBusiness model\n\nQuantum Metric sells a SaaS digital analytics platform to enterprises, positioning it as an all-in-one replacement for multiple point analytics tools and integrating with customers' martech, APM, CDP, VoC, and service platforms through an ecosystem partner program.\nSubscription software (SaaS) sold to enterprise organizations.\n\nTraction\n\n...\n\nGo-to-market\n\nEnterprise direct sales supported by demo requests, live and self-serve product tours, an interactive demo center, published customer stories, benchmark reports and other content resources, technology ecosystem integrations, and a user conference (Quantum LEAP).\nLarge enterprises across retail, financial services, travel and hospitality, telecommunications, gaming, healthcare, airlines, and insurance; buyers span digital product and UX, IT and engineering, customer support and voice-of-customer, and marketing and merchandising teams. Named customers include United Airlines, lululemon, and 3M.\n\nGeography\n\nHeadquartered in Colorado Springs, Colorado, United States, serving enterprise customers described as globally established.\n\nHistory\n\n...\n\nKey figures\n\nlatest reported\nHeadcount Aug 2026 466\nInc. 5000 rank Jan 2020 124\nSessions monitored per month Jan 2026 8,000,000,000 sessions/month\nShare of world's internet users Dec 2020 ~20%\nShare of worldwide internet users reached Jan 2026 50%\nThird-party review rating Jul 2026 4.5\nUnique monthly visitors Dec 2020 1,000,000,000 visitors/month\nCompany-reported or press-reported figures, each dated to when it was claimed — not independently audited.\n\nFounder mafia\n\n...\n\n$25M source ↗\nJan 2019\nRecognition from Deloitte Top 100 fastest growing companies, CNBC Upstart 100, Gartner Cool Vendor and EY Entrepreneur of the Year\nsource ↗\nDated company events from announcements, filings, and press; legal rows summarize public dockets and regulator releases.\n\nLegal entities · 1\n\ncorporate structure\nQuantum Metric Delaware\n\n▸ Research sources · 8 primary sources listed\n\n* Quantum Metric quantummetric.com · web\n8 public sources were cited for this profile; the first-party ones are listed here.\n\nFrequently asked questions\n\nWhat does Quantum Metric do? Quantum Metric is an enterprise digital analytics platform that captures customer experience data and explains why behavior changes.\nWho founded Quantum Metric? Quantum Metric was founded by Mario Ciabarra in 2015.\nWho are Quantum Metric's investors? Quantum Metric's investors include IAGi Ventures, Insight Partners, JC2 Ventures, NextGen Venture Partners, Uncorrelated Ventures.\nHow much funding has Quantum Metric raised? Quantum Metric has disclosed $226.5M raised across 3 of its 5 known rounds.\nWhere is Quantum Metric headquartered? Quantum Metric is headquartered in Monument, US.\nWebsite & social Quantum Metric website preview quantummetric.com ↗\n/quantum-metric @quantummetric\nCompany facts\nFounded 2015\nHQ Monument, US\nStatus active\nIncorporated Delaware corporation\nDisclosed funding\n$226.5M\nacross 3 of5 known rounds\nData from public sources and the companies' own websites. Methodology · Request a correction\n© 2026Fundraising Fox. Free, open investor data."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/quantummetric/__R71Oxr1eysW-TkpgIyFtdXDhSCchIEEgMytKm7qkAdc",
+    "title": "Quantum Metric - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website quantummetric.com/\nSocial X Facebook\nEmail ID *****@quantummetric.com\nPhone Number +1 **********\nRegistered Address Monument, Colorado\nKey Metrics\nFounded Year\n2015\nLocation\nColorado Springs, United States\nStage\nSeries B\nTotal Funding\n$250M in 5 rounds\nLatest Funding Round\nSeries B, Jan 07, 2021, $200M\nPost Money Valuation\n$1B as on Jan 07, 2021\nInvestors\nInsight Partners & 8 more\nRanked\n22 nd among 976 active competitors\nEmployee Count\n459 as on Apr 30, 2026\nSimilar Companies\nUser Testing & 488 more\nView Quantum Metric's full profile\n\nLegal entities associated with Quantum Metric"
+    ]
+   },
+   {
+    "url": "http://pitchbook.com/profiles/company/173775-61",
+    "title": "Quantum Metric 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nQuantum Metric Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2011\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 500\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $200M\n\n* Investors\n\n* 12\n\nQuantum Metric General Information\n\nDescription"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0953de1b15db2529397d3734cf20150f"
+ }
+}

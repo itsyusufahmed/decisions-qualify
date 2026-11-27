@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "CompanyCam",
+  "website": "https://companycam.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CompanyCam",
+   "website": "https://companycam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.574,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.2998018088460068
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.08207076915845717
+   }
+  },
+  "usage": {
+   "input_tokens": 2881,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobbeacon.app/companies/companycam",
+    "title": "CompanyCam jobs and hiring activity",
+    "excerpts": [
+     "JobBeacon found 9 active jobs at CompanyCam across 4 locations, based on its validated career source.\nAlert me to new CompanyCam jobs\nActive jobs 9\nLocations 4\nLast validated November 21, 2026\nLatest active roles\n\nOpen jobs at CompanyCam\n\n9 shown\n\nSenior Graphic Designer\n\nRemote | Headquarters\nFirst detected by JobBeacon on November 19, 2026\nApply\n\nCustomer Support Specialist\n\nRemote\nFirst detected by JobBeacon on November 14, 2026\nApply\n\nSr. Marketing Analyst\n\nRemote\nFirst detected by JobBeacon on November 6, 2026\nApply\n\nDigital Marketing Specialist\n\nRemote\nFirst detected by JobBeacon on October 31, 2026\nApply\n\nSenior Product Manager\n\nRemote\nFirst detected by JobBeacon on October 29, 2026\nApply\n\nAccount Manager, SMB\n\nHeadquarters\n\n...\n\nThis snapshot was last validated on November 21, 2026 and contains 25 roles observed over time.\nView Ashby career source\n\nHiring locations\n\n* Headquarters\n* Remote\n\nBe first to see the next role"
+    ]
+   },
+   {
+    "url": "https://jobs.digitalhire.com/job-listing/opening/1ordvW15jmCyH5vk9XM9Cd",
+    "title": "Account Manager, SMB job in Lincoln, NE, United States at CompanyCam",
+    "excerpts": [
+     "Sign up Sign in\n\nAccount Manager, SMB\n\nCompanyCam 26 days ago\nLincoln, NE, United States\nRemote\nFull-time\nJunior Level (1-3 years)\nApply to Job\n\nJob Description\n\nAbout CompanyCam\n\n...\n\nPacked with intuitive functionality, CompanyCam facilitates unparalleled communication and accountability across a contractor’s entire business. By providing a consumer-grade, game-changing experience, we help contractors build trust within their company and with their users.\n\n...\n\nPartnering closely with our Customer Success Managers, you’ll identify accounts with expansion potential and lead conversations to convert those opportunities into revenue.\n\n...\n\n* Influence product and go-to-market strategy by sharing customer feedback, trends, and expansion insights.\n\n...\n\n* 3+ years of experience in account management, sales, or similar revenue-generating roles."
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/companycam",
+    "title": "CompanyCam Jobs",
+    "excerpts": [
+     "* CompanyCam\n\nOpen Positions (8)\n\nFilters:\nReset filters\nAll Departments Engineering (1)  Product Engineering (1) Finance (1)  Enterprise Analytics (1) Marketing (2)  Brand & Creative (1)  Digital & Marketing Operations (1) Product (1)  Product Management (1) Sales (3)  Account Management (1)  Revenue Operations (1)  SMB Sales (1)\nAll Employment Types Full time (8)\n\n...\n\n### Senior Software Engineer (Ruby on Rails) Product Engineering • Remote • Full time • Remote\n\nFinance Enterprise Analytics\n\n### Sr.\n\n...\n\n### Senior Product Manager Product Management • Remote • Full time • Remote\n\nSales Account Management\n\n### Account Manager, SMB Account Management • Headquarters • Full time\n\nSales Revenue Operations\n\n### GTM Systems Developer Revenue Operations • Remote; Headquarters • Full time • Remote\n\nSales SMB Sales\n\n### Inside Sales Represenative SMB Sales • Remote UK • Full time • Remote\nPowered by"
+    ]
+   },
+   {
+    "url": "https://www.remoet.dev/listings/companycam",
+    "title": "CompanyCam Careers: Open Jobs & Tech Stack | remoet.dev",
+    "excerpts": [
+     "Track CompanyCam from Claude, Cursor, Codex, Windsurf\nSign up to track\n\nOpen roles at CompanyCam\n\n* Senior Graphic Designer CompanyCam · Lincoln, NE · Remote (Restricted) · $84,000 - $92,000/year\n* Senior Product Manager CompanyCam · United States · Remote (Restricted) · $155,000 - $180,000/year\n* GTM Systems Developer CompanyCam · Remote (Restricted) · $115,000 - $125,000/year\n* Senior Software Engineer (Ruby on Rails) CompanyCam · Remote (Restricted) · $175,000 - $200,000/year\nOne more role on file for CompanyCamisn't published here yet, so you'll find it on the company's careers page .\n\nCompanyCam hiring facts\n\nHow many open roles does CompanyCam have?\n\n5 open roles on file.\n\n...\n\nPlace named most: United States (1).\nUpdated November 24, 2026.\n\nHiring activity\n\nNot enough history yet to count.\n\nPay\n\nAll levels n = 5\n$115K to$180K typical (p25-p75),$155K to $170K median\n\nAbout"
+    ]
+   },
+   {
+    "url": "https://oteradar.com/company/companycam",
+    "title": "CompanyCam sales jobs & posted OTE (Nov 2026) | OTE Radar",
+    "excerpts": [
+     "OTE Radar\nOpen Roles Companies Pay Weekly email\nUpdated Nov 23, 2026 · 10,103 open sales roles · 714 companies\n\nCompanyCam sales jobs & posted OTE\n\nVertical SaaS · 201–500 employees\n2 open sales roles, #590 of 709 companies hiring sellers. Pay posted on 1 (50%). Sales is 22% of its 9 open postings.\nALL 2 open · 1 with pay AE 1 open · 0 with pay AM 1 open · 1 with pay\nPay Any pay Pay posted OTE stated No pay posted Remote only Search\n\nOpen sales roles click a column header to sort\n\n* Role | Type | Location | Posted pay | \n* Inside Sales Represenative | AE | Remote UK remote | not posted | posting\n* Account Manager, SMB SMB Account Manager | AM | Headquarters | $80K–$90K OTE $50K–$60K base | posting\nOTE = base + variable at target. Pay as posted; check the original listing.\n\nPosted pay by role"
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/companycam?role=sales",
+    "title": "CompanyCam careers: 8 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › CompanyCam\n\nJobs at CompanyCam\n\nCompanyCam provides photo documentation and jobsite management software for contractors.\n\n...\n\nIndustry SaaS & Enterprise Software, Real Estate & Construction\nCompany size 201–500 employees\nStage Series C\nOpen roles 8\nGet CompanyCam job alerts\nAll 8 roles Internships New grad Full-time Remote Sales ×\nNewest first\nRole Location Type Pay Found\n1. Inside Sales Represenative United Kingdom Full-time · Remote £53,000 1 month ago\n\nSee all 8 CompanyCam roles\n\nFree account. Get new CompanyCam roles by email or push the minute they post.\nCreate a free account Sign in\nEmploive job alerts on the web and on iPhone\n\nCompanyCam jobs by role\n\n* Data analyst at CompanyCam\n* Product manager at CompanyCam\n* Sales at CompanyCam\n* Marketing at CompanyCam\n* Customer success manager at CompanyCam"
+    ]
+   },
+   {
+    "url": "https://verticalsaasjobs.com/jobs/1829",
+    "title": "Customer Support Specialist at Companycam - Vertical SaaS Jobs",
+    "excerpts": [
+     "V Vertical SaaS jobs Back to results\nC\nCompanycam · Construction\n\nCustomer Support Specialist\n\nVerified against the employer’s careers source\nHiring location United States\nRemote eligibility Remote from United States\nSeniority Entry\nPosted Nov 13, 2026\nBase salary disclosed $48,000 / year Minimum experience 1+ year\nSOURCE JOB DESCRIPTION ## About this role\nHi, We’re CompanyCam\nWe’re a simple-to-use photo documentation and productivity app for contractors of every industry.\n\n...\n\nBy providing a consumer-grade, game-changing experience, we help contractors build trust within their company and with their users.\n\n...\n\nIn this role, you’ll drive impact by:\nResolving customer issues efficiently across live chat, email, SMS, and WhatsApp to ensure a seamless and positive user experience."
+    ]
+   },
+   {
+    "url": "https://companycam.com/job?gh_jid=5932987003",
+    "title": "CompanyCam Careers | We're Hiring! | CompanyCam",
+    "excerpts": [
+     "No time for a live demo?\nWatch a pre-recorded demo here.\n\nFill out the info below to get the best demo for your business!\n\nLeave this field blank\nFirst Name\nLast Name\nPhone Number\nEmail Address\nCompany Name\nJob Role Field Tech/Installation Marketing Office Administration Operations Owner Project Management Sales Other\nCompany Size 1-3 4-10 11-49 50-99 100-499 500-2499 2500+\nIndustry Adjusting Cleaning Concrete Electrical General Construction HVAC Landscaping Painting Plumbing Pool Property Management Restoration/Remodeling Roofing/Exteriors/Solar Other\nDate Submitted\nSubmit\nLog In\n* Who We Serve\n  + [Company Size](#)\n  \n  - [](https://companycam.com/who-we-serve/small-business)\n            \n            [Small](https://companycam.com/who-we-serve/small-business)\n\n...\n\n11-49 employees."
+    ]
+   },
+   {
+    "url": "https://companycam.com/job?gh_jid=5778412003?gh_src=6ab2ab3f3us",
+    "title": "CompanyCam Careers | We're Hiring! | CompanyCam",
+    "excerpts": [
+     "Turn sales visits into signed jobs, with proposals built in minutes, deposit collected before you leave, and invoices ready for every stage.\nExplore Sales Tools\n\nAI-Powered Features\n\nCreate reports, checklists, captions, and updates without typing a word with AI that goes with you—on site, in motion, and mid-task."
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   }
+  ],
+  "decision_id": "decisions_167ad49d58342e75a6f6671220aa4b4c"
+ }
+}

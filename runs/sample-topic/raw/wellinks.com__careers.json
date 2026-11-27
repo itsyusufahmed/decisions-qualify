@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Wellinks",
+  "website": "https://wellinks.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Wellinks",
+   "website": "https://wellinks.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.517,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.14814959083163537
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.03321147877962051
+   }
+  },
+  "usage": {
+   "input_tokens": 3093,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.wellinks.com/",
+    "title": "Pulmonary Rehabilitation & COPD Management | Wellinks",
+    "excerpts": [
+     "Wellinks-Logo-Blue\nOur Solution\nSpire RPM System\nWho We Serve\nPayers & Providers Patients\nResources\nAbout COPD Testimonials\nAbout Us\nCompany Careers News\nContact Us\n\nWellinks is redefining how cardiopulmonary care is delivered.\n\nThe Wellinks solution combines virtual chronic care management with remote patient monitoring using its proprietary, FDA-cleared Spire Remote Patient Monitoring System. Leveraging data-driven insights with proactive clinical support, Wellinks' care model is focused on reducing acute care utilization, readmissions, and total cost of care.\n\n...\n\nLearn More\n65%\nFewer All-Cause Hospitalizations 1\n44%\nFewer Cardiopulmonary ER Visits 1\n\n...\n\nDelivered through virtual appointments, asynchronous coaching, educational resources, and 24/7 nurse triage.\n\nComprehensive Virtual Care Centered on Each Member"
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/about-us/careers",
+    "title": "Careers | About Us | Wellinks",
+    "excerpts": [
+     "Wellinks-Logo-Blue\nOur Solution\nSpire RPM System\nWho We Serve\nPayers & Providers Patients\nResources\nAbout COPD Testimonials\nAbout Us\nCompany Careers News\nContact Us\n\n...\n\nConfirm my preferences and close\n\nJoin Us in Reimagining Cardiopulmonary Care\n\nAt Wellinks, we're dedicated to innovation and excellence in cardiopulmonary health. Join our team and help us make a lasting impact on the lives of those with chronic cardiopulmonary conditions.\nView Open Roles\nTwo hands holding each other gently - Wellinks Images\n\nFind Your Place Here\n\nCheck out our open roles and find the one right for you.\nView Open Roles\nWellinks Logo - Wellinks Images\nWellinks is dedicated to revolutionizing chronic cardiopulmonary care management through innovative solutions and patient-centered approaches.\narrow\n85 Willow Street New Haven, CT 06511\nFollow Us"
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/resources/news",
+    "title": "News | Resources | Wellinks",
+    "excerpts": [
+     "Confirm my preferences and close\n\nWellinks In The News\n\nStay up-to-date on our newest patient stories, press releases, and industry updates.\nA man and woman hugging each other. - Wellinks Images\n\nFeatured News\n\nPress\nSeptember 2, 2026\n\nWellinks Appoints Andrew Agwunobi and Mike Waters to Board of Directors and Expands Management Team\n\nBoard and leadership additions strengthen Wellinks' clinical, technology, and operational expertise as the company accelerates growth of its predictive cardiopulmonary care model.\nread more\n\n...\n\nRead More\nA green and white logo for Welllinks. A green and white logo for Welllinks. Press August 8, 2024 #### Wellinks Integrates Virtual Pulmonary Rehabilitation Program at UMass Memorial Health for Massachusetts Residents Living with COPD Learnings from ongoing Healthy at Home Study at UMass Chan Medical School pave the way for expansion of innovative COPD care at home Read More"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/welink/",
+    "title": "WeLink Careers: 4 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / WeLink\nCompany\nW\n\nJobs at WeLink\n\nWeLink has 4 open roles right now. Most are in Sales & Business Development and Supply Chain & Logistics. Every role here is read from WeLink’s own careers page and was checked on Nov 22.\nFollow WeLink Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: WeLink publishes these jobs on welink.breezy.hr (its hiring system, Breezy). Every job below opens its posting there; you apply on that site.\nOpen roles 4\nRemote 0\nThis week · steady +0 / −0\nJobs 4 Tech stack Locations Similar companies\n* W Warehouse Inventory Specialist WeLink · 🇺🇸 Los Angeles, California, United States $23 - $25 an hour Excel NetSuite Google Sheets 2mo\n* W Business-to-Business Sales Representative – Outside Sales 1099 Independent Contractor WeLink · 🇺🇸 Las Vegas, Nevada, United States — Driver's license Prospecting 12d"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?"
+    ]
+   },
+   {
+    "url": "https://job.careers/",
+    "title": "AI Jobs — Machine Learning, LLM & Data Science Careers ...",
+    "excerpts": [
+     "AI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nSearch jobs... Ctrl K Post a Job\nAI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nPost a Job\n17,421 AI job listings\n\nAI & Machine Learning\n\nJobs\nFind your next role in ML engineering, LLMs, research or MLOps. Explore US, UK, European and remote opportunities, then apply on the employer’s site.\nAll Categories LLM & NLP Computer Vision AI Research ML Engineering MLOps & Infra Data Engineering Data Science Robotics Software Engineering AI Product Design Go-To-Market Operations & People Search\n🧠 ML Engineering 💬 LLM & NLP 🔬 AI Research 👁 Computer Vision 📊 Data Science ⚙ MLOps & Infra 🗄 Data Engineering 🤖 Robotics\n\n...\n\nBaseten · Mid-level Operations & People $170K – $210K/yr fulltime · Remote · San Francisco 24 Nov 2026 View job Retell AI ### Sales Development Representative (Outbound) Retell AI · Mid-level"
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   },
+   {
+    "url": "https://cvrocket.ai/jobs/welink/business-to-business-sales-representative-outside-sales-1099-contractor-901a0af88320",
+    "title": "Business-to-Business Sales Representative – Outside Sales 1099 Contractor at WeLink, Chandler, Arizona, United States | CV Rocket",
+    "excerpts": [
+     "CV Rocket CV written for this posting.\n3. 25 readers Recruiter, hiring manager, skeptic. Round after round.\n4. CV Rocket Applied on WeLink's own form.\nThe reply lands in your private mailbox\n3× more interviewsthan doing it yourself with ChatGPT.\nThe clock on this job\n\nEarly applications get read.\n\n14.5% of postings close within 7 days. Measured by our own scanner across the market. WeLink postings stay open a median of 39 days.\nShare of postings closed within\n1. 2.2% 1day\n2. 4.8% 3days\n3. 14.5% 7days\n4. 23.2% 14days\n5.\n\n...\n\nWritten against WeLink's own wording, from every piece of relevant proof in your profile.\nWritten for Business-to-Business Sales Representative – Outside Sales 1099 Contractor WeLink\n2. 2\n\n...\n\nGet the CV for this job\nFrom $25 per CV, paid once. No subscription.\nWhy it works\n3×\n\nmore interviewsthan doing it yourself with ChatGPT.\n\nChatGPT writes a CV and never learns what happened to it."
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "Application method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n\n...\n\n* |### Channel Sales Development Representative, Outbound\nRippling\n* DUBLIN 2, County Dublin\nView similar jobs with this employer\n\n...\n\n* For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\n* This role will own all operational aspects within…\n* View all Dublin jobs\n\n...\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n·\n2.3\nDUBLIN 2, County Dublin\n•\nHybrid work\nFull-time\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n•\nDUBLIN 2, County Dublin • Hybrid work\nApply on company site\n\nJob details\n\nPay information not provided\nAnnual leave, Life insurance, Work from home\nFull-time"
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   }
+  ],
+  "decision_id": "decisions_5a72153c7eb65ebafa52af522eb28db0"
+ }
+}

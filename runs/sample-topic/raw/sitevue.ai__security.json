@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SiteVue AI",
+  "website": "https://sitevue.ai",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiteVue AI",
+   "website": "https://sitevue.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.518,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.13329827518842102
+   }
+  },
+  "usage": {
+   "input_tokens": 2736,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://buildingtech.pro/api/slices/company/sitevue-ai",
+    "title": "https://buildingtech.pro/api/slices/company/sitevue-ai",
+    "excerpts": [
+     "{\"slice\":{\"kind\":\"company\",\"id\":\"sitevue-ai\",\"label\":\"SiteVue AI\",\"href\":\"/companies/sitevue-ai\",\"apiPath\":\"/api/slices/company/sitevue-ai\",\"lastmod\":\"2026-11-19\"},\"company\":{\"id\":\"sitevue-ai\",\"name\":\"SiteVue AI\",\"url\":\"https://sitevue.ai\",\"description\":\"AI-powered vision platform for PPE compliance and near-miss detection on construction and manufacturing sites\",\"roles\":[],\"jobs\":[],\"sectors\":[],\"ownershipType\":\"vc-backed\",\"totalRaisedUsd\":7500000,\"lifecycle\":\"active\",\"investors\":[\"Penny Jar Capital\",\"Overture\",\"Silence\",\"Spring Bank\",\"Mana Ventures\",\"Outset Capital\",\"WaterStone\",\"Untapped Ventures\"],\"markets\":[],\"capitalVerified\":\"2026-09-02\"},\"ownershipGraph\":{\"parent\":null,\"siblings\":[],\"acquisitions\":[],\"acquiredBy\":null},\"capital\":{\"rounds\":[{\"stage\":\"seed\",\"date\":\"2026-08-06\",\"amountUsd\":7500000,\"leadInvestors\":[\"Penny Jar Capital\",\"Overture\"],\"otherInvestors\":[\"Silence\",\"Spring Bank\",\"Mana Ventures\",\"Outset"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/sitevueai",
+    "title": "SiteVue AI | LinkedIn",
+    "excerpts": [
+     "* Report this company\n\nAbout us\n\nEmpowering the frontline worker with AI to drive automated continuous improvement while improving safety and employee engagement.\nWebsite https://sitevue.ai\nExternal link for SiteVue AI\nIndustry Mobile Computing Software Products\nCompany size 2-10 employees\nHeadquarters Franklin, Tennessee\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\n230 Franklin Rd\n205\nFranklin, Tennessee 37064, US\nGet directions\n* 318 Seaboard Ln\n110\nFranklin, Tennessee 37067, US\nGet directions\n\nEmployees at SiteVue AI\n\n* ### Mike Kretsinger\n* ### Matt Suits\n\n...\n\nMfg Happy Hour's Southeast Fall Tour starts TONIGHT in Nashville and we're excited to introduce you to a few of our guests that will be jumping on stage... There's still time to RSVP. We'll be covering all things Made in TN tonight as we explore the region's startup ecosystem, expanding manufacturing capacity, innovative solutions to the workforce shortage, and what makes the state ripe for manufacturing.\n\n...\n\nThe product is cameras and AI. The asset is something else: a growing, first-party insight layer of what actually happens on an industrial floor, every day, not just the ones someone's watching."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/sitevue-ai-franklin-tn-us",
+    "title": "SiteVue AI - aVenture Company Research",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<SiteVue AI logo>\n\nSiteVue AI\n\nSiteVue AI builds wearable and fixed-mount cameras with computer-vision analytics for factory and jobsite operations.\n* Employees\n* 43\nwebsite crunchbase\nlinkedin\npitchbook\ntwitter\n* Founded\n* 2025\n* HQ\n* Franklin, TN, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=923d37f076d0)United States\nSiteVue AI designs its own camera hardware in helmet, wall-mounted, clip-on, and safety-glasses form factors and pairs it with video analytics that read frontline work as it happens. The system reports cycle times, product defects, labor movement, near-misses, and personal protective equipment compliance.\nCustomers buy the cameras and the software together on a subscription, and an installation runs in days rather than as a plant-wide integration project."
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/llms-full.txt",
+    "title": "www.sitevue.ai",
+    "excerpts": [
+     "================================================================================ SITEVUE AI: FULL SITE CONTENT (LLM-OPTIMIZED) https://www.sitevue.ai Last updated: 2026-10-06\n\nCOMPANY OVERVIEW\n\nCompany: SiteVue AI, Inc. Website: https://www.sitevue.ai Book a demo: https://www.sitevue.ai/#cta Customer login: https://app.sitevue.ai/\n\n...\n\nManagers are trained on the dashboard in under an hour. The four camera form factors are Station, Hard Hat, Uniform and Safety Glasses, all made in the USA.\nResults stated on the site:\n\n...\n\nManagers are trained on the SiteVue dashboard in under an hour. Q: What types of cameras does SiteVue offer? A: Station, Hard Hat, Uniform and Safety Glasses cameras, mixed to fit each need. Q: Is SiteVue scalable? A: Yes.\n\n...\n\nQ: What types of cameras does SiteVue offer? A: Station, Hard Hat, Uniform and Safety Glasses cameras, mixed to fit each need. Q: Is SiteVue scalable? A: Yes. SiteVue scales to any size team."
+    ]
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2099261/000209926125000002/xslFormDX01/primary_doc.xml",
+    "title": "SEC FORM D",
+    "excerpts": [
+     "The reader should not assume that the information is accurate and complete.\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C.\n\n...\n\n* OMB Number: |  |  | 3235-0076\n* Estimated average burden |  |  | \n* hours per response: |  |  | 4.00\n1. Issuer's Identity\nCIK (Filer ID Number)\nPrevious Names\n* X | None\nEntity Type\n0002099261\n* X | Corporation\n*  | Limited Partnership\n*  | Limited Liability Company\n*  | General Partnership\n*  | Business Trust\n*  | Other (Specify)\nName of Issuer\nSiteVue AI Inc.\nJurisdiction of Incorporation/Organization\nDELAWARE\nYear of Incorporation/Organization\n*  | Over Five Years Ago\n* X | Within Last Five Years (Specify Year) | 2025\n*  | Yet to Be Formed\n2. Principal Place of Business and Contact Information\n* Name of Issuer | \n* SiteVue AI Inc. | \n* Street Address 1 |  | Street Address 2 |"
+    ]
+   },
+   {
+    "url": "https://sitevue.ai/",
+    "title": "SiteVue AI | Manufacturing Video Analytics for Productivity & Safety",
+    "excerpts": [
+     "+3% Profit Margin Growth in 3 Months\n\nTurn Invisible Work\n\nInto Visible Data\nBook a Demo\nBoost Efficiency\n0-0%\nGet more output from the same input.\nRecover Lost Hours\n0-0%\n\n...\n\n1. Fit gasket\n2. Seat motor\n3. Torque flange bolts 0 / 6\n4. Pressure test\n5. Pack out\nCycle time 9.0 s\nThis unit 0.0 s\nResult Working\nSample data\nHow SiteVue works\n\nSee What's Actually Happening on Your Floor\n\n1. 01 · Inside the walls\n\nSee the Whole Floor at Once\n\nFrom the assembly cells to the forklift lane, SiteVue sees the whole floor at once, from overhead, at the station and on a hard hat.\n\n...\n\nUtilization shows who waits on whom, and the slowest station is the bottleneck that sets the pace of the whole cell.\n3. 03 · The product\n\nCatch a Missed Step as It Happens"
+    ]
+   },
+   {
+    "url": "https://www.automate.org/companies/sitevue-ai",
+    "title": "SiteVue AI Company Profile",
+    "excerpts": [
+     "SiteVue AI Logo\n\nSiteVue AI\n\n \nSilver Member\n[View Telephone](javascript: void(0);) (706) 218-2823\nSend Message\nVisit Website\nDownload VCard\n318 Seaboard Ln Ste 110 Franklin, TN 37067 United States\nAI Technology Provider Robotics Technology Provider Vision Technology Provider AI, Robotics, and Vision | Member Since 2026\nSiteVue AI gives operations leaders continuous visibility into how work actually happens on the floor. Their wearable camera platform captures egocentric video across every workstation and production line then surfaces cycle time, labor productivity, and safety compliance data through a live dashboard, all without fixed infrastructure, worker behavior changes, or production downtime to deploy."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1083324-79",
+    "title": "SiteVue AI 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "SiteVue AI Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2025\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 37\nEmployees\n\n* Latest Deal Type\n\n* Seed\n\n* Latest Deal Amount\n\n* $7.5M\n\n* Investors\n\n...\n\nexecution, implement corrective actions, and improve productivity, quality, safety, and process consistency in real time.\n\nContact Information\n\nWebsite\n\nwww.sitevue.ai\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 318 Seaboard Lane\n* Suite 110\n* Franklin, TN 37067\n* United States\n+1 (423)\n\n\nPrimary Industry\nBusiness/Productivity"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/sitevue-ai",
+    "title": "SiteVue AI — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Profiles / Companies / SiteVue AI\nSiteVue AI logo S\nCOMPANY PROFILE\n\nSiteVue AI\n\nRequest full access →\nAI workforce analytics for frontline labor productivity\nFranklin, United States Founded 2025 Other B2B Software\n\nAbout SiteVue AI\n\nSiteVue AI provides a workforce performance analytics platform engineered to enhance productivity and safety for frontline labor. The company's technology facilitates automated cycle time tracking, establishing performance benchmarks based on top-performing employees within weeks of deployment. It offers real-time performance insights and engagement tools, such as a 'Pulse Score' for at-a-glance metrics, leaderboards, and employee recognition features to drive continuous improvement.\nThe platform is designed for effortless setup without requiring IT infrastructure changes or integrations. It operates on a closed-loop system, processing video to analyze performance while ensuring privacy by not recording audio."
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/llms.txt",
+    "title": "www.sitevue.ai",
+    "excerpts": [
+     "SiteVue installs in days, with no software integration required, and runs independently of the customer's IT systems.\nSiteVue has pages for industrial manufacturing, automotive, meat and poultry processing, aerospace and defense, consumer packaged goods, medical device assembly, data center construction, and warehousing.\n\n...\n\nIn poultry plants, SiteVue checks carcasses and cuts for visible defects and contamination, grades paws, wings, breasts and thighs hour by hour, tracks yield, line speed, labor and downtime, flags equipment drift, and checks packaging before shipment.\n\n...\n\nIt is not used in grow-out houses, hatcheries or breeder farms, and it does not monitor flock health.\n\nCompany\n\n* Company: SiteVue AI, Inc.\n* Website: https://www.sitevue.ai\n* Book a demo: https://www.sitevue.ai/#cta\n* Email: info@sitevue.ai\n* Customer login: https://app.sitevue.ai/\n* LinkedIn: https://www.linkedin.com/company/sitevueai/\n* X: https://x.com/sitevue"
+    ]
+   }
+  ],
+  "decision_id": "decisions_be073d935816dac51eb08c8b3dff6e2e"
+ }
+}

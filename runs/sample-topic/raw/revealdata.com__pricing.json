@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Reveal",
+  "website": "https://revealdata.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Reveal",
+   "website": "https://revealdata.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.794,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.49188661271712825
+   }
+  },
+  "usage": {
+   "input_tokens": 2510,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://revealdata.com/pricing",
+    "title": "Book a Reveal Demo - The #1 eDiscovery Platform for Legal Teams",
+    "excerpts": [
+     "+1 312-248-4430\nSchedule demo\n\nRequest your demo\n\nReveal offers a full suite of discovery solutions, from hold to collections to review—powered by the industry's most advanced AI. We promise:\n\nProducts that solve your discovery challenges predictably & affordably\n\nIndustry-leading support & training, for your biggest matters & your smallest\n\n...\n\nFlexible solutions for legal teams\n\nand matters of all sizes.\n\nAsk\n\nAvailable as an add-on feature in the platform, Ask is Reveal's groundbreaking generative AI search tool designed to revolutionize how lawyers and other legal professionals interact with their eDiscovery platform at every stage.\nPause video\n\nReveal\n\nComprehensive AI-powered eDiscovery software for legal departments of any size.\n\n...\n\nReady for eDiscovery without the overwhelm? Let's chat.\n\nWe help you migrate and walk you through every step\n\nFlexible pay-as-you-go or subscription pricing\n\nUnlimited users on every plan\n\n© 2023 Reveal. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/news/reveal-expands-partner-program-across-emea-as-part-of-largest-european-investment-to-date",
+    "title": "Reveal Expands Partner Program Across EMEA as Part of Largest European Investment to Date",
+    "excerpts": [
+     "The company’s significant investment and expansion addresses the unique data sovereignty, regulatory compliance and operational requirements of European legal teams while delivering AI-powered eDiscovery capabilities trusted by more than 4,000 organizations globally.\n\n...\n\nThe program offers two enrollment tiers, Ambassador and Premier, designed to meet providers at their current level of Reveal investment and scale with them as their practice grows.\nBoth tiers give partners access to structured enablement including training, certification and demo environments, exclusive partner pricing and referral opportunities, and early access to new product releases before general availability. Partners also gain a direct channel into Reveal's product roadmap, with feedback from enrolled\n\n...\n\nEMEA-based legal service providers interested in Ambassador or Premier enrollment can contact Reveal directly at www.revealdata.com ."
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/news/reveal-unifies-enterprise-ediscovery-from-legal-hold-through-production",
+    "title": "Reveal Unifies Enterprise eDiscovery from Legal Hold Through Production",
+    "excerpts": [
+     "Reveal has also deepened the integration between the three products. Many of Onna's data sources now feed directly into Reveal Hold's preservation and collection workflows. Targeted collections from Onna move into Logikcull with context, metadata and file relationships intact.\nReveal AI , the company's agentic AI suite, will extend across the stack beginning in 2027. Its agentic workflow orchestration interface will coordinate work across Reveal Hold, Onna, Logikcull and Reveal Enterprise, giving legal teams the ability to direct work in plain language from hold and collection through review and production.\n\n...\n\nThe unified suite is available now. Preferred pricing is available to organizations that purchase the suite through Dec. 31, 2026. For more information, visit logikcull.com/product/corporate-suite .\n###\nAbout Reveal\nReveal is a leading AI-powered platform for eDiscovery, document review, legal hold and investigations."
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/product/reveal-ai",
+    "title": "Reveal AI: Agentic AI for eDiscovery - RevealData",
+    "excerpts": [
+     "Build things like chronologies, fact summaries, and deposition materials from information across the matter, trace every output back to its source, and give your approval on the plan before it begins.\nBuilt on your terms. Choose your deployment and models, and make your own expertise reusable, so AI fits how your organization works.\n\n“Reveal’s AI capabilities have transformed our approach to analyzing large volumes of disparate information. Our investigative teams get to critical documents and synthesize relevant information faster, saving our clients valuable time and money.”\n\n...\n\nIt can also go further, running the multi-step investigation for you across the full matter.\nAsk in everyday language .\n\n...\n\nEach response links to its source documents and the snippets behind it, and you can download a full record of questions, answers, and sources at any time.\nStay inside your matter ."
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/news/reveal-launches-powerful-agentic-ai-suite-automating-ediscovery-from-preservation-to-case-development",
+    "title": "Reveal Launches Reveal AI: Agentic Platform for eDiscovery",
+    "excerpts": [
+     "The first addition to Reveal’s agentic AI suite is its agentic case building. Built on ASK’s foundation and extending it into autonomous action, Reveal AI can assemble chronologies, surface key facts, and draft deposition materials in a fraction of the time it takes today. From a single plain-language request, Reveal AI plans and carries out the steps, reasoning across the full matter and grounding every result in cited source documents, with an attorney directing and approving the work throughout.\nReveal's 2026 eDiscovery Buyers Report found that senior buyers unanimously describe the ability to run proprietary and fine-tuned AI models as essential to their eDiscovery operations. Reveal AI will meet this critical need and is built around the three dimensions of choice for legal teams, who can:"
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/why-reveal",
+    "title": "Why Reveal - Reveal Data",
+    "excerpts": [
+     "#### Clio and Logikcull Bring Discovery and Legal Intelligence Together for Litigation Teams November 17, 2026\nLogin Schedule demo\nLogin Schedule demo\nSchedule demo\n\nWhy Reveal\n\nPower. Flexibility.\n\n...\n\nReveal AI now goes agentic with Search & Analysis: ask questions about your data in the same language you'd use in a deposition, and get back a narrative answer with the supporting materials behind it.\n\n...\n\nWith direct subscriptions, you can maintain tight control over where your content goes and who has access to it, and you can take advantage of the benefits that long-term agreements offer.\n\n...\n\nYou have the freedom to choose a pricing package that is convenient to you. Our flexible commercial packages let you choose the combination of legal software solutions that best suits your needs and budget."
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260922569779/en/Reveal-Unifies-Enterprise-eDiscovery-from-Legal-Hold-Through-Production",
+    "title": "Reveal Unifies Enterprise eDiscovery from Legal Hold Through Production",
+    "excerpts": [
+     "Explore ways to use Business Wire features for your next news release Explore examples and press release best practices!\nFor Journalists\nContact Us Sign In Sign Up\nSep 22, 2026 9:00 AM Eastern Daylight Time\n\nReveal Unifies Enterprise eDiscovery from Legal Hold Through Production\n\nShare\n\n...\n\nReveal has also deepened the integration between the three products. Many of Onna's data sources now feed directly into Reveal Hold's preservation and collection workflows. Targeted collections from Onna move into Logikcull with context, metadata and file relationships intact.\nReveal AI, the company's agentic AI suite, will extend across the stack beginning in 2027. Its agentic workflow orchestration interface will coordinate work across Reveal Hold, Onna, Logikcull and Reveal Enterprise, giving legal teams the ability to direct work in plain language from hold and collection through review and production.\n\n...\n\nPreferred pricing is available to organizations that purchase the suite through Dec. 31, 2026. For more information, visit logikcull.com/product/corporate-suite .\nAbout Reveal"
+    ]
+   },
+   {
+    "url": "https://www.thegeeksclub.com/platforms/reveal-legal-ediscovery-software",
+    "title": "Reveal in 2026: Pricing, Plans and Alternatives | The Geeks Club",
+    "excerpts": [
+     "* Self-hosted\n6.1 Club score Visit revealdata.com\nOverview Pricing Alternatives\n\nWhat Reveal is\n\nReveal is an AI-powered eDiscovery platform for litigation and investigation matters, available through web, API, and self-hosted deployment. Drag-and-drop processing handles more than 900 file types and can create productions to third-party specifications.\n\n...\n\n* Translates more than 160 business languages\n* Offers cloud and on-premises deployment\n* Provides native viewer, threading, and redaction\n* Pricing requires contacting Reveal\n* AI model use requires client permission\n* Advanced deployment may require private infrastructure\n\nPlans\n\nEvery plan and price\n\nReveal\n\n—\nPricing on request\n\nThe verdict\n\nReveal combines broad data processing, analytics, language tools, and supervised review in one eDiscovery platform."
+    ]
+   },
+   {
+    "url": "http://revealdata.com/request-pricing",
+    "title": "Request Pricing for eDiscovery",
+    "excerpts": [
+     "+1 844 319 9909 +1 872 310 0001\nSchedule demo\n\nOur plans are affordable, predictable, and scalable.\n\nAll in on AI\n\nLeading AI in eDiscovery and investigations since 2008.\n\nFlexible solutions\n\nSuitable for customers and matters of every type and size, our offerings include Reveal and Logikcull, available as SaaS, customer-managed cloud, on-premise, hybrid, and mobile solutions.\n\nSecurity and compliance\n\nWe remain committed to the confidentiality and integrity of your data with ISO 27001 and SOC2 Type 2 certifications.\n\nEnhancing eDiscovery for the world's top organizations:\n\n‍\nLike how the iPhone ushered in a new generation of technology, the ability to send legal hold notices via Slack is revolutionary. Gone are the days of chasing down custodians by email. This has easily become a feature our Litigation team can't live without.\nAlbert Lee\nSenior Litigation Paralegal, Plaid\nSuper user-friendly software and everything just makes sense."
+    ]
+   },
+   {
+    "url": "https://revealdata.com/product/generative-ai",
+    "title": "Generative AI:  Elevate Your Practice With the Power of AI",
+    "excerpts": [
+     "Guided by your clear, targeted questions and instructions and working only with the data you choose, Ask ranks your documents, summarizes key responsive content, and delivers crisp, natural language answers.\nGet results tightly fitted to the questions you ask\nNarrow your dataset first, then use Ask for targeted results\nGet prioritized, semantically similar source documents and references\n\nVerifiable\n\nAsk not only finds answers for you but shows you where those answers come from. With every response, you get a clear list of sources ranked by how closely they match your question. This way, you can easily check the facts for yourself, verifying how Ask came up with its answers.\nWith each response, get a list of source documents with links\n\n...\n\nAsk is an integral part of Reveal, not a separate application or an add-on capability."
+    ]
+   }
+  ],
+  "decision_id": "decisions_368bd9d6317440e450f695ed57be6f70"
+ }
+}

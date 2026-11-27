@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "DataGrail",
+  "website": "https://datagrail.io",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "DataGrail",
+   "website": "https://datagrail.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.47,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.993160029609796
+   }
+  },
+  "usage": {
+   "input_tokens": 2433,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.datagrail.io/data-processing-addendum",
+    "title": "Data Processing Addendum | DataGrail",
+    "excerpts": [
+     "In assessing the appropriate level of security, the Parties shall take due account of the state of the art, the costs of implementation, the nature, scope, context and purpose(s) of processing and the risks involved in the processing for the data subjects.\n\n...\n\nThese Clauses shall be governed by the law of the EU Member State in which the data exporter is established.\n\n...\n\n* Measures for internal IT and IT security governance and management | DataGrail is HIPAA and SOC 2 Type II compliant and audits are performed yearly by an independent third party.\n\n...\n\n* Measures for certification/assurance of processes and products | DataGrail is HIPAA and SOC 2 Type II compliant and audits are performed yearly by an independent third party. Reports available upon request.\n* Measures for ensuring data minimization | * Application users are only required to provide a name and email for identification and authorization.\n\n...\n\n* Measures for ensuring accountability | DataGrail undergoes yearly SOC 2 Type II and HIPAA audits."
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/solutions/privacy-solution-for-security-teams/",
+    "title": "Data Privacy Solution & Platform for Security Teams | DataGrail",
+    "excerpts": [
+     "Powered by responsible data discovery , DataGrail detects up to 50% more shadow IT across your company's tech stack.\n\n...\n\nDataGrail prioritized meeting industry-leading security standards to demonstrate privacy, security, and reliability controls. We are HIPAA compliant and have SOC 2 Type II and Privacy Shield certifications.\nPlatform Security\ndata privacy orchestration\n\nPrivacy Orchestration\n\nTo support compliance with with data governance regulations like CPRA and GDPR, DataGrail offers end-to-end privacy request fulfillment (DSR management) and guided privacy assessments (DPIAs and PIAs) that are easy to manage and scale as your business grows.\nPrivacy Control Center\ndata privacy app integrations"
+    ]
+   },
+   {
+    "url": "https://docs.datagrail.io/docs/vera/privacy-and-security/",
+    "title": "Privacy & Security Standards | DataGrail Documentation",
+    "excerpts": [
+     "We designed Vera , our AI-powered privacy agent, with a security-first and privacy-by-design architecture. This page outlines the comprehensive measures we've taken to ensure your data remains secure, isolated, and under your control at all times.\n\nCore Principles ​\n\nOur entire architecture is built on these principles:\n* Strict tenant isolation: Your data is never co-mingled with another customer's data.\n\n...\n\n* Separation of logic and data: Vera's \"brain\" (the AI model, Claude Sonnet 5) is hosted in a completely separate environment (AWS Bedrock) from the core DataGrail database. The AI never has direct access to your data; instead, it accesses your data through a multi-layered security model (more below).\n\n...\n\nThis means they are read from a database and fed back into the model each time you ask a question.\n* Full auditability: Every request Vera makes for data is fully logged in a detailed audit trail, providing complete transparency for compliance and review."
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/privacy-policy/",
+    "title": "Privacy Policy – Personal Data Protection Compliance | DataGrail",
+    "excerpts": [
+     "DataGrail is a Delaware corporation with offices in the United States. Company collects Personal Data and processes, transfers, and stores data within the United States.\n\n...\n\nPersonal Data Collected by DataGrail on the Platform\n\n* Email & Contact Information. Users may optionally provide their email address and/or other contact information (e.g., name, company name, job\n\n...\n\nAccount information may also be used to (i) provide information regarding our Services; (ii) communicate material changes to our Terms of Service and Privacy Policy; and/or (iii) help us maintain and improve Services offered.\n\n...\n\nConsumers may visit DataGrail’s Trust Center or contact DataGrail directly to exercise the following consumer rights:\n1. Request DataGrail Disclose At No Charge (“Right to Know”):\n\n...\n\nCompany will respond to your appeal request within the timeframe required under the U.S. Privacy Laws applicable to your state of residence."
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/trust-center/",
+    "title": "Trust Center | DataGrail",
+    "excerpts": [
+     "Committed to protecting your data\n\nOur Trust Center is your guide to how we collect and use your information\n\nLegal Policies and Terms\n\nHere's how DataGrail protects your data and respects your privacy.\nPrivacy Policy Terms of Service\n\nMy Privacy Choices and Rights\n\nDataGrail encourages you to actively manage and control your data.\nExercise Your Data Privacy Rights Do Not Sell/Share My Personal Info (Offline, Email) Manage my Consent Preferences (Browser, Device)\n\nPlatform Security\n\nPrivacy is only as strong as the security protecting it. DataGrail is architected for privacy management, but security is our foundation.\nLearn more\n\nSystem Status\n\nCheck the DataGrail platform current status and record of past incidents, or subscribe to stay informed of system availability and performance at all times.\nSee Status\nCertifications\nGoogle CMP Gold Partner badge"
+    ]
+   },
+   {
+    "url": "https://datagrail.io/security",
+    "title": "Data Security, Protection & Privacy Solution | DataGrail",
+    "excerpts": [
+     "Data Privacy by design. Data Security at its core.\n\nPrivacy is only as strong as the security protecting it. DataGrail is architected for privacy management, but security is our foundation.\n\n...\n\nWhen it comes to data security and protection, it’s challenging to secure sensitive data all on your own. A data breach is more likely to happen as your organization grows and expands its digital footprint, especially without the right cyber security measures. It’s vital to protect your organization against data loss.\nData security and protection solutions help you gain greater visibility and insights into data loss and allow you to manage your regulatory compliance.\n\n...\n\nPart of DataGrail’s commitment to excellence is our focus on building a secure platform for data security and protection that ensures the integrity of our customer’s sensitive data."
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/datagrail",
+    "title": "DataGrail Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "Data Privacy Management Software\n4. DataGrail\nDataGrail logo\n\nDataGrail\n\nPaid #2 of 30 in Data Privacy Management Software Data Subject Access Request (DSAR) Software GDPR Compliance Software Privacy Management +1 more\n\n...\n\nOur editors can test DataGrail in depth and publish a review, labelled as paid · from $149/mo →\n\nDataGrail pricing\n\nPlans Pricing on request Paid No free plan — trial or paid only. Prices checked 22 Sep 2026.\nSee plans on datagrail.io\n\nDataGrail fact sheet\n\n* Free plan | Not verified\n* Paid from | Not verified\n* Data inventory | Yes\n* Automated data discovery | Yes\n* DSAR management | Yes\n* Retention management | Yes\n* Privacy assessments | Yes\n* Regulatory workflows | Yes\n* Deployment model | Cloud\n* Deployment | Cloud\n* Platforms | Web\n* Compliance & security | SOC 2, HIPAA, 2FA\n* Support | Email, Community, Docs\n* Built for | Small business, Mid-market, Enterprise (editorial estimate)\n* Integrations | 2,500+ integrations: Salesforce, Okta, Atlassian, HubSpot, Zendesk, Greenhouse … See all →"
+    ]
+   },
+   {
+    "url": "https://privacy.datagrail.io/platform/risk-assessments/",
+    "title": "Smart Assessments | DataGrail",
+    "excerpts": [
+     "No-compromise security promise\n\nDataGrail is the only platform engineered from the ground up for agentic privacy work in production. Single tenant. No training on your data. Six-stage prompt protection.\n\nFrequently Asked Questions\n\nWhat types of assessments does DataGrail support?\n\nDataGrail supports PIAs, DPIAs, AI risk assessments, Transfer Impact Assessments (TIAs), vendor assessments, and custom templates. Vera can auto-populate all of them using your live privacy program data and documentation.\n\nDoes my team need engineering resources to use this?\n\nNo. DataGrail’s assessments are purpose-built for non-technical privacy managers. You can deploy, customize, and update assessment workflows without writing code or filing an engineering ticket."
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/privacy-hub",
+    "title": "US State Privacy Law Tracker (2026) | DataGrail",
+    "excerpts": [
+     "US State Privacy Law Tracker\n\nEvery comprehensive state privacy law.\n\nOne fast answer.\nLast updated Oct 6, 2026\nA free, fast reference for US state data-privacy regulations.\n\n...\n\nHover a state to preview · click for its status and sources\nIn force Enacted Proposed: pending in the state legislature No comprehensive privacy law Live now\nContent on this page is not legal advice This page aggregates publicly cited regulatory facts for informational purposes only. It is not legal advice, and DataGrail is not responsible for decisions made in reliance on it. Consult qualified counsel for your specific compliance obligations.\n\nLegal updates\n\n...\n\nFederal Illinois Iowa Texas Virginia Type All types Pending Settled Decided Sort by Most recent first Largest penalty first\nShowing 1-6 of 34\nAdministrative fine Nov 10, 2026"
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/blog/data-privacy/datagrail-product-updates-october-2026",
+    "title": "DataGrail Product Updates: October 2026 | DataGrail",
+    "excerpts": [
+     "Vera now analyzes incoming voicemails to identify the request type and whether each call is privacy-related.\nEnable the auto-closure feature, and Vera will also filter out and close irrelevant calls.\n\n...\n\nArticle 30 required questions remain locked, to ensure compliance.\n\nSecurity Audit Logs for Sign-In and Access\n\nSuper Admins can now view a searchable log of sign-in attempts and allow/deny permission decisions under Settings → Security → Audit Log.\nLogs cover 12 months of activity, including failed sign-ins and IP allowlist blocks, and are also available through the public API so you can pull them into your own monitoring tools.\nYou get audit-ready evidence for frameworks like ISO 27001 and SOC 2, on demand.\n\nOther noteworthy product enhancements\n\nSmart Assessments\n\nVera Reuses Answers from Linked Assessments: Vera’s suggested assessment answers can now draw on answers from your linked, approved assessments, showing the source assessment, approver, and approval date for each one."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a7cdca2790bdcda0a02ba955d5481368"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Advocate Technologies",
+  "website": "https://advocate.app",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Advocate Technologies",
+   "website": "https://advocate.app",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.539,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9906593289843516,
+     "canada": 0.0006500264034258785,
+     "united_kingdom": 0.0005344786753774531,
+     "germany": 0.0012939332137810759,
+     "france": 0.00016842016753260873,
+     "netherlands": 0.0001462102685964424,
+     "israel": 0.00039704293500023306,
+     "india": 0.00010615665814584508,
+     "australia": 0.0001176218153505316,
+     "singapore": 7.873650190275707e-05,
+     "other": 0.0036780244028996076,
+     "unknown": 0.002170019973636167
+    },
+    "confidence": 0.9898101770738381
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0010314894208820796,
+     "51_200": 0.9803267091211629,
+     "201_1000": 0.00535542958383382,
+     "1001_plus": 0.0012847883344373069,
+     "unknown": 0.012001583539683896
+    },
+    "confidence": 0.9754083864014537
+   }
+  },
+  "usage": {
+   "input_tokens": 2905,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/advocate-technologies",
+    "title": "Advocate Technologies | LinkedIn",
+    "excerpts": [
+     "Automate policy servicing while turning coverage data into portfolio intelligence.\n\nSee jobs Follow\n* View all 74 employees\n* Report this company\n\nAbout us\n\nAdvocate Technologies brings data and transparency to the commercial insurance market. We turn complex insurance policies into standardized data, then benchmark that data against billions of dollars\n\n...\n\nTo learn more about Advocate, visit www.advocate.app.\nWebsite https://advocate.app/?utm_source=linkedin&utm_medium=social\nExternal link for Advocate Technologies\nIndustry Insurance\nCompany size 51-200 employees\nHeadquarters New York City\nType Privately Held\nFounded 2020\n\nEmployees at Advocate Technologies\n\n* ### Mike Benz\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n*\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nNew York City, US\nGet directions\n* Athens, GR\nGet directions\n\nUpdates\n\n* \nAdvocate Technologies\n2,232 followers\n19h\n* Report this post"
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/about",
+    "title": "About Advocate — Commercial Insurance Intelligence",
+    "excerpts": [
+     "Commercial insurance is one of the largest and most consequential markets in the economy, yet the people working inside it are forced to make decisions in the dark. Pricing is opaque. Coverage is buried inside documents written for lawyers. Benchmarks, when they exist, are private. Advocate's mission is to bring real transparency to this market — and to put it in the hands of the professionals who run it.\nWe're defining what it means to organize an insurance policy as data. We build the evals, models, and standards that turn complex policy documents into something measurable, comparable, and benchmarkable across the industry. Our standards are open; our work is meant to lift the floor for everyone in the market, not just our customers.\nOn top of that foundation, we operate Market Terminal — the first place where the real cost of protecting against any commercial risk is observable."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/advocate",
+    "title": "Advocate — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nCommercial insurance data analysis and benchmarking platform.\nNew York City, United States Founded 2020\n\nAbout Advocate\n\nAdvocate Technologies is an insurance intelligence platform for commercial real estate lenders and brokers.\n\n...\n\nAdvocate aggregates insurance data into a terminal-like interface, enabling lenders to identify at-risk renewals, build data-driven proposals, and manage portfolio-level compliance across agency loan programs including Freddie Mac, Fannie Mae, HUD, and SBA. Founded in 2020 and headquartered in New York, the company serves commercial real estate lenders, banks, and brokers across the United States.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 74\nOpen positions 2\nDealroom signal 71.8 /100\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X"
+    ]
+   },
+   {
+    "url": "http://www.reveliolabs.com/companies/advocate/employees",
+    "title": "Advocate Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Advocate (New York)\n5. Employees\n\nHow many employees does Advocate have?\n\nAdvocate (New York) has approximately2,918 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Advocate’s total headcount has grown7.6% from 2,711 employees in 2023 to 2,918 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\n...\n\nYes, Advocate isactively hiring. Advocate had20 active job postings in 2026, a 66.7% increase from 2025— see job openings & hiring trends .\n\nAbout Advocate’s Workforce\n\nAdvocate (New York) is a Legal Services company that employs 2,918 people worldwide as of June 2026. It is the 4th-largest by headcount among its peers . Founded in 2021, the company is headquartered in New York City, New York.\nAdvocate's workforce has grown 7.6% from 2023 to 2026, and it rose 0.3% year over year in 2026."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/75720484",
+    "title": "Advocate Technologies | LinkedIn",
+    "excerpts": [
+     "Automate policy servicing while turning coverage data into portfolio intelligence.\n\nSee jobs Follow\n* View all 74 employees\n* Report this company\n\nAbout us\n\n...\n\nWhatever portfolio you manage, we have a solution built for you. To learn more about Advocate, visit www.advocate.app.\nWebsite https://advocate.app/?utm_source=linkedin&utm_medium=social\nExternal link for Advocate Technologies\nIndustry Insurance\nCompany size 51-200 employees\nHeadquarters New York City\nType Privately Held\nFounded 2020\n\nEmployees at Advocate Technologies\n\n...\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 74 employees at Advocate Technologies\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\n\n...\n\n* Primary\nNew York City, US\nGet directions\n* Athens, GR\nGet directions\n\nUpdates\n\n* \nAdvocate Technologies\n2,203 followers\n3h\n* Report this post"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/advocate_technologies",
+    "title": "Advocate company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Commercial insurance data analysis and benchmarking platform.\nHQ location\nNew York City, United States\nWebsite\nadvocate.app\nLaunch date\nJan 2020\nEmployees\n51-200people\nEnterprise value\n$72—108m\n\n...\n\n* commercial insurance\n* insurtech underwriting\nOverview Similar companies People\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Feb 2021 * | N/A | $430k | Convertible\n\n...\n\nLogin Book a Demo\nMore about Advocate\nMade with AI Edit\nAdvocate Technologies is an insurance intelligence platform for commercial real estate lenders and brokers. The company replaces manual insurance review and compliance processes with software paired with an expert services team, automating coverage reviews, gap detection, borrower insurance compliance validation, and real-time pricing benchmarks. Advocate aggregates insurance data into a terminal-like interface, enabling lenders to identify at-risk renewals, build data-driven proposals, and manage portfolio-level compliance across agency loan programs including Freddie Mac, Fannie Mae, HUD, and SBA."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/495518-32",
+    "title": "Advocate Technologies 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Advocate Technologies Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 73\nEmployees\n\n* Latest Deal Type\n\n* Seed\n\n* Latest Deal Amount\n\n* $18M\n\n* Investors\n\n* 4\n\nAdvocate Technologies General Information\n\nDescription\n\nDeveloper of commercial insurance intelligence software designed to bring transparency to commercial insurance pricing, coverage, and risk analysis.\n\n...\n\nlenders, and commercial insurance professionals to compare coverage, evaluate pricing, assess risk, and make data-driven insurance decisions.\n\nContact Information\n\nWebsite"
+    ]
+   },
+   {
+    "url": "https://advocate.app/",
+    "title": "Insurance Software & Market Terminal for Brokers | Advocate",
+    "excerpts": [
+     "Commercial Insurance Brokers Grow revenue, not headcount Commercial Loan Servicers Automated Insurance Compliance Owners / Business Run your own checks\nSolutions by Industry\nPolicy Servicing Automate gap analysis and tracking Sales & Renewals Use data to improve sales Portfolio Risk Management Visualize risk at scale Data Management Organize your data Outsourcing Supplement your team with our experts\n* Coverage Library\n* Pricing\n* Labs\n* Newsroom\nNewsroom\nAdvocate Insurance Desk Weekly conversations with real market data News Reporting from the Insurance Desk Blog Company news, updates, and insights\nSign in Sign up Book demo\n\nAutomate policy servicing.\n\nUnlock portfolio intelligence.\nAutomate policy servicing while turning coverage data into portfolio intelligence. Use data to improve sales and operational efficiency.\nStart free trial Book demo\n\n...\n\n21 Industries\n5,633 Carriers\n$7.3B Premium + $0.000M today\nComparable analysis\nAdvocate comparable analysis explorer\nCoverage gap analysis\n\nGap analysis for any complex risk"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/advocate-technologies-inc/employees",
+    "title": "Advocate Technologies, Inc. Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at Advocate Technologies, Inc.?\n\nAdvocate Technologies, Inc. has approximately90 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Advocate Technologies, Inc.’s total headcount has grown126.8% from 40 employees in 2023 to 90 in 2026.\n\n...\n\nAbout Advocate Technologies, Inc.’s Workforce\n\nAdvocate Technologies, Inc. is an Information Technology Services company that employs 90 people worldwide as of March 2026. It is the 9th-largest by headcount among its peers . Founded in 2020, the company is headquartered in New York City, New York.\nAdvocate Technologies, Inc.'s workforce has grown 126.8% from 2023 to 2026, up 3.9% year over year in 2026.\n\n...\n\nOverall employee sentiment is neutral but declining.\nSourced from Revelio Labs workforce data.\nHeadquarters New York City, New York\nFounded 2020\nIndustry Information Technology Services\nEmployees 90"
+    ]
+   },
+   {
+    "url": "http://tryadvocate.com/about-us",
+    "title": "Advocate is bringing innovation to compliance | Advocate Technologies",
+    "excerpts": [
+     "We’re building the future of compliance solutions and transforming lending industry, one client success story at a time.\n\nWe’re shaping tomorrow’s success today.\n\nAdvocate CTA Image\nAdvocate CTA Image\nAdvocate CTA Image\nWe’re shaping tomorrow’s\nsuccess today.\nAt Advocate, our mission is to empower businesses by simplifying complex processes through cutting-edge technology and expert guidance. We are dedicated to helping our clients achieve operational excellence, save time and resources, and navigate the intricacies of their industries with confidence.\nAdvocate CTA Image\n\n...\n\nWe’re committed to a culture of quality and care.\n\nGreat customer outcomes\n\nGreat customer outcomes\n\nWe achieve excellence using technology for personalized and exceptional client outcomes.\nDeep industry knowledge\n\n...\n\nZoi Simopoulou\n\nZoi Simopoulou\n\nInsurance Consultant\n\nWe’re looking for great people\n\nAdvocate is headquartered in New York City, with offices in Prague and Athens.\nSee Open Roles\nGet started"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b9225cc79b3cbc47d2da1de41916055f"
+ }
+}

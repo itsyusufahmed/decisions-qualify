@@ -1,0 +1,140 @@
+{
+ "icp": {
+  "name": "hipaa-gap-stage1-security",
+  "description": "States SOC 2 and does not state HIPAA or a BAA, read from the trust center or security page.",
+  "floor": 0.8,
+  "params": {},
+  "state": {},
+  "use_after_date": true,
+  "location": null,
+  "layout": "topic",
+  "soft_predicate_as": "noul",
+  "trigger_as": "noul",
+  "gates": [
+   {
+    "role": "gate",
+    "criterion": "states_soc2",
+    "id": "states_soc2",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "states_hipaa",
+    "id": "states_hipaa",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "accept": [
+     "no"
+    ]
+   }
+  ],
+  "triggers": [],
+  "soft": [
+   {
+    "role": "soft",
+    "criterion": "states_iso27001",
+    "id": "states_iso27001",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "weight": 1.0
+   },
+   {
+    "role": "soft",
+    "criterion": "has_trust_center",
+    "id": "has_trust_center",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "weight": 1.0
+   },
+   {
+    "role": "soft",
+    "criterion": "handles_health_data",
+    "id": "handles_health_data",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "weight": 1.0
+   }
+  ]
+ },
+ "icp_file": "icps/hipaa/stage1_security.yaml",
+ "library_file": "criteria/library.yaml",
+ "companies_file": "input_2026-11-27.csv",
+ "run_date": "2026-11-27",
+ "groups": [
+  {
+   "id": "security",
+   "advanced_settings": null,
+   "questions": {
+    "states_soc2": {
+     "type": "choice",
+     "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+      "no": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress.",
+      "unknown": "No security, trust or compliance page can be found."
+     }
+    },
+    "states_hipaa": {
+     "type": "choice",
+     "instructions": "Does the company state on its website, trust center or security page that its product is HIPAA compliant or that it signs Business Associate Agreements (BAAs)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page states HIPAA compliance or offers a BAA.",
+      "no": "The company's security, trust or compliance pages exist and make no HIPAA claim.",
+      "unknown": "No security, trust or compliance page can be found."
+     }
+    },
+    "states_iso27001": {
+     "type": "noul",
+     "instructions": "Does the company state on its website, trust center or security page that it is ISO/IEC 27001 certified? \"In progress\" does not count.",
+     "criteria": {
+      "true": "A company-controlled page states it holds ISO/IEC 27001 certification.",
+      "false": "The company's security, trust or compliance pages exist and make no ISO 27001 claim, or say it is in progress."
+     }
+    },
+    "has_trust_center": {
+     "type": "noul",
+     "instructions": "Does the company publish a trust center or a dedicated security page (its own page or a hosted trust portal such as Vanta, Drata, SafeBase or Conveyor)?",
+     "criteria": {
+      "true": "A trust center or dedicated security page exists and is linked from the company's site.",
+      "false": "The site has no security or trust page beyond a privacy policy and terms."
+     }
+    },
+    "handles_health_data": {
+     "type": "noul",
+     "instructions": "Does the company state on its website, trust center or security page that its product stores or processes protected health information (PHI), patient records or other health data?",
+     "criteria": {
+      "true": "A company-controlled page says the product handles PHI, patient records or health data.",
+      "false": "The company's security, trust or compliance pages exist and say nothing about health data."
+     }
+    }
+   },
+   "question_ids": [
+    "states_soc2",
+    "states_hipaa",
+    "states_iso27001",
+    "has_trust_center",
+    "handles_health_data"
+   ]
+  }
+ ],
+ "companies": 17801,
+ "requests_planned": 17801,
+ "price_per_request_usd": 0.001,
+ "started_at": "2026-11-27T09:46:50-05:00",
+ "workers": 8,
+ "rpm": 540,
+ "finished_at": "2026-11-27T10:17:37-05:00",
+ "wall_clock_s": 1846.8,
+ "requests_ok": 17801,
+ "requests_failed_last_pass": 0,
+ "stopped_on_402": false
+}

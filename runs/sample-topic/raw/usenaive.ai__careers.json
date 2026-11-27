@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Naïve",
+  "website": "https://usenaive.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Naïve",
+   "website": "https://usenaive.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.508,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.17321908568422392
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.36655585592749645
+   }
+  },
+  "usage": {
+   "input_tokens": 2992,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.usenaive.ai/",
+    "title": "Naive: Build Your Autonomous Company",
+    "excerpts": [
+     "naïve\nPrimitives Companies Docs\nResearch\nBlog Pricing\nDeploy a company\n\nThe Frontier of Autonomous Companies\n\nIn the next decade, agents will run entire companies. We develop the environments & infrastructure required for AI to run the world's businesses end-to-end.\nDeploy a Company\nLatest release from Oct 18, 2026\n\nOur Latest Company Templates\n\nDeploy autonomous companies with pre-built agent teams and tools.\n* Naïve Short Form v1\n\n...\n\nView Benchmark Deploy\n* Naïve Long Form v1\nOne subject a piece, researched until every claim has a source and planned against real videos of the same length, then rendered a minute at a time and joined into one finished file.\n\n...\n\nThe moments worth cutting found, reframed, captioned, and posted on cadence.\nTeam 1app\nTools YouTube TikTok Instagram"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/businesses/recruiting-agency",
+    "title": "Recruiting Agency | naïve",
+    "excerpts": [
+     "You approve every message and every list.\n\nWhat is an AI recruiting agency?\n\nIt is a ready-made naïve company.\n\n...\n\nWrites each role brief as a list of requirements, and reports the pipeline to the client each week.\n* Sourcer. Searches public profiles for candidates who match the brief.\n* Screener. Runs the screen and sums up the evidence for every requirement.\n* Outreach writer. Drafts a message per candidate. Never sends without approval.\n* Marketing. Writes your own site and posts, so hiring managers can find you.\nThree agencies it could run:\n* Engineering roles for start-ups. Backend, infrastructure and platform.\n* Sales and marketing hires. For growing software firms.\n* Operations roles for clinics. Practice managers and front-desk leads.\nLines it will never cross\nIt sources only public profiles."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/blogs/product-changelog-week-of-9-29",
+    "title": "Product Changelog: Week of 9/29 | naïve",
+    "excerpts": [
+     "← Blog\nLaunch October 6, 2026 · 4 min read\n\nProduct Changelog: Week of 9/29\n\nThe week of September 29: a redesigned site, live voice calls, set-up-before-you-pay onboarding, a studio that works like an app, agents that build apps, new primitives, benchmarks, and a creator program.\nLaunch naïve\nTL;DR\n* A redesigned site, with a page per company, published benchmarks, and a new naïve mark.\n* Live voice calls: talk to your company hands-free, and now across a whole channel — the speaker rises, each agent has its own voice, captions by name.\n\n...\n\n* A studio that works like an app: Media, Mail, Domains, Vault, a shared board, and a Plan mode, with clips in a native player.\n* Agents build and host apps — full-stack apps and lighter mini apps that open inside Naïve, each with its own key and sign-in."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/blogs",
+    "title": "Blog | naïve",
+    "excerpts": [
+     "Naïve Blog Naïve Blog\n\nNotes from the company floor.\n\nSearch posts…\nAll 27 Launch 12 Guide 13 Engineering 01 Comparison 01\nAll 27 Launch 12 Guide 13 Engineering 01 Comparison 01\n\nLaunch (12)\n\nWhat shipped, and what it lets an agent-run company do now.\n* \n\nMusic: your agent writes an original song from a prompt\n\nA new agent primitive.\n\n...\n\n#Launch October 6, 2026 · 4 min\nLaunch naïve\n* \n\nIntroducing Social Data: Public Social Media for Every Agent\n\nAgents and developers on Naive Managed Agents can now read public posts, profiles, comments, followers, hashtags and trends on 21 social networks, with no connected account.\n#Launch October 6, 2026 · 5 min\nLaunch /social-data\n* \n\nIntroducing the Mobile Sandbox: A Disposable Cloud Phone Your Agents Can Drive"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/lab",
+    "title": "Naïve Lab — Multiplying Intelligence Per Token",
+    "excerpts": [
+     "[Benchmarks] [Papers] [Careers]\n\nnaïve labs\n\n[Companies fully run by agents]\n\n[Benchmarks]\nAutonomous Companies\nView more\nReal companies run fully by agents, shipped as templates anyone can deploy, and the environments and benchmarks that score them.\n* Bench | Outcome | Environment\n* Faceless Social Bench | 3,820 median views / post | Short-Form Social\n* Clipping Channel Bench | 5,240 median views / clip | Short-Form Social\n* SEO/GEO Bench | 31 top-10 rankings | Web · Client Market\n* Agency Bench | $41,407 margin booked | Client Market\nAgent Workforce\nView more\nCost of hosting 1 million agents per month\n\n...\n\n* GPT-5.6 Sol | 34/50 68% | $0.82 was $1.05 | −21.9%\n* GLM-5.2 | 27/50 54% | $0.60 was $1.25 | −52.0%\nAgent Loop Efficiency\nSame intelligence, 30% more efficient."
+    ]
+   },
+   {
+    "url": "https://job.careers/",
+    "title": "AI Jobs — Machine Learning, LLM & Data Science Careers ...",
+    "excerpts": [
+     "AI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nSearch jobs... Ctrl K Post a Job\nAI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nPost a Job\n17,421 AI job listings\n\nAI & Machine Learning\n\nJobs\nFind your next role in ML engineering, LLMs, research or MLOps. Explore US, UK, European and remote opportunities, then apply on the employer’s site.\nAll Categories LLM & NLP Computer Vision AI Research ML Engineering MLOps & Infra Data Engineering Data Science Robotics Software Engineering AI Product Design Go-To-Market Operations & People Search\n🧠 ML Engineering 💬 LLM & NLP 🔬 AI Research 👁 Computer Vision 📊 Data Science ⚙ MLOps & Infra 🗄 Data Engineering 🤖 Robotics\n\n...\n\nBaseten · Mid-level Operations & People $170K – $210K/yr fulltime · Remote · San Francisco 24 Nov 2026 View job Retell AI ### Sales Development Representative (Outbound) Retell AI · Mid-level"
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   },
+   {
+    "url": "https://careers.aiven.io/openings/4986639101",
+    "title": "Strategic Account Executive - AI",
+    "excerpts": [
+     "Strategic Account Executive - AI\n\nGTM · USA · Regular\nPosted 2026-10-28 at Aiven. Page: https://careers.aiven.io/openings/4986639101\nThe Role:\nAs AI Account Executive, you will win new customers for Aiven's AI products across EMEA, with an early focus on AI-native start-ups and scale-ups and on highly regulated industries, where data sovereignty often decides the deal. You will also partner with our Field and Inside Sales teams on AI opportunities in the accounts they own. This is a quota-carrying sales role. A dedicated Solutions Architect and Forward Deployed Engineer support you on the technical side, so you can focus on building pipeline, closing deals and writing the playbook for how Aiven sells AI. The position is full-time and permanent, based in London with hybrid working.\nWhat you'll do:\n* Find, qualify and close new customers for Nevia, AI Gateway, Inference and Managed Agents across the US"
+    ]
+   },
+   {
+    "url": "https://buzz.ai/blog/ai-bdr-vs-ai-sdr-vs-ai-sales-agent/",
+    "title": "AI BDR vs AI SDR vs AI Sales Agent: What an AI Employee Does",
+    "excerpts": [
+     "* AI BDR (business development rep): the same job, often with a lean toward cold outbound and new markets. Most AI BDR platforms and AI SDR platforms do the same work.\n* AI sales agent: a wider term.\n\n...\n\n* AI employee: an AI hired for a named role on your team, such as SDR, with its own targets, playbook and results. Buzz calls its AI SDR an AI Employee.\nThe short version: the label matters less than the work. When you compare AI BDR software, ask what it does on its own, which channels it runs and who approves what gets sent.\n\nWhat an AI BDR does day to day\n\nA good AI BDR agent runs the same loop a human BDR does, without the hours of manual work in between:\n1. Learns your business. It reads your website and offer so it knows what you sell, who you sell to and why they buy."
+    ]
+   }
+  ],
+  "decision_id": "decisions_65d9c03c37850f83234350909671e84f"
+ }
+}

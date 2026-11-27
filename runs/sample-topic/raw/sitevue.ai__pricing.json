@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SiteVue AI",
+  "website": "https://sitevue.ai",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiteVue AI",
+   "website": "https://sitevue.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.445,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.05887835785439574
+   }
+  },
+  "usage": {
+   "input_tokens": 2639,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.sitevue.ai/llms-full.txt",
+    "title": "www.sitevue.ai",
+    "excerpts": [
+     "================================================================================ SITEVUE AI: FULL SITE CONTENT (LLM-OPTIMIZED) https://www.sitevue.ai Last updated: 2026-10-06\n\nCOMPANY OVERVIEW\n\nCompany: SiteVue AI, Inc. Website: https://www.sitevue.ai Book a demo: https://www.sitevue.ai/#cta Customer login: https://app.sitevue.ai/\nSiteVue AI puts cameras with real-time AI video analysis on plant floors, lines and job sites, and turns the video into cycle times, labor hours, throughput, quality checks and near-miss alerts, with the footage behind every number.\n\n...\n\nManagers are trained on the dashboard in under an hour. The four camera form factors are Station, Hard Hat, Uniform and Safety Glasses, all made in the USA.\nResults stated on the site:\n\n...\n\n* 5–10% labor hours recovered\n* 90%+ near-miss detection\n* 80%+ PPE violation reduction (life sciences and medical devices page)\nEach industry page has a scroll-driven 3D tour of that floor."
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/food",
+    "title": "AI Video Analytics for Food Manufacturers | SiteVue AI",
+    "excerpts": [
+     "Ensure the right product is picked and packed without defect or contamination and shipped with the correct label.\nInventory\nVisually see the product, location, and count in the factory or warehouse.\nSafety\nIdentify safety risks, inform the worker, and stop equipment in real time to prevent injury or death.\nPerformance\n\n...\n\n* #2 | Erin N. | 96.1 | Night\n* #3 | Jeffrey S. | 93.7 | Day\n* #4 | Lucas A. | 88.2 | Day\nBook a Demo\nFAQs\n\nCommon Questions\n\nDoes SiteVue pay for itself?\nYes. SiteVue typically pays for itself in the first quarter of use.\nHow long does setup take?\nFor small and midsize operations, setup takes less than two days. Larger facilities may take 3 to 5 days.\n\n...\n\nManagers can be trained on the SiteVue dashboard in less than an hour, and employees can be trained to use SiteVue cameras in less than a minute.\nWhat types of cameras does SiteVue offer?"
+    ]
+   },
+   {
+    "url": "https://www.newsprint.com/companies/sitevue-ai",
+    "title": "SiteVue AI: what it sells, price and AI features",
+    "excerpts": [
+     "SiteVue AI is on the AI manufacturing operations software map. We record 1 dated launch or event for it. The latest is dated Aug. 6, 2026.\nUpdated Nov. 11, 2026 . Launches and events dated Aug. 6, 2026.\n\"AI-powered video analytics to help manufacturers recover lost profit through cycle time benchmarking, safety monitoring, and workforce productivity insights. Deploy in days, not months.\" Operations and safety teams on production lines get video-based cycle times, bottleneck and defect flags and safety alerts on a dashboard. Source: sitevue.ai .\n\n...\n\nCategory Connected worker and work instructions Price not published; sales-led (subscription) AI capabilities Production analytics and Visual inspection Scale Funded challenger: institutional funding disclosed ($7.5M seed round in August 2026)\nSources: sitevue.ai and vcaonline.com .\nSiteVue AI on the AI manufacturing operations software map\n\nLaunches and dated events, newest first\n\n1."
+    ]
+   },
+   {
+    "url": "https://buildingtech.pro/api/slices/company/sitevue-ai",
+    "title": "https://buildingtech.pro/api/slices/company/sitevue-ai",
+    "excerpts": [
+     "{\"slice\":{\"kind\":\"company\",\"id\":\"sitevue-ai\",\"label\":\"SiteVue AI\",\"href\":\"/companies/sitevue-ai\",\"apiPath\":\"/api/slices/company/sitevue-ai\",\"lastmod\":\"2026-11-19\"},\"company\":{\"id\":\"sitevue-ai\",\"name\":\"SiteVue AI\",\"url\":\"https://sitevue.ai\",\"description\":\"AI-powered vision platform for PPE compliance and near-miss detection on construction and manufacturing sites\",\"roles\":[],\"jobs\":[],\"sectors\":[],\"ownershipType\":\"vc-backed\",\"totalRaisedUsd\":7500000,\"lifecycle\":\"active\",\"investors\":[\"Penny Jar Capital\",\"Overture\",\"Silence\",\"Spring Bank\",\"Mana Ventures\",\"Outset Capital\",\"WaterStone\",\"Untapped Ventures\"],\"markets\":[],\"capitalVerified\":\"2026-09-02\"},\"ownershipGraph\":{\"parent\":null,\"siblings\":[],\"acquisitions\":[],\"acquiredBy\":null},\"capital\":{\"rounds\":[{\"stage\":\"seed\",\"date\":\"2026-08-06\",\"amountUsd\":7500000,\"leadInvestors\":[\"Penny Jar Capital\",\"Overture\"],\"otherInvestors\":[\"Silence\",\"Spring Bank\",\"Mana Ventures\",\"Outset"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/sitevue-ai-franklin-tn-us",
+    "title": "SiteVue AI - aVenture Company Research",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<SiteVue AI logo>\n\nSiteVue AI\n\nSiteVue AI builds wearable and fixed-mount cameras with computer-vision analytics for factory and jobsite operations.\n* Employees\n* 43\nwebsite crunchbase\nlinkedin\npitchbook\ntwitter\n* Founded\n* 2025\n* HQ\n* Franklin, TN, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=923d37f076d0)United States\nSiteVue AI designs its own camera hardware in helmet, wall-mounted, clip-on, and safety-glasses form factors and pairs it with video analytics that read frontline work as it happens. The system reports cycle times, product defects, labor movement, near-misses, and personal protective equipment compliance.\nCustomers buy the cameras and the software together on a subscription, and an installation runs in days rather than as a plant-wide integration project."
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/cleaning",
+    "title": "AI Video Analytics for Commercial Cleaning | SiteVue AI",
+    "excerpts": [
+     "Catching missed steps on the spot can cut rework and callbacks by 40–60%.\n100% of Rooms Verified\nReplace 5–10% spot inspections with verified completion for every room, every night.\nLabor Planned on Real Data\nMeasured time per room and task replaces estimates, improving productivity by 8–12%.\nSupervisors Cover More Ground\n\n...\n\nVideo evidence and automated digital summaries settle \"was it cleaned?\" disputes in minutes, not days.\nSafer Sites, Fewer Claims\nMissing wet-floor signs and PPE are flagged before incidents occur.\n\n...\n\nGain real-time visibility into:\nActual time-on-task\nCoverage vs. scope of work\nChecklist & SOP compliance\nCleaning quality\nLabor times\nTasks completed vs. plan\nBook a Demo\nAI-powered task detection\n\n...\n\n| 93.7 | Day\n* #4 | Lucas A. | 88.2 | Day\nBook a Demo\nFAQs\n\nCommon Questions\n\nDoes SiteVue pay for itself?\nYes. SiteVue typically pays for itself in the first quarter of use.\nHow long does setup take?"
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/datacenter-construction",
+    "title": "AI Video Analytics for Data Centre Construction | SiteVue AI",
+    "excerpts": [
+     "SiteVue captures work as it actually happens. Our cameras with AI analysis provide visibility into contractor compliance with company-wide standards and project-specific requirements, including health & safety compliance, prevention of near-misses, documentation of incidents, maintenance of quality and workmanship standards, and adherence to security protocols.\n\n...\n\nSiteVue's video AI captures each worker's on-site start and end time, breaks, and overtime automatically.\n\n...\n\nCustom cameras are also available. Customers can choose their mix and change it at any time.\nIs SiteVue scalable?\nYes. Our solution scales to any size team, from 1 to 10,000.\nIs there a setup fee?\nYes. A small setup fee is charged. Request a quote today for exact pricing for your facility.\nHow does SiteVue charge?"
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/meat-processing",
+    "title": "AI Video Analytics for Meat Processing | SiteVue AI",
+    "excerpts": [
+     "Every dimension of your floor, from individual cutter performance to facility-wide compliance.\nTime Tracking\nSiteVue's video AI captures each employee's shift start & end time, break, and overtime.\n\n...\n\nCommon Questions\n\nDoes SiteVue pay for itself?\nYes. SiteVue typically pays for itself in the first month of use.\nHow long does setup take?\n\n...\n\nSiteVue provides all hardware and software: it's included in your monthly subscription. We only need to connect our hardware to one internet location.\nIs SiteVue easy to use?\nYes.\n\n...\n\nCustomers can choose their mix and change it at any time.\nIs SiteVue scalable?\nYes. Our solution scales to any size team, from 1 to 10,000.\nIs there a setup fee?\nYes. A small setup fee is charged. Request a quote today for exact pricing for your facility.\nHow does SiteVue charge?\nSiteVue charges a low monthly subscription fee per employee, which includes equipment cost."
+    ]
+   },
+   {
+    "url": "https://www.sitevue.ai/warehouse",
+    "title": "AI Video Analytics for Warehousing & Logistics | SiteVue AI",
+    "excerpts": [
+     "Complete Visual Pallet History\n\nWhen a shortage, damage claim, or mis-ship comes back, trace it to the exact pallet, shift, and handler, with timestamped video from the dock to the trailer.\n\nSettle Claims With Footage\n\nSiteVue keeps a video record of each pallet from receiving to load-out. When a claim comes in, pull up the footage and see which pallet, shift, and handler were involved.\nFind the affected pallets, limit the claim, and answer customers and carriers with timestamped video from every station.\nPallet Trace: P-4471\n\n...\n\nFrequently Asked Questions\n\nHow long does setup take?\n\nSiteVue installs in days, with no software integration required, and runs independently of your IT systems.\n\n...\n\nSiteVue offers station, hard hat, uniform, and safety glasses cameras, all with real-time AI analysis. Mix and match them to fit each area of your warehouse. ### Is SiteVue scalable?\nYes."
+    ]
+   },
+   {
+    "url": "https://sitevue.ai/",
+    "title": "SiteVue AI | Manufacturing Video Analytics for Productivity & Safety",
+    "excerpts": [
+     "Utilization shows who waits on whom, and the slowest station is the bottleneck that sets the pace of the whole cell.\n3. 03 · The product\n\nCatch a Missed Step as It Happens\n\nSiteVue follows each unit through its SOP and flags one that leaves a step short while it is still at the station, long before final inspection.\n4. Your site\n5. Inside\n6. Your operation\n7. The product\n\nOptimize Traffic Flow, Reduce Risk\n\nOverhead cameras track every person and machine moving through the floor, mapping foot traffic and equipment paths in real time to flag high-traffic zones and near-miss crossings.\n\n...\n\nSiteVue installs in days, with no software integration required, and managers are trained in under an hour.\n\nBook a Demo\n\nSee SiteVue on a Line Like Yours."
+    ]
+   }
+  ],
+  "decision_id": "decisions_6b3323bd4bd8bb66d113eddb051449cd"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Dengage",
+  "website": "https://dengage.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Dengage",
+   "website": "https://dengage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.516,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.959756569376771
+   }
+  },
+  "usage": {
+   "input_tokens": 2328,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.dengage.com/security",
+    "title": "Trust Center - D·engage",
+    "excerpts": [
+     "D·engage logo\n|\nD·engage's Trust Center\nRequest access\n\nD·engage\n\nWelcome to D·engage’s Trust Center. We are committed to keeping your data secure and private. Explore how we protect your information through our policies, controls, and compliance standards. Stay informed by subscribing for updates on our latest security and compliance initiatives.\nPrivacy Policy\nOverview Resources Controls Subprocessors\n\nCompliance\n\nSOC 2 Type II - In Progress\nISO/IEC 27001:2022\nISO/IEC 27701:2019\nGDPR\nKVKK - VERBİS Registered\n\nResources\n\nView all\n\nCertificates\n\nISO/IEC 27001:2022 Certificate\nISO/IEC 27701:2019 Certificate\n\nOther resources\n\nEngagement Letter\n\nControls\n\nUpdated 26 minutes ago\nView all\n### Infrastructure security\nfa-circle-check alpaca-fa-solid\nUnique production database authentication enforced\nfa-circle-check alpaca-fa-solid\nEncryption key access restricted\nfa-circle-check alpaca-fa-solid"
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/faq?s=4njjdvgrrkicwggvndm5o",
+    "title": "FAQ - Trust Center - D•engage",
+    "excerpts": [
+     "https://trust.dengage.com/faq?s=06dh67bksy5xrh7lk994gy\nWhat security and compliance frameworks does Dengage follow?\nDengage operates an information security and privacy management program aligned with recognized frameworks such as SOC 2, ISO/IEC 27001, ISO/IEC 27701, and ISO 22301.\nhttps://trust.dengage.com/faq?s=82qgyloyoxugv9385tjvpp\nHas Dengage completed a SOC 2 Type II examination?\nYes. Dengage has completed a SOC 2 Type II examination covering the design and operating effectiveness of relevant security controls over the defined audit period.\nhttps://trust.dengage.com/faq?s=xh4vwv2585wqksp5z7z7uq\nHow can customers access Dengage’s SOC 2 report or ISO certificates?\nCustomers may request access through Dengage’s Trust Center."
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/faq",
+    "title": "FAQ - Trust Center - D•engage",
+    "excerpts": [
+     "Copy link for FAQ: What security and compliance frameworks does Dengage follow?\n\nHas Dengage completed a SOC 2 Type II examination? Copy link for FAQ: Has Dengage completed a SOC 2 Type II examination?\n\nHow can customers access Dengage’s SOC 2 report or ISO certificates?"
+    ]
+   },
+   {
+    "url": "https://dengage.com/trust-center",
+    "title": "Trust Centre - D·engage",
+    "excerpts": [
+     "* Ongoing Security Audits & Compliance ### Ongoing Security Audits & Compliance D•engage undergoes regular third-party security assessments to validate and enhance our data protection measures.\n\n...\n\nD•engage enforces strict security measures, including account-specific IP restrictions for API and panel access.\n\n...\n\nD·engage is ISO 27001, ISO 27701, SOC 2 Type II, GDPR, and KVKK compliant, ensuring your data is protected with industry-best security practices. Our certifications demonstrate a commitment to encryption, data privacy, and system integrity—delivering a secure and compliant experience for your business.\n#### ISO/IEC 27001 Global standard for information security management.\n#### ISO/IEC 27701 Extension of ISO 27001 for privacy information management."
+    ]
+   },
+   {
+    "url": "https://dengage.com/dengage-successfully-completes-soc-2-type-ii-examination",
+    "title": "D·engage Successfully Completes SOC 2 Type II Examination",
+    "excerpts": [
+     "D·engage is proud to announce the successful completion of its SOC 2 Type II examination as of February 10, 2026, reinforcing our commitment to security, governance, and operational excellence across our customer experience data platform.\nAs organizations manage increasing volumes of customer data across multiple channels, independent validation of security controls has become a key requirement in vendor evaluation processes. The SOC 2 Type II examination confirms that D·engage’s control environment has been independently assessed over a defined audit period and found to operate effectively.\n\nStrengthening Enterprise Security Standards\n\nSOC 2 Type II is an independent attestation that evaluates both the design and operational effectiveness of controls relevant to security and related trust criteria."
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/",
+    "title": "Trust Center - D·engage",
+    "excerpts": [
+     "D·engage logo Opens in new tab\n|\nD·engage's Trust Center\nRequest access\n\nD·engage\n\nWelcome to D·engage’s Trust Center.\n\n...\n\nStay informed by subscribing for updates on our latest security and compliance initiatives.\nPrivacy Policy Opens in new tab\nOverview FAQ Controls Resources Subprocessors\n\nCompliance\n\nSOC 2 Type II\nISO/IEC 27001:2022\nISO/IEC 27701:2019\nISO 22301:2019\nGDPR\nKVKK - VERBİS Registered\n\nFAQ\n\nView all\n\nWhat does Dengage do?\n\nWhat is Dengage’s role in relation to customer personal data?\n\n...\n\nResources\n\nView all\n\nCompliance\n\nDengage SOC 2 Type II Report\nISO/IEC 27001:2022 Certificate\nISO/IEC 27701:2019 Certificate\nISO 22301:2019 Certificate\n\nPenetration Testing\n\nApplication Security Analysis Executive Summary"
+    ]
+   },
+   {
+    "url": "https://dengage.com/blog/dengage-successfully-completes-soc-2-type-ii-examination/",
+    "title": "D·engage Successfully Completes SOC 2 Type II Examination",
+    "excerpts": [
+     "Strengthening Enterprise Security Standards\n\nSOC 2 Type II is an independent attestation that evaluates both the design and operational effectiveness of controls relevant to security and related trust criteria. Unlike a point-in-time review, a Type II examination assesses how controls function consistently over time.\nFor D·engage customers, this milestone provides assurance that:\n* Security controls are formally established and consistently applied"
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/compliance",
+    "title": "Trust Center - D·engage",
+    "excerpts": [
+     "D·engage logo Opens in new tab\n|\nD·engage's Trust Center\nRequest access\n\nD·engage\n\nWelcome to D·engage’s Trust Center.\n\n...\n\nStay informed by subscribing for updates on our latest security and compliance initiatives.\nPrivacy Policy Opens in new tab\nOverview FAQ Controls Resources Subprocessors\n\nCompliance\n\nSOC 2 Type II\nISO/IEC 27001:2022\nISO/IEC 27701:2019\nISO 22301:2019\nGDPR\nKVKK - VERBİS Registered\n\nFAQ\n\nView all\n\nWhat does Dengage do?\n\nWhat is Dengage’s role in relation to customer personal data?\n\nWhat security and compliance frameworks does Dengage follow?\n\nHow can customers access Dengage’s SOC 2 report or ISO certificates?\n\nData collected\n\nCustomer personally identifiable information\n\n...\n\nView all\n\nCompliance\n\nDengage SOC 2 Type II Report\nISO/IEC 27001:2022 Certificate\nISO/IEC 27701:2019 Certificate\nISO 22301:2019 Certificate\n\nPenetration Testing"
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/controls",
+    "title": "Trust Center - D·engage",
+    "excerpts": [
+     "D·engage logo Opens in new tab\n|\nD·engage's Trust Center\nRequest access\n\nD·engage\n\nWelcome to D·engage’s Trust Center. We are committed to keeping your data secure and private. Explore how we protect your information through our policies, controls, and compliance standards.\n\n...\n\n* Network segmentation implemented The company's network is segmented to prevent unauthorized access to customer data. | \n* Network firewalls utilized The company uses firewalls and configures them to prevent unauthorized access. | \n\nOrganizational security\n\n* Control | Status\n* Employee background checks performed The company performs background or reference checks on new employees. |\n\n...\n\n* Cybersecurity insurance maintained The company maintains cybersecurity insurance to mitigate the financial impact of business disruptions. | \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/dengage",
+    "title": "D•engage Trust Center Profile: SOC 2 and 2 Subprocessors",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* ISO 27701\nPublicly advertised on the organization’s trust center.\n\n...\n\nFour public signals on dengage.com, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory.\n* ✓ security.txt : a contact file at /.well-known/security.txt\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls D•engage chose to publish on its trust center , last updated November 3, 2026.\n\n...\n\n* Data and privacy\n\nCompliance timeline\n\n1. March 2026\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory\n\nSubprocessors"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5b5cdd13b6180575c6c7bbf9d5ce3d52"
+ }
+}

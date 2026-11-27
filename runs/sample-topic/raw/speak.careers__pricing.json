@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Speak_",
+  "website": "https://speak.careers",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Speak_",
+   "website": "https://speak.careers",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.843,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9869867019786938
+   }
+  },
+  "usage": {
+   "input_tokens": 4542,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://speak.careers/",
+    "title": "Speak_",
+    "excerpts": [
+     "Speak_ Logo - visit speak.careers to learn more\nFeatures Testimonials Pricing Book a Demo Become an affiliate\nLog In Try for free →\n\nUse AI to evaluate every applicant\n\nThe reality is – you're being asked to do more with less. Speak_ is your customizable AI recruitment partner that reviews every resume and helps you find the needle in the haystack .\nGet started for free →\nor\nBook a Call\n\nRecruiters face a lot of problems.\n\nSpeak_ can help.\nThere's never enough time.\nsmall green arrow\nSpeak_ evaluates candidates asynchronously, saving you hours of sifting through unsorted resumes looking for the good ones.\nResume review is prone to bias.\nsmall green arrow\nYou’ll remove the potential for unconscious bias by setting custom signals that teach our platform how to find the ideal candidate.\nThe resume pile is huge, but only a small percentage of them are qualified.\nsmall green arrow\nOur technology will screen every resume using your custom signals and find the most qualified candidates more efficiently.\n\nTrusted by leading companies\n\nCircle logo Socotra Logo Alpine Home Air logo Evidence Action logo Prepared Hero logo\nCircle logo Socotra Logo Alpine Home Air logo Evidence Action logo Prepared Hero logo\n\nFind your needle in a world of haystacks.\n\nSet custom signals\n\nYou know better than anyone how to find the best candidates. Now you can teach AI to review resumes just like you.\n\n...\n\nWhat our customers say\n\nphoto of Wendy Sergot, HR Manager at Alpine Home Air\n\nWendy Sergot\n\nHR Manager Alpine Home Air\nWe received over 3,000 applicants for just one role, and Speak_ has worked really well. The bulk disposition feature allows me to efficiently advance or disqualify candidates based on their scores -- a huge value add. Plus, I love the flexibility to add custom signals!\nMaeve Kievit, Head of People at Prepared Hero\n\nMaeve Kievit\n\nHead of People Prepared Hero\nWe've been inundated with applications for so many roles, and it's been challenging to get through the volume to identify the candidates we actually want to speak to. Speak_ really shines here by helping us get directly to the candidates that fit our criteria, saving us so much time.\nKali Bell, Director of Talent Strategy at Evidence Action\n\nKali Bell\n\nDirector, Talent Strategy Evidence Action\nWe love it. I'm not sure if you're aware, but our ATS recently introduced a feature that scores resumes. However, it does no justice compared to what Speak_ offers. We much prefer Speak_ because of its accuracy.\n\nPricing\n\nOur pricing is based on how many resumes you score each month. Try the platform for free and score up to 250 resumes to see how it works. Need help, have questions? Book a demo !\n\nFree\n\n$0\nTry Speak_ for free to see how it work.\nGet started for free\nicon showing a checkmark in a circle\nScore up to 250 resumes\nicon showing a checkmark in a circle\nAI Signal Generator to surface top candidates\nicon showing a checkmark in a circle\nBi-directional ATS Integration (Greenhouse, Ashby, Workable, Lever)\nicon showing a checkmark in a circle\nIn-depth candidate insights and evaluation criteria\nicon showing a checkmark in a circle\nBasic applicant management tools\nicon showing a checkmark in a circle\nEmail support during the trial period\nicon showing a checkmark in a circle\nSelf-service onboarding guide\n\nPro\n\n$199/month\nFor small to mid-sized teams.\nBook a demo\nicon showing a checkmark in a circle\nScore up to 10,000 resumes per month\nicon showing a checkmark in a circle\nAI Signal Generator with custom scoring options\nicon showing a checkmark in a circle\nBi-directional ATS Integration (Greenhouse, Ashby, Workable, Lever)\nicon showing a checkmark in a circle\nBulk candidate management (advance or archive with one click)\nicon showing a checkmark in a circle\nIn-depth candidate insights with customizable evaluation weights\nicon showing a checkmark in a circle\nWhite-glove onboarding service\nicon showing a checkmark in a circle\nDedicated Slack Channel for support\nicon showing a checkmark in a circle\nFeature requests prioritized for platform updates\nicon showing a checkmark in a circle\nCustomizable criteria evaluations\n\nEnterprise\n\nCustom pricing\nFlexible plans that can scale.\nBook a demo\nicon showing a checkmark in a circle\nUnlimited resumes and users\nicon showing a checkmark in a circle\nAI Signal Generator with in-depth evaluation insights\nicon showing a checkmark in a circle\nBi-directional ATS Integration with extended system support\nicon showing a checkmark in a circle\nIn-depth candidate insights with granular controls\nicon showing a checkmark in a circle\nDedicated account manager for personalized service\nicon showing a checkmark in a circle\nWhite-glove onboarding and unlimited training\nicon showing a checkmark in a circle\nPriority Slack support for real-time issue resolution\nicon showing a checkmark in a circle\nFeature requests and custom integrations\n\nFrequently asked questions\n\nHave questions? We've got answers. For everything else email us at support@speak.careers.\n\nHow does Speak_ work?\n\n➕\nSpeak_ uses AI to evaluate every applicant based on custom criteria (called \"Signals\") that you set.\n\nWhich applicant tracking systems (ATS) are you integrated with?\n\n➕\nWe're currently integrated with Ashby, Lever, Greenhouse, and Workable, with more integrations on the way.\n\nCan I use Speak_ without an ATS?\n\n➕\nYes, you can use Speak_ without an ATS. Simply add a job, set signals, and drop in resumes.\n\nWhere can I book a demo?\n\n➕\nWe'd love to show you around! You can find an open time that works for you by clicking on this calendar link ."
+    ]
+   },
+   {
+    "url": "https://speak.careers/about",
+    "title": "About",
+    "excerpts": [
+     "Candidates Employers\n\nAbout\n\nOnce upon a time there was a dream job opportunity, and the perfect applicant came skipping along, was handed the position, and everyone worked happily ever after…\nMeanwhile, in the real world, great applicants miss out on great opportunities all the time, simply because they’re not prepared for the most crucial part of the hiring process - the interview. The truth is - if you want the dream job, you’ve got to have a dream interview, and that’s where we come in.\nAt Speak_, we want you to crush it. That’s why we offer tailored company insights, community support, and in-depth interview kits, all designed to help you stand out from the crowd. At a critical time when it’s easy to feel alone and in the dark - we’ve got your back.\nSo let’s ace your next interview. Let’s put in the work to outshine the others. Let’s combine your skills for the job with our skills for getting the job, and let’s get you hired.\n\nMeet the Team"
+    ]
+   },
+   {
+    "url": "http://speak.careers/employers",
+    "title": "Speak_ for Employers",
+    "excerpts": [
+     "It's time to humanize the candidate experience. We know how to build interactive experiences for talent that solve your toughest hiring challenges today.\nOur community of over 30k software engineers are loving Speak_!\nTestimonial\n\"I wish that every entry-level software engineering job application started with this.\"\nTestimonial\n\"Speak_ gives you an opportunity to be seen.\"\nTestimonial\n\"Being part of an exclusive community makes you feel like you are working towards your goals and dreams and that you aren't the only one fighting the fight. That you aren't alone.\"\nTestimonial\n\"It will give you the motivation you need to keep going!\"\nTestimonial\n\"I don’t know how I could've gotten an interview without Speak_'s help.\"\nTestimonial\n\"Speak_ is AWESOME!\"\nConvert more underrepresented talent\n\nReady to win more diverse talent today?\n\nKeep candidates engaged throughout your hiring process and double your interview-to-hire ratio.\nRequest a demo\n\nCandidates\n\nCommunity Blog Newsletter\n\nEmployers\n\nOur Services Talent Tactics Updates\n\nCompany\n\nHome About Contact\n©2024 Speak_\nPrivacy Terms"
+    ]
+   },
+   {
+    "url": "https://speak.com/careers?ashby_jid=52f3bd0e-9f00-4e1e-9701-20f5da5bf984",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Benefits\nWe offer all the standard benefits you'd expect at a tech startup, along with stipends for wellness and language learning!\nIn addition, team members are encouraged to travel between offices and we also host an annual company offsite.\nCompetitive salary and equity\nComprehensive medical, dental, and vision insurance\nUnlimited PTO\nParental leave\n401(k)\nMonthly wellness stipend\nMonthly language learning stipend\n\nOpen Roles\n\nAny questions or want to chat?\nShoot us a note!\nEmail us\n\nS t a r t l e a r n i n g a n e w l a n g u a g e t o d a y .\n\nGet started for free\n© 2026 Speakeasy Labs, Inc. All rights reserved\nClose\nCookie Preferences\nThis website uses the following types of services. Learn more from our Cookie Policy .\nStrictly Necessary\nAlways Active\nStrictly Necessary cookies are absolutely necessary for core functions such as navigating the page or accessing secure areas. The website cannot function properly without these cookies."
+    ]
+   },
+   {
+    "url": "https://www.speak.com/careers?ashby_jid=b3436415-662f-4056-9be9-61ee615ada8f",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Benefits\nWe offer all the standard benefits you'd expect at a tech startup, along with stipends for wellness and language learning!\nIn addition, team members are encouraged to travel between offices and we also host an annual company offsite.\nCompetitive salary and equity\nComprehensive medical, dental, and vision insurance\nUnlimited PTO\nParental leave\n401(k)\nMonthly wellness stipend\nMonthly language learning stipend\n\nOpen Roles\n\nAny questions or want to chat?\nShoot us a note!\njobs@speak.com\n\nStart learning a new language today.\n\nGet started for free\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "https://www.speak.com/careers?ashby_jid=9fe4ab05-3871-4f3f-bed2-3b97bf9b077c",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Explore\nHome Careers Blog B2B\nEnglish\nEnglish 한국어 日本語 Español 繁體中文 繁體中文 (HK) 简体中文 Português Français Deutsch\nGet Started →\nOur Mission\n\nTo reinvent the way people learn, starting with language.\n\nSpeak makes language learning apps that help you get real conversational practice without needing a live tutor on the other end.\nView open roles\nOur Story\nWe believe that learning a language is one of the most life-changing and life-improving skills a person can acquire. It enables you to connect with new cultures, improve your economic condition, and generally live a richer life.\n\n...\n\nOpen Roles\n\nAny questions or want to chat?\nShoot us a note!\njobs@speak.com\n\nStart learning a new language today.\n\nGet started for free\nSpeak\nAbout us\nSpeak For Business Careers FAQ support@speak.com Blog press@speak.com Instagram\nPolicy\nPrivacy Terms\nLanguages\n한국어 日本語 Español 繁體中文 繁體中文 (港) 简体中文 Português Français Deutsch English\nDownload\niOS Android Gift Speak\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "https://www.speak.com/?os=av",
+    "title": "Speak - The language learning app that gets you speaking",
+    "excerpts": [
+     "Frequently Asked Questions\n\nHow do I get started with Speak?\nClick \"Get Started\" on the Speak website (speak.com) to create your account. Once you've signed up and started your trial, download the Speak app from the App Store or Google Play and log in with the same account.\nYou can also download the app and sign up directly inside it.\nIs Speak free?\nSpeak offers a 7-day free trial so you can explore the app before your subscription begins. During the trial, you can try Speak's core learning features — including AI conversation practice, speaking-focused lessons, and real-time feedback — and decide whether it fits your goals and learning style.\nYou can start your free trial at speak.com .\nHow much does Speak cost?\nSpeak offers a 7-day free trial, after which a paid subscription is required to continue. Pricing varies by plan, region, and any current promotions, so the most accurate pricing is always within the app.\nSpeak offers two paid plans: ‍ Speak Premium — access to Speak's core language learning experience. Speak Premium Plus — everything in Premium, plus unlimited personalized lessons, custom review built from your mistakes, Made for You lessons, and the full Speak Tutor experience.\nIf you are in a specific country or region, visit the relevant local Speak website for market pricing. For a full list of localized sites, see the \"Does Speak have localized websites?\" section below.\nWhat is Speak?\nSpeak is an AI-powered language learning app built to get you speaking a new language — not just studying it.\nSpeak uses the Speak Method , a three-step learning loop developed by language education experts: Learn the phrases native speakers actually use, Practice them until they become automatic, then Apply them in real back-and-forth conversation with the Speak Tutor AI.\nEnglish speakers can use Speak to learn Spanish, French, Korean, Japanese, Italian, and Simplified Chinese. The app delivers AI conversation practice, real-time feedback on pronunciation and phrasing, and lessons matched to your level — all at your own pace, without the pressure of speaking to another person.\n\n...\n\nYou can start with the 7-day free trial and cancel before it ends if Speak isn't right for you.\nDoes Speak offer plans for businesses?\nYes. Speak for Business is a plan for companies and organizations that want to build practical language skills across their teams.\nSpeak for Business gives employees access to:\n・AI-powered speaking practice and business-focused conversation courses ・Role plays and pronunciation practice built around real workplace situations ・An admin portal for adding learners, customizing content, and tracking engagement and progress\nIt is designed for L&D, HR, and training teams that need employees to communicate more confidently in meetings, presentations, client conversations, or cross-border collaboration — without coordinating live tutoring sessions.\n\n...\n\nVisit the Speak Help Center (help.speak.com) for detailed information about pricing, cancellations, refunds, account settings, app features, and troubleshooting.\nIf you're ready to start now, begin with a 7-day free trial at speak.com .\n\nStart learning a new language today.\n\nGet started for free\nSpeak\nAbout us\nSpeak For Business Careers FAQ support@speak.com Blog press@speak.com Instagram\nPolicy\nPrivacy Terms\nLanguages\n한국어 日本語 Español 繁體中文 繁體中文 (港) 简体中文 Português Français Deutsch English\nDownload\niOS Android Gift Speak\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "https://www.speak.com/?os=os",
+    "title": "Speak - The language learning app that gets you speaking",
+    "excerpts": [
+     "Frequently Asked Questions\n\nHow do I get started with Speak?\nClick \"Get Started\" on the Speak website (speak.com) to create your account. Once you've signed up and started your trial, download the Speak app from the App Store or Google Play and log in with the same account.\nYou can also download the app and sign up directly inside it.\nIs Speak free?\nSpeak offers a 7-day free trial so you can explore the app before your subscription begins. During the trial, you can try Speak's core learning features — including AI conversation practice, speaking-focused lessons, and real-time feedback — and decide whether it fits your goals and learning style.\nYou can start your free trial at speak.com .\nHow much does Speak cost?\n\n...\n\nSpeak is an AI-powered language learning app built to get you speaking a new language — not just studying it.\nSpeak uses the Speak Method , a three-step learning loop developed by language education experts: Learn the phrases native speakers actually use, Practice them until they become automatic, then Apply them in real back-and-forth conversation with the Speak Tutor AI.\n\n...\n\nYou can start with the 7-day free trial and cancel before it ends if Speak isn't right for you.\nDoes Speak offer plans for businesses?\nYes. Speak for Business is a plan for companies and organizations that want to build practical language skills across their teams.\n\n...\n\nJoin our waitlist ! Your opinions and requests help guide our language roadmap.\nDoes Speak have localized websites for different countries and regions?\nYes. Speak has localized websites. For the most accurate information, always use the local site for your region:\n・Global: speak.com ・South Korea: speak.com/ko ・Japan: speak.com/jp ・Spain / Spanish-speaking markets: speak.com/es ・Taiwan: speak.com/tw ・Hong Kong: speak.com/hk ・Mainland China: speak.com/cn ・Brazil: speak.com/pt-br ・France: speak.com/fr ・Germany: speak.com/de ‍\nWhat if I have more questions?\nVisit the Speak Help Center (help.speak.com) for detailed information about pricing, cancellations, refunds, account settings, app features, and troubleshooting.\nIf you're ready to start now, begin with a 7-day free trial at speak.com .\n\nStart learning a new language today.\n\nGet started for free\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "http://speak.ad/",
+    "title": "Speak - Enterprise AI Voice Calling",
+    "excerpts": [
+     "Speak – Enterprise AI Voice Calling\n\nEnterprise-grade AI voice calling with human-level empathy. Handle inbound and outbound calls at £12.21/hour. SOC 2, HIPAA, GDPR compliant.\n\nKey Metrics\n\n* Sub-700ms Latency\n* 94% Emotive Score\n* Under 5 minutes to set up\n* 4.87/5 Customer Satisfaction\n\nHow It Works\n\n1. Connect – Integrate with your phone system in under 5 minutes.\n2. Configure – Set up voice, personality, and call scripts.\n3. Launch – Handle calls with human-level empathy.\n\nFeatures\n\n* Inbound and Outbound AI Voice Calling\n* Human-level empathy and natural conversation\n* Real-time analytics and call insights\n* CRM integrations\n* Multi-language support\n\nCompliance\n\nSOC 2 Type II | HIPAA Compliant | GDPR Ready | TCPA Certified\n\nIndustries We Serve\n\n* Healthcare – Patient scheduling, follow-ups, appointment reminders\n\n...\n\n* Government – Citizen services, scheduling\n\nPricing\n\n£12.21/hour. Only pay for actual talk time. No setup fees.\n\nTestimonials\n\n\"Speak reduced our call handling costs by 73% while improving customer satisfaction scores.\"\n\"Setup took under 5 minutes. We were handling calls the same day.\"\n\"The emotive accuracy is remarkable — our customers can't tell it's AI.\"\n\nFAQ\n\nHow does Speak work? Enterprise-grade AI handles inbound and outbound calls with human-level empathy at sub-700ms latency. What does it cost? £12.21/hour of actual talk time. Is it compliant? SOC 2 Type II, HIPAA, GDPR, TCPA certified.\nFeatures | Pricing | Use Cases | About | Contact | Blog | Case Studies | Help | Careers | Privacy | Terms\nGet Started | Contact Sales"
+    ]
+   },
+   {
+    "url": "https://speaknow.co/?trk=public_post_comment-text",
+    "title": "Homepage - SpeakNow",
+    "excerpts": [
+     "Our AI English assessment is designed to measure authentic English communication skills according to the CEFR (Common European Framework of Reference for Languages). This framework is the most widely used proficiency scale worldwide, providing a clear and consistent measure of abilities to communicate in English.\nLearn about our Research »\n© 2026 Speaknow. All rights reserved.\nDesigned with care by Buzzhunter"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4c1a448a7c3c8476185995066b0e2005"
+ }
+}

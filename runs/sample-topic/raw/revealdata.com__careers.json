@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Reveal",
+  "website": "https://revealdata.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Reveal",
+   "website": "https://revealdata.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.52,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.18468621829344192
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.05413980290485819
+   }
+  },
+  "usage": {
+   "input_tokens": 2933,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.revealdata.com/careers",
+    "title": "Careers at Reveal - Reveal Data",
+    "excerpts": [
+     "Company\nMore about Reveal\nSince 2008, we’ve empowered organizations to navigate complex legal challenges and make better data-driven decisions with precision and speed.\n\n...\n\n#### Clio and Logikcull Bring Discovery and Legal Intelligence Together for Litigation Teams November 17, 2026\nLogin Schedule demo\nLogin Schedule demo\nSchedule demo\n\nCareers at Reveal\n\n...\n\nWe are a close-knit, diverse group of industry leaders from across the globe, bonded together by common goals: be trustworthy, do the right thing, put the customer first, and build intuitive next-gen tech.\nWe are the passionate humans behind powerful AI\nWe believe in the power of human connection\nWe know that together, we can achieve more\nAt Reveal you’re improving on your skillset and also bringing to the table new ideas, new suggestions, and combined with the other team members, this really helps you grow.\nIsha Chopra\nSenior Data Scientist\nI think another great benefit is those water cooler discussions."
+    ]
+   },
+   {
+    "url": "https://www.revealbi.io/careers",
+    "title": "Reveal Careers - Join the Future of Embedded Analytics",
+    "excerpts": [
+     "Join a team of engineers, product leaders, and go-to-market trailblazers shaping how modern software delivers insights. We’re reimagining embedded analytics for companies that want to build smarter, faster, and more intuitive data experiences—and take them to market with impact.\n\n...\n\nA Team Built on Innovation, Curiosity, and Impact\n\nReveal is an embedded analytics platform built for developers and product teams who want to bring powerful, customizable data experiences directly into their apps.\n\n...\n\nFrom mentorship to new tech exposure, we create space for skill-building and career development at every level.\nCareer Growth Support\n\nCareer Growth Support\n\n...\n\nProduct Development\nRemote – Cranbury, New Jersey\n\nSolutions Consultant – BI Embedded Analytics\n\nSales\nRemote – Cranbury, New Jersey\n\nEngineering Manager\n\nShip product and lead our engineering teams\nRemote – United States\n\nSenior Product Designer\n\nWork directly with the Founder!"
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   },
+   {
+    "url": "https://revealmobile.com/careers",
+    "title": "Careers | Reveal",
+    "excerpts": [
+     "Reveal The Out-of-Home Measurement Platform\n* Solutions\n* Products\n* Who We Help\n* Resources\n* About\nLog In Request a Meeting\n\nJoin Our Team\n\n...\n\nFSA and 401(k) plans\nUnlimited paid time off\nProfessional development opportunities\nCollaborative work culture\n\nOpen Positions\n\nCustomer Success Remote Full-Time ### Customer Success Specialist Posted March 1, 2026 Ensure customers maximize product value and achieve desired outcomes throughout their journey with Reveal Mobile. View job posting: Customer Success Specialist\n\nDon't See Your Role?\n\nWe're always looking for talented people. Send us your resume and tell us how you can contribute.\nEmail Us\nor reach out directly at info@revealmobile.com\nReveal\n919-573-9701\ninfo@revealmobile.com\n5540 Centerview Dr, Suite 200 #229 Raleigh, NC 27606\n  \n© 2026Reveal Mobile, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?"
+    ]
+   },
+   {
+    "url": "https://jobs.airtree.vc/companies/firmable-2/jobs/100524652-sales-development-representative",
+    "title": "Sales Development Representative @ Firmable | Airtree Job Board",
+    "excerpts": [
+     "Come build the future\nAll the best tech roles. At all the best startups. In one place.\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSales Development Representative\n\nFirmable\nFirmable\nSales & Business Development\nSan Francisco, CA, USA\nPostedon Nov 22, 2026\nApply now\nFirmable is the market-leading B2B sales intelligence platform in Asia-Pacific.\n\n...\n\nNow we're scaling it across Southeast Asia and the US.\nSales Development Representative sits at the front line of Firmable's outbound growth engine. You will own the top of the funnel: identifying the right prospects, opening conversations cold, and booking high-quality meetings that convert into pipeline for our Account Executives.\nThis is not a script-reader role. You'll think commercially about who to target and why, run your own research on accounts and personas, and tailor every outreach to land."
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "Application method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n\n...\n\n* |### Channel Sales Development Representative, Outbound\nRippling\n* DUBLIN 2, County Dublin\nView similar jobs with this employer\n\n...\n\n* For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\n* This role will own all operational aspects within…\n* View all Dublin jobs\n\n...\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n·\n2.3\nDUBLIN 2, County Dublin\n•\nHybrid work\nFull-time\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n•\nDUBLIN 2, County Dublin • Hybrid work\nApply on company site\n\nJob details\n\nPay information not provided\nAnnual leave, Life insurance, Work from home\nFull-time"
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://workinsiders.com/whos-hiring/",
+    "title": "Who Is Hiring? Daily Hiring Signals by Company - Work Insiders",
+    "excerpts": [
+     "Which companies are adding recruiters, posting in bursts, reopening roles and struggling to fill them, read from each company's own job board about once a day.\n* 2,891 companies tracked\n\n...\n\nLatest hiring signals\n\n2,244 signals in the last 45 days.\nFirst role, New location and Reposted signals start on 25 November. They compare a company with its own last two weeks, and we began reading boards for this page on 11 November 2026. Hiring recruiters, Hiring spike and Hard to fill use the dates on each job board, so they are live now.\n\nToday\n\n* Hiring recruiters 24 Nov\n\n...\n\nInfor HCM reposted a role: Marketing AI Specialist, Associate(Looking for Marketing background with Agentic AI experience) (opens the job posting in a new tab)\nFirst seen 11 Nov 2026."
+    ]
+   },
+   {
+    "url": "https://www.fivex.com/careers/sales-development-representative",
+    "title": "Sales Development Representative | Careers | FiveX",
+    "excerpts": [
+     "Back to careers\nCareers at FiveX\n\nSales Development Representative (BDR/SDR) - SaaS & E-commerce\n\nOwn the first steps of the sales process: find target accounts, follow up qualified leads, open conversations and help ecommerce teams understand where FiveX fits.\ninfo@fivex.com?subject=Application%20%E2%80%94%20FiveX%20%E2%80%94%20Sales%20Development%20Representative%20(BDR%2FSDR)%20-%20SaaS%20%26%20E-commerce All open roles\nLocation Amsterdam\nTeam Sales\nType Full-Time\nSalary 34K - 46K + Bonus / Year\n\nAbout the role\n\nFiveX sells into ecommerce operators whose calendars are crowded, marketplace leads, commercial directors and agencies juggling catalogs and profitability pressure.\nYou create disciplined pipeline motion: research, outreach, thoughtful follow-up and crisp qualification so account executives spend time on real opportunities."
+    ]
+   }
+  ],
+  "decision_id": "decisions_5bebe5ab410ed0e33b64102a715325e2"
+ }
+}

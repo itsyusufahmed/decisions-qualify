@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Marquee",
+  "website": "https://themarquee.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Marquee",
+   "website": "https://themarquee.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.518,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9975896657190371
+   }
+  },
+  "usage": {
+   "input_tokens": 4715,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.themarquee.ai/news/soc-2-type-ii",
+    "title": "Marquee completes SOC 2 Type II audit",
+    "excerpts": [
+     "Why a shortlist needs a SOC 2 audit\n\nSeptember 13, 2026\nMarquee has completed its SOC 2 Type II audit.\nWorth explaining why that matters in football, because it is not really a security story.\nAsk a sporting director what makes them hesitate to work with an external analytics vendor. They will interrogate the quality of the work first, and they should. But that is rarely where things stall. What stops the conversation is exposure.\nA shortlist is itself information. Knowing that a club is tracking a 19 year old at a mid-table Eredivisie side, four months before anyone else moves, is a competitive asset worth more than most of the analysis around it. So is the reasoning underneath: how a club weights minutes, how it prices injury risk, which profiles it has decided it will never sign again, how it reads an opponent.\nRecruitment logic, internal models, player evaluations, tactical principles. That is intellectual property, built over years, and it shapes what a club is as much as anything on the pitch. Clubs protect it the way they protect medical files, and they are right to.\nSo the questions we get in first conversations are consistent. Where does our data sit. Who inside your company can see it. What happens to our game logic if a rival signs with you next season.\nWe built for those questions before we were asked them. Each club's environment is siloed. Internal data stays inside it and does not surface anywhere else on the platform. SOC 2 Type II is independent verification that this holds in practice over time, not just in a diagram.\nMarquee builds quickly. Even by our own standards this moved fast, months from decision to completed audit, which was the point. Security work that waits for a procurement team to demand it arrives too late to be useful to anyone.\nClubs are bringing more of their own thinking into Marquee than they typically hand to a vendor. That only works if the architecture earns it first.\nSOC 2 compliance monitored by Scytale .\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai .\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/build-or-buy",
+    "title": "Build or buy? Inside a football operating system. - Marquee",
+    "excerpts": [
+     "Build or buy? Inside a football operating system.\n\nAI makes software easier to start. Football makes it hard to finish.\nJonathan Hazut, Co-founder and Chief Technology Officer\nOctober 21, 2026\nA Serie A club was developing its own platform when another club hired its lead developer. The club told us:\n“We have the car, but right now we’re missing the driver.\n\n...\n\nThe fixture list sets the deadline\n\nMarquee’s match reports are ready the moment the providers’ data arrives, and a post-match report is a click away. Analysts spend the short window between matches applying their expertise, not digesting raw data.\nWe can have a club live in 48 hours. Building a platform of comparable breadth internally can take a season or more, and the fixture list has never been especially patient with a development backlog.\n\nProtect the thinking behind the decision\n\nA club’s shortlist, tactical principles and recruitment logic are competitive assets. Using AI and off-the-shelf large language models (LLMs) without exposing that knowledge is a serious engineering responsibility. Licensed football data also comes with strict contractual limits on its use in public models. Meanwhile, attackers now use AI to accelerate their own work.\nMarquee has completed a SOC 2 Type II examination, in which an independent auditor tested our controls and how they operated over time. Tenant isolation separates club environments, encrypted storage protects data at rest, and access reviews, patching and audit logs are routine parts of running the service.\nWhat we learn across clubs, such as which questions recur and which explanations need to be clearer, improves the product for every client. Each club’s sporting DNA, methods and data stay in its own environment. Club data remains the club’s, and is not used to train models for other organizations.\nAny evaluation should establish which information can reach each model provider, and on what retention and training terms. Building internally means taking responsibility for those boundaries and the security work that maintains them.\n\nIt takes a team\n\n...\n\nA recruitment brief, an upcoming opponent, a match to review or a set-piece problem. We’ll show you how Marquee approaches the work, so the build-or-buy conversation starts with something concrete.\nGet in touch\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai .\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/faq",
+    "title": "FAQ │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nFAQ\n\nThe questions clubs ask.\n\nDo we have to replace our existing data providers?\n\nNo. Marquee sits on top of the stack you already trust: your event data, tracking, video, scouting providers, and internal reports. You keep what works. You just stop paying the tax of having it scattered across twelve tools.\nMarquee also works without any of it. The platform reads event, physical, off-the-ball and financial data on its own, so a club that connects nothing still gets scored shortlists, 360 reports and market alerts from day one. Connecting your own stack and your internal knowledge enriches every output and tunes it further to your context. ## What data does Marquee bring, and what do we bring?\nBoth matter, and they do different jobs. Your providers hold the depth in their own domains, and your internal reports hold what only your club knows. Marquee brings its own licensed coverage across event, physical, off-the-ball and financial data, connects all of it, and scores the result against your club rather than a market average. Nothing gets switched off. The value is in what the sources say together. ## Can we bring our own internal grades and scout reports in?\nYes. Internal reports, scout grades and your own notes sit alongside external data in the same view, and they can carry weight in the analysis. The knowledge your department has built stays yours and starts working harder. ## Where does each insight come from?\nEvery insight is grounded in retrieved data and traceable back to it. Marquee explains what the numbers mean rather than asserting a conclusion, and where the evidence is thin, it says so. ## Does Marquee tell us who to sign?\nNo. Marquee does the assembly, the scoring and the context. The judgment stays with the people who are paid to make it. The point is to get your expertise to the decision faster, not to make the decision for you. ## Who owns our data?\nYou do. Your data stays yours, and it is never used to train models for anyone else. What your club knows stays your competitive edge. ## How is our data secured?\nEvery club is an isolated tenant with encrypted storage, so nothing crosses between clubs. Marquee is SOC 2 compliant. ## Could a rival club see our data, or get the same recommendations?\nNo on both. Tenancy isolation means no club can see another club's data. And because every output is scored against your sporting DNA, two clubs running the same search get different answers. Your context is what makes the answer yours. ## What competitions do you cover?\nOver 90 competitions worldwide, expanding continuously. ## What happens when our manager or our targets change?\nMarquee re-tunes.\n\n...\n\nIt costs millions a year in engineering and specialist hires to build what Marquee already runs, plus a year or two before the first answer arrives, and permanent maintenance after that. Marquee is live in your club within a week, and leaves your data team free to build the models only your club would build. If you have already built parts of this, Marquee is data-agnostic and sits on top of what exists.\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/",
+    "title": "Marquee │ Recruitment, Squad and Tactical Intelligence",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nWin the decisions\n\nthat change the season.\nMarquee turns everything your club knows and everything the data shows into clear answers across recruitment and tactical intelligence, grounded in your club's DNA.\nYour work email See it live\nSOC 2, monitored by Scytale\nJavier Sobrino\n“What impressed me about Marquee is their ability to bridge cutting-edge AI with the real-world needs of Sports organizations. This is the kind of technology that can genuinely change how clubs make decisions.”\nJavier Sobrino Former Chief Strategy & Innovation Officer, FC Barcelona\nFC Barcelona\nStuart Fenton\n“Marquee gives our staff the ability to ask questions of our data in plain language and produce detailed reports and analysis quickly, while ensuring that the information is shaped around how we want to operate as a football club.”\n\n...\n\nToday\n\n* Disconnected stack\nEvent, tracking, physiological data, spreadsheets and internal reports, none of them talking to each other.\n* Reports by hand\nShortlists and board decks take hours to build and days to refresh.\n* Generic metrics\nNumbers that ignore how you play and who you already have.\n* Late signal\nOpportunities surface once the market has already priced them.\n\nWith Marquee\n\n* One workspace\nPlain language query to instant football answer.\n* Reports in seconds\nCustomizable 360 profiles, generated and formatted.\n* Your lens\nEvery number scored against your system and your squad.\n* Ahead of the market\nAlerts on contracts, form, and distress before rivals move.\n\nLatest from Marquee\n\n* Product ### Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ### Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ### Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\nView all\n\nBacked by the capital\n\nthat knows the game.\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\n\nThe questions clubs ask.\n\nDo we have to replace our existing data providers?\n\nNo. Marquee sits on top of the stack you already trust: your event data, tracking, video, scouting providers, and internal reports. You keep what works. You just stop paying the tax of having it scattered across twelve tools.\nMarquee also works without any of it. The platform reads event, physical, off-the-ball and financial data on its own, so a club that connects nothing still gets scored shortlists, 360 reports and market alerts from day one. Connecting your own stack and your internal knowledge enriches every output and tunes it further to your context. ## Who owns our data?\nYou do. Your data stays yours, and it is never used to train models for anyone else. What your club knows stays your competitive edge. ## How is our data secured?\nEvery club is an isolated tenant with encrypted storage, so nothing crosses between clubs. Marquee is SOC 2 compliant.\nView all\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news",
+    "title": "News and Updates │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nMarquee in the news\n\n* Product ## Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ## Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ## Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\n* Product ## Built secured from day one. Now SOC 2 Type II verified. September 13, 2026 Read More\n* Partnership ## Marquee becomes the official intelligence layer of Club Atlético Lanús September 2, 2026 Read More\n* Press ## Marquee Raises $6.5 Million to Scale AI Decision Layer Across Global Sports July 30, 2026 Read More\n* Partnership ## SkillCorner users can now access their data via Marquee July 14, 2026 Read More\n* Partnership ## Marquee and Gradient Sports sign a multi-year agreement July 9, 2026 Read More\n\n...\n\n* Press ## APEX Capital joins Marquee’s pre-seed round May 5, 2026 Read More\n* Press ## Marquee raises $2M pre-seed led by AnD Ventures March 16, 2026 Read More\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/about",
+    "title": "About Marquee │ The Decision Layer for Sport",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nThe AI-native decision layer for sport.\n\nFootball experts should be doing football work. Marquee gives you 70% of your time back, so you can spend it on what only you can do: the footballing decision.\n\nAbout Us\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club's sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics.\nMarquee was built inside the game, not around it. From day one, practitioners in recruitment departments across the Premier League, Serie A, the Eredivisie and MLS shaped what the platform does and how it does it. Every model was tested against the way real clubs actually work, by the people who do the work.\n\n...\n\nHead of Business Development\nFootball\nLive\nBasketball\nComing Q4 2026\nAmerican Football\nComing soon\nBaseball\nComing soon\nRugby\nComing soon\nCricket\nComing soon\n\nBacked by the capital\n\nthat knows the game.\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/product",
+    "title": "Product: AI Scouting and Tactical Analysis │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nUse 100% of your data, save 70% of your time.\n\nThe intelligence is there on day one. Marquee uses 12 proprietary AI and ML models to read event, physical, off-the-ball and financial data, alongside everything your own stack holds, then scores all of it against your club's sporting DNA. The answer is specific to you.\n01 / Onboarding\n\n...\n\nPlug In Your Entire Tech Stack\n\nMarquee already reads over 90 competitions across event, physical, off-the-ball and financial sources. Connect your own providers, internal notes, scouting reports and performance records, and everything runs through one decision layer. Data agnostic, no manual data entry.\n03 / Proprietary AI\n\nConsolidated and contextualized\n\n...\n\nAnalysts\n\nEvery source pulled and normalized into one profile, so you analyze the game and not spreadsheets.\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/marquee-raises-6-5-million-seed",
+    "title": "Marquee Raises $6.5M to Scale AI Decision Layer in Sports",
+    "excerpts": [
+     "Marquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai .\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/themarquee",
+    "title": "Marquee | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nMarquee’s cover photo\n\nMarquee\n\nSpectator Sports\n\nNew York, NY 4,208 followers\n\nWin the decisions that change the season.\n\nFollow\n* View all 19 employees\n* Report this company\n\nAbout us\n\nMarquee helps you win the decisions that change the season. It unifies everything your club knows with everything the data shows, weighs it against your club's sporting DNA, and returns football-ready answers in seconds. Professional clubs use Marquee across recruitment, squad management, and match preparation. Recruitment: Search the market in plain football language. Get the full scout report in Player 360. See every target scored by xFit (Expected Club Fit) against your system and your squad. Opportunity Radar keeps scanning for undervalued players who fit your profile, and tells you when it finds one."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/demo",
+    "title": "Book a Demo │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nSee it live\n\nExperience Marquee in your club's context, not someone else's.\nFollow us * \n* \nEmail us marquee@themarquee.ai\nVisit us Madison Avenue & East 74th Street, New York, NY\nFull name\nWork email\nClub\nRole\nPreferred language\nCountry code\n+972 (IL)\nPhone number\nAnything we should know before we speak?\nI want to:\nSee a sample Player 360 scout report\nSee a sample Opposition Analysis report\nSee the platform live\nSubmit\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   }
+  ],
+  "decision_id": "decisions_3c33b341468bc71a0a940e7456154c0e"
+ }
+}

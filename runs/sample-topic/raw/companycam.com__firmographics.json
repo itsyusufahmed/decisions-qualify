@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "CompanyCam",
+  "website": "https://companycam.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CompanyCam",
+   "website": "https://companycam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.47,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9940195912207759,
+     "canada": 0.0005447455334426844,
+     "united_kingdom": 0.0003000552649347655,
+     "germany": 0.00022545174291331856,
+     "france": 0.00022336705260659609,
+     "netherlands": 0.00021657881864322882,
+     "israel": 0.0004897046299234073,
+     "india": 0.00018075174907519092,
+     "australia": 0.00016102079023825146,
+     "singapore": 8.91859634234437e-05,
+     "other": 0.0014396768218139944,
+     "unknown": 0.0021098704122094326
+    },
+    "confidence": 0.9934759176953919
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007467799635009902,
+     "51_200": 0.02394985593850842,
+     "201_1000": 0.9331613146785519,
+     "1001_plus": 0.0005182590280090008,
+     "unknown": 0.041623790391429605
+    },
+    "confidence": 0.9164516433481897
+   }
+  },
+  "usage": {
+   "input_tokens": 2988,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/companycam",
+    "title": "CompanyCam | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nJoin now Sign in \nCompanyCam’s cover photo\n\nCompanyCam\n\nSoftware Development\n\nLincoln, Nebraska 10,118 followers\n\nThe #1 field service management app for contractors.\n\nSee jobs Follow\n* View all 362 employees\n* Report this company\n\nAbout us\n\nCompanyCam is a photo solution that gives you a fully organized photo feed for your business. Now you can see and manage your jobs from anywhere. CompanyCam was created by contractors for contractors.\n\n...\n\nVisit companycam.com for more information and pricing.\nWebsite http://companycam.com\nExternal link for CompanyCam\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Lincoln, Nebraska\nType Privately Held\nFounded 2015\nSpecialties Web App, iOS App, and Android App\n\nLocations\n\n* Primary\n350 Canopy St\nLincoln, Nebraska 68508, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/9350167",
+    "title": "CompanyCam | LinkedIn",
+    "excerpts": [
+     "It’s frustrating and time consuming and if we don't have time for it, neither do you. That’s why we created CompanyCam. You and your team can take unlimited photos—all of which are location and time-stamped, sent to the cloud, and stored securely—meaning you can access any project, anytime, anywhere.\n\n...\n\nWhether you’re in the office, in your truck, or on the toilet—you can know exactly what’s getting done across your company. Visit companycam.com for more information and pricing.\nWebsite http://companycam.com\nExternal link for CompanyCam\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Lincoln, Nebraska\nType Privately Held\nFounded 2015\nSpecialties Web App, iOS App, and Android App\n\nLocations\n\n* Primary\n350 Canopy St\nLincoln, Nebraska 68508, US\nGet directions\n\nEmployees at CompanyCam\n\n* ### Lorraine P.\n* ### Brian H.\n* ### Michael Rudolf\n* ### Stephane Liu\nSee all employees\n\nUpdates\n\n* \nCompanyCam\n9,992 followers\n2d\n* Report this post"
+    ]
+   },
+   {
+    "url": "http://companycam.com/press",
+    "title": "Press | CompanyCam",
+    "excerpts": [
+     "11-49 employees.\n  - [](http://companycam.com/who-we-serve/enterprise-business)\n            \n            [Enterprise](http://companycam.com/who-we-serve/enterprise-business)\n            \n            50+ employees.\n\n...\n\nCompanyCam is a photo-based communication tool trusted by over 140,000 contractors and pros to streamline their projects. Founded in 2015, CompanyCam has grown to over 200 employees between their Lincoln headquarters and remote locations across the country. Led by the never-a-dull-moment leadership of CEO Luke Hansen, they’ve experienced rapid growth while still prioritizing employee well-being."
+    ]
+   },
+   {
+    "url": "http://www.reveliolabs.com/companies/companycam/employees",
+    "title": "CompanyCam Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees does CompanyCam have?\n\nCompanyCam, Inc. has approximately400 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.CompanyCam’s total headcount has grown65.5% from 242 employees in 2023 to 400 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\nIs CompanyCam hiring right now?\n\n...\n\nis an Information Technology Services company that employs 400 people worldwide as of June 2026. It is the 5th-largest by headcount among its peers . Founded in 2014, the company is headquartered in Lincoln, Nebraska.\nCompanyCam's workforce has grown 65.5% from 2023 to 2026, though it is down 3.4% year over year in 2026. Its workforce is concentrated most in North America ( 99.7% ), followed by Pacific Islands ( 0.3% )."
+    ]
+   },
+   {
+    "url": "https://companycam.com/",
+    "title": "CompanyCam | How Field Work Moves Forward",
+    "excerpts": [
+     "Company Name\nJob Role Field Tech/Installation Marketing Office Administration Operations Owner Project Management Sales Other\nCompany Size 1-3 4-10 11-49 50-99 100-499 500-2499 2500+\nIndustry Adjusting Cleaning Concrete Electrical General Construction HVAC Landscaping Painting Plumbing Pool Property Management Restoration/Remodeling Roofing/Exteriors/Solar Other\nDate Submitted\n\n...\n\n[Small](https://soporte@companycam.com/who-we-serve/small-business)\n            \n            1-10 employees.\n  - [](https://soporte@companycam.com/who-we-serve/medium-business)\n\n...\n\n11-49 employees.\n  - [](https://soporte@companycam.com/who-we-serve/enterprise-business)\n\n...\n\nCoordinate work across job sites and the office, track progress, and maintain consistency with standardized workflows.\nSee Pricing\n50+ employees at a large organization with complex operations."
+    ]
+   },
+   {
+    "url": "https://companycam.com/about?sa=X&ved=2ahUKEwiQ-_T3pZ2RAxUu2TQHHWwpF0sQwgUoBHoECA0QEQ",
+    "title": "About CompanyCam | Manage Projects with Photo Documentation",
+    "excerpts": [
+     "No time for a live demo?\nWatch a pre-recorded demo here.\n\nFill out the info below to get the best demo for your business!\n\nLeave this field blank\nFirst Name\nLast Name\nPhone Number\nEmail Address\nCompany Name\nJob Role Field Tech/Installation Marketing Office Administration Operations Owner Project Management Sales Other\nCompany Size 1-3 4-10 11-49 50-99 100-499 500-2499 2500+\nIndustry Adjusting Cleaning Concrete Electrical General Construction HVAC Landscaping Painting Plumbing Pool Property Management Restoration/Remodeling Roofing/Exteriors/Solar Other\nDate Submitted\nSubmit\nLog In\n* Who We Serve\n  + [Company Size](#)\n  \n  - [Small](/who-we-serve/small-business)\n            \n            1-10 employees.\n  - [Medium](/who-we-serve/medium-business)\n\n...\n\n11-49 employees.\n  - [Enterprise](/who-we-serve/enterprise-business)\n            \n            50+ employees.\n  - [Franchise](/who-we-serve/franchise)"
+    ]
+   },
+   {
+    "url": "https://companycam.com/?source=himalayas.app",
+    "title": "CompanyCam | How Field Work Moves Forward",
+    "excerpts": [
+     "1-10 employees.\n  - [](https://companycam.com/who-we-serve/medium-business)\n            \n            [Medium](https://companycam.com/who-we-serve/medium-business)\n            \n            11-49 employees.\n  - [](https://companycam.com/who-we-serve/enterprise-business)\n            \n            [Enterprise](https://companycam.com/who-we-serve/enterprise-business)\n            \n            50+ employees."
+    ]
+   },
+   {
+    "url": "http://cbinsights.com/company/companycam",
+    "title": "CompanyCam - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "CompanyCam offers cloud storage for project photos, in-app communication features, report generation capabilities, and tools for standardizing workflows. It was founded in 2015 and is based in Lincoln, Nebraska.\n\nHeadquarters Location\n\n300 Canopy Street Suite 200\nLincoln, Nebraska, 68508,\nUnited States\n855-707-6278\n\n...\n\nLearn more by requesting a demo\n\nLatest CompanyCam News\n\nThe app this Nebraska roofing company built to help its business has become a super tool for contractors nationwide\nMay 13, 2026\n\n...\n\nCompanyCam Frequently Asked Questions (FAQ)\n\n* When was CompanyCam founded?\nCompanyCam was founded in 2015.\n* Where is CompanyCam's headquarters?\nCompanyCam's headquarters is located at 300 Canopy Street, Lincoln.\n* What is CompanyCam's latest funding round?\nCompanyCam's latest funding round is Series C.\n* How much did CompanyCam raise?"
+    ]
+   },
+   {
+    "url": "https://restorationintel.com/wp-content/uploads/2026/11/companycam-restoration-vendor-profile.pdf",
+    "title": "CompanyCam — Restoration Vendor Profile",
+    "excerpts": [
+     "RESTORATION INTEL | C-06 RESTORATION VENDOR & TPA CENSUS (2026) CompanyCam\nrestorationintel.com • Verified Snapshot: 2026-11-21 • Option B Ownership Transparency Page 1 of 2\nC-06 RESTORATION VENDOR PROFILE • ESTIMATING, CLAIMS & 3D CAPTURE SOFTWARE\n\nCompanyCam\n\nJobsite Photo Documentation, Checklists & Contractor Estimating SaaS\nField Primary-Source Verified Detail (Snapshot 2026-11-21)\nCanonical Entity CompanyCam\nCensus Sector Estimating, Claims & 3D Capture Software\nHeadquarters Lincoln, NE\nOwnership Class Independent Operating Vendor\nOfficial Website https://companycam.com/\nPrimary Verification Source https://companycam.com/press\nExecutive Field Summary\nGPS-stamped jobsite photo timeline, crew checklist, and client-sharing app widely deployed across water, fire, and roofing restoration crews for rapid visual proof of loss."
+    ]
+   },
+   {
+    "url": "https://reveliolabs.vercel.app/companies/companycam/employees",
+    "title": "CompanyCam Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "has approximately400 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.CompanyCam’s total headcount has grown65.5% from 242 employees in 2023 to 400 in 2026.\n\n...\n\nIs CompanyCam hiring right now?\n\nYes, CompanyCam isactively hiring. CompanyCam had42 active job postings in 2026, a 84.7% increase from 2025— see job openings & hiring trends .\n\nAbout CompanyCam’s Workforce\n\nCompanyCam, Inc. is an Information Technology Services company that employs 400 people worldwide as of June 2026. It is the 5th-largest by headcount among its peers . Founded in 2014, the company is headquartered in Lincoln, Nebraska .\nCompanyCam's workforce has grown 65.5% from 2023 to 2026, up 12.7% year over year in 2026.\n\n...\n\nHeadquarters Lincoln, Nebraska\nFounded 2014\nIndustry Information Technology Services\nEmployees 400\nYoY +12.7% (+45)\nAs of June 2026\n\nCompanyCam workforce metrics\n\nHeadcount 400 ▲12.7% YoY\nAvg."
+    ]
+   }
+  ],
+  "decision_id": "decisions_427af63019fc3e708c52477203ea26f5"
+ }
+}

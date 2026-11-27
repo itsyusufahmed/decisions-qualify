@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Cast AI",
+  "website": "https://cast.ai",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Cast AI",
+   "website": "https://cast.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.587,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.8899336002229743,
+     "canada": 0.0005892524819720709,
+     "united_kingdom": 0.00045926646158552317,
+     "germany": 0.00021211854899522639,
+     "france": 0.00020173151846987453,
+     "netherlands": 0.00033953939922970624,
+     "israel": 0.0007642026848332699,
+     "india": 0.00037570899351193547,
+     "australia": 0.0003699725396507387,
+     "singapore": 0.00023562861746567043,
+     "other": 0.06084185130061991,
+     "unknown": 0.04567712723069174
+    },
+    "confidence": 0.8799275638796084
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0003705634556693551,
+     "51_200": 0.006188560126605231,
+     "201_1000": 0.9583467058941685,
+     "1001_plus": 0.0005421440238351888,
+     "unknown": 0.03455202649972148
+    },
+    "confidence": 0.9479333823677105
+   }
+  },
+  "usage": {
+   "input_tokens": 5724,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/cast-ai",
+    "title": "Cast AI | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nCast AI’s cover photo\n\nCast AI\n\nSoftware Development\n\nMiami, FL 47,939 followers\n\nKubernetes automation platform, from CPU to GPU. Scaling, rightsizing and live migration, run autonomously.\n\nSee jobs Follow\n* View all 360 employees\n* Report this company\n\nAbout us\n\nCast AI runs Kubernetes and GPU infrastructure. You see the gain in cost, performance and reliability. Cast AI acts directly in production, in real time. Scaling, rightsizing and live migration, handled on its own. Nobody gets paged in the middle of the night. Cast closes the GPU gap from both ends: sourcing capacity across clouds and regions with OMNI, and getting more out of the GPUs you already run. Every change is verified, logged and reported, so you are never guessing whether it worked.\nWebsite cast.ai/\nExternal link for Cast AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Miami, FL\nType Privately Held\nFounded 2019\nSpecialties Kubernetes, GPU infrastructure, AI infrastructure, Kubernetes cost optimization, cloud cost optimization, FinOps, autoscaling, rightsizing, platform engineering, EKS, AKS, GKE, AWS, Azure, Google Cloud, multi-cloud, containers, cloud native, infrastructure automation, and reliability\n\nEmployees at Cast AI\n\n* ### Laurent Gil\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 360 employees at Cast AI\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n111 NE 1st Street\n1041\nMiami, FL 33132, US\nGet directions\n\nUpdates\n\n* \nCast AI\n47,939 followers\n21h Edited\n* Report this post\nFlying to KubeCon in Salt Lake City? Join for a word-class, free event on the day before the conference. Fifteen practitioners are speaking at KubeAuto Day on Monday in Salt Lake City, with the main track projected in the IMAX dome at the Clark Planetarium. Free, no KubeCon ticket required, and it runs before the main KubeCon days so it costs you nothing from the conference. Prize table on the day includes an iPhone Duo. Kubernetes automation, in a planetarium, with the people who actually run it in production. Register here: kubeauto.day/nal #KubeCon #CloudNativeCon\n…more\n14 2 Comments\nLike Comment Share\n* \nCast AI\n47,939 followers\n2d"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/30767670",
+    "title": "https://www.linkedin.com/company/30767670",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nCast AI’s cover photo\n\nCast AI\n\nSoftware Development\n\nMiami, FL 49,362 followers\n\nKubernetes automation platform, from CPU to GPU. Scaling, rightsizing and live migration, run autonomously.\n\nSee jobs Follow\n* View all 360 employees\n* Report this company\n\nAbout us\n\nCast AI runs Kubernetes and GPU infrastructure. You see the gain in cost, performance and reliability. Cast AI acts directly in production, in real time. Scaling, rightsizing and live migration, handled on its own. Nobody gets paged in the middle of the night. Cast closes the GPU gap from both ends: sourcing capacity across clouds and regions with OMNI, and getting more out of the GPUs you already run. Every change is verified, logged and reported, so you are never guessing whether it worked.\nWebsite cast.ai/\nExternal link for Cast AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Miami, FL\nType Privately Held\nFounded 2019\nSpecialties Kubernetes, GPU infrastructure, AI infrastructure, Kubernetes cost optimization, cloud cost optimization, FinOps, autoscaling, rightsizing, platform engineering, EKS, AKS, GKE, AWS, Azure, Google Cloud, multi-cloud, containers, cloud native, infrastructure automation, and reliability\n\nEmployees at Cast AI\n\n* ### Laurent Gil\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 360 employees at Cast AI\n\nSign in\n\n...\n\nLocations\n\n* Primary\n111 NE 1st Street\n1041\nMiami, FL 33132, US\nGet directions\n\nUpdates\n\n* \nCast AI\n49,362 followers\n18h\n* Report this post\nCloud infrastructure is becoming more complex. Optimizing it shouldn't have to be. At Cast AI, we're proud to receive Frost & Sullivan's 2026 Technology Innovation Leadership Recognition in North American Cloud Cost Optimization Platforms."
+    ]
+   },
+   {
+    "url": "http://cast.ai/about-us",
+    "title": "About Cast AI - Company, Team & Leadership",
+    "excerpts": [
+     "System Analyst\n“Support has aslo been a high-point when working with CAST. In the rare occasion that we have encountered any issues they have been extraordinarily responsive and dedicate resources to assist with our problem until it is resolved, no matter the time of day or night.”\n2100+ companies choose Cast AI.\nLoad more\nlocations\n\nOur offices\n\nVilnius\nLvivo str. 37, LT-09307, Vilnius, Lithuania\nMiami\n111 NE 1st St, Miami, FL 33132, United States\nNew York\n1450 Broadway, New York, NY 10018, United States\nTel Aviv\nMenachem Begin 144, Tel Aviv, Israel\nLondon\n2 Eastbourne TerraceLondon W2 6LG, United Kingdom\nDallas\n7700 Windrose, Plano, TX 75024, United States\nBengaluru\nRoshini Tech Hub, PFS Club House, Marathahalli Rd, Bengaluru, India\n4.8/5 50+ reviews"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cast-ai/__wxE-eSHGeuyS5QmOX73eEy1wg7dRhbydKlGjMs6vKsk",
+    "title": "Cast AI - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website cast.ai\nSocial X Facebook\nEmail ID *****@cast.ai\nRegistered Address Sunny Isles Beach, Florida\nKey Metrics\nFounded Year\n2019\nLocation\nMiami, United States\nStage\nSeries C\nTotal Funding\n$196M in 10 rounds\nLatest Funding Round\nSeries C, Jan 02, 2026, Undisclosed\nPost Money Valuation\n$1B as on Jan 02, 2026\nInvestors\nCreandum & 16 more\nRanked\n6 th among 527 active competitors\nEmployee Count\n357 as on Sep 30, 2026\nSimilar Companies\nSpectro Cloud & 198 more\nView Cast AI's full profile"
+    ]
+   },
+   {
+    "url": "https://cast.ai/contact-us",
+    "title": "Contact Cast AI: Get in Touch With Our Team – Cast AI",
+    "excerpts": [
+     "CAST RADAR : Kubernetes context for your team and AI agents. Learn more →\n\nContact us\n\nTalk to us about:\n* Saving on your AWS, GCP, or Azure bill\n* Kubernetes security\n* Improved DevOps efficiency\n4.8/5 50+ reviews\nContact information\nGeneral inquiries: hello@cast.ai\nPress inquiries: erika@cast.ai\nPhone\nThis field is for validation purposes and should be left unchanged.\nSelect topic (Required)\nSelect topic Product Sales Partnerships Press Other\nWhich product you are interested in? (Required)\nPick a product Kubernetes Workload Optimization Standard Cluster Optimization Karpenter Cluster Optimization GPU Optimization (OMNI) Database Optimization Storage Optimization Coding Platform (Kimchi) Other\nFirst name (Required)\nLast name (Required)\nWork email (Required)\nCompany (Required)\nMessage (Required)\nBy submitting this form, you acknowledge and agree that Cast AI will process your personal information in accordance with the Privacy Policy .\nUTM Source Current\nUTM Medium Current\nUTM Campaign Current\nUTM Term Current\nUTM Content Current\nRef ID Current\ngclid Current\nCurrent URL\nSend message\nTrusted by 2100+ companies globally\nlocations\n\nOur offices\n\nVilnius\nLvivo str. 37, LT-09307, Vilnius, Lithuania\nMiami\n111 NE 1st St, Miami, FL 33132, United States\nNew York\n1450 Broadway, New York, NY 10018, United States\nTel Aviv\nMenachem Begin 144, Tel Aviv, Israel\nLondon\n2 Eastbourne TerraceLondon W2 6LG, United Kingdom\nDallas\n7700 Windrose, Plano, TX 75024, United States\nBengaluru\nRoshini Tech Hub, PFS Club House, Marathahalli Rd, Bengaluru, India"
+    ]
+   },
+   {
+    "url": "https://research.crustdata.com/company/cast-ai",
+    "title": "Cast AI: org chart, alumni mafia and talent flow | Crustdata Research",
+    "excerpts": [
+     "Crustdata Research\nCompanies Get more Insights\n\nCast AI\n\nSoftware Development Miami, Florida, United States Founded 2019 346 employees $181M raised\nOverview Org Chart 60 Mafia 5 Talent Flow\nCast AI sells automation software for cloud-native and AI workloads, helping companies optimize performance and costs. The Miami-based company has raised $181M, most recently in a Series C round, and employs 346 people.\n5\n5 companies were started by ex-Cast AI people.\n-48%\nOpen roles are down 48% year over year, at 24 today.\nHarness\nHarness is the most common next stop for people leaving Cast AI (4 alumni).\nEmployees\n346\nTotal raised\n$181M\nLast: Series C\nOpen roles\n24\n-48% vs last year\nSite visitors\n146K\nper month\nAlumni founders\n5\ncompanies started\n\nThe growth story\n\nCast AI headcount and funding 346 people today\nData by Crustdata Crustdata\nCast AI grew from 59 to 346 employees between 2021 and 2026, raising $181M along the way, most recently a Series C in January 2026.\n\nAbout\n\nCast AI provides tools to automate and optimize cloud infrastructure, particularly for applications using AI and cloud-native technologies. Its software aims to maintain reliability and performance while reducing cloud costs, which appeals to companies running complex, resource-intensive workloads.\nThe company has grown rapidly since its 2019 founding, reaching 346 employees. Its $181M in total funding includes a Series C round in early 2026, backed by investors like Creandum and DNX Ventures. This positions Cast AI as a well-capitalized player in cloud optimization software.\n\nFounders and leadership\n\nEngineering is Cast AI's largest function, with 74 employees, reflecting its technical focus. The company's leadership team is based in Miami, with a workforce likely distributed given its Lithuanian university hiring patterns.\nVilius Zukauskas Co-Founder, Director of Operations Einaras von Gravrock Co-Founder Laurent Gil Co-Founder and President Gabija Marganavičė Chief People Officer Gaurang Singh Regional Field CTO - APAC Kim-Norman Sahm Regional Field CTO - EMEA Moti Gabay Chief Operating Officer | Chief Client Officer Philip A. Global Field CTO Pierre-Andre Liduena Chief Financial Officer Ferréol \"Fé\" Hoppenot WW - EVP Sales Sylvain TACHOIRES Vice President Sales, Europe Middle East & Africa Rodrigo Pementa Vice President of Sales - LATAM\n\n...\n\nHeadcount by function growth vs 12 months ago\nE Engineering\n137 +12%\nS Sales\n62 +3%\nB Business Development\n27 -7%\nM Marketing\n19 -10%\nI Information Technology\n16 0%\nO Operations\n13 0%\nE Entrepreneurship\n11 +10%\nA Arts and Design\n10 -9%\nP Product Management\n10 -17%\nData by Crustdata Crustdata\nHeadcount by function: Engineering 137 (+12% YoY), Sales 62 (+3% YoY), Business Development 27 (-7% YoY), Marketing 19 (-10% YoY), Information Technology 16 (0% YoY), Operations 13 (0% YoY).\n\nTalent flow\n\nCast AI recruits heavily from tech companies like IBM, Dell, and Red Hat, with Spot - A Flexera company being its top talent source. Alumni often move to cloud-native and AI infrastructure startups, including Harness, Komodor, and LangChain.\n\n...\n\nWhere the team actually sits\n\nHeadcount by region HQ: Miami, Florida, United States\nL Lithuania\n23\nV Vilniaus, Lithuania\n23\nK Karnataka, India\n14\nE England, United Kingdom\n8\nT Texas, United States\n8\nN New York, United States\n7\nS São Paulo, Brazil\n6\nÎ Île-de-France, France\n6\nData by Crustdata Crustdata\nCast AI people are concentrated in Lithuania (23), Vilniaus, Lithuania (23), Karnataka, India (14), England, United Kingdom (8).\n\nSearch footprint\n\n...\n\nWhat employees say\n\nCompensation 4.30 / 5\nCareer opportunities 4.10 / 5\nSenior management 4.10 / 5\nWork-life balance 3.80 / 5\n\nFrequently asked\n\nHow many employees does Cast AI have?\nCast AI has 346 employees as of September 2026.\nHow much has Cast AI raised?\nCast AI has raised $181M in total, most recently a Series C round in January 2026.\nWho founded Cast AI?\nCast AI was founded in 2019 by Vilius Zukauskas, Einaras von Gravrock, Laurent Gil.\nWho is the CEO of Cast AI?\nYuri Frayman (Founder and CEO) sits at the top of Cast AI's reporting structure, with 9 direct reports.\nWhere does Cast AI hire from?\nThe most common previous employers of current Cast AI staff are Spot - A Flexera company (13 people), IBM (11 people), Danske Bank (10 people).\nWhere do Cast AI employees go after leaving?\n\n...\n\nComputed from 238 current and 166 formerCast AI profiles, as of September 2026. Source: Crustdata .\n\nBuild this for any company\n\nEvery number on this page came from the Crustdata API. Point the MCP at a company and get the same org chart, alumni list and talent flow in one prompt.\nSee it Live in Action Read the API docs\nCompany\nHQ Miami, Florida, United States\nFounded 2019\nIndustry Software Development\nGlassdoor 4.10 / 5\nSpan of control 1.4:1\nMedian tenure 1 yr\nFunding\nseries c $108M · 2025\nseries b $35M · 2023\nseries b $20M · 2023\nseries a $10M · 2021\nseed $8M · 2020\nTotal $181M\nInvestors\nAglaé Ventures Cota Capital Creandum DNX Ventures Florida Funders G2 Venture Partners Hedosophia Pacific Alliance Ventures SAV (Scale Asia Ventures) Samsung NEXT\nCompare\nCast AI vs Gusto Cast AI vs Carta Cast AI vs Cohesity Cast AI vs Fever Cast AI vs Miro Cast AI vs Celonis\nLinks\nWebsite cast.ai\nUpdated September 2026\nCrustdata Research\nThe home for research on the world’s fastest-growing companies."
+    ]
+   },
+   {
+    "url": "https://firmhistory.com/company/castaigroupinc/",
+    "title": "Cast AI: technology history, hiring, team and filings",
+    "excerpts": [
+     "Companies › Cast AI\nC\n\nCast AI\n\n≈ 610 employees estimated from hiring · 201–1,000 people\nIn its own words: \"Cast AI continuously optimizes Kubernetes and the resources beneath it. Start read-only, automate when you’re ready, and verify the results in production.\" (its homepage)\n* Website cast.ai\n* Tracked since October 21, 2026\n* Jobs: its Greenhouse board\n* Homepage history: Common Crawl\n* Homepage today: our own read\n* Team: its own page\nCast AI has 32 open jobs on its Greenhouse board, 4 of them in the US and 0 in engineering. We have read 3 captures of its homepage, from 2022 to 2026: 16 technologies in the newest, 26 technologies in all.\n* Open jobs 32\n* In the US 4\n* Engineering 0\n* Technologies now 16\n* Switches 0\n* People named 5\nAt a glance Technology Hiring Team Its size Like it Jobs\nEach dimension\n\n...\n\n* Places\nAtlanta, GA; Boston, MA; New York, NY; Seattle, WA; Charlotte, NC and 1 more, all new this year.\n* Countries\nBulgaria, United States, Cyprus, India, Austria and 6 more, all new this year.\n* Remote work\nRemote, Hybrid, all new this year.\n* Hiring platforms\nGreenhouse, new this year.\n* Leadership\nChief executive, Chief technology officer, Chief financial officer, all new this year.\n\nTechnology history\n\n2022 2023 2024 2025 2026\n\n...\n\nCite as: Firm History, Cast AI, firmhistory.com/company/castaigroupinc/ , as of November 21, 2026.\nFirm History\nWhat US software companies run on, who they hire, who leads them and how they describe themselves, each read over time. Sources: each company’s own public job board (Greenhouse, Lever, Ashby or Workable); Common Crawl ’s captures of its homepage, read for the technologies they show and never republished; its own website; SEC EDGAR ; and the GLEIF register of legal entities. Technologies are detected with the open webappanalyzer signatures. Not affiliated with any company named here.\nAbout & sources Methodology Contact Privacy Terms"
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/castai",
+    "title": "Cast AI — Funding, Investors & Team | Seedtable",
+    "excerpts": [
+     "Seedtable\nSearch… ⌘K Companies Investors Rankings\n🌐 Set market\nSign In\nCast AI logo\n\nCast AI\n\nVerified by Seedtable Editors\n#1 Vilnius Cloud Infrastructure of 5 #4 startup in Vilnius of 117 #4 startup in Lithuania of 142 #1 in Cloud management of 43\n🇱🇹 Vilnius , Lithuania +1 more Cloud Infrastructure · Artificial Intelligence · SaaS & Cloud · Developer Tools    4views · 60d Updated 28 Jul 2026\nCast AI is an AI-powered kubernetes cost optimisation platform founded in 2019 by Leon Kuperman, Laurent Gil, Yuri Frayman and Vilius Zukauskas.\n69 Seedtable Score\n0\n0votes\nFollow 1follower\nSave to list\nMore\nFunding Stage Series C View latest round\nTotal Funding\n208.7M USD\nView funding history\nEst. Revenue $16M – $38M ↗ How we estimate this Employees 126 ↗ Founded 2019 ↗ View source\n* Locations 2\n* Funding Rounds 7\n* Timeline 11\n* Investors 12\n* Management 9\n* Org Chart\n* Jobs\n* Resources 1\n* Competitors\n* Related\n* Ranking\n\nLocations (2)\n\nVilnius, Lithuania (HQ) Sunny Isles Beach, United States\n\nTimeline, Key Events and Funding Rounds (7)\n\n* Stage | Key Investors | Amount | Date\n* Series B | — | 35.0M USD | 7 Nov 2023\n\n...\n\nIndustries (8)\n\nCloud management Artificial Intelligence (AI) Cloud computing Cloud computing security Cloud Infrastructure Developer Platform Technology Subscription\n\nDetails\n\nLast Funding Date 30 Apr 2025\nLast Funding Amount 108.0M USD\nStatus active\nData Source Seedtable Editors\nLegal Name CAST.AI Inc\nHeadquarters Address 🇱🇹 111 Northeast 1st Street, 8th Floor Suite 1041 Miami, FL 33132\nCompany Email Sign in to view\nCompany Phone Sign in to view"
+    ]
+   },
+   {
+    "url": "https://builtin.com/company/cast-ai",
+    "title": "CAST AI Careers, Perks + Culture | Built In",
+    "excerpts": [
+     "Companies CAST AI\n\nCAST AI\n\nSave Saved\nHQ\nMiami\n325 Total Employees\nYear Founded: 2019\nView Website\n* Overview\n* Jobs 26\n* Offices\n* Perks + Benefits\n* Is This Your Company? Manage Jobs\nBig Data Cloud Software\nKubernetes automation platform, enabling customers to cut cloud costs, improve performance, and boost productivity.\nIncrease your profit margin without additional work. CAST AI cuts your cloud bill in half, automates DevOps tasks, and prevents downtime in one Autonomous Kubernetes platform.\n\nRecently Posted Jobs at CAST AI\n\n...\n\nRemote\nEuropean Union\nView all jobs\n\nCAST AI Offices\n\nOnSite Workspace\nEmployees work from physical offices.\nTypical time on-site: None\nHQ Miami, Florida, USA\n\nPerks + Benefits\n\nView All\nCompensation + Total Rewards\nOffers company equity\nOffers performance bonuses\nOffers employee discounts\nDiversity, Equity + Inclusion\nOffers diversity-based Employee Resource Groups\nFamily + Childcare Benefits\nProvides family medical leave\nOffers generous parental leave\nHealthcare Benefits\nOffers Flexible Spending Account (FSA)\nOffers health insurance\nOffers vision insurance\n+3\nJob Training + Talent Development\nJob training + conferences\nOffice Perks + Extras\nProvides commuter benefits\nOffice is pet friendly\nProvides free snacks and drinks\n+1\nView all benefits\nView All Jobs at CAST AI"
+    ]
+   },
+   {
+    "url": "http://cast.ai/careers",
+    "title": "Cast AI Careers: Join Our Team – Cast AI",
+    "excerpts": [
+     "Life at Cast AI\n\nLife at Cast AI isn’t just about the cloud – it’s about the people who make it extraordinary.\nlocations\n\nOur offices\n\nVilnius\nLvivo str. 37, LT-09307, Vilnius, Lithuania\nMiami\n111 NE 1st St, Miami, FL 33132, United States\nNew York\n1450 Broadway, New York, NY 10018, United States\nTel Aviv\nMenachem Begin 144, Tel Aviv, Israel\nLondon\n2 Eastbourne TerraceLondon W2 6LG, United Kingdom\nDallas\n7700 Windrose, Plano, TX 75024, United States\nBengaluru\nRoshini Tech Hub, PFS Club House, Marathahalli Rd, Bengaluru, India\n4.8/5 50+ reviews"
+    ]
+   }
+  ],
+  "decision_id": "decisions_2e2fee3f90c65f759dbac9f7bc814201"
+ }
+}

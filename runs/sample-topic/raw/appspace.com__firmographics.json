@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Appspace",
+  "website": "https://appspace.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Appspace",
+   "website": "https://appspace.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.541,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9941477303832512,
+     "canada": 0.00010455126119935447,
+     "united_kingdom": 0.0027443236940673434,
+     "germany": 5.2800694099917403e-05,
+     "france": 5.667483941290305e-05,
+     "netherlands": 6.923186976901422e-05,
+     "israel": 7.102650751739547e-05,
+     "india": 5.498693157247743e-05,
+     "australia": 5.617724246318732e-05,
+     "singapore": 4.820941322386601e-05,
+     "other": 0.0014074123947904389,
+     "unknown": 0.0011868747686328977
+    },
+    "confidence": 0.9936157058726377
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.000437748261250145,
+     "51_200": 0.0011731979752470794,
+     "201_1000": 0.9882649512330663,
+     "1001_plus": 0.000368385007330536,
+     "unknown": 0.009755717523105868
+    },
+    "confidence": 0.985331189041333
+   }
+  },
+  "usage": {
+   "input_tokens": 2962,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.appspace.com/legal/uk-modern-slavery-statement",
+    "title": "\n\t\t\tUK Modern Slavery Statement - Appspace\t\t",
+    "excerpts": [
+     "This slavery and human trafficking statement (the “ Statement ”) is made by Appspace Holdings, Inc.\n\n...\n\nIt sets out the steps Appspace has undertaken, and is continuing to take, to manage the risk, which we believe to be negligible, of slavery and human trafficking (referred to collectively as “ modern slavery ” below) violations in our direct supply chain.\n\n...\n\nWe are a global software company delivering software-as-a-service to support employee communications, intranet solutions, and workplace experiences headquartered in Tampa, Florida. Appspace has over 380 employees worldwide and operates in the United States, the United Kingdom, the European Union, the United Arab Emirates, Malaysia, Canada and Australia.\nWe have a registered office under the subsidiary Appspace Solutions Limited at 5 Market Yard Mews, 194-204 Bermondsey Street, London, United Kingdom, SE1 3TQ. We have 20 employees in the UK."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/appspace",
+    "title": "Appspace | LinkedIn",
+    "excerpts": [
+     "The workplace experience platform that keeps everyone in the know.\n\nSee jobs Follow\n* View all 480 employees\n* Report this company\n\nAbout us\n\nConnect your people, places, and spaces. Appspace is the workplace experience platform for your whole team that lets you manage it all – from employee communications to your physical office spaces.\n\n...\n\nof customers and help companies modernize their workplace experience.\nWebsite https://www.appspace.com\nExternal link for Appspace\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Tampa, Florida\nType Privately Held\nFounded 2002\nSpecialties IPTV, video walls, kiosks, room booking, dashboards, mobile app, digital signage, workforce communications, internal communications, employee communications, collaboration displays,"
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/wp-content/uploads/2026/11/Appspace-2026-Type-2-SOC-3-Final-Report.pdf",
+    "title": "https://www.appspace.com/wp-content/uploads/2026/11/Appspace-2026-Type-2-SOC-3-Final-Report.pdf",
+    "excerpts": [
+     "____________________________ Tampa, Florida August 5, 2026\nProprietary and Confidential\n7\n\nSECTION 3\n\nAPPSPACE INC. ’S DESCRIPTION OF ITS WORKPLACE EXPERIENCE\n\nPLATFORM SYSTEM THROUGHOUT THE PERIOD\n\nAUGUST 1, 2025 TO JULY 31, 2026\n\nProprietary and Confidential\n8\nOVERVIEW OF OPERATIONS Company Background Appspace was founded in 2002, headquartered in Tampa, Florida, with offices in the United States, United Kingdom, United Arab Emirates (UAE) and Malaysia, plus remote employees in other countries. Appspace helps over 3,000 customers and many of the Fortune 500 deliver a modern workplace experience, unify brand culture, and enhance communications across teams big and small. The Appspace Software-as-a-Service (SaaS) Appspace Workplace Experience Platform System puts the focus on the employee and unifies the physical"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/appspace/employees",
+    "title": "Appspace Number of Employees 2026 | Employee Count & Headcount Data",
+    "excerpts": [
+     "About Appspace's Workforce\n\nAppspace, Inc. is a Digital Commerce Services company that employs 530 people worldwide as of December 2025. Founded in 2002 and headquartered in Dallas, Texas, it sits as the 7th-largest by headcount among its peers .\nAppspace's workforce has declined 7.5% from 2023 to 2025, though it is up 2.9% year over year in 2025. It fell to a low of 512 in 2025 Q1 before recovering. Its workforce is concentrated most in the United States ( 45.3% ), followed by Malaysia ( 17.3% ) and Canada ( 16.2% ), with Portugal, its fastest-growing location.\nAppspace's largest groups by headcount are Finance and Operations ( 39.7% ), Engineering ( 39.2% ), and Sales and Marketing ( 21.1% ), with Engineering growing fastest (up 5.3% ).\n\n...\n\nAppspace's active job postings rose 54.1% in 2025 to 54 . Overall employee sentiment is negative and declining.\nSourced from Revelio Labs workforce data.\nHeadquarters Dallas, Texas\nFounded 2002"
+    ]
+   },
+   {
+    "url": "http://appspace.com/contact",
+    "title": "\n\t\t\tContact Appspace Support | Get Help & Assistance\t\t",
+    "excerpts": [
+     "\nGet support from Appspace\n\nLet us know how we can help you.\n\nOur office locations\n\nCORPORATE ADDRESS\n\n400 N Tampa Street, Suite 1725, Tampa, FL 33602 +1 800 222 6024\n\nMAILING ADDRESS\n\n382 NE 191st Street Miami, FL 33179 United States +1 800 222 6024\n\nDallas, TX\n\n5005 LBJ Freeway, 11th Floor Dallas, TX 75244 United States +1 800 222 6024\n\nEurope\n\n150 Upper Pemberton Eureka Park Ashford Kent | TN25 4AZ United Kingdom +44 845 299 7717\n\nAsia-Pacific\n\nFloor 14, Menara Darussalam, 12 Jalan Pinang 50450, Kuala Lumpur Malaysia +6 03 2773 0800\n\nMiddle East & Africa\n\nDubai Outsource City, Building 6, Office 205, Dubai United Arab Emirates +971 4 375 4972\n© 2026 Appspace Inc. Appspace is a registered trademark of Appspace Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/blog/third-time-on-the-inc-5000",
+    "title": "\n\t\t\tAppspace Lands on the Inc. 5000 for the Third Time - Appspace\t\t",
+    "excerpts": [
+     "* August 12, 2026\n\nAppspace Lands on the Inc. 5000 for the Third Time\n\nAppspace Lands on the Inc. 5000 for the Third Time\n\nContinued growth reflects demand for a more connected approach to workplace experience.\nTAMPA, Fla. — August 13, 2026 — Appspace, the workplace experience company, today announced its inclusion on the 2026 Inc. 5000, the annual list of the fastest-growing private companies in America. This marks the third time Appspace has earned a place on the list.\nThe recognition reflects Appspace’s continued growth as organizations look to simplify disconnected workplace technology and create more connected experiences for employees. Appspace brings intranet, digital signage, space reservation, visitor management and workplace intelligence together on one platform, helping organizations improve workplace outcomes while reducing technology cost and complexity."
+    ]
+   },
+   {
+    "url": "http://appspace.com/about",
+    "title": "\n\t\t\tAbout Appspace | Workplace Experience & Communication Experts\t\t",
+    "excerpts": [
+     "OUR STORY\n\nHow did we get here?\n\nAppspace is the workplace experience platform for workplace communications and workplace management. It’s the first platform to combine an employee app, modern intranet, space reservation, digital signage, and more – all in a single, easy-to-use platform that unites physical and digital workspaces.\n2002-2019: Appspace started as a digital signage company with a twist. While other companies focused on signage in commercial spaces, outdoor billboards, and ad-based networks, Appspace offered organizations a way to use signage to connect and communicate with their employees worldwide.\n\n...\n\nWe expanded our product into visitor management, unveiled cutting-edge space reservation solutions, and introduced the Appspace Employee App and Appspace Intranet to modernize how organizations communicate, interact, and collaborate no matter where they’re working.\nWe’re helping more than 2,700 subscription customers and 12 million on-site, remote, and frontline employees across the globe create workplace experiences that empower employees to thrive anywhere."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/683260",
+    "title": "Appspace | LinkedIn",
+    "excerpts": [
+     "The workplace experience platform that keeps everyone in the know.\n\nSee jobs Follow\n* View all 481 employees\n* Report this company\n\nAbout us\n\nConnect your people, places, and spaces. Appspace is the workplace experience platform for your whole team that lets you manage it all – from employee communications to your physical office spaces."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/appspace",
+    "title": "Appspace - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Appspace serves sectors such as financial services, healthcare, industrial and manufacturing, retail, and education. Appspace was formerly known as Nexus on Demand. It was founded in 2002 and is based in Tampa, Florida.\n\nHeadquarters Location\n\n400 N Tampa Street Suite 1725\nTampa, Florida, 33602,\nUnited States\n214-233-7114\nLoading...\n\nAppspace's Product Videos\n\nfile\nfinning-and-appspace-customer-story\n\nAppspace's Products & Differentiators\n\nEmployee app\nhttps://www.appspace.com/employee-app/\nLoading...\n\nLatest Appspace News\n\n...\n\nJuly 29, 2026 /PRNewswire/ -- For years, organizations have tackled workplace challenges by adopting new technologies one at a time. Intranets. Digital signage. Space reservation. Visitor management.\n\n...\n\nAppspace's headquarters is located at 400 N Tampa Street, Tampa.\n* What is Appspace's latest funding round?\nAppspace's latest funding round is Private Equity - II.\n* How much did Appspace raise?"
+    ]
+   },
+   {
+    "url": "https://gregslist.com/companies/appspace",
+    "title": "AppSpace — Dallas TX software company",
+    "excerpts": [
+     "AppSpace is a Dallas, TX software company in Real Estate & Property Management, founded 2002, 201–500…\" \"og:title\": \"AppSpace — Dallas TX software company\" \"twitter:description\": \"Digital sign and video walls for office workspaces. AppSpace is a Dallas, TX software company in Real Estate & Property Management, founded 2002, 201–500…\" \"twitter:title\": \"AppSpace — Dallas TX software company\"\n\n...\n\nListed on Gregslist since 2019 · Report a correction\n\nAbout\n\nAppspace sells employee communication and office management software for communications, HR, facilities, and IT teams.\n\n...\n\nGlobal Vice Presisdent, Customer Success\nin\n\nKey facts\n\nRegion\nNorth Dallas\nDallas relationship\nHeadquartered in Dallas\nHeadquarters\nDallas, TX\nEmployees\nLarge · 201–500 employees\nFounded\n2002\nVertical industry\nReal Estate & Property Management\nCategory\nCommunications\nFunding type\nPE-owned\n\nFrequently asked questions about AppSpace\n\nWhere is AppSpace headquartered?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_903adce86a6e59e26d83660931ea2a69"
+ }
+}

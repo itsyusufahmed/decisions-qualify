@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "PolyAI",
+  "website": "https://poly.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "PolyAI",
+   "website": "https://poly.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.461,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.8420958143805559
+   }
+  },
+  "usage": {
+   "input_tokens": 2551,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://poly.ai/pricing",
+    "title": "Pricing - PolyAI",
+    "excerpts": [
+     "\nFlexible pricing\n\nPlatform API\n\nTalk to our team\n\nScale your voice agent with confidence across your organization and use cases with a transparent pricing structure.\nOngoing use of the voice agent is priced on a per-minute basis, which includes proactive performance improvements, maintenance and 24/7 support.\nLoading form… This form needs JavaScript to show here. You can still fill it in on HubSpot. This form can't load here. You can still fill it in on HubSpot.\nOpen this form on HubSpot\nOpen the form on HubSpot\n\nNo charge for the basics\n\nStraightforward pricing for every plan\n* \n\nSecurity\n\nSOC 2 and ISO 27001 certified infrastructure, with regular audits and testing.\n* \n\nConnected-time billing\n\nBilled on connected time, with no minimums and no rounding up to the minute.\n* \n\nModel upgrades\n\nNew versions of the models on this page as they ship, with no migration project.\n* \n\nIntegrations"
+    ]
+   },
+   {
+    "url": "https://theagentsindex.com/polyai",
+    "title": "PolyAI pricing: what each unit of work costs · The Agents Index",
+    "excerpts": [
+     "Enterprise platform for building voice and chat agents that resolve customer calls, priced per minute.\nRate at 10,000 call minutes a month\nNo public price at this size.\nWith no person\n* Passes a live call to a person On the plan\n* Books meetings during the call Not stated\n* Your own model or key Not stated\n* Calls a list outbound Not stated\n\nWhat it does with no person\n\nGraded at the plan we price, from PolyAI's own pricing and product pages, each with the line we read.\n1. On the plan Passes a live call to a person\n\n...\n\nTerms on the priced plan\n\nHow it bills and what the plan asks of you, from PolyAI's own pages.\n1. No plan details Model, speech and voice in the minute price\n\n...\n\nPrices before VAT, with the lines we read on its own pricing page.\n* Plan | Price\n* Model API “2¢Per connected minute” “Not included” | $0.02 per connected minute"
+    ]
+   },
+   {
+    "url": "https://lexicost.com/voice-agents/vendors/polyai",
+    "title": "PolyAI pricing, billing rules and limits | Lexicost",
+    "excerpts": [
+     "In its own words: “PolyAI builds dialog agents that handle your most critical enterprise conversations, resolving them without escalation.”\n10 of 11 key facts published, pages read 14 Nov 2026 .\n\n...\n\n* Free credit or trial Agent Studio and the Agent Developer Kit (no plan named) | Free for two months (blog, 22 May 2026) A dated blog post is a weaker source than the pricing page, which today shows a free trial of unstated length on the plans and $20 of credit on the Platform and does not mention a two-month offer.\n* Sign up without sales Essentials, Plus, Scale, Platform | Self-serve sign-up at studio.poly.ai On the pricing page the Start free trial buttons for Essentials, Plus and Scale link to studio.poly.ai/start-building, and Enterprise links to Talk to sales.\n* Sign up without sales Model API (Dialog-RSN-1) | API key by self-serve sign-up"
+    ]
+   },
+   {
+    "url": "https://docs.poly.ai/platform/introduction",
+    "title": "Platform overview - PolyAI Platform",
+    "excerpts": [
+     "PolyAI's Agentic Dialog Platform is a self-serve platform for building voice and chat agents. Sign up free at studio.poly.ai.\nPolyAI's Agentic Dialog Platform runs production voice and chat agents for banks, hotels, healthcare providers, and other businesses where the agent is expected to resolve the conversation — bookings, billing, claims, escalations — rather than route it to a human. The same platform is available to every team building on PolyAI. Most agents run on Raven, PolyAI's proprietary LLM: sub-300ms latency, 24+ languages, grounded in your knowledge.\nTo start from a description, use Wren. It scaffolds the flows, knowledge, and guardrails from your prompt. To work locally, use the ADK: a CLI, self-serve API keys, and a Git-based workflow."
+    ]
+   },
+   {
+    "url": "https://poly.ai/all-channels",
+    "title": "All Channels: One Adaptive Agent on Voice, Chat, SMS and Email | PolyAI",
+    "excerpts": [
+     "02 Use only the channels you need Switch on voice, chat, text or email for the same agent whenever you need them. 03 Review every conversation in one place Transcripts, handoffs and metrics from every channel sit side by side.\nStart building Book a demo\n\nFlexible pricing\n\n...\n\nVoice, browser and in-app calls\n\nThe channel PolyAI started with. Every call runs on the same agent you deploy everywhere else.\n* LIVE self-serve via ccaas\n\nVoice\n\nAnswer and place calls on the numbers you already have, or buy new ones in Dialog Studio. Calls can route through the contact center you already run.\n* Buy numbers in Agent Studio or bring your Twilio numbers\n\n...\n\nFrequently asked questions\n\nWhich channels are live today?\n\nPhone, web calling, web chat, the in-app SDKs, the Messaging API, two-way SMS and RCS are live now."
+    ]
+   },
+   {
+    "url": "https://poly.ai/agent-studio?sa=X",
+    "title": "Agent Studio - PolyAI Agent Builder",
+    "excerpts": [
+     "PolyAI Agent Builder\n\nBuild dialog agents at the speed of thought\n\nSign up, describe your use case in plain language, and have an enterprise-ready voice agent built in under 10 minutes. Build, test, iterate, and deploy dialog agents all from a central enterprise ready platform.\n* Start building\n* Contact sales\n\nSay hello to dialog agents\n\nProprietary models, proven at enterprise scale\n\nOur dialog agents are powered by our proprietary tech stack, tailored for engaging customer conversations.\n\nSimple to complex conversations\n\nOne platform for every level of complexity.\n\nAdaptive agents\n\nAgents that adapt to any conversation, language, use case, and builder.\n\nFor every type of builder\n\n...\n\nFull visibility into every conversation, decision, and guardrail from day one.\n\nBuilt for complexity.\n\nBetter with every dialog.\nDialog agents proven on the hardest conversations in the world, including fraud, outage, triage, multilingual disputes, and more."
+    ]
+   },
+   {
+    "url": "https://poly.ai/product/",
+    "title": "PolyAI : The world's most lifelike voice AI agents",
+    "excerpts": [
+     "Video poster\nVideo poster\n\nBuilt for complexity. Better with every dialog.\n\nDialog agents proven on the hardest conversations in the world, including fraud, outage, triage, multilingual disputes, and more.\n\nHealth insurance provider\n\n0 pt\nCSAT boost from day one\n\nHotel and casino brand\n\n$ 0 .2M\nrevenue from one voice agent\n\nRetail clothing brand\n\n0 %\nreduction in seasonal hiring, saving $1 million+\n\nGlobal delivery company\n\n0 %\nof calls resolved without human agents\n\nThe Agentic Dialog Platform\n\nOne platform to build, run, adapt, and govern dialog agents at enterprise scale, for every builder.\n\nBuilt for enterprise builders\n\nTwo ways to build - Poly Agent Builder for non-technical teams or ADK for developers, both with the same dialog-native runtime underneath. The platform meets every builder where they are.\n\nDialog agents, full stack"
+    ]
+   },
+   {
+    "url": "http://melkai.dev/products/polyai/pricing-and-plans",
+    "title": "PolyAI pricing | Melkai",
+    "excerpts": [
+     "* How the AI is charged Per outcome, bundled credits, included in the seat, or a separate add-on. | Being checked . We have read its pricing page; what we read is still being checked. It may be there.\n* Plans : Which plans exist and what each includes. | Being checked . We have read its pricing page; what we read is still being checked. It may be there.\n* Free trial or free plan : Whether you can try it without paying. | Being checked . We have read its pricing page; what we read is still being checked. It may be there.\n* What else can the bill hold?\n\n...\n\nKeeping your greeting to one segment keeps your cost per conversation down.\nText of the page as fetched 2026-11-13, where the quoted words were found\nScreenshot of https://docs.poly.ai/messaging-channel/sms-and-rcs/advanced/sms-agent-configuration showing: each segment is billed as a message\nScreenshot of https://docs.poly.ai/messaging-channel/sms-and-rcs/advanced/sms-agent-configuration, taken 2026-11-16\n2. 2 “Billed on connected time, with no minimums and no rounding up to the minute.”\nproduct page · captured 2026-11-20\nEvidence"
+    ]
+   },
+   {
+    "url": "https://poly.ai/blog/best-voice-agent-api",
+    "title": "Best Voice Agent APIs for Developers (2026): Pricing and Features Compared | PolyAI",
+    "excerpts": [
+     "It speaks the OpenAI Realtime protocol, so the stock OpenAI SDK connects to it, and it can return text for your own TTS voice. It is English only for now. Dialog Studio is for enterprise customer service, where you need phone numbers, contact center handoff, and analytics in one place.\n\nComparison table\n\nAll prices in USD, list price, pay-as-you-go tier. \"Latency\" is the vendor's own published claim, quoted as written; vendors measure different things, so the numbers are not comparable with each other. We ran no latency tests.\n* Vendor / product | Pricing unit | Latency claim as published | Languages | Telephony | Self-serve | MCP / coding-agent tooling | Best for\n\n...\n\nPlatform usage is priced per minute, but the rate is not published; you have to contact sales.\n\n...\n\nLimits: English only today, 2 concurrent sessions on the sign-up credit and 10 once a card is on file, 60-minute sessions, 32,768-token context, no telephony included."
+    ]
+   },
+   {
+    "url": "https://polyai.com/pricing",
+    "title": "Pricing - PolyAI",
+    "excerpts": [
+     "Pricing\n\nSimple pricing that scales to suit your needs\n\nScale your voice agent with confidence across your organization and use cases with a transparent pricing structure.\nOngoing use of the voice agent is priced on a per-minute basis, which includes proactive performance improvements, maintenance and 24/7 support.\n\nIncluded in all plans\n\nSupport\nSupport system including a web ticket portal and a 24/7/365 emergency support phone line\nSecurity\nThe highest standards of data security with 24/7 data infrastructure, compliance certificates and regular audits and testing\nSLA\n99.9% SLA for uptime on your phone lines\nMonitoring\nMonitoring and improving for maintenance and system performance\nUpgrades\nUpgrades to the latest system features to ensure best-in-class performance\nTech stack\nAn ever-evolving tech stack built with the latest and best-in-class technology for the best performance"
+    ]
+   }
+  ],
+  "decision_id": "decisions_489fba4511b8ef7acc61244fb9f97c50"
+ }
+}

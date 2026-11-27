@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "HeartLegacy",
+  "website": "https://heartlegacy.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "HeartLegacy",
+   "website": "https://heartlegacy.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.503,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.16336226494002687
+   }
+  },
+  "usage": {
+   "input_tokens": 2277,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://heartlegacy.com/who-we-are",
+    "title": "Who We Are - HeartLegacy",
+    "excerpts": [
+     "* Walt Armentrout Founder and CEO\n* Fran Smith Co-Founder and COO\n* Corey DeGeorge VP, Product & Services\n* Bill McGovern VP, Sales\n* Reid Gilbert VP, Marketing\n* Emily Trask VP, Finance\n* Jared Collins VP, Technology\n* Greg Biggs Creative Director\n\nWalt Armentrout\n\n“I believe that all clients want and deserve three things: 1. Timeliness, 2. A product or service with no defects, and most importantly… 3. Caring. Being empathetic towards clients is the foundation on which we are built and the lifeblood of our organization.”\nAfter graduating from The University of Alabama with a concentration in Biology and Computing Technology & Applications, Walt began gaining tremendous experience in the healthcare communications industry.\n\n...\n\nHeartLegacy was then founded on these basic fundamentals: To be morally sound, focused on family values, national in scope, and built to last for generations to come."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/heartlegacy-llc",
+    "title": "HeartLegacy | LinkedIn",
+    "excerpts": [
+     "Home to SalesMail! Personalized video messaging for senior living, multifamily, and more.\n\nFollow\n* View all 16 employees\n* Report this company\n\nAbout us\n\n...\n\nUse SalesMail to build authentic human connections, book/convert more tours, and drive 300%+ ROI. A fast-growing B2B SaaS business, HeartLegacy/SalesMail is privately-owned and building a passionate and loyal user-base that's grown tenfold since 2020.\nWebsite http://www.heartlegacy.com\nExternal link for HeartLegacy\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Daphne, AL\nType Privately Held\nFounded 2014\nSpecialties Video Messaging and Marketing, Senior Living, Video Apps, Technology, Mobile Apps, Sales and Marketing Apps, Marketing Videos, One-to-One Video, Life Story Videos, Professional Editing, Social Media, Resident Engagement, Family Engagement, Family App, Memory Care, Home Care, Senior Care, Legacy Preservation, Recruiting Videos, Testimonial Videos, and Sales Videos"
+    ]
+   },
+   {
+    "url": "https://heartlegacy.com/home-care",
+    "title": "Home Care - HeartLegacy",
+    "excerpts": [
+     "Home Care\n\nHome care organizations use HeartLegacy to improve sales follow-up routines, enhance client satisfaction, and connect families.\nFranchise owners can personally connect with prospects and shorten sales cycles with SalesMail® .\nWith HeartLegacy, home care agencies can also leverage video in a wide variety of ways including video profiles for social media and the web; two-way video for clients and families; accountability check-ins from caregivers; testimonial and partner videos; and much more.\nSee the Benefits\n\nFor Organizations\n\nShorten sales cycles with SalesMail . Showcase owners and caregivers with video profiles for your website. Connect clients and loved ones with two-way video . Strengthen relationships with families through our Life Story Program™ .\n* iOS badge\n* \n* google badge\n\nFor Caregivers"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/heartlegacy",
+    "title": "HeartLegacy - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "The company offers products, including its SalesMail app, designed for the creation and sharing of personalized video content. HeartLegacy serves senior care and multifamily organizations, offering tools to generate leads and convert them into residents. It was founded in 2014 and is based in Daphne, Alabama.\n\nHeadquarters Location\n\n9037 Independence Ave Suite C\nDaphne, Alabama, 36526,\nUnited States\n855-474-2744\nLoading...\nLoading...\n\nLatest HeartLegacy News\n\nSalesMail to debut new AI features at SMASH, OPTECH industry conferences\nOct 11, 2024\nSalesMail to debut new AI features at SMASH, OPTECH industry conferences Enhanced performance, productivity, ease-of-use highlight benefits for users SalesMail, the #1 personalized video platform in senior living and multifamily, recently added AI functionality to its mobile and desktop applications."
+    ]
+   },
+   {
+    "url": "https://www.salesmail.com/data-processing-addendum",
+    "title": "Data Processing Addendum - salesmail.com",
+    "excerpts": [
+     "Effective Date: 09/01/2026\n\nData Processing Addendum\n\nThis Data Processing Addendum (\"DPA\") is incorporated into and forms part of the Service Agreement (the \"Agreement\") between HeartLegacy II, LLC, d/b/a SalesMail (\"SalesMail,\" \"we,\" \"us,\" or \"our\") and the customer identified in the applicable Order Form (\"Customer,\" \"you,\" or \"your\"), and governs SalesMail's Processing of Personal Data on\n\n...\n\nBy signing an Order Form or otherwise using the Services, Customer agrees to this DPA and confirms that the person accepting it has authority to bind Customer. If Customer does not have that authority, or does not agree to be bound, Customer should not submit Personal Data to the Services.\n\n1. Definitions\n\n...\n\n1.6 \"Customer Data\" has the meaning given to it in the Agreement.\n1.7 \"Data Protection Laws\" means the U.S. federal and state laws that apply to SalesMail's Processing of Personal Data under this DPA, including the CCPA and comparable state consumer privacy statutes."
+    ]
+   },
+   {
+    "url": "https://finance.yahoo.com/news/heartlegacy-rebrands-salesmail-strategic-move-133000326.html",
+    "title": "HeartLegacy Rebrands to SalesMail in Strategic Move to Create a Unified Brand and Strengthen Market Leadership",
+    "excerpts": [
+     "HeartLegacy Rebrands to SalesMail in Strategic Move to Create a Unified Brand and Strengthen Market Leadership\n\nPR Newswire\nJanuary 6, 2026 3 min read\nSame team, same service now under single market-recognized brand\nDAPHNE, Ala., Jan. 6, 2026 /PRNewswire/ -- SalesMail , formerly operating under the corporate name HeartLegacy, today announced the unification of its corporate and product brand under the SalesMail name, aligning the company with the brand widely recognized by customers and the broader market. The move reflects strong market adoption and a focused strategy to scale a platform with proven demand.\nFounded as HeartLegacy, the company pivoted in 2019 to focus on personalized video messaging for sales and relationship-driven outreach."
+    ]
+   },
+   {
+    "url": "https://leadiq.com/c/heartlegacy/5a1da0332300005200911838",
+    "title": "HeartLegacy Company Overview, Contact Details & Competitors | LeadIQ",
+    "excerpts": [
+     "HeartLegacy, LLC, a senior care technology company, will be showcasing its recently-released SalesMail solution at the Argentum 2019 Senior Living Executive Conference in San Antonio, Texas.\n\n...\n\nMinus sign icon Plus sign icon HeartLegacy 's official website is heartlegacy.com and has social profiles on LinkedIn . ### How much revenue does HeartLegacy generate?\nMinus sign icon Plus sign icon As of October 2026 , HeartLegacy 's annual revenue is estimated to be $10M - $25M . ### What is HeartLegacy 's NAICS code ?\n\n...\n\nSoftware Development Alabama, United States 11-50 Employees\nHeartLegacy, LLC is a software development company based in Daphne, Alabama, that offers SalesMail, a video mail application designed for industries such as senior living and multifamily housing.\n\n...\n\nEstablished in the United States, HeartLegacy has developed a user base that has grown significantly since 2020, reflecting its presence in the niche of video-based outreach solutions."
+    ]
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/heartlegacy/5fb3e28b67ca4c79a",
+    "title": "HeartLegacy — Company Profile | The Company Check",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. HeartLegacy\nHeartLegacy logo\n\nHeartLegacy \n\nDaphne, United States Founded: 2014 • Age: 12 yrs\nProvides video apps for lead generation in senior care and multifamily sectors.\n\n...\n\nHeartLegacy is a company based in Daphne (United States) founded in 2014. It operates as a SaaS and B2B. HeartLegacy offers products and services including SalesMail and RemyGo.\n\n...\n\nHeartLegacy is headquartered in Daphne, United States. It is registered at Daphne, Alabama, United States.\nWhat does HeartLegacy do?\nHeartLegacy is a technology company that develops SaaS video applications, such as SalesMail, to assist senior care and multifamily organizations in creating personalized videos for lead generation, sales conversion, and referrals."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/heartlegacy-announces-partnership-with-spectrum-retirement-communities-llc-300521127.html",
+    "title": "HeartLegacy® Announces Partnership with Spectrum Retirement Communities, LLC",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nHeartLegacy® Announces Partnership with Spectrum Retirement Communities, LLC\n\nHeartLegacy to assist with engagement, legacy preservation, marketing, and family communications\n\nNews provided by\n\nHeartLegacy\nSep 18, 2017, 10:30 ET\n\nShare this article\n\n     \nShare to X\nShare this article\n* * * * *\nShare to X\nDAPHNE, Ala. , Sept. 18, 2017 /PRNewswire/ -- HeartLegacy , LLC, a Daphne, AL -based technology company, today announced its partnership with Spectrum Retirement Communities, LLC.\nSupporting fifty-one senior communities in twelve states, Spectrum will"
+    ]
+   }
+  ],
+  "decision_id": "decisions_06ee97b66e8d280c17a1ff5046df4442"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Hover",
+  "website": "https://hover.to",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Hover",
+   "website": "https://hover.to",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.767,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8934348636143749
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.04769383874733301
+   }
+  },
+  "usage": {
+   "input_tokens": 4596,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://hover.to/job-posts/8247196",
+    "title": "Sales Development Manager, Construction",
+    "excerpts": [
+     "New York\n\nSales Development Manager, Construction\n\nSales\nApply now Explore all jobs\n\nJoin Hover\n\nHover helps people design, improve, and protect the properties they love. With proprietary AI built on over a decade of real property data, Hover answers age-old questions like “What will it look like?” and “What will it cost?” Homeowners, contractors, and insurance professionals rely on Hover to get fully measured, accurate, and interactive 3D models of any property — all from a smartphone scan in minutes.\nAt Hover, we’re driven by curiosity, purpose, and a shared commitment to serving our customers, communities, and each other.\n\n...\n\nWhy Hover wants you\n\nSome of the largest roofing, exteriors, and remodeling companies in the country rely on Hover to measure, design, and sell jobs. We're looking for an SDR Manager to own the top of the funnel for our Construction sales organization and lead the team that opens doors at those companies. This is a chance to step into people leadership with real impact: you'll report directly to our VP of Sales, partner with executives and sales leaders across the business, and build a team that grows as Hover grows. If you've been a top SDR, love coaching others, and want to own a number that directly drives company growth, we'd love to meet you.\n\nYou will contribute by\n\nYou’ll lead and grow our Construction SDR team and own the pipeline behind our bookings goals. Most of your time goes to your team: call reviews, 1:1s, performance, and hiring and ramping new reps as we build to full headcount. You’ll also work with sales leaders and our Partnerships team to open doors with key contractors. You’ll represent Hover at industry events. And you’ll stay hands-on with our top 75 strategic accounts, leading the approach to the largest construction companies alongside our sales managers.\n* Own top-of-funnel for the Construction sales org and hit the team’s goal for bookings generated from SDR-sourced pipeline\n* Coach, manage, and develop the SDR team through call coaching, 1:1s, and clear weekly targets\n* Hire, onboard, and ramp new SDRs as we scale the team to full headcount\n* Lead strategy and outreach on the largest of Hover’s top 75 construction accounts, setting qualified meetings for $100K+ opportunities\n* Partner with Construction Sales Managers on account strategy, lead quality, and meeting handoff\n* Represent Hover at in-person events and conferences, and work with our Partnerships team to turn them into pipeline\n* Use Salesforce, Gong, and AI tools to improve team productivity, insight, and meeting quality\n* Build AI into how the team works, from account research and personalized outreach to call review and coaching\n\nYour background includes\n\n* A proven track record as a top-performing SDR or BDR, with consistent quota attainment\n* Experience leading, managing, or formally coaching SDRs (as a team lead, player-coach, or manager); typically 3+ years in sales development overall\n\n...\n\nHybrid roles at Hover\n\nHover has Hubs in San Francisco and New York City, where we expect that all employees living within a 50-mile radius of our offices will come into their local Hover office at least three times a week to build rapport and foster organic connection. At this time, Hover is not considering fully remote roles. This role is based out of our NYC hub.\n\n...\n\nWithin the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n#LI-TB1\n\nApply for the role\n\nSales Development Manager, Construction – New York – Sales\nPlease submit resume in PDF Format"
+    ]
+   },
+   {
+    "url": "https://hover.to/job-posts/8205288",
+    "title": "Sales Development Representative (SDR)",
+    "excerpts": [
+     "We believe the best ideas come from diverse perspectives and are proud to cultivate an inclusive, high-performance culture that inspires growth, accountability, and excellence. Backed by leading investors like Google Ventures and Menlo Ventures, and trusted by industry leaders including Travelers, State Farm, and Nationwide — we’re redefining how people understand and interact with their spaces.\n\nWhy Hover wants you\n\n...\n\nYou'll be joining a sales development team with real process behind it and a track record of hitting its number, selling a product the largest roofing companies, inspection firms, and insurance carriers in the country already rely on. If you want to learn the enterprise motion somewhere the product does the heavy lifting on credibility, this is a good place to do it.\n\nYou will contribute by\n\n...\n\n* ~15% learning and development, including product and customer certification\n* ~15% collaboration with Account Executives, Channel Representatives, Customer Experience, and Revenue Enablement\n\nYour background includes\n\n...\n\nHybrid roles at Hover\n\nHover has Hubs in San Francisco and New York City, where we expect that all employees living within a 50-mile radius of our offices will come into their local Hover office at least three times a week to build rapport and foster organic connection. At this time, Hover is not considering fully remote roles.\nThe US base salary range for this full-time position is $63,000-$78,000 annually, with an on-target earnings (OTE) range of $90,000-$111,000. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all applicable US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n#LI-TB1 #LI-Hybrid\n\nApply for the role\n\nSales Development Representative (SDR) – New York – Sales\nPlease submit resume in PDF Format"
+    ]
+   },
+   {
+    "url": "https://hover.to/careers/",
+    "title": "Hover | Careers & Job Opportunities",
+    "excerpts": [
+     "Careers Life at Hover Interview\n\nBuild your future\n\nWe’re looking for creative thinkers and doers to join us as we transform home improvement for everyone.\nView open roles Learn about us\nPlay Video\nVideo description: A video depicting Hover employees engaged in day-to-day activities inside Hover's San Francisco office.\n\nWe’re driven by our values We’re driven by our values\n\n...\n\nRoles\n\nAll departments Engineering Customer Success People Marketing Revenue Operations & Strategy Product Sales Enterprise Sales All departments\nAll locations Remote (US) San Francisco/New York San Francisco All locations\n\nNo jobs found\n\nWe don’t have any openings that match your search right now. Try adjusting the filters or check back soon—new roles are added regularly.\n\nSenior Security Software Engineer\n\nCustomer Success Manager\n\nSenior People Business Partner\n\nSenior Engineering Manager, Property Scope\n\nSenior Enterprise Marketing Manager (ABM)\n\nLoad more\n\n...\n\nWe're dedicated to assembling a team of collaborative and driven individuals. Our hiring philosophy and rigorous interview process ensure we find the best talent to uphold our standards.\nApply now\n* Portrait of Hover employee, Catherine\n\nCatherine Murrell\n\nRecruiting Coordinator\n* Portrait of Hover employee, Josephine\n\nJosephine Nguyen\n\nPrincipal Recruiter\n* Portrait of Hover employee, Riley\n\nRiley Hutchinson\n\nPrincipal Recruiter\n* careers-brandon-3\n\nBrandon Sligh\n\nHead of Talent"
+    ]
+   },
+   {
+    "url": "https://hover.to/job-posts/8196171",
+    "title": "Revenue Strategy & Analytics Director",
+    "excerpts": [
+     "Why Hover wants you\n\nOur sales-led business is growing faster than the systems that measure it. We need one person who can build a complete, trustworthy view of that business and then use it to change how we run. You'll design the instrumentation, automate the reporting that today takes people days, and hand the board, our CEO, our CFO, and our CRO a single source they can act on. Then you'll go after the gaps those numbers expose.\n\nYou will contribute by\n\nBuilding Hover's sales analytics and strategy function from a partial foundation into a system the whole company relies on. You'll instrument the metrics that describe our sales-led business, then automate the work that surrounds them: the CRO's weekly metrics pack, board deck preparation, and our annual revenue planning models.\n\n...\n\n* Instrument the sales process end to end, and lead the change management that makes new data reliable in the field\n* Turn analysis into decision-ready decks, models, and memos for the board, CEO, CFO, CRO, and VP of Sales\n* Find and drive the strategic projects that the data surfaces\n\nYour background includes\n\n* 8+ years in revenue operations, sales strategy, business operations, or GTM analytics, including time supporting a sales-led B2B org\n\n...\n\nHybrid roles at Hover\n\nHover has Hubs in San Francisco and New York City, where we expect that all employees living within a 50-mile radius of our offices will come into their local Hover office at least three times a week to build rapport and foster organic connection. At this time, Hover is not considering fully remote roles.\nThe US base salary range for this full-time position is $203,000-$251,000 annually. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all applicable US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n#LI-RH1 #LI-Hybrid\n\nApply for the role\n\nRevenue Strategy & Analytics Director – San Francisco – Revenue Operations & Strategy\nPlease submit resume in PDF Format"
+    ]
+   },
+   {
+    "url": "https://hover.to/careers?team=Finance",
+    "title": "Hover | Careers & Job Opportunities",
+    "excerpts": [
+     "Careers Life at Hover Interview\n\nBuild your future\n\nWe’re looking for creative thinkers and doers to join us as we transform home improvement for everyone.\nView open roles Learn about us\nPlay Video\nPlay\nVideo description: A video depicting Hover employees engaged in day-to-day activities inside Hover's San Francisco office.\n\nWe’re driven by our values We’re driven by our values\n\n...\n\nRoles\n\nAll departments Engineering Customer Success Business Operations & Growth People Marketing Revenue Operations & Strategy Sales Product Enterprise Sales All departments\nAll locations Remote (US) San Francisco/New York San Francisco New York All locations\n\nNo jobs found\n\nWe don’t have any openings that match your search right now. Try adjusting the filters or check back soon—new roles are added regularly.\n\nSenior Security Software Engineer\n\nCustomer Success Manager\n\nSenior Customer Experience Operations Manager\n\nSenior People Business Partner\n\nSenior Engineering Manager, Estimation\n\nLoad more\n\n...\n\nWe're dedicated to assembling a team of collaborative and driven individuals. Our hiring philosophy and rigorous interview process ensure we find the best talent to uphold our standards.\nApply now\n* Portrait of Hover employee, Catherine\n\nCatherine Murrell\n\nRecruiting Coordinator\n* Portrait of Hover employee, Josephine\n\nJosephine Nguyen\n\nPrincipal Recruiter\n* Portrait of Hover employee, Riley\n\nRiley Hutchinson\n\nPrincipal Recruiter\n* careers-brandon-3\n\nBrandon Sligh\n\nHead of Talent"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/hover/",
+    "title": "Hover Careers: 13 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Hover\nCompany\nH\n\nJobs at Hover\n\nHover has 13 open roles right now. Most are in Engineering, Sales & Business Development and Consulting & Solutions. Every role here is read from Hover’s own careers page and was checked on Nov 22.\nFollow Hover Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Hover publishes these jobs on hover.to . Every job below opens its posting there; you apply on that site.\nOpen roles 13\nRemote 0\nState the pay 100%\nOpen 90 days or more 31%\nThis week · slowing down +0 / −4\n✓ States the pay 100% of its open roles state it What the marks mean\nJobs 13 Pay Tech stack Similar companies Closed 4\n\n...\n\nQuestions about jobs at Hover\n\nHow many jobs at Hover are open right now? There are 13 open jobs at Hover on Jobs Every Hour as of Nov 22, 2026. The list is rebuilt every hour from the employers' own careers pages.\nIs Hover hiring right now? Yes: 13 open jobs on its own careers page as of Nov 22, 2026; 0 were added in the last seven days and 4 closed. We re-read the page every hour.\nIs it hard to get hired at Hover? Levels named in the titles: Lead and above 5, Senior 5. 0 of the 13 open roles are junior roles or internships.\nDoes Hover pay well? 13 of its 13 open postings state a yearly US-dollar range, with a median of $241K; the middle half advertise $189K to $265K. Pay by field is in the table above.\nWhere is the official Hover careers page? Hover publishes its jobs on hover.to. The 13 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Hover is real? Check that the role is on hover.to, where Hover publishes its openings, and apply only there. A recruiter who writes from an unrelated address, moves the talk to a messenger at once or asks for money or documents before a contract is a warning sign; the job offer safety page lists the checks.\nAre there remote jobs at Hover? None of the 13 open jobs at Hover are listed as remote at the moment. Remote roles appear here as soon as employers post them.\nHow do I apply for jobs at Hover? Open a job and press “Apply on company site”. You go straight to the employer's own careers page and apply there. Jobs Every Hour needs no account and charges nothing for applying.\n\nClosed jobs at Hover\n\n* H Sales Development Manager, Construction Hover · new_york $190K - $234K Closed Gong Prospecting 2w\n* H Customer Experience Manager Hover · san_francisconew_york $112K - $139K Closed Intercom Customer service 6w\n* H Sales Development Representative (SDR) Hover · new_york $63K - $78K Closed Gong Clay CRM 7w\n* H Senior Customer Experience Operations Manager Hover · san_francisconew_york $135K - $167K Closed Senior AI agents CSAT Intercom 3mo\nWork at Hover? Link your careers page to this list\nThree ways, simplest first. Each one stays up to date by itself, because this page is re-read from your careers page every hour."
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/hover",
+    "title": "Hover jobs — 13 open roles",
+    "excerpts": [
+     "Home / Companies / Hover\nEmployer\n\nJobs at Hover\n\nSoftware and data 13 open roles board last read November 22, 2026\n* \n\nSenior Engineering Manager, Property Scope\n\nhover.to san_francisco $227,000–$280,000 4 days ago\n* \n\nSenior Enterprise Marketing Manager (ABM)\n\nhover.to san_francisconew_york $179,000–$220,000 4 days ago\n* \n\nSenior Enterprise Account Executive, Insurance\n\n...\n\nhover.to san_francisco $168,000–$208,000 3 months ago\n\nSearch every one of these at once\n\nDescribe the job you want in one sentence. We read these boards live, rank every match against what you wrote, and you keep the good ones on a board you track.\nTry a search\njob-boards .io\nOpenings are pulled from public company job-board APIs. Companies · FAQ · Privacy · Terms"
+    ]
+   },
+   {
+    "url": "https://hover.to/careers?team=Data",
+    "title": "Hover | Careers & Job Opportunities",
+    "excerpts": [
+     "Careers Life at Hover Interview\n\nBuild your future\n\nWe’re looking for creative thinkers and doers to join us as we transform home improvement for everyone.\nView open roles Learn about us\nPlay Video\nPlay\nVideo description: A video depicting Hover employees engaged in day-to-day activities inside Hover's San Francisco office.\n\nWe’re driven by our values We’re driven by our values\n\n...\n\nRoles\n\nAll departments Engineering Customer Success Marketing Finance Business Operations & Growth Design People Revenue Operations & Strategy Sales Product All departments\nAll locations San Francisco/New York San Francisco Remote (US) New York All locations\n\nNo jobs found\n\nWe don’t have any openings that match your search right now. Try adjusting the filters or check back soon—new roles are added regularly.\n\nSenior Software Engineer, 3D & Measurements\n\nSenior Security Software Engineer\n\nCustomer Success Manager\n\n...\n\nWe're dedicated to assembling a team of collaborative and driven individuals. Our hiring philosophy and rigorous interview process ensure we find the best talent to uphold our standards.\nApply now\n* Portrait of Hover employee, Catherine\n\nCatherine Murrell\n\nRecruiting Coordinator\n* Portrait of Hover employee, Josephine\n\nJosephine Nguyen\n\nPrincipal Recruiter\n* Portrait of Hover employee, Riley\n\nRiley Hutchinson\n\nPrincipal Recruiter\n* careers-brandon-3\n\nBrandon Sligh\n\nHead of Talent"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/senior-enterprise-account-executive-insurance-hover-2347830",
+    "title": "Senior Enterprise Account Executive, Insurance at Hover · TalentApply",
+    "excerpts": [
+     "All jobs\nH\n\nSenior Enterprise Account Executive, Insurance\n\nHover\nsan_francisconew_york Posted Nov 17, 2026\nFull-time\nApply on TalentApply\n\nAbout this role\n\nHover helps people design, improve, and protect the properties they love. With proprietary AI built on over a decade of real property data, Hover answers age-old questions like “What will it look like?” and “What will it cost?”"
+    ]
+   },
+   {
+    "url": "https://hover.to/job-posts/8003885",
+    "title": "Senior Security Software Engineer",
+    "excerpts": [
+     "Hybrid roles at Hover\n\nHover has Hubs in San Francisco and New York City, where we expect that all employees living within a 50-mile radius of our offices will come into their local Hover office at least three times a week to build rapport and foster organic connection. We are considering remote candidates for this role.\nThe US base salary range for this full-time position is $139,000 - $239,000 annually. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all applicable US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n#LI-JN1 #LI-Hybrid\n\nApply for the role\n\nSenior Security Software Engineer – Remote (US) – Engineering\nPlease submit resume in PDF Format"
+    ]
+   }
+  ],
+  "decision_id": "decisions_806a32471d76bf1d9ce69bbddc0db3ea"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Aikido",
+  "website": "https://aikido.dev",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aikido",
+   "website": "https://aikido.dev",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.683,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9986577608945892
+   }
+  },
+  "usage": {
+   "input_tokens": 6136,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.aikido.dev/blog/aikido-funding-series-b",
+    "title": "Aikido Security Raises $60M at a $1B valuation",
+    "excerpts": [
+     "description: Aikido announces $60M Series B funding at a $1B valuation, accelerating its vision for self-securing software and continuous penetration testing. title: Aikido Security Raises $60M at a $1B valuation image: cdn.prod.website-files.com/642adcaf364024654c71df23/6967a6500df1fae8a70d3f88_Group%202147256235.png\n\nJanuary 14, 2026\n\nFrom “No Bullsh*t Security” to $1B: We Just Raised Our $60m Series B\n\nToday, we’re excited to announce Aikido has raised a $60M Series B at a $1B valuation, led by Tom Stafford at DST Global, with participation from PSG Equity, Singular, Notion Capital, and others.\nIt’s a big milestone for Aikido. And a meaningful one for Europe; we’re one of the fastest cybersecurity companies to reach unicorn status globally, and the fastest ever in Europe.\nCheck out our video announcement here.\n\nFrom \"No Bullsh*t Security\" to $1B in 3 years\n\n...\n\nIntroducing Self-Securing Software\n\nThe next chapter is about self-securing software. Not security as a reactive activity with dashboards and manual weeks long testing. Rather, software that can secure itself on demand.\nOur first major step towards this future was the recent release of Aikido Attack, AI penetration testing that delivers hacker creativity at machine speed.\n\n...\n\nRead more\n{\n  \"@context\": \"schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"aikido.dev/blog/aikido-funding-series-b\"\n  },\n  \"headline\": \"From “No Bullsh*t Security” to $1B: We Just Raised Our $60m Series B\",\n  \"image\": \"cdn.prod.website-files.com/642adcaf364024654c71df23/6967a664fbf75e493b40d279_Group%202147256230.png\",  \n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Madeline Lawrence\",\n    \"url\": \"linkedin.com/in/madelinelawren/\"\n  },  \n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Aikido Security\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"cdn.prod.website-files.com/642adcaf364024552e71df01/642adcaf364024443a71df7a_logo-full-dark.svg\"\n    }\n  },\n  \"datePublished\": \"Jan 14, 2026\",\n  \"dateModified\":\"2026-08-12T14:43:44.294Z\""
+    ]
+   },
+   {
+    "url": "https://www.notioncapital.com/portfolio/aikido-security",
+    "title": "Aikido Security - Notion portfolio",
+    "excerpts": [
+     "Aikido Security\n\nThe leading cyber security platform built for developers and security teams.\nSector:\nCybersecurity\nFounded:\n2022\nFirst Invested:\n2023\nHeadquarters:\nBelgium\nFull name:\nURL:\naikido.dev\nSector:\nTarget Market:\nCareers at Aikido Security\nProfiles\nFacebook Linkedin X\nAikido Security is one of the world’s leading and fastest-growing cyber security companies. Founded in 2022, it has its European headquarters in Ghent, Belgium, and its US headquarters in San Francisco.\nAikido was founded by Willem Delbare (CEO and CTO), Roeland Delrue (COO), Felix Garriau (CMO) and Madeline Lawrence (CGO). Willem previously co-founded Teamleader CRM, Futureproofed Cities and Officient.\nNotion Capital first invested in 2023, co-leading Aikido’s €5 million seed round with Connect Ventures. It also took part in the $17 million Series A in May 2024 and the $60 million Series B in January 2026. Kamil Mieczakowski, a General Partner at Notion Capital, is the sponsoring partner.\nAikido’s platform combines security for code, cloud systems and running applications with attack testing. Built for software developers and security teams, it finds problems in code, open-source dependencies, cloud set-ups and running applications. It cuts false alerts and proposes or makes fixes, and its products share context across code, cloud and running applications.\nLed by:\nWillem Delbare\n,\nCEO & CTO\nWillem is a serial SaaS entrepreneur with multiple successful exits."
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/technology/belgian-cybersecurity-startup-aikido-hits-unicorn-status-with-new-funding-round-2026-01-14",
+    "title": "Belgian cybersecurity startup Aikido hits unicorn status with new funding round | Reuters",
+    "excerpts": [
+     "By Supantha Mukherjee\nJanuary 14, 2026 7:08 AM EST Updated January 14, 2026\nIllustration shows words \"Cyber Security\\\nFigurines with computers and smartphones are seen in front of the words \"Cyber Security\" in this illustration taken, February 19, 2024. REUTERS/Dado Ruvic/Illustration Purchase Licensing Rights , opens new tab\nSTOCKHOLM, Jan 14 - Belgium's Aikido Security has raised $60 million from investors led by tech-focused ​private equity firm DST Global at a ‌valuation of $1 billion, the cybersecurity startup said on Wednesday, making it among Europe's first new unicorns of 2026."
+    ]
+   },
+   {
+    "url": "https://www.heliad.com/highlights/heliad-invests-in-aikido-to-drive-the-future-of-self-securing-software",
+    "title": "Heliad invests in Aikido to drive the future of self-securing software | HELIAD Hightlights",
+    "excerpts": [
+     "Our Heroes Our Heroes Our Power Our Power Our Story Our Story Our Team Our Team Our Highlights Our Highlights\nInvestor Relations\nNewsroom\n\nHeliad invests in Aikido to drive the future of self-securing software\n\nPublished\nOctober 20, 2026\n|\nUpdated\nOctober 20, 2026\nFrankfurt am Main, January 14, 2026 – Heliad has announced its participation in Aikido’s USD 60m Series B funding round. Led by DST Global, the round values the company at USD 1 billion, marking a historic milestone: Aikido is now one of the fastest cybersecurity companies globally to reach unicorn status.\nGrowth Story: From “no bullsh*t security” to $1B in 3 years In an industry traditionally dominated by Palo Alto and Tel Aviv, Aikido has emerged as a rare European champion. By rejecting complex, analyst-focused tools in favor of a developer-first approach, the company has grown from a challenger brand to a category leader in just three years. This rapid ascent is backed by proven traction:\n* Hypergrowth: Achieved 5x revenue growth and 3x customer growth.\n* Global Scale: Trusted by 100,000+ teams globally.\n* Industry leaders trust Aikido: Trusted by Premier League, Soundcloud, Niantic, Visma, Revolut, n8n, Legora, Tines and many more.\nCore Insight: Security as Engineering Aikido is redefining the sector by treating security as an engineering discipline. Instead of acting as a compliance hurdle, the platform integrates directly into the development lifecycle, empowering builders to ship secure code without slowing down.\nProduct Vision: Self-Securing Software With the launch of Aikido Infinite, the company is introducing the next frontier: self-securing software. As AI and autonomous agents reshape how code is built, Aikido provides the critical infrastructure to ensure software can secure itself in real-time.\nAbout Heliad\n‍ Heliad is a multi-stage investment company based in Frankfurt and Berlin."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aikido/__xQ2U4WYMnhUY7OwCBzy1vKkt86W3WYGS5C0LXCvrWsw",
+    "title": "Aikido - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website aikido.dev/\nSocial X\nEmail ID *****@aikido.dev\nKey Metrics\nFounded Year\n2022\nLocation\nGhent, Belgium\nStage\nSeries B\nTotal Funding\n$84.5M in 4 rounds\nLatest Funding Round\nSeries B, Jan 14, 2026, $60M\nPost Money Valuation\n$1B as on Jan 14, 2026\nInvestors\nDST Global & 18 more\nRanked\n7 th among 157 active competitors\nEmployee Count\n333 as on Sep 30, 2026\nInvestment & Acquisitions\nCyberly AI & 3 more\nSimilar Companies\nSnyk & 171 more\nView Aikido's full profile"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/aikido/financials",
+    "title": "Aikido Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nAikido company logo\n\nAikido\n\nAnalyst Briefing Submitted\naikido.dev\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n* Customers\n\nTotal Raised\n\n$84.51M\n\nInvestors Count\n\n24\n\nDeal Terms\n\n2\n\nFunding, Valuation & Revenue\n\n5 Fundings\nAikido has raised $84.51M over 5 rounds .\nAikido's latest funding round was a Series B for $60M on January 14, 2026 .\nAikido's valuation in January 2023 was $10M .\nAikido's latest post-money valuation is from January 2026.\nSign up for a free demo to see Aikido's valuations in January 2026 and more.\n|Date |Round |Amount |Investors |Valuation\n* Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model. | Revenue | Sources\n* 1/14/2026 | Series B | $60M | DST Global , Alychlo , Dovesco , Heliad , Hendrik Isebaert , Ian Thiel , Joris Van der Gucht , Lorenz Bogaert , Mark Coucke , Nik Storonsky , Notion Capital , PSG , Singular , Undisclosed Investors , and vdk bank | $XXM | $X.XXB\n((X.XXx))\n* FY XXXX | 8\n* 5/1/2024 | Series A | $XXM | Subscribe to see more | $XXM | $13M\n* FY 2025 | 10\n* 11/14/2023 | Seed VC | $XXM | Subscribe to see more | $XXM | 0\n* FY undefined | 10\n* 1/19/2023 | Angel | $XXM | Subscribe to see more | $10M | 0\n* FY undefined | 10\n* Other Investors |  | Subscribe to see more | $XXM | 0\nFY undefined |10 |\n* Date | 1/14/2026 | 5/1/2024 | 11/14/2023 | 1/19/2023\n* Round | Series B | Series A | Seed VC | Angel | Other Investors\n* Amount | $60M | $XXM | $XXM | $XXM\n\n...\n\n* First funding | Last Funding | Investor | Rounds | Board Seats | Type | Location\n* 11/14/2023 | 1/14/2026 | Notion Capital | 3\n* Seed VC, Series A (2024), Series B (2026) | Venture Capital | United Kingdom\n* 5/1/2024 | 1/14/2026 | Singular | 2\n* Series A, Series B (2026) | Venture Capital | France\n* 1/14/2026 | 1/14/2026 | Ian Thiel | 1\n* Series B | Angel Investor (Individual) | Delaware\n* 00/00/0000 | 00/00/0000 | vdk bank | Subscribe to see more | Bank | Belgium\n* 00/00/0000 | 00/00/0000 | Heliad | Subscribe to see more | Venture Capital | Germany\n* First funding | 11/14/2023 | 5/1/2024 | 1/14/2026 | 00/00/0000 | 00/00/0000\n* Last Funding | 1/14/2026 | 1/14/2026 | 1/14/2026 | 00/00/0000 | 00/00/0000\n* Investor | Notion Capital | Singular | Ian Thiel | vdk bank | Heliad\n* Rounds | 3\nSeed VC, Series A (2024), Series B (2026) |2\nSeries A, Series B (2026) |1"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/aikido",
+    "title": "Aikido — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Aikido\n\nAikido\n\nformerly Aikido Security\nSecure everything, compromise nothing\nSave\nFollow\nAikido is an artificial intelligence company in Ghent, Belgium, founded in 2022. It has raised $101.5M across 5 rounds, most recently a $60.0M Series B in January 2026.\nArtificial Intelligence Cybersecurity DevOps Developer Tools\nShare Claim or update this profile Report data issue\nHeadquarters Ghent\nEmployees 51–200\nFounded 2022\nBusiness Model B2B\nWebsite aikido.dev\nTotal Funding $101.5M\nLast Round $60.0M Series B Jan 2026\nRounds 5\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 5 funding rounds and 5 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nAikido Security is a unified developer-first security platform that enables engineering teams to secure their code, cloud infrastructure, and runtime environment from a single system. The platform covers SAST, SCA, IaC scanning, secrets detection, CSPM, container scanning, DAST, and continuous penetration testing with AI-powered auto-fix capabilities. Founded in Ghent, Belgium in 2022, Aikido reached unicorn status in January 2026 with a $60M Series B at a $1B valuation led by DST Global.\nLinkedIn X (Twitter) GitHub\n\nFunding History\n\nData from Indexed.vc · Updated September 10, 2026 · Cite\nSeries B Series B Jan 2026\n$60.0M\nJan 2026\n\n4 moreevents\n\n* Series A 2024 1 investor\n* Seed 2023 2 investors\n* Series A 2023\nFunding: Pre-Seed through Series B. Amounts, valuations, and investors where available.\nCreate Free Account\n\nInvestors\n\nNotion Capital Lead 2 rounds DST Global Lead 1 round Singular Lead 1 round Connect Ventures Lead 1 round PSG 1 round\n\nTech & App Stack\n\n12 technologies & apps tracked\nEvery product and vendor across these categories, with where each signal came from.\n* Engineering & DevOps ×3\n* Other ×3\n* Backend ×2\n* Productivity & Collaboration ×2\n* Cloud/Infrastructure ×1"
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/aikido",
+    "title": "Aikido — Funding, Investors & Team | Seedtable",
+    "excerpts": [
+     "Seedtable\nSearch… ⌘K Companies Investors Rankings\n🌐 Set market\nSign In\nAikido logo\n\nAikido\n\nVerified by Seedtable Editors\n#1 startup in Ghent of 86 #2 startup in Belgium of 510 #33 in Cybersecurity of 878\n🇧🇪 Ghent , Belgium Cybersecurity · SaaS & Cloud    70views · 60d Updated 2 Sept 2026\nAikido is a cybersecurity platform for developers, founded in 2022. It raised a $60M Series B in January 2026, from investors including PSG, Notion Capital and Connect Ventures.\n75 Seedtable Score\n0\n0votes\nFollow 17followers\nSave to list\nMore\nFunding Stage Series B View latest round\nTotal Funding\n82.0M USD\nView funding history\nEst. Revenue $36M – $82M ↗ How we estimate this Employees 256 ↗ Founded 2022 ↗ View source\n* Signals 8\n* Funding Rounds 3\n\n...\n\n* At an event 1mo ago\nAikido Security is sponsoring HumanX Europe Amsterdam 2026 in Amsterdam, Netherlands, Sep 2026\nEvent HumanX Europe Amsterdam 2026\nRole Attendee\nDates 22 Sept 2026 – 24 Sept 2026\nWhere Amsterdam, Netherlands\nSponsoring or exhibiting at an upcoming event — a warm-intro window. See their events ↓\n* Well-funded & hiring 8mo ago\nAikido raised $60M in Series B and is hiring (77 open roles)\nOpen roles 77 live postings\nLast raise 60.0M USD Series B\nRaised 14 Jan 2026\nRaised in the last 12 months and hiring now — the safe bet. See the roles ↓\n\n...\n\nTimeline, Key Events and Funding Rounds (3)\n\n* Stage | Key Investors | Amount | Date\n* Seed | — | 5.0M USD | Nov 2023\n* News coverage (1)\n* TechCrunch · 1 May 2024\nBelgium's Aikido lands $17M Series A for its 'no BS' security platform aimed at developers\n* The Ghent security platform raised a $17m Series A led by Singular with Notion Capital and Connect Ventures, following a $5m seed in November 2023 and taking total raised to $22.5m. Founded by Willem Delbare (CTO), Roeland Delrue (CRO/COO) and Felix Garriau (CMO). |  |  | \n* Series A | Singular Lead , Connect Ventures , Notion Capital | 17.0M USD | 1 May 2024\n* News coverage (1)\n* TechCrunch · 1 May 2024\nBelgium's Aikido lands $17M Series A for its 'no BS' security platform aimed at developers\n* The Ghent security platform raised a $17m Series A led by Singular with Notion Capital and Connect Ventures, following a $5m seed in November 2023 and taking total raised to $22.5m. Founded by Willem Delbare (CTO), Roeland Delrue (CRO/COO) and Felix Garriau (CMO). |  |  | \n* Series B | DST Global Lead , Singular Lead , Connect Capital +5 more | 60.0M USD | 14 Jan 2026\n* News coverage (3)\n* aikido.dev\naikido.dev/blog/aikido-funding-series-b\n* GlobeNewswire · 14 Jan 2026\nAikido Security Raises $60 Million Series B at $1 Billion Valuation to Lead Software Security\nAikido (Belgium) raised $60m Series B at $1bn valuation led by DST Global, with PSG Equity, Notion Capital and Singular participating.\n* SiliconANGLE · 14 Jan 2026\nAikido Security raises $60M Series B at $1B valuation to unify application security\nConfirms $60m Series B led by DST Global at unicorn valuation. | | | |\nRegister free to see all 3 funding rounds\n\nInvestors & Ownership\n\n8 investors\nOwnership modelled from 2 priced rounds — how much went in, at what valuation, and who was in each round. Estimates, not a filed cap table.\nSingular ~18% DST Global ~6.3% Connect Ventures ~5.8% Founders, staff & unrecorded ~56%\n* Investor | Rounds | Est. in | Est. stake\n* Singular Led 2 rounds Corporate VC · in from Series A (1 May 2024) | 2 | ~$25M | ~18%\n* DST Global Led a round VC · in from Series B (14 Jan 2026) | 1 | ~$15M | ~6.3%\n* Connect Ventures Investor · in from Series A (1 May 2024) | 2 | ~$8M | ~5.8%\nRegister free to see who owns Aikido\nAll 8 investors, the round-by-round walk and who could back them next\n\n...\n\nFind more like this\nPanaseer 51 Godalming, United Kingdom 126 Series B Cybersecurity SaaS & Cloud Also backed by Notion Capital Bitwarden 52 Santa Barbara, United States Series B Cybersecurity SaaS & Cloud Also backed by PSG Metomic 54 London, United Kingdom 27 Series A Cybersecurity SaaS & Cloud Also backed by Connect Ventures Adaptive Security 79 New York, United States 51–200 Series B Cybersecurity SaaS & Cloud Cyble 61 Cupertino, United States 233 Series B Cybersecurity SaaS & Cloud BlackWall 64 Tallinn, Estonia 51–200 Series B Cybersecurity SaaS & Cloud\n\nDetails\n\nLast Funding Date 14 Jan 2026\nLast Funding Amount 60.0M USD\nStatus active\nData Source Seedtable Editors\n\nRanking over time"
+    ]
+   },
+   {
+    "url": "https://psgequity.com/news/aikido-security-announces-60m-series-b-investment-with-participation-from-psg-equity",
+    "title": "\n                        Aikido Security announces $60m Series B investment, with participation from PSG Equity | PSG\n        ",
+    "excerpts": [
+     "2. Article\nPress Release\n\nAikido Security announces $60m Series B investment, with participation from PSG Equity\n\nJanuary 14th, 2026\nAikido Security announces $60m Series B investment, with participation from PSG Equity\nFunding to accelerate global expansion, and advance Aikido’s vision for self-securing software\nBrussels and London – 14 January 2026 – Aikido Security today announced its $60m Series B funding round led by DST Global with participation from PSG Equity, a leading growth equity firm that partners with software and technology-enabled services companies.\nFounded in 2022 in Ghent by Willem Delbare, Roeland Delrue and Felix Garriau, Aikido builds developer-first security products designed for how modern software is built and released. Aikido helps teams continuously reduce real, exploitable risk without slowing down development, by embedding security directly into engineering workflows and automating testing, validation, and remediation.\nThe funding will support Aikido’s next phase of growth, including continued product innovation, international expansion, and investment in top engineering and go-to-market talent. The round also deepens PSG Equity’s partnership with Aikido, supporting the rollout of developer-first, AI-native security across PSG Equity’s portfolio of more than 160 leading software companies."
+    ]
+   },
+   {
+    "url": "https://roundos.ai/funding/deals/aikido-aikidodev-2026-01-14",
+    "title": "Aikido raises $60m Series B at $1bn valuation | RoundOS",
+    "excerpts": [
+     "Funding\nRounds Companies Investors Digests Research\nWeekly digest by email\nFunding / Rounds / Aikido · Series B\nSeries B · Cybersecurity\n\nAikido raises $60m Series B at $1bn valuation\n\nDST Global led Aikido’s $60 million Series B, with participation from PSG Equity, Singular and Notion Capital.\nPublished Oct 4, 2026 Updated Oct 16, 2026 By RoundOS Funding desk\nAnnounced Jan 14, 2026\n$60M Series B\nReported in USD\nFinancing equity\nStage group Series B\nCountry Belgium\nSectors Cybersecurity · Developer tools\n\nInvestors\n\nDST Global Role not disclosed\nNotion Capital Role not disclosed\nPSG Equity Role not disclosed\nSingular Role not disclosed\nAikido Company profile · 1round →\n\nFinancing and company context\n\nThe January financing followed a year in which Aikido reported fivefold revenue growth and nearly threefold customer growth. Those are company-reported operating figures; the $1 billion valuation is separate from the capital raised.\nThe round backs the next stage of the Belgian security company’s development as software teams seek to manage security alongside faster release cycles. Its developer-led adoption model provides context for the growth reported at the announcement.\n\nFunding history\n\nJan 14, 2026 Series B · This round $60M\n\nSources\n\n1. aikido.dev ↗\n2. tech.eu ↗\n\nSimilar rounds"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4f9abda17a33a685a02f39031ef790da"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Auterion",
+  "website": "https://auterion.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Auterion",
+   "website": "https://auterion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.563,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.09732519548261308
+   }
+  },
+  "usage": {
+   "input_tokens": 4417,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://auterion.com/",
+    "title": "Auterion | The leading platform for autonomous systems",
+    "excerpts": [
+     "Nemyx VLS\nA modular launcher for high-volume commercial drones, strike drones and interceptors from multiple manufacturers. One point of launch for an evolving fleet.\nDiscover Nemyx VLS Get in touch with our team\nLong Range One Way Attack\n\nScalable Deep Strike Capability\n\nAuterion’s Long Range One Way Attack capability delivers precision effects at distances of up to 1,000 miles and combines combat-tested hardware with Auterion’s open, software-defined autonomy stack to deliver resilient, scalable strike capability.\nDiscover Long Range\n\n...\n\nSwarm autonomy. Built on AuterionOS. Scalable, mission-focused.\nLearn more about Auterion Nemyx Get in touch with our team\nSkynode X\n\nAutonomy. Integrated.\n\nReady to deploy.\nSkynode X is the fastest path from airframe to autonomous operations with the Auterion platform. One tightly integrated compute and autopilot system for mission planning, real-time video, fleet operations, and continuous flight analytics. Built for teams that need reliable autonomy — not another stack to assemble. Deploy smarter workflows, stream data live, and close the loop with cloud-based insights and predictive maintenance.\nStart flying autonomous\nExplore AI Node for Skynode X\nAuterionOS\n\nThe operating system for autonomous robots.\n\nAuterionOS runs onboard and connects your entire fleet. Vendor-independent by design, built on open standards, and ready for continuous deployment in the field.\nDiscover AuterionOS\nAuterion Suite\n\n...\n\nUse cases\n\nMapping\n\nThe connected platform for powerful mapping.\n\nInspection\n\nScale critical infrastructure inspection\n\nUser types\n\nGovernment Services\n\nTrusted and flexible automated systems for NDAA-compliant government use\n\nDrone Manufacturer\n\nFuture-proof production by choosing the leading operating system\nContact us\n\nRequest a demo, quote or any other question about the Auterion platform\n\nSales\n\nGet pricing and product information.\nContact Sales\nDefense Innovation Unit\n\nNominated by the US Government as the standard for its future drone program\n\nRead the announcement\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/company/",
+    "title": "Company | Auterion",
+    "excerpts": [
+     "Accelerating global adoption of autonomous robotics\n\nAbout Auterion\nAuterion is creating the connected operating system to enable the next significant evolution in computing\nSee all Open positions\n\nWe are shifting to network-centric operations for autonomous systems. We are creating Autonomous Computing\n\nWe’ve been leaders in an open source movement for more than a decade.\n\nAuterion’s cutting-edge operating system for autonomous computing empowers a diverse range of autonomous robots to perform high-risk to mundane tasks, deliver goods, and aid in life-saving missions.\nOur industry-leading software drives the adoption of robotic fleets and is recognized by the U.S. government as the future standard for its drone program.\n\nJoin the Auterion movement and experience the power of next-generation computing.\n\nQuick facts"
+    ]
+   },
+   {
+    "url": "https://auterion.com/company/legal",
+    "title": "Legal | Auterion",
+    "excerpts": [
+     "* Product\n* AuterionOS\n* Skynode\n* Auterion Nemyx\n* Nemyx VLS\n* Long Range\n* Partners\n* News\n* Company\n* About\n* Press\n* Code of ethics\n* Legal\n* Contact\n* Careers\nContact Careers\nCompany\n\nLegal\n\nWelcome to our legal documents page. Here, you can find all of our important legal documents in one place.\n\nFor all customers\n\nProduct Licensing and Sales Agreements\n\nh\n\nEU Terms and Conditions - Auterion GmbH\n\nThese terms govern contracts for Auterion products and services entered into with Auterion GmbH by business customers.\nh\n\nU.S. EULA - Auterion Inc.\n\nThis agreement governs end users’ rights, obligations, and restrictions when using Auterion software licensed by Auterion Inc.\nh\n\nU.S. OEM Terms and Conditions -Auterion Inc.\n\n...\n\nAuterion Suite Terms of Service\n\nh\n\nAuterion Suite Terms of Service\n\nThese terms will govern our relationship with you when using the Auterion Suite.\nContact us\n\nRequest a demo, quote or any other question about the Auterion platform\n\nSales\n\nGet pricing and product information.\nContact Sales\nAuterion\n\nProduct\n\n* Nemyx\n* Nemyx VLS\n* Long Range\n* AuterionOS"
+    ]
+   },
+   {
+    "url": "https://auterion.com/drone-ndaa-compliance-with-auterion",
+    "title": "NDAA compliance with Auterion | Auterion",
+    "excerpts": [
+     "NDAA Compliance with Auterion\n\nNDAA compliant products\n\nAuterion and its ecosystem partners provide enterprise and government customers with the following products compliant with the National Defense Authorization Act for Fiscal Year 2021\nHYBRID VTOL\n\nVector™\n\nVector is a flexible Hybrid Vertical Take-Off and Landing (VTOL) sUAS that provides an endurance of 120 minutes and a 15 km radio link range enabled by a military grade encrypted mesh IP data link. Automated precision take-off and landings are standard with Vector, requiring only a single operator utilizing a hand-controlled GCS.\nTRICOPTER\n\nScorpion™\n\nBy removing the wings and tail from Vector, and attaching a separate set of booms and props, the system transforms into a tricopter configuration. This is optimal for dynamic urban environments that required a combination of maneuverability and hover Scorpion has an endurance of 45 minutes and also has a radio link range of 15 km.\nLIGHT, RUGGED, PORTABLE\n\n...\n\nIntegrated flight controller, mission computer and connectivity with U.S. Government certifications, hardening, and extensions.\nAs a US Government certified vendor, we design, assemble and support Skynode in the USA. It is fully compliant with National Defense Authorization Act.\n\nAuterion and NDAA\n\nFor more information about our NDAA statement or to request an official NDAA-compliance letter, fill out the form and get in touch with us:\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/privacy-notice",
+    "title": "Privacy notice | Auterion",
+    "excerpts": [
+     "Privacy notice\n\nWhen you apply for a job through this site, the personal data contained in your application will be collected by Auterion Ltd. (“Controller”, “we, “our ”us“, ”Auterion“), which is located at Giesshübelstrasse 40, 8045 Zürich and can be contacted by email at talent@auterion.com .\nController’s data protection officer is Aster Wapperom who can be contacted at gdpr@auterion.com .\n\n...\n\nUnder the GDPR, you have the right to request access to your personal data, to request that your personal data be rectified or erased, and to request that processing of your personal data be restricted. You also have to right to data portability. In addition, you may lodge a complaint with an EU supervisory authority.\n\nGet in touch for a demo,\n\nquote or any other question about the Auterion platform\nRequest a demo\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/?source=himalayas.app",
+    "title": "Auterion – Unifying a workforce of autonomous robots",
+    "excerpts": [
+     "Auterion Ecosystem\n\nAuterion unifies a workforce of autonomous robots for the largest selection of applications and use cases. Enable your fleet with the Auterion platform and benefit from the network effects of an ecosystem of integrated solutions.\nAuterion Skynode X\nAuterion Skynode S\nView available drones and robots\n\nAuterion Ecosystem\n\nAuterion unifies a workforce of autonomous robots for the largest selection of applications and use cases. Enable your fleet with the Auterion platform and benefit from the network effects of an ecosystem of integrated solutions.\nAuterion Skynode X\nView available drones and robots\nMenu\nBy User Type\nby Use Case\nby Industry\n\n...\n\nJan 19, 2026\nFLORIDA / ARLINGTON, VA (13 January 2026) – Auterion, the leading swarm prime, today announced a decisive breakthrough in modern warfare, successfully executing a live-fire combat drone swarm strike at a U.S. military range in Florida. The operation was observed by...\nAuterion Performs World’s First Multi-Manufacturer Swarm Strike Demonstration"
+    ]
+   },
+   {
+    "url": "https://auterion.com/product/",
+    "title": "Product | Auterion",
+    "excerpts": [
+     "Product Overview\n\nEverything you need to deploy autonomy at scale\n\nAuterion turns individual vehicles into a unified robotic fleet.\nOne platform to manage aircraft, ground systems, payloads, data, and applications. One architecture to integrate partners, sensors, and enterprise software. One secure foundation for continuous capability upgrades.\nThe result: lower cost, higher operational tempo, and a force multiplier for your organization.\nAt Auterion, we are on a mission to empower businesses with the technology they need to streamline operations and stay ahead of the competition. Our cutting-edge technology is designed to power, connect, and control autonomous robotic systems that can take on repetitive, precise, or dangerous tasks.\n\nIntroducing Auterion Nemyx?\n\nPushing the boundaries of autonomous drones\n\nLearn more about Auterion Nemyx\nNemyx turns autonomous drones into a single, coordinated combat force. By linking drones into a resilient swarm, it amplifies the operator’s effectiveness, reduces workload, and ensures mission success—even in the most contested environments. This technology transforms drones from isolated tools into a connected, battle-ready system\n\n\n...\n\nLargest network of autonomous robots\n\nWe unify a workforce of autonomous systems that are connected to the same network and work together seamlessly.\nBenefit from the same end-to-end experience and workflows with any robotics system, whether it is a multirotor, fixed-wing, VTOL or unmanned ground vehicle.\nLearn more about our ecosystem\n\nThe complete software\n\nstack for your robotics system\nAt Auterion, we are dedicated to helping businesses streamline operations and stay ahead of the competition. We provide the cutting-edge technology that powers, connects and controls autonomous robotics systems that can take on repetitive, precise, or dangerous tasks.\nWhether implementing autonomous delivery vehicles to establish new delivery services, deploying autonomous inspection systems to facilitate new maintenance processes, or reallocating human labor to more high-value tasks, we help our customers maximize the use of autonomous systems.\nBy leveraging our platform, you can enhance your operations and improve efficiency while reducing task completion time and costs.\nAutomate repetitive tasks, reduce completion time, deliver data where it is needed with seamless integration into your existing workflows, and consistently increase the quality of your work.\nOur technology also mitigates liability by enabling robots to operate in environments that put human workers at risk.\nAuterionOS\n\nThe operating system for autonomous robots.\n\nAuterionOS runs onboard and connects your entire fleet. Vendor-independent by design, built on open standards, and ready for continuous deployment in the field.\n* Ship new capabilities as apps.\n* Automate complex workflows.\n* Deliver a consistent user experience across every vehicle.\nFrom a single drone to a global fleet — one platform, one architecture.\nDiscover AuterionOS\nAuterion Suite\n\n...\n\nPlan, execute, and monitor operations from a single application — whether you’re flying one drone or coordinating a global fleet.\nStandardized mission workflows ensure repeatable outcomes across platforms and teams. The same environment. The same tools. Anywhere you operate.\nBuilt for real operations: reliable execution, live situational awareness, and seamless handoff between field and command center.\nDiscover Mission Control\n\nAPIs\n\n...\n\nIntegrations\n\nOur open platform gives the flexibility to continuously expand our solutions with more hardware, software or service integrations to benefit the largest selection of applications and use cases. Benefit from the network effects of an ecosystem of integrated solutions.\nContact us\n\nRequest a demo, quote or any other question about the Auterion platform\n\nSales\n\nGet pricing and product information.\nContact Sales\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/auterion-and-project-q-connect-auterionos-and-hydris-to-advance-open-defense-architectures-and-enhance-mission-capabilities/",
+    "title": "Auterion and Project Q advance open defense architectures through AuterionOS and HYDRIS integration | Auterion",
+    "excerpts": [
+     "Press-release • Product\n\nAuterion and Project Q advance open defense architectures through AuterionOS and HYDRIS integration\n\nOctober 19, 2026\nMunich/Berlin – October 19, 2026 – Auterion and Project Q, two European defense technology companies built around open architectures, have completed the first milestone in their partnership under a Memorandum of Understanding (MoU) signed in August 2026.\nThe two companies have connected Auterion's open and secure software stack for autonomous unmanned systems, including AuterionOS and Auterion Mission Control (AMC), with HYDRIS, Project Q's open integration and orchestration layer for connected operations. The integration connects AMC and HYDRIS in a seamless, bidirectional data exchange, feeding track data into Auterion's mission environment while returning operational information from Auterion-powered unmanned systems to HYDRIS.\nThis creates a shared, multi-vendor operational picture in which sensors, unmanned systems and other connected assets can work together without locking users into a single vendor ecosystem.\n\"What makes working with Auterion so exciting is how closely their philosophy and vision match ours,” said Leonard Wessendorff, CEO and Co-Founder of Project Q.\n\n...\n\nSensor detections, drone positions and tasking commands pass between AMC and HYDRIS in both directions, without either company having to redesign its own system.\nAbout Auterion\nAuterion is the global leader in open, vendor-agnostic operating systems for autonomous drones and robotic systems. Auterion has a global footprint in Arlington, VA and Munich, Germany. Auterion's technology powers unmanned systems for defence customers including the U.S. Department of War, UK Ministry of Defence, German Bundeswehr, and the Armed Forces of Ukraine.\nAbout Project Q\nProject Q is a European defence tech company with offices in Munich and Berlin. We develop integration infrastructure for modern security and defence ecosystems and connect sensors, unmanned systems, command and mission systems, and other capabilities for armed forces, security agencies, and critical infrastructure operators. To do this, we rely on HYDRIS, our proprietary open-source integration and orchestration solution. HYDRIS brings together commercially available (COTS) technologies, data sources, and existing legacy systems into a single operational environment. Through open standards, AI-powered data processing, edge computing, and distributed operations, HYDRIS provides a vendor-neutral foundation for resilient and technologically sovereign operations.\nAuterion Torben Gosau Kekst CNC +49 160 969 435 17 auterion@kekstcnc.com\nProject Q Manja Domack Head of Public Affairs & Communications +49 151 726 331 54 mdomack@project-q.ai\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/products",
+    "title": "Product | Auterion",
+    "excerpts": [
+     "Introducing Auterion Nemyx?\n\nPushing the boundaries of autonomous drones\n\nLearn more about Auterion Nemyx\nNemyx turns autonomous drones into a single, coordinated combat force. By linking drones into a resilient swarm, it amplifies the operator’s effectiveness, reduces workload, and ensures mission success—even in the most contested environments. This technology transforms drones from isolated tools into a connected, battle-ready system\n\n\n...\n\nWe unify a workforce of autonomous systems that are connected to the same network and work together seamlessly.\nBenefit from the same end-to-end experience and workflows with any robotics system, whether it is a multirotor, fixed-wing, VTOL or unmanned ground vehicle.\nLearn more about our ecosystem\n\nThe complete software\n\nstack for your robotics system\nAt Auterion, we are dedicated to helping businesses streamline operations and stay ahead of the competition. We provide the cutting-edge technology that powers, connects and controls autonomous robotics systems that can take on repetitive, precise, or dangerous tasks.\n\n...\n\nBy leveraging our platform, you can enhance your operations and improve efficiency while reducing task completion time and costs.\nAutomate repetitive tasks, reduce completion time, deliver data where it is needed with seamless integration into your existing workflows, and consistently increase the quality of your work.\nOur technology also mitigates liability by enabling robots to operate in environments that put human workers at risk.\nAuterionOS\n\nThe operating system for autonomous robots.\n\n...\n\nPlan, execute, and monitor operations from a single application — whether you’re flying one drone or coordinating a global fleet.\nStandardized mission workflows ensure repeatable outcomes across platforms and teams. The same environment. The same tools. Anywhere you operate.\nBuilt for real operations: reliable execution, live situational awareness, and seamless handoff between field and command center.\nDiscover Mission Control\n\nAPIs"
+    ]
+   },
+   {
+    "url": "https://auterion.com/enterprise/suite",
+    "title": "Auterion Suite | Auterion",
+    "excerpts": [
+     "Auterion Suite is a commercial product and must be enabled separately. Auterion products are in their default configuration offline.\n\nAuterion Suite\n\nManage your robotics program from one place\n\nAuterion Suite is the cloud operations center for AuterionOS-powered robots. It turns live telemetry, video and precision geo data into a single view of your commercial fleet - health, maintenance, and operations in real time.\nTry Auterion Suite\nSee pricing\n\nAuterion Suite - subscription for ONLINE services\n\nAuterion Suite is an online service that connects those AuterionOS devices to the cloud: commercial fleet management, predictive maintenance, remote operations and precision GEO data services for your drones and robots\n\nAuterionOS included with every Skynode\n\nEvery Skynode ships with AuterionOS at no additional charge. Your hardware already runs the same open, vendor-independent operating system.\n\nWhat can Auterion Suite do?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fb77dd24f94a92ced2158326d9ee36c3"
+ }
+}

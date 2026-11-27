@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Fundraise Up",
+  "website": "https://fundraiseup.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fundraise Up",
+   "website": "https://fundraiseup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.624,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8887508731766383
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.6382759796756134
+   }
+  },
+  "usage": {
+   "input_tokens": 2932,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fundraiseup.com/careers/4748826005",
+    "title": "Strategic Account Executive | Fundraise Up",
+    "excerpts": [
+     "Account Executives\nLocation\nUSA (EST and CST) - Remote\nApply Now\n\nStrategic Account Executive\n\nAbout Fundraise Up\n\n...\n\n* Partner with Marketing on account-based marketing (ABM) plays to break into and expand target accounts.\n* Hit ARR targets and keep CRM data accurate.\n* Use AI as a default tool, not an experimental one. At Fundraise Up, every team member actively uses AI in their day-to-day work. You will find where AI changes the shape of enterprise selling, from account research to business case building, and grow your fluency as the tools evolve.\n\nSkills and Qualifications\n\n* 7+ years of B2B enterprise tech sales experience, with a track record of closing deals over $250k ARR.\n\n...\n\nExercise caution and ensure the authenticity of emails claiming to be from our company.***\\u003c/sub>\\u003c/span>\\u003c/em>\\u003c/p>\\u003c/div>\",\"datePosted\":\"2026-11-13T14:07:26-05:00\",\"dateModified\""
+    ]
+   },
+   {
+    "url": "https://donutapply.com/companies/fundraiseup/",
+    "title": "Fundraise Up Careers: 20 Open Jobs and Pay (Nov 2026)",
+    "excerpts": [
+     "1. DonutApply\n2. Companies\n3. Fundraise Up\n\nFundraise Up jobs\n\nHiring: 20 open jobs in the US as of November 20, 2026, 14 new in the last 30 days\nFundraise Up is a Brooklyn-based digital fundraising platform that helps nonprofits raise online donations, with AI-driven checkout and peer-to-peer tools.\n* fundraiseup.com\nSee all 20 jobs in DonutApply Free to search. Each job has its full text and the link to apply on Fundraise Up's own site.\n20 open US jobs\nFundraise Up's open US jobs by kind of work\n\nWhat kinds of work\n\n* Product 9\n* Marketing 6\n* Sales 5\n* Data & analytics 2\n* Software engineering 1\n* 4 other kinds 4\nOpen US jobs by the kind of work their title names.\n\n...\n\nFundraise Up has 20 open jobs in the US as of November 20, 2026, most in product, marketing, sales. 14 of them are new in the last 30 days.\n\nHow much does Fundraise Up pay?"
+    ]
+   },
+   {
+    "url": "https://www.remoet.dev/listings/fundraiseup",
+    "title": "Fundraise Up careers and tech stack: no open roles right now | remoet.dev",
+    "excerpts": [
+     "remoet .dev Jobs Companies MCP Market Blog\n3\n\nFundraise Up careers\n\nAI-powered online donation platform that helps nonprofits engage more supporters and grow revenue through optimized checkout experiences.\nVisit website Careers page Your company? Edit this page\n  \nTrack Fundraise Up from Claude, Cursor, Codex, Windsurf\nSign up to track\n\nHiring at Fundraise Up\n\nIs Fundraise Up hiring?\n\nNot right now: no open roles on file. The last open role we saw came down in Oct 2026.\n\nWhat stack did Fundraise Up's recent roles use?\n\nClickHouse, MongoDB and Redis, from the roles it closed in the last 180 days.\nUpdated November 24, 2026.\n\nCompanies hiring on a similar stack\n\n* Braze 50 openroles, MongoDB\n\n...\n\nFundraise Up is a digital fundraising platform for nonprofits. The product runs the donation experience end to end, with AI that right-sizes ask amounts and upgrades donors, plus cards, digital wallets, bank transfers, and non-cash payment methods across 25 language localizations."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/careers/4681723005/",
+    "title": "Vice President, SMB & MM Sales | Fundraise Up",
+    "excerpts": [
+     "Dashboard Sign in Get started\nBack to open roles Apply Now\nBack to open roles\nDepartment\nGrowth\nLocation\nUSA (EST and CST) - Remote\nApply Now\n\nVice President, SMB & MM Sales\n\nAbout Us\n\n...\n\nFundraise Up is seeking a VP of Sales, SMB & Mid-Market to architect and scale a world-class revenue engine for our high-velocity segments. This is an impact-focused leadership position centered on building repeatable, data-driven sales motions that empower nonprofits globally.\n\n...\n\n* Scale and lead a high-growth organization of 15-25 team members including Managers and Account Executives.\n\n...\n\n* Develop and mentor frontline sales managers, building a robust leadership pipeline within the sales organization."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/careers/4718391005/?gh_jid=4718391005",
+    "title": "Senior AI Enablement Engineer | Fundraise Up",
+    "excerpts": [
+     "Senior AI Enablement Engineer\n\nHighlights:\n\n* Location: Georgia, Remote\n* Language: Fluent in English and Russian\n\nAbout Fundraise Up\n\n...\n\nYou will not be building the agentic development platform itself (agent runner, one-shot PR agents, dev containers, orchestration) — a separate team in the same org owns that.\n\nAbout the Role\n\nAs an AI Enablement Engineer, you multiply the output of engineering (and GTM) teams by driving effective adoption of AI-assisted development.\n\n...\n\n* Enablement & coaching — work directly with engineers through 1:1s, pair programming, workshops, office hours, and cohorts to raise their effectiveness with AI-assisted development: prompting, workflow design, and model/tool selection.\n\n...\n\n* Best-practice propagation — capture what works (and what fails) in one team and systematically transfer it: living best-practice guides, prompt libraries, troubleshooting playbooks, and an internal AI knowledge base and skills registry.\n* Scale through champions — stand up and support a network of embedded AI champions so enablement scales past a single person."
+    ]
+   },
+   {
+    "url": "https://hiddenjobs.dev/company/fundraiseup/jobs/senior-ai-enablement-engineer-9048fa6b/",
+    "title": "Senior AI Enablement Engineer | Hidden Jobs",
+    "excerpts": [
+     "Hidden Jobs\nLog In\nAffiliates MCP Set alerts\n← Back to jobs\nOpen application link\nRemote job\n\nSenior AI Enablement Engineer\n\nfundraiseup\nAI Engineer Full-time Permanent Georgia\n\nJob details\n\nNot specified Salary\nGeorgia Eligibility\nSenior Experience\nFull-time Employment\n\nAbout this role\n\nSenior AI Enablement Engineer at fundraiseup. ATS location: Georgia - Remote. Source ATS: greenhouse.io. Highlights: Location: Georgia, Remote Language: Fluent in English and Russian About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, high\nDetected Aug 4, 2026\nLast verified Nov 24, 2026\n\nSimilar Jobs"
+    ]
+   },
+   {
+    "url": "https://remoteotter.com/company/fundraiseup/jobs/remote-senior-machine-learning-engineer-finance_f164e2fe-6213-4ef8-9e79-869fb058e49b",
+    "title": "Senior Machine Learning Engineer, Finance - Fundraiseup | RemoteOtter",
+    "excerpts": [
+     "Remote Otter Logo RemoteOtter\nPost a Job\nSign In Register\n\nSenior Machine Learning Engineer, Finance - Remote\n\nPosted 31 weeks ago\nSoftware Development\nFull Time\nWorldwide\nApply Now\n\nOverview\n\nFundraise Up is seeking a Senior ML Engineer with over 5 years of experience to lead a client intelligence initiative, focusing on data collection, modeling, and deployment to enhance the sales pipeline.\n\nIn Short\n\n* Role: Senior ML Engineer, Finance\n* Location: Remote\n* 5+ years of ML/DS experience required\n* Expertise in ML and mathematical statistics needed\n\n...\n\nSolutions Consultant SaaS Fintech Nonprofit Technology Project Manager Project Management Team Coordination Technical Background Project Manager Project Management Technical Background JS Product\n\n...\n\nSimilar Jobs:\n\nFundraiseup logo\n\nSenior Machine Learning Engineer - Finance - Remote\n\nFundraiseup\n31 weeks ago\nFundraiseup\nMachine Learning Data Engineering WEB Scraping Python"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/careers/4728850005/",
+    "title": "Account-Based Marketing Manager | Fundraise Up",
+    "excerpts": [
+     "Account-Based Marketing Manager\n\nAbout Us\nWe’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all.\n\n...\n\n* Own and execute ABM programs for a defined portfolio of Enterprise and Strategic accounts, from strategy through campaign delivery.\n\n...\n\n* Partner with Sales on account plans, opportunity progression, and executive engagement, acting as the marketing counterpart to their account strategy.\n\n...\n\n* Track account engagement, campaign performance, and pipeline impact across the portfolio, and use those signals to reallocate effort toward what's working.\n* Test new ABM tactics and engagement approaches, treating each program as a hypothesis to validate rather than a template to repeat.\n* At Fundraise Up, AI is a default tool, not an experimental one."
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/careers/4674971005",
+    "title": "Senior ML-Engineer | Fundraise Up",
+    "excerpts": [
+     "Senior ML-Engineer\n\nDepartment\nProduct\nLocation\nTurkey - Remote\nApply Now\n\nHighlights:\n\nLocation: Turkey, Remote\n\nAbout Fundraise Up\n\n...\n\nYou’ll be joining a team where quality, mentorship, and mutual respect come first.\n\nAbout the Role\n\nWe're looking for a Senior ML Engineer with 5+ years of production experience to strengthen our ML team.\n\n...\n\nThe project's main audience and business team are based in the US. Although the product development team is Russian-speaking, you may occasionally need to write in English.\n\nWhat You’ll Do\n\n* Develop and deploy ML solutions across different business areas using tabular data (uplift models, recommender systems).\n\n...\n\n* Build end-to-end ML solutions: data preparation, training, API development, and monitoring.\n* Design prompts and LLM API-based pipelines for specific product tasks: classification, content generation, and response quality evaluation."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/fundraise-up",
+    "title": "Fundraise Up — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Fundraise Up\n\nRequest full access →\nThe online fundraising platform for enterprise nonprofits powered by AI, machine learning, and data science\nNew York City, United States Founded 2017 Fintech\n\nAbout Fundraise Up\n\nFundraise Up is a technology company that provides an innovative platform designed to enhance online fundraising for nonprofits.\n\n...\n\nMarket map Climate Risk Intelligence and Management startups Market map CNBC World's Top Fintech Companies 2026 Jul 23, 2026 Market map Private Market Data: Startup and VC Strategy Stack\n\nOpen roles\n\n32 open roles\n* Role | Team | Location | Posted\n* IT Support Engineer L1 Customer | Customer | Sunset Park, US | 3d ago\n* Business Development Representative USA Sales | Sales | Sunset Park, US | 4d ago\n\n...\n\n* Senior Director Christian Faith USA |  | Sunset Park, US | 2w ago\nFrom job postings in the last four months. The newest 12 of 32. Careers page ↗ More startups hiring →\n\nFunding history"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1140825c5e842f54698fe5480a9b230c"
+ }
+}

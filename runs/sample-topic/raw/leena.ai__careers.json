@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Leena AI",
+  "website": "https://leena.ai",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Leena AI",
+   "website": "https://leena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.615,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5363382822045031
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.11352583425642349
+   }
+  },
+  "usage": {
+   "input_tokens": 3053,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://leena.ai/careers/",
+    "title": "Careers at Leena AI | Join Our Team in Agentic AI Innovation",
+    "excerpts": [
+     "How CHRISTUS Health drove AI adoption across 51,000 employees Download now\n\nJoin our team where people power AI\n\nTogether, we’re shaping a world where humans focus on what truly matters: vision, creativity, and impact.\nSee open roles\nWho we are\nLife at Leena AI\nExplore jobs\nOUR VALUES\n\nWhat drives us forward\n\n...\n\nFounded with a bold vision for the future of work 2018\n\nMeet our founders\n\nAdit Jain Chief Executive Officer\nMayank Goyal Chief Scientist & Head of AI\nAnand Prajapati Chief Technology Officer\n\nMeet our leaders\n\n...\n\nSanya Nagpal Global Head of HR\nMatt Wolf SVP Partnerships\nDan Bagley VP Solutions Engineering\nJoin our team where people power AI\nSee open roles\nLeena AI\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nProducts\n* Universal HR Assistant\n* Universal IT Assistant"
+    ]
+   },
+   {
+    "url": "https://simplify.jobs/p/c11e6515-58c7-46fe-a0d6-ff114a78a233/Enterprise-Sales-Development-Representative",
+    "title": "Enterprise Sales Development Representative @ Leena AI | Simplify Jobs",
+    "excerpts": [
+     "Enterprise Sales Development Representative\nLeena AI\nL\nEnterprise Sales Development Representative\nLeena AI\nApply\nL\n\nLeena AI\n\nEnterprise AI-powered virtual assistants automating workflows\n\n...\n\n* Work closely with Account Executives, Marketing, and Sales teams to optimize the lead handover process and improve conversion rates.\n\nEnterprise Sales Development Representative - US (PST)\n\nLeena AI · Bengaluru, India · — · Posted 2026-11-24\nSalary: INR 1,200,000–1,900,000\nWorkplace: on_site\nDepartment: Business Development\n\nDescription\n\n...\n\nWe are rapidly expanding and are looking for a motivated Enterprise Sales Development Representative (SDR) to join our global team and focus on the North America market.\n\n...\n\n* Minimum of 3 years experience as an SDR working in the North America market (PST) with a B2B SaaS company."
+    ]
+   },
+   {
+    "url": "https://jobr.pro/company/412075449/leena-ai",
+    "title": "Leena AI Careers: Jobs & Open Positions (2026) | Jobr",
+    "excerpts": [
+     "Jobr logo\n* Services\n* Jobs\n* Tools\n* Blog\nSign In\nJobs Leena AI\nLeena AI logo\n\nLeena AI\n\nSoftware Development\n306 employees San Francisco, California Est. 2018\n\n...\n\nFor more information, visit https://leena.ai.\n\nOpen roles (13)\n\nUS roles only: 5 · All: 13\nVP of Product New York, New York, United States · 1 week ago On-site View role Forward Deployed Engineer\n\n...\n\nUnited States · 1 month ago 🏡 Remote View role VP, Demand Generation New York, New York, United States · 1 month ago On-site View role Controller Seattle, Washington, United States · 1 month ago On-site View role Enterprise Sales Development Representative- Europe Bengaluru, Karnataka, India · 2 months ago On-site View role Enterprise Sales Development Representative - US Bengaluru, Karnataka, India · 2 months ago On-site View role"
+    ]
+   },
+   {
+    "url": "https://jobs.b.capital/companies/leena-ai",
+    "title": "Leena AI | B Capital Job Board",
+    "excerpts": [
+     "Search by title or keyword\nOn-site & Remote\nLocation\nJob function\nSeniority\nSalary\nCreate job alert\nPowered by Getro\nShowing 19 jobs\n\nTechnical Lead\n\nLocation: Gurugram, Haryana, India\nPosted:\n3 days\nView job\n\nSenior Account Executive - Enterprise\n\nLocation: United Kingdom\nPosted:\n3 days\nView job\n\nEnterprise Sales Development Representative- Europe\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n3 days\nView job\n\nSenior Account Executive - Enterprise\n\nLocation: Greater London, UK\nPosted:\n3 days\nView job\n\nEnterprise Sales Development Representative - US\n\nLocation: Bengaluru, Karnataka, India\nPosted:\n3 days\nView job\n\nForward Deployed Engineer\n\nLocation: London, UK\nPosted:\n19 days\nView job\n\nForward Deployed Engineer\n\nLocation: United Kingdom"
+    ]
+   },
+   {
+    "url": "https://useastra.in/jobs/leena-ai-enterprise-sales-development-representative-us-pst-27108",
+    "title": "Enterprise Sales Development Representative - US (PST) at Leena AI",
+    "excerpts": [
+     "Astra Logo Astra Astra\nStart for free\nJobs / Sales / Enterprise Sales Development Representative - US (PST)\nLA\nLeena AI logo\nLeena AI Verified\n\nEnterprise Sales Development Representative - US (PST)\n\nApply now\nCopy link\nVerified direct application link, checked by Astra\n\nAt a glance\n\nWho can apply Mid-level, 3+ years\nPay ₹10–18 LPA (estimated)\nWhere Bangalore, India (On-site)\nPosted 25 Nov 2026\nLA\nLeena AI logo\n\nAbout the company & role\n\nMinimum 3 years SDR experience in North America market (PST) with B2B SaaS; excellent communication; outbound prospecting skills; CRM familiarity (Salesforce, HubSpot); strong research skills; 5 days WFO in Bangalore; night shift 9 PM-6 AM IST.\nAll Leena AI jobs More Sales jobs All jobs in India\nAstra\nJobs, internships and interview prep for India, in one place.\n* \n* \n* \n* \nStill deciding? Ask your AI about Astra.\n* CH ChatGPT logo ChatGPT\n* CL Claude logo Claude\n* PE Perplexity logo Perplexity"
+    ]
+   },
+   {
+    "url": "https://nextraise.ai/jobs/enterprise-sales-development-representative-us-pst-at-leena-ai-07c336c8f315",
+    "title": "Enterprise Sales Development Representative at Leena AI",
+    "excerpts": [
+     "NextRaise NextRaise\nSign in Join now\n1. Home\n2. Jobs\n3. Sales Development Representative jobs in India\n4. Enterprise Sales Development Representative - US (PST)\nOverview Company\nApply on Employer Site Apply Now\nOverview Company\nLeena AI logo Apply Now\nPosted 24 Nov Past week ⭐ Be an early applicant\nLeena AI logo\nLeena AI · Posted 24 Nov · Past week · Be an early applicant\n\nEnterprise Sales Development Representative - US (PST)\n\nLeena AI / Sales Development Representative\n* Bengaluru, India\n* Mid Level\n* ₹8L – ₹14L/yr\n* 3+ years exp\n* Sales Development Representative\n\n...\n\n- **CRM Management:** Accurately record and track all sales activities, leads, and opportunities in the CRM system - HubSpot. - **Collaboration:** Work closely with Account Executives, Marketing, and Sales teams to optimize the lead handover process and improve conversion rates. ### Requirements - Minimum of **3**years experience as an SDR working in the **North America market (PST)** with a B2B SaaS company."
+    ]
+   },
+   {
+    "url": "https://jobsnepal.nepsetrading.com/en/jobs/senior-account-executive-enterprise-f7qonw",
+    "title": "Senior Account Executive - Enterprise · Leena AI · JobsNepal",
+    "excerpts": [
+     "United States Full time Remote Apply byJan 20, 2027\n\nAbout the role\n\nAbout Leena AI Leena AI is an agentic AI platform that ships pre-built, pre-trained AI Colleagues for HR, IT, and Finance and gives enterprises a low-code/no-code agent studio to automate their back office.\n\n...\n\nAs a key member of the field sales team, you'll own complex, multi-stakeholder deals from first conversation to signed contract—building pipeline, leading executive engagements with CIOs, CHROs, and CFOs, and orchestrating Sales Engineers, partners, and leadership to win. Acting as a trusted advisor, you'll show enterprise leaders how agentic AI—AI Colleagues, low-code/no-code\n\n...\n\nOwn the full sales cycle for strategic enterprise accounts: prospecting, discovery, business case development, executive presentations, commercial negotiation, and close.\n\n...\n\nEnterprise Account Executive\nEnterprise Sales Executive\nsales\nmarketing\nEmployment type Full time\nLocation United States\nRemote Remote\nSalary Salary not disclosed\nPosted on Nov 22, 2026"
+    ]
+   },
+   {
+    "url": "https://useastra.in/jobs/company/leena-ai",
+    "title": "Leena AI Careers: 1 Open Job | Astra",
+    "excerpts": [
+     "Astra Logo Astra Astra\nStart for free\nJobs Internships Recruiters Off-campus Salaries Map\nJobs / Leena AI\n\nLeena AI careers\n\n1 open job at Leena AI right now, each with the full description, pay and a verified direct application link. Checked daily.\n\nJobs at Leena AI\n\nGrid Table Compact\n* Enterprise Sales Development Representative - US (PST) at Leena AI\nEnterprise Sales Development Representative - US (PST)\nLeena AI\nLA\nLeena AI logo\n₹10–18 LPA Mid Bangalore, India\nOn-site Sales · Posted 37 minutes ago\nApply now\nMore Sales jobs All jobs in India All internships\nAstra\nJobs, internships and interview prep for India, in one place.\n* \n* \n* \n* \nStill deciding? Ask your AI about Astra.\n* CH ChatGPT logo ChatGPT\n* CL Claude logo Claude\n* PE Perplexity logo Perplexity\n© 2026 Astra\nfeedback@useastra.in\nA s t r a\nA s t r a\nA s t r a"
+    ]
+   },
+   {
+    "url": "https://leena.ai/about-us",
+    "title": "Leena AI: AI Colleagues for Enterprise back-office Automation",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\n\nBuilding a world without\n\nback offices\n\n...\n\nThey automate complex workflows across existing systems like Workday, ServiceNow, and SAP.\nThrough the AI Colleague Studio, companies can customize or build new AI Colleagues fast, achieving ROI at scale. Founded in 2018, Leena AI is trusted by Fortune 500 leaders worldwide.\nMEET THE TEAM\n\nOur founders\n\nLinkedIn\nAdit Jain Co-Founder & CEO\nLinkedIn\nMayank Goyal Co-Founder & Chief Scientist\nLinkedIn\nAnand Prajapati Co-Founder & CTO\nMEET THE TEAM\n\nOur leaders\n\nLinkedIn\nTony Nigro Chief Revenue Officer\nLinkedIn"
+    ]
+   },
+   {
+    "url": "https://www.remote-work.app/job/leena-ai-senior-account-executive-enterprise-remote-uk",
+    "title": "Senior Account Executive - Enterprise at Leena AI – Remote (UK)",
+    "excerpts": [
+     "1. Jobs\n3. Sales & Business\n5. UK\nLeena AI logo\n\nSenior Account Executive - Enterprise\n\nLeena AI United Kingdom Posted 22 Nov\nReport\nRemote · UK Mid-Senior Level\nWork mode Remote\nRegion UK United Kingdom\nExperience Mid-Senior Level\nCategory Sales & Business\nPosted 22 Nov 2026\n\nSkills\n\n* SECURITY\nApply on company site Save Share Report\n\nAbout the role\n\nAbout Leena AI\n\n...\n\nAs a key member of the field sales team, you'll own\n\n...\n\nActing as a trusted advisor, you'll show enterprise leaders how agentic AI—AI Colleagues, low-code/no-code workflow automation, and enterprise-grade governance—transforms their back office and delivers measurable business outcomes.\n\nResponsibilities\n\n* Own the full sales cycle for strategic enterprise accounts: prospecting, discovery, business case development, executive presentations, commercial negotiation, and close."
+    ]
+   }
+  ],
+  "decision_id": "decisions_18219dd337076c7e32d80d4018def610"
+ }
+}

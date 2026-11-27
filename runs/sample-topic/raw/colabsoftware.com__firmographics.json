@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "CoLab",
+  "website": "https://colabsoftware.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CoLab",
+   "website": "https://colabsoftware.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.449,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "canada",
+    "probabilities": {
+     "united_states": 0.000885502097533855,
+     "canada": 0.9958076710683196,
+     "united_kingdom": 0.0004615835990822405,
+     "germany": 0.0001452939440718577,
+     "france": 0.00012311196403958676,
+     "netherlands": 0.0001502734292025379,
+     "israel": 0.00034839200848749206,
+     "india": 9.057087393878777e-05,
+     "australia": 8.724048841274453e-05,
+     "singapore": 7.541658514106788e-05,
+     "other": 0.0012686802701204463,
+     "unknown": 0.0005562636716500954
+    },
+    "confidence": 0.9954265502563486
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0009401122869759227,
+     "51_200": 0.062354780048936756,
+     "201_1000": 0.9122189145814316,
+     "1001_plus": 0.0008209742450503073,
+     "unknown": 0.023665218837605567
+    },
+    "confidence": 0.8902736432267894
+   }
+  },
+  "usage": {
+   "input_tokens": 2933,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/colabsoftware",
+    "title": "CoLab | LinkedIn",
+    "excerpts": [
+     "St John’s, Newfoundland and Labrador 35,555 followers\n\nSee jobs Follow\n* View all 293 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nAt CoLab, we help mechanical engineering teams bring life-changing products to market years sooner. We build AI for engineers designing cars, medical devices, and jet engines.\n\n...\n\nProudly based in St. John’s, Newfoundland, CoLab started with one customer in 2018. Since then we’ve raised a $72M Series C, been named the 57th fastest growing company in North America by Deloitte (Fast 500™), signed multi-year AI partnerships with companies like Bombardier, and grown to a team of 250+.\nWebsite https://www.colabsoftware.com?utm_source=linkedin&utm_medium=organic-social&utm_campaign=BRD-SOC-LI-CompanyPage-AO&utm_content=company-page-link\nExternal link for CoLab\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters St John’s, Newfoundland and Labrador\nType Privately Held\n\n...\n\nLocations\n\n* Primary\n251 E White Hills Rd\nSt John’s, Newfoundland and Labrador A1A 5N8, CA\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.colabsoftware.com/about-us",
+    "title": "About Us - CoLab",
+    "excerpts": [
+     "Adam co-founded CoLab to help organizations make better design decisions, faster—accelerating how complex products come to life. ‍ Under his leadership, CoLab has grown into a global company of 150+ employees, partnering with industry leaders like Ford, GE Appliances, and Johnson Controls, and backed by top-tier investors including Insight Partners.\nX linkedin\nJeremy Andrews\nJeremy Andrews\nCTO & Co-founder\n\n...\n\nMost recently CFO at Own Company (formerly OwnBackup), he helped scale the business to 900+ employees across seven countries, raised several hundred million in capital, and led key operations as the company grew—culminating in a $2.2B acquisition by Salesforce. ‍ At CoLab, Jake leads finance with a disciplined, data-driven approach to planning, forecasting, and investment decisions."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/18064066",
+    "title": "CoLab | LinkedIn",
+    "excerpts": [
+     "CoLab’s cover photo\n\nCoLab\n\nSoftware Development\n\nSt John’s, Newfoundland and Labrador 35,415 followers\n\nSee jobs Follow\n* View all 281 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\n...\n\nProudly based in St. John’s, Newfoundland, CoLab started with one customer in 2018. Since then we’ve raised a $72M Series C, been named the 57th fastest growing company in North America by Deloitte (Fast 500™), signed multi-year AI partnerships with companies like Bombardier, and grown to a team of 250+.\nWebsite https://www.colabsoftware.com?utm_source=linkedin&utm_medium=organic-social&utm_campaign=BRD-SOC-LI-CompanyPage-AO&utm_content=company-page-link\n\n...\n\nPDM, PLM, Engineering Design, Design Review Process, 3D Modeling, Drawing Review, and Design Feedback\n\nLocations\n\n* Primary\n251 E White Hills Rd"
+    ]
+   },
+   {
+    "url": "https://www.colabsoftware.com/about-us?sa=X",
+    "title": "About Us - CoLab",
+    "excerpts": [
+     "CEO & Co-Founder\nAdam Keating is a mechanical engineer turned founder who started CoLab after realizing how much innovation is lost when engineers spend more time managing files and feedback than solving problems.\n\n...\n\nJake Kornreich brings over a decade of leadership in high-growth B2B SaaS to CoLab. Most recently CFO at Own Company (formerly OwnBackup), he helped scale the business to 900+ employees across seven"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/colab-software/employees",
+    "title": "CoLab Software Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at CoLab Software?\n\nColab Software, Inc. has approximately225 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.CoLab Software’s total headcount has grown150.7% from 90 employees in 2023 to 225 in 2026.\n\n...\n\nCoLab Software had37 active job postings in 2026, a 69.1% increase from 2025— see job openings & hiring trends .\n\nAbout CoLab Software’s Workforce\n\nColab Software, Inc. is an Information Technology Services company that employs 225 people worldwide as of March 2026. It is the 9th-largest by headcount among its peers . Founded in 2017, the company is headquartered in St. John's, Canada.\nCoLab Software's workforce has grown 150.7% from 2023 to 2026, up 5.4% year over year in 2026.\n\n...\n\nSourced from Revelio Labs workforce data.\nHeadquarters St. John's, Canada\nFounded 2017\nIndustry Information Technology Services\nEmployees 225\nYoY +5.4% (+85)\nAs of March 2026"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/colab_software",
+    "title": "CoLab Software company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "CoLab Software is developing modern collaboration technologies for the mechanical design industry.\nHQ location\nSt. John's, Canada\nWebsite\ncolabsoftware.com\nLaunch date\n2017\nEmployees\n201-500people\nEnterprise value\n$288—432m\nhttps://twitter.com/colab_software https://www.facebook.com/colabsoftware https://www.linkedin.com/company/colabsoftware/\nSomething missing? Suggest an update\n* B2B\n* saas\n\n...\n\nCoLab Software operates in the engineering and design sector, providing a collaborative platform tailored for hardware teams.\n\n...\n\nCoLab's core service is to automate and organize design feedback, significantly reducing non-value-added work and enhancing real problem-solving during design reviews. The platform supports over 30 file types, making it versatile for teams working with different CAD tools. CoLab serves engineering leaders and hardware teams who seek to improve their design processes and product quality through better collaboration and continuous improvement."
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/colab",
+    "title": "CoLab: Human and AI design review for hardware | Y Combinator",
+    "excerpts": [
+     "CoLab\nHuman and AI design review for hardware\nSummer 2019\nActive\nHardware SaaS Collaboration\nCompany\nJobs 0\nNews\nhttp://colabsoftware.com\n\nHuman and AI design review for hardware\n\nCoLab is on a mission to accelerate the pace of innovation by helping engineering teams deliver better products faster. CoLab’s Design Engagement System (DES) enables engineering teams to have more effective design conversations, design reviews and ultimately make better engineering decisions. CoLab launched AutoReview in 2025 - an AI peer checker that marks up 2D and 3D files. CoLab is trusted by Fortune 500 organizations like Ford, Komatsu, Johnson Controls, GE Appliances and Lockheed Martin.\nActive Founders\nJeremy Andrews\nJeremy Andrews\nFounder\nMechanical engineer from Newfoundland and Labrador, Canada."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/colab-software",
+    "title": "CoLab - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Its solutions are used by engineering teams across industries to support the design process and work with existing PLM systems. It was founded in 2017 and is based in St. John's, Canada.\n\nHeadquarters Location\n\n251 East White Hills Road\nSt. John's, Newfoundland and Labrador, A1A 5N8,\nCanada\n709-764-4179\nLoading...\nLoading...\n\nExpert Collections containing CoLab\n\n...\n\nArticle content Try refreshing your browser, or Article content ST. JOHN’S, Newfoundland and Labrador — Today, CoLab AI Inc.\n\n...\n\nCoLab Frequently Asked Questions (FAQ)\n\n* When was CoLab founded?\nCoLab was founded in 2017.\n* Where is CoLab's headquarters?\nCoLab's headquarters is located at 251 East White Hills Road, St. John's."
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/colab-software",
+    "title": "CoLab Software Overview, Address & Contact",
+    "excerpts": [
+     "Software Development • Flag of CA 251 E White Hills Rd, St John’s, Canada • 101-200 Employees\nView Top Employees At CoLab Software\nCompany overview\n* Headquarters | 251 E White Hills Rd, St John’s, Newfoundland and Labrador A1A 5N8, CA\n* Phone number | +17097644179\n* Website | colabsoftware.com\n* SIC | 737\n\n...\n\n* Founded | 2017\n* Employees | 101-200\n* Socials | \nKey Contact at CoLab Software\nFlag of CA\nTaylor Jones\nVP of Sales\n\n...\n\nWhat is the address of CoLab Software?\nCoLab Software is located in 251 E White Hills Rd, St John’s, CA.\nWhat is the phone number of CoLab Software?\nYou can reach CoLab Software at +17097644179 .\n\n...\n\nHow many employees does CoLab Software have?\nCoLab Software has approximately 101-200 employees. The company continues to grow its workforce to support its business operations and expansion."
+    ]
+   },
+   {
+    "url": "https://profiles.crustdata.com/company/colab-software",
+    "title": "CoLab - Headcount, Funding & Open Jobs | Crustdata",
+    "excerpts": [
+     "CoLab logo\n\nCoLab\n\nCoLab builds AI-powered software for mechanical engineering and product development teams.\n\n...\n\nInformation Technology Software Enterprise Software Computer\ncolabsoftware.com LinkedIn Twitter\nEmployees\n235\n+67.9% YoY\nFounded\n2017\nPrivately Held\nHeadquarters\nSt John’s\nNewfoundland and Labrador, CAN\nMonthly visits\n84K\n+19.7% QoQ\nTop country\nCAN\nMost employees\nHeadcount\n\nEmployee growth\n\nCoLab grew from ~61 employees in September 2021 to 99 by May 2024, reaching 235 by June 2026, tracked weekly in Crustdata's proprietary dataset since September 2021.\nLast 3 months\n+14.6%\n\n...\n\nBelow are 9 of the most common questions about CoLab, answered with data tracked and refreshed weekly using Crustdata's proprietary dataset.\n\nCompany Overview (3)\n\nWhen was CoLab founded?\n\nCoLab was founded in 2017 and is based in St John’s.\n\nWhere is CoLab headquartered?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b2ec037cb0c5155bfbf08f7e654561f2"
+ }
+}

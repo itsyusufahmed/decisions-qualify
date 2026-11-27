@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "nudge",
+  "website": "https://nudge-global.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "nudge",
+   "website": "https://nudge-global.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.569,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.011171781864681861
+   }
+  },
+  "usage": {
+   "input_tokens": 2516,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://nudge-global.com/info-security",
+    "title": "IT + security | nudge Global",
+    "excerpts": [
+     "Information security\n\nOur clients include some of the world’s most security-conscious organizations for whom information security and an impeccable approach to data management is critical. We are fully accredited with ISO27001 and have been operating in line with GDPR since early 2017. Read our ISO 27001 policy here .\nAs part of these accreditations, we receive and hold the minimum data possible and any data we do hold is fully encrypted in transit as well as at rest.\nFurthermore, being sales-free, nudge is a closed system with no data leaving the nudge platform. This, in turn, provides our clients with additional reassurance as to the security of our platform and underlying data management.\nIf you need to contact us in relation to data protection, please email privacy@nudge-global.com\nYou can read our full privacy statement here:\nPRIVACY STATEMENT"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/nudge-global/",
+    "title": "nudge Trust Center Profile: Cyber Essentials, ISO 27001",
+    "excerpts": [
+     "Synergetic Solutions\n* Home\n* Resources\n* Articles\n* Contact\nTrust Center Directory / nudge\n\nnudge\n\nnudge publicly advertises 6 compliance frameworks through a trust center hosted by SafeBase.\n\n...\n\nThis profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* CCPA\nPublicly advertised on the organization’s trust center.\n* Cyber Essentials\nPublicly advertised on the organization’s trust center.\n* GDPR\n\n...\n\nInternational standard for an information security management system, certified by accredited bodies.\n* LGPD\nPublicly advertised on the organization’s trust center.\n* PIPEDA\nPublicly advertised on the organization’s trust center.\n\nPublic security hygiene\n\nFour public signals on nudge-global.com, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory."
+    ]
+   },
+   {
+    "url": "https://trust.nudge-global.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&amp;source=click",
+    "title": "nudge Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "nudge Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nAt nudge, we prioritise the security of your intellectual property and sensitive data. Our integrated Information Security and AI Management System is designed to protect the confidentiality, integrity and availability of information across our platform and services.\nWe are certified to ISO/IEC 27001 for information security management and ISO/IEC 42001 for artificial intelligence management. These certifications confirm that our controls, governance processes and risk management practices are independently assessed and aligned to internationally recognised standards.\n\n...\n\nREPORTS Data Flow Diagram (DFD)\nREPORTS Network Diagram\nREPORTS Pentest Report\nREPORTS Vulnerability Assessment Report\nCOMPLIANCE Cyber Essentials\nCOMPLIANCE ISO/IEC 27001"
+    ]
+   },
+   {
+    "url": "https://insights.nudge-global.com/hubfs/Enablement/Personify/nudge_financial%20health%20platform_product%20brochure.pdf",
+    "title": "One financial health platform, personalized for every employee",
+    "excerpts": [
+     "One financial health platform, personalized for every employee\n\nnudge delivers a financial health platform across every market or state you operate in. Combining technology, behavioral science, and human coaching with impartial, localized financial and benefits guidance. Giving you a consistent program, with unique workforce insight.\n\nFinancial health checkup\n\nTrend Health score\n\n72\n\nYour action plan i\nComplete retirement mo\nTakes 2 minutes 1\nSet your goals\nDone\n\nnuma\n\nDid you know your HSA can do more than just cover today’s...\n\n...\n\nMeasuring progress, showing what steps to take next, and making sure the support they get stays relevant throughout their working life.\n\nUnlike traditional financial education, the objective isn’t to build knowledge and skills.\n\n...\n\nYou get one consolidated view of engagement and utilization, by region and workforce group, instead of piecing it together from separate reports.\n\n9\n\nBuilt-in enterprise security and trust"
+    ]
+   },
+   {
+    "url": "https://nudge-global.com/faq/",
+    "title": "Frequently asked questions | nudge Global",
+    "excerpts": [
+     "Q6. How much does nudge cost?\n\nnudge pricing is based on factors including the number of employees, the number of countries, your chosen term and the extent to which you want to use nudge for bespoke financial education, unique to your organization.\n\n...\n\nGet in touch  and we’ll discuss your specific requirements and how nudge can support your objectives. We'll then provide commercial options and help you build a business case, as required.\n\nTechnology\n\nQ8. How does the nudge platform work?\n\nThe nudge platform combines AI, behavioral science, and localized financial expertise to deliver personalized, timely financial and benefits education whenever and wherever it’s needed. nudge provides peace of mind that when something happens in the world of money that you need to know about, you have access to a safe-space to learn about it and take action.\n\n...\n\nQ12. Is the nudge technology provided by a third party?\n\nNo, all technology and education is owned by nudge. nudge is a single, secure global provider.\n\nQ13."
+    ]
+   },
+   {
+    "url": "https://nudge-global.com/media/4aejtuyl/privacy-policy-teams.pdf",
+    "title": "Introduction Nudge Global Limited needs to gather and use certain information about individuals. These can include customers, suppliers, business contacts,",
+    "excerpts": [
+     "These can include customers, suppliers, business contacts, employees and other people that the organisation has a relationship with or may need to contact.\n\nThis policy describes how this personal data must be collected, handled and stored to meet the company’s data protection standards – and to comply with the law.\n\n...\n\nAll staff and volunteers of Nudge Global Limited.\n\n•\n\nAll contractors, suppliers and other people working on behalf of Nudge Global Limited.\n\nIt applies to all data that the company holds relating to identifiable individuals, even if that information technically falls outside of the Data Protection Act.\n\n...\n\nAll individuals who are the subject of personal data held by Nudge Global Limited are entitled to:\n\n•\n\nAsk what information the company holds about them and why.\n\n•\n\nAsk how to gain access to it.\n\n•\n\n...\n\nRequests of this type should be made to Support@Nudge-Global.com and will be dealt with by the Information Security Officer.\n\nDisclosing Data for Other Reasons"
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/nudge-global-financial-wellbeing",
+    "title": "Application Information for nudge Financial Wellbeing by Nudge Global - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "Publisher Attestation: The information on this page is based on a self-assessment report provided by the app developer on the security, compliance, and data handling practices followed by this app. Microsoft makes no guarantees regarding the accuracy of the information.\nLast updated by the developer on: June 16, 2026\n* View in Teams store\n* View in AppSource\n\nGeneral information\n\nInformation provided by Nudge Global to Microsoft:\nExpand table\n* Information | Response\n* App name | nudge Financial Wellbeing\n* ID | WA200008457\n* Office 365 clients supported | Microsoft Teams\n* Partner company name | Nudge Global\n* Company's website | https://www.nudge-global.com\n* App's Terms of Use | https://www.nudge-global.com/terms-of-use/"
+    ]
+   },
+   {
+    "url": "http://trust.nudge-global.com/",
+    "title": "nudge Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "CCPA Logo CCPA Cyber Essentials Logo Cyber Essentials GDPR Logo GDPR ISO/IEC 27001 Logo ISO/IEC 27001 ISO/IEC 27001 SoA Logo ISO/IEC 27001 SoA LGPD Logo LGPD PIPEDA Logo PIPEDA VPAT Logo VPAT EU AI Act Logo EU AI Act ISO/IEC 42001:2023 Logo ISO/IEC 42001:2023\n## ## nudge is reviewed and trusted by\nAccenture-company-logo Accenture\nACCA-company-logo ACCA\nExpedia Group-company-logo Expedia Group"
+    ]
+   },
+   {
+    "url": "https://www.nudge-global.com/?s=%2Fpage%2F2%2F",
+    "title": "Financial Wellbeing Platform | nudge Global",
+    "excerpts": [
+     "Helping employees make great financial decisions, when it matters\nnudge partners with the world’s leading organizations to design and deliver global financial wellbeing programs with our impartial, personalized financial education platform at the heart.\n\n...\n\nYour global financial wellbeing program partner\n\nHow we partner\n\nWe combine strategy, delivery, and insight to help organizations run financial wellbeing as a coordinated initiative, rather than one-off activities.\nOur solutions\n\nThe nudge platform\n\nnudge gives every employee a personalized financial education experience that understands them, their organization, and their benefits.\n\n...\n\nAvailable in 160+ countries, nudge provides an impartial, safe space for people to navigate the volatile world of money.\n**Impartial ** We don’t sell financial products - we educate.\n**Proactive ** We anticipate needs and make confident action effortless.\n**Personalized ** Powerful data integrations deliver timely, relevant experiences."
+    ]
+   },
+   {
+    "url": "https://www.nudge-global.com/privacy-policy",
+    "title": "Our Legals | Privacy Policy | nudge",
+    "excerpts": [
+     "We need to collect and use certain types of information about people with whom we deal in order to operate.\n\n...\n\nIn addition, we may occasionally be required by law to collect and use certain types of information of this kind to comply with the requirements of government departments for example, business data.\n\n...\n\nUnder the current Data Protection Legislation, we store and process personal data under the legal basis of ‘legitimate interest’. In the context of business contacts, this is for direct marketing purposes to raise awareness and secure new business.\n\n...\n\nYou can at any time change or withdraw your consent from the Cookie Declaration on our website.\nLearn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.\n\n...\n\nAll rights reserved.\nFind out more\nPlatform Benefits education Employer insights nudge for brokers Careers About nudge\nMore info\nT&Cs Privacy policy Information security\nGet in touch"
+    ]
+   }
+  ],
+  "decision_id": "decisions_37010f9c7389b9b82a1282cf2f498eb7"
+ }
+}

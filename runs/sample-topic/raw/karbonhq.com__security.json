@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Karbon",
+  "website": "https://karbonhq.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Karbon",
+   "website": "https://karbonhq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.509,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9993915541959817
+   }
+  },
+  "usage": {
+   "input_tokens": 2454,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://help.karbonhq.com/s/articles/8876503-karbon-trust-center",
+    "title": "Karbon Trust Center: Your Hub for Security, Privacy, and Compliance",
+    "excerpts": [
+     "Karbon Trust Center: Your Hub for Security, Privacy, and Compliance\n\nExplore the Karbon Trust Center for clear, up-to-date security, privacy, and compliance information to support audits, risk reviews, and vendor due diligence.\n* Nov 9, 2026\n* Knowledge\n\nInformation\n\nLast Modified Date\n11/9/2026 11:36 PM\nSummary Help Summary\nExplore the Karbon Trust Center for clear, up-to-date security, privacy, and compliance information to support audits, risk reviews, and vendor due diligence.\nArticle Body\n\n...\n\n* Security Program Overview | High-level information about our security governance and internal controls, including security practices and operational safeguards (e.g., access controls, encryption, monitoring)\n* Compliance Documentation | Applicable compliance reports and attestations, including iur SOC 2 report and other security and compliance FAQs to support vendor due diligence.*"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/soc-2-compliance/",
+    "title": "SOC 2 Compliance - A Measure of our Commitment to Information Security ...",
+    "excerpts": [
+     "Type 1 vs. Type 2\n\nThere are two types of SOC 2 reports that can be issued for a service organization:\n* Type 1 - This report provides the service auditor’s opinion on the design of internal controls within the service organization. The opinion included within the Type 1 report does not include an opinion on the operation of the controls included within the service organization’s environment, it only speaks to the design of the controls (i.e.\n\n...\n\nKarbon is committed to delivering the most robust, professional, and secure experience to our customers. In 2021, we successfully completed a SOC 2 Type 2 examination. The SOC 2 Type 2 report certifies that the Karbon application complies with best practices for security, availability, and confidentiality according to standards set by the American Institute of Certified Public Accountants (AICPA)."
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/security",
+    "title": "Enterprise Security | Karbon",
+    "excerpts": [
+     "These technologies and practices are thoroughly evaluated during annual audits to achieve SOC 2 Type 2 compliance certification.\nPolicies, procedures, and practices are in place to meet established privacy regulations and protect every individual’s rights to privacy, including self-assessment for GDPR compliance.\n\nCompliance & Certification\n\nSecurity Compliance\nSOC 2 Type II\nKarbon’s web application product is SOC 2 Type 2 certified. This certification is issued after an annual audit that thoroughly evaluates Karbon’s security practices. Receipt of the SOC 2 Type 2 certification confirms that Karbon has implemented the necessary policies, systems, and processes that comply with best practices for security, availability,"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/gdpr-compliance-statement-and-roadmap",
+    "title": "GDPR Compliance Statement and Roadmap | Karbon | Karbon",
+    "excerpts": [
+     "Our SaaS application, the Karbon application, has successfully completed a SOC 2 Type 2 examination and received a SOC 2 Type 2 report from an independent CPA firm, which provides a professional opinion that we have implemented and operate appropriate internal controls (or processes) for security, availability, and confidentiality for the IT network of our Karbon application (named within our SOC report as “Karbon Work Management System”).\n\nWhat is the Importance of the SOC 2 Report?\n\nOur SOC 2 Type 2 report demonstrates that we have implemented appropriate security practices and safeguards for our data processing activities.\n\n...\n\nWe will be conducting our SOC 2 Type 2 examination annually to continue to demonstration our security practices and our ability to implement appropriate safeguards for protecting our users sensitive, confidential, and personal information."
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/resources/karbon-achieves-soc-2-type-2-certification/",
+    "title": "Karbon achieves SOC 2 Type 2 certification",
+    "excerpts": [
+     "Karbon\nTechnology Karbon Industry Growth Work Life Leadership\nDiscover Karbon\n\nKarbon achieves SOC 2 Type 2 certification\n\n...\n\nWhat is a SOC 2 Report?\n\nA Systems and Organization Controls (SOC) report is a report describing the design and operation of internal controls (i.e. systems, people, procedures, and processes) performed by a service organization.\nSOC reports are issued by a Certified Public Accountant (CPA) to provide an independent, non-bias opinion on the state of internal controls of a service organization (such as Karbon) for a defined period of time. A SOC report provides valuable information to management of a service organization and the users of the services provided by a service organization.\n\n...\n\nRequest a copy of our SOC 3 report .\nIf you are a customer and would like to receive a copy of our full SOC 2 Type 2 report, please contact your customer support or sales representative."
+    ]
+   },
+   {
+    "url": "https://help.karbonhq.com/en/s/articles/6464974-security-of-karbon-s-client-portal",
+    "title": "Client requests security - Support - Karbon",
+    "excerpts": [
+     "Karbon takes our responsibility for our clients, and their clients' data security seriously. The Karbon Client Portal is a Karbon platform feature that allows trusted advisors to engage with their clients and share information in a manner that is more secure than email.\n\n...\n\nAll information stored within the Karbon platform, including Client Request data, is encrypted in transit and at-rest using enterprise-grade highly scalable cloud servers and databases.\n\n...\n\nThese security practices are evaluated during periodic internal audit activities and external security audits, including the SOC 2 Type 2 examination. A copy of our general use SOC 3 report covering Security, Availability, Confidentiality, and Privacy service commitments for our Karbon web application can be requested here .\nKarbon customers wanting a copy of our more comprehensive SOC 2 Type 2 report should contact our customer support team. If you have any additional questions about the security of the Karbon Client Portal, please contact our customer support team at support@karbonhq.com"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/resources/karbons-journey-to-soc-2-compliance/",
+    "title": "Karbon's journey to SOC 2 compliance",
+    "excerpts": [
+     "Our responsibility to protect the data of our customers and maintain their trust in our service is embedded within the day-to-day culture of Karbon.\nOur achievement of SOC 2 Type 2 certification demonstrates our commitment to security and the delivery of quality service, and we will continue to implement the internal controls (i.e.\n\n...\n\nWe want to share our journey to help with your understanding of SOC 2 compliance and Karbon’s security practices.\n\nHow did we achieve SOC 2 Type 2 compliance?\n\nOur achievement of SOC 2 Type 2 compliance was a collaborative effort between our employees, our consultants, and our SOC 2 service auditors.\n\n...\n\nWe use SOC 2 work items to manage the execution SOC 2 control activities and the associated evidence documentation needed to demonstrate compliance.\nWith the use of Karbon, we can plan the timing for our SOC 2 controls, assign tasks needed to ensure controls are executed\n\n...\n\nWe are proud to announce that Karbon has achieved SOC 2 Type 2 certification, confirming that our application complies with best practices for security, availability, and confidentiality.\n2 min read"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/resources/karbon-achieves-soc-2-type-1-certification/",
+    "title": "Karbon achieves SOC 2 Type 1 certification",
+    "excerpts": [
+     "Karbon\nTechnology Karbon Industry Growth Work Life Leadership\nDiscover Karbon\n\nKarbon achieves SOC 2 Type 1 certification\n\nKarbon Company News\n\n...\n\nThe receipt of the SOC 2 Type 1 report comes after many months work and significant effort by the entire Karbon team.\n\nKarbon — a service organization\n\n...\n\nOur management team has determined that a SOC 2 Type 1 report for internal controls relevant to Security, Availability, and Confidentiality is an appropriate report to initially communicate our information security and risk management processes regarding the Karbon platform.\n\n...\n\ninformation we collect and use to provide our services, in accordance with the trust services criteria set by the American Institute of Certified Public Accountants (AICPA).\nFor us at Karbon, successfully completing a SOC 2 Type 1 report shows that we are on track for establishing best practices in protecting your information."
+    ]
+   },
+   {
+    "url": "https://help.karbonhq.com/s/articles/10560579-karbon-for-clients-frequently-asked-questions",
+    "title": "Karbon for Clients: Frequently Asked Questions",
+    "excerpts": [
+     "6/29/2026 4:07 PM\nArticle Record Type\nSummary Help Summary\nLearn how to access requests, upload documents, use the portal on mobile, and resolve account or login issues in Karbon for Clients.\n\n...\n\nOpen the switcher to see which accounts need attention, then switch in to act.\n\nAccount & Security\n\nQ: Is my information secure in Karbon for Clients?\nAbsolutely. Your data is protected with enterprise-grade security at every step, so you can feel confident that your information remains safe. Karbon is SOC 2 Type II compliant , which means we undergo rigorous third-party audits to ensure the highest security standards.\nWe also comply with GDPR regulations , protecting your privacy and giving you control over your data."
+    ]
+   },
+   {
+    "url": "https://help.karbonhq.com/en/s/articles/9479131-karbon-data-processing-agreement-and-gdpr-compliance-faqs",
+    "title": "Karbon Data Processing Agreement overview",
+    "excerpts": [
+     "Common questions and answers relating to Karbon's Data Processing Agreement and how it complies with GDPR.\n* Oct 14, 2025\n* Knowledge\n\nInformation\n\nLast Modified Date\n10/14/2025 9:44 PM\nSummary Help Summary\nCommon questions and answers relating to Karbon's Data Processing Agreement and how it complies with GDPR.\nArticle Body\n\nWhat is GDPR, and how does it affect Karbon Customers?\n\n...\n\nDoes Karbon offer a Data Processing Agreement (DPA)?\n\nYes, Karbon offers a comprehensive Data Processing Agreement (DPA) to all its customers who process personal data subject to GDPR.\n\n...\n\nIs Karbon certified under GDPR or any other data protection standards?\n\nWhile Karbon does not hold an official certification under GDPR, Karbon adheres to GDPR principles and continuously evaluates its processes to ensure compliance. Karbon is certified under AICPA SOC 2 Type 2 compliance, which includes an independent, objective, evaluation of our privacy practices."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b7f21d79e8fe799e25d3fccbcda98411"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "On3 Works",
+  "website": "https://on3works.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "On3 Works",
+   "website": "https://on3works.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.576,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9994334778113412
+   }
+  },
+  "usage": {
+   "input_tokens": 5357,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://on3works.com/pricing",
+    "title": "Pricing — Agentic & Atelier Technical Recruiting | ON3 Works",
+    "excerpts": [
+     "title: \"Pricing — Agentic & Atelier Technical Recruiting | ON3 Works\" meta: author: \"ON3 Works\" description: \"Transparent success-fee pricing for AI-native technical recruiting. Agentic (7%) for speed and Atelier (20%) for senior-engineer vetted hiring across the UK and Spain.\" \"og:description\": \"Transparent success-fee pricing for AI-native technical recruiting.\n\n...\n\nOn3 Works\nES Need candidates? →\n1. Home\n2. /\n3. Pricing\n— INDEX · PRICING\n\nSame advantage. Different depth of vetting.\n\nBoth tracks run on proprietary AI, our private talent database, our curated technical network, and our recruiting judgment. Pricing is pure success-fee — you pay only when a candidate we introduced is hired. The difference between Agentic and Atelier is how much human technical vetting happens before candidates reach your team.\n\nKey figures\n\n* ON3 Works charges 7% (Agentic) or 20% (Atelier) of the hire's first-year gross salary, only when a hire is made, with no retainer. ( ON3 Works pricing)\n* UK tech recruitment agencies typically charge 15–25% of first-year salary on contingency and 25–33% for retained search. ( ON3 Works, recruitment agency fees UK 2026)\n* On an £80,000 hire, ON3 Works costs £5,600 (Agentic) or £16,000 (Atelier); a 15–25% agency fee is £12,000–£20,000. ( worked example, before VAT)\n* ON3 Works delivers the first qualified shortlist within 24–48 hours of the brief. ( ON3 Works)\n* If the hire leaves in the first 60 days (Agentic) or 90 days (Atelier), ON3 Works finds a replacement at no extra cost. ( ON3 Works pricing)\n01 · FOR SPEED\n\nAgentic\n\nFast, automated recruiting\n7%success fee · first-year base\nAI-powered technical recruiting for speed. For teams that need qualified candidates quickly. Agentic uses our proprietary AI to search, screen, interview, score, and rank candidates automatically. Built for urgent IC roles, backfills, and searches where speed matters.\n◇AI-powered sourcing across the open web\n◇Candidate matching from our proprietary database\n◇Structured AI interviews with transcript & scoring\n◇Automated candidate ranking\n◇First qualified shortlist in 24–48 hours\n◇60-day replacement window\nBEST FORMid to senior IC roles, backfills, scale-up hiring waves.\nStart with Agentic →\nFOR ROLES WHERE YOU NEED THE TOP 3%\n02 · FOR DEPTH\n\nAtelier\n\nThe top 3%\n20%success fee · first-year base\nSenior-engineer vetted hiring for critical roles. For roles where the cost of a bad hire is too high. Atelier adds deep human technical evaluation to our AI and database advantage. Candidates are vetted by senior engineers through technical interviews, systems assessment, and reference checks before handoff.\n◇Everything in Agentic\n◇Access to our top 3% technical network\n◇Senior-engineer technical interviews\n◇Systems design & architecture assessment\n◇Manager-level reference checks\n◇90-day replacement window\nBEST FORStaff, principal, founding, and team-defining technical hires.\nTalk to Atelier →\n— COMPARE\n\nAgentic vs Atelier.\n\n*  | Agentic | Atelier\n* Pricing model | 7% success fee | 20% success fee\n* When you pay | On hire only | On hire only\n* Time to first shortlist | 24–48 hours | 3–7 days\n* AI sourcing & matching | Yes | Yes\n* Structured AI interviews | Yes | Yes\n* Senior-engineer technical interviews | — | Yes\n* Systems design assessment | — | Yes\n* Manager-level reference checks | — | Yes\n* Replacement window | 60 days | 90 days\n* Best for | Mid–Senior IC roles | Staff / Principal / Founding\nBoth tiers sit below the 15% to 25% a UK contingency agency typically charges, and the 25% to 33% charged on retained search — see recruitment agency fees UK, or put your own salary into the recruitment fee calculator. For the full picture on how AI-native fees compare to traditional agencies — including what each fee actually buys in vetting depth — see the model comparison.\n— PRICING QUESTIONS\n\nThe fine print.\n\nIs there any upfront cost or retainer?\nNo. Both Agentic and Atelier are pure success-fee. You only pay when a candidate we introduced is hired and starts.\nHow is the fee calculated?\nThe success fee is a percentage of the candidate's first-year base salary, invoiced on their start date.\nWhat happens if the hire does not work out?\nAgentic includes a 60-day replacement window. Atelier includes 90 days. Within that period we replace the role at no additional fee.\nCan we mix the two tracks?\nYes. Many teams run Atelier on critical leadership roles and Agentic on parallel IC backfills. We will recommend a track per role on the kickoff call.\n— TALK TO US\n\nNot sure which track? Tell us about the role.\n\nShare a brief — seniority, location, the systems they will own — and we will recommend Agentic or Atelier and come back with qualified candidates, typically within 24–48 hours.\nRequest a qualified shortlist → Email us →\nCONTACT\nEMAIL\njohn@on3works.com\nLOCATIONS\nUnited Kingdom · Spain\nRESPONSE TIME\nFirst qualified shortlist within 24–48 hours.\nExplore\nUK recruitment fees\nWhat agencies charge, what the invoice actually says, and what the alternatives cost.\n* Recruitment agency fees UK\n* Recruitment fee calculator\n* AI recruiter cost vs agency fees"
+    ]
+   },
+   {
+    "url": "https://on3works.com/about",
+    "title": "About ON3 Works: AI-Native Tech Recruitment Agency (UK & Spain)",
+    "excerpts": [
+     "On3 Works\nES Contact →\n— ABOUT · ON3 WORKS\n\nTwo brothers from Mallorca, recruiting with AI since 2022.\n\nON3 Works is an AI-native technical recruitment agency that finds, vets and shortlists engineers, developers and IT specialists for companies hiring in the United Kingdom and Spain.\nWe close more than 100 hires a year, charge only when a hire starts, and send a first qualified shortlist within 24–48 hours.\n\nWhat ON3 Works does\n\nAgentic: AI-led hiring for speed\n\nOur AI pipeline searches, filters and screens candidates, including live screening conversations, and hands you a ranked shortlist with transcripts. It suits urgent individual-contributor roles and backfills. The fee is 7% of first-year salary.\n\nAtelier: engineer-vetted hiring for critical roles\n\nEverything in Agentic, plus a live technical interview with a senior engineer (8–15+ years) from the same domain, and manager-level reference checks. It suits staff, principal, founding and leadership hires. The fee is 20% of first-year salary.\n\nSalary and fee data for hiring teams\n\nWe publish free benchmarks from our own searches and the major 2026 salary guides: what companies pay tech roles in Spain, and what UK recruitment agencies charge. Hiring managers use them to budget a role before they open it.\nSee pricing → Recruitment agency fees UK → Recruitment fee calculator →\n\nWhat makes ON3 Works different\n\n01\n\n7% or 20%, where most agencies charge 15–25%\n\nTraditional contingency agencies in the UK charge 15–25% of first-year salary, and usually 18–22% for technical roles. On an £80,000 hire, that's £5,600 with ON3 Agentic versus £14,400–17,600 at typical tech agency rates.\n02\n\nNo deposit and no retainer\n\nRetained search firms charge 25–33%, paid in three instalments that start on engagement. ON3 is success-fee only on both tiers: you pay when the hire starts, with a 60-day (Agentic) or 90-day (Atelier) free replacement window.\n03\n\nPermanent hires, not hourly contractors\n\nPlatforms like Toptal and Turing bill $60–200+ an hour for contract talent. ON3 places permanent employees for a single one-off fee, with no hourly billing and no monthly subscription.\n04\n\nA shortlist in 24–48 hours, not 44 days\n\nThe industry average time to fill a role is about 44 days, and 50–70 days for senior engineering. Our AI has already indexed more than 1.7 million technical profiles, so most teams see qualified candidates within two working days.\n05\n\nEngineers interview engineers\n\n...\n\n* Services | Agentic (AI-led hiring), Atelier (engineer-vetted hiring), salary and fee benchmarks\n* Roles covered | Backend, frontend, full-stack, platform, DevOps and cloud, data, ML and AI, cybersecurity, IT infrastructure, staff/principal and technical leadership\n* Pricing | Success fee: 7% (Agentic) or 20% (Atelier) of first-year base salary. Pricing\n* Contract terms | No deposit, no retainer; invoiced on start date; 60-day (Agentic) or 90-day (Atelier) free replacement\n* Time to first shortlist | 24–48 hours\n* Communication | Email and video calls, directly with the founders; English, Spanish and Catalan\n* Notable clients | CGI\n* Hires delivered | 100+ a year\n* Talent database | 1.7M+ indexed technical profiles\n* 12-month retention | 90.7%\n* Competitors | Toptal, Turing, traditional contingency and retained recruitment agencies, in-house recruiting teams\n* Social | LinkedIn · X · John Kinloch · Daniel Kinloch"
+    ]
+   },
+   {
+    "url": "https://on3works.com/",
+    "title": "ON3 Works — Hire the top 3% of engineers in the UK & Spain",
+    "excerpts": [
+     "0 7How much does ON3 Works cost?+\nAgentic (AI-led speed): 7% of first-year base salary. Atelier (engineer-vetted): 20%. Both are pure success-fee — you pay only when a candidate is hired. No deposit, no retainer. A UK agency typically charges 15–25%: see recruitment agency fees UK. For full details, see our pricing page.\n0 8What industries do you cover?+\nWe specialise in software engineering, with growing strength in cybersecurity and deep tech (HPC, chips, embedded systems). Our clients range from YC-backed startups to enterprise organisations like CGI, across the UK and Spain.\n— FIN.\n\nTell us who youneed to hire.\n\nWe will tell you if we can help — and come back with qualified candidates, not a résumé dump.\nNeed candidates? →\nExplore\nUK recruitment fees\nWhat agencies charge, what the invoice actually says, and what the alternatives cost.\n* Recruitment agency fees UK\n* Recruitment fee calculator\n* AI recruiter cost vs agency fees"
+    ]
+   },
+   {
+    "url": "https://on3works.com/ai-recruiting",
+    "title": "AI Recruiting Explained: How the Pipeline Works & What It Costs (2026)",
+    "excerpts": [
+     "Atelier — 20% success fee\n\nThe full five-stage pipeline. Senior engineer interview, structured scorecard, reference checks. For staff, principal, founding, and team-defining hires where the cost of a wrong hire is too high. 90-day replacement guarantee. No deposit.\nFor worked fee examples and a full side-by-side of what each tier includes, see the pricing page.\n— How this compares\n\n...\n\nHow much does AI recruiting cost?\n\nAI hiring platforms like Toptal and Turing charge $60–200+/hr for contract talent. AI-native recruitment agencies like ON3 Works charge a percentage of first-year salary: 7% (Agentic, AI-led) or 20% (Atelier, engineer-vetted) — both as success fees with no deposit and no retainer. Traditional agencies charge 15–30%, typically 18–22% for technical roles. On a £80,000 hire: roughly £5,600 on Agentic vs £16,000–24,000 at traditional agency rates."
+    ]
+   },
+   {
+    "url": "https://on3works.com/hire/uk",
+    "title": "IT Recruitment Agency UK: Tech Recruiters at 7% or 20% | ON3 Works",
+    "excerpts": [
+     "On3 Works\nHome · Hire · UK\nContact →\n— IT RECRUITMENT AGENCY · UNITED KINGDOM\n\nIT recruitment agency for the UK.\n\nTech recruiters for software, data, cloud, cybersecurity and deep tech. A qualified shortlist in 24 to 48 hours, a senior engineer interviewing every finalist, and a fee of 7% or 20% against the 18–22% most UK IT agencies charge. Nationwide, remote-first, and the same team can hire the role in Spain.\nUpdated November 2026\nIn short\nON3 Works is an IT recruitment agency covering the whole UK. AI screens to a qualified shortlist in 24 to 48 hours; on the Atelier tier a senior engineer in the same stack interviews every finalist before you see them. Fees are 7% (Agentic) or 20% (Atelier) of first-year salary, success fee only, no deposit, free replacement inside 90 days: on a £100,000 senior backend hire, £7,000 or £20,000 against £18,000 – £22,000 from a typical agency. You hire the engineer directly; ON3 finds and vets them.\nTHE UK MARKET\n\n...\n\nTwo tiers, one engineer-led standard\n\nAgentic\n7% · AI-LED, FOR SPEED\nAI searches, screens, interviews and ranks candidates, then sends a qualified shortlist in 24 to 48 hours. Built for urgent and high-volume roles. At 7%, often cheaper than hiring in-house.\nAtelier\n20% · ENGINEER-VETTED, FOR CRITICAL ROLES\nEverything in Agentic, plus a senior, domain-matched engineer (8 to 15+ years in that stack) who interviews every finalist before they reach you. For roles where a wrong hire is too costly to risk.\nBoth tiers run on the same UK-wide sourcing and the same engineer-led quality bar. A precise note on the 24 to 48 hours: that shortlist is AI-screened and qualified, not yet engineer-interviewed. In Atelier, the senior-engineer interview follows before any candidate reaches you. No deposit, billed in GBP, with a free replacement inside 90 days. Full tier detail is on the pricing page.\nROLES WE FILL\n\nSoftware, data, cloud, cybersecurity and deep tech"
+    ]
+   },
+   {
+    "url": "https://on3works.com/resources/best-it-recruitment-agencies-uk",
+    "title": "Best IT Recruitment Agencies UK (2026): Hays vs Michael Page vs Harvey Nash & 7 More",
+    "excerpts": [
+     "Only three publish their fees: Hays (20–28% by band, in filed terms), Robert Walters (25–35% by band, in its UK terms) and ON3 Works (7% or 20%, on its site). On a £65,000 developer that is £16,250, £22,750 and £4,550 or £13,000. Two say candidates are technically tested before you see them. The rest of the facts are in the tables; the choice depends on your stack, your volume and whether you want the fee known before the first call.\n\nKey figures\n\n* Of ten UK IT recruitment agencies compared, three publish their fees: Hays (20–28% by salary band), Robert Walters (25–35% of the salary package) and ON3 Works (7% or 20% of base). ( ON3 Works comparison, facts checked 4 Nov 2026)\n\n...\n\n* Client Server | Permanent and contract; executive search per directory listing only | Not published | —\n* Nigel Frank (Tenth Revolution Group) | Permanent, contract, global relocation; executive search and RPO not mentioned | Not published | —\n* ON3 Works | Permanent, success fee only; two tiers (AI-led Agentic, engineer-vetted Atelier); no retained, RPO or temp | Yes, on the pricing page: 7% (Agentic) or 20% (Atelier) of first-year base, no deposit, free replacement within 60 or 90 days | £4,550 or £13,000\nFee on £65,000 is arithmetic on the published rate for that salary band, before VAT. A dash means the agency does not publish a rate, not that it has none: the UK norm is 15–25% of first-year base.\nFor hiring managers\nWhat would your hire cost with ON3?\nSend the role, level and location. Within 48 hours you get a fee quote and a first shortlist of engineer-vetted candidates. You pay only if you hire.\nGet a fee quote + shortlist → Or book 15 minutes with our CEO\n— 02 · Process"
+    ]
+   },
+   {
+    "url": "https://on3works.com/compare/ai-recruiting-vs-traditional-agency",
+    "title": "AI Recruiter Cost vs Agency Fees (2026): 7% vs 15–30%",
+    "excerpts": [
+     "On3 Works\nHome · Compare · AI recruiter cost vs agency fees\nES Contact →\n— Comparison · Recruiting costs\n\nAI recruiter cost vs agency fees: what you actually pay\n\n7% or 20% of first-year salary against the 15% to 30% a traditional agency charges — what each fee buys, what AI hiring software costs instead, and where the money really goes.\nBy John Kinloch, co-founder and CEO of ON3 Works\nUpdated October 2026\n\nHow much does an AI recruiter cost compared to an agency?\n\n...\n\nThe short answer\nA traditional agency charges 15% to 30% of first-year salary, typically 18% to 22% for technical roles, and usually takes around 44 days to fill. ON3 charges 7% for the AI-led Agentic tier and 20% for the engineer-vetted Atelier tier, with no deposit and a 90-day replacement guarantee, in GBP or EUR. On an £80,000 hire that is about £5,600 or £16,000 against roughly £16,000 to £24,000 at agency rates. AI hiring software you run yourself is cheaper per licence but moves the sourcing, screening and interviewing work back onto your team. ON3 has been AI-native since September 2022: AI runs the funnel, and for Atelier a senior engineer interviews every finalist in their own stack.\n— At a glance"
+    ]
+   },
+   {
+    "url": "https://on3works.com/hire/uk/london",
+    "title": "Tech Recruitment Agencies in London (2026): Fees, Salaries and 9 Compared",
+    "excerpts": [
+     "* ON3 Works | London and remote across the UK | Software, data, DevOps and cloud, AI and ML, security, product | Published: 7% (Agentic) or 20% (Atelier) of base, no deposit | £5,950 or £17,000\nFacts checked 4 November 2026 on each agency's own site, its filed terms of business or, for Computer Futures and Understanding Recruitment, directories quoting its copy. Fee on £85,000 is arithmetic on the published rate for that band, before VAT; Robert Walters charges on the salary package, so the figure is a minimum. A dash means the agency does not publish a rate.\n\n...\n\nHow much do tech recruitment agencies charge in London?+\nMost London tech and IT agencies charge 18% to 22% of first-year salary on a contingency basis, and 25% to 33% for a retained search. On a £85k senior backend offer that is £15,300 to £18,700. ON3 charges 7% (Agentic, AI-led) or 20% (Atelier, engineer-vetted), no deposit, billed in GBP: £5,950 or £17,000 on the same offer."
+    ]
+   },
+   {
+    "url": "https://on3works.com/tools/recruitment-fee-calculator",
+    "title": "Recruitment Fee Calculator UK 2026: Fee, VAT and Rebate",
+    "excerpts": [
+     "On3 Works\nContact →\nHome / Insights / Recruitment Fee Calculator\n— TOOLS · RECRUITMENT FEE CALCULATOR\n\nRecruitment fee calculator: what the invoice will say\n\nPut in the salary and the agency's percentage. Get the fee, the VAT, what is due before anyone starts, what a rebate gives back if the hire leaves, and the same hire on ON3's 7% and 20% tiers. Every result has a link you can send to whoever signs it off.\nLooking for a job? UK agencies don't charge candidates; the employer pays the fee. Join our engineer network →\nUpdated October 2026 · Free tool\nBy John Kinloch, co-founder and CEO of ON3 Works\nIn short\nA UK agency fee is first-year base salary × the agency's percentage, plus 20% VAT. At the typical 20% for tech roles, a £75,000 hire costs £15,000 (£18,000 invoiced); retained search at 30% costs £22,500 with £7,500 due before a CV arrives. The same hire is £5,250 on ON3 Agentic or £15,000 on Atelier, success-only, with free replacement instead of a rebate.\nFee calculator · UK 2026"
+    ]
+   },
+   {
+    "url": "https://on3works.com/about-us",
+    "title": "ON3 Works — Hire the top 3% of engineers in the UK & Spain",
+    "excerpts": [
+     "On 3 Works\nFAQ Profiles We Cover Pricing For Candidates\nEN · ES\nNeed candidates? →\n— INDEX 001 · AI-NATIVE TECHNICAL RECRUITING\n\nHire the\n\ntop 3% of engineers.\nWe find the engineers, developers, and IT specialists your team should actually meet. Proprietary AI, a private talent database, and an expert recruiting team — identifying qualified candidates across the UK and Spain.\nNeed candidates? → See how we qualify candidates\nNETWORK · UK + SPAIN\n● LIVE · INDEXING\nPROFILES INDEXED\n1,704, 148\n— 01\n1.7M+\nIndexed technical profiles\n— 02\nTop 3%\nBar to be presented as an Atelier candidate\n— 03\n24–48h\nMedian time to first qualified shortlist\n— 04\nUK + ES\nDeep technical talent coverage\n— 05\n90%+\nTwelve-month retention\n— INDEX 002 · WHO WE ARE\n\nWe are AI-native recruiters"
+    ]
+   }
+  ],
+  "decision_id": "decisions_bd2bafcf3c541ee0113f8f9a839171e4"
+ }
+}

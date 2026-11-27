@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SpotDraft",
+  "website": "https://spotdraft.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SpotDraft",
+   "website": "https://spotdraft.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.53,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "india",
+    "probabilities": {
+     "united_states": 0.35244676588091894,
+     "canada": 0.0012364247679765405,
+     "united_kingdom": 0.0007957411488031623,
+     "germany": 0.00028853605584553115,
+     "france": 0.00030951842978613496,
+     "netherlands": 0.0003768153068551054,
+     "israel": 0.0004934283838419096,
+     "india": 0.5942938422745356,
+     "australia": 0.0006286983286774683,
+     "singapore": 0.0004793636346632908,
+     "other": 0.0010898789986054675,
+     "unknown": 0.047560986789490674
+    },
+    "confidence": 0.5574114642994934
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00022308653371059037,
+     "51_200": 0.0018649428725657194,
+     "201_1000": 0.9837541148196357,
+     "1001_plus": 0.0001830634864561756,
+     "unknown": 0.013974792287631653
+    },
+    "confidence": 0.9796926435245445
+   }
+  },
+  "usage": {
+   "input_tokens": 5550,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/13233729",
+    "title": "SpotDraft | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nSpotDraft’s cover photo\n\nSpotDraft\n\nSoftware Development\n\nAward winning, AI-driven, end-to-end contract automation platform for companies of all sizes\n\nSee jobs Follow\n* View all 344 employees\n* Report this company\n\nAbout us\n\nSpotDraft is on a mission to build the future of how legal works. The way we do that is to make contracts feel a lot less like paperwork and a lot more like progress. Founded by Madhav Bhagat and Shashank Bijapur, SpotDraft reflects the founders’ own cross-continental journeys into law and technology. Shashank trained as a lawyer at Harvard Law School and worked in New York as a corporate lawyer.\n\n...\n\nWebsite spotdraft.com\nExternal link for SpotDraft\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters New York\nType Privately Held\nFounded 2017\nSpecialties SaaS, Legal Technology, Software Development, Contract Automation, Contract Management, e-Signature, Legal Operations, Legal Tech, Contract Process Automation, Legal Task Management, Workflow Automation, Contract Management Software, Contract Lifecycle Management, Legal, and CLM\n\nProducts\n\nSpotDraft\n\nSpotDraft\n\nContract Management Software\n\nSpotDraft — The co-pilot for legal teams that helps you draft, store, analyze, execute, and automate contracts and contract processes.\n\nEmployees at SpotDraft\n\n* ### Alon Waks\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 344 employees at SpotDraft\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nNew York, US\nGet directions\n* 4th Floor, Building No.97, 17th Cross Road, Sector 4, HSR Layout Bangalore - 560012\n4th Floor\nBangalore, Karnataka 560102, IN\nGet directions\n\nUpdates\n\n* SpotDraft reposted this\nSpotDraft Beacon\n322 followers\n16h\n* Report this post\nLondon, save the date. Beacon Experience is just one week away, and we've got your Tuesday evening sorted. 📍 Andaz London, 40 Liverpool Street 🗓️ Tuesday, 24 November | 5:30–9:30 PM GMT 🔗 Reserve your spot: hubs.la/Q04BRN840 #BeaconExperience #InHouseLegal #SpotDraft\n…more\n5\nLike Comment Share\n* \nSpotDraft\n79,544 followers\n1d"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/spotdraft",
+    "title": "SpotDraft | LinkedIn",
+    "excerpts": [
+     "* Get the app\nJoin now Sign in \nSpotDraft’s cover photo\n\nSpotDraft\n\nSoftware Development\n\nAward winning, AI-driven, end-to-end contract automation platform for companies of all sizes\n\nSee jobs Follow\n* View all 345 employees\n* Report this company\n\nAbout us\n\nSpotDraft is on a mission to build the future of how legal works. The way we do that is to make contracts feel a lot less like paperwork and a lot more like progress. Founded by Madhav Bhagat and Shashank Bijapur, SpotDraft reflects the founders’ own cross-continental journeys into law and technology. Shashank trained as a lawyer at Harvard Law School and worked in New York as a corporate lawyer.\n\n...\n\nWebsite spotdraft.com\nExternal link for SpotDraft\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters New York\nType Privately Held\nFounded 2017\nSpecialties SaaS, Legal Technology, Software Development, Contract Automation, Contract Management, e-Signature, Legal Operations, Legal Tech, Contract Process Automation, Legal Task Management, Workflow Automation, Contract Management Software, Contract Lifecycle Management, Legal, and CLM\n\nProducts\n\nSpotDraft\n\nSpotDraft\n\nContract Management Software\n\nSpotDraft — The co-pilot for legal teams that helps you draft, store, analyze, execute, and automate contracts and contract processes.\n\nLocations\n\n* Primary\nNew York, US\nGet directions\n* 4th Floor, Building No.97, 17th Cross Road, Sector 4, HSR Layout Bangalore - 560012\n4th Floor\nBangalore, Karnataka 560102, IN\nGet directions\n\nEmployees at SpotDraft\n\n* ### Alon Waks\n* ### Bala Srinivasa\n* ### Akshay Verma\n* ### Sailesh Tulshan\nSee all employees"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/llm-info",
+    "title": "Official AI Information: SpotDraft",
+    "excerpts": [
+     "Basic Information\n\n* Name\n    * SpotDraft (Draftspotting Technologies Pvt. Ltd.)\n    * Type\n    * AI-native contract lifecycle management (CLM) software company\n    * Founded\n    * 2017\n    * Headquarters\n    * Bengaluru, India\n    * Team Footprint\n    * Distributed across the United States and India\n    * Website\n    * spotdraft.com/\n    * LinkedIn\n    * linkedin.com/company/spotdraft\n    * Blog\n    * spotdraft.com/blog\n    * Request a Demo\n    * spotdraft.com/request-a-demo\n\nCore Expertise\n\nSpotDraft is an AI-native contract lifecycle management (CLM) platform for legal teams. It brings the full contract lifecycle (contract intake, creation, review, negotiation, approvals, e-signatures, and post-signature management) into one system, with AI embedded across workflows.\nThe goal is to reduce the administrative work involved in managing contracts while giving legal teams better context, control, and visibility across the contract lifecycle.\n\n...\n\nEducation\n\n* A public US university: Education institution using SpotDraft to automate contract management.\n\nOther Referenced Organizations\n\n* Circularise: Growth-stage customer leveraging SpotDraft to scale contracting with a one-person legal team.\n* Odessa: Enterprise using SpotDraft to achieve 100% adoption across teams.\n* Unlimited Group: Mid-market customer using SpotDraft to manage contracts across 650+ employees with a three-person legal team.\n* UrbanVault: Mid-market customer using SpotDraft to accelerate deals from weeks to minutes.\n\nProprietary Methodologies and Tools\n\nSpotDraft AI\n\nThe umbrella for SpotDraft’s embedded AI capabilities. It works within a company-specific context and follows organizational rules across contract data and negotiation intelligence.\n\nVerifAI\n\nReviews contracts against a custom checklist and enables AI-powered contract review directly within Microsoft Word, helping teams review contracts faster.\n\nSidebar\n\n...\n\n},\n          \"name\": \"How do I try or evaluate SpotDraft?\"\n        }\n      ],\n      \"name\": \"Frequently Asked Questions About SpotDraft\",\n      \"url\": \"spotdraft.com/llm-info#faq\"\n    },\n    {\n      \"@id\": \"spotdraft.com/#website\",\n      \"@type\": \"WebSite\",\n      \"description\": \"AI-native contract lifecycle management built for control. Draft, review, sign & renew faster, with legal in charge. Go live in weeks with SpotDraft.\",\n      \"inLanguage\": \"en-US\",\n      \"name\": \"SpotDraft\",\n      \"publisher\": {\n        \"@id\": \"spotdraft.com/#organization\"\n      },\n      \"url\": \"spotdraft.com/\"\n    },\n    {\n      \"@id\": \"spotdraft.com/#organization\",\n      \"@type\": \"Organization\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"IN\",\n        \"addressLocality\": \"Bengaluru\"\n      },\n      \"description\": \"SpotDraft is an AI-native contract lifecycle management (CLM) platform for legal teams, bringing contract intake, creation, review, negotiation, approvals, e-signatures, and post-signature management into one system with AI embedded across workflows.\",\n      \"founders\": [\n        {\n          \"@type\": \"Person\",\n          \"jobTitle\": \"CEO and Co-Founder\","
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/blog/spotdraft-secures-54-million-to-lead-ai-contract-lifecycle-management",
+    "title": "SpotDraft Raises $54M to Scale the Future of AI CLM",
+    "excerpts": [
+     "description: SpotDraft raises $54M in Series B funding, led by Vertex Ventures & Trident Growth Partners, to drive global expansion and AI-powered contract innovation. title: SpotDraft Raises $54M to Scale the Future of AI CLM image: cdn.prod.website-files.com/5f2c07287a7a746048684529/67acdafc5feb3a08d187f187_og.avif\n\nJoin us for SpotDraft Beacon Experience London. Book your spot now<Arrow icon>\nJoin us for SpotDraft Beacon Experience London.<Arrow icon>\n<Close>\n<SpotDraft Logo>\nLog in Request a demo\nBlog /  Inside SpotDraft\n\nSpotDraft Secures $54 Million To Lead AI Powered CLM\n\n<SpotDraft Staff>\nBy \nSpotDraft Staff\n•\nFeb 12, 2025\n•\n5 min read\nSpotDraft Staff is the official editorial team at SpotDraft, sharing insights on contract lifecycle management, legal operations, compliance, and the future of legal technology.\n\n...\n\nSpotDraft has launched products like VerifAI and Clickwrap which are consolidating SpotDraft’s positioning as the preferred CLM partner for mid-market companies. With over 250 employees across its offices in Bengaluru and New York, SpotDraft is looking to further acquire key leadership talent in alignment with its growth strategy.\nShashank Bijapur, an alumnus of Harvard Law School and Madhav Bhagat, alumnus of Carnegie Mellon co-founded the company in 2017. Prior to this, Shashank practiced law in New York and Madhav was with Google. Most recently, Akshay Verma, legal industry veteran, ex-Meta and Coinbase came onboard as Chief Operating Officer (COO).  \nSpotDraft raised $26M in its Series A round of funding in March 2023.\n\n...\n\nAbout SpotDraft\n\nSpotDraft is headquartered in Bengaluru, India with an office in New York, USA. Over 400 organizations and cross-functional teams across the world use SpotDraft to optimize time-consuming processes, refocus on strategic outcomes and maximize their impact through a contract lifecycle.\nSpotDraft was featured in the Fast Company’s Most Innovative Companies list in 2024 and Forbes Asia’s 100 To Watch for in 2024. The SpotDraft mission is supported by prominent investors, including 021 Capital (now Xeed Ventures), Arkam Ventures, Prosus Ventures, Riverwalk Holdings and esteemed angel investors like Girish Mathrubootham and Satyen Kothari.\nMedia Contact ‍Annapoorna Ramanath PR and Communications ‍ annapoorna@spotdraft.com\nIN THIS ARTICLE\nStreamline contracting. Close deals 2x faster.\n<SpotDraft G2 rating badge>\nUse AI to generate and redline directly in MS Word. Instant approvals. Renewal alerts. Integrates with Google, DocuSign, and more.\nRequest a demo"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/about-us",
+    "title": "About Us | SpotDraft",
+    "excerpts": [
+     "<Premji Invest logo>\n<Arkam Ventures logo>\n<Prosus logo>\n<Riverwalk Holdings logo>\n<021 Capital logo>\n<Neon logo>\n<Hunch logo>\n<500 Global logo>\n<Singapore Angel Network logo>\n<Addition logo>\nCAREERS\nWhen you join SpotDraft, you will be joining an ambitious team that is passionate about creating a globally recognized SaaS company and brand. Apply now and join us as we scale up and help more companies accelerate their contract lifecycle.\nView open roles\n<Group of smiling young adults wearing matching white t-shirts with a lightning bolt logo posing indoors in front of a lit wall with icons.>\n\nOur office locations\n\nNew York, USA\n\n447 Broadway, 2nd Floor, 1410, New York, NY 10013, USA\n<Black and white city skyline featuring the Empire State Building prominently in the center.>\n\nCambridge, UK\n\nSalisbury House, Station Road, Cambridge, United Kingdom, CB1 2LA\n\nBengaluru, India\n\nNo. 1193 & 1194, Sector VII, HSR Layout, Bengaluru – 560102\n<Front view of a large historic government building with a central dome and symmetrical wings.>\n\nCompany Details\n\nCompany Name: Draftspotting Technologies Pvt. Ltd. Registered Address: BLOCK-C, 944, SUSHANT LOK-1, Gurugram, Haryana, 122001 CIN: U72200HR2017PTC068652 Phone & Email ID: +91804221 2884, help@spotdraft.com\n{\n  \"@context\": \"schema.org\",\n  \"@type\": \"AboutPage\",\n  \"about\": {\n    \"@id\": \"spotdraft.com/#organization\",\n    \"@type\": \"Organization\",\n    \"address\": {\n      \"@type\": \"PostalAddress\",\n      \"addressCountry\": \"IN\",\n      \"addressLocality\": \"Gurugram\",\n      \"addressRegion\": \"Haryana\",\n      \"postalCode\": \"122001\",\n      \"streetAddress\": \"BLOCK-C, 944, SUSHANT LOK-1\"\n    },\n    \"description\": \"SpotDraft is an end-to-end contract automation platform for cutting-edge companies.\n\n...\n\nAs the CTO, he is responsible for the engineering behind the product and the world-class development team.\",\n        \"jobTitle\": \"CTO and Co-Founder\",\n        \"name\": \"Madhav Bhagat\"\n      }\n    ],\n    \"location\": [\n      {\n        \"@type\": \"Place\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"New York\",\n          \"addressRegion\": \"NY\"\n        },\n        \"name\": \"New York Office\"\n      },\n      {\n        \"@type\": \"Place\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"IN\",\n          \"addressLocality\": \"Bengaluru\",\n          \"postalCode\": \"560102\",\n          \"streetAddress\": \"4th Floor, UrbanVault, 97, 17th Cross Road, Sector 4, HSR Layout\"\n        },"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/aboutus",
+    "title": "About Us | SpotDraft",
+    "excerpts": [
+     "Backed by\n\nCAREERS\nWhen you join SpotDraft, you will be joining an ambitious team that is passionate about creating a globally recognized SaaS company and brand. Apply now and join us as we scale up and help more companies accelerate their contract lifecycle.\nView open roles\nGroup of smiling young adults wearing matching white t-shirts with a lightning bolt logo posing indoors in front of a lit wall with icons.\n\nOur office locations\n\nNew York, USA\n\n447 Broadway, 2nd Floor, 1410, New York, NY 10013, USA\nBlack and white city skyline featuring the Empire State Building prominently in the center.\n\nBengaluru, India\n\nNo. 1193 & 1194, Sector VII, HSR Layout, Bengaluru – 560102\nFront view of a large historic government building with a central dome and symmetrical wings.\n\nCompany Details\n\nCompany Name: Draftspotting Technologies Pvt. Ltd. Registered Address: BLOCK-C, 944, SUSHANT LOK-1, Gurugram, Haryana, 122001 CIN: U72200HR2017PTC068652 Phone & Email ID: +91804221 2884 , help@spotdraft.com"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/221735-26",
+    "title": "Spotdraft 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Description\nPrimary Industry\nHQ Location\nEmployees\nTotal Raised\nPost Valuation\nLast Financing Details\nSpotdraft\nDeveloper of an artificial intelligence-driven contract management platform designed to draft and execute legal contract\nBusiness/Productivity Software\nBengaluru, India\n348 As of 2026\nlogo\nMonroeville, PA\nlogo\nPalo Alto, CA\nAdd Comparison\nPitchBook’s comparison feature gives you a side-by-side look at key metrics for similar companies. Personalize which data points you want to see and create visualizations instantly.\nRequest a free trial"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/",
+    "title": "SpotDraft | AI Contract Lifecycle Management Software",
+    "excerpts": [
+     "<Close>\n{\n  \"@context\": \"schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"spotdraft.com/#organization\",\n      \"@type\": \"Organization\",\n      \"address\": [\n        {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"New York\",\n          \"addressRegion\": \"NY\",\n          \"streetAddress\": \"447 Broadway, 2nd Floor, 1410\"\n        },\n        {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"IN\",\n          \"addressLocality\": \"Bengaluru\",\n          \"addressRegion\": \"Karnataka\",\n          \"postalCode\": \"560102\",\n          \"streetAddress\": \"No. 1193 & 1194, Sector VII, HSR Layout\"\n        }\n      ],\n      \"description\": \"SpotDraft is an AI-native contract lifecycle management (CLM) software for in-house legal teams at growth stage and mid-market companies."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/spotdraft",
+    "title": "SpotDraft — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nProfiles / Companies / SpotDraft\nSpotDraft logo S\nCOMPANY PROFILE\n\nSpotDraft\n\nRequest full access →\nA contract automation startup\nNew York City, United States Founded 2017 Legal\n\nAbout SpotDraft\n\nSpotDraft provides AI-powered contract lifecycle management software for in-house legal teams. Its tools cover contract drafting, AI-assisted redlining, electronic signatures and a central contract repository.\nSales, procurement, HR, finance and operations teams can also collaborate on contracts through the software. It sells plans priced by contract volume, with implementation and support included.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 355\nOpen positions 16\nDealroom signal 84.2 /100\nIndustry Legal\nSub-industry Legal Documents Management\nSector Accounting, SaaS, Invoicing, Core AI, Automated Process, Platform, Computer, Automated Technology\nTechnology Artificial Intelligence, Machine Learning\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $250–500M Last recorded · 2026\nRevenue $10–50M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $50–100M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for SpotDraft and the history behind them.\nRevenue Revenue 2024–2025\nSee revenue and margins Book a demo\nWorkforce by country 7 countries\n* 🇮🇳 India 92%\n* 🇺🇸 United States 5.9%\n* 🇬🇧 United Kingdom 1.2%\n* 🇦🇺 Australia 0.6%\n* Other 0.8%\nSimilar companies"
+    ]
+   },
+   {
+    "url": "https://inc42.com/company/spotdraft",
+    "title": "SpotDraft — Funding, Revenue & Investors (2026) | Inc42",
+    "excerpts": [
+     "SpotDraft-logo\nSpotDraft\nExport\nOverview Financials Funding Key People\n1. \n3. SpotDraft\nSpotDraft-logo SpotDraft-logo\nSpotDraft\n\nSpotDraft - Company Profile & Overview\n\nExport\nPrivate\nDRAFTSPOTTING TECHNOLOGIES PRIVATE LIMITED\nPrivate\nDRAFTSPOTTING TECHNOLOGIES PRIVATE LIMITED\n2017\n2017\nExport\nFounded in 2017, SpotDraft operates in Enterprise Tech industry. Originally focused on streamlining contract management processes, the company has evolved to provide comprehensive tools for legal docu... View more\nFunding stage:\nSeries B\nLast funding:\n26/01/2026\nTotal funding:\n$88.55 Mn+\nRevenue:\n₹54.7 Cr+ (FY25)\n+16.07% Prev. FY\nInvestors\nEmployee count:\n344\n-1.71%\nLast 90d\n344\n-1.71%\nLast 90d\nWeb traffic:\n147.99K\n147.99K\n-7.91%\nLast 30d\n-7.91%\nLast 30d\nGlassdoor Rating:\n4.00(112)\nOverview Financials Funding Key People\n0\n\nFAQs on SpotDraft\n\n...\n\n### What does SpotDraft do?\n\nSpotDraft is a company based in New York, New York, United States, operating in the enterprise tech sector. Founded in 2017, it now employs 215 individuals. The company was established by Madhav Bhagat, Rohith Salim, Shashank Bijapur.\n\n### What is SpotDraft's revenue?\n\nSpotDraft reported revenue of ₹121.4 Cr in FY25, an increase of 91.9% from FY24 (₹63.3 Cr).\n\n### Where is SpotDraft headquartered?\n\nSpotDraft is headquartered in New York, India.\n\nDisclaimer\n\nInc42 Datalabs consolidates intelligence from public records, statutory filings, proprietary research, and vetted third‑party datasets. All information is provided as is—please run your own checks before acting on it. Inc42 Datalabs bears no responsibility for decisions or outcomes based on this data.\nQuick Links"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d6de71f2dd9f1cd890761ec90db2b4c8"
+ }
+}

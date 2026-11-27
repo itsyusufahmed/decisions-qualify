@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Kojo",
+  "website": "https://usekojo.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Kojo",
+   "website": "https://usekojo.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.72,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9941468335182602,
+     "canada": 0.00024975630563430824,
+     "united_kingdom": 0.002690527829772901,
+     "germany": 7.40770988268324e-05,
+     "france": 6.404043565906602e-05,
+     "netherlands": 0.0004931771270396041,
+     "israel": 0.0002147243234182962,
+     "india": 6.327514971911882e-05,
+     "australia": 6.726755548700201e-05,
+     "singapore": 5.9999761561742846e-05,
+     "other": 0.0002462064807877551,
+     "unknown": 0.0016301144138332032
+    },
+    "confidence": 0.9936147274744657
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.00039630646459799335,
+     "51_200": 0.9894028335546116,
+     "201_1000": 0.0010401753387266673,
+     "1001_plus": 0.00022078590942282782,
+     "unknown": 0.00893989873264107
+    },
+    "confidence": 0.9867535419432644
+   }
+  },
+  "usage": {
+   "input_tokens": 5217,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/kojotechnologies",
+    "title": "Kojo | LinkedIn",
+    "excerpts": [
+     "Agree & Join LinkedIn\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nLinkedIn\nSign in Join now\nKojo’s cover photo\n\nKojo\n\nSoftware Development\n\nSan Francisco, California 13,393 followers\n\nBuy better. Build better.\n\nSee jobs Follow\n* Report this company\n* View all 158 employees\n\nAbout us\n\nKojo is the leading procure-to-pay and warehouse management solution built for the construction industry. Kojo's AI optimizes all the materials that you buy, from request to vendor selection, to order and invoice processing. Kojo saves your organization 3-5% on material spend and 95% of the overhead that goes into running the procurement process. Kojo cuts the repetitive work behind every order and surfaces the information your team needs to make better buying decisions. The more you buy with Kojo, the more useful your past purchases become, so you can buy better from one job to the next.\nWebsite usekojo.com\nExternal link for Kojo\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\nSpecialties SaaS, Construction, Materials Management, Supply Chain, Commercial Building, and contractors\n\nProducts\n\nKojo\n\nKojo\n\nProcurement Software\n\nKojo is the construction industry's leading materials and inventory management platform. Kojo enables trade and self-perform general contractors to streamline every step in the procurement and inventory management process from takeoff to closeout. By connecting field, office, warehouse, accounting, and vendor teams on one platform, Kojo gives contractors visibility into real-time materials spending and usage, helps them source the best prices and availability across vendors, reduces material waste, and increases labor productivity. To learn more, visit usekojo.com.\n\nEmployees at Kojo\n\n* ### Wan Li Zhu\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 158 employees at Kojo\n\nSign in\n\n...\n\nLocations\n\n* Primary\nSan Francisco, California 94103, US\nGet directions\n\nUpdates\n\n* \nKojo\n13,393 followers\n3d\n* Report this post\nBuying out a job doesn't have to mean a pile of material sitting on site for months. K2 Electric locks in the buyout up front, then releases material week by week as the crew needs it. Thanks for sharing their story, Scott Larson .\nScott Larson\n3w\nAt K2 Electric , a new journeyman can get up and running in Kojo in 30 minutes."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kojo/__9bC3hRKmoIfOZkN55nm11_MbjNgp_w2hcO-XWDvr7-w",
+    "title": "Kojo - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website usekojo.com/\nSocial X Facebook\nEmail ID *****@usekojo.com\nPhone Number +1 **********\nRegistered Address 23 COOPERS PLACE,WARRINGTON,WA4 6NN\nKey Metrics\nFounded Year\n2018\nLocation\nSan Francisco, United States\nStage\nSeries C\nTotal Funding\n$85.6M in 4 rounds\nLatest Funding Round\nSeries C, Sep 14, 2022, $*****\nInvestors\n8VC & 22 more\nRanked\n6 th among 110 active competitors\nEmployee Count\n160 as on Sep 30, 2026\nSimilar Companies\nInfra.Market & 122 more\nView Kojo's full profile"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/234144-01",
+    "title": "Kojo (Business/Productivity Software) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Description\nPrimary Industry\nHQ Location\nEmployees\nTotal Raised\nPost Valuation\nLast Financing Details\nKojo (Business/Productivity Software)\nDeveloper of a cloud-based construction management software designed to help contractors in materials management and pro\nBusiness/Productivity Software\nCovina, CA\n152 As of 2026\nlogo\nScottsdale, AZ\nlogo\nChicago, IL\nAdd Comparison\nPitchBook’s comparison feature gives you a side-by-side look at key metrics for similar companies. Personalize which data points you want to see and create visualizations instantly.\nRequest a free trial"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/kojo",
+    "title": "Kojo — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Kojo\n\nKojo Construction Material Management Software\nSave\nFollow\nKojo is a saas company in San Francisco, United States, founded in 2018. It has raised $89.0M across 6 rounds, most recently a $10.0M Extension Round in September 2025.\nSaaS\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 51–200\nFounded 2018\nBusiness Model B2B\nWebsite usekojo.com\nTotal Funding $89.0M\nLast Round $10.0M Extension Round Sep 2025\nRounds 6\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 6 funding rounds and 18 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nKojo is materials management and purchasing software for construction contractors. The platform gives teams one system to plan, purchase, track, receive, and pay for materials, connecting field, warehouse, office, and accounting workflows. Kojo integrates with the ERP and project-management systems contractors already use, including Procore, Autodesk, Sage, and QuickBooks, so material cost data stays consistent across teams. It serves concrete, drywall, electrical, flooring, mechanical, and roofing contractors, with a mission to make it faster, easier, and more sustainable to build.\nLinkedIn\n\nFunding History\n\nData from Indexed.vc · Updated October 27, 2026 · Cite\nExtension Round Extension Round Sep 2025\n$10.0M\nSep 2025\n\n5 moreevents"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/kojo-8970",
+    "title": "Kojo - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United States › Kojo\nKojo logo\n\nKojo\n\nKojo is the leading materials procurement platform for trade and self-perform general contractors. By connecting office teams, field crews, the warehouse, and vendors on one all-inclusive procurement platform, contractors control their procurement process from takeoff to closeout, saving on material costs, reducing waste, and increasing productivity.\nDownload Kojo Employee Directory\nGet Kojo Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 158 Employees Found San Francisco, United States Founded 2018 96274 Similar Companies\n158 Employees Found\n89% Email Coverage\n$10.0M Est Revenue\n1 Office HQ\n96274 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format Employees Technology Stack\n\nKojo Email Format\n\nThe widely used Kojo email format is {first_initial}{last}@usekojo.com (e.g. jsmith@usekojo.com), which is used 75.00% of the time.\n* {first_initial}{last} | jsmith@usekojo.com | 75.00%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nKojo – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2018 2018\nEmployees\n51-200 employees [View all View all Kojo employees]()\nHQ\nSan Francisco, California, 94103, US San Francisco, California, 94103, US\nContact Number\n[(202) 555-0199](tel:2025550199) [(202) 555-0199](tel:2025550199)\nWebsite\n[usekojo.com](usekojo.com/) [usekojo.com](usekojo.com/)\nKeywords\nSaaS Commercial Building Construction Supply Chain contractors Materials Management\n\nKojo Competitors\n\nView all\nScope Technologies, Inc.\nScope Technologies, Inc.\n\n...\n\nWho are the decision makers in Kojo?\nThe decision makers in Kojo are Maria Davidson, Micah Rodman , Emily Gagliostro , etc. Click to Find Kojo decision makers emails .\nWhere is Kojo headquarters located?\nKojo headquarters is located at San Francisco, California 94103, US.\nWhat is Kojo's annual revenue?\nKojo generates an estimated $10M–$50M annually, based on industry analysis and publicly available market data.\nHow can I contact Kojo?\nYou can contact Kojo by calling (202) 555-0199.\nWhat is Kojo Contact number?\nYou can contact Kojo at (202) 555-0199 . For faster support, we recommend reaching out via email or the contact form on their website.\n\nKojo Staff Directory\n\nMaria Davidson MD\nMaria Davidson\nCEO & Founder\nView\n(••) ••• ••• •••\n******@usekojo.com\nMicah Rodman MR\nMicah Rodman\nCo-Founder & Chief Operating Officer\nView\n(••) ••• ••• •••\n******@usekojo.com\nEmily Gagliostro EG\nEmily Gagliostro\nDirector of Talent Acquisition\nView\n(••) ••• ••• •••\n******@usekojo.com\nDownload the complete 2026 Kojo Employees List\nVincent Derise VD\nVincent Derise\nDirector of Revenue Operations\nView\n(••) ••• ••• •••\n******@usekojo.com\nLuke R Brown LB\nLuke R Brown\nHead of Finance\nView\n(••) ••• ••• •••\n******@usekojo.com\nCaroline Kelly CK\nCaroline Kelly\nDirector of People Operations\nView\n(••) ••• ••• •••\n******@usekojo.com\nBrittany Leon BL\nBrittany Leon\nDirector of Product Marketing\nView\n(••) ••• ••• •••\n******@usekojo.com\nSee all Kojo employees →\nData confidence score\nWork Email\n93%\nPersonal Email\n89%\nPhone Number\n80%\nScore captured via SMTP verification, engagement signals, and last seen activity."
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kojo",
+    "title": "Kojo - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Resources Advanced Search\nStart Free Trial Talk With Sales Pricing Log In\nLog In Kojo Growth Score 55 CB Rank 4209 Heat Score 64\nSave Actions\nKojo is a materials and inventory management platform that manages the procurement, tracking, receipt, and payment of materials.\nFounded obfuscated\nobfuscation Private Series C San Francisco , California , United States 101-250 usekojo.com  \nConstruction Logistics Procurement SaaS Software Supply Chain Management\nKojo\nSection: Overview Actions\nOverview\nKojo\nTotal Funding obfuscated\nobfuscation\nGrowth Score 55 Heat Score 64 Unlock best-in-class private company insights with Crunchbase Pro\n\n...\n\nGrowth Score - The measure of growth based on company activity, operational metrics, and investments\nGrowth Trend - The change in the growth score over the given time period\nHeat Score - The measure of the market interest, media activity, and Crunchbase profile activity\nHeat Trend - The change in the heat score over the given time period\nLearn More >\n3M 1Y 2Y 5Y 10Y\nSee more interactive data and historical milestones on desktop for the best experience ## About Kojo\nCB Rank 4209\nKojo is a materials and inventory management platform that manages the procurement, tracking, receipt, and payment of materials.\nFounded obfuscated\nobfuscation Private Series C San Francisco , California , United States 101-250 usekojo.com  \nConstruction Logistics Procurement SaaS Software Supply Chain Management ## Funding Rounds\nSeries C obfuscated\nOBF in obfuscated\nobfuscation\nSeries C obfuscated\nOBF in obfuscated\nobfuscation\nSeries B obfuscated\nOBF in obfuscated\nobfuscation\nView all 5 rounds ## Key People\n* Photo of Micah Rodman\nMicah Rodman: Co-Founder and Chief Operating Officer\nPast Role: Bridgewater Associates, Management Associate\n* Photo of Micah Rodman\nMicah Rodman: CEO & Co-Founder\nPast Role: Bridgewater Associates, Management Associate ## Details\nLegal Name Kojo Technologies, Inc. Also Known As Agora Systems Operating Status Active Company Type For-profit Founders Maria Davidson , Micah Rodman , Ryan Gibson\nAbout the Company\nKojo provides a cloud-based software solution for the construction industry that manages the procurement, tracking, receipt, and payment of materials. It connects field teams, purchasing, warehouse, accounting, and vendor partners to centralize visibility into material costs, availability, and workflows. The platform integrates with existing ERP and project management tools to sync data across systems and reduce manual data entry. Features include mobile requisitioning, warehouse inventory tracking, tool tracking, and invoice processing. The mission is to help contractors modernize procurement workflows in order to gain more control over outcomes, increase sustainability, and reduce waste.\nRead More\nPhone Number 909-276-7347 Contact Email info@usekojo.com\nDiversity Spotlight Women Founded Women Led Predictions & Insights\n\n...\n\n* Search 6M+ private companies\nTry Pro Free People\nView Profiles & Contacts\nHeadcount 101-250 Employee Profiles 7 Board Members and Advisors 1 Contacts 83 ## Employee Profiles\n* Photo of Micah Rodman\nMicah Rodman Co-Founder and Chief Operating Officer\n* Photo of Micah Rodman\nMicah Rodman CEO & Co-Founder\n* Photo of Maria Davidson\nMaria Davidson Founder & Executive Chairman\n* Photo of Ryan Gibson\nRyan Gibson Co-Founder, CTO\nView All ## Board Members and Advisors\n* Photo of Michael Brown\nMichael Brown Board Member Sep 2022\nView All News\n\nNews and Press\n\n...\n\nKojo is located in San Francisco , California , United States . Who invested in Kojo ? Kojo has 30 investors including Wesco and Bienville Capital . When was the last funding round for Kojo ? Kojo closed its last funding round on obfuscated\nobfuscation from a Series C round. Who are Kojo 's competitors? Alternatives and possible competitors to Kojo may include Autodesk , The Access Group , and Trimble . How much funding has Kojo raised to date? Kojo has raised obfuscated\nobfuscation .\nWho We Are"
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/kojo-businessproductivity-software",
+    "title": "Kojo | Valuation, Funding Rounds & Stock Price",
+    "excerpts": [
+     "Caplight Logo\nProducts\nSolutions\nResources\nLog in Book a demo\nCompanies Kojo\nKojo\n\nKojo\n\nPrivate\nSan Francisco, California Enterprise Software usekojo.com\nLast Round\nSeries C\nExtension\nSep 16, 2025\nTotal Funding Raised\n$93.1M\n\nCompany Overview\n\nKojo operates in Enterprise Software and is based in San Francisco, California. Its latest recorded funding round was a Series C Extension round in September 2025.\nKojo is a construction technology company that provides a cloud-based materials management and procurement platform to help contractors streamline ordering, tracking, and inventory processes.\nSector\nEnterprise Software\nVerticals\nConstruction Tech, Supply Chain, Vertical SaaS, Workflow Automation, Accounting & Expense\nBusiness Model\nB2B\nCustomer Profile\nSubscription SaaS\nAI Layer\nApplication\n\n...\n\nWho are the main investors in Kojo?\nKey investors in Kojo include LeFrak Ventures, Battery Ventures, 8VC, Tiger Global Management. Will Kojo IPO soon?\nNo public IPO plans have been announced for Kojo. How can I track Kojo secondary market activity?\nCaplight tracks bids, offers, and trades in Kojo's shares on secondary markets.\n\nFirmographic Details\n\nHeadquarters San Francisco, California\nEmployee Range 105\nYear Founded 2018\nLast Funding Sep 16, 2025\n\nInstitutional Data Access"
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/kojo",
+    "title": "Report: Kojo Business Breakdown & Founding Story | Contrary Research",
+    "excerpts": [
+     "Kojo\n\nInfrastructure & Construction Vertical Market Software Logistics & Supply Chain\nKojo is a construction materials procurement platform that supports the process of researching, selecting, ordering, and paying for the raw materials required for a construction project. As of November 2023, Kojo had powered over 25K projects and had saved customers more than $30 million on materials orders. Kojo aims to help contractors “find the materials they need, at the fastest speed and at the best price exactly when they need them.”\nInfrastructure & Construction Vertical Market Software Logistics & Supply Chain\n  \nHQ San Francisco, CA\nFunding $83.6M\nStage Series C\nEmployees 129\nUpdated Oct 21, 2026\nCareers at Kojo\nMenu\n* Memo 15 min\n* Resources 49\n* Memo 15 min\n* Resources 49\n* Memo 15 min\n* Resources 49\nShare\nLouisa Ong\nFellow\n\n...\n\nProduct\n\nThe Kojo platform is intended to help contractors to manage materials procurement and inventory. The company describes itself as a “one-stop shop for purchasing and inventory” that provides an “all-in-one system for contractors to handle all of their material and inventory needs.”\nThe Kojo platform is accessible through both its website and its mobile app which is available on Google Play and the Apple App Store .\n\n...\n\nTraction\n\nIn September 2022, at the time of its Series C, Kojo reported that it had grown its ARR 3.5x over the preceding year and had grown its team to 90 employees , which doubled its size from the previous year. By 2022, Kojo had processed materials orders worth over $1 billion for its customers. Kojo was also named the winner of the best “SaaS Product for the Construction Industry” by SaaS Awards in September 2022 . As of November 2023, Kojo had powered over 25K construction projects across 47 states and was being used by more than 15K construction professionals."
+    ]
+   },
+   {
+    "url": "https://jobs.8vc.com/companies/kojo-2",
+    "title": "KOJO  | 8VC Job Board",
+    "excerpts": [
+     "Search jobs Explore companies Join talent network Talent\nMy job alerts\nKOJO\nKOJO\nusekojo.com\nLocations\nSan Francisco, CA, USA · Covina, CA, USA\nindustry\nConstruction · Logistics · Procurement · SaaS · Software · Software Development · Supply Chain Management\nSize\n51 - 200 employees\nStage\nSeries C\nfounded in\n2018\nSocials\nLinkedIn Crunchbase Twitter\nAbout\nKojo provides a cloud-based software solution for the construction industry that manages the procurement, tracking, receipt, and payment of materials. It connects field teams, purchasing, warehouse, accounting, and vendor partners to centralize visibility into material costs, availability, and workflows. The platform integrates with existing ERP and project management tools to sync data across systems and reduce manual data entry. Features include mobile requisitioning, warehouse inventory tracking, tool tracking, and invoice processing. The mission is to help contractors modernize procurement workflows in order to gain more control over outcomes, increase sustainability, and reduce waste.\nSomething looks off?\nOpen jobs at KOJO\nSearch by title or keyword\nOn-site & Remote\nLocation\nJob function\nSeniority\nSalary\nPowered by Getro\nPowered by Getro.com\nPrivacy policy Cookie policy\n\nContact\n\n907 South Congress Avenue, Austin, TX 78704\ntwitter investors\n©2024 8VC. All Rights Reserved."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/?sa=X",
+    "title": "Kojo Construction Material Management Software",
+    "excerpts": [
+     "Kojo IntegratIONS\nVIew all\nSuppliers\nWesco\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nresources icon\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n* Blog\n* Customer stories\n* Partners\n* Webinars\n* Guides\n* Support\nFeatured Content: 7 Steps to Better Procurement\nabout\nAbout\nabout icon\nOur mission is to make it faster, easier, and more sustainable to build the world around us.\nWho we are\n* About\n* Careers\n* Security\n* How We Support Customers"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a98a23109ea6cc3a873f943f20ca3355"
+ }
+}

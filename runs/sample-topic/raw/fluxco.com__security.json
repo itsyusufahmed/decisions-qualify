@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Fluxco",
+  "website": "https://fluxco.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fluxco",
+   "website": "https://fluxco.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.512,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.07464926702262707
+   }
+  },
+  "usage": {
+   "input_tokens": 2269,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fluxco.com/",
+    "title": "Fluxco | One Call. Global Power. | Procurement, Leasing & Service",
+    "excerpts": [
+     "One format, one inquiry channel Every RFQ arrives in the same structure, with one Q&A round shared with all bidders.\nFair competition and market data Every bidder works from the same spec and answers. Results show where your bid landed.\nApply to join the network\nSupplier portal Matched RFQs\nIllustrative\n69/12.47 kV · 20 MVA substation\nNew match\nGeorgia · 3 units Bids close in 8 days\n13.8 kV dry-type · 3 MVA\nMatched\nVirginia · 12 units Bids close in 5 days\n230/34.5 kV · 120 MVA GSU\nMatched\nOhio · 2 units · DDP site Bids close in 12 days\n34.5 kV pad-mount · 2.5 MVA\nMatched\nArizona · 60 units Bids close in 9 days\nSample RFQs. Buyer identities are shared on award.\n\nFrom RFQ to payment.\n\n01 RFQ Matched to your capability, in one standard format\n02 Q&A One round, answers shared with every bidder\n03 Bid Submitted and tracked in the supplier portal"
+    ]
+   },
+   {
+    "url": "https://fluxco.com/privacy",
+    "title": "Privacy Policy | Fluxco",
+    "excerpts": [
+     "* Financing, logistics, and service partners: when you request leasing, financing, shipping, installation, or warranty work.\n* Service providers: companies that provide hosting, communications, analytics, security, AI, and business software for us, under contracts limiting their use of your data.\n* Legal and safety: when required by law, or to protect rights, safety, and security.\n* Business transfers: as part of a merger, acquisition, financing, or sale of assets.\n\n...\n\nWe use reasonable administrative, technical, and physical safeguards, but no system is completely secure.\n\n5. Your choices and rights\n\nDepending on where you live, including under the Texas Data Privacy and Security Act and similar state laws, you may have the right to:\n* confirm whether we process your personal information and access it;\n* correct inaccurate information;\n* delete information you provided or we collected about you;"
+    ]
+   },
+   {
+    "url": "https://fluxco.com/faq",
+    "title": "Transformer FAQ | Fluxco",
+    "excerpts": [
+     "We partner with stockyards across the United States that maintain extensive transformer inventory. That stock includes new units ready to ship, refurbished units that have been fully reconditioned, and units prepped and ready for refurbishment.\n\n...\n\n“Ready for refurb” units are transformers our stockyard partners have acquired and inspected, confirmed to be good candidates for refurbishment, but haven't yet been through the full reconditioning process. These typically take 4–6 weeks to complete. The advantage: you're not waiting 6+ months for new manufacturing, and the unit has already been located and evaluated.\n\nTechnical Specifications\n\nWhat does DOE 2016 compliant mean?\n\nDOE 2016 refers to the U.S. Department of Energy efficiency standards effective January 2016 (10 CFR 431). These standards set minimum efficiency levels for distribution transformers.\n\n...\n\nDry-type transformers are ideal for indoor installations, fire-sensitive areas, and locations where oil containment is impractical."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/111473900",
+    "title": "Fluxco | LinkedIn",
+    "excerpts": [
+     "WHAT WE DO: • Source transformers across all types: Padmount, Substation, Distribution, and Dry-Type • Provide full EPC services from specification to installation • Navigate DOE 2027 efficiency compliance requirements • Verify true Made-in-USA origin with complete supply chain transparency • Offer real-time order tracking and project\n\n...\n\nWe fix that. One call to Fluxco means access to 50+ suppliers instead of sending RFPs to 5. We handle the complexity so you can focus on your project. One Call. Global Power.\nWebsite www.fluxco.com\nExternal link for Fluxco\nIndustry Electrical Equipment Manufacturing\nCompany size 11-50 employees\nHeadquarters Austin, Texas\nType Privately Held\n\n...\n\nHow to Verify Before You Buy fluxco.com\n6 2 Comments\nLike Comment Share\n* \nFluxco\n625 followers\n9mo\n* Report this post\n🔮 Solid State Transformers: The Future of Power Distribution or Just Hype?"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/flxco",
+    "title": "Fluxco | LinkedIn",
+    "excerpts": [
+     "Fluxco is your complete transformer partner—offering full engineering, procurement, and construction services through a single trusted source.\n\n...\n\nWHAT WE DO: • Source transformers across all types: Padmount, Substation, Distribution, and Dry-Type • Provide full EPC services from specification to installation • Navigate DOE 2027 efficiency compliance requirements • Verify true Made-in-USA origin with complete supply chain transparency\n\n...\n\n🔮 Solid State Transformers: The Future of Power Distribution or Just Hype? You've probably heard the buzz.\n\n...\n\nWe wrote a deep dive on where the technology stands and what's actually deployable today 👇 https://lnkd.in/gY_uCCtZ #SolidStateTransformers #PowerElectronics #GridModernization #CleanEnergy #FutureTech\nSolid State Transformers: The Future of Power Distribution or Overhyped Tech? fluxco.com"
+    ]
+   },
+   {
+    "url": "https://marketgenius.ai/products/fluxco-com-fluxco",
+    "title": "Fluxco Reviews, Pricing & Alternatives (2026) | Market Genius AI",
+    "excerpts": [
+     "Market Genius AI\nCatalog Pricing Blog Podcast\nSign in Start free\nCertified & compliant:\nIEEE\nIEC\nUL\nEnterprise-grade security\nF Fluxco logo\n\nFluxco\n\n...\n\nFluxco serves as a dedicated digital marketplace and lifecycle management platform for industrial transformers. Designed to simplify the complex and time-consuming procurement process, Fluxco acts as a 'Chief Transformer Officer' for its clients. By aggregating a global network of over 150 vetted original equipment manufacturers (OEMs), the platform enables organizations to source padmount, substation, distribution, and dry-type transformers through a single, centralized interface. Users input their specifications into Fluxco's AI-optimized spec designer, which translates technical requirements into a standardized, biddable format."
+    ]
+   },
+   {
+    "url": "https://fluxco.com/careers",
+    "title": "Careers at Fluxco",
+    "excerpts": [
+     "We need someone who can take a customer's specs and turn them into a correct, buildable transformer configuration fast, so we can quote reliably and deliver on the promise. You'll be the technical engine behind every quote: reading one-line diagrams and nameplate data, sizing and selecting the equipment, and handing the team quote inputs they can trust. It's precise work—a wrong configuration is a wrong quote—and it's where Fluxco's speed is either real or it isn't. Get it right and you make the whole company faster. View role & apply ### Bid Coordinator (Utility & Public-Sector RFPs) Sales Austin, TX Full-time Sales Utilities and public agencies buy transformers through a maze of RFP portals, compliance forms, and approved-vendor lists—and they move on their own clock. We need someone to turn that maze into a clean, fast pipeline of bids Fluxco can win. You'll find every relevant transformer solicitation, read the fine print, and get a fully compliant bid out the door on time—every time."
+    ]
+   },
+   {
+    "url": "https://fluxco.com/resources/feoc-compliance-guide-transformer-buyers",
+    "title": "FEOC Compliance for Transformer Buyers: What You Need ...",
+    "excerpts": [
+     "What Counts as a \"Prohibited Foreign Entity\"?\n\nThe OBBBA defines two categories:\n\nSpecified Foreign Entity (SFE)\n\n* Companies headquartered or incorporated in China, Russia, North Korea, or Iran\n* Entities with 25%+ ownership by a covered nation's government\n* Chinese military companies (per DoD list)\n* Listed Uyghur sanctions entities\n\nForeign-Influenced Entity (FIE)\n\nAn entity subject to formal or effective control by an SFE. This includes:\n* An SFE owns 25%+ of the entity's stock\n* SFEs collectively own 40%+ of the entity's stock\n* SFEs hold 15%+ of the entity's debt\n* An SFE has authority to appoint key officers\n* An SFE has control over production decisions, component sourcing, or operations\n\n...\n\nWhat Transformer Buyers Need to Verify\n\nFor every transformer in your project, you need to trace:\n1."
+    ]
+   },
+   {
+    "url": "https://fluxco.com/resources",
+    "title": "Transformer Resources & Guides | Fluxco",
+    "excerpts": [
+     "Read article Buyer's Guides 8 min read ### How to Choose the Right Distribution Transformer (Without Getting Burned) A complete buyer's guide to selecting distribution transformers. Learn about kVA sizing, voltage classes, cooling types - and why where it's made matters more than ever. Read article Buyer's Guides 12 min read ### Transformers 101: Every Type Explained (So You Don't Sound Clueless on Your Next Call) The complete guide to transformer types: padmount, pole-mount, substation, dry-type, autotransformers, and more. What they are, when to use them, and what they cost. Read article Buyer's Guides 6 min read ### RFPs to 5 Suppliers vs. One Search Across 150+: Why Smart Buyers Use a Marketplace Sending RFPs to a handful of OEMs is how transformer procurement has always worked. But it's slow, limited, and leaves money on the table."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d13b4663a5ce219cc484b3a2b138ab2b"
+ }
+}

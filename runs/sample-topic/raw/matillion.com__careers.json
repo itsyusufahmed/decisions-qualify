@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Matillion",
+  "website": "https://matillion.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Matillion",
+   "website": "https://matillion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.755,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8812179798775959
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.5750611831411648
+   }
+  },
+  "usage": {
+   "input_tokens": 4950,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://notify.careers/postings/f646f29c-41e5-442f-8d94-ef656d0e4a24",
+    "title": "Notify - Senior Sales Development Representative, Enterprise",
+    "excerpts": [
+     "Notify\n\npostings\n\npricing\n\nlogin\n\nSenior Sales Development Representative, Enterprise\n\nPosted: 11/10/2026, 1:01:59 AM\nLocation(s): Denver, Colorado, United States\nExperience Level(s): Senior\nField(s): Sales & Account Management\nWorkplace Type: Hybrid\nPay: $32–$36/hr\nAre you ready to shape the future of data?\nMatillion is the company behind Maia , the AI Data Automation platform.\nIn the AI economy, demand for data is exploding. Manual data engineering can’t keep up. Maia fixes that by combining 15 years of data expertise with agentic AI to eliminate the manual work that slows data teams down. Organisations like Cisco, DocuSign, and Slack are already using it to deliver real business impact, faster.\nWe started in Manchester and now we’re global - with teams across the UK, US and India.\nWe are driven, curious, energetic people who move fast, think big and hold ourselves to a high standard. We’re here to make a dent in the universe bigger than ourselves. And we’re looking for people who want to be part of it.\nThe Sales Development Representative is responsible for driving revenue and customer acquisition for Matillion by proactively prospecting both outbound and inbound leads, qualifying opportunities, and building relationships within an assigned geographic territory. The SDR plays a key role in identifying new business opportunities and contributing to the growth of the sales pipeline.\nThis role is based in Denver, with 3 days a week in the office to keep a rhythm on shared momentum: pipeline reviews, peer coaching, and wins celebrated in real time, giving you a tighter feedback loop with your manager and the AEs you're paired with.\nMatillion is scaling fast and still writing a lot of its own playbook as it grows. If you're comfortable with some ambiguity and want a hand in building what's next rather than following a rinse & repeat process, you'll be right at home.\n\nIn This Role, You'll Get To\n\n* Build pipeline by setting qualified meetings with decision-makers and influencers across your assigned territory.\n* Partner with your aligned Account Executive to identify and prioritize target accounts for outbound prospecting.\n* Own inbound lead follow-up for your territory, qualifying prospects and uncovering fit for Matillion's solutions.\n* Develop and run personalized outbound campaigns across calls, email, and social that speak to a prospect's actual business problem, not a script.\n* Represent Matillion at demand-gen touchpoints (webinars, field events, partner events) and turn that engagement into pipeline.\n* Build real relationships with decision-makers and influencers, not just contacts in a CRM.\n\nWho You'll Be Selling To"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/careers",
+    "title": "Careers at Matillion - View Open Positions & Job Postings",
+    "excerpts": [
+     "Ready to shape the future of data?\n\nMatillion's flagship product, Maia, is changing how the world works with data. We need driven, curious people who think big and move fast to join our team where the mission comes first, egos stay home, and everyone pulls in the same direction to make a dent in the universe bigger than ourselves.\nView open positions\nCollage of Matillion team moments, including a team at a Maia event booth, table tennis, a rangoli design, a snowy team trip and an award win\nWe started in Manchester, but now we're global\n\nJoin an ambitious global tech company\n\nOur team is located across the UK, India, and the US — specifically Denver and San Francisco. Together, we help worldwide enterprises automate the tedious, manual data work that slows them down. Organizations including Cisco, DocuSign, St. James Place, and Slack are turning more ideas into real business impact, faster.\n\n...\n\n8 weeks of leave after 5 years. You’ve earned it!\nManual Data Work won’t eliminate itself. Join the team building Maia, the AI Data Automation platform that gives data leaders the freedom to do more.\nSee open roles\nHOW WE HIRE\n\nAI and hiring\n\nAI is central to how we work and that includes how we hire. We want to be transparent about how we use it, why we use it, and what you can expect in the hiring process.\nHow we use AI\nHow you can use AI\nOur assessment process\nYour data and your choice\nMaia writes the tests\nOur recruiters and hiring managers use AI to work smarter:\n* Consistent assessment criteria: We use AI to help build scoring frameworks that ensure every candidate is measured against the same benchmarks, supporting more consistent evaluation across our hiring team"
+    ]
+   },
+   {
+    "url": "https://skiptheboards.com/jobs/a293453e5917-sales-development-representative-matillion",
+    "title": "Sales Development Representative at Matillion — Skip The Boards",
+    "excerpts": [
+     "◆ Skip The Boards\nHome About FAQ Contact Request a company\n← Back to search\n\nSales Development Representative\n\nMatillion · Manchester\nLever Sales Full-time ✓ Confirmed 6 hours ago\n1+ years of equivalent SDR experience , with a verifiable quota-attainment history. AI tool familiarity (ChatGPT, Claude, Gemini, or similar)\n🔧 Slack DocuSign\nApply on Matillion's site ↗ ← Back to search\nThis posting is pulled directly from Matillion's own Lever page and applying happens on their site, not here. Posted 2026-11-10; Skip The Boards re-checks every company's board regularly and removes listings that disappear from the source.\nReport a problem with this listing Link doesn't work Listing looks closed/filled Wrong info Other\nSubmit"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/matillion",
+    "title": "Matillion careers: 18 open roles, 56% remote, pay from $103k",
+    "excerpts": [
+     "3. Matillion\nMatillion\nAI native\n\nMatillion careers\n\nOfficial careers page: jobs.lever.co/matillion ↗\nMatillion is hiring: 18 open roles as of November 21, 2026, 56% remote, 41% of them senior level. Posted pay runs $103k–$286k. The roles ask most for AWS, Azure and Java.\n18 open roles · updated 21 Nov 2026\nSales & business development 7 open\nSales Development Representative Manchester Senior Sales Development Representative, Enterprise Denver Senior Partner Alliances Manager Remote\nSoftware engineering 7 open\nComputer Science Industrial Placement – Software Engineering with AI Manchester Principal Software Engineer Hyderabad Director of Engineering Productivity and Operations Remote\nProduct management 2 open\nDirector, Product Management Remote Senior Product Manager Remote\nSee all 18 roles\nSales & business development 7 Software engineering 7 Product management 2 Marketing & growth 1 Customer success & support 1\n\n...\n\nMatillion's software empowers customers to extract data from a wide number of data sources, load data into their chosen cloud data warehouses, and transform that data into analytics-ready data.\nmatillion.com LinkedIn X\nMatillion is in AI native companies Data and analytics\nOpen roles\n18\nFounded\n2011\nHeadcount\n310\nRemote roles\n56%\nOpen roles Remote jobs Salary FAQ\n18 open\n\nOpen roles at Matillion\n\nChecked on Matillion’s careers page Nov 21, 2026\nMatillion Support Engineer Matillion Hyderabad Support Engineer Hyderabad Pay not posted 1d ago Matillion Marketing Placement Student (Campaigns) Matillion Manchester Marketing Placement Student (Campaigns) Manchester Pay not posted 3d ago Matillion Sales Development Representative Matillion Manchester Sales Development Representative Manchester\n\n...\n\nFrequently asked\n\nIs Matillion hiring right now?\nYes. Matillion has 18 open roles live on its own careers page today, and the list above refreshes daily. Does Matillion hire remote?\nAbout 10 of Matillion’s 18 open roles (56%) are remote. The rest are based in its offices, including Salford, GB; Denver, US. Does Matillion hire freshers?\nYes. About 18% of Matillion’s open roles are entry level or internships, out of 18 open today. They are listed above with the rest, and landed can apply to them for you. What does Matillion pay?\nAcross the Matillion postings that list pay, the middle of the range runs $103k–$286k. How do I apply to Matillion?\nMatillion takes applications on Lever. Every role above links to Matillion’s own application."
+    ]
+   },
+   {
+    "url": "https://skiptheboards.com/jobs/company/matillion",
+    "title": "Matillion jobs — Skip The Boards",
+    "excerpts": [
+     "◆ Skip The Boards\nHome About FAQ Contact Request a company\n← Back to search\n\nMatillion jobs\n\n25 open roles at Matillion, pulled directly from their own career page. Apply directly, no account required.\nSee Matillion salary data →\nAccountant\nMatillion · Manchester\n2026-11-23 Lever Finance\nSupport Engineer\nMatillion · Hyderabad\n2026-11-20 Lever Customer Support\nMarketing Placement Student (Campaigns)\nMatillion · Manchester\n2026-11-18 Lever Industrial Placement Students\nRevenue Operations Manager\nMatillion · United States\n2026-11-12 Lever GTM Operations ~$104k–$157k\nSales Development Representative\nMatillion · Manchester\n2026-11-10 Lever Sales\nSenior Sales Development Representative, Enterprise\nMatillion · Denver, CO\n2026-11-10 Lever Sales ~$96k–$106k\nComputer Science Industrial Placement – Software Engineering with AI\nMatillion · Manchester\n2026-11-10 Lever Industrial Placement Students\nSenior IT Systems Engineer\nMatillion · Hyderabad\n2026-10-19 Lever IT\nPrincipal Software Engineer"
+    ]
+   },
+   {
+    "url": "https://careersitesearch.com/company/matillion",
+    "title": "Matillion jobs: 20 open positions | Career Site Search",
+    "excerpts": [
+     "East Coast USA Remote Full-time Go-To-Market $108k–150k a year posted on 2026-03-31\nApply on the company's site ↗\n\nSales Development Representative\n\nManchester Hybrid Full-time Go-To-Market posted 13 days ago\nApply on the company's site ↗\n\nSenior Partner Alliances Manager\n\nWest Coast USA Remote Full-time Go-To-Market $103k–155k a year posted 5 weeks ago\nApply on the company's site ↗\n\nSenior Sales Development Representative, Enterprise\n\nDenver, CO Hybrid Full-time Go-To-Market $32.31–35.54 an hour posted 13 days ago\nApply on the company's site ↗\n\n...\n\nManchester Remote Product £76k–114k a year posted on 2026-06-18\nApply on the company's site ↗\nGet new Matillion jobs every morning Career Site Jobs Scraper on the Apify Store reads these companies' career sites for you: a spreadsheet or API of every open job, and a daily run that returns only new jobs and the ones that closed.\nGet the data\nJobs come from companies' own public career sites and are refreshed daily. Last updated 24 Nov 2026, 06:11 UTC . Apply on the company's site; it has the full posting.\nAbout For employers Privacy Terms"
+    ]
+   },
+   {
+    "url": "https://www.thejobsmap.com/company/matillion",
+    "title": "Matillion Jobs & Careers (18 Open Roles) | TheJobsMap",
+    "excerpts": [
+     "TheJobsMap\nCompanies Salaries Collections Jobs by city Interview prep\nLog in Sign up\nCompanies / Analytics / Matillion\nM Matillion logo\n\nMatillion jobs and careers\n\nEast Coast USA\nAs of November 24, 2026, Matillion has 18 open roles in 3 cities.\nmatillion.com LinkedIn @matillion\nSee 18 open roles\nHiring in 3 cities\n18 Open roles\n2 Posted in the last 7 days\n\nAbout Matillion\n\n...\n\nBoard\n\nPM Photo of Peter Mccord\nPeter Mccord\nDirector\nLQ Photo of Larry Quinlan\nLarry Quinlan\nDirector\nAB\nAlan Black\nBoard Member\nWK Photo of Will Kohler\nWill Kohler\nBoard Member\nAW\nAndreas Weiskam\nBoard Member\nTH Photo of Tom Hussey\nTom Hussey\nBoard Member\nShow all 10 board members\n\nOpen roles at Matillion 18\n\nAll 18 Manchester 7 Hyderabad 6 Denver 1\nNewest Any workplace\nAny level\n* Accountant Manchester 1 day ago\n* Support Engineer Hyderabad 4 days ago\n* Sales Development Representative Manchester 2 weeks ago\n* Senior Sales Development Representative, Enterprise Denver, CO 2 weeks ago\n* Principal Software Engineer Hyderabad 6 weeks ago\n* Senior Partner Alliances Manager West Coast USA 6 weeks ago\n* Director of Engineering Productivity and Operations Manchester 7 weeks ago\n* Director, Product Management Manchester 8 weeks ago\n* Staff Software Engineer Hyderabad 2 months ago\n* Senior Software Engineer - Full Stack Hyderabad 2 months ago\n* Senior Quality Engineer Hyderabad 2 months ago\n* Enterprise Account Manager Central USA 2 months ago\n* Senior Application Security Engineer Hyderabad 4 months ago\n* Senior Product Manager Manchester 5 months ago\n* Enterprise Account Executive, Named (NYC) East Coast USA 8 months ago\n* Enterprise Account Executive - International United Kingdom 9 months ago\n* Senior Staff AI Engineer Manchester 9 months ago\n* Enterprise Account Executive, Acquisition United States 12 months ago\n\nWhere they're hiring\n\nManchester 7\nHyderabad 6\nDenver 1\n\nSimilar companies hiring\n\n...\n\nMatillion jobs: common questions\n\nIs Matillion hiring right now? Yes. Matillion has 18 open roles listed as of November 24, 2026.\nWhere is Matillion hiring? Matillion is hiring in 3 cities. The most open roles are in Manchester (7), Hyderabad (6) and Denver (1).\nWhere is Matillion headquartered? Matillion is headquartered in East Coast USA and was founded in 2011.\nWho leads Matillion? Matthew Scullion, CEO, is at the top of Matillion's org chart.\nHow do I apply for a job at Matillion? Pick a role on Matillion's TheJobsMap page and select Apply. Every listing links to the original posting on Matillion's own careers site, so you apply directly with the employer.\nHiring at Matillion?\nPost a role on TheJobsMap for a flat $99. It goes live on the map for 30 days.\nPost a job\nTheJobsMap\nA map of open jobs at tens of thousands of companies, pulled from their careers pages every day.\nSan Francisco New York London Bengaluru Berlin Toronto"
+    ]
+   },
+   {
+    "url": "https://hire.monster/companies/matillion",
+    "title": "Matillion careers — Hire.monster",
+    "excerpts": [
+     "Hire .monster\nJobs Companies Tracker Blog Pricing\nSign in Sign up\nCompanies / Matillion\nMatillion logo\n\nMatillion\n\nmatillion.com ↗\n33 active roles\nMatillion logo Matillion ### Accountant 1d ago Hybrid Finance Matillion logo Matillion ### Support Engineer 4d ago Hybrid Support Matillion logo Matillion ### Marketing Placement Student (Campaigns) 6d ago Manchester Marketing Matillion logo Matillion ### Revenue Operations Manager 12d ago Remote Sales Matillion logo Matillion ### Sales Development Representative 14d ago Hybrid Sales Matillion logo Matillion ### Computer Science Industrial Placement – Software Engineering with AI 14d ago Manchester ML Matillion logo Matillion ### Senior IT Systems Engineer 1mo ago Hybrid DevOps Matillion logo Matillion ### Principal Software Engineer 1mo ago Hyderabad Backend Matillion logo Matillion ### Senior Partner Alliances Manager 1mo ago Remote Other Matillion logo\n\n...\n\nDeployed Engineer 3mo ago Remote Backend Matillion logo Matillion ### Senior Application Security Engineer 4mo ago Hybrid Security Matillion logo Matillion ### Senior Product Manager 5mo ago Remote Product Matillion logo Matillion ### Senior Sales Development Representative, Enterprise 7mo ago Hybrid Sales Matillion logo Matillion ### Cloud Operations Analyst 7mo ago Hyderabad Operations Matillion logo Matillion ### Enterprise Account Executive - Growth (Texas) 7mo ago Remote Sales Matillion logo Matillion ### Enterprise Account Executive - Growth (Atlanta) 7mo ago Remote Sales\nPrev\n1 2\nNext\nHire .monster\nJob search tooling for the people who already hate job search.\n\nProduct\n\nTracker Tailored resumes Cover letters Assistant\n\nExplore\n\nPublic job board Companies Job application tracker\n\nCompany\n\nPrivacy Terms Contact Status\n© 2026 · Hire.monster"
+    ]
+   },
+   {
+    "url": "https://remotejobs.org/remote-jobs/sales-development-representative-matillion",
+    "title": "Sales Development Representative at Matillion — Hybrid | RemoteJobs.org",
+    "excerpts": [
+     "remotejobs .org\nJobs Companies Career Agent\nYour account Post a job\nBack to all jobs\nM\nMatillion\n1 week ago\nShare\n\nSales Development Representative\n\n* Hybrid\n* Full-time\n* Sales\nIn This Role, You'll Get To Who You'll Be Selling To What Success Looks Like On Day One We Will Expect You to Have About Matillion\nPay Unavailable\nHiring in Unavailable\nAre you ready to shape the future of data?\nMatillion is the company behind Maia , the AI Data Automation platform.\nIn the AI economy, demand for data is exploding. Manual data engineering can’t keep up. Maia fixes that by combining 15 years of data expertise with agentic AI to eliminate the manual work that slows data teams down. Organisations like Cisco, DocuSign, and Slack are already using it to deliver real business impact, faster.\nWe started in Manchester and now we’re global - with teams across the UK, US and India.\nWe are driven, curious, energetic people who move fast, think big and hold ourselves to a high standard. We’re here to make a dent in the universe bigger than ourselves. And we’re looking for people who want to be part of it.\nThe Sales Development Representative is responsible for driving revenue and customer acquisition for Matillion by proactively prospecting both outbound and inbound leads, qualifying opportunities, and building relationships within an assigned geographic territory. The SDR plays a key role in identifying new business opportunities and contributing to the growth of the sales pipeline.\nThis role is based in Manchester, with 3 days a week in the office to keep a rhythm on shared momentum: pipeline reviews, peer coaching, and wins celebrated in real time, giving you a tighter feedback loop with your manager and the AEs you're paired with.\nMatillion is scaling fast and still writing a lot of its own playbook as it grows.\n\n...\n\nGo straight to matillion.com/careers to verify open roles or reach us at talent@matillion.com.\nWant to know more?\nDon't tick every box? Apply anyway. We hire for potential, not just experience. A member of our Talent Acquisition team will be in touch.\nCannot find a suitable role right now? We still want to hear from you. Drop us a line at talent@matillion.com."
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9663331/sales-development-representative-matillion",
+    "title": "Sales Development Representative at Matillion | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Matillion › Sales Development Representative\n\nSales Development Representative\n\nMatillion · Manchester, England · Hybrid · Full-time · New grad, 0–1 years · Listed 1 week ago\nApply now\n\nAbout this role\n\nAre you ready to shape the future of data? Matillion is the company behind Maia, the AI Data Automation platform. In the AI economy, demand for data is exploding. Manual data engineering can’t keep up. Maia fixes that by combining 15 years of data expertise with agentic AI to eliminate the manual work that slows data teams down.\n\n...\n\nSalary Not listed\nLocation Manchester, England, United Kingdom\nWork model Hybrid\nExperience New grad, 0–1 years\nRole type Full-time\nListed Nov 10, 2026\n\nGet alerts for jobs like this\n\n* New-grad job alerts at AI and machine learning companies\n* Entry-level jobs\nEmail me similar jobs\n\nMatillion\n\nmatillion.com · Private Equity · 201–500 employees\n* AI & Machine Learning\n* SaaS & Enterprise Software\n* Data & Analytics\nMatillion is an intelligent data integration platform for building and managing data pipelines for AI and analytics. Its products connect, transform, and automate data across cloud data platforms, including Snowflake, Databricks, Amazon Redshift, Google BigQuery, and Microsoft Azure Synapse.\nAll 12 roles at Matillion\n\nMore jobs at Matillion\n\nRole Type Found"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b43c5ef4ed3f81b487265eee5b809f02"
+ }
+}

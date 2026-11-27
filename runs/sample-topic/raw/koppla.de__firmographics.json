@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "koppla",
+  "website": "https://koppla.de",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "koppla",
+   "website": "https://koppla.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.535,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "germany",
+    "probabilities": {
+     "united_states": 0.0001622434621955506,
+     "canada": 0.00018950110633002203,
+     "united_kingdom": 0.000169887215800918,
+     "germany": 0.9934301548561614,
+     "france": 0.00032405413183328783,
+     "netherlands": 0.0002119328423338124,
+     "israel": 0.00028626013666575053,
+     "india": 0.00014320038255301293,
+     "australia": 0.00010097235735668276,
+     "singapore": 0.00010354226872131936,
+     "other": 0.00012574262789188755,
+     "unknown": 0.00475250861215674
+    },
+    "confidence": 0.9928328962067215
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9554870496721994,
+     "51_200": 0.032234404697202304,
+     "201_1000": 0.0004944090899458837,
+     "1001_plus": 0.0004168474964679075,
+     "unknown": 0.011367289044184267
+    },
+    "confidence": 0.9443588120902493
+   }
+  },
+  "usage": {
+   "input_tokens": 5638,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/35652780",
+    "title": "koppla | LinkedIn",
+    "excerpts": [
+     "koppla\n\nSoftware Development\n\nBerlin, BE 5,614 followers\n\nWe turn chaos into ease! The intuitive scheduling tool for construction.\n\nSee jobs Follow\n* View all 41 employees\n* Report this company\n\nAbout us\n\nkoppla is the intuitive and collaborative schedule for construction sites. Plan, manage and optimize your projects with ease. Access all information in one tool, add real-time views of your site and team up all subcontractors. Our data-driven software helps you to easily react to difficulties and re-plan construction processes. Your single source of truth that makes staying in time fun!\nWebsite koppla.de\nExternal link for koppla\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Berlin, BE\nType Public Company\nFounded 2020\nSpecialties Construction, ConstructionTech, Software, LEAN, IT, StartUp, Berlin, Baustelle, Communication, Platform, SaaS, Prozessoptimierung, Kommunikation, Digitalisierung, Projektentwicklung, Projektsteuerung, Terminplanung, Terminsteuerung, Lean Construction, and Agiles Projektmanagement\n\nProducts\n\nkoppla\n\nkoppla\n\nConstruction Management Software\n\nkoppla ist der kollaborative Terminplan für alle Phasen des Bauprojekts, der Planung und Ausführung in einer Software verbindet, um schneller und effizienter zu bauen. Dank einer komplett intuitiven Bedienung und Standardisierung von Prozessen lassen sich Terminpläne ganz ohne Kopfschmerzen erstellen – egal ob Planung der Planung, Bauausführung oder Gesamtprojektsteuerung.\n\n...\n\nDas Ziel sind weniger Störungen, bessere Qualitäten und verkürzte Leerzeiten, wodurch Kosten und Laufzeiten gesenkt werden. koppla richtet sich an Projektentwickler, Projektsteuerer sowie Generalunternehmen und ist mittlerweile auf über 100 nationalen und internationalen Bauprojekten tätig.\n\nEmployees at koppla\n\n* ### Fabian Schaeffer\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 41 employees at koppla\n\n...\n\nLocations\n\n* Primary\nPerleberger Straße 42a\nHaus E\nBerlin, BE 10559, DE\nGet directions\n* Schopenhauerstraße 19\nPotsdam, Brandenburg 14467, DE\nGet directions\n\nUpdates\n\n* \nkoppla\n5,614 followers\n18h\n* Report this post\nWie bleibt ein Terminplan im Baualltag aktuell und für alle Beteiligten zugänglich? 🏗️ Darum geht es bei unserem Impuls auf der #KONKRETONLINE von Capmo . Marco Trippler gibt einen kurzen Einblick, wie Bauteams mit koppla gemeinsam an einem Terminplan arbeiten und Änderungen in Echtzeit im Blick behalten. 📅 19.\n\n...\n\n* +5\n88 6 Comments\nLike Comment Share\n* \nkoppla\n5,614 followers\n2mo\n* Report this post\n„𝗞𝗼̈𝗻𝗻𝗲𝗻 𝘄𝗶𝗿 𝗱𝗶𝗲𝘀𝗲𝗻 𝗩𝗼𝗿𝗴𝗮𝗻𝗴 𝘂𝗺 𝘇𝘄𝗲𝗶 𝗧𝗮𝗴𝗲 𝘃𝗲𝗿𝘀𝗰𝗵𝗶𝗲𝗯𝗲𝗻?“ Eine typische Frage in der Baubesprechung, deren Auswirkungen Projektleiter, Fachplaner und Bauleiter oft direkt einschätzen müssen. Die ehrliche Antwort: 𝘒𝘰𝘮𝘮𝘵 𝘥𝘳𝘢𝘶𝘧 𝘢𝘯. 😅 Welche nachfolgenden Vorgänge und Meilensteine wären betroffen? Wie viel Puffer bleibt?"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/impressum",
+    "title": "koppla Impressum",
+    "excerpts": [
+     "title: koppla Impressum description: \"Impressum: Hier findest du alle Angaben zu rechtlichen Hinweisen, Verantwortlichen und Datenschutz.\" published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nkoppla GmbH\n\nImpressum\n\nAngaben gemäß §5 Telemediengesetz (TMG)\n\nkoppla GmbH  Schopenhauerstraße 19  14467 Potsdam  Deutschland\n\nEintragung im Handelsregister\n\nHRB 33808P  Amtsgericht Potsdam\nUSt.-ID: DE331077354  St.-Nr.: 046/112/05800\n\nVertreten durch\n\nMarco Trippler und Lasse Steffen\n\nKontakt\n\nWeb\nkoppla.de\nE-Mail\ninfo@koppla.de"
+    ]
+   },
+   {
+    "url": "https://koppla.de/imprint",
+    "title": "koppla Impressum",
+    "excerpts": [
+     "title: koppla Impressum description: \"Impressum: Hier findest du alle Angaben zu rechtlichen Hinweisen, Verantwortlichen und Datenschutz.\" published: \"Jun 8, 2026, 2:38 PM UTC\"\n\nkoppla GmbH\n\nImpressum\n\nAngaben gemäß §5 Telemediengesetz (TMG)\n\nkoppla GmbH  Schopenhauerstraße 19  14467 Potsdam  Deutschland\n\nEintragung im Handelsregister\n\nHRB 33808P  Amtsgericht Potsdam\nUSt.-ID: DE331077354  St.-Nr.: 046/112/05800\n\nVertreten durch\n\nMarco Trippler und Lasse Steffen\n\nKontakt\n\nWeb\nkoppla.de\nE-Mail\ninfo@koppla.de"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/koppla/employees",
+    "title": "koppla Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "1. Companies\n3. koppla GmbH\n5. Employees\n\nHow many employees does koppla have?\n\nkoppla GmbH has approximately55 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.koppla’s total headcount has grown96.0% from 28 employees in 2023 to 55 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\nIs koppla hiring right now?\n\nYes, koppla isactively hiring. koppla had8 active job postings in 2026, a 54.5% decline from 2025— see job openings & hiring trends .\n\nAbout koppla’s Workforce\n\nkoppla GmbH is an Information Technology Services company that employs 55 people worldwide as of June 2026. It is the 7th-largest by headcount among its peers . Founded in 2020, the company is headquartered in Potsdam, Germany.\nkoppla's workforce has grown 96.0% from 2023 to 2026, up 139.1% year over year in 2026. It fell to a low of 17 in 2025 Q1 before recovering. Its workforce is concentrated most in Western Europe ( 100.0% ).\nkoppla's functional groups are Finance and Operations ( 39.1% ), Engineering ( 33.4% ), and Sales and Marketing ( 27.5% ), with Engineering growing fastest (up 40.8% ). The average salary is $94,991, highest in Western Europe at a median of $86,000, down 16.8% year over year in 2026.\nkoppla's active job postings fell 54.5% in 2026 to 8 , with new postings per month climbing from 2 in 2023 to 7 in 2026.\nSourced from Revelio Labs workforce data.\nHeadquarters Potsdam, Germany\nFounded 2020\nIndustry Information Technology Services\nEmployees 55\nYoY +139.1% (+32)\nAs of June 2026\n\nkoppla workforce metrics\n\nHeadcount 55 ▲139.1% YoY\nAvg. Salary $95k ▼16.8% YoY\nGrowth Rate 139.1% ▲150.7pts YoY\nTenure 0.0yr Unlock Metrics\nHiring Rate 00.0% Unlock Metrics\nAttrition Rate 00.0% Unlock Metrics\nUnlock hiring rate, attrition rate, and 12 additional workforce metrics for koppla. Compare to peers, export the dataset, and access the full quarterly history.\nUnlock Metrics\n\nkoppla Annual Employee Count (2023-2026)\n\nLoading\nInteractive chart of koppla annual worldwide employee count from 2023 to 2026.\n* koppla had 55 employees in 2026, a 139.1% increase (+32) from 2025.\n* koppla had 44 employees in 2025, a 100.0% increase (+22) from 2024.\n* koppla had 22 employees in 2024, a 29.0% decline (-9) from 2023.\n* koppla had 31 employees in 2023, a 10.7% increase (+3) from 2022.\nkoppla's total workforce has grown from 28 employees in 2023 to 55 in 2026.\n\nkoppla GmbH quarterly employee count\n\n* Year | Qtr | Employees | YoY Change | YoY %\n* 2026 | Q2 | 55 | +32 | +139.1%\n* 2026 | Q1 | 47 | +30 | +176.5%\n* 2025 | Q4 | 44 | +22 | +100.0%\n\n...\n\n* 2023 | Q4 | 31 | +3 | +10.7%\n* 2023 | Q3 | 28 | -2 | -6.7%\nSee koppla's complete headcount history, including quarterly breakdowns.\nGet the Data\n\nkoppla Employee Count by Region (2026)\n\nLoading\nWestern Europe accounts for the largest share of koppla's global workforce with approximately 100% of total employees.\n\nkoppla employees by region\n\n* Region | Employees | % of Total\n\n...\n\nFrequently Asked Questions About koppla\n\nHow fast is koppla growing? In 2026, koppla's headcount grew 139.1% to 55 employees, up from 23 in 2025. See the full headcount history\nWhere are koppla employees located? Most koppla employees are based in Western Europe ( 100.0% of headcount). Explore where the workforce is based\nHow many people work at koppla in Western Europe? About 55 people work at koppla in Western Europe, its largest region. See headcount by region\nWhat is the average salary at koppla? The average employee salary at koppla is approximately $95 k per year. Analyze the salary distribution\nHow many new job postings does koppla open per year? Through Q2 2026, koppla opened 44 new job postings. In 2025, koppla opened 64 new job postings — about 5 per month. Track hiring trends by role\nWhen was koppla founded and where is it headquartered? koppla was founded in 2020 and is headquartered in Potsdam, Germany. Compare koppla to industry peers\nSpeak with a workforce expert about koppla.\nBook a Demo\nSee something that doesn't look right? Reach out and our team will review it.\nContents"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/466690-24",
+    "title": "koppla 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "koppla Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 33\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Latest Deal Amount\n\n* $6.29M\n\n* Investors\n\n* 13\n\nkoppla General Information\n\nDescription\n\nDeveloper of a construction management platform designed to help track and monitor construction processes. The company's platform combines project scheduling, project management, and service management in a single suite and offers real-time access to construction scheduling, enabling builders to monitor entire construction procedures."
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/koppla",
+    "title": "koppla Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "koppla Headquarters & Office Locations | GraphIQ\n\nkoppla headquarters is in Potsdam, Brandenburg, Germany. Office locations, competitors and company facts from the GraphIQ.ai identity graph. Updated November 2026.\n* Entity ID: graphiq.ai/dossier/koppla#organization\n* Legal name: koppla GmbH\n* Sector (inferred): Business Services\n* Headquarters: 19 Schopenhauerstraße, Potsdam Brandenburg 14467, Germany\n* Website: koppla.de/\n* Founded: 2020\n* Employees: 11\n* Also listed at: linkedin.com/company/kopplasoftware\n* Last updated: 2026-11-23\nHeadquarters19 Schopenhauerstraße, Potsdam, Brandenburg 14467, GermanyOpen in Google Maps ↗\nLegal name\nkoppla GmbH\nIndustry\nSoftware As A Service\nFounded\n2020\nWebsite\nkoppla.de ↗\nLinkedIn\nLinkedIn profile for koppla ↗\n\nkoppla office locations\n\n8 total · 4+ countries\n* City | State / region | Country | Type\n* Potsdam | Brandenburg | Germany | Headquarters\n* Berlin | State of Berlin | Germany | Office\n* IJsselstein | Utrecht | The Netherlands | Office\n* Haddington | Scotland | United Kingdom | Office\n* Penzance | England | United Kingdom | Office\n* — | — | United States | Office\nSee all 8 locations →\nParent company\nNo parent company recorded in GraphIQ.ai.\nVerified November 2026 from public filings, company websites and news · Methodology\nOpen in GraphIQ.ai →\n\n...\n\nAbout koppla\n\nkoppla is headquartered in Potsdam, Brandenburg, Germany. Founded in 2020, the company has 8 recorded locations across 4+ countries and employs approximately 11 people worldwide.\n\nWhere is koppla's main office?\n\nkoppla's main headquarters office is located at 19 Schopenhauerstraße, Potsdam, Brandenburg 14467, Germany. This is the company's primary corporate address.\n\nkoppla regional offices\n\nBeyond its headquarters in Potsdam, koppla has recorded locations in Germany, The Netherlands, United Kingdom and United States.\n\n...\n\nkoppla: frequently asked questions\n\nWhere is koppla headquarters?\n\n19 Schopenhauerstraße, Potsdam, Brandenburg 14467, Germany.\n\nWhen was koppla founded?\n\nHow many employees does koppla have?\n\nAbout 11, as of November 2026 (GraphIQ.ai estimate).\n\nHow many offices does koppla have?\n\n8 locations across 4+ countries, including Berlin, IJsselstein, Haddington, Penzance."
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/",
+    "title": "Der smarteste Terminplan für dein Bauvorhaben",
+    "excerpts": [
+     "title: Der smarteste Terminplan für dein Bauvorhaben description: koppla ist die smarteste Lösung für intuitive und kollaborative Terminplanung und Steuerung – in Echtzeit für alle Bauprojekte, Phasen und Projektbeteiligten. published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nBauterminplan-Software\n\nHalte Bauprojekte in Zeit und Budget\n\nMit koppla beschleunigen Generalunternehmen, Generalplaner, Projektentwickler und Architekten ihre Terminplanung, reduzieren Risiken im Projektablauf und steigern ihre Profitabilität.\nErstgespräch buchen\n[Produktvideo ansehen], Start Rohbau, Import mit KI, Abnahme Bauherr, Export"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/koppla",
+    "title": "Koppla — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Koppla\n\nRequest full access →\nA collaborative online platform for managing construction projects\nPotsdam, Germany Founded 2020 Other B2B Software\n\nAbout Koppla\n\nKoppla is a German software company offering an intuitive planning and schedule-management platform for construction projects. Its solution targets general contractors, project developers, and project controllers, aiming to streamline scheduling across all phases of construction from early planning (pre-planning) through tendering & awarding (Ausschreibung & Vergabe) to the actual building works (Bauausführung).\nThe core offering is a digital scheduling tool described as the “first schedule that lets you capture delays and progress in real time and share with everyone involved,” enabling greater transparency, fewer cost overruns, quicker schedule updates, and better coordination among stakeholders. It features functions such as structuring projects into phases and dependencies, using standardized templates, visual milestone tracking, drag-and-drop and copy-paste editing, real‐time collaboration with access control, and a comparison of actual vs. planned progress.\nKoppla emphasizes fast onboarding; teams can reportedly be making productive use of the system within hours. The interface is designed to be accessible for a wide variety of users — from project managers to on-site supervisors. The system supports Lean Construction principles and claims measurable benefits, such as saving full workdays per month per employee, accelerating planning speed, and reducing overall construction time by up to 10 percent. It also holds relevant certifications for security and data protection, including GDPR, ISO-27001, and TISAX.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 38\nOpen positions 6\nDealroom signal 86.1 /100\nIndustry Real Estate, Enterprise Software\nSub-industry Construction\nSector Project Management, Business Management, Automation Solutions, Construction Tech, construction management software\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn\nLocal ecosystem ↗\nValuation $25–50M Last recorded · 2025\nRevenue <$1M Latest reported FY\nHeadcount <100 Current team size\nTotal funding $0–10M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Koppla and the history behind them.\nRevenue Revenue 2020–2023\nSee revenue and margins Book a demo\nWorkforce by country 1 country\n* 🇩🇪 Germany 100%\nSimilar companies\n\n...\n\nFunding history\n\n4 recorded events\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n* EARLY VC ✓ Equity / VC | May 2025 | $6.6M | $26M | HPI Ventures · Andreas Beckmann · Coparion · Thorsten Krauss | ↗\n* SEED ✓ Equity / VC | Mar 2025 | — | — | Coparion · HPI Ventures · Ozark Ventures · Earlybird Venture Capital | —\n\n...\n\nSimilar companies\n\nClosest operating peers by Dealroom taxonomy\nCompany identity and context are open; selected comparison metrics preview what is available on the platform.\n* Company | Headquarters | Status | Employees | Total funding | Valuation\n* Muro AI AI agents automating pre-construction for AEC firms | New York City, United States | Operational | 10 | — | —"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/koppla/__sFtuflPtG3dea3KynWxOWFz7L5IVvLo8vmyCXYHkF5w",
+    "title": "koppla - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "Website koppla.de/\nSocial Facebook\nEmail ID *****@koppla.de\nKey Metrics\nFounded Year\n2020\nLocation\nPotsdam, Germany\nStage\nSeed\nTotal Funding\n$1.85M in 1 round\nLatest Funding Round\nSeed, Oct 14, 2021, $*****\nInvestors\nEarlybird & 6 more\nRanked\n149 th among 1688 active competitors\nEmployee Count\n32 as on Jan 31, 2026\nSimilar Companies\nProcore & 1922 more\nView koppla's full profile\n\nLegal entities associated with koppla"
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/koppla",
+    "title": "Koppla GmbH | Valuation, Funding Rounds & Stock Price",
+    "excerpts": [
+     "Caplight Logo\nProducts\nSolutions\nResources\nLog in Book a demo\nCompanies Koppla GmbH\nKoppla GmbH\n\nKoppla GmbH\n\nPrivate\nPotsdam Enterprise Software koppla.de\nLast Round\nVC Round\nMay 19, 2025\nTotal Funding Raised\n$1.86M\n\nCompany Overview\n\nKoppla GmbH operates in Enterprise Software and is based in Potsdam. Its latest recorded funding round was a VC Round in May 2025.\nKoppla GmbH is a construction technology company that provides a cloud-based, collaborative scheduling and project management platform for the construction industry.\nSector\nEnterprise Software\nVerticals\nConstruction Tech, Project Management, Workflow Automation, Building Information, Document Management\nBusiness Model\nB2B\nCustomer Profile\nSubscription SaaS\nAI Layer\nApplication\n\n...\n\n* Newion | VC Round\n* Coparion | VC Round, Seed\n\nMarket signals\n\nStructured signals derived from secondary market and firmographic data.\n* Nov 15, 2025\nGrew 21% QoQ, from 24 to 29 employees.\n* May 19, 2025\n$7M round led by Brandenburg Kapital and Newion.\nBook a demo to see all signals\nFor institutional investors. Book with your work email.\n\nKoppla GmbH Filings\n\n...\n\nCaplight facilitates secondary market transactions for accredited investors. When was Koppla GmbH's last funding round?\nKoppla GmbH's most recent funding round was VC Round on May 19, 2025. Who are the main investors in Koppla GmbH?\nKey investors in Koppla GmbH include Earlybird Venture Capital, Brandenburg Kapital, Newion, Coparion. Will Koppla GmbH IPO soon?\nNo public IPO plans have been announced for Koppla GmbH. How can I track Koppla GmbH secondary market activity?\nCaplight tracks bids, offers, and trades in Koppla GmbH's shares on secondary markets.\n\nFirmographic Details\n\nHeadquarters Potsdam\nEmployee Range 32\nYear Founded 2020\nLast Funding May 19, 2025\n\nInstitutional Data Access"
+    ]
+   }
+  ],
+  "decision_id": "decisions_191111e39848bf477e54b7bfa0e8e69c"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "floor": 0.8,
+ "companies_in": 748,
+ "counts": {
+  "tier1": 291,
+  "tier2": 195,
+  "review": 262,
+  "dropped_gate": 0
+ },
+ "by_band": {
+  "tier1": {
+   "351-500": 60,
+   "1001-5000": 65,
+   "501-1000": 67,
+   "201-350": 99
+  },
+  "tier2": {
+   "501-1000": 44,
+   "1001-5000": 43,
+   "201-350": 83,
+   "351-500": 25
+  },
+  "review": {
+   "1001-5000": 72,
+   "351-500": 39,
+   "201-350": 88,
+   "501-1000": 63
+  }
+ },
+ "rank_rule": "triggers fired, then carried signals names_enterprise_customers, handles_health_data, has_trust_center, states_iso27001, names_customers_publicly at or above 0.8, then the soft score"
+}

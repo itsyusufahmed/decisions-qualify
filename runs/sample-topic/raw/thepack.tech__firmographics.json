@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Pack - AI Change Management Platform",
+  "website": "https://thepack.tech",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Pack - AI Change Management Platform",
+   "website": "https://thepack.tech",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.485,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "other",
+    "probabilities": {
+     "united_states": 0.0008955406309316483,
+     "canada": 0.0027414886816507496,
+     "united_kingdom": 0.0019157338150693974,
+     "germany": 0.0013258452322934405,
+     "france": 0.009170143249671856,
+     "netherlands": 0.001990477488294157,
+     "israel": 0.0021130517234171464,
+     "india": 0.0014822538216506848,
+     "australia": 0.0016567053010511097,
+     "singapore": 0.0008167049230428185,
+     "other": 0.8400083425651094,
+     "unknown": 0.13588371256781748
+    },
+    "confidence": 0.8254636464346647
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.14802318921382956,
+     "51_200": 0.40765798934470926,
+     "201_1000": 0.20406229427730055,
+     "1001_plus": 0.0023703400538331297,
+     "unknown": 0.2378861871103274
+    },
+    "confidence": 0.25957248668088656
+   }
+  },
+  "usage": {
+   "input_tokens": 2685,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/pack-people-development",
+    "title": "Pack - AI change management platform | LinkedIn",
+    "excerpts": [
+     "Software Development\n\nBarcelona, Spain 14,983 followers\n\nOne method. Every people decision.\n\nSee jobs Follow\n* View all 251 employees\n* Report this company\n\nAbout us\n\nPack is an AI Change Management Platform that shows companies which skills their people have today, which skills are missing, and what capabilities are needed to achieve their strategic goals. We enable organisations to develop the talent they already have, reduce hiring and training costs, and ensure that every role builds the capabilities required by the business.\n\n...\n\nWebsite https://www.the-pack.ai\nExternal link for Pack - AI change management platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Barcelona, Spain\nType Privately Held\nFounded 2022\nSpecialties mentoring, HR, employee retention, growth, talent management, innovation, personal development, professional development, training, consulting, mentor, learning, coaching, skill mapping, and assessment"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/startup-pack-mentoring",
+    "title": "Pack - AI change management platform | LinkedIn",
+    "excerpts": [
+     "Barcelona, Spain 15,328 followers\n\nOne method. Every people decision.\n\nSee jobs Follow\n* View all 256 employees\n* Report this company\n\nAbout us\n\nPack is an AI Change Management Platform that shows companies which skills their people have today, which skills are missing, and what capabilities are needed to achieve their strategic goals. We enable organisations to develop the talent they already have, reduce hiring and training costs, and ensure that every role builds the capabilities required by the business.\n\n...\n\nWebsite https://www.the-pack.ai\nExternal link for Pack - AI change management platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Barcelona, Spain\nType Privately Held\n\n...\n\nEmployee Engagement Software\n\nPack is the AI Change Management Platform that develops the skills of your workforce."
+    ]
+   },
+   {
+    "url": "https://telescoped.com/company/pack-ai-change-management-platform",
+    "title": "Pack - AI Change Management Platform | Telescoped",
+    "excerpts": [
+     "Telescoped The Network for Software Engineers\nFor engineers For companies\nSign in\nCompany Sign Up Engineer Sign Up\nPack - AI Change Management Platform\n\nPack - AI Change Management Platform\n\n11-50 employees\n\nAbout\n\nPack is an AI change management platform for companies that shows which skills their people have today, which skills are missing, and which capabilities are needed to reach strategic goals. It is built for organisations that want to develop the talent they already have and reduce hiring and training costs; its home page addresses HR Directors in particular. Pack describes its process in three integrated steps: skill mapping, skill assessment and targeted development.\n\n...\n\nPack is a privately held software development company with 11-50 employees on LinkedIn, headquartered in Barcelona, Spain, with a location in Bologna, Italy.\n\nCompany Info\n\nSize"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/thepack",
+    "title": "Pack company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nPack\nSave\n\nPack\n\nSave\nDemocratizes coaching and mentoring by offering customized pathways with a network of certified mentors and coaches.\nHQ location\nBarcelona, Spain\nWebsite\nthepack.tech\nLaunch date\nJun 2021\nEmployees\n51-200people\nEnterprise value\n$19m\nCompany register number\nB05392378\npack__official\nSomething missing? Suggest an update\n* B2B\n* saas\n* commission\n* subscription\n* jobs recruitment\n\n...\n\nA people development platform that provides HR departments with tools to foster employee growth. The platform uses artificial intelligence to match employees with suitable mentors and coaches, both internal and external to the organization.\nThe company's services include data-driven insights, digital assessments, and personalized mentoring and coaching programs."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/pack-ai-change-management-platform",
+    "title": "Pack - AI Change Management Platform | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nPack - AI Change Management Platform logo\n\nPack - AI Change Management Platform\n\n114 people · 0 jobs\nFollow\nPack is an AI Change Management Platform that shows companies which skills their people have today, which skills are missing, and what capabilities are needed to achieve their strategic goals. We enable organisations to develop the talent they already have, reduce hiring and training costs, and ens... Read more\nHeadquarters\nSpain\nEmployees\n201-500\nLinks\n \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nGiacomo Gentili\nCo-Founder & CPO 10\nGiacomo Gentili\nCollapse\nDomenico Chierico\nFractional VP of Tech 1\nGuillaume Igareta\nCountry Manager & GTM Account Executive 0\nGiorgia Cendron\nHead of Connections 0\nFilippo Tedoldi\nLegal Affairs Specialist 0\nGuillermo Solis Moreno\nHR Tech Consultant & BDR 0\nLuna Mosquera\nBusiness Development Representative 0\nEduardo Yunén"
+    ]
+   },
+   {
+    "url": "https://www.thepack.tech/platform",
+    "title": "Our Platform - Pack",
+    "excerpts": [
+     "OUr platform\n\nT‍he engine behind your people development.\n\nFrom skills mapping to personalised pathways for each employee, to the growth of teams and internal communities, we offer you a data-driven platform that accelerates development, increases performance and reduces the costs associated with traditional training.\nView our Platform\n\nCosts\n\nAccording to Gartner, digital mentoring and coaching can cut costs by up to 60% .\nDigital assessments optimize processes, reducing inefficiencies and expenses. Key benefits include:\nAvoid unnecessary investments: Identifies the best solutions, preventing waste on ineffective tools.\nAccess financial incentives: In Italy, PNRR subsidies cover up to 80% of digital assessment costs. (Source)\n\nTime\n\nEnhancing HR Efficiency with Digital Platforms Automating HR tasks through digital mentoring, coaching, and assessment frees time for strategic initiatives like talent development."
+    ]
+   },
+   {
+    "url": "http://craft.co/pack-hr",
+    "title": "Pack Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Pack\n\nPack\n\nTotal Funding\n$531.5 K\n\nPack Summary\n\nCompany Summary\n\nOverview Pack is an HR tech company that develops a platform for corporate mentoring and coaching. It offers features to access a network of mentors, a matching algorithm for mentors and employees, and a tool for for employers aimed at managing employees' training routes and monitoring their progress.\nType Private\nStatus Active\nFounded 2021\nHQ Bologna, IT | view all locations\nWebsite https://thepack.tech/\nSectors * Technology\n* hrtech\n* platform\n* Homepage\n* Linkedin\n\nTable of Contents\n\n* Locations\n* Competitors\n\nLocations View all\n\n1 location detected\n\n* \n\nBologna, Emilia-Romagna HQ\n\nItaly\nVia Farini, 6\n\nCompetitors and Similar Companies\n\n* Compete Technology- Private\n* Aequivalent Technology- Private\n* Intro Technology- Private"
+    ]
+   },
+   {
+    "url": "http://thepack.tech/",
+    "title": "Pack - The People Development Platform",
+    "excerpts": [
+     "Pack\nSomething new is forming\n\nWe’ve been building\n\nsomething new .\nPack. The skills and development platform for people decisions.\nLaunching 1 December\n\nKnow every skill.\n\nGrow every person. Show the impact.\nOne platform, built on skills data and connected to the HR systems you already use. AI does the slow work, certified experts deliver the growth, and HR makes every decision.\nWant to know more about the platform? Write to us.\nsupport@thepack.tech\nIn the meantime, take a look at Pack on LinkedIn →\nLaunching in\nYou think you know us.\nWait until 1 December .\nTerms and conditions Privacy policy\nScroll"
+    ]
+   },
+   {
+    "url": "https://www.zeliq.com/company/spain/technology-information-and-media/software-development/pack-ai-change-management-platform",
+    "title": "Pack - Ai… Org Chart: 8 Decision Makers & Contacts | Zeliq",
+    "excerpts": [
+     "Software Development · Barcelona, Spain · 500 employees\nSoftware Development Spain B2B Est. 2022\nWebsite LinkedIn Facebook Contacts on Zeliq\n8 Decision makers\n+3 New (6 months)\n500 Employees\n\n...\n\nFAQ Pack - Ai Change Management Platform\n\nWho runs Pack - Ai Change Management Platform?\nThe highest-ranking leadership role identified at Pack - Ai Change Management Platform is “CEO”, based on public data updated 15 Nov 2026. How many decision makers does Pack - Ai Change Management Platform have?\n8 decision makers identified, including 2 at executive level.\n\n...\n\nAbout Pack - Ai Change Management Platform\n\nPack - Ai Change Management Platform operates in the Software Development industry, based in Barcelona, Spain. The company was founded in 2022 and counts about 500 employees. Within the wider Technology, Information and Media sector, Pack - Ai Change Management Platform focuses on the Software Development segment."
+    ]
+   },
+   {
+    "url": "https://thepack.tech/about-us",
+    "title": "About Us - Pack",
+    "excerpts": [
+     "about us\n\nA global impact through employee development\n\nWe are an international team of young people eager to build a better future and see great companies empower their talents.\n\nOUR ORANGE CULTURE\n\nOUR VALUES\n\nPEOPLE-FOCUSED\n\nPeople have always been our focus and our inspiration and motivation to keep pushing. We work with companies to enhance their employees and retain them but, at the same time, we think that people are the most important asset both for our clients and for us!\n\nCONTINUOUS DEVELOPMENT\n\nOur motto and our stimulus to foster personal and professional growth. We are obsessed with finding new ways to support, facilitate, and enhance people’s growth both for our clients and for us.\n\n...\n\nWe are an international team of young people eager to build a better future and see great companies empower their talents.\n\nTransform your workforce strategy with us\n\nBook a free consultation"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e3e22e3b4e316e6624467756725c38f1"
+ }
+}

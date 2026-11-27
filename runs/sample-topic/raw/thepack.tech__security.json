@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Pack - AI Change Management Platform",
+  "website": "https://thepack.tech",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Pack - AI Change Management Platform",
+   "website": "https://thepack.tech",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.443,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.10383325547864214
+   }
+  },
+  "usage": {
+   "input_tokens": 1838,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.thepack.tech/?250895b5_page=4",
+    "title": "Pack - The People Development Platform",
+    "excerpts": [
+     "We raised €5.8M to help companies grow their people and turn strategy into results.\n\nTurn skills into business growth.\n\nHelp your people grow by identifying the skills your business truly relies on and closing the gaps through tailored development paths, measurable progress, and real behavioural change.\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n\nTrusted by 100+ global companies like\n\npack explained\n\nThe AI platform that unlocks people’s potential\n\nPack helps you develop people's skills, starting from the business. Map your organisation's key skills ( skill mapping) , measure current levels with digital tools ( assessment ) and create personalised training , mentoring or coaching programmes to fill the gaps. Our approach is data-driven, with clear, up-to-date reports that enable you to measure growth and make informed decisions."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/startup-pack-mentoring",
+    "title": "Pack - AI change management platform | LinkedIn",
+    "excerpts": [
+     "Pack unites a rigorous methodology with an AI-native platform to manage the entire talent development lifecycle, from defining strategic skills to developing them at scale.\nWebsite https://www.the-pack.ai\nExternal link for Pack - AI change management platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Barcelona, Spain\nType Privately Held\n\n...\n\nSpecialties mentoring, HR, employee retention, growth, talent management, innovation, personal development, professional development, training, consulting, mentor, learning, coaching, skill mapping, and assessment\n\nProducts\n\nPack - AI change management platform\n\nPack - AI change management platform\n\nEmployee Engagement Software\n\nPack is the AI Change Management Platform that develops the skills of your workforce.\n\n...\n\nPack backed it when the project had barely started, and today Pack is its main sponsor. The next batch is in Barcelona, 4–8 December."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/pack-people-development",
+    "title": "Pack - AI change management platform | LinkedIn",
+    "excerpts": [
+     "Pack unites a rigorous methodology with an AI-native platform to manage the entire talent development lifecycle, from defining strategic skills to developing them at scale.\nWebsite https://www.the-pack.ai\nExternal link for Pack - AI change management platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Barcelona, Spain\nType Privately Held\nFounded 2022\nSpecialties mentoring, HR, employee retention, growth, talent management, innovation, personal development, professional development, training, consulting, mentor, learning, coaching, skill mapping, and assessment\n\nProducts\n\nPack - AI change management platform\n\nPack - AI change management platform\n\nEmployee Engagement Software\n\nPack is the AI Change Management Platform that develops the skills of your workforce."
+    ]
+   },
+   {
+    "url": "https://www.thepack.tech/",
+    "title": "Pack - The People Development Platform",
+    "excerpts": [
+     "Pack\nSomething new is forming\n\nWe’ve been building\n\nsomething new .\nPack. The skills and development platform for people decisions.\nLaunching 1 December\n\nKnow every skill.\n\nGrow every person. Show the impact.\nOne platform, built on skills data and connected to the HR systems you already use. AI does the slow work, certified experts deliver the growth, and HR makes every decision.\nWant to know more about the platform? Write to us.\nsupport@thepack.tech\nIn the meantime, take a look at Pack on LinkedIn →\nLaunching in\nYou think you know us.\nWait until 1 December .\nTerms and conditions Privacy policy\nScroll"
+    ]
+   },
+   {
+    "url": "https://telescoped.com/company/pack-ai-change-management-platform",
+    "title": "Pack - AI Change Management Platform | Telescoped",
+    "excerpts": [
+     "Telescoped The Network for Software Engineers\nFor engineers For companies\nSign in\nCompany Sign Up Engineer Sign Up\nPack - AI Change Management Platform\n\nPack - AI Change Management Platform\n\n11-50 employees\n\nAbout\n\nPack is an AI change management platform for companies that shows which skills their people have today, which skills are missing, and which capabilities are needed to reach strategic goals. It is built for organisations that want to develop the talent they already have and reduce hiring and training costs; its home page addresses HR Directors in particular. Pack describes its process in three integrated steps: skill mapping, skill assessment and targeted development. In skill mapping, the company's strategy is translated into a skill framework and the capabilities required for each role are defined."
+    ]
+   },
+   {
+    "url": "https://www.cloudflare.com/trust-hub/compliance-resources/soc-2",
+    "title": "SOC 2 FAQs | Cloudflare",
+    "excerpts": [
+     "Cloudflare's SOC 2 Type II report covers security, confidentiality, and availability controls to protect customer data and is available to download from the Cloudflare dashboard.\n\n...\n\nSOC 2 Type II is a security compliance attestation; a report created by independent, third-party auditors that validate and document Cloudflare's commitment to security.\nDownload the report\nAddress requirements\nSOC 2 Type II certification logo\n\nFrequently asked questions\n\nWhat is SOC 2 Type II?\n\n...\n\nWhat is the difference between a SOC 2 Type I and SOC 2 Type II report?\n\nA SOC 2 Type I is a report of the organization's readiness to meet SOC 2 Type II controls and is a point in time audit and does not provide a review of the controls over time."
+    ]
+   },
+   {
+    "url": "https://www.packets.build/blog/soc-2-compliance-guide",
+    "title": "SOC 2 Compliance: The Complete Guide | packets",
+    "excerpts": [
+     "By Rakesh Sharma Reviewed by Packets on 4 November 2026\nSOC 2\nOn this page\n1. 01 What SOC 2 compliance actually is\n2. 02 Where SOC 2 compliance stops\n3. 03 How Packets treats SOC 2 compliance\n4. 04 A practical first pass\n5. 05 Frequently asked questions\nSOC 2 compliance is how many US enterprise buyers shorthand \"an independent report on this system.\" It is an AICPA attestation, not an ISO certificate. A CPA firm issues a Type I or Type II report on a defined system against agreed criteria. Packets does not issue that report. This hub exists because the revised 120-day plan still needs a SOC 2 door for US procurement. ISO 42001 and ISO 27001 are the primary publishing tracks.\n\n...\n\nDo not let it crowd out the AIMS and ISMS. Sequence the stack on what comes after SOC 2 .\n\nWhat SOC 2 compliance actually is\n\nA SOC 2 report describes controls over a system."
+    ]
+   },
+   {
+    "url": "https://manual.bubble.io/help-guides/optimizing-an-application/compliance/soc-2-type-ii",
+    "title": "SOC 2 Type II | Bubble Docs",
+    "excerpts": [
+     "We also continually test our security to make sure it works as it’s supposed to.\n\nWhat is SOC 2? \n\nSOC 2, short for Service Organization Control 2, is a set of standards that companies follow to manage and secure customer data. It's like a rulebook for handling information, especially when it comes to using a trusted Software as a Service (SaaS) provider like Bubble.\n\nSOC 2 audits and trust principles \n\nSOC 2 reports are issued by independent auditors who assess the effectiveness of an organization's controls according to the criteria established by the American Institute of Certified Public Accountants (AICPA) .\nSOC 2 audits are made in two different ways, Type I and Type II, each serving a different purpose:\n1. SOC 2 Type I: This is like a snapshot of a company's systems and controls at a specific moment in time."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d22606c83e0b53255bba6568fe69d1d9"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aviatrix",
+  "website": "https://aviatrix.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviatrix",
+   "website": "https://aviatrix.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9925102120485884
+   }
+  },
+  "usage": {
+   "input_tokens": 2588,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.aviatrix.com/",
+    "title": "Aviatrix Systems, Inc.",
+    "excerpts": [
+     "Company Logo\nAviatrix Systems, Inc. Security Profile About Audits and Certifications Additional Documents\ncorporate_fare\nAbout\nAt Aviatrix, security is our highest priority. We are deeply committed to protecting our customers' data, ensuring the security of our products, and upholding the highest standards of operational excellence.\nThe Aviatrix Trust Center serves as a centralized resource for detailed information about our security practices, compliance efforts, and the measures we take to safeguard your trust. Whether it’s data protection, product security, or insights into our secure cloud networking platform, the Trust Center provides the transparency and confidence you need to partner with Aviatrix securely.\nIf you have any questions, please reach out to security@aviatrix.com\nShow more\nverified_user\nAudits and Certifications 5\nexpand_less\nbadge\nSOC 2\n1 Document\nchevron_right\nbadge\nGDPR"
+    ]
+   },
+   {
+    "url": "https://aviatrix.com/terms-of-use/sccs-annexes",
+    "title": "Personal Data Transfer Addendum | Aviatrix",
+    "excerpts": [
+     "ANNEX II - TECHNICAL AND ORGANISATIONAL MEASURES INCLUDING TECHNICAL AND ORGANISATIONAL MEASURES TO ENSURE THE SECURITY OF THE DATA\n\nDescription of the technical and organisational measures implemented by the processor(s) / data importer(s) (including any relevant certifications) to ensure an appropriate level of security, considering the nature, scope, context and purpose of the processing, and the risks for the rights and freedoms of natural persons.\n\n...\n\nAviatrix is SOC(Service Organization Control)2 certified. For more detail, please see also: Security at Aviatrix - Aviatrix Aviatrix has in place physical, electronic, and administrative security measures appropriate to the risks and sensitivity of the personal data we process. We have processes to store personal information that we have collected in secure operating environments.\n\n...\n\nAviatrix is SOC(Service Organization Control)2 certified. For more detail, please see also Security at Aviatrix - Aviatrix"
+    ]
+   },
+   {
+    "url": "https://aviatrix.ai/newsroom/press-release/aviatrix-achieves-iso-27001-certification-elevating-information-security-standards-for-cloud-networking",
+    "title": "Aviatrix® Achieves ISO 27001 Certification, Elevating Information Security Standards for Cloud Networking | Aviatrix",
+    "excerpts": [
+     "Santa Clara, Calif., December 12 **, 2024** – Aviatrix® , the cloud networking security expert, today announced that it has achieved ISO/IEC 27001 certification , the internationally recognized standard for information security management systems (ISMS).\n\n...\n\nSpanning all multicloud networking products, including the recently released Aviatrix Platform-as-a-Service (Aviatrix PaaS) offering, achieving the ISO 27001 certification reflects the security maturity level that Aviatrix has attained as an organization and makes it easier for companies to implement secure multicloud environments more confidently.\n“Securing ISO 27001 certification marks a significant milestone for Aviatrix, serving as the cornerstone of\n\n...\n\nAviatrix is also SOC 2 Type 2 certified, underscoring the suitability of its controls and its operating effectiveness when handling sensitive information."
+    ]
+   },
+   {
+    "url": "https://aviatrix.com/blog/aviatrix-achieves-iso-27001-certification-elevating-information-security-standards-for-cloud-networking",
+    "title": "Aviatrix® Achieves ISO 27001 Certification, Elevating Information Security Standards for Cloud Networking | Aviatrix",
+    "excerpts": [
+     "Jessica MacGregor srcset=\nDecember 12, 2024 By Jessica MacGregor\nSanta Clara, Calif., December 12 , 2024 – Aviatrix ® , the cloud networking security expert, today announced that it has achieved\n\n...\n\nThis certification underscores Aviatrix’s continuous dedication to safeguarding the security and privacy of customer and organizational data by meeting the most rigorous international standards.\nSpanning all multicloud networking products, including the recently released Aviatrix Platform-as-a-Service (Aviatrix PaaS) offering, achieving the ISO 27001 certification\n\n...\n\nThe process includes comprehensive assessments of Aviatrix policies, procedures, and controls related to data management and security. Aviatrix is also SOC 2 Type 2 certified, underscoring the suitability of its controls and its operating effectiveness when handling sensitive information."
+    ]
+   },
+   {
+    "url": "http://trustlists.org/company/aviatrix",
+    "title": "Aviatrix Trust Center - SOC 2 Type II, ISO 27001, PCI DSS | TrustLists",
+    "excerpts": [
+     "Aviatrix\n\nWhistic Verified May 2026\ntrust.aviatrix.com Trust Center aviatrix.com Website\n\nAviatrix Compliance & Certifications\n\nSOC 2 Type II ISO 27001 PCI DSS GDPR CCPA\n\nFrequently Asked Questions\n\nDoes Aviatrix have SOC 2 Type II?\nYes. Aviatrix holds SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA certifications. You can view their trust center at trust.aviatrix.com for full security and compliance documentation. Where can I find Aviatrix's security documentation?\nAviatrix publishes their trust center on Whistic at trust.aviatrix.com . It includes security policies, compliance certifications (SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA), and other documentation. Does Aviatrix have ISO 27001 certification?\nYes, Aviatrix is ISO 27001 certified. This international standard confirms they have implemented a comprehensive information security management system (ISMS)."
+    ]
+   },
+   {
+    "url": "https://docs.aviatrix.com/docs/enterprise/9.0/guides/security/security-hardening-guidelines",
+    "title": "Platform Security Hardening Guidelines",
+    "excerpts": [
+     "This document explains how the Aviatrix platform is secured and how you can harden your deployment to meet security architecture board and compliance reviews. It covers public IP usage, egress controls, cloud-specific security techniques, and recommended configurations for Controllers, Gateways, and CoPilot.\n[!NOTE]\nThis document does not cover Product Security Assessments, Information Security Policy, Compliance Standards, vulnerability assessments, penetration testing, or source code review. Those materials are available separately under NDA.\n\nRecommended Hardening Actions\n\nThe following checklist summarizes the actions you should take to reach a fully hardened deployment:\n\n...\n\n* IP Forwarding is enabled on the Gateway instance for packet forwarding.\n<Diagram showing the encrypted channel between Gateways and Controller with security group restricting access to the Controller public IP on TCP 443>"
+    ]
+   },
+   {
+    "url": "https://www.aviatrix.com/products",
+    "title": "Aviatrix Products – Unified Zero Trust Security Across All Clouds",
+    "excerpts": [
+     "aviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n1. Home\n2. Products\n\nSecure Workloads and Networks at Runtime\n\nUnified, full-path zero trust that extends into the cloud and scales across multiple clouds.\n\nZero Trust for Workloads\nZero Trust for Networking\nHero Image -Secure Workloads\n\n...\n\nAviatrix Cloud Native Security Fabric™ (CNSF) embeds zero trust directly into your cloud network to broker identity-aware, one-to-one workload communication and block everything else—in line, in real time, at cloud scale.\nComprised of two products—Zero Trust for Networking and Zero Trust for Workloads—Aviatrix CNSF weaves unified enforcement into the cloud fabric, encrypting every connection and securing workloads with inline protection.\nCNSF delivers audit-ready compliance with HIPAA 2025, PCI DSS 4.0, DORA, NIS2, and CISA ZTMM 2.0, enabling full-path Zero Trust and operational simplicity across all clouds."
+    ]
+   },
+   {
+    "url": "https://aviatrix.ai/solutions/initiatives/zero-trust/",
+    "title": "Aviatrix Zero Trust — From Frameworks to Enforcement ",
+    "excerpts": [
+     "Zero Trust\n\nFrom Frameworks to Containment\n\nOperationalize NIST SP 800-207 and CISA ZTMM 2.0 with the Aviatrix Cloud Native Security Fabric (CNSF) — centralizing policy, encrypting traffic, and containing breach paths across clouds.\n\n...\n\nAgentless automation simplifies operations while unified visibility secures VMs, containers, and AI workloads — reducing breach risk and proving Zero Trust readiness.\n0 %\nof data-in-transit encrypted\n0 %\nof network policies enforced at runtime\n0 %\nagentless enforcement\nSee Zero Trust in Action\n\nSchedule a Free, Attack Path Assessment\n\nSign up to see your cloud the way attackers do. With Aviatrix Workload Attack Path Assessment, validate defenses, strengthen segmentation, and advance zero trust readiness today.\nFree Containment Assessment\n*\nCompany Name:\n*\nCompany Email:\n*\n\n...\n\nShould you have any challenges connecting with us, please email info@aviatrix.com.\nCta pattren Image\n\nReady to Secure Your Workloads?\n\nDiscover Aviatrix Cloud Native Security Fabric (CNSF) for unified, embedded security in the cloud fabric."
+    ]
+   },
+   {
+    "url": "https://aviatrix.ai/newsroom/press-release/aviatrix-launches-clearance",
+    "title": "Aviatrix Launches Clearance: Contain Breaches Without Outages",
+    "excerpts": [
+     "Clearance makes default deny safe to turn on, and Containment holds whether or not a breach has been detected. A security company should make its customers safer when the market is under this kind of pressure.”\nThree incidents underscore the threat landscape faced by security teams. First, PHP2Shell, a pair of critical flaws in PHP, which runs about 70% of the world’s websites whose server-side language is known, 1 saw exploitation attempts four days before its fix shipped on October 21 2 . This is forcing teams to take systems offline to assess and patch.\n\n...\n\n3. Aviatrix Active Defense™ agents build a model of the estate from the estate itself, with no tagging project and no inventory to import."
+    ]
+   },
+   {
+    "url": "https://www.aviatrix.com/",
+    "title": "Cloud Network Security & Breach Containment for AI & Multicloud | Aviatrix® ",
+    "excerpts": [
+     "Threat Research Center\n\nThe Hugging Face Incident Attack Chain\n\nSix stages, fully autonomous. A zero-day and a trusted-host destination — nothing to catch by signature.\n\n...\n\nSources: Hugging Face and OpenAI incident disclosures, July 21 2026 · Package-proxy zero-day responsibly disclosed (CVE pending) · Aviatrix® Threat Research Center\nCurrent Threat Spotlight\n\n...\n\nWhy This Keeps Happening\n\nThe Architectural Divide\n\n01\n\nFragmentation Gap\n\nSecurity tools are bolted on, not built in. Each cloud, each workload, and each team has its own policy silo.\n\n...\n\nOne Policy, Every Cloud\n\nConsistent control across AWS, Azure, GCP, OCI, data center, and edge. Central intent adapts to each cloud, with IaC/GitOps support at scale.\nhalo\nTake advantage of AIs\n\n...\n\nhalo\nThe Architectural Divide\n\n60 Pages. 5 Products. One Cloud.\n\nThat's what it takes to secure Azure with a centralized firewall architecture."
+    ]
+   }
+  ],
+  "decision_id": "decisions_15effab8c9900a7c17e47b9b6102fe7b"
+ }
+}

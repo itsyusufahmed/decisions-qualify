@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "interface.ai",
+  "website": "https://interface.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "interface.ai",
+   "website": "https://interface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.569,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.11076820465994895
+   }
+  },
+  "usage": {
+   "input_tokens": 4698,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.bankingnewsai.com/vendors/interface-ai",
+    "title": "interface.ai for Banks: Pricing, Customers, Review (2026) | BankingNewsAI",
+    "excerpts": [
+     "None of our 100 banks is a named customer. Pricing is not published.\nAt a glance\nCategory\nConversational AI\nFounded\n2019\nHeadquarters\nPalo Alto, California, US\nOwnership\nPrivate; bootstrapped until an October 2024 round of $30 million ($20 million equity, $10 million debt) led by Avataar Venture Partners, its first outside capital. No valuation has been published. [1] [2]\nDeployment\nSaaS (vendor-hosted real-time AI platform with pre-built banking integrations); can be layered on third-party CCaaS systems\nPricing\nSales-led subscription; not published · not published\nBanks among the 120\n0\n\n...\n\n* Dynamic Knowledge, Cloned AI Voice and device biometrics [3] | Q1 2025 features: generative-AI retrieval from websites and documents, custom voices cloned from a voice sample, and device-biometric authentication. | Generally available\n* BankGPT on third-party CCaaS (Telarus) [7] | Through the Telarus partner programme, BankGPT can be layered on contact-centre systems such as RingCentral and Five9. | Generally available\nPricing\n\nHow much does interface.ai cost?\n\nHow it is charged: Sales-led subscription; not published.\ninterface.ai does not publish a price list.\nPricing is not published; interface.ai lists no pricing page or plan prices and sells through direct sales and partners such as Telarus.\nBank customers\n\nWhich banks use interface.ai?\n\n...\n\nWhat is BankGPT?\n\n...\n\nIts customer base is credit unions and community banks\n\ninterface.ai markets itself to community financial institutions; its named customers are credit unions, and no bank among the 100 largest US banks is named as a customer.\n02\n\nPricing is not published\n\nThere is no pricing page; commercial terms come through direct sales or partners such as Telarus.\n03\n\nPerformance claims are the vendor's\n\nThe 60% resolution, 99.99% uptime and 10x agent-capacity figures come from interface.ai's own releases and are not independently verified.\n04\n\n...\n\nEltropy\n\nTexting, video, chat and AI voice and agent platform for credit unions and community banks, plus collections and payments tools.\nCompare conversational AI software → All AI tool categories →\nCommon questions\n\nHow much does interface.ai cost?\n\ninterface.ai does not publish pricing and has no public pricing page. It sells its BankGPT voice, chat and employee agents, Smart Collections and the Nexus contact-centre platform through direct sales and partners such as Telarus, so any price comes from a quote.\n\nWhich banks use interface.ai?\n\nNone of the 100 largest US banks tracked on this site is named as an interface.ai customer in the sources reviewed. The company says it serves more than 100 financial institutions, mostly credit unions and community banks; its published case studies and webinars name credit unions such as Radiant, Navigator and Red Rocks."
+    ]
+   },
+   {
+    "url": "https://interface.ai/talk-to-us?_rsc=4mu25",
+    "title": "Book a demo | interface.ai",
+    "excerpts": [
+     "Discover the power of Agentic AI for your institution.\n\nBook a tailored session focused on your goals, tech stack, and AI strategy. Our promise: if we’re not a fit, we’ll tell you, and point you in the right direction.\n\nBook your personalized demo\n\n100 +\nCredit unions and community banks\n60 %+\nInteractions handled by AI\n99.99 % 1\nUptime\n\nHere’s what interface.ai  customers have to say\n\n* “\nOur call handling rates increased from 50% to 90% within 2 days of Nick's deployment, which has allowed our agents to focus on high-value member interactions.\nCarolyn Jordan Chief Growth Officer, Neighborhood Credit Union\n* “\ninterface.ai is leaps and bounds above other AI vendors.\nRhonda Neathery VP, Digital Branch, WEOKIE Federal Credit Union"
+    ]
+   },
+   {
+    "url": "https://www.usefini.com/compare/interface-ai-vs-fini",
+    "title": "Interface.ai vs Fini: AI Agents for Credit Unions Compared",
+    "excerpts": [
+     "title: \"Interface.ai vs Fini: AI Agents for Credit Unions Compared\" description: \"Interface.ai doesn't publish pricing or a go-live SLA. Fini publishes $0.49 per resolved ticket, live in 14 days, autonomous in 30, for fintech and healthcare.\" published: \"Nov 20, 2026, 6:37 AM UTC\"\n\nGet a demo\n[Get a demo]\n← Back to comparison\nInterface.ai vs Fini\nGet a demo\nInterface.ai and Fini both sell AI agents for regulated financial-services conversations, but interface.ai stays narrowly focused on credit unions while Fini spans fintech and healthcare with published pricing.\nRead more ↓\nDate, Oct 30, 2026, Reading time, 12 min read\n\n...\n\nInterface.ai pricing in 2026\n\nInterface.ai does not publish pricing anywhere on its site, its pricing page returns a 404, and no pricing model description, per-seat, outcomes-based, or otherwise, is stated in any press coverage found. The company's go-to-market is entirely demo-gated, with no self-serve signup path.\nFini publishes its rate directly: $0.49 per resolved ticket, starting rate, with no per-seat fees and no separate platform charge. An interface.ai buyer has to request a demo and enter a sales process before learning any number at all. A Fini buyer can model the exact cost of their next 1,000 resolutions from the published rate alone.\n* What buyers ask | Interface.ai | Fini\n* Published price list | ✗, pricing page returns 404 | ✓\n* Price | Not published, quoted per institution | $0.49 per resolved ticket\n* Free trial or self-serve | None, demo request only | Not self-serve, staged onboarding team instead\n* Vertical served | Credit unions, community banks | Fintech and healthcare\n* Can you model cost before a sales call? | No | Yes\nSee Fini's full pricing breakdown for plan details, add-ons, and a resolution calculator.\n\nHow Fini and Interface.ai differ\n\nFini's $0.49 per resolved ticket is visible before a sales call; interface.ai publishes no pricing information at all, its own pricing URL returns a 404 error rather than a scoped-quote page. Interface.ai is also built narrowly for credit unions and community banks, and its entire named customer list sits in that segment, while Fini splits its focus across fintech and healthcare, with native connections into claims and EHR systems that a credit-union-only platform has no reason to build.\nThe two companies also arrived at their current scale differently.\n\n...\n\nIndependent, crowd-sourced admin-experience feedback could not be reliably confirmed for interface.ai at the time of this research, automated access to both G2 and Capterra was blocked, and one G2 listing found in search results appears to belong to an unrelated company that also uses the name \"Interface.\" Buyers should verify current G2 and Capterra ratings directly rather than relying on a search snippet.\n\nFini's differentiators\n\nPublished, forecastable pricing\n\na rate of $0.49 per resolved ticket, visible before any sales call, versus interface.ai's pricing page, which returns a 404.\n\nFintech and healthcare, not credit unions alone\n\n...\n\nThe full side-by-side\n\n* Fini | Interface.ai\n* Pricing | $0.49 per resolved ticket, starting rate | Not published\n* Outcome guarantee | 90-Day Money-Back Guarantee, 90% in 90 days | None published\n* Go-live | Live in 14 days, fully autonomous in 30 | No general SLA published\n* Channels | Voice, chat, email | Voice, chat\n* Vertical scope | Fintech and healthcare | Credit unions and community banks\n\n...\n\nIs interface.ai's pricing public?\n\nNo. Interface.ai's pricing page returns a 404 error, and no pricing model is disclosed anywhere on its site. Fini publishes its rate directly: $0.49 per resolved ticket, starting rate.\n\nWho founded interface.ai and when?\n\nInterface.ai was founded by Srinivas Njay (CEO) and Bruce Kim (CTO). Public sources disagree on the exact founding year, ranging from 2015 to 2019 depending on the source."
+    ]
+   },
+   {
+    "url": "https://interface.ai/conversational/ai/banking",
+    "title": "Industry-Leading Conversational AI Built Exclusively for Banking | interface.ai",
+    "excerpts": [
+     "Chat AI\n\nAutomate every routine query and workflow so you can serve more customers, with greater efficiency and personalization. Leave the mundane to AI, and let your agents focus on delivering the best banking experience.\n\nEmployee AI\n\nTransform staff efficiency and capability with a digital AI copilot that combines every system into one platform. Help them navigate complex processes, make data-driven decisions, and upsell at the perfect moment.\n\nWhat sets interface.ai apart\n\nBuilt for banking\n\nEvery solution is specifically designed for financial institutions, powered by deep domain expertise and industry-specific AI intelligence.\n\nPerformance-based pricing\n\nOur customers only pay for successful outcomes. We even handle implementation, maintenance, and continuous AI training at no extra cost.\n\nAdvanced Authentication\n\ninterface.ai provides a unique risk-based, multi-factor authentication system that combines AI, device & voice biometrics & caller-anti spoofing.\n\nContinuous learning\n\ninterface.ai’s One Conversational AI Brain continuously learns through automated and human feedback, ensuring the highest level of accuracy.\n\nBanking integrations\n\nA marketplace of apps and pre-built integrations to core banking systems enables the AI to execute all major tasks and workflows.\n\nTrusted transactions\n\nIndustry-leading security frameworks and guardrails ensure every action is verifiable, auditable, and meets regulation compliance.\n\nTestimonials"
+    ]
+   },
+   {
+    "url": "https://www.interface.ai/why-interface",
+    "title": "AI Agents Built for Banks & Credit Unions | interface.ai",
+    "excerpts": [
+     "Yes\n\n100+ FIs, 500M+ interactions, up to 80% containment.\n\nPilots and demos; little public production proof.\n\nMost safety cases in this space are theoretical. Ours is empirical.\nQuantified economic advantage\n\nYes\n\n~$3.27M / year advantage modeled at 500K contacts ($10 loaded cost).\n\n\"Cheaper\" license that shifts cost instead of removing it.\n\nAn operating-leverage platform vs. a cost-shifting layer.\nClose icon\nlogo\nIndustry’s First BankGPT for Credit Unions & Community Banks\nfinovate-img finovate-img cuna-img\nCopyright © 2026. interface.ai\ninterface.ai/webinar-radiant-credit-union-ai-helped-grow-without-adding-contact-center-staff/"
+    ]
+   },
+   {
+    "url": "https://interface.ai/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B2c3ShGxvRMKs8Q%20tGX6aFA",
+    "title": "interface.ai - Agentic AI built for credit unions & community banks",
+    "excerpts": [
+     "Production UAT\nDeployment 3\nOperations\nConversations\nAnalytics\nTest Studio\nProducts\nVoice AI\nChat AI\nIntelligent Banking\nConfigure\nPersonas\nKnowledge\nRouting & Events\nIntegrations\nResources\nWhat's New\nD Demo User demo@example.com\nFacts\nFacts Tables\nSearch entity, fact, or source View · All 6 Source Status · Any\nEntity Fact Value Document Status\nFiled under Product Premium Checking Has Monthly Fee $12.00 Fee Schedule 2026\nFiled under Product Savings Account Has APY 4.25% Rate Table Q2 2026\nFiled under Product Auto Loan Has APR 4.25%–6.99% Lending Rates 2026 Pending\nFiled under Institution Demo Credit Union Has Routing Number 123456789 example.com/about Pending\nFiled under Product Cd 12 Month Has APY 5.10% Outdated Rate Sheet Rejected\nDeployment\nDraft v2 3 of 6 changes decided\nLive in UAT v1 Updated 15 Jan 2026\nLive in production v1 Published 15 Jan 2026"
+    ]
+   },
+   {
+    "url": "https://saaskart.co/ai-agents/interface-ai",
+    "title": "interface.ai Pricing, Reviews & Alternatives 2026",
+    "excerpts": [
+     "Home AI Agents AI Voice & Speech interface.ai\ninterface.ai logo\n\ninterface.ai\n\nUnclaimed listing\nAgentic voice, chat and employee AI for credit unions and community banks\nUpdated November 2026\nThis listing is not managed by the vendor. Information may be incomplete or outdated. Claim this listing\nAI Voice & Speech Website\nFree Trial API Available Cloud SaaS SOC 2 PCI DSS\ncredit union AI banking AI voice AI for banking AI agent AI voice agent conversational banking digital customer service financial wellness AI interface.ai AI lending decisions fraud and risk AI\nOverview Pricing Features Reviews Q&A Security Alternatives 4 Compare\n\ninterface.ai overview\n\nAbout interface.ai\n\nWhat is interface.ai?\n\ninterface.ai sells agentic AI to credit unions and community banks. Its systems aim to complete member transactions on the institution's core rather than only answer questions.\n\nKey capabilities of interface.ai\n\n* Agentic Voice AI: handles phone banking calls.\n* Agentic Chat AI: runs on websites and apps.\n* Agentic Employee AI: supports staff with call context and transactions.\n* Assemble: a control center to configure, test and measure the tools.\n* Collections, Nexus and Fraud Prevention: additional products, some in beta or early access.\n\nHow interface.ai works\n\nThe assistants connect to the institution's core banking systems and other applications through an integrations platform. They handle member requests by voice or chat, hand off to a human when confidence is low, and keep audit trails. Assemble lets teams configure and measure behavior.\n\nWho uses interface.ai?\n\ninterface.ai is for credit unions and community banks that want to deflect routine calls, support contact center staff and complete account actions through AI.\n\ninterface.ai pricing\n\ninterface.ai does not publish pricing. Contact the company for details.\n\ninterface.ai alternatives\n\nSpeechmatics provides speech recognition APIs. Hume AI works on emotionally aware voice AI. Cartesia offers voice generation infrastructure. These are components for building voice products, while interface.ai is a finished banking assistant.\n\ninterface.ai FAQs\n\nWhat is interface.ai?\ninterface.ai sells agentic AI to credit unions and community banks.\nWhat can interface.ai do?\nIt answers and completes member requests by voice and chat, supports bank staff and measures performance in a control center.\nHow much does interface.ai cost?\ninterface.ai does not publish pricing. Contact the company.\nDoes interface.ai have a free plan or free trial?\nA free trial is listed. No permanent free plan is shown.\nHow does interface.ai work?\nThe AI connects to banking cores, handles member requests by voice or chat, hands off to humans when confidence is low and logs an audit trail.\nWhat does interface.ai integrate with?\n\n...\n\ninterface.ai for individuals and growing teams. See interface.ai for current pricing.\nCustom\nContact sales\n* Voice AI for member calls\n* Digital chat assistant\n* Higher usage limits\n* Integrations\n* Email support\n\nEnterprise\n\ninterface.ai for larger organizations with security and admin needs. Contact sales for a quote.\nCustom\nContact sales\n* Everything in Pro\n* Account actions\n* Agent assist\n* SSO and admin controls\n* Dedicated support\n* Feature | Pro Popular | Enterprise\n* Voice AI for member calls |  | ,\n* Digital chat assistant |  | ,\n* Higher usage limits |  | ,\n* Integrations |  | ,\n* Email support |  | ,\n* Everything in Pro | , | \n* Account actions | , | \n* Agent assist | , | \n* SSO and admin controls | , | \n* Dedicated support | , |"
+    ]
+   },
+   {
+    "url": "https://www.socialatoz.com/software/interface-ai",
+    "title": "interface.ai Pricing, Features & Alternatives | SocialAtoZ",
+    "excerpts": [
+     "3. AI Assistants for Financial Services\n4. interface.ai\ninterface.ai logo\n\ninterface.ai\n\nVerified\nVoice and digital AI built specifically for credit unions and community banks\nAI Assistants for Financial Services\n–\nNot yet rated. Be the first to review interface.ai .\nVisit website Request pricing Write a review\nIs this your product? Rent a top-5 spot in AI Assistants for Financial Services from $219 a month.\ninterface.ai screenshot See all screenshots\n* Deployment Cloud Based\n* Starting price Not published\n* Free trial Not offered\n* Best for Small Business, Medium Business, Large Enterprise\n* Overview\n* Features\n* Pricing\n* Specifications\n* Video\n* Screenshots\n* Comparisons\n* Reviews\n* FAQs\n* Alternatives\n\n...\n\ninterface.ai Pricing\n\nNot published\nRequest pricing\nNo pricing is published. It is quoted by institution size, channels deployed and interaction volume.\n\ninterface.ai Specifications\n\nDeployment * Cloud Based\nDesktop * Web App\nMobile * iOS\n* Android\nBuilt for * Small Business\n* Medium Business\n* Large Enterprise\nSupport * Phone\n* Email\n* Knowledge Base\nPublic API Yes\nFree trial No\nFree plan No\nRuns in browser No\nCustomisable No\nWebsite interface.ai\n\ninterface.ai Videos\n\ninterface.ai Screenshots\n\ninterface.ai screenshot 1\n\ninterface.ai Comparisons\n\ninterface.ai logo vs Uniphore logo interface.ai vs Uniphore Compare side by side →\nYour experience counts\n\nRate interface.ai\n\nUsed interface.ai? Your honest review helps the next buyer decide. It takes about three minutes.\nWebsite\nOverall, how would you rate it? *\n1 out of 5 ★ 2 out of 5 ★ 3 out of 5 ★ 4 out of 5 ★ 5 out of 5 ★\nPick a star rating to start.\n\ninterface.ai FAQs\n\nWhat does interface.ai cost?\n\nNo pricing is published. It is quoted by institution size, channels deployed and call or interaction volume."
+    ]
+   },
+   {
+    "url": "https://interface.ai/platform",
+    "title": "The Banking AI Agent Platform behind the most capable ...",
+    "excerpts": [
+     "Platform\n\nThe Agentic AI platform built for banking\n\nBecome an AI-first institution with the industry’s most advanced AI platform and agents.\nTalk to us\n\nA complete and unified AI platform\n\nApproved knowledge\n* PDFs and Word docs\n* Web pages\n* Rate and fee tables\n* Policies and SharePoint\nAgentic AI core\nKey Channels\n* Voice AI\n* Chat AI\n* Employee AI"
+    ]
+   },
+   {
+    "url": "https://whatif-ai.com/tools/interface-ai",
+    "title": "Interface AI Review 2026 — Pricing, Pros & Cons, Alternatives",
+    "excerpts": [
+     "Home → Business → Interface AI\nInterface AI logo\n\nInterface AI\n\nPaid Business\nSupport banking conversations and transactions through voice and chat agents.\nVisit Interface AI Checked Oct 23, 2026\nOfficial profiles:  \ninterface.ai\nInterface AI website, first screen\n\nInterface AI quick facts\n\nPricing Paid\nFree plan Not verified\nCategory Business , AI Voice Assistants\nWebsite interface.ai\nLast checked Oct 23, 2026\n\nKey features of Interface AI\n\n01\n\nVoice agents\n\nHandle supported banking questions and workflows through phone conversations.\n02\n\nDigital chat\n\nProvide customer assistance within configured website and app channels.\n03\n\n...\n\nInterface AI pros and cons\n\nAdvantages\n\n* + Purpose-built for banking with core system integrations\n* + Human-like voice with banking-specific intent training\n* + Employee copilot shortens new-hire ramp time\n* + SOC 2 Type II certified and compliance-ready\n* + Omnichannel consistency across voice, chat, and SMS\n\nDrawbacks\n\n* − Enterprise pricing and minimum commitment\n* − 60 to 90 day core banking integration timeline\n* − Primarily focused on US financial institutions\n* − Requires internal change management for adoption\n\nHow to use Interface AI\n\n...\n\nWhat does Interface AI cost?\nThe official website directs institutions to contact the team; no public starting subscription price was visible. Checked on October 23, 2026.\nWhat banks use Interface AI?\nInterface AI serves over 100 community banks and credit unions across the United States with assets ranging from $500 million to more than $20 billion.\nDoes Interface AI integrate with my core banking system?\nInterface AI has pre-built integrations with Jack Henry, Fiserv, FIS, Corelation KeyStone, and most major cores. Custom integrations are available for less common systems.\nIs Interface AI secure and compliant?\nYes."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c76e6a1d3daf99ae5124f43f1de240d2"
+ }
+}

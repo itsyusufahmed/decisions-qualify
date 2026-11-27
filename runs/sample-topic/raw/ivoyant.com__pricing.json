@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "iVoyant",
+  "website": "https://ivoyant.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "iVoyant",
+   "website": "https://ivoyant.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.525,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.49266438670678536
+   }
+  },
+  "usage": {
+   "input_tokens": 2409,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.ivoyant.com/capability-statement",
+    "title": "Capability Statement | ivoyant",
+    "excerpts": [
+     "Capability Statement\n\nEmpowering organizations with strategic & technology-driven solutions that deliver measurable outcomes.\nFor questions regarding quotes and orders:\nSonya Beredimas\n\n...\n\nivoyant delivers innovative technology solutions that drive organizational transformation & improve operational efficiency. With a combined leadership experience of over 80+ years, our team has successfully implemented solutions across various domains spanning public and private sectors across the United States.\n\nKey Differentiators\n\n* Stringent Adherence to Quality Standards\n* Comprehensive Technology Offerings across Domains\n* Multi-Domain Expertise & Specialization\n\n...\n\nExpert Technologists & Analysts\n60+\nSuccessful Projects across Industries\n15+\nClients across Public & Private Sectors\n99%\nProject Delivery on Time & Budget\n\nPast Performance Highlights"
+    ]
+   },
+   {
+    "url": "http://ivoyant.com/products/platformnx",
+    "title": "iVoyant's Website",
+    "excerpts": [
+     "PlatformNx\n\nStreamlining Enterprise Automation\nTalk To Us!\nPlatform NX is a state-of-the-art integration product that automates procedures, optimizes organizational operations, and streamlines workflows. It can automate your previously tedious, manual data activities with a simple, step-by-step process using a library of customizable and prebuilt steps.\nFeatures\nConverts complex system errors into clear, user-friendly messages for faster troubleshooting.\nPrioritizes errors based on severity and impact, ensuring critical issues are addressed promptly.\nCentralizes error tracking and logging, making it easier to identify recurring problems and patterns.\n\n...\n\nAvailable through flexible subscription plans with both monthly and yearly options, plus a 14-day free trial."
+    ]
+   },
+   {
+    "url": "https://www.anaheim.net/DocumentCenter/View/72191/ITEM-5---Software-Lic-and-Svc-Agreement_FINAL",
+    "title": "PUBLIC UTILITIES DEPARTMENT",
+    "excerpts": [
+     "That the Public Utilities Board recommend that the City Council, by Motion:\n\n1. Approve, in substantial form, a Software License and Services Agreement with iVoyant LLC (Ivoyant) for systems integration software licenses, implementation services, and support services (Agreement) with an initial term of five years and up to two optional five-year extensions, at a not-to-exceed cost of $1,080,000 for the initial term, and an annual support-services cost of $60,000 with a Consumer Price Index (CPI) escalator capped at 3% for each extension term year, plus a contingency for as-needed additional services not-to-exceed $100,000 per year (with unused balances carrying forward a maximum of one year); and\n\n...\n\na municipal corporation (“ Anaheim ”), and iVoyant LLC, a Georgia limited liability company (“ Service Provider ” or “ Provider ”)."
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/documents/ivoyant-sewp-vi-ordering-guide.pdf",
+    "title": "ivoyant LLC — NASA SEWP VI Ordering Guide IVOYANT LLC CATEGORY C NASA SEWP VI Ordering Guide Solutions for Enterprise-Wide",
+    "excerpts": [
+     "ivoyant holds the GSA Multiple Award Schedule (MAS) Contract 47QTCA24D0085 and Texas DIR DBITS (TX-DBITS) Contract DIR-CPO-6075, and is now a NASA SEWP VI Category C Contract Holder.\n\nAs a technology and digital solutions company, we help public sector agencies and organizations modernize and transform mission-critical operations, blending\n\n...\n\nThe program is self-funded through usage fees (0.34%) and provides all Federal agencies with acquisition support - more than 50,000 orders a year.\n\n...\n\nOrder Types Firm Fixed Price, Time and Materials, Labor Hour, Fixed Price Award Fee, Fixed Price Incentive Fee, FP-EPA, or hybrid\n\nMinimum Order $25\n\nCategory C Order Threshold $2 million per order (including options) in contract Year 1; $10 million in Year 2; restriction lifted from Year 3\n\n...\n\n3.2 Directly from ivoyant For market research, capability discussions, or pre-RFQ scoping, contact ivoyant's quote representative below.\n\nivoyant LLC NASA SEWP VI Ordering Guide | v1.0 — Contract 80TECH26D1835 | Page 4"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/service/cloud-services",
+    "title": "Scalable Cloud Services and Solutions | ivoyant",
+    "excerpts": [
+     "Cloud Services\n\nFlexible cloud services built for growth.\n\nScalable Cloud Solutions\n\nivoyant’s cloud solutions are designed with a containerized, cloud-native microservices-based architecture that enables seamless horizontal and vertical scalability. We work with you to create a tailored cloud strategy that makes your business more adaptable and helps you leverage new technologies to stay ahead of competitors.\n\nSmart Cloud Infrastructure\n\nAs cloud-services specialists, we simplify the complex technology landscape for businesses worldwide. Our hybrid cloud model dynamically optimizes compute, storage, and network resources, ensuring all critical applications remain performant under varying workloads.\nGet In Touch\nHigh-tech digital representation of smart cloud infrastructure with optimized computing, storage, and network resources.\n\nCustomized Cloud Excellence"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/products/datamapper",
+    "title": "DataMapper for Cloud-Based Data Conversion Management | ivoyant",
+    "excerpts": [
+     "Data Mapper\n\nIntelligent data integration at your fingertips\nTalk To Us!\nivoyant Data Mapper platform for seamless data processing.\nData Mapper is a cloud-based conversion management tool that supports multiple roles throughout the data conversion process. Data Mapper facilitates collaboration and clarity for business analysts, conversion developers, quality assurance testers and management alike.\nData Mapper user interface for data integration, conversion processes, and and transforming data.\n\nFeatures\n\n* Effortlessly map and connect elements with intuitive drag-and-drop functionality.\n* Real-time preview lets users instantly visualize and adjust transformations.\n* Comprehensive testing suite allows test case creation and accurate validation."
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/products/error-nex",
+    "title": "ivoyant | ErrorNex - Comprehensive Error Management System",
+    "excerpts": [
+     "ErrorNex\n\nStreamlining Error Handling\nTalk To Us!\nivoyant ErrorNex error management platform overview.\nErrorNex is designed to streamline error handling processes, making it easier for both developers and end-users to understand and manage errors that occur within software applications and systems.\nErrorNex interface for manual error tracking and reporting dashboard visualization.\n\nFeatures\n\n* Converts complex system errors into clear, user-friendly messages for faster troubleshooting and improved understanding.\n* Prioritizes errors based on severity and impact, ensuring critical issues are addressed promptly.\n\n...\n\n* Available through flexible subscription plans with both monthly and yearly options, plus a 14-day free trial.\n* Stands out with unique features like error translation and the ability to use personal databases."
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/case-studies",
+    "title": "Case Studies | Real-World Digital Transformation Success | ivoyant",
+    "excerpts": [
+     "Operational Intelligence from Complex Order Ecosystems\nFeatured # Operational Intelligence from Complex Order Ecosystems\nA Dynamic, Extensible Validation Framework with AI-Assisted Risk Intelligence\n\nAll Case Studies\n\nHow iVoyant Helped an Enterprise Deliver Fast Releases ### How ivoyant Helped an Enterprise Deliver Fast Releases Read More CRM Modernization Accelerates Service Excellence for a Leading Telecom Provider ### CRM Modernization project for a Leading Telecom Provider Read More Vision Essentials Ecommerce Website for a Leading Healthcare Company ### Vision Essentials Ecommerce Website for a Leading Healthcare Company Read More Global supply chain with cargo, ship, and airplane logistics network at shipping port. ### Implementation of a Customer Profile Application for a Leading Supply Chain Management Company Read More Logistics truck at warehouse dock for centralized inventory and shipping platform."
+    ]
+   },
+   {
+    "url": "https://www.benchmak.com/profile/ivoyant-llc",
+    "title": "Ivoyant Llc – Software Development Company – in United States – Details, Case Studies, Reviews & Pricing (2026) | Benchmak",
+    "excerpts": [
+     "Ivoyant LLC\nIvoyant LLC\n\nIvoyant LLC\n\nEnterprise Digital Transformation Company\nUnited States\nivoyant.com\nIvoyant\nIvoyant\n* Select Menu\n* about\n* services & focus\n* FAQs\n* $25 to $49/ hour\nSend enquiry to Ivoyant\n\nIvoyant overview\n\n* $25 to $49/ hour\n* 50-249\n* 2014\n* Updated On - 14 October 2025\nSend enquiry to Ivoyant\nRequest a personalized quote for your project…\n\nLocations\n\nUnited States [Headquarters]\n211 Perimeter Center Pkwy NE Ste 275, United States\nInteractive Map\nAbout Ivoyant LLC\nIvoyant is a top-tier Digital Transformation company dedicated to providing cutting-edge digital transformation and infrastructure services leveraging state-of-the-art technologies like Artificial Intelligence, Data Analytics, and RPA Automation Solutions across a diverse range of industries.\n\n...\n\nWhat is Ivoyant's typical project size or budget range?\n\nProjects usually range from . Their hourly rate starts from $25 To $49\n\nWhere is Ivoyant located ?\n\nThey are headquartered in ."
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/",
+    "title": "Cloud Software, AI/ML, DevOps & App Development | ivoyant",
+    "excerpts": [
+     "Build, Deploy, and Innovate with Low-Code\nLearn More about Low Code\n\nIT Solutions for Government agencies\n\nivoyant empowers Federal & SLED government organizations with innovative IT solutions that drive secure, scalable, and citizen-focused digital transformation. We have multiple Contract vehicles which enable Government agencies to partner with us.\nExplore more about government and public sector solutions\nTexas State Capitol building\nTECHNOLOGY ASSOCIATION OF GEORGIA · 2026\n\nRecognized among Georgia's Top 40 Innovative Companies.\n\n...\n\nEVENT Georgia Technology Summit\nCOHORT 40 honorees\n\nThe ivoyant Advantage\n\nTailored Solutions icon\n\nTailored Solutions\n\nWe customize strategies and solutions to address your unique challenges, ensuring best fit for your business.\n\n...\n\nPartner with us and transform your business challenges to meaningful and delightful solutions!\nLet's Talk!\nivoyant\n\nWe'd love to hear from you.\n\nContact us\n\nName\nEmail\nHow can we help?\nYou agree to our friendly privacy policy ."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e2d908ce9fac41d4948291ae272c7d96"
+ }
+}

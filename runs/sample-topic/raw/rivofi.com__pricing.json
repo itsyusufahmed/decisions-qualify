@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Rivo",
+  "website": "https://rivofi.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rivo",
+   "website": "https://rivofi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.483,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.8187837769895663
+   }
+  },
+  "usage": {
+   "input_tokens": 2768,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.rivofi.com/",
+    "title": "Rivo: Earn on your idle cash automatically. No bank switch.",
+    "excerpts": [
+     "Your cash automatically moves into U.S. government-backed assets and back before you need it. You are always in control. Transfer your money back to your bank anytime, for any reason, right in the app. It may take 1-3 business days for funds to show up in your external connected account.\nStep 03:\n\nRivo plans around your bills\n\nRivo keeps enough cash in your bank account for your day-to-day spending. As bills and transfers approach, it moves money back into your account.\nSafety, Security & Control\n\n...\n\nPersonalized answers, based on your linked accounts.\nNeeds your OK Minimum Bank Balance $4,000.00 Was $3,000.00 Why Holiday travel in December Confirm $4,000.00\n\nChange things on the fly\n\n...\n\nCan I set a minimum bank balance for my checking account?\n\nYes. You can set a minimum bank balance for your checking account, ensuring that Rivo never moves more than you're comfortable with."
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/rivo-vs-sofi-checking-and-savings",
+    "title": "Rivo vs SoFi Checking and Savings: Which Fits You?",
+    "excerpts": [
+     "Check SoFi’s current rate sheet and account terms before comparing rates or fees.\n* Rivo uses a different asset and fee model. Rivo’s rate page lists a 3.64% gross annualized rate, reflecting the 4-week Treasury bill rate as of August 3, 2026, before fees and taxes. Rivo charges a 0.05% monthly management fee based on average daily Rivo balance. SoFi rates and eligibility terms can change.\n\n...\n\nPlan refills before expected bills and transfers.\n7. Adjust the floor, pause, stop, or disconnect when circumstances change.\nRivo currently supports earnings automation for one primary checking account . It works best for households with $5,000 or more in checking , although that is product-fit guidance rather than a hard opening minimum."
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/rivo-vs-high-yield-savings-vs-treasury-bills/",
+    "title": "Rivo vs High-Yield Savings vs Treasury Bills for Idle Cash",
+    "excerpts": [
+     "* Rivo's rate page lists a 3.65% gross annualized rate as of July 1, 2026 , based on the 4-week T-bill rate when held to maturity, before fees and taxes. Rivo charges a 0.05% monthly management fee , about 0.60% per year.\n* The protection language is different across options: FDIC deposit insurance covers eligible bank deposits up to $250,000 per depositor, per insured bank, per ownership\n\n...\n\nThey have auction dates, maturity dates, reinvestment choices, sale mechanics, and tax reporting. TreasuryDirect also notes that it charges no fees for holding Treasury marketable securities in TreasuryDirect , but it also states that you cannot sell marketable securities directly from TreasuryDirect.\n\n...\n\nRivo's rate page currently lists a 3.65% gross annualized rate as of July 1, 2026 , based on the 4-week T-bill rate when held to maturity, before fees and taxes. Rivo charges a 0.05% monthly management fee , calculated on average daily balance.\nOn a simple $20,000 full-year example:\n* Item | Simple estimate\n* Gross annualized earnings at 3.65% | about $730"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/rivo-vs-maxmyinterest",
+    "title": "Rivo vs MaxMyInterest:Automated Cash Management vs FDIC",
+    "excerpts": [
+     "The current Rivo rate table lists a 3.65% gross annualized rate as of July 1, 2026 , before fees and taxes. Max's individual-investor page lists up to 3.57% yield on FDIC-insured cash.\n\n...\n\n* Max listed deposit yield | Up to 3.57% | Max individual page | FDIC-insured cash yield, subject to current bank rates and program terms\n\n...\n\nAt the current 3.65% listed Rivo rate as of July 1, 2026 , $20,000 earns about $730 before fees, taxes, balance changes, and timing effects. Max's current public page lists up to 3.57% , which implies up to about $714 before its listed fee, taxes, rate changes, and balance changes.\n\n...\n\nIs MaxMyInterest cheaper than Rivo?\n\nOn current public pricing, yes. Max lists 0.16% per year , subject to a $20 quarterly minimum, while Rivo charges 0.05% monthly , about 0.60% per year before compounding."
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/advisors/",
+    "title": "Rivo for advisors | Your advice, our execution. Let’s put your clients’ idle cash to work",
+    "excerpts": [
+     "Raise their Minimum Bank Balance or set cash aside, only after they confirm.\nSaved $2,400.00 Lisbon trip Through Oct 24 Held in Your bank account, out of sweeps\n\nCash saved for plans\n\nTell it once.\n\n...\n\n$5,000.00 moves to Rivo tonight\nYou have 6 hours to cancel.\nRivo Next day\nDone. $5,000.00 is in US Treasury bills\nYour $3,000.00 Minimum Bank Balance stays in your bank account.\n3\n\nBills come first\n\n...\n\nCard payment Oct 20 $398.78\nElectric Oct 22 $96.40\nPhone Oct 25 $65.00\n$2,760.18 Stays in your bank account Covered\n4\n\nThey can just ask\n\nClients ask Rivo anything in the app, iMessage or WhatsApp. It answers from their real numbers, and makes changes only after they confirm.\nRivo iMessage\ncan I cover rent and the trip? Yes. Rent is planned for.\n\n...\n\nFrequently Asked Questions\n\nWhat does Rivo do for my clients?\nRivo is a technology company, not a bank. Rivo invests idle cash sitting in your client's bank account in short-duration U.S."
+    ]
+   },
+   {
+    "url": "https://help.rivo.io/en/articles/7232350-rivo-pricing-feature-overview-loyalty-referrals-memberships-accounts",
+    "title": "Rivo Pricing & Feature Overview: Loyalty, Referrals, Memberships & Accounts | Rivo Help Center",
+    "excerpts": [
+     "Compare Rivo plans and product lines across programs\nT\nWritten by Travis Brault July 30, 2026\nTable of contents\n\nOverview\n\nRivo helps Shopify brands build connected retention programs across loyalty, referrals, paid memberships, and customer accounts. This overview explains the main product lines, what each one is used for, and how plans are commonly structured.\n\nPlans\n\nRivo is designed to scale with your store and product mix. Depending on your needs, your plan may include Loyalty, Referrals, Memberships, Accounts, or a custom combination of those products.\n\nAccounts\n\nAccounts focuses on the customer account experience.\n\n...\n\nCustom plans can include white-glove onboarding, dedicated success support, design and strategy resources, expanded access options, and other plan-specific support.\n\nSelf-serve options"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/rivo-fees/",
+    "title": "Rivo Fees Explained: The 0.05% Monthly Fee and Net Yield",
+    "excerpts": [
+     "* Minimum balance for stated rate | $100 | Rivo rates table | Very small balances may not matter\n* Available-funds withdrawal limit | $15,000/day | Product access detail | Liquidity planning still matters\n‍\nThe fee is simple. The decision is not. You still need to know how much cash is truly idle, how long it usually stays idle, whether you would actually maintain a manual Treasury bill workflow, and whether the bill-aware automation is worth paying for.\n\n...\n\n* Can I withdraw available funds? | Yes, up to $15,000/day | Larger needs may require planning\n* Can selling before maturity affect the result?\n\n...\n\nThe actual fee depends on average daily balance.\n\nDoes the listed Rivo rate include fees?\n\nNo. The Rivo rates table states that the listed rate reflects the 4-week T-bill rate as of July 1, 2026 when held to maturity, does not include fees, is subject to change, and requires a $100 minimum balance to earn the stated rate.\n\n...\n\nRates are subject to change. Minimum balance of $100 required to earn the stated rate.\nRivo is a fintech company, not a bank."
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/what-is-rivo",
+    "title": "What Is Rivo? The Autopilot for Idle Checking Cash Explained",
+    "excerpts": [
+     "Treasury Bills and plans around your bills, without switching banks.\nBy Ambrish Tyagi September 11, 2026 35 min read\nWhat Is Rivo? The Autopilot for Idle Checking Cash Explained\n\n...\n\nTreasury Bills and plans to bring money back before bills are due.\n* Do you have to switch banks? | No. Rivo works with your existing bank account .\n* What do you control?\n\n...\n\nIs Rivo a bank or a high-yield savings account?\n\nNo. Rivo is a financial technology company, not a bank.\n\n...\n\nRivo plans around known bills. It does not guarantee same-day access or a specific arrival date.\n\nFinal Takeaway: Rivo Is for the Cash You Keep Meaning to Move\n\n...\n\nRates are subject to change. Minimum balance of $100 is required to earn the stated rate.\nRivo is a fintech company, not a bank."
+    ]
+   },
+   {
+    "url": "https://help.rivo.io/en/articles/13749050-membership-billing-and-payment-settings",
+    "title": "Membership Billing and Payment Settings | Rivo Help Center",
+    "excerpts": [
+     "Membership Billing and Payment Settings\n\nMembership Billing and Payment Settings\n\nLearn how to configure billing intervals, rebill reminders, the rebill attempt schedule, and failed payment processing for your Rivo membership program.\n\n...\n\nEach membership tier has its own billing interval — the frequency at which members are charged for their subscription. ​\n\nAvailable Intervals\n\nWhen creating or editing a membership tier, you can choose from the following intervals:\n\n...\n\n* Daily — Members are billed each day (most often used for short-term access or testing)\n* One-time — Members pay a single, non-recurring fee (used for free tiers and lifetime access)\nMonthly and annual are the most common intervals for ongoing membership programs. ​\n\nSetting the Billing Interval\n\n1. Navigate to Memberships in the Rivo dashboard\n2.\n\n...\n\nNote: Free tiers (price of $0) use a one-time interval by default, since there is no recurring payment to collect.\n​ ​\n\nRebill Reminders"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/home",
+    "title": "Rivo - Earn Effortlessly",
+    "excerpts": [
+     "Free Your Money\n\nYour checking account isn’t just earning close to zero t’s costing you growth. Rivo fixes that.\n-Analyzes your cash flow & habits\n-Always keeps enough to pay bills\n-Sends the rest to earn safely\n-Analyzes your cash flow & habits\n-Always keeps enough to pay bills\n-Sends the rest to earn safely\n2025\n•\nRivo\n•\nContact\n2025\n•\nRivo\n•\nContact\n2025\n•\nRivo\n•\nContact"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a2d8748cfd022dba81e3f40287abdb66"
+ }
+}

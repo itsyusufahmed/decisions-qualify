@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "voize",
+  "website": "https://voize.de",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "voize",
+   "website": "https://voize.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:05-05:00",
+ "http_status": 200,
+ "latency_s": 0.972,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.02271734422859466
+   }
+  },
+  "usage": {
+   "input_tokens": 4709,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.voize.ai/faq",
+    "title": "Trust Center - voize",
+    "excerpts": [
+     "voize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nFAQ\n\n...\n\nWe use our own standardised AVV rather than customer-drafted templates, because it precisely reflects voize's modular on-device / optional-cloud architecture. We are happy to review specific clauses, annexes, or church-law addenda (DSG-EKD / KDG) on request.\ntrust.voize.ai/faq?s=ptmszt2kmi85rgexxn1ny\n[DE] Über welche Zertifizierungen verfügt voize?\nvoize ist HIPAA-konform. Wir selbst sind zwar noch nicht nach ISO 27001, SOC 2 oder HDS zertifiziert – unser Informationssicherheitsprogramm ist jedoch bereits heute nach den Vorgaben der ISO 27001 aufgebaut und wird entsprechend betrieben, und unser zugrunde liegender Cloud-Anbieter (AWS) verfügt über Zertifizierungen nach ISO 27001, ISO 27018, SOC 2 und HDS, die auf Anfrage im jeweiligen Geltungsbereich vorgelegt werden können. Wir werden die Zertifikate hier veröffentlichen, sobald die Audits abgeschlossen sind.\ntrust.voize.ai/faq?s=6awm0eslipvfwop74joj6j\n[EN] Which certifications does voize hold?\nvoize is HIPAA compliant. We are not yet ISO 27001, SOC 2, or HDS certified ourselves - however, our information security program is built and operated against ISO 27001 controls today, and our underlying cloud provider (AWS) hold ISO 27001, ISO 27018, SOC 2, and HDS certifications, which can be provided on request within their respective scopes. We will publish certificates here as soon as audits are completed.\ntrust.voize.ai/faq?s=4cz6ntl38t4d3d351l7xm4\n[EN] Is voize HIPAA compliant, and do you sign a Business Associate Agreement (BAA)?\nYes. voize acts as a Business Associate under HIPAA when providing services to US healthcare customers, and we sign a Business Associate Agreement with every covered entity before processing any Protected Health Information (PHI)."
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/resources",
+    "title": "Trust Center - voize",
+    "excerpts": [
+     "voize logo Opens in new tab\n|\nvoize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nResources\n\n...\n\n* #### [EN] C5 and SOC II Engagement Letter\nCopy link for [EN] C5 and SOC II Engagement Letter\nA-LIGN engagement letter confirming voize is conducting a Type 1 SOC 2 plus C5 certification.\n* Request access [EN] C5 and SOC II Engagement Letter\n* #### [DE] voize – Technisches Pseudonymisierungsverfahren (Modul d, KI-Learning) – v1.2\nCopy link for [DE] voize – Technisches Pseudonymisierungsverfahren (Modul d, KI-Learning) – v1.2\nDescribes voize's five-step on-device pseudonymization pipeline that removes personal identifiers from audio and text before any data leaves the care facility's device for AI model training."
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/?requestAccessOpen=true&requestedResources=6a0edc6ff2832a381a7dcd43",
+    "title": "Trust Center - voize",
+    "excerpts": [
+     "voize logo Opens in new tab\n|\nvoize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nCompliance\n\nHIPAA\nGDPR\nEU AI ACT\n\nResources\n\nView all\n[DE] voize und der EU Artificial Intelligence Act\n[EN] voize and the EU Artificial Intelligence Act\n[DE] voize GmbH - Technische und organisatorische Maßnahmen (TOM) i.S.d. Art. 32 DSGVO\n[EN] voize GmbH - Technical and organizational measures (TOM) within the meaning of Article 32 of the GDPR\n[DE] Hilfestellung zur Erstellung einer DSFA für voize Kunden\n[DE] voize – Übersicht Datenverarbeitung nach Modulen (AVV Version 13) – v1.0\n[DE] voize Pflegedokumentation - Auftragsdatenverarbeitungsvertrag (AVV Version 13.4)\n[EN] Business Associate Agreement\n[DE] AVV - Version 14 (Krankenhäuser)\n[DE] Übersicht Funktionsumfang nach Modulen\n\n...\n\nControls\n\nUpdated 2 minutes ago\nView all\n### Infrastructure security\n* Policy on the use of cryptographic controls\n* Key management\n* Electronic messaging\nView 9 more Infrastructure security controls\n### Organizational security\n* Return of assets\n* Removal of assets\n* Secure disposal or re-use of equipment\nView 26 more Organizational security controls\n### Product security\n* Access control to program source code\n* Secure development policy\n* Restrictions on changes to software packages\nView 2 more Product security controls\n### Internal security procedures\n* Information backup\n* Planning information security continuity\n* Implementing information security continuity\nView 46 more Internal security procedures controls\n### Data and privacy\n* Classification of information\n* Labelling of information\n* Handling of assets\nView 7 more Data and privacy controls\n\n...\n\nUpdates\n\nView all\nGeneral\n\nNew DSFA Support Document Available\n\nPublished June 18, 2026\nWe have released a new supporting document designed to help our customers write a Data Protection Impact Assessment (DPIA / DSFA). Please note: This document is currently available in German only.\nRead more Read more about New DSFA Support Document Available\nGeneral\n\nWelcome to voize's Trust Center\n\nPublished May 18, 2026\nOur Trust Center is where we share updates on our security and compliance program. You can subscribe to receive notifications about relevant changes, including updates to our sub-processors, so you're always up to date.\nRead more Read more about Welcome to voize's Trust Center\n Opens in new tab\n\nRequest access"
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/?requestAccessOpen=true&requestedResources=6a46801e468b0c05a79d44be",
+    "title": "voize Trust Center - trust.voize.ai",
+    "excerpts": [
+     "voize logo Opens in new tab\n|\nvoize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nCompliance\n\nHIPAA\nGDPR\nEU AI ACT\n\nResources\n\nView all\n[DE] voize und der EU Artificial Intelligence Act\n[EN] voize and the EU Artificial Intelligence Act\n[DE] voize GmbH - Technische und organisatorische Maßnahmen (TOM) i.S.d. Art.\n\n...\n\nUpdates\n\nView all\nGeneral\n\nNew DSFA Support Document Available\n\nPublished June 18, 2026\nWe have released a new supporting document designed to help our customers write a Data Protection Impact Assessment (DPIA / DSFA). Please note: This document is currently available in German only.\nRead more Read more about New DSFA Support Document Available\nGeneral\n\nWelcome to voize's Trust Center\n\nPublished May 18, 2026\nOur Trust Center is where we share updates on our security and compliance program. You can subscribe to receive notifications about relevant changes, including updates to our sub-processors, so you're always up to date.\nRead more Read more about Welcome to voize's Trust Center\n Opens in new tab\n\nRequest access"
+    ]
+   },
+   {
+    "url": "https://www.ki-syndikat.de/tools/voize",
+    "title": "voize: Pflegedoku per Sprache, Kosten und Zeitersparnis",
+    "excerpts": [
+     "* Datenhosting: Laut Trust Center (trust.voize.ai/faq, Stand 29.10.2026) laufen Spracherkennung, Strukturierung und Pseudonymisierung im Kern-Workflow auf dem Gerät der Pflegekraft. Optionale gehostete Module für Text- oder Audioverarbeitung verarbeiten flüchtig im Arbeitsspeicher der EU-Infrastruktur, ohne dauerhafte Speicherung und ohne Training. Im AVV nennt Anlage 3 Hosting in AWS Frankfurt. Das optionale Modul “KI-Learning” ist standardmäßig aus und braucht die Zustimmung der Einrichtung und die ausdrückliche Einwilligung der einzelnen Pflegekraft.\n\n...\n\nDie Datenschutzerklärung der Website nennt zusätzlich Dienste für Webinare, Interviewtranskription und Webanalyse sowie ChatGPT Enterprise zur Unterstützung interner Prozesse; ob einer davon Pflegedaten berührt, sagt sie nicht.\n* Zertifizierung: Laut Trust Center ist voize selbst noch nicht nach ISO 27001, SOC 2 oder HDS zertifiziert; das Informationssicherheitsprogramm sei nach ISO-27001-Vorgaben aufgebaut, die Zertifikate sollen nach Abschluss der Audits veröffentlicht werden. Frag vor Vertragsabschluss nach dem aktuellen Stand.\n\n...\n\nWas wir bemerkt haben\n\n* Juni 2026 , Die Domain hat gewechselt: voize.de leitet per 301 dauerhaft auf voize.ai um. Wir haben die url im Tool-Eintrag entsprechend aktualisiert.\n* Juni 2026 , Auf der Website ist die kommunizierte Zeitersparnis nun eine gemeinsam mit der Charité durchgeführte Studie mit rund 27 % (eine Einrichtung berichtet 33 Min./Pflegekraft/Tag). Eine früher kursierende Pilot-Zahl von rund 61 % konnten wir auf den aktuellen Quellen nicht mehr bestätigen, wir haben sie daher aus dem Eintrag entfernt.\n\n...\n\n* Oktober 2026 , Zweite Prüfung gegen die Anbieterseiten (abgerufen am 29.10.2026): Preismodell, Datenfluss, KI-Agent und Studienzahlen bestätigt. Neu aufgenommen: die KI-gestützte SIS mit Aufnahme des SIS-Gesprächs, die Unterauftragnehmer-Liste und der Hinweis, dass voize noch nicht nach ISO 27001, SOC 2 oder HDS zertifiziert ist. Entfernt haben wir Aussagen zu Pflegevokabular-Training und Dialekten, zur Erkennungsrate, zu Volumenrabatten, zu 60 bis 90 Minuten Nacharbeit, zu Überstunden pro Tag und zu einer Y-Combinator-Aufnahme, weil die aktuellen Quellen sie nicht belegen.\n\nQuellen\n\n...\n\n3. voize Trust Center – FAQ. trust.voize.ai/faq (abgerufen am 2026-10-29). Kern-Workflow auf dem Gerät (Spracherkennung, Strukturierung, Pseudonymisierung lokal); optionale gehostete Module verarbeiten flüchtig in EU-Infrastruktur, ohne Speicherung und ohne Training; AVV mit Anlage 3 (Hosting in AWS Frankfurt) und Anlage 5 (§ 203 StGB); KI-Learning optional und standardmäßig aus; noch nicht nach ISO 27001, SOC 2 oder HDS zertifiziert.\n4. voize Trust Center – Subprocessors. trust.voize.ai/subprocessors (abgerufen am 2026-10-29). Liste von zehn Unterauftragnehmern mit Zweck und Region (u. a. AWS, Microsoft Teams, Aircall, Anthropic).\n\n...\n\n8. voize – Datenschutzerklärung. voize.ai/datenschutz (abgerufen am 2026-10-29). voize GmbH als Verantwortlicher; Dienste Dritter für Webinare, Interviewtranskription und Webanalyse (u. a. LiveStorm, Granola, ChatGPT Enterprise, Google, Microsoft, HubSpot).\n9. voize – Impressum. voize.ai/impressum (abgerufen am 2026-10-29). Anbieter voize GmbH, Berlin.\n10. voize.de – Weiterleitung. voize.de (abgerufen am 2026-10-29). voize.de leitet auf voize.ai um.\nDiesen Inhalt teilen:\nLinkedIn X / Twitter E-Mail WhatsApp Link kopieren"
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/subprocessors",
+    "title": "Trust Center - voize",
+    "excerpts": [
+     "voize logo Opens in new tab\n|\nvoize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nSubprocessors\n\n* Amazon Web Services • AI Learning Environment EU\n* Intercom • Support EU\n* Logo for TeamViewer TeamViewer • Support EU\n* Logo for Microsoft Teams Meeting Microsoft Teams Meeting • Support EU\n* Sentry • Hosting of a User Analytics Platform EU\n* Logo for PostHog PostHog • Hosting of a User Analytics Platform EU\n* Logo for Aircall Aircall • Customer support EU / US\n* Auth0 • Identity provider EU\n* Logo for Kickscale Kickscale • Sales EU\n* Anthropic • AI-assisted automation of internal development, infrastructure, and access control operations EU / US\n1-10 of 10 results\nShow 10 results per page\nPrevious Next\nAll subprocessors\nAmazon Web Services\nAI Learning Environment\nEU\naws.amazon.com\nIntercom\nSupport\nEU\napp.intercom.com\nTeamViewer\nSupport\nEU\nMicrosoft Teams Meeting\nSupport\nEU\nSentry\nHosting of a User Analytics Platform\nEU\nPostHog\nHosting of a User Analytics Platform\nEU\nAircall\nCustomer support\nEU / US\nAuth0\nIdentity provider\nEU\nauth0.com\nKickscale\nSales\nEU\nkickscale.com/\nAnthropic\nAI-assisted automation of internal development, infrastructure, and access control operations\nEU / US\nanthropic.com\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/controls",
+    "title": "Controls - voize Trust Center",
+    "excerpts": [
+     "voize logo Opens in new tab\n|\nvoize's Trust Center\nSubscribe to updates Request access\n\nvoize Trust Center\n\nvoize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\nPrivacy Policy Opens in new tab\nFilter by\nProduct\nOverview Resources FAQ Controls Subprocessors Updates\n\nControls\n\nUpdated 16 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status"
+    ]
+   },
+   {
+    "url": "https://aihealthindex.io/vendors/voize",
+    "title": "voize: capabilities and pricing | AI Health Index",
+    "excerpts": [
+     "AI Health Index Independent Reference\nSearch Menu\nVendors Compare\nCategories ▼\nFeatures Changelog Brief Methodology\nAmbient Scribes\nV\n\nvoize\n\nvoize is a German voice documentation company built for nurses and caregivers rather than physicians, with its speech model running on the caregiver's device. Founded in 2020 by three systems engineering students at the Hasso Plattner Institute after one founder's grandfather moved into a nursing home, it reports more than 180,000 nurses and caregivers across more than 2,000 facilities, raised a $50 million Series A led by Balderton Capital in November 2025, and now sells into United States skilled nursing and long term care alongside Germany and Austria, with localized sites for the United Kingdom and France.\n\n...\n\nThe vendor's United States site says voize acts as a business associate when serving United States healthcare customers and signs a business associate agreement with every covered entity before processing any protected health information, and its privacy policy, updated June 2026, says it uses and discloses protected health information only as the agreement, the services agreement and HIPAA permit, and not for its own commercial purposes.\n\n...\n\nThe vendor holds less than a cloud processing competitor, but the application, the synchronization path, the backend and any learning from usage remain its responsibility.\nThe agreement itself is not published, and no subprocessor list beyond the cloud provider is public, though the trust center may list more.\nSecurity Certifications and Trust Center\nC C on Security Certifications and Trust Center Controls are described with an outside check behind them, such as independent penetration testing on a stated cadence, but no attestation against a recognized framework. A certification that tests the software security features rather than the vendor operations, such as federal health IT certification, is an outside check of this kind.\nVendor Published\nNo named or dated attestation, SOC 2 report or ISO 27001 certificate is published. A trust center hosted on a compliance platform is linked from the site footer, and it may hold the reports. The footer also links a security page for a bug bounty program, which invites outside testing of the product.\nThe United States FAQ describes an internal HIPAA program with access controls, audit logging, encryption, workforce training and incident response, and says facilities manage the handsets through mobile device management so they cannot be used for other purposes or taken off site. Those are described controls rather than an examination.\nThe architecture changes what an attestation would need to cover. Where speech recognition and documentation run on the caregiver's device, the vendor's estate is smaller than a cloud processing competitor's, but the mobile application, the synchronization path, the model distribution mechanism and the backend on AWS all remain the vendor's responsibility. The scale of the customer base and expansion into the United States raise the expectation."
+    ]
+   },
+   {
+    "url": "https://voize.de/presse",
+    "title": "voize for press",
+    "excerpts": [
+     "voize for press\n\nSie finden die deutsche Version unterhalb der englischen\n\n📸 Media\n\nPhotos\nvoize App\nLogo\nVideos\nvoize on Tagesschau (largest German TV news) (1min)\nNTV Report: voize at Caritas Berlin (3min)\nVideo: voize at Caritas Stuttgart (3min)\nCarpe Diem implements voize across the board (8min)\n\nIntroduction & Background\n\nvoizeicon What is voize?\n\nvoize is a technology that allows caregivers to simply speak their documentation into a smartphone - saving plenty of time that can now be spent with residents. An artificial intelligence understands what caregivers want to document, creates suggestions, and transfers these via interface to the existing documentation system.\n\n💡 Where did the idea for voize come from?\n\n...\n\nCompany Information\n\nvoizeicon voize as a Company\n\nThe startup voize develops AI-based software solutions for voice documentation. Since its founding in 2020, voize has specialized in developing an intuitive voice documentation app for the care sector. This was continuously optimized in close cooperation with care providers to make caregivers' daily work easier."
+    ]
+   },
+   {
+    "url": "https://www.voize.de/bug-bounty",
+    "title": "voize Security Vulnerability Program",
+    "excerpts": [
+     "* *.voize.de, *.voize.ai (excluding voize.ai, en.voize.de and *.admin.voize.de)\n* voize App\n* voize TIC App\nWhat’s not allowed?\n* Accessing user data - target only your own user, or only voize employees - @voize.de accounts when your own user doesn't exist\n* Degrading production systems for other users\n* Targeting customer systems\n* Targeting systems of our integration partners\n\n...\n\n* We will keep you informed of the progress towards resolving the problem.\n\nFooter\n\nFür Pflege gemacht.\nNewsletter\nJetzt anmelden und keine voize-Updates, Events oder neuen Features mehr verpassen!\n© {{year}} voize GmbH. All rights reserved. Design by madebycru.com\nSanfter Farbverlauf von Blau links zu Orange rechts mit weißem Übergang in der Mitte."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d52dea5f122ca95e0309cb40d4b252e2"
+ }
+}

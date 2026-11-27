@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "BombBomb",
+  "website": "https://bombbomb.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "BombBomb",
+   "website": "https://bombbomb.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.509,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9994533031665067
+   }
+  },
+  "usage": {
+   "input_tokens": 4669,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bombbomb.com/pricing?campaignid=33304&inf_contact_key=7fa79916f0df08b68e43078c9d5765a416358d5485884e2f31e6019a0d26c8b0&mbsy=zwmSB&mbsy_source=0d69e623-f5e2-4223-beec-b1578d94893d",
+    "title": "Pricing | BombBomb",
+    "excerpts": [
+     "Build trust at every step.\n\nWith personalized videos and smarter outreach, find the right plan to build buyer confidence from first hello to closing.\nBilled monthly Billed annually Save up to 20%\n\nCore\n\nMake personal video communication effortless.\n$36 /user/month\nBilled annually • Save 14%\nBuy now\n\nCore includes:\n\n* Unlimited video recording and sending\n* Real-time alerts showing who watched, when and how much\n* Record and send from iOS and Android apps, Chrome, Edge, Gmail and Outlook\n* Custom branding, animated or custom thumbnails, and video CTAs\n* Automatic captions and transcripts on every video\n* A shared video library for everyone on your account\n* Secure video hosting (SOC 2 Type II)\n\nPro\n\nMost popular\nEngage more buyers with smarter outreach.\n$56 /user/month\nBilled annually • Save 20%\nBuy now\n\nEverything in Core, plus:\n\n* Coordinate personalized video campaigns across your team\n* Create and manage teams with custom branding and reporting on who’s sending\n* Integrations with Salesforce, HubSpot, Outreach, Zendesk and more\n* AI speaker notes, scripts and video summaries\n* Record with confidence using a built-in teleprompter (coming soon)\n* Unlimited email sending, scheduling and templates\n* Email engagement tracking and deliverability tools\n* 3,500 contacts, unlimited lists and relationship insights\n\nEnterprise\n\nBring secure video communication across your organization.\nLet’s talk\nCustom pricing tailored to your business needs\nTalk to sales\n\nEverything in Pro, plus:\n\n* Enterprise onboarding and a dedicated success manager\n* Custom pricing and packaging for your organization\n* SSO provisioning with SCIM, SAML and Okta\n* Use your own cloud storage\n* Extended video retention options\nSee plan differences ↓\n\nCompare features\n\n* Features | Core | Pro | Enterprise\n\n...\n\n* Email open & click tracking | Limited | Included | Included\n* Contact relationship scores | Not included | Included | Included\n* Team analytics & reporting | Not included | Included | Included\n* Email & contact management |  |  | \n* Unlimited emails, scheduling & templates | Not included | Included | Included\n* 3,500 contacts & unlimited lists | Not included | Included | Included\n* Contact management, syncing & segmentation | Not included | Included | Included\n\n...\n\nFrequently asked questions\n\nHow much does BombBomb cost?\nCore is $36 and Pro is $56 per user, per month when billed annually, or $42 and $70 if you pay monthly. Enterprise pricing is custom, so we’ll build it around your team. What’s the difference between Core and Pro?\nCore covers personal video: record it, brand it, send it, and see who watched. Pro adds tools to do more with every relationship, including team video campaigns, email campaigns, contact management, integrations and reporting. Is there a free trial?\nYes, you can try BombBomb for 14 days. A credit card is required to start, and your trial continues into a paid plan unless you cancel before it ends. Can I pay monthly instead of annually?\nYes. Core and Pro can be billed monthly or annually. Annual billing saves you $72 per user, per year on Core and $168 on Pro. Annual plans are a 12-month commitment. Will BombBomb work with the tools I already use?\nBombBomb fits right into the tools you already use. On any plan, you can record and send from your phone or desktop, right inside Gmail, Outlook, Chrome and Edge."
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/pricing?promo=dotloop",
+    "title": "BombBomb Pricing | Async Video Messaging - Start Today For Free",
+    "excerpts": [
+     "Find the right plan for your team\n\nSave with Annual Billing\n\nBilled Monthly\nBilled Annually\n\nCore\n\n$42\n\nPer user, per month\n\nFor teams getting started with video\n\nIncludes:\n\n* Unlimited video messages\n* Mobile apps\n* Video privacy controls\n* Browser extensions (Chrome & Edge)\n* Email integrations (Gmail & Outlook)\n* Quick video editing\n* Custom branding\n* Secure video hosting (SOC 2 Type II)\n* Viewer engagement analytics\nCompare Plans\n\nCore + Copilot\n\n$70\n\nPer user, per month\n\nFor teams that need systematic adoption\n\nEverything in Core, plus:\n\n* AI creation tools (speaker notes, summaries, titles & noise reduction)\n* Smart team assignments\n* Suggested scripts & example videos\n* Patented fallback video logic\n* Send videos from your CRM (Microsoft Dynamics, Outreach & Total Expert)\n* Automated workflows\n* Team analytics dashboard\nCompare Plans\n\nEnterprise\n\nCustom\n\nCustom teams pricing\n\n...\n\n* Advanced security & compliance controls\n* API access\n* SSO (SCIM / Okta)\n* Role-based access controls\n* Advanced admin governance tools\n* Enterprise-level analytics & reporting\n* Enterprise onboarding\n* Dedicated onboarding & success manager\nCompare Plans\n\nCore\n\n$36\n\nPer user, per month\n\nFor teams getting started with video\n\nIncludes:\n\n...\n\n* Secure video hosting (SOC 2 Type II)\n* Viewer engagement analytics\nCompare Plans\n\nCore + Copilot\n\n$56\n\nPer user, per month\n\nFor teams that need systematic adoption\n\nEverything in Core, plus:\n\n* AI creation tools (speaker notes, summaries, titles & noise reduction)\n* Smart team assignments\n* Suggested scripts & example videos\n* Patented fallback video logic\n\n...\n\n* Automated workflows\n* Team analytics dashboard\nCompare Plans\n\nEnterprise\n\nCustom\n\nCustom teams pricing\n\nFor teams with security requirements\n\nEverything in Core + Copilot, plus:\n\n* Advanced security & compliance controls\n* API access\n* SSO (SCIM / Okta)\n* Role-based access controls\n* Advanced admin governance tools\n* Enterprise-level analytics & reporting"
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/enterprise",
+    "title": "BombBomb Video for Teams | BombBomb.com",
+    "excerpts": [
+     "REQUEST A DEMO\nPlay Video\nBombBomb for Teams\n\nWe believe in your people.\n\nDon’t let traditional, plain‑text emails hinder your team any longer. Modernize and humanize your communication with webcam & screen recording videos for better results.\nREQUEST A DEMO\nWe work where you work. Click to learn more.\ngmail zendesk outlook outreach\nPlay Video\n\nBombBomb for Teams\n\nCustom solutions for teams of 20 or more.\n\nStarting at $29.99 /mo\n\nper seat / billed annually Bulk pricing available.\nREQUEST A DEMO\n\nSTEP ONE\n\nRequest a Demo\n\nOne of our custom solutions experts will personally show you how BombBomb Video can help you get better results from your team's digital communication.\n\nSTEP TWO\n\nWe'll create a customized plan"
+    ]
+   },
+   {
+    "url": "https://bombbomb.zendesk.com/hc/en-us/articles/360000909271-Billing-Pricing-FAQs",
+    "title": "Billing & Pricing FAQs – BombBomb",
+    "excerpts": [
+     "Billing & Pricing FAQs\n\nAvatar\nKevin Andrews\n* July 18, 2026 21:20\n* Updated\nFollow\nBelow is a list of some of the most common billing, payment, and pricing questions we hear from our customers about their accounts. It's a great place to check for your solution! Click on the question to see the answer.\n* How much does a BombBomb Subscription cost?\nBombBomb Subscription prices vary based on the subscription type and term length. We have three Subscription levels: BombBomb Essentials, BombBomb Plus, and Teams. Each level has different included features. As you could probably guess — the higher the subscription, the more goodies you get!\nBombBomb Essentials: $39/month or $396/annual BombBomb Plus: $69/month or $588/annual\n* How much is team pricing?\nTeam pricing varies based on your team size, subscription type, and other factors. These details are best discussed with one of our sales representatives, who do everything they can to make sure you get the best price for the best functionality.\nFor more information about team accounts with BombBomb or to speak to one of our sales representatives, schedule a demo here."
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/comparison-table",
+    "title": "Comparison Table | BombBomb",
+    "excerpts": [
+     "\nCompare Plans\n\nVideo Management & Creation\n\n* Feature | Essentials | Plus | Enterprise\n* Unlimited video messages |  |  | \n* Unlimited recording & uploads |  |  | \n* Secure video storage (SOC 2 Type II) |  |  | \n* Labels & search |  |  | \n* Browser extensions (Chrome & Edge) |  |  | \n* Email integrations (Gmail & Outlook) |  |  | \n\nAdvanced Editing Tools"
+    ]
+   },
+   {
+    "url": "https://support.bombbomb.com/hc/en-us/articles/36078323159437-What-s-Included-in-Each-Plan",
+    "title": "What's Included in Each Plan – Engage",
+    "excerpts": [
+     "What's Included in Each Plan\n\nOverview\n\nThis article breaks down the features available in each BombBomb Engage plan — Core, Core + Copilot, and Enterprise — so you know exactly what you have access to and what's available if you upgrade.\nWho this applies to: All Users\nPlan requirement: Core, Core + Copilot, Enterprise\n\nPlan Summary\n\nCore — For teams getting started with video. Includes all the tools you need to record, edit, brand, and share video messages.\nCore + Copilot — Everything in Core, plus AI-powered creation tools, Automated Workflows, CRM integrations, and team analytics. Designed for teams that need systematic video adoption.\nEnterprise — Everything in Core + Copilot, plus advanced security, compliance controls, SSO, role-based access, API access, and a dedicated Customer Success Manager. Designed for organizations with security and governance requirements.\n\nFeature Comparison\n\nVideo Creation & Management\n\n...\n\nFrequently Asked Questions\n\nHow do I find out which plan I'm on? Go to Account Settings → Plan & Billing . Your current plan is listed there. Note: only the Application Admin who is the billing owner can access this page.\nCan I upgrade my plan? Yes. You can upgrade from Core to Core + Copilot directly in the app from Account Settings → Plan & Billing . Upgrading to Enterprise requires contacting BombBomb — reach out to your account representative or contact Support.\nAre plan features shared across all users on a team? Yes. All users within a team account share the same plan level.\nI'm on Core — can I use AI Speaker Notes? No. AI Speaker Notes, AI Video Titles, and AI Video Summaries are available on Core + Copilot and Enterprise plans only."
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/bombbomb-pricing/",
+    "title": "BombBomb Pricing | BombBomb",
+    "excerpts": [
+     "BombBomb Pricing\n\nPosted\nJanuary 9, 2025\nLast Updated\nJanuary 31, 2025\nFeatured in:\nVideo messaging\nShare this\nMake every message count with BombBomb.\nOpen more doors. Close more deals. Connect and collaborate with BombBomb video messaging.\nStart your free trial\nChoose the BombBomb plan and price point that works for you.\n\nYou might also enjoy\n\nBombBomb for Video Marketing\nVideo messaging"
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/abpricing",
+    "title": "BombBomb Pricing | Async Video Messaging - Start Today For Free",
+    "excerpts": [
+     "* Pricing\n* Download\nClose Download Open Download\n65K+ mobile users!\nSave time and increase replies with BombBomb’s mobile app.\nPurchase of a plan required to create, send, and store unlimited videos.\n4.8 stars\n15.3K reviews\n4.7 stars\n50K reviews\nTry it free\nGet a demo\n\nChoose the BombBomb plan that works for you\n\n45,000 businesses in 43 countries trust BombBomb to grow business.\n\nPay Monthly\nPay Annually\n\nEssentials\n\nFor individuals\n\nAll you need to create impactful video messages\n\n$39/mo\n\nBuy now\n\nOr start a 14-day free trial\n\nIncludes:\n\n* Unlimited camera and screen recording\n* Unlimited videos, video length and storage\n* Custom branding\n* Video editing\n* Privacy - your data is never sold\n\nNeed more seats?\n\nSchedule a demo to customize your plan!\n\nPlus\n\nFor individuals ready to maximize their marketing\n\nVideo messaging plus all-in-one marketing suite\n\n$69/mo\n\nBuy now\n\nOr start a 14-day free trial\n\nEverything in Essentials , and:\n\n* Unlimited mass email sending\n* Unlimited drip campaigns\n* Customizable email templates\n* Email template library\n* 3,500 contacts included\n\nNeed more seats?\n\nSchedule a demo to customize your plan!\n\nEnterprise\n\nFor business & enterprise teams\n\nScale video messaging company-wide\n\nLet's talk\n\nSchedule a demo\n\nTailored solutions for your team:\n\n* User management & role-based access\n* Advanced analytics & reporting\n* Advanced security features\n* SSO and SCIM/OKTA\n* Premium integrations\n* Open API dev library\n\nEssentials\n\nFor individuals\n\nAll you need to create impactful video messages\n\n$33/mo\n\nBuy now\n\nOr start a 14-day free trial\n\nIncludes:\n\n* Unlimited camera and screen recording\n\n...\n\nNeed more seats?\n\nSchedule a demo to customize your plan!\n\nPlus\n\nFor individuals ready to maximize their marketing\n\nVideo messaging plus all-in-one marketing suite\n\n$49/mo\n\nBuy now\n\nOr start a 14-day free trial\n\nEverything in Essentials , and:\n\n* Unlimited mass email sending\n* Unlimited drip campaigns\n* Customizable email templates\n* Email template library\n* 3,500 contacts included\n\nNeed more seats?\n\nSchedule a demo to customize your plan!\n\nEnterprise\n\nFor business & enterprise teams\n\nScale video messaging company-wide\n\nLet's talk\n\nSchedule a demo\n\nTailored solutions for your team:\n\n* User management & role-based access\n* Advanced analytics & reporting\n* Advanced security features\n\n...\n\nCompare plans\n\n*  | Essentials | Plus | Enterprise\n* #### Workspace |  |  | \n* Number of videos | Unlimited | Unlimited | Unlimited\n* Recording length | Unlimited | Unlimited | Unlimited\n* Upload videos | Unlimited | Unlimited | Unlimited\n* Video storage | Unlimited | Unlimited | Unlimited\n* Video folders and subfolders | Unlimited | Unlimited | Unlimited\n\n...\n\nDiscounts for Education & Non-profit\n\nBombBomb serves a range of K-12, postsecondary, government, and non-profits. Contact us about discounts for qualifying organizations.\n\n* Use videos for fundraising, admissions, and alumni relations.\n* Mass email videos to your contacts and share on social media.\n* Personalize your outreach to select constituents.\n* Improve internal collaboration with remote workers.\nSchedule a call\n\nFrequently asked questions\n\n...\n\nRecord your screen, camera, or both to make communication more personal while doing business more efficiently.\nBombBomb works on any device and with our mobile app. Pin to your browser extension, add-in to your favorite email, and integrate our video messaging platform with 67+ other systems.\nCan I start a free trial of paid plans?\nYes, you can try our Essentials or Plus plans free for 14 days . If you would like to explore our Teams solution, please contact us , because we can help tailor it to be exactly what you and your team need.\nWhat are my payment options?\nYou can be billed monthly, but you save with an annual plan. We accept credit card payments.\nIf you are interested in paying via ACH, reach out to our sales team here who can answer questions and assess your eligibility."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/pricing/bombbomb",
+    "title": "BombBomb Pricing 2026: Plans, Costs and Limits | Search Legion",
+    "excerpts": [
+     "⇄ search legion\nCategories Reviews Comparisons Price tracker News How we review\nHome / Sales engagement platforms / BombBomb pricing\nPrice check · Nov 10, 2026\nBombBomb\n\nBombBomb pricing\n\nCore starts at $36 per user monthly on an annual commitment; Pro costs more for campaigns, email and team reporting.\nEdited by Jared Mousseau · Updated Nov 10, 2026\nReview Pricing\n5.0 /10 Value score\nWe may earn a commission if you buy through links on this page. It never changes a score or a ranking. How we make money\nShort answer\nPaid plans start at $36/mo .\nBombBomb pricing starts at $36 per user per month for Core with annual billing, or $42 with monthly billing. Pro costs $56 annually or $70 monthly per user. Annual plans require a 12-month commitment. Enterprise pricing is not published, and BombBomb lists a 14-day free trial. The key price question is whether you need personal video sending or Pro’s campaign and email features: the monthly difference is $28 per user, while the annual-rate difference is $20.\n\n01 Every plan, line by line\n\n* Plan | Billed annually | Billed monthly | Built for\n* Core | $36 | $42 | Individuals sending personal video\n* Pro | $56 | $70 | Teams running video and email campaigns\n* Enterprise | — | Quote | Organizations needing added controls and support\nCore and Pro are available monthly or annually; annual plans require a 12-month commitment and save $72 per Core user or $168 per Pro user per year.Prices are per user / month.\n\nWhat a team pays per month"
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/jared",
+    "title": "Pricing | BombBomb",
+    "excerpts": [
+     "Everything in Core, plus:\n\n* Coordinate personalized video campaigns across your team\n* Create and manage teams with custom branding and reporting on who’s sending\n* Integrations with Salesforce, HubSpot, Outreach, Zendesk and more\n* AI speaker notes, scripts and video summaries\n* Record with confidence using a built-in teleprompter (coming soon)\n* Unlimited email sending, scheduling and templates\n* Email engagement tracking and deliverability tools\n* 3,500 contacts, unlimited lists and relationship insights\n\nEnterprise\n\nBring secure video communication across your organization.\nLet’s talk\nCustom pricing tailored to your business needs\nTalk to sales\n\nEverything in Pro, plus:\n\n* Enterprise onboarding and a dedicated success manager\n* Custom pricing and packaging for your organization\n* SSO provisioning with SCIM, SAML and Okta\n* Use your own cloud storage\n* Extended video retention options\nSee plan differences ↓\n\nCompare features\n\n* Features | Core | Pro | Enterprise\n\n...\n\n* Email open & click tracking | Limited | Included | Included\n* Contact relationship scores | Not included | Included | Included\n* Team analytics & reporting | Not included | Included | Included\n* Email & contact management |  |  | \n* Unlimited emails, scheduling & templates | Not included | Included | Included\n* 3,500 contacts & unlimited lists | Not included | Included | Included\n* Contact management, syncing & segmentation | Not included | Included | Included\n\n...\n\nFrequently asked questions\n\nHow much does BombBomb cost?\nCore is $36 and Pro is $56 per user, per month when billed annually, or $42 and $70 if you pay monthly. Enterprise pricing is custom, so we’ll build it around your team. What’s the difference between Core and Pro?\nCore covers personal video: record it, brand it, send it, and see who watched. Pro adds tools to do more with every relationship, including team video campaigns, email campaigns, contact management, integrations and reporting. Is there a free trial?\nYes, you can try BombBomb for 14 days. A credit card is required to start, and your trial continues into a paid plan unless you cancel before it ends. Can I pay monthly instead of annually?\nYes. Core and Pro can be billed monthly or annually. Annual billing saves you $72 per user, per year on Core and $168 on Pro. Annual plans are a 12-month commitment. Will BombBomb work with the tools I already use?\nBombBomb fits right into the tools you already use. On any plan, you can record and send from your phone or desktop, right inside Gmail, Outlook, Chrome and Edge."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8564a6231bb341e2c1f0ca0247264f5c"
+ }
+}

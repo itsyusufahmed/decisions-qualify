@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Incorta",
+  "website": "https://incorta.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Incorta",
+   "website": "https://incorta.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.616,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.9403570687396703
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.047088937158968544
+   }
+  },
+  "usage": {
+   "input_tokens": 2860,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/incorta",
+    "title": "Incorta careers: 2 open roles, 50% remote | landed",
+    "excerpts": [
+     "Be first to the next Incorta role\nIncorta has 2 roles open today. landed checks its careers page every day and applies the day a role that fits you opens.\nWatch Incorta for me\nNewest roles · 2 open\n\n...\n\nOpen roles\n2\nFounded\n2013\nHeadcount\n355\nRemote roles\n50%\nAt a glance\n\nIncorta hiring facts\n\n* Open roles | 2\n* This week | 2 roles closed.\n* 12 weeks | 7 → 2 open\n* Top cities | Bengaluru 1\n* Remote | 2 roles\n* Posted pay | not posted\n* Freshers | none open now\nThis week at Incorta: 2 roles closed.\n2 open\n\nOpen roles at Incorta\n\nChecked on Incorta’s careers page Nov 24, 2026\n\n...\n\nFrequently asked\n\nIs Incorta hiring right now?\nYes. Incorta has 2 open roles live on its own careers page today, and the list above refreshes daily. Does Incorta hire remote?\n\n...\n\nIncorta in numbers\n\nHow many open roles does Incorta have?\n\nIncorta has 2 open roles as of 24 Nov 2026, read from its own careers page on Lever."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/careers",
+    "title": "Careers | Incorta",
+    "excerpts": [
+     "Black magnifying glass icon representing search.\nBlack X icon representing close or cancel action.\n\nCurrent job openings at Incorta\n\nBrowse job openings\nFrancoise Lawrence, Senior Solution Architect\nFrancoise Lawrence\nSenior Solution Architect\nMoneim Serry, Customer Support Manager\nMoneim Serry,\nCustomer Support Manager\nRodina Khaled\nRodina Khaled\nSenior Marketing Manager\n\n...\n\n“Working at Incorta is not just a job, it’s a journey of innovation, collaboration, and growth! It is a pleasure to be part if this amazing journey, working with brilliant minds who won’t stop innovating to help our customers make data-driven decisions that drive success.”\n\n...\n\nCurrent Openings\n\nSelect one... First choice Second choice Third choice Select one... First choice Second choice Third choice Reset filter\nThank you!\n\n...\n\nOpenComp Winner 2023 Employer to Watch badge\n\nRelated Content\n\nBrowse Resource Center\nMastering GenAI Webinar Webinar ### GenAI Series Ready to transform your understanding of AI?"
+    ]
+   },
+   {
+    "url": "https://jobs.lever.co/incorta/296a367c-e2b9-4d27-976b-805b5e8ecd31?lever-source%5B%5D=careers.sorensoncap.com",
+    "title": "Incorta - Sales Development Representative - USA",
+    "excerpts": [
+     "Sales Development Representative - USA\n\nRemote\nSales & Marketing – Sales Development /\nFull-time /\nRemote\nApply for this job\nIncorta is a next-generation data analytics and business intelligence platform that excels at rapidly delivering business value from transactional data, this is the first real breakthrough in data analytics in 20 years.\n\n...\n\nAs an Outbound Sales Development Representative, you will be responsible for identifying and qualifying leads through proactive outreach, researching target accounts, and collaborating closely with our Enterprise Account Executives to drive revenue growth.\n\n...\n\nDevelop and execute a proactive lead generation plan to source new opportunities and nurture existing ones.\n\n...\n\n2+ years of experience in sales, lead generation, or business development within enterprise software.\nExperience with Salesforce, Gong, Apollo, or similar CRM and sales automation tools is a plus."
+    ]
+   },
+   {
+    "url": "https://jobs.lever.co/incorta/8a6bbe3c-187c-40bc-976c-a53caec34a73",
+    "title": "Incorta - Account Executive",
+    "excerpts": [
+     "Account Executive\n\nMid West\nSales & Marketing – Enterprise AE /\nFull-time /\nRemote\nApply for this job\nIncorta is a next-generation data analytics and business intelligence platform that excels at rapidly delivering business value from transactional data, this is the first real breakthrough in data analytics in 20 years.\n\n...\n\nThe Account Executive role is focused on acquiring large enterprise clients for Incorta by demonstrating the transformative potential of our platform.\n\n...\n\nWe are seeking individuals with strong technical acumen who are not only skilled in sales but also passionate about analytics and customer engagement.\n\n...\n\n6+ years of proven sales experience within your designated territory, with a track record of consistently achieving or exceeding sales targets."
+    ]
+   },
+   {
+    "url": "https://jobera.com/job/incorta-sales-development-representative-usa-93a4eeb8",
+    "title": "Sales Development Representative - USA | Incorta | $65K–$75K/yr | Remote",
+    "excerpts": [
+     "Sales Sales Development Rep\n4 views 0 saves 0 applied\nApply Now Save\n\nQuick Summary\n\nOverview\nIncorta is a next-generation data analytics and business intelligence platform that excels at rapidly delivering business value from transactional data,\n\n...\n\nPay per year $65,000–$75,000 a year 4% above the $67,500 median for Sales Development Rep jobs on Jobera (1,037 salaries).\nWho can apply United States\nPosted 141 days ago\nEmployer Incorta  has 5 open jobs on Jobera in 2 countries.\n\nListing Details\n\nPosted June 18, 2026\nFirst seen June 18, 2026\nLast seen November 6, 2026\n\nPosting Health\n\nDays active 140\nRepost count 0\nTrust Level 43%\nScored at November 6, 2026\nSignal breakdown\nfreshness source trust content trust employer trust\nApply for this position\nIncorta \nIncorta \n62\nAverage\n\n...\n\nincorta.com \nJobs\nView 5 jobs\n  \nView company profile\nSign in to see company details\nSalary\nUSD 65,000–75,000 per year\nper year\nApply now Save\nExternal application\nMark Applied"
+    ]
+   },
+   {
+    "url": "https://builtin.com/job/principle-software-engineer/12092116",
+    "title": "Principle Software Engineer - InCorta | Built In",
+    "excerpts": [
+     "InCorta Jobs\nPrinciple Software Engineer\n ## InCorta\n\nPrinciple Software Engineer\n\nSorry, this job was removed at 01:21 p.m. (UTC) on Sunday, Nov 22, 2026\nBe an Early Applicant\nCairo, EGY\nIn-Office\nExpert/Leader\nAnalytics\nThe Role\nOwn the technical direction, architecture, and roadmap for Incorta Apps. Build secure, reliable, cost-efficient platform components spanning AI agents, data governance, and cloud infrastructure.\n\n...\n\nsingle source of truth for multiple workloads including business intelligence, analytics, and machine learning. Fully 90% of companies that try Incorta become customers, and over 98% of our customers are still with us. Our cloud-based service widens our reach into businesses of all sizes."
+    ]
+   },
+   {
+    "url": "https://builtin.com/job/senior-software-engineer/12092111",
+    "title": "Senior Software Engineer - InCorta | Built In",
+    "excerpts": [
+     "Senior level\nAnalytics\nThe Role\nDesign, build, and operate Incorta’s AI Gateway, developing Go backend services for authorization, budgets, model routing, guardrails, usage reporting, and LLM API integrations.\n\n...\n\nIncorta is a next-generation data analytics and business intelligence platform that excels at rapidly delivering business value from transactional data, this is the first real breakthrough in data analytics in 20 years. We provide an integrated end-to-end data experience, from data acquisition and enrichment to visualizing and sharing results. Our platform cuts project implementation time from months to weeks provides revolutionary query speed and maintains a unified, single source of truth for multiple workloads including business intelligence, analytics, and machine learning. Fully 90% of companies that try Incorta become customers, and over 98% of our customers are still with us.\n\n...\n\nIncorta is an enterprise data and analytics platform. The Incorta AI Gateway is the single, governed path that every AI call in Incorta takes, from Incorta's products and services to models such as Claude."
+    ]
+   },
+   {
+    "url": "https://hidden-jobs.com/companies/incorta",
+    "title": "Incorta Jobs | Current Openings | Hidden Jobs",
+    "excerpts": [
+     "\nIncorta Jobs\n\nDirect to the source. No account required.\n\nLoading jobs\n\nSort jobs Newest first Company A–Z Job title A–Z\nIncorta Source-linked openings\n\n...\n\nThe feed currently clusters around the role categories currently in the live feed. Use the title search when you want to narrow that mix further.\n02\n\nCheck work mode and geography together\n\n...\n\nRead the region and location tags before opening the source posting.\n03\n\nVerify the source before applying\n\nHidden Jobs summarizes structured fields for discovery.\n\n...\n\nThese answers are written specifically for this directory and match the page’s actual query and inclusion rules.\nHow many Incorta jobs are currently shown on Hidden Jobs? +\nThe live count appears with the current job feed on this page and changes as company career sources refresh. What kinds of jobs does Incorta currently have in the Hidden Jobs feed? +"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/platform",
+    "title": "Platform | Incorta",
+    "excerpts": [
+     "Black magnifying glass icon representing search.\nBlack X icon representing close or cancel action.\nOVERVIEW\n\nThe Incorta Platform\n\nConnect your systems, understand your data, and put it to work across your business - all on one powerful platform.\nGet Started Explore the demo center\n\nConnect. Understand. Act.\n\nIncorta is the best data foundation for AI and decision-making. Powered by Direct Data Mapping® , it connects directly to your source systems in real time, with no waiting and no complex, expensive data work.\n\n...\n\nIncorta creates a live digital twin of your entire business - mapping relationships across every source, unifying structured and unstructured data, and automatically adapting to system changes so your data is always complete and decision-ready.\n* Live digital twin of your entire operation\n* Entity relationships mapped across every source\n* Structured and unstructured data unified"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/about-us",
+    "title": "About Us | Incorta",
+    "excerpts": [
+     "So they built Incorta: giving businesses instant access to live data from any source, self-service analytics, and the power to act on what’s happening right now. Today, what started as the solution to a universal frustration has become the new standard for how businesses access and use their data. ‍ ‍\nIncorta Team Members\nIncorta Team Members\n\n...\n\nIncorta raises $25M from GV, Kleiner Perkins, M12, Telstra Ventures and Ron Wohl.\n\n2017\n\nFounders raise seed funding to develop the first commercial version of the Incorta platform and hire its first employees. Incorta lands its first three customers: Broadcom, Stanford University and a Fortune 500 Consumer Technology company.\n\n2019\n\nIncorta raises $30M Series C funding, led by Sorenson Capital and Wipro Ventures.\n\n...\n\nPlatform Incorta Intelligence Incorta Connect Incorta Builder AI Applications Governance Data Connectors\nSolutions"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e63cce368c2b24438da896f2793478c7"
+ }
+}

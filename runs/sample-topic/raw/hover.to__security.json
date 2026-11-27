@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Hover",
+  "website": "https://hover.to",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Hover",
+   "website": "https://hover.to",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.523,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9790908084845406
+   }
+  },
+  "usage": {
+   "input_tokens": 2375,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.hover.to/?requestAccessOpen=true&requestedResources=6a452b5f97b92651e3345d75",
+    "title": "Trust Center - Hover",
+    "excerpts": [
+     "Hover is the property intelligence platform that turns a scan of any residential or commercial property into high-quality 3D data, complete with accurate measurements, structured documentation, and reliable estimates.\nWhether you're a contractor winning bids or an adjuster closing claims, Hover gives every property professional a single, verified source of truth - from first scan to final estimate.\nsecurity@hover.to\nPrivacy Policy Opens in new tab\nOverview Resources Controls\n\nCompliance\n\nSOC 2 Type II\n\nResources\n\nView all\nSOC 2 Type II\nIncident Response Plan\nSDLC and Change Management Policy\nAI Practices FAQ\nHover_SIG_Lite_2026.xlsx\nHover Subprocessors\nHover Information Security Policy 2026-2027 (2).pdf\n\nControls\n\nUpdated 12 minutes ago\nView all\n### Infrastructure security\n* Employee vetting policies implemented\n* Employee vetting policies enforced\n* Data entry edit checks implemented"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/hover-to/",
+    "title": "Hover Trust Center Profile: SOC 2 - Synergetic Solutions",
+    "excerpts": [
+     "Publicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n\nPublic security hygiene\n\nFour public signals on hover.to, one point each, checked at the November 3, 2026 refresh.\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls Hover chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n316\nControls published\n293\nMarked passing by the platform\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nCompliance timeline\n\n1. October 1999"
+    ]
+   },
+   {
+    "url": "https://trust.hover.to/resources",
+    "title": "Trust Center - Hover",
+    "excerpts": [
+     "Hover is the property intelligence platform that turns a scan of any residential or commercial property into high-quality 3D data, complete with accurate measurements, structured documentation, and reliable estimates.\nWhether you're a contractor winning bids or an adjuster closing claims, Hover gives every property professional a single, verified source of truth - from first scan to final estimate.\nsecurity@hover.to\nPrivacy Policy Opens in new tab\nOverview Resources Controls\n\nResources\n\nBulk download Opens in new tab\n|#### SOC 2 Type II\nCopy link for SOC 2 Type II\n* Request access SOC 2 Type II\n* #### Incident Response Plan\nCopy link for Incident Response Plan\n* Request access Incident Response Plan\n* #### SDLC and Change Management Policy\nCopy link for SDLC and Change Management Policy\n* Request access SDLC and Change Management Policy\n* #### AI Practices FAQ\nCopy link for AI Practices FAQ"
+    ]
+   },
+   {
+    "url": "https://trust.hover.to/controls",
+    "title": "Trust Center - Hover",
+    "excerpts": [
+     "Hover is the property intelligence platform that turns a scan of any residential or commercial property into high-quality 3D data, complete with accurate measurements, structured documentation, and reliable estimates.\nWhether you're a contractor winning bids or an adjuster closing claims, Hover gives every property professional a single, verified source of truth - from first scan to final estimate.\nsecurity@hover.to\nPrivacy Policy Opens in new tab\nOverview Resources Controls\n\nControls\n\nUpdated 9 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n* Employee vetting policies enforced The organization evaluates the competencies and experience of candidates prior to hiring.\n\n...\n\n* Data entry edit checks implemented Edit checks are in place to prevent incomplete or incorrect data from being entered into the system. | \n* Network diagrams documented Accurate diagrams are documented and maintained by management to identify the relevant internal and external information sources of the system."
+    ]
+   },
+   {
+    "url": "https://hover.to/job-posts/8003885",
+    "title": "Senior Security Software Engineer",
+    "excerpts": [
+     "Why Hover wants you\n\nAs a Security Software Engineer, you will build foundational security systems that protect our users and infrastructure. You will design and implement robust, scalable security services, acting as a primary partner for engineering teams to build secure-by-design solutions into our platform. You will take ownership of core functions such as authentication (login, MFA), identity management (SCIM, RBAC), secret management, and more. Your work will be crucial in maintaining and hardening compliance (e.g., SOC 2) and protecting sensitive data across our organization.\nThe Team:\nThe Infrastructure and Security team at Hover ensures the scalability, reliability, and security of our platform, empowering engineers to build and deploy applications faster, safer, and with greater stability."
+    ]
+   },
+   {
+    "url": "https://www.nudgesecurity.com/security-profile/hover-com",
+    "title": "Is Hover.com Safe? Learn if Hover.com Is Legit | Nudge Security",
+    "excerpts": [
+     "Is Hover.com safe?\n\nReview Hover.com security risks.\nThe following security profile for Hover.com includes the basics you’ll need for a vendor risk assessment: security certifications, supply chain details, privacy policy, terms of service, GDPR compliance, and more.\nAll Security Profiles  Hover.com\nHover.com Organization Details\n\nCategory\n\nOrganization Details\n\nWhat is Hover.com?\nHover.com provides domain name registration and hosting services.\n\nHeadquarters\n\nHosting\n\nHosting locations\n\nSecurity Program\n\nSecurity Certifications\n\nSOC2 Compliance\nPCI Compliant\nHIPAA Compliant\nSOC2 Compliance\nSOC 2 Compliant\nGDPR Compliant\nISO 27001 Compliant\nFedRamp Compliant\nCSA Star Level 1 Compliant\n\nSecurity Page\n\nSecurity Portal\n\nBug Bounty\n\nVulnerability Disclosure\n\nTerms of Service\n\nhttps://hover.com/tos\n\nPrivacy Policy\n\nhttps://hover.com/privacy\n\nStatus Page\n\nAuthentication\n\nAuthentication / SSO\n\nSupported Okta Features\n* SWA\nLogin with Google support"
+    ]
+   },
+   {
+    "url": "http://hover.to/privacy",
+    "title": "Privacy Policy - Hover",
+    "excerpts": [
+     "When you visit our sites or apps: We collect information about how you interact with our sites and apps, including when you visit our sites without logging into your account. This may include log data (such as your device ID, IP address, browser information, device hardware, and software type), usage data (such as which pages you click on or how you use our mobile app), geo-location information, and cookie data (see below for more information about cookies).\nWhen you contact sales or customer support: When you interact with a Hover sales or customer-support\n\n...\n\ncommunicate with Hover as a vendor or an independent contractor, we may collect information such as contact information, identifiers such as social security number, background information, work availability and preferences, employment qualifications and history, and billing and payment information.\n\n...\n\nIf you are unhappy with how we have used your data, you may file a complaint with your Data Protection Authority.\nHover is based in the United States (“U.S.”) and therefore, personal data of EU data subjects will be transferred to the U.S."
+    ]
+   },
+   {
+    "url": "https://hover.to/job-posts/7971678",
+    "title": "Senior IT Administrator ",
+    "excerpts": [
+     "At the same time, you'll own the security operations that our enterprise customers depend on: managing compliance responses, establishing a customer-facing trust center, and bringing SOC 2 rigor to how we operate.  You’ll manage Cisco Meraki network configurations in support of both day-to-day office network needs and future office moves.\n\nYou will contribute by:\n\nThis role sits at the center of how Hover's internal technology works and how our employees experience it.\n\n...\n\n* Build and manage a scalable customer security response pipeline, including a customer-facing trust center, with consistent performance against SLA\n\n...\n\n* Working knowledge of SOC 2 Type II audit frameworks and experience supporting security questionnaire processes and customer compliance requirements"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/hover-inc-",
+    "title": "Hover | LinkedIn",
+    "excerpts": [
+     "Hover’s insurance industry customers use our integrated claims automation system to reduce costs, decrease cycle times, and streamline the inspections to claims workflow. Offering solutions to homeowners, construction pros, and the insurance market, Hover makes home improvement easier and more efficient than ever before. Every three seconds, a property is captured with Hover. Over 300,000 contractors and home improvement professionals, and over 500,000 homeowners have captured millions of properties and modeled billions of square feet using Hover's technology.\nWebsite https://www.hover.to\nExternal link for Hover\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2011\nSpecialties Computer Vision, Software Engineering, 3D Visualization, Measurements, Insurance Tech, Home Improvement, and Property Data\n\nEmployees at Hover\n\n* ### Stewart Alsop\n* \n\nLinkedIn Member\n\n*"
+    ]
+   },
+   {
+    "url": "https://hover.to/privacy-may-2022",
+    "title": "Privacy - HOVER Inc",
+    "excerpts": [
+     "When you pay for services: We use a third-party service to process credit card and payment information for any payments made on our website. We do not access or store credit card data.\nWhen you use the HOVER Service: We collect information about how you use the service whether you are logged into a HOVER account or just visiting our website. This may include log data (such as your device ID, IP address, browser information, device hardware, and software type), usage data (such as which pages you click on or how you use our mobile app), precise geo-location information, and Cookie Data. We may also periodically obtain both personal and non-personal information about you from other businesses, business partners, contractors, and other third parties.\n\n...\n\nWe are not responsible for the information practices of such third-party websites.\n\nSecurity\n\nWe have implemented reasonable precautions and follow security best practices to protect the information we collect from loss, misuse, and unauthorized access, disclosure, alteration, and destruction."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ae887c63c161bfb959b14dafe89fecbc"
+ }
+}

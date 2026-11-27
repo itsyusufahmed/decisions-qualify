@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "CyberCube",
+  "website": "https://cybcube.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CyberCube",
+   "website": "https://cybcube.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.597,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9985915233108603
+   }
+  },
+  "usage": {
+   "input_tokens": 2639,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://security.cybcube.com/?itemUid=7103fdad-d6ac-45f6-b28d-e71f32884b7f&source=click",
+    "title": "Trust Center - CyberCube",
+    "excerpts": [
+     "CyberCube’s analytics platform provides an unrivaled ecosystem of data, signals and models to fuel cyber risk quantification.\n\n...\n\nOur commitment to data privacy and security is embedded in every part of our business.\nsecurity@cybcube.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ Updates\n\nCompliance\n\nISO 27001:2022\nSOC 2 Type 2\nData Privacy Framework\nUN Global Compact\n\nResources\n\nView all\nCyberCube ISO 27001:2022 Compliance Certificate\nCyberCube SOC 2 Type II Report (2025)\nCyberCube SOC 3 Report (2025)\nPenetration Test Executive Summary\nPenetration Test Attestation Letter\nAccess Control Policy (EN)\nAsset Management Policy (EN)\nCode of Conduct (EN)\nCryptography Policy (EN)\nData Management Policy (EN)\n\nControls\n\nUpdated 7 minutes ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/cybcube/",
+    "title": "Cybcube Security & Compliance Profile - synergetic.solutions",
+    "excerpts": [
+     "Cybersecurity\n3\nAdvertised frameworks\nVanta\nTrust center platform\nJuly 2024\nFirst observed\nCyberCube is the leading cyber risk analytics provider for the insurance industry, translating cyber risk into financial impact across businesses, markets, and society as a whole.\n\n...\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* EU-US DPF\nPublicly advertised on the organization’s trust center.\n\nPublic security hygiene\n\nFour public signals on cybcube.com, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory.\n\n...\n\nControls Cybcube chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage."
+    ]
+   },
+   {
+    "url": "https://security.cybcube.com/resources",
+    "title": "Trust Center - CyberCube",
+    "excerpts": [
+     "Resources\n\nBulk download Opens in new tab\n|#### CyberCube ISO 27001:2022 Compliance Certificate\nCopy link for CyberCube ISO 27001:2022 Compliance Certificate\nRegistration date: December 21, 2021 | Issue date December 12, 2024: | Expiration date: December 11, 2027\n* Request access CyberCube ISO 27001:2022 Compliance Certificate\n* #### CyberCube SOC 2 Type II Report (2025)\nCopy link for CyberCube SOC 2 Type II Report (2025)\nAudit period: May 1, 2024 to October 31, 2025\n* Request access CyberCube SOC 2 Type II Report (2025)\n* #### CyberCube SOC 3 Report (2025)\nCopy link for CyberCube SOC 3 Report (2025)\nAudit period: May 1, 2024 to October 31, 2025\n* Request access CyberCube SOC 3 Report (2025)\n* #### Penetration Test Executive Summary"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/news/cybercube-soc-2-accreditation",
+    "title": "CyberCube awarded SOC 2 accreditation for second year",
+    "excerpts": [
+     "CyberCube\n\nCyberCube awarded SOC 2 accreditation for second year\n\nCyberCube has been awarded the Service Organization Control 2 Type II accreditation for a second year, a testament to CyberCube's core values.\n* Aug 5 2021\n* 2 Minute Read\nSan Francisco, 05 August 2021 – CyberCube, the market-leading cyber analytics provider, has been officially recognised as Service Organization Control 2 Type II (SOC 2® Type II) accredited for the second year in succession. SOC 2® Type II certification means that a business has passed an audit of internal controls and procedures based on standards established by the American Institute of Certified Public Accountants. These standards ensure that CyberCube follows strict information security policies and procedures encompassing the security, availability, processing, integrity and confidentiality of customer data. Peter Quinby , CyberCube’s Business Operations Manager, said: \"This is the second year in succession we’ve achieved SOC 2 accreditation, which is a testament to our core values."
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/news/cybercube-achieves-iso-27001-accreditation",
+    "title": "CyberCube achieves ISO 27001 accreditation",
+    "excerpts": [
+     "CyberCube has achieved the ISO 27001 accreditation\n* Jan 18 2022\n* 1 Minute Read\nSan Francisco, 18 January 2022 – CyberCube, the market-leading cyber analytics provider, has been awarded ISO 27001 certification. ISO 27001 is the international standard that lays out the specifications for implementing an information security management system. Adhering to these specifications enables organisations to manage the security of assets such as financial information, intellectual property, employee details and information entrusted by third parties. The awarding of the certification confirms CyberCube’s commitment to compliance and best practices in regard to its policies, procedures, and security. Peter Quinby, CyberCube’s Business Operations Lead, said: \"Achieving ISO 27001 certification is an important milestone for us."
+    ]
+   },
+   {
+    "url": "https://certreports.com/vendors/cybercube-analytics/regulations/soc-2-vendor-management",
+    "title": "CyberCube Analytics and SOC 2 CC9.2: the vendor evidence for CC9.2 and more | CertReports",
+    "excerpts": [
+     "For each, the public evidence from CyberCube Analytics that may support it, with its date and source.\n2partial evidence\nCC9.2\n\nAssess and manage vendor risk\n\n\"The entity assesses and manages risks associated with vendors and business partners.\"\nPartial evidence\n* Independent security assurance\nEvidence found\nA current SOC 2 report or ISO/IEC 27001 certificate is the usual evidence that a supplier operates appropriate security measures.\n* SOC 2 Vendor states SOC 2 Type 2 on its trust centre as of 21 Sep 2026\n* ISO/IEC 27001 Vendor states ISO 27001:2022 on its trust centre as of 21 Sep 2026\n* Security testing and documentation\nNo public evidence\nA penetration test report, a completed standard questionnaire (SIG, CAIQ, HECVAT) or security documentation shows how the supplier tests and runs its controls.\nCC9.2, points of focus"
+    ]
+   },
+   {
+    "url": "http://security.cybcube.com/",
+    "title": "Trust Center - CyberCube",
+    "excerpts": [
+     "CyberCube logo\n|\nTrust Center\nRequest access\n\nOverview\n\nCyberCube’s analytics platform provides an unrivaled ecosystem of data, signals and models to fuel cyber risk quantification.\n\n...\n\nOur commitment to data privacy and security is embedded in every part of our business.\nsecurity@cybcube.com\nPrivacy Policy\nOverview Resources Controls Subprocessors\n\nCompliance\n\nISO 27001:2022\nSOC 2 Type 2\nData Privacy Framework\nUN Global Compact\n\nResources\n\nView all\nCyberCube ISO 27001:2022 Compliance Certificate fa-lock alpaca-fa-regular\nCyberCube SOC 2 Type II Report (2025) fa-lock alpaca-fa-regular\nCyberCube SOC 3 Report (2025) fa-lock alpaca-fa-regular\nPenetration Test Executive Summary fa-lock alpaca-fa-regular\nPenetration Test Attestation Letter fa-lock alpaca-fa-regular\nAccess Control Policy (EN) fa-lock alpaca-fa-regular"
+    ]
+   },
+   {
+    "url": "https://www.cybercube.co/soc-2-reporting",
+    "title": "SOC 2 Reporting | Compliance, Audit & Security Insights",
+    "excerpts": [
+     "SOC (Service Organization Control)\nGet Started\nService Organization Control (SOC) Type 2, developed by the American Institute of CPAs (AICPA) in 2013, sets a framework to ensure that service providers handle customer data securely. Its purpose is to safeguard a company’s information and protect client privacy.\nA SOC 2 report is an attestation created by the American Institute of Certified Public Accountants (AICPA). Attestation reports are intended for service organizations that store, process or transmit customer data.\n\n...\n\n* Eliminate Vendor Due Diligence: SOC 2 reports will make the sales cycle easier for your organization.\n\n...\n\nWhat is a SOC 2 Report and why does it matter? ▼\nA SOC 2 report is an independent audit based on the AICPA’s Trust Services Criteria."
+    ]
+   },
+   {
+    "url": "https://security.cybcube.com/controls",
+    "title": "Trust Center - CyberCube",
+    "excerpts": [
+     "Controls\n\nUpdated less than a minute ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n...\n\n* Confidentiality Agreement acknowledged by employees The company requires employees to sign a confidentiality agreement during onboarding. | \n* Performance evaluations conducted The company managers are required to complete performance evaluations for direct reports at least annually.\n\n...\n\n* Control self-assessments conducted The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively. Corrective actions are taken based on relevant findings. If the company has committed to an SLA for a finding, the corrective action is completed within that SLA. |\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/data-processing-agreement",
+    "title": "Data Processing Agreement – CyberCube",
+    "excerpts": [
+     "CyberCube will use an external auditor to verify that its security measures meet ISO 27001 standards in accordance with the ISO certification process.\n\n...\n\nThe Data Processor shall, in addition to the information stated in Section 7.\n\n...\n\ninstructions regarding the scope of support that is stated below is required.\n2. The Data Processor shall without undue delay inform the Data Controller about complaints and other notices from the Data Subjects exercising their rights.\n\n...\n\n5. In connection with a request of information the Data Processor shall provide the Data Controller with such information that is covered by Sections 13 and 14 in the GDPR to the extent such information is available for the Data Processor and the Data Controller does not have access to such information.\n6."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a725d24441b00e9cd116c9a843daaadf"
+ }
+}

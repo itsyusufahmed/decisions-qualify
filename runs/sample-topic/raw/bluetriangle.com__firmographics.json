@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Blue Triangle",
+  "website": "https://bluetriangle.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Blue Triangle",
+   "website": "https://bluetriangle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.532,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9724750391273593,
+     "canada": 0.0009974366962313326,
+     "united_kingdom": 0.018105834877737963,
+     "germany": 0.0002739147521523502,
+     "france": 0.0002224236851780974,
+     "netherlands": 0.00028032703060144556,
+     "israel": 0.000665015496007089,
+     "india": 0.0003069454093904131,
+     "australia": 0.0002043362910516516,
+     "singapore": 0.00017432472404772383,
+     "other": 0.0029462179004629725,
+     "unknown": 0.0033481840097797635
+    },
+    "confidence": 0.9699727699571192
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9386803996998914,
+     "51_200": 0.0080746317452057,
+     "201_1000": 0.0030226147960781785,
+     "1001_plus": 0.0008970225661964253,
+     "unknown": 0.049325331192628406
+    },
+    "confidence": 0.9233504996248643
+   }
+  },
+  "usage": {
+   "input_tokens": 2712,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/blue-triangle-technologies",
+    "title": "Blue Triangle | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nBlue Triangle’s cover photo\n\nBlue Triangle\n\nSoftware Development\n\nGlen Allen, Virginia 4,196 followers\n\nUnderstand what friction costs you. Know what to fix first.\n\nFollow\n* View all 21 employees\n* Report this company\n\nAbout us\n\nBlue Triangle measures digital friction against your own conversion and revenue history, helps teams choose what to fix first, and estimates what changed. Revenue Assurance, in plain terms: quantify friction on your data, resolve what matters most first, and validate what contributed after each change.\n\n...\n\nAI recommendations are checked against the customer's own measured data and our documented performance rules. The figures are estimates, not guarantees.\nWebsite https://www.bluetriangle.com\nExternal link for Blue Triangle\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Glen Allen, Virginia\nType Privately Held"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/blue-triangle/employees",
+    "title": "Blue Triangle Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "has approximately30 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Blue Triangle’s total headcount has declined35.8% from 46 employees in 2023 to 30 in 2026.\n\n...\n\nis an Information Technology Services company that employs 30 people worldwide as of March 2026. It is the 11th-largest by headcount among its peers . Founded in 2011, the company is headquartered in Mechanicsville, Virginia.\nBlue Triangle's workforce has declined 35.8% from 2023 to 2026, down 3.2% year over year in 2026. It fell to a low of 29 in 2025 Q3 before recovering. Its workforce is concentrated most in North America ( 78.2% ), followed by Northern Europe ( 13.0% ) and Southern Europe ( 4.9% ).\n\n...\n\nSourced from Revelio Labs workforce data.\nHeadquarters Mechanicsville, Virginia\nFounded 2011\nIndustry Information Technology Services\nEmployees 30\nYoY -3.2% (-1)\nAs of March 2026"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/83782-72",
+    "title": "Blue Triangle 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Blue Triangle Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2011\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 49\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Investors\n\n* 6\n\nBlue Triangle General Information\n\nDescription\n\nDeveloper of a digital-experience measurement platform designed for performance improvement and revenue insight.\n\n...\n\nexperiences and drive data-backed revenue recovery and optimization across marketing, product, IT, and executive stakeholders.\n\nContact Information\n\nWebsite\n\nwww.bluetriangle.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.org.uk/",
+    "title": "Blue Triangle – Charity & Social Care Across Scotland",
+    "excerpts": [
+     "Blue Triangle\n\nWe are Blue Triangle\n\nBlue Triangle is an award-winning national charity and registered landlord providing social care and homelessness support across Scotland.\n\nWe provide safe, trauma-informed accommodation and 24/7 person-centred support to help people secure and maintain their own tenancy.\nFor over 50 years, we’ve been a lifeline for individuals facing homelessness, delivering over 35 services across 12 local authorities.\nLearn more about our mission or donate today. Looking for a rewarding career? Explore our current vacancies and join Blue Triangle today.\nFind out more\nRGB Equation White\n\nSupporting People Facing Homelessness for 50 Years facing homelessness.\n\nSince 1975, Blue Triangle has grown from a small Glasgow hostel for young single women into a national organisation supporting over 400 people every day."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/about",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\nAbout Blue Triangle\n\nWe help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales.\n\n...\n\nWe built Blue Triangle to answer those questions with your own customers' data. Our tag collects first-party experience measurements and keeps them connected to conversion and revenue from the same sessions."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/company",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "New\nRevenue Assurance is here. Now every team can find friction, fix it and prove ROI.\nRead the announcement →\nAbout Blue Triangle\n\nFounded on the belief that every friction point has a price tag.\n\n...\n\nWithout that, even the best digital teams are prioritizing by instinct, debating in meetings and shipping fixes they hope will move the needle.\nWe built Blue Triangle to change that.\nOur Revenue Assurance platform is the only closed-loop solution that begins by quantifying exactly how much revenue each friction point is costing you — on every page, across every journey — and ends by validating the dollars you recovered after resolving it. The engine behind this is our proprietary Conversion Rate Curve methodology, refined over 10 years and billions of transactions across 150+ leading brands."
+    ]
+   },
+   {
+    "url": "https://careers.saasventurecapital.com/companies/blue-triangle",
+    "title": "Blue Triangle | SaaS Venture Capital Job Board",
+    "excerpts": [
+     "SaaS Venture Capital SaaS Venture Capital\n\nFor Enterprise. From Everywhere.\n\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\nBlue Triangle\nBlue Triangle\nbluetriangle.com\nLocations\nGlen Allen, VA, USA · Mechanicsville, VA, USA\nindustry\nAnalytics · Business Intelligence · Predictive Analytics · SaaS · Software Development\nSize\n11 - 50 employees\nStage\nSeries B\nfounded in\n2011\nSocials\nLinkedIn Crunchbase Twitter Facebook\nAbout\nBlue Triangle provides digital teams with a connected view of their marketing, web performance, and third-party tag analytics while constantly monitoring website code for security vulnerabilities. With Blue Triangle, teams can track the experience of every web and mobile app visitor in real time and identify specific web performance, third-party tag, and purchase path issues measurably impacting revenue. This data empowers teams to improve and secure their digital experiences along the most critical areas of the customer journey."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/bluetriangleha",
+    "title": "Blue Triangle | LinkedIn",
+    "excerpts": [
+     "Glasgow, Lanarkshire 1,662 followers\n\nHomelessness charity and social care organisation providing support to 400+ young people and adults across Scotland.\n\nFollow\n* Discover all 205 employees\n* Report this company\n\nAbout us\n\nBlue Triangle is unique in its position as a social care organisation, Registered Social Landlord (RSL) and homelessness charity. Blue Triangle empowers people to thrive, by delivering solutions in connected communities which focus on the needs of each individual.\n\n...\n\nWe believe in the power of recovery, social renewal and the opportunity to thrive; it doesn’t matter where you come from, but where you’re going.\nWebsite http://www.bluetriangle.org.uk\nExternal link for Blue Triangle\nIndustry Civic and Social Organizations\nCompany size 201-500 employees\nHeadquarters Glasgow, Lanarkshire\nType Nonprofit\nFounded 1975\nSpecialties Charity, Homelessness, Tenancy Sustainment, Trauma Informed Care, and Young People\n\nLocations\n\n* Primary\n100 BERKELEY STREET"
+    ]
+   },
+   {
+    "url": "https://craft.co/blue-triangle",
+    "title": "Blue Triangle Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Competitors\n* Supplier Risk\n\nBlue Triangle\n\nTotal Funding\n$2.1 M\n\nBlue Triangle Summary\n\nCompany Summary\n\nOverview Blue Triangle Technologies is a developer of a digital experience management platform. It offers real user monitoring (RUM) and synthetic monitoring, digital experience overview (DEO), performance budgets management, website performance monitoring, compliance and availability reporting streamlining, etc.\nType Private\nStatus Active\nFounded 2011\nHQ Mechanicsville, VA, US | view all locations\nWebsite https://bluetriangle.com/\nCybersecurity rating\nSectors * Technology\n* customer experience\n* data collection\n* data management\n\n...\n\nPartners and Integrations\n10\nMar, 2023\nTrademarks and Trademark Applications\n2 33.3%\nMar, 2023\n\nLocations View all\n\n1 location detected\n\n* \n\nMechanicsville, VA HQ\n\nUnited States\n9097 Atlee Station Rd"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/faq",
+    "title": "FAQ - Blue Triangle",
+    "excerpts": [
+     "Have a question about the Blue Triangle platform? Here are the answers to the questions that we hear most often. If you have another question, get in touch and we are happy to answer it!\n\nSocial Share\n\nWho is Blue Triangle for?\n\nBlue Triangle is for companies across industries (eCommerce and retail, healthcare, banking, financial services, travel, hospitality, tourism, gaming, and media, to name a few) that have built a culture of continually improving their customers’ digital experience. And especially companies driven by a relentless pursuit of improving business outcomes.\nA key strength of Blue Triangle is our ability to enable cross-team collaboration. With Blue Triangle, you can go from finger-pointing to pinpointing the precise sources of customer journey friction.\n\n...\n\nIt’s based on the unique relationship you have with your own customers, meaning it gives you insights into the behaviors of your customers as they navigate your site and receive a variety of page speed experiences."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8f9d0b59672c1500e7fe00074d598426"
+ }
+}

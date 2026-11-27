@@ -1,0 +1,108 @@
+{
+ "icp": "hipaa-gap-stage3-growth",
+ "floor": 0.8,
+ "run_date": "2026-11-27",
+ "companies_in": 748,
+ "requests_ok": 1496,
+ "companies_with_request_errors": 0,
+ "fit": 291,
+ "review": 262,
+ "dropped": 195,
+ "auto_decided": 486,
+ "auto_decided_share": 0.65,
+ "dropped_at_gate_first_failing": {},
+ "gate_failed_any": {},
+ "dropped_no_trigger": 195,
+ "gate_unknown": {},
+ "trigger_unknown": {
+  "raised_since": 131,
+  "hiring_sales_now": 188
+ },
+ "trigger_fired": {
+  "raised_since": 223,
+  "hiring_sales_now": 103
+ },
+ "review_reasons": {
+  "unknown:hiring_sales_now": 131,
+  "unknown:raised_since": 74,
+  "unknown:hiring_sales_now,raised_since": 57
+ },
+ "cost_usd": 1.496,
+ "cost_per_1000_companies_usd": 2.0,
+ "wall_clock_s": 166.8,
+ "latency_per_company_s": {
+  "median": 1.11,
+  "p95": 1.45
+ },
+ "citations_per_company": {
+  "median": 20.0,
+  "min": 10,
+  "max": 20
+ },
+ "input_tokens_per_company_mean": 7167,
+ "gates": [],
+ "triggers": [
+  "hiring_sales_now",
+  "raised_since"
+ ],
+ "soft": [
+  "hiring_engineers_now"
+ ],
+ "soft_score_among_fit": {
+  "mean": 0.549,
+  "min": 0.008,
+  "max": 0.999
+ },
+ "by": {
+  "pull_employee_band": [
+   {
+    "value": "201-350",
+    "companies_in": 270,
+    "dropped_at_gate_first_failing": {},
+    "dropped_no_trigger": 83,
+    "review": 88,
+    "fit": 99,
+    "dropped": 83,
+    "auto_decided_share": 0.674,
+    "gate_failed_any": {},
+    "gate_unknown": {}
+   },
+   {
+    "value": "351-500",
+    "companies_in": 124,
+    "dropped_at_gate_first_failing": {},
+    "dropped_no_trigger": 25,
+    "review": 39,
+    "fit": 60,
+    "dropped": 25,
+    "auto_decided_share": 0.685,
+    "gate_failed_any": {},
+    "gate_unknown": {}
+   },
+   {
+    "value": "501-1000",
+    "companies_in": 174,
+    "dropped_at_gate_first_failing": {},
+    "dropped_no_trigger": 44,
+    "review": 63,
+    "fit": 67,
+    "dropped": 44,
+    "auto_decided_share": 0.638,
+    "gate_failed_any": {},
+    "gate_unknown": {}
+   },
+   {
+    "value": "1001-5000",
+    "companies_in": 180,
+    "dropped_at_gate_first_failing": {},
+    "dropped_no_trigger": 43,
+    "review": 72,
+    "fit": 65,
+    "dropped": 43,
+    "auto_decided_share": 0.6,
+    "gate_failed_any": {},
+    "gate_unknown": {}
+   }
+  ]
+ }
+}

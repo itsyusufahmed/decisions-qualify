@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Levitate",
+  "website": "https://levitateapp.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Levitate",
+   "website": "https://levitateapp.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.518,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9994915140111684
+   }
+  },
+  "usage": {
+   "input_tokens": 2344,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://help.levitate.ai/article/588-compliance-due-dilligence-resources",
+    "title": "Compliance & Due Diligence Resources - Levitate Help Center",
+    "excerpts": [
+     "Levitate Help Center Toggle Navigation\n* Home\n* Help\n* Sign In\n* Contact\n* Contact\n\nCompliance & Due Diligence Resources\n\nThis document is intended to direct financial advisors, their compliance departments, and broker-dealers to the resources necessary for reviewing Levitate in connection with supervisory approval. It consolidates references to the information most relevant to regulatory considerations, firm policies, and due diligence requirements.\n\nTrust Center\n\nA live view of our security controls is accessible in our Trust Center . Our Annual SOC 2 Report and Disaster Recovery Plan are available here but require approved access and acceptance of our MNDA. Requests to access these documents will be reviewed and approved by Levitate's Compliance team.\nLevitate Features\n* A short Levitate Demo tailored for Financial Professionals can be viewed here"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/faqs",
+    "title": "FAQs | Levitate",
+    "excerpts": [
+     "Can it connect to my systems?\nUsually, as long as they have an API or MCP we can connect with. Not sure? We'll help you find out during our conversation.\nIs it secure?\nYes. We're SOC 2 Type II, committed to SEC Regulation S-P and HIPAA-enabled, so you can use AI without the fear of putting your data at risk.\nCan I just DIY it?\nYes, but then you'll be managing enterprise software, with security, uptime and more to take care of on top of your day job.\nFeatures\n\nKeep in Touch\n\nIsn't this just a reminder?\nThe cadence is.\n\n...\n\nThat routes data through your own AI account, so check with your compliance team first.\nIs my clients' data secure?\nYes. Levitate is SOC 2 compliant, and our Trust Center shows our security controls. Due diligence questionnaires go to security@levitateapp.com.\nIndustries\n\nLegal\n\nMy practice runs on referrals. Why do I need marketing?\nBecause a referral now ends with a Google search."
+    ]
+   },
+   {
+    "url": "https://trust.levitate.ai/?source=G2",
+    "title": "Vanta - trust.levitate.ai",
+    "excerpts": [
+     "Levitate logo\n| Levitate's Trust Center\nRequest access\n\nLevitate\n\nLevitate is an AI-powered Relationship Intelligence platform that helps small businesses get found and stay top of mind with the people they serve.\n\n...\n\nThis Trust Center shares how we protect our customers’ data, including our SOC 2 Type II report, HIPAA and PCI DSS compliance, and the security controls we monitor continuously.\nsecurity@levitateapp.com\nPrivacy Policy\nOverview Resources Controls FAQ\n\nCompliance\n\nSOC 2\nHIPAA\nPCI DSS - SAQ A\n\nResources\n\nView all\nEnterprise Security Whitepaper\nFeature Addendum\nBusiness Continuity and Disaster Recovery Plan\nSOC 2 Type II\nLevitate SEC Regulation S-P Service Provider Commitment\n\nControls\n\nUpdated 7 minutes ago"
+    ]
+   },
+   {
+    "url": "https://help.levitate.ai/article/726-ai-features-data-privacy-faq",
+    "title": "AI Features: Data & Privacy FAQ - Levitate Help Center",
+    "excerpts": [
+     "Levitate includes built-in AI features that help you write, prepare, and stay in touch. Below are answers to common questions about how your data is handled when you use them, who can access it, and what controls are in place.\n\nThe Basics\n\nWhich Levitate features use AI?\n\n* AI content assistant — writes and rewrites emails, social posts, and review responses in your voice.\n\n...\n\nLevitate completes an annual SOC 2 audit, encrypts stored credentials with AWS Key Management Service using FIPS 140-2 validated hardware, and connects to your email via OAuth only, so Levitate never sees or stores your password. Our Trust Center at trust.levitate.ai provides live visibility into security controls, and our SOC 2 report is available there under NDA.\n\nWhere do I send a security questionnaire?\n\nsecurity@levitateapp.com ."
+    ]
+   },
+   {
+    "url": "https://trust.levitate.ai/controls",
+    "title": "Trust Center - Levitate",
+    "excerpts": [
+     "This Trust Center shares how we protect our customers’ data, including our SOC 2 Type II report, HIPAA and PCI DSS compliance, and the security controls we monitor continuously.\nsecurity@levitateapp.com\nPrivacy Policy\nOverview Resources Controls FAQ\n\nControls\n\nUpdated 1 minute ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n* Unique production database authentication enforced The company requires authentication to production datastores to use authorized secure authentication mechanisms, such as unique SSH key. |\n\n...\n\n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://apis.io/security/levitate/levitate-trust-center",
+    "title": "Levitate Trust Center | APIs.io Security",
+    "excerpts": [
+     "1. Home\n2. Levitate\n3. Security\nLevitate · Trust Center\n\nLevitate Trust Center\n\nTrust center\nLevitate maintains a public trust center documenting SOC 2 Type I and SOC 2 Type II compliance.\n\n...\n\nTrust center: https://trust.levitate.ai\n\nCertifications & Compliance\n\nSOC 2 Type I SOC 2 Type II\n\nSource\n\nTrust Center\n\n...\n\nlegal_entity: Real Magic (the Levitate footer and vulnerability program both name Real Magic as the entity)\ncertifications:\n  - name: SOC 2 Type I\n    status: achieved\n    auditor: Prescient Assurance\n    source: https://www.levitate.ai/blog-posts/levitate-secures-soc-2-type-i-and-ii-certification\n  - name: SOC 2 Type II\n    status: achieved\n    auditor: Prescient Assurance\n    source: https://www.levitate.ai/blog-posts/levitate-secures-soc-2-type-i-and-ii-certification\ndocuments:\n  - name: Annual SOC 2 Report\n    access: approved access + MNDA"
+    ]
+   },
+   {
+    "url": "https://trust.levitate.ai/faq",
+    "title": "Trust Center - Levitate",
+    "excerpts": [
+     "With AI, Levitate gives small businesses capabilities typically reserved for much larger companies, from agents that flag who to reach out to and why, to assistants that brief owners on what needs attention in their inbox and prepare them for every client conversation. Every customer also gets a dedicated Success Specialist.\n\n...\n\nLevitate serves nearly 9,000 small businesses across the US in service-focused industries, including insurance, legal, financial services and healthcare.\nThis Trust Center shares how we protect our customers’ data, including our SOC 2 Type II report, HIPAA and PCI DSS compliance, and the security controls we monitor continuously.\nsecurity@levitateapp.com\nPrivacy Policy\nOverview Resources Controls FAQ\n\nFAQ\n\nCollapse all Expand all\n\nWhat is Levitate?"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/levitate/",
+    "title": "Levitate Security & Compliance Profile - synergetic.solutions",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* HIPAA\nPublic claim of compliance with US health-data privacy and security rules. HIPAA has no certification; compliance is self-attested.\n* PCI DSS\nPayment card industry standard for handling cardholder data securely.\n\nPublic security hygiene\n\n...\n\nControls Levitate chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n76\nControls published\n76\nMarked passing by the platform\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/blog-posts/levitate-secures-soc-2-type-i-and-ii-certification",
+    "title": "Levitate Secures SOC 2 Type I and II Certification",
+    "excerpts": [
+     "We've recently updated our Terms of Service and Privacy Policy .\nCertified Authentic\nFinance\nIndustry News\n\nLevitate Secures SOC 2 Type I and II Certification\n\nMeghan Hardy LinkedIn\nFebruary 8, 2024\nWe have some exciting news to share … we're thrilled to announce that we've just achieved SOC 2 Type I & II compliance certification, marking a new level in our commitment to providing our customers with top-notch security.\nWhat does this mean? Well, we recently underwent a thorough audit by the pros at Prescient Assurance to ensure we’re meeting (and exceeding) data and security protocols. To us, it's not just about achieving a certification; it's about ensuring our customers’ data and our platform's security are as tight as they come.\nFor those wondering about the nitty-gritty details, here’s a quick explanation of SOC 2 Type I and Type II: Type I is like a snapshot of our cybersecurity controls at a specific point in time, ensuring everything is on point."
+    ]
+   },
+   {
+    "url": "https://trust.levitate.ai/",
+    "title": "Trust Center - Levitate",
+    "excerpts": [
+     "Levitate logo\n| Levitate's Trust Center\nRequest access\n\nLevitate\n\nLaunched in 2017 by ShareFile founder Jesse Lipson, Levitate is a catalyst for building authentic relationships.\n\n...\n\nBusiness Continuity and Disaster Recovery Plan\nSOC 2 Type II\nLevitate SEC Regulation S-P Service Provider Commitment\n\nControls\n\nUpdated 3 minutes ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Unique account authentication enforced\n* Production application access restricted\nView 17 more Infrastructure security controls\n### Organizational security\n* Asset disposal procedures utilized\n* Production inventory maintained\n* Anti-malware technology utilized\nView 10 more Organizational security controls"
+    ]
+   }
+  ],
+  "decision_id": "decisions_7614c2aebd237dbd5194b48e788acb60"
+ }
+}

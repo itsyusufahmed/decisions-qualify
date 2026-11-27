@@ -1,0 +1,24 @@
+# HIPAA-gap funnel, stage 3 of 3: is the company growing?
+# Asked only of stage 2's fit companies (SOC 2, no HIPAA, sells into healthcare). Two requests per company: the
+# careers page (evidence tag: careers) and funding news (evidence tag: funding; the dated question always gets its own
+# request). No gates. Triggers: a seller role live today, or a funding round in the last 18 months (months_back is
+# resolved from the run date). Either trigger fired = fit = Tier 1; both absent = dropped, reason no_trigger = Tier 2;
+# anything unknown = review. One soft criterion rides in the careers request for ranking; a funding-stage
+# question would need a third request (an undated question cannot share a dated one), so it is left out.
+# Input: stage 2's fit.csv. Output: the tiers command reads this run.
+
+name: hipaa-gap-stage3-growth
+description: A live SDR, BDR or AE posting, or a funding round announced in the last 18 months.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+
+params:
+  months_back: 18
+
+triggers:
+  - criterion: hiring_sales_now
+  - criterion: raised_since
+
+soft:
+  - criterion: hiring_engineers_now

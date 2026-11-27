@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aurora Solar",
+  "website": "https://aurorasolar.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aurora Solar",
+   "website": "https://aurorasolar.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.558,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9928113662577813
+   }
+  },
+  "usage": {
+   "input_tokens": 2147,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.aurorasolar.com/",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nRequest access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility. Everyone at our organization acts as a steward of our company information, data, security practices, and assets. We put a security mindset into everything we build. Our Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\nsecurity@aurorasolar.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\n\nCompliance\n\nSOC 2 Type 2\nPCI DSS - SAQ A 4.0\nGDPR\nData Privacy Framework\n\nResources\n\nView all\nSOC 2 Type 2 Report\nPCI DSS Attestation of Compliance\nPCI Quarterly ASV Scan Report Executive Summary\nHelioScope Penetration Test Attestation\nAurora Solar Penetration Test Attestation"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/reports",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nSubscribe to updates Request access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility.\n\n...\n\nSubscribe and Check Back Here for Updates on Aurora Solar Compliance & Privacy\n\nPublished October 13, 2026\nOnce you are subscribed to Aurora Solar's trust center you and your team will receive pertinent updates on our compliance and privacy standards.\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/compliance",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Wiz Zero Criticals Certificate\n\nControls\n\nUpdated 3 minutes ago\nView all\n### Infrastructure security\n* Unique account authentication enforced\n* Unique network system authentication enforced"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/faq",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nRequest access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility. Everyone at our organization acts as a steward of our company information, data, security practices, and assets. We put a security mindset into everything we build. Our Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\nsecurity@aurorasolar.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\n\nFAQ\n\nCollapse all Expand all\n\nIs Aurora data encrypted at rest and in transit?\n\n...\n\nYes, Aurora utilizes a third-party security partner to perform penetration tests annually.\nhttps://trust.aurorasolar.com/faq?s=vu4e310870cjkwh59ml7gx\nWhere is customer data stored?"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/aurorasolar/",
+    "title": "Aurora Solar Trust Center Profile: SOC 2 and Subprocessors",
+    "excerpts": [
+     "Aurora Solar publicly advertises 4 compliance frameworks through a trust center hosted by Vanta.\nVertical SaaS\n4\nAdvertised frameworks\nVanta\nTrust center platform\nJuly 2024\nFirst observed\n\n...\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* PCI DSS\n\n...\n\nPublicly advertised on the organization’s trust center.\n\nPublic security hygiene\n\nFour public signals on aurorasolar.com, one point each, checked at the November 3, 2026 refresh.\n\n...\n\nControls Aurora Solar chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n\n...\n\nJuly 2024\nTrust center first observed in public web archives\n2. November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://aurorasolar.com/dpa",
+    "title": "Data Processing Agreement | Aurora Solar",
+    "excerpts": [
+     "CCPA means the California Consumer Privacy Act of 2018 (as amended by the California Privacy Rights Act) and any regulations promulgated thereunder.\n5. Company Data has the meaning given to it in the Agreement or, if not set forth in the Agreement, means any data, content, code, video, images or other materials of any type that Company or its End Users submit to the Services. In this context, “submit” (and any similar term) includes submitting, uploading, transmitting or otherwise making available Company Data to or through the Services.\n6. EEA means the European Economic Area.\n7. End User has the meaning given to it in the Agreement or, if not set forth in the Agreement, means an individual Company or its Affiliate permits or invites to use the Services.\n\n...\n\nIf the controls or measures to be assessed in the requested audit are addressed in an SOC 2 Type 2, ISO, NIST or similar audit report performed by a qualified third party auditor within twelve (12)\n\n...\n\nThe audit must be conducted during regular business hours, subject to the agreed final audit plan and Provider’s safety, security or other relevant policies, and may not unreasonably interfere with Provider business activities."
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/updates",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nSubscribe to updates Request access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility. Everyone at our organization acts as a steward of our company information, data, security practices, and assets. We put a security mindset into everything we build. Our Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\n\n...\n\nSubscribe and Check Back Here for Updates on Aurora Solar Compliance & Privacy\n\nPublished October 13, 2026\n* Once you are subscribed to Aurora Solar's trust center you and your team will receive pertinent updates on our compliance and privacy standards.\n1-1 of 1 result\n1-1 of 1 result"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/controls",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nSubscribe to updates Request access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility.\n\n...\n\nOur Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\nsecurity@aurorasolar.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ Updates\n\nControls\n\nUpdated 4 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n\nInfrastructure security\n\n* Control | Status\n* Unique account authentication enforced The company requires authentication to systems and applications to use unique username and password or authorized Secure Socket Shell (SSH) keys.\n\n...\n\n* Unique network system authentication enforced The company requires authentication to the \"production network\" to use unique usernames and passwords or authorized Secure Socket Shell (SSH) keys. |"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/resources",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nSubscribe to updates Request access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility.\n\n...\n\nOur Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\nsecurity@aurorasolar.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ Updates\n\nResources\n\nBulk download Opens in new tab\n|#### SOC 2 Type 2 Report\nCopy link for SOC 2 Type 2 Report\nREPORT ON AURORA SOLAR INC.'S DESCRIPTION OF ITS SYSTEM AND ON THE SUITABILITY OF THE DESIGN AND OPERATING EFFECTIVENESS OF ITS CONTROLS RELEVANT TO SECURITY, AVAILABILITY, AND PRIVACY\n* Request access SOC 2 Type 2 Report\n* #### PCI DSS Attestation of Compliance"
+    ]
+   },
+   {
+    "url": "https://trust.aurorasolar.com/subprocessors",
+    "title": "Trust Center - Aurora Solar",
+    "excerpts": [
+     "Aurora Solar logo\n|\nAurora Solar's Trust Center\nRequest access\n\nAurora Solar\n\nSecurity at Aurora Solar is a shared responsibility. Everyone at our organization acts as a steward of our company information, data, security practices, and assets. We put a security mindset into everything we build. Our Trust Center focuses on security and privacy standards along with resources, controls, and FAQs to help customers understand how seriously we take security at Aurora Solar.\nsecurity@aurorasolar.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\n\nSubprocessors\n\n* Amplitude • Product analytics United States\n* Amazon Web Services • Cloud provider United States Data hosting and cloud services\n* Anthropic • Engineering United States AI services"
+    ]
+   }
+  ],
+  "decision_id": "decisions_03602f75a8943a00bb38d2589849a9c4"
+ }
+}

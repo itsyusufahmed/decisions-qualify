@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Forwood Safety",
+  "website": "https://forwoodsafety.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Forwood Safety",
+   "website": "https://forwoodsafety.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.872,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "australia",
+    "probabilities": {
+     "united_states": 0.00022848714379173298,
+     "canada": 0.0002156564872275365,
+     "united_kingdom": 5.809618203437021e-05,
+     "germany": 4.9057612458183075e-05,
+     "france": 3.501597083575061e-05,
+     "netherlands": 5.1466536069405844e-05,
+     "israel": 0.0008166964174453324,
+     "india": 3.657530752684503e-05,
+     "australia": 0.9975498854961763,
+     "singapore": 0.00010040590256103708,
+     "other": 0.000568470490841062,
+     "unknown": 0.0002901864530325868
+    },
+    "confidence": 0.9973271478140106
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0006610313202585128,
+     "51_200": 0.9848662514362757,
+     "201_1000": 0.0005318160581541719,
+     "1001_plus": 0.0003394787251202109,
+     "unknown": 0.013601422460191801
+    },
+    "confidence": 0.9810828142953445
+   }
+  },
+  "usage": {
+   "input_tokens": 2680,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/forwood-safety",
+    "title": "Forwood Safety | LinkedIn",
+    "excerpts": [
+     "Forwood is an innovative, values-driven safety technology company with a laser focus on fatality prevention.\n\nSee jobs Follow\n* View all 92 employees\n* Report this company\n\nAbout us\n\nForwood is an innovative, values-driven company with a laser focus on fatality prevention. Established in 1995, Forwood have grown from a small business to a cutting-edge technology company supported by a strong consulting and coaching division.\n\n...\n\nExternal link for Forwood Safety\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Brisbane\nType Privately Held\nFounded 1995\nSpecialties Fatality Prevention, Critical Risk Management, Safety, Safety Innovation, Safety Apps, Safety Technology, Artificial Intelligence, Mining and Minerals, Mining Risk\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nBrisbane, AU\nGet directions\n\nUpdates\n\n* \n* \nForwood Safety"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/65012427",
+    "title": "Forwood Safety | LinkedIn",
+    "excerpts": [
+     "Forwood is an innovative, values-driven safety technology company with a laser focus on fatality prevention.\n\nSee jobs Follow\n* View all 92 employees\n* Report this company\n\nAbout us\n\nForwood is an innovative, values-driven company with a laser focus on fatality prevention. Established in 1995, Forwood have grown from a small business to a cutting-edge technology company supported by a strong consulting and coaching division.\n\n...\n\nExternal link for Forwood Safety\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Brisbane\nType Privately Held\n\n...\n\n* ### Simon Barnier\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 92 employees at Forwood Safety\n\nSign in\n\nWelcome back\n\nEmail or phone\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nBrisbane, AU\nGet directions\n\nUpdates\n\n* \n* \nForwood Safety"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/267247-81",
+    "title": "Forwood Safety 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Forwood Safety Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 1995\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 94\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Investors\n\n* 2\n\nForwood Safety General Information\n\nDescription\n\nDeveloper of an artificial intelligence fatality prevention software designed to provide innovative safety systems wherever human life is at risk.\n\n...\n\nContact Information\n\nWebsite\n\nwww.forwoodsafety.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* Brisbane, Queensland\n* Australia\n\nPrimary Industry"
+    ]
+   },
+   {
+    "url": "https://craft.co/forwood-safety/locations",
+    "title": "Forwood Safety Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Forwood Safety\n* / Locations\n Forwood Safety\n* Overview\n* Locations\n* Financials\n* Operating Metrics\n* Human Capital\n* Competitors\n* Supplier Risk\n\nForwood Safety Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nForwood Safety is headquartered in Brisbane, Australia, and has 1 office location.\n\nLocations\n\n* Country | City | Address\n* Australia | Brisbane | HQ\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams\n* Supplier Intelligence Platform\n* Craft Alerts\n* Craft N-Tier Mapping\n* Craft Risk Hub\n* Chrome extension\n\nSolutions\n\n* Supplier Intelligence\n* Sales Intelligence\n* Aerospace and Defense\n\nResources\n\n* Resource center\n* Blog\n\nCompany\n\n* About\n* Careers\n* Contact\n* Terms of Service"
+    ]
+   },
+   {
+    "url": "https://unglobalcompact.org.au/our-members/forwood",
+    "title": "Forwood - UN Global Compact Network Australia",
+    "excerpts": [
+     "Home Our Participants Forwood\n\nOur Members\n\nForwood\n\nforwoodsafety.com\n\nForwood\n\nby Emilia Maubach | Sep 21, 2023\nForwood\nForwood is an innovative, values-driven company with a laser focus on fatality prevention. Established in 1995, Forwood have grown from a small business to a cutting edge technology company supported by an extensive Channel Partner Network around the globe.  Forwood is about making the world a safer place to work by providing innovative safety solutions wherever human life is at risk.\nForwood have a track record of helping organizations to solve two of the biggest safety problems in industry. Firstly, assisting organizations to ‘break through the safety plateau’ and achieve world class safety performance."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com:8443/profiles/company/267247-81",
+    "title": "Forwood Safety 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Forwood Safety Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 1995\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 94\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Investors\n\n* 2\n\nForwood Safety General Information\n\nDescription\n\nDeveloper of an artificial intelligence fatality prevention software designed to provide innovative safety systems wherever human life is at risk. The company's SaaS-based application covers program implementation, visual messaging, in-field coaching, predictive analysis, maturity mapping, and independent assessments, helping clients predict potential"
+    ]
+   },
+   {
+    "url": "https://intelligence.arbolus.com/companies/forwood-safety-329cdd93",
+    "title": "Forwood Safety customer intelligence and reviews | Arbolus",
+    "excerpts": [
+     "forwoodsafety.com · Brisbane central business district, Australia\nForwood Safety is a safety management software and services company that provides critical control verification tools, risk management platforms, and consulting to high‑risk industries such as mining, resources, and heavy industry. Its solutions help organizations identify and verify life‑saving controls, analyze safety performance, and reduce fatal and serious incidents. The company generates revenue through subscriptions to its software platform and related professional services and training engagements.\nListed in\n* Security & Compliance 1,168\nSpecialities\n* EHS & Sustainability Software\n* IT Consulting & Implementation\nRevenue $10M - $50M\nEmployees 51 - 200\nFounded 1995\nHeadquarters Brisbane central business district, Australia\nArbolus coverage"
+    ]
+   },
+   {
+    "url": "https://procurementmag.com/company/forwood-safety",
+    "title": "Forwood Safety | Procurement Magazine",
+    "excerpts": [
+     "Forwood Safety\n\nBrisbane, Queensland, Australia\n* Home\nCorporate Profile\nForwood Safety is a leading provider of comprehensive safety solutions, headquartered in Brisbane, Australia. Established in 1995, the company has built a reputation for excellence in risk management and safety compliance. Forwood Safety specialises in delivering innovative safety training programmes and risk assessment tools to a wide range of industries, ensuring that businesses operate in a safe and compliant manner.\nWith a dedicated team of 81 employees, Forwood Safety is committed to providing exceptional service and expertise in hazard identification and incident prevention.\n\n...\n\nHQ Location Brisbane, Australia\nEmployee Count 81\nCEO Steve Wood\nRevenue Not specified\nLatest with Forwood Safety\n\nWe're preparing new articles for you"
+    ]
+   },
+   {
+    "url": "https://forwoodsafety.com/about-us/meet-our-team/",
+    "title": "Meet Our Team - Forwood Safety",
+    "excerpts": [
+     "Meet Our Team dev 2024-07-26T06:09:40+00:00\nAbout Us\n\nOur team\n\nForwood is about making the world a safer place to work by providing innovative safety solutions wherever human life is at risk. We are a specialist fatality prevention service provider; combining in-depth industry knowledge with leading edge technology and the latest thinking and approaches in safety tools and techniques; that deliver results.\nLearn about our solutions Learn about our solutions\n\nExecutive Team\n\nSteve Wood\n\nChief Executive Officer\n\nAngelina Ahmadi\n\nChief People Officer\n\nJeremy Morgan\n\nChief Commercial Officer\n\nThorsten Scholz\n\nChief Operating Officer\n\nOur Locations\n\nKeeping you safe at over 1000 operating sites in 60 countries.\n\n4.6 ★\n805 Reviews\non the App Store\n4.7 ★\n259 Reviews\non Google Play\n© 2024 All Rights Reserved\nDesigned & Built By Burger Digital .\nPage load link\nForwood Safety\nManage Consent"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/forwood-safety",
+    "title": "Forwood Safety | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nForwood Safety logo\n\nForwood Safety\n\n73 people · 0 jobs\nFollow\nForwood is an innovative, values-driven company with a laser focus on fatality prevention. Established in 1995, Forwood have grown from a small business to a cutting edge technology company supported by a strong consulting and coaching division. Forwood have developed globally standardized Critical... Read more\nIndustries\nConsulting, Risk & Compliance +1\nHeadquarters\nBrisbane, Australia\nEmployees\n51-200\nLinks\n \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nSW\nSteve Wood\nChief Executive Officer 41\nSW\nSteve Wood\nCollapse\nWarwick McIntosh\nChief Technology Officer 14\nJeremy Morgan\nChief Commercial Officer 11\nTS\nThorsten Scholz\nChief Operating Officer 1\nDavid Angelo Chiapoco 🧠\nChief Marketing & Product Officer 11\n\nTeams\n\nHuman Resources\n\n5people ·0jobs\n1 ### Software Development\n5people ·0jobs\nCM\n1 ### Technical Services"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e57ec9e3569ea99317d066b8cbed4b98"
+ }
+}

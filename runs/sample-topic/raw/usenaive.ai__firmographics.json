@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Naïve",
+  "website": "https://usenaive.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Naïve",
+   "website": "https://usenaive.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.512,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.7040868012752616,
+     "canada": 0.0011446338680292426,
+     "united_kingdom": 0.0008979939795699862,
+     "germany": 0.000675600368213796,
+     "france": 0.0011984762620741458,
+     "netherlands": 0.0006310137851413063,
+     "israel": 0.0007467114874417526,
+     "india": 0.0005448528437167066,
+     "australia": 0.0005344336865607199,
+     "singapore": 0.00025039541874036084,
+     "other": 0.0021564530299345974,
+     "unknown": 0.28713263399531574
+    },
+    "confidence": 0.6771856013911944
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.8756442631682227,
+     "51_200": 0.0007147225496248695,
+     "201_1000": 0.0004553862597282919,
+     "1001_plus": 0.0003854247447054252,
+     "unknown": 0.12280020327771882
+    },
+    "confidence": 0.8445553289602783
+   }
+  },
+  "usage": {
+   "input_tokens": 3230,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/usenaive",
+    "title": "Naïve | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nNaïve’s cover photo\n\nNaïve\n\nSoftware Development\n\nAutonomous Company Infrastructure\n\nSee jobs Follow\n* View all 14 employees\n* Report this company\n\nAbout us\n\nNaïve is an AI research lab building autonomous companies. We develop the systems, environments, and agent infrastructure required for AI to operate real businesses end-to-end, then release increasingly capable autonomous companies into the world.\nWebsite https://usenaive.ai/\nExternal link for Naïve\nIndustry Software Development\nCompany size 11-50 employees\nType Privately Held\n\nEmployees at Naïve\n\n* ### Apoorva Pandhi\n* ### Anaiy Somalwar\n* ### Dennis Zax\n* ### Sean Dorje\nSee all employees\n\nUpdates\n\n* Naïve reposted this\nDroidrun\n1,724 followers\n2w\n* Report this post"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/na-ve",
+    "title": "Naïve — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nAI agent infrastructure for running businesses\nSan Francisco, United States Founded 2025 AI\n\nAbout Naïve\n\nNaïve develops infrastructure for AI agent teams to operate businesses, with templates for video channels, agencies and online stores. Its software coordinates tasks across agents and connects them to tools including social accounts, email and search.\nUsers can deploy templates through a browser or build with its SDK. Naïve charges monthly subscriptions with credits consumed as agents perform work.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 11\nOpen positions 2\n\n...\n\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Naïve and the history behind them.\nWorkforce by country 2 countries\n* 🇺🇸 United States 88%\n* 🇳🇵 Nepal 13%"
+    ]
+   },
+   {
+    "url": "https://www.usenaive.ai/",
+    "title": "Naive: Build Your Autonomous Company",
+    "excerpts": [
+     "Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run Companies • Join our YC Hackathon on Nov 7th • Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run Companies • Join our YC\n\n...\n\nnaïve\nPrimitives Companies Docs\nResearch\nBlog Pricing\nDeploy a company\n\nThe Frontier of Autonomous Companies\n\nIn the next decade, agents will run entire companies. We develop the environments & infrastructure required for AI to run the world's businesses end-to-end.\nDeploy a Company\nLatest release from Oct 18, 2026\n\nOur Latest Company Templates\n\nDeploy autonomous companies with pre-built agent teams and tools.\n* Naïve Short Form v1\n\n...\n\nYour Autonomous Company.\n\nGet Started\nnaïve\nInfrastructure that lets agents autonomously operate businesses.\n\nProduct\n\n* Home\n* Templates\n* Primitives\n* Pricing\n* Managed\n\nResources\n\n* Docs"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/na_ve_1",
+    "title": "Naïve company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "AI agent infrastructure for running businesses.\nHQ location\nSan Francisco, United States\nFounding location\nSan Francisco, United States\nWebsite\nusenaive.ai\nLaunch date\n2025\nEmployees\n11-50people\nEnterprise value\n$114—171m\nJobs\nView job openings\nhttps://x.com/usenaive https://www.linkedin.com/company/usenaive/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* marketing\n\n...\n\n* Mar 2025 | * Y Combinator | $125k | Seed\n* Nov 2025 * | * Y Combinator\n* 468 Capital\n* Vijay Krishnan\n* DG Daiwa Ventures\n* * Z21 Ventures | $2.0m | Seed\n* Aug 2026 * | * Y Combinator\n\n...\n\nLogin Book a Demo\nMore about Naïve\nMade with AI Edit\nNaïve develops infrastructure for AI agent teams to operate businesses, with templates for video channels, agencies and online stores. Its software coordinates tasks across agents and connects them to tools including social accounts, email and search.\nUsers can deploy templates through a browser or build with its SDK."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/105613302",
+    "title": "Naïve | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nNaïve’s cover photo\n\nNaïve\n\nSoftware Development\n\nAutonomous Company Infrastructure\n\nSee jobs Follow\n* Discover all 15 employees\n* Report this company\n\nAbout us\n\nNaïve is an AI research lab building autonomous companies. We develop the systems, environments, and agent infrastructure required for AI to operate real businesses end-to-end, then release increasingly capable autonomous companies into the world.\nWebsite https://usenaive.ai/\nExternal link for Naïve\nIndustry Software Development\nCompany size 11-50 employees\nType Privately Held\n\nEmployees at Naïve\n\n* ### Apoorva Pandhi\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 15 employees at Naïve\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nUpdates\n\n* \nNaïve\n16,273 followers\n17h\n* Report this post"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/na-ve?autoPng=1",
+    "title": "Naïve — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nUnified agent infrastructure to automate setting up and running a company\nSan Francisco, United States Founded 2025 AI\n\nAbout Naïve\n\nNaïve is a Y Combinator-backed startup that sells unified agent infrastructure so AI agents can set up and run businesses with far less human grunt work. Its platform packages U.S.\n\n...\n\nIn August 2026 Naïve raised $28.5 million Series A led by Nexus Venture Partners, with Y Combinator, Zetta, Liquid 2 and angels including Gokul Rajaram, bringing total capital to roughly $32 million to hire researchers and deepen sandboxes, routing, memory and governance. Sources: TechCrunch 6 Aug 2026.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 11\nOpen positions 2\nDealroom signal 57.5 /100\nIndustry Marketing, Enterprise Software\nSector Core AI, Generative AI, genAI Applications, YC X25"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/naive",
+    "title": "Naïve: Autonomous Company Infrastructure | Y Combinator",
+    "excerpts": [
+     "Naïve\nAutonomous Company Infrastructure\nSpring 2025\nActive\nArtificial Intelligence Infrastructure San Francisco\nCompany\nJobs 4\nhttps://usenaive.ai\n\nAutonomous Company Infrastructure\n\nNaïve is an autonomous company builder. You describe what your business does, and Naïve deploys AI employees that actually execute — building your app, closing deals, running campaigns, serving customers. It works for creating new companies and automate existing companies by connecting Naive to their entire stack.\nActive Founders\nSean Dorje\nSean Dorje\nFounder\nCEO & Co-founder @ Relixir | Prev. Berkeley, ezML\nSean Dorje\nSean Dorje\nFounder\nCEO & Co-founder @ Relixir | Prev. Berkeley, ezML\nDennis Zax\nDennis Zax\nFounder\nCo-Founder & CTO of Naïve\n\n...\n\nYou describe your business — or connect your existing one — and Naïve deploys AI employees that actually execute.\n1. Our employees have their own identity."
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/08/06/naive-raises-28-5m-to-automate-the-grunt-work-of-setting-up-and-running-a-company",
+    "title": "Naïve raises $28.5M to automate the grunt work of setting up and running a company | TechCrunch",
+    "excerpts": [
+     "And, as vibe coding has proved, they’ve even managed to find ways to not do most of the work of putting products together.\nSo I wasn’t very surprised to hear that Naïve , which offers infrastructure that lets AI agents take on the bulk of the work involved in running a business, had signed up over 30,000 developer customers within months of its launch.\nTaking vibe coding a step further, the startup claims its infra can automate most of the work in setting up and running a business — provided you supply the AI agents and the required token budget, of course. It packages the process of assembling payments, email accounts, phone numbers, cloud infrastructure, storage, and company incorporation behind a single API.\n\n...\n\nIt lets an agent orchestrate the formation of a U.S. LLC, supplying details such as the state, industry code, business description, and proposed names, though users are still required to be involved to complete KYC/KYB processes and make any required payments.\n\n...\n\nEnterprises with established businesses may find something to care about on that front, too.\nNaïve currently has 10 full-time employees."
+    ]
+   },
+   {
+    "url": "https://adamlead.com/company/naive",
+    "title": "Naïve: funding (Series A), investors & contacts · Adamlead",
+    "excerpts": [
+     "Home Companies Software Development Naïve\nNaïve\n\nNaïve\n\nSoftware Development · Series A · YC X25\nX GitHub\nShip Apps. Agents. Companies.\nNaïve is a 11-50-employee Software Development company based in San Francisco, California. Founded in 2025. It is a Y Combinator company (X25). Has raised $28.5M, most recently at the Series A stage. Its most recent round on file is dated Aug 6, 2026. Nexus Venture Partners led it. Adamlead has 1 person on file at Naïve, 1 with a verified email.\nNaïve homepage (usenaive.ai)\nusenaive.ai homepage, captured Oct 22, 2026.\n\nOverview\n\nRaised $28.5M\nStage Series A\nLast round Aug 6, 2026\nEmployees 11-50\nHeadquarters San Francisco, California\nWebsite usenaive.ai\nFounded 2025\n\nWho invested in Naïve\n\nNaïve's latest round: $28.5M Series A, Aug 6, 2026.\nLed by Nexus Venture Partners .\nAlso in the round: Gokul Rajaram and Tim Zheng ."
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/naive",
+    "title": "Naïve — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "/ Companies\n3. / Naïve\nNA\n\nNaïve YC X25\n\nSan Francisco, US · Founded 2025 · 8 employees · Hiring · 15 known investors\n\nFind your way into Naïve\n\nSign up to see every warm intro you have to Naïve\n\n...\n\n· Aug 2026 Naïve Raises $28.5M Series A to Build Autonomous Company Infrastructure | WebWire webwire.com · Aug 2026 Naïve raises $28.5M to automate the grunt work of setting up and running a company techcrunch.com · Aug 2026 Naive - Hire Autonomous Employees that actually run your company. ycombinator.com · Mar 2026\n\n▸ Research sources · 1 primary sources listed\n\n* Naïve usenaive.ai · web\n\n...\n\nNaïve has disclosed $28.5M raised across 1 of its 2 known rounds.\nWhere is Naïve headquartered? Naïve is headquartered in San Francisco, US.\nWebsite & social Naïve website preview usenaive.ai ↗\n/usenaive @usenaive /usenaive YC profile\nCompany facts\nFounded 2025\nHQ San Francisco, US\nTeam size 8 employees\nStatus active\nYC batch Spring 2025\nYC stage Early\nDisclosed funding\n$28.5M"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e6f82dc07ff6ca6023689292a05f23eb"
+ }
+}

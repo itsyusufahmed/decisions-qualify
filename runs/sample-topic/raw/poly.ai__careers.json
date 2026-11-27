@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "PolyAI",
+  "website": "https://poly.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "PolyAI",
+   "website": "https://poly.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.62,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.6646151434143012
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.6967375082162369
+   }
+  },
+  "usage": {
+   "input_tokens": 5113,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://poly.ai/careers",
+    "title": "Careers at PolyAI | Help Build the Future of Dialog Agents",
+    "excerpts": [
+     "Explore remote-friendly, flexible opportunities and join our mission to make bad customer service a thing of the past.\nSee open roles\n\nOur values\n\n* Only the best\nWe expect the best from our people, we hire people that expect the best from themselves, and we nurture this drive for excellence.\n* Ownership\nWe care deeply about what we do. We take ownership of our initiatives, decisions and outcomes.\n\n...\n\nNathan Liu , VP of Deployments, PolyAI\n\nWe're creating a workplace that works for you.\n\n* Work where you want\nWhether you want an office, to work from home, work while traveling or all of the above, we have an option for you.\n* Healthcare for the family\nYour health comes first. We offer medical, dental and mental healthcare for you and your family.\n\n...\n\nCurrent openings at PolyAI\n\nCreate a job alert\n\nLevel-up your career by having opportunities at PolyAI sent directly to your inbox.\nCreate alert\nOpen positions\n10\n10 open positions\n* ### Deployment Strategist Must be based in U.S. United States\n* ### Deployment Strategist Must be in U.K. United Kingdom\n* ### Enterprise Account Executive - U.K. Evergreen Role United Kingdom\n* ### Enterprise Account Executive - U.S. Evergreen Role United States\n* ### Forward Deployed Engineer, Agentic AI United Kingdom\n* ### People & Workplace Coordinator Paddington, London\n* ### Senior Account Manager Pacific, Mountain, or Central time zone United States\n* ### Senior Content Manager United Kingdom\n* ### Senior Software Engineer - Runtime Team London, United Kingdom\n* ### Staff Product Manager Runtime Team London, United Kingdom"
+    ]
+   },
+   {
+    "url": "https://poly.ai/careers?gh_jid",
+    "title": "Careers at PolyAI | Help Build the Future of Dialog Agents",
+    "excerpts": [
+     "The Dialog-RSN-1 API is live. New accounts get $100 in free credit for a limited time.\nGet your API key\n\nJoin the conversation.\n\nExplore remote-friendly, flexible opportunities and join our mission to make bad customer service a thing of the past.\nSee open roles\n\nOur values\n\n* Only the best\nWe expect the best from our people, we hire people that expect the best from themselves, and we nurture this drive for excellence.\n\n...\n\nNathan Liu , VP of Deployments, PolyAI\n\nWe're creating a workplace that works for you.\n\n* Work where you want\nWhether you want an office, to work from home, work while traveling or all of the above, we have an option for you.\n* Healthcare for the family\nYour health comes first. We offer medical, dental and mental healthcare for you and your family.\n* Parental support for all\nAccess to comprehensive, personalised support for every path to parenthood - from preconception through to menopause.\n* Learning & leadership development\nWhether you want to become a leader, hone your technical skills or start a new career path, we're here to help.\n\n...\n\nCurrent openings at PolyAI\n\nCreate a job alert\n\nLevel-up your career by having opportunities at PolyAI sent directly to your inbox.\nCreate alert\nOpen positions\n3\n3 open positions\n* ### Senior Account Manager Pacific, Mountain, or Central time zone United States\n* ### Senior Marketing Manager, EMEA United Kingdom\n* ### Staff Product Manager Runtime Team London, United Kingdom"
+    ]
+   },
+   {
+    "url": "https://www.voiceaispace.com/jobs/companies/polyai",
+    "title": "Voice AI Jobs at PolyAI: 10 Open Roles | Voice AI Space",
+    "excerpts": [
+     "Jobs at PolyAI\n\nOpen roles at PolyAI, refreshed daily from their careers page.\nHiring? Get your role listed\nBook a short call and we will list your role on this board.\nGet your role listed\nWorking in voice AI? Add your profile\nA short form, no account needed. We keep a directory of people doing real work in voice, so we know who to point teams to.\nAdd your profile\n\n...\n\nIs PolyAI hiring?\n\nPolyAI has 10 open roles on Voice AI Space as of 23 November 2026.\n* · Every one of them is fully remote.\n* · Roles are based in London (2), Paddington (1).\n* · 4 roles were posted in the last seven days.\n10\nopen roles\nupdated daily\n10 fully remote 4 added this week\n\nWhat is being hired\n\n30%\n20%\n* Sales & Marketing 3 · 30%\n* Customer Success / Support 2 · 20%\n* Engineering 2 · 20%\n* Product 1 · 10%\n* Everything else 2 · 20%\n\nWhere\n\n* London 2\n* Paddington 1\n\nCommon questions\n\nIs PolyAI hiring right now? Yes. PolyAI has 10 open roles listed as of 23 November 2026, of which 10 are fully remote.\nWhere are PolyAI roles based? PolyAI is hiring in London (2), Paddington (1). Roles with no fixed location are listed as remote.\nHiring? Get your role listed\nBook a short call and we will list your role on this board.\nGet your role listed\nWorking in voice AI?"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/polyai/",
+    "title": "PolyAI Careers: 10 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / PolyAI\nCompany\nP\n\nJobs at PolyAI\n\nPolyAI has 10 open roles right now. Most are in Sales & Business Development, Consulting & Solutions and Engineering. Every role here is read from PolyAI’s own careers page and was checked on Nov 22.\nFollow PolyAI Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: PolyAI publishes these jobs on job-boards.eu.greenhouse.io (its hiring system, Greenhouse). Every job below opens its posting there; you apply on that site.\nOpen roles 10\nRemote 0\nState the pay 20%\nOpen 90 days or more 0%\nThis week · ramping up +7 / −1\n✓ Actively hiring 7 roles posted in the last 7 days ✓ Few old postings 0% open 90 days or more What the marks mean\nJobs 10 Tech stack Locations Similar companies Closed 1\n\n...\n\nTech stack at PolyAI\n\nCustomer service LLM Speech AI CRM Generative AI Project management Python AI agents Contact center software Pipeline management\nSkills mentioned most often across its open roles.\nPlaces\n\nWhere PolyAI is hiring\n\n🇬🇧 United Kingdom 7 🇪🇺 Europe 7 🇬🇧 London 3 🇺🇸 United States 3\nOpen roles in each place; a role that lists several places is counted in each.\nEmployers\n\n...\n\nQuestions about jobs at PolyAI\n\nHow many jobs at PolyAI are open right now? There are 10 open jobs at PolyAI on Jobs Every Hour as of Nov 22, 2026. 7 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs PolyAI hiring right now? Yes: 10 open jobs on its own careers page as of Nov 22, 2026; 7 were added in the last seven days and 1 closed. We re-read the page every hour.\nIs it hard to get hired at PolyAI? Levels named in the titles: Senior 3, Lead and above 1. 0 of the 10 open roles are junior roles or internships.\nWhere are PolyAI's jobs located? United Kingdom (7), Europe (7), London (3), United States (3); 0 of its open roles are remote.\nWhere is the official PolyAI careers page? PolyAI publishes its jobs on job-boards.eu.greenhouse.io, through the hiring system Greenhouse. The 10 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from PolyAI is real? Check that the role is on job-boards.eu.greenhouse.io, where PolyAI publishes its openings, and apply only there. A recruiter who writes from an unrelated address, moves the talk to a messenger at once or asks for money or documents before a contract is a warning sign; the job offer safety page lists the checks.\nAre there remote jobs at PolyAI? None of the 10 open jobs at PolyAI are listed as remote at the moment. Remote roles appear here as soon as employers post them.\nHow do I apply for jobs at PolyAI? Open a job and press “Apply on company site”. You go straight to the employer's own careers page and apply there. Jobs Every Hour needs no account and charges nothing for applying.\n\n...\n\n3. The list of jobs itself, shown on your page\n<div data-hrn-jobs=\"company:polyai\" data-limit=\"6\"><a href=\"jobseveryhour.com/companies/polyai/\">Jobs at PolyAI on Jobs Every Hour</a></div>\n<script src=\"jobseveryhour.com/widget.js\" async></script>\nMore widgets and badges\nAsk an AI about Jobs Every Hour: ChatGPT · Claude · Perplexity · Google AI · Grok\n© 2026 Jobs Every Hour. Listings come from companies' official careers pages. You always apply on the employer's own site."
+    ]
+   },
+   {
+    "url": "https://careers.georgian.io/companies/polyai-2-bfd4b821-08af-48ad-a524-a0b5185237b0/jobs/99981498-enterprise-account-executive-u-s-evergreen-role",
+    "title": "Enterprise Account Executive - U.S. (Evergreen Role) @ Polyai | Georgian Job Board",
+    "excerpts": [
+     "Job board\n\nDiscover opportunities across our network.\nSearch jobs Explore companies\nMy job alerts\n\nEnterprise Account Executive - U.S. (Evergreen Role)\n\nPolyai\nPolyai\nSales & Business Development\nUnited States\nPostedon Nov 17, 2026\nApply now\nPolyAI is the Agentic Dialog Platform for building the conversational enterprise, used to build, run, govern, and improve dialog agents at scale.\n\n...\n\nKindly find the Privacy Notice for our recruitment process by following the link here . This document provides important information regarding how we handle your personal data throughout the recruitment journey.\nApply now\nSee more open positions at Polyai\nPowered by Getro.com\nPrivacy policy Cookie policy"
+    ]
+   },
+   {
+    "url": "https://machinelearningjobs.co.uk/jobs/forward-deployed-engineer-agentic-ai-polyai",
+    "title": "Forward Deployed Engineer, Agentic AI - PolyAI - United Kingdom | Machine Learning Jobs",
+    "excerpts": [
+     "3. Forward Deployed Engineer, Agentic AI\n\nForward Deployed Engineer, Agentic AI\n\nPolyAI\nUnited Kingdom\nLast week\nApply now\nHybrid Mid\nWork Location Hybrid\nSeniority Mid\nPosted 10 Nov 2026 (Last week)\n\nBenefits\n\nParticipation in the company's employee share options plan Tenure-Based PTO: 25 holidays on joining, plus 1 day after 2 years of service, then 1 day each year until capped at 32 holidays Flexible working from home policy Work from outside of the UK for up to 6 months each year TELUS Health EAP 24/7 Enhanced parental leave Bike2Work scheme Annual learning and development allowance One-off WFH allowance when you join (e.g. noise-cancelling headphones or a comfortable desk chair) Company-funded fertility and family-forming programmes Menopause care programme with Maven Private healthcare and dental cover Discounts on gym members and relaxation apps Access to a range of mental health programs Sabbatical Program: 5-week paid sabbatical available after 5 years of employment\nShare\nSave job\nCreate job alert\nApply now\nWork Location Hybrid\nSeniority Mid\nPosted 10 Nov 2026 (Last week)\n\n...\n\nnoise-cancelling headphones or a comfortable desk chair) Company-funded fertility and family-forming programmes Menopause care programme with Maven Private healthcare and dental cover Discounts on gym members and relaxation apps Access to a range of mental health programs Sabbatical Program: 5-week paid sabbatical available after 5 years of employment\nShare\nSave job\nCreate job alert\nApply now\nPolyAI is the Agentic Dialog Platform for building the conversational enterprise, used to build, run, govern, and improve dialog agents at scale. Powered by Raven, a proprietary dialog model trained on more than a billion enterprise conversations, PolyAI agents are built for complexity, open at every layer, and sovereign by design. PolyAI serves hundreds of enterprises across 75 languages and 25 countries, including Metro Bank, Marriott, PG&E, and UniCredit.\n\nThe role\n\n...\n\n* Regulated industries such as healthcare, utilities or financial services.\n* Go or C++, or high-throughput real-time systems.\n\nWhy PolyAI\n\n* Voice is the hard channel, and it's all we do. Real-time, interruptible, noisy, on phone lines built decades ago. Doing it well at enterprise scale is a moat, and you will learn things here you can't learn anywhere else.\n\n...\n\nKindly find the Privacy Notice for our recruitment process by following the link here. This document provides important information regarding how we handle your personal data throughout the recruitment journey.\nApply now\nForward Deployed Engineer, Agentic AI\nPolyAI\nApply now\nHiring for a similar ML role?\nList your job on Machine Learning Jobs from £99 — live in hours, in front of active candidates.\nPost a job Learn more →\n\n...\n\nCohere · London\nDV clearance\nDV clearance 4 months ago\nDatabricks logo\n\nForward Deployed Engineer\n\nDatabricks · London\n3 weeks ago\n\nForward Deployed Engineer\n\nAnthropic · London · £225,000 – £255,000 pa\nVisa sponsorship\nVisa sponsorship 2 months ago\n\nIndustry Insights\n\nDiscover insightful articles, industry insights, expert tips, and curated resources.\nOct 30, 2026\nJobs"
+    ]
+   },
+   {
+    "url": "https://jobs-radar.com/en/job/senior-content-manager-at-polyai-d1b4e7",
+    "title": "Senior Content Manager at PolyAI · Canada · JobsRadar",
+    "excerpts": [
+     "Jobs › Companies › PolyAI › Senior Content Manager\nPolyAI\nPolyAI\nView company page on JobsRadar\n\nSenior Content Manager at PolyAI · Canada\n\nApply now\nUpdated 8h ago\nWorkplace type Onsite\nEmployment type Full-time\nSeniority Senior\nSkills LLM\nLocation Canada\nOffices Canada\nTeam Marketing\nPosted Nov 23, 2026 · updated 8h ago\nShare\nReport a problem\nWhat's wrong with this job?\nWorkplace type is wrong Employment type is wrong Skills are wrong Seniority is wrong Job is closed or the apply link is broken Spam or scam\n\nAbout this Senior Content Manager role at PolyAI\n\nPolyAI · Onsite · Canada\nPolyAI is the Agentic Dialog Platform for building the conversational enterprise, used to build, run, govern, and improve dialog agents at scale. Powered by Raven, a proprietary dialog model trained on more than a billion enterprise conversations, PolyAI agents are built for complexity, open at every layer, and sovereign by design. PolyAI serves hundreds of enterprises across 75 languages and 25 countries, including Metro Bank, Marriott, PG&E, and UniCredit.\nPolyAI is hiring a Senior Content Manager to own what we publish and how people find it. You will set the content strategy and write a good share of it yourself. You will also build the systems that let a small team publish at the pace of a much larger one.\n\n...\n\n(Evergreen Role) PolyAI ⚡ Apply early United Kingdom Onsite ● New 👁 Seen ✓ Applied 1w ago\nSee all jobs at PolyAI →\nExplore: All jobs in Canada\nApply now\nJobsRadar Jobs Radar\nReal jobs, straight from the source, updated daily\n   \n\nFind jobs\n\n* Jobs\n* Browse\n* Today\n* Worldwide\n* AI Training\n* Companies\n\nInsights\n\n* Salaries\n* Hiring data\n* Blog\n\nCompany"
+    ]
+   },
+   {
+    "url": "https://startup.jobs/company/polyai-company",
+    "title": "PolyAI Jobs (November 2026)",
+    "excerpts": [
+     "PolyAI\n\nPolyAI\n\nHiring for 11 positions\n\nPolyAI automates customer service with lifelike voice assistants that empower customers to steer conversations, providing a level of engagement that matches or exceeds human agents. Our platform is designed for businesses looking to enhance their service operations by automating complex customer interactions, making it a go-to solution for leading enterprises seeking to innovate their customer support practices.\nRead more\nReport this company\nWorkplace\nOn-site Remote Hybrid Job type\nFull-Time Part-Time Internship Contractor Salary Anytime\nLast 24 hours Last 7 days Last 30 days Anytime Experience\nExperience 0–1 years 1–3 years 3–6 years 6+ years\nSearch by Algolia\nNo jobs found\nTry different keywords or remove some filters.\nOr create a free account and we’ll email you when new jobs match what you’re looking for.\nCreate a free account\nSearching\nShow more results\nPolyAI\nSenior Content Manager\nPolyAI ·\nCanada\nRemote\n· 2026-11-23 17:51:28 UTC New\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nPolyAI\nSenior Content Manager\nPolyAI ·\nUnited Kingdom\n· 2026-11-20 18:13:38 UTC\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nPolyAI\nPeople & Workplace Coordinator\nPolyAI ·\nLondon , United Kingdom\n· 2026-11-20 12:45:10 UTC\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nPolyAI\nDeployment Strategist (Must be in U.K.)"
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/poly-ai",
+    "title": "Poly AI jobs — 10 open roles",
+    "excerpts": [
+     "Home / Companies / Poly AI\nEmployer\n\nJobs at Poly AI\n\nMarketing and writing 10 open roles board last read November 22, 2026\n* \n\nSenior Content Manager\n\njob-boards.eu.greenhouse.io United Kingdom Yesterday\n* \n\nPeople & Workplace Coordinator\n\njob-boards.eu.greenhouse.io Paddington, London 2 days ago\n* \n\nSenior Account Manager (Pacific, Mountain, or Central time zone)\n\njob-boards.eu.greenhouse.io United States $210,000–$230,000 2 days ago\n* \n\nDeployment Strategist (Must be based in U.S.)\n\njob-boards.eu.greenhouse.io United States $150,000–$200,000 2 days ago\n* \n\nDeployment Strategist (Must be in U.K.)\n\njob-boards.eu.greenhouse.io United Kingdom 3 days ago\n*\n\n...\n\njob-boards.eu.greenhouse.io London, United Kingdom 6 days ago\n* \n\nForward Deployed Engineer, Agentic AI\n\njob-boards.eu.greenhouse.io United Kingdom 11 days ago\n\nSearch every one of these at once\n\nDescribe the job you want in one sentence. We read these boards live, rank every match against what you wrote, and you keep the good ones on a board you track.\nTry a search\njob-boards .io\nOpenings are pulled from public company job-board APIs. Companies · FAQ · Privacy · Terms"
+    ]
+   },
+   {
+    "url": "https://careers.georgian.io/companies/polyai-2-bfd4b821-08af-48ad-a524-a0b5185237b0/jobs/100483818-senior-content-manager",
+    "title": "Senior Content Manager @ Polyai | Georgian Job Board",
+    "excerpts": [
+     "Job board\n\nDiscover opportunities across our network.\nSearch jobs Explore companies\nMy job alerts\n\nSenior Content Manager\n\nPolyai\nPolyai\nMarketing & Communications\nUnited Kingdom\nPostedon Nov 21, 2026\nApply now\nPolyAI is the Agentic Dialog Platform for building the conversational enterprise, used to build, run, govern, and improve dialog agents at scale. Powered by Raven, a proprietary dialog model trained on more than a billion enterprise conversations, PolyAI agents are built for complexity, open at every layer, and sovereign by design. PolyAI serves hundreds of enterprises across 75 languages and 25 countries, including Metro Bank, Marriott, PG&E, and UniCredit.\nPolyAI is hiring a Senior Content Manager to own what we publish and how people find it. You will set the content strategy and write a good share of it yourself. You will also build the systems that let a small team publish at the pace of a much larger one.\n\n...\n\nWe celebrate diversity and are committed to creating an inclusive environment for all employees. All employment decisions at PolyAI will be based on the business needs without attention to ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, neurodiversity status or disability status. \nKindly find the Privacy Notice for our recruitment process by following the link here . This document provides important information regarding how we handle your personal data throughout the recruitment journey.\nApply now\nSee more open positions at Polyai\nPowered by Getro.com\nPrivacy policy Cookie policy"
+    ]
+   }
+  ],
+  "decision_id": "decisions_66c56419fe986220e7ae794aa3cf3f01"
+ }
+}

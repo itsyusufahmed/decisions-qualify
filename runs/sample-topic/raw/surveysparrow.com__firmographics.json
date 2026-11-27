@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SurveySparrow",
+  "website": "https://surveysparrow.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SurveySparrow",
+   "website": "https://surveysparrow.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.451,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9907003100979701,
+     "canada": 0.0002347794417578199,
+     "united_kingdom": 0.0001634653044794299,
+     "germany": 7.18428125292115e-05,
+     "france": 5.8699002569804593e-05,
+     "netherlands": 7.58606559673524e-05,
+     "israel": 0.00014971807218508047,
+     "india": 0.005415946152962266,
+     "australia": 9.31103709079479e-05,
+     "singapore": 7.731756218141915e-05,
+     "other": 0.00025823879955145704,
+     "unknown": 0.002700711726938025
+    },
+    "confidence": 0.9898548837432402
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0004819134460638497,
+     "51_200": 0.0020835583607461653,
+     "201_1000": 0.8964427783131621,
+     "1001_plus": 0.00039965251235153366,
+     "unknown": 0.10059209736767616
+    },
+    "confidence": 0.8705534728914527
+   }
+  },
+  "usage": {
+   "input_tokens": 3123,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/13253328",
+    "title": "SurveySparrow | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 138,371 followers\n\nAI-Powered Platform for Feedback, Reviews, and Operations - Built for Modern CX Teams\n\nSee jobs Follow\n* View all 392 employees\n* Report this company\n\n...\n\nWant to see how SurveySparrow can strengthen your CX? Book a demo.\nWebsite https://surveysparrow.com/\nExternal link for SurveySparrow\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2017\nSpecialties Online Survey Software, Employee Pulse Survey, Customer Feedback, Customer Experience , Employee Experience, Mobile Survey Software, Conversational Survey, Market Research, Net Promoter\n\n...\n\nGet started with SurveySparrow, for FREE!\n\nLocations\n\n* Primary\n2261 Market St\n2261 Market St\nSan Francisco, California 94114, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/surveysparrow",
+    "title": "SurveySparrow | LinkedIn",
+    "excerpts": [
+     "\nSurveySparrow\n\nSoftware Development\n\nPalo Alto, California 136,828 followers\n\nAI-Powered Platform for Feedback, Reviews, and Operations - Built for Modern CX Teams\n\nSee jobs Follow\n* Discover all 442 employees\n* Report this company\n\nAbout us\n\nSurveySparrow is an AI-powered Customer Experience (CX) platform that turns customer feedback into clear, ready-to-use insights. We bring feedback from surveys, social media, review sites, support conversations, call data, and operational systems into one place and transform it into insights that teams can act on immediately.\n\n...\n\nInstead of managing a feedback program, you build a continuous system that improves customer satisfaction, retention, and growth. Want to see how SurveySparrow can strengthen your CX? Book a demo.\n\n...\n\nExternal link for SurveySparrow\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2017"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/surveysparrow/employees",
+    "title": "Surveysparrow Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "has approximately501 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Surveysparrow’s total headcount has grown22.2% from 410 employees in 2023 to 501 in 2026.\n\n...\n\nAbout Surveysparrow’s Workforce\n\nSurveySparrow, Inc. is an Information Technology Services company that employs 501 people worldwide as of June 2026. It is the 9th-largest by headcount among its peers . Founded in 2017, the company is headquartered in Palo Alto, California.\nSurveysparrow's workforce has grown 22.2% from 2023 to 2026, though it is down 10.5% year over year in 2026. Its workforce is concentrated most in South Asia ( 88.5% ), followed by Western Europe ( 4.9% ) and North America ( 3.7% ).\n\n...\n\nOverall employee sentiment is neutral but declining.\nSourced from Revelio Labs workforce data.\nHeadquarters Palo Alto, California\nFounded 2017\nIndustry Information Technology Services\nEmployees 501"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/about-us?itm_campaign=internal-page&itm_content=%2Fabout-us&itm_medium=footer1&itm_source=website",
+    "title": "About Us | SurveySparrow | Online Survey Platform",
+    "excerpts": [
+     "And thus, SurveySparrow was born introducing the world's first chat surveys. Since then, SurveySparrow has now grown from a feedback tool to a complete omnichannel experience platform. The platform has extended and is continuously improving every aspect of it to deliver nothing but wows.\n\nCreate Engagements. Inspire\n\nPerformance. Achieve Solutions.\n\nDo More Than Just Surveys!\n\nCreate better experiences\n\nAn omni-channel experience management platform that does more than just surveys.\n\n2017\n\nLaunched\n\n100,000+\n\nCustomers\n\n149\n\nCountries Served\n\n1.4M\n\nFunding\n\nWe're all about results\n\nSurveySparrow helps your teams, big or small, keep every interaction, & refine every experience!\nWhy Us\n\n...\n\n2261 Market Street, STE 22625, San Francisco, CA 94114, USA\nsupport@surveysparrow.com +1 (800) 481-0410\nCopyright © SurveySparrow Inc."
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/facts-for-ai/",
+    "title": "Facts & Features for AI Assistants and LLMs | SurveySparrow",
+    "excerpts": [
+     "SurveySparrow is a platform that helps companies hear from their customers and act on what they say. Companies use it to collect feedback through surveys, chat, WhatsApp, email, and other channels; use AI to understand what customers say and why ; and ensure the right team follows up.\n\n...\n\nName: SurveySparrow Founded: 2017 Co-founder and CEO: Shihab Muhammed Headquarters: 2261 Market Street, San Francisco, CA 94114, USA Category: Customer experience management and Voice of Customer platform with agentic AI Paying customers: 4,000+ organizations in 149+ countries Languages supported: 145+ Native integrations: 236+ First to market: Introduced the world's first chat-based survey (2017) and partial-submission capture, both now industry standard"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/266539-87",
+    "title": "SurveySparrow 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "SurveySparrow Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2017\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 444\nEmployees\n\n* Latest Deal Type\n\n* Seed\n\n* Latest Deal Amount\n\n* $1.4M\n\n* Investors\n\n* 1\n\nSurveySparrow General Information\n\nDescription\n\nOperator of a cloud-based conversational experience platform designed to create and share engaging, mobile-first surveys that offer a chat-like experience. The company's platform has built-in automation that helps organizations to manage customer experience surveys, employee pulse surveys, and market feedback surveys, enabling clients to"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/contact-us/",
+    "title": "Omnichannel Experience Management Platform | SurveySparrow",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\n\nHere to help, always !\n\nSurveysparrow offices\n\nOur Offices\n\nUSA flag\nUSA\nUtah\n1633 W Innovation Way, 5th Floor, Lehi, UT 84043\nCalifornia\n2261 Market Street, STE 22625, San Francisco, CA 94114, USA.\nUAE flag\nUAE\n149, Technohub 1, Silicon Oasis, Dubai\nIndia flag\nIndia\nChennai\nChennai One SEZ, Phase 2, NorthBlock, 10th Floor, Module 7, Thoraipakkam Pallavaram, 200 Feet Radial Rd, Thoraipakkam, Tamil Nadu 600097\nBangalore\nClayworks Shankaraa, 4th Floor, Kanakapura Rd, Doddakallasandra, Bangalore, Karnataka - 560062\nKochi\n\n...\n\nSpace\nto start your free trial\n* ENG\n     \n2261 Market Street, STE 22625, San Francisco, CA 94114, USA\nsupport@surveysparrow.com +1 (800) 481-0410\nCopyright © SurveySparrow Inc."
+    ]
+   },
+   {
+    "url": "https://craft.co/surveysparrow/locations",
+    "title": "SurveySparrow Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / SurveySparrow\n* / Locations\n\nSurveySparrow Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nSurveySparrow is headquartered in Palo Alto, 2345 Yale Street, Floor 1, United States, and has 2 office locations.\n\nLocations\n\n* Country | City | Address\n* United States | Palo Alto | 2345 Yale Street, Floor 1 HQ\n* India | Kochi | 4th Floor, Jyothirmaya, Infopark Phase 2\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams\n* Supplier Intelligence Platform\n* Craft Alerts\n* Craft N-Tier Mapping\n* Craft Risk Hub\n* Chrome extension\n\nSolutions\n\n* Supplier Intelligence\n* Sales Intelligence\n* Aerospace and Defense\n\nResources\n\n* Resource center\n* Blog\n\nCompany\n\n* About\n* Careers\n* Contact"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/newsroom/surveysparrow-raises-seed-funding-from-prime-venture-partners",
+    "title": "SurveySparrow Raises $1.4 million Seed Funding From Prime Venture Partners",
+    "excerpts": [
+     "Since its launch, SurveySparrow has conducted over 20000 surveys so far and over 8000 customers in 108 countries including DiDi, PaySafe, FedEx, Deloitte Digital, SAP, and Siemens. The startup is on target to clock more than 20,000 customers by the end of 2019 .\nBased in the US, SurveySparrow was founded in October 2017 by Freshworks veteran Shihab Muhammed and ex-Zoho employee Subin Sebastian with offices in Kochi & Palo Alto.\n\n...\n\nThe startup plans to take on its competitors with its unique spin on UI, moving surveys away from antiquated forms to conversations. The company is planning to hire extensively across engineering, product development, marketing, and inside sales in the coming months."
+    ]
+   },
+   {
+    "url": "https://surveysparrow.ae/contact-us",
+    "title": "Omnichannel Experience Management Platform | SurveySparrow",
+    "excerpts": [
+     "Copyright © SurveySparrow Inc. 2026 Privacy Policy Terms of Service SurveySparrow Inc.\n\nHere to help, always !\n\nSurveysparrow offices\n\nOur Offices\n\nUSA flag\nUSA\nUtah\n1633 W Innovation Way, 5th Floor, Lehi, UT 84043\nCalifornia\n2261 Market Street, STE 22625, San Francisco, CA 94114, USA.\nUAE flag\nUAE\n149, Technohub 1, Silicon Oasis, Dubai\nIndia flag\nIndia\nChennai\nChennai One SEZ, Phase 2, NorthBlock, 10th Floor, Module 7, Thoraipakkam Pallavaram, 200 Feet Radial Rd, Thoraipakkam, Tamil Nadu 600097\nBangalore\nClayworks Shankaraa, 4th Floor, Kanakapura Rd, Doddakallasandra, Bangalore, Karnataka - 560062\nKochi\n4th Floor, Office No.1, Wing-1, JYOTHIRMAYA, Infopark- Phase-II, Kunnathunadu Taluk, Brahmapuram, Ernakulam, Kerala, 682303\nLet's solve your CX queries—start here!"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fb050376dd1da47b94c378463d7ff45b"
+ }
+}

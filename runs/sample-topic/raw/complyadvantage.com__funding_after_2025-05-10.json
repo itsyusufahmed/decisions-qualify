@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "ComplyAdvantage",
+  "website": "https://complyadvantage.com",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "ComplyAdvantage",
+   "website": "https://complyadvantage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9423978433487014
+   }
+  },
+  "usage": {
+   "input_tokens": 3225,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://pitchbook.com/profiles/company/108421-12",
+    "title": "ComplyAdvantage 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Learn more\n\nComplyAdvantage Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 7. Debt - General | 19-May-2025 | $16.8M |  |  | Completed | Generating Revenue\n* 6.\n\n...\n\nLater Stage VC (Series C) | 20-May-2021 |  |  |  | Completed | Generating Revenue\n* 3. Later Stage VC (Series B) | 30-Jan-2019 |  |  |  | Completed | Generating Revenue\n* 2. Early Stage VC (Series A) | 13-Oct-2016 | $10.6M | $11.4M |  | Completed | Generating Revenue\n* 1. Seed Round | 11-May-2015 | $787K | $787K |  | Completed | Generating Revenue\n\n...\n\nComplyAdvantage’s most recent"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/complyadvantage-london-gb/fundraising",
+    "title": "ComplyAdvantage Funding History, Valuation and Investors ...",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<ComplyAdvantage logo>\n\nComplyAdvantage\n\nComplyAdvantage sells financial-crime screening and monitoring software to regulated businesses.\nwebsite instagram\nlinkedin\ntwitter\nyoutube\n* Founded\n* 2014\n* HQ\n* London, GB ![](https://aventure.vc/images/flags/1.6.20/GB.svg?dpl=e0ea835022cb)United Kingdom\nDisclosed Funding$108 million\nLast Deal Details$20 millionSeries C\nCurrent Valuation$141,000,000Post-money\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date | Post-Money Valuation | Investors\n* Series C | May 2021 | View Series C details: $20,000,000 | $108,000,000 | - | 1\n* Series C | July 2020 | View Series C details: $50,000,000 | $88,000,000 | $141,000,000 | 4\n* Series B | January 2019 | View Series B details: $30,000,000 | $38,000,000 | - | 5\n* Series A | October 2016 | View Series A details: $8,000,000 | $8,000,000 | - | 2\n\nInvestors"
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/complyadvantage",
+    "title": "ComplyAdvantage funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "1. Companies\n2. ComplyAdvantage\nComplyAdvantage logo\nSeries C\n\nWho invested in ComplyAdvantage\n\nA Series C startup, working in AI, backed by 4 investors.\nFollow Contact\n    Copy link Link copied\nTop investors\nIndex Ventures logo Goldman Sachs logo Balderton Capital logo Goldman Sachs Assetmanagement logo\nFunding summary Updated 22 Nov 2026\n$20M raised across 1 round since 2021, from 1 source\nLatest round Series C, $20M May 2021\nInvestors 4\nSee who backed them ↓\n\nThe rounds\n\n1. May 2021\nSeries C $20M\n* Index Ventures logo Index Ventures\n* Goldman Sachs logo Goldman Sachs\n\n...\n\nComplyAdvantage's investors include Index Ventures, Goldman Sachs, Balderton Capital and Goldman Sachs Assetmanagement.\n\nQ How much has ComplyAdvantage raised?\n\nComplyAdvantage has raised $20M across 1 round since 2021.\n\nQ When did ComplyAdvantage last raise?\n\nComplyAdvantage's most recent round was a Series C of $20M in May 2021.\n\nQ What was ComplyAdvantage's biggest round?"
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/complyadvantage.com/scorecard.pdf?v=1kda1nw",
+    "title": "ComplyAdvantage: Present of AI Spotlight Scorecard",
+    "excerpts": [
+     "PRESENT OF AI SPOTLIGHT: EDITORIAL\n\nComplyAdvantage\n\nPer the company, ComplyAdvantage provides AI-driven financial crime risk data and detection technology for anti-money laundering and fraud compliance.\n\n...\n\nAI is central to the main workflow: the company states that its agentic workflows use agentic AI to autonomously resolve up to 85% of routine alerts while maintaining total regulatory defensibility, and its Mesh platform is described as AI-native. This indicates AI is deeply integrated into the core product.\n04 Market Size\n\n...\n\nComplyAdvantage | Present of AI Spotlight Scorecard | presentofai.com | 2026-11-22 1 / 2\n07 Traction\nTraction rests on 14 named customers, including Monex, Inpay, Mama Money, HitPay; and a Series C extension reported by Business Wire in May 2021, per the sources linked.\n08 Go-to-Market\nEvidenced channels: public pricing, self-serve sign-up, a partner or marketplace channel (Google Cloud and Amazon Web Services marketplaces), named customers, per the sources linked."
+    ]
+   },
+   {
+    "url": "https://www.fundingspotter.com/news/ivxs-uk-2025",
+    "title": "ComplyAdvantage secures £23.1k in new funding round | Funding Spotter",
+    "excerpts": [
+     "More on IVXS UK LIMITED Funding rounds · Shareholders · Filing history · Accounts Open profile in database →\n\nComplyAdvantage secures £23.1k in new funding round\n\nPublished 25 May 2026\nFinTech SaaS London Growth\nCloud-based Anti-Money Laundering (AML) specialist ComplyAdvantage has secured £23.1k in its latest funding round. The company, which is the trading name for London-based Ivxs Uk Limited, provides a SaaS-based risk intelligence platform designed to help financial institutions manage financial crime risk.\n\n...\n\nAccording to its latest financial accounts for the year ended 31 March 2025, ComplyAdvantage generated revenue of £47.4m.\n\n...\n\nOther recent funding includes a £23.7k round in January 2025 and a £23.5k round in January 2024. The company also raised growth capital of £38.2k in July 2023 and £134.5k in January 2023."
+    ]
+   },
+   {
+    "url": "http://complyadvantage.com/about-us",
+    "title": "About Us",
+    "excerpts": [
+     "* Company\n  + [Company](http://complyadvantage.com/about-us/)\n  \n  Behind our AI-driven platform is a team reshaping how enterprises fight financial crime. Explore who we are, what’s new, and how to connect.\n\n...\n\nMeet our leaders\n\nCharles Delingpole\nFounder & Executive Chairman\nCharles is a technology entrepreneur, and our founder and Executive Chairman. He has extensive executive experience in financial services across the U.S., Europe, and Asia. Previously he was the Co-Founder and CEO of MarketFinance, a business finance company that has raised over $59m in funding. Before that, he was an investment banker at J.P. Morgan Cazenove. When he was 16, Charles founded the world’s largest student discussion forum.\nVatsa Narasimha\nChief Executive Officer\n\n...\n\nComplyAdvantage integrates real-time payment screening into its AI-native Mesh platform to combat global sanctions risk\n\nFinancial crime Knowledge & training\nPublished 19 March 2026"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/complyadvantage",
+    "title": "ComplyAdvantage — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "FinCrime compliance re-engineered for the age of AI.\nSave\nFollow\nComplyAdvantage is an artificial intelligence company in London, United Kingdom, founded in 2014. It has raised $110.9M across 6 rounds, most recently a Venture Round in September 2024.\nArtificial Intelligence Cybersecurity Fintech\nShare Claim or update this profile Report data issue\nHeadquarters London, England\nEmployees 201–500\nFounded 2014\nBusiness Model B2B\nWebsite complyadvantage.com\nTotal Funding $110.9M\nLast Round Venture Round Sep 2024\nRounds 6\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\n\n...\n\nData from Indexed.vc · Updated November 20, 2026 · Cite\nVenture Round Venture Round Sep 2024\nSep 2024\n\n5 moreevents\n\n* Extension Round 2021 1 investor\n* Series C 2020 3 investors\n* Series B 2019"
+    ]
+   },
+   {
+    "url": "https://capitalatlas.ai/startups/complyadvantage",
+    "title": "ComplyAdvantage investors and funding rounds | Capital Atlas",
+    "excerpts": [
+     "Startups / Software / ComplyAdvantage\nComplyAdvantage logo\n\nComplyAdvantage\n\nSoftware Series C London, UK · complyadvantage.com\nSee the investors Find investors for my raise\nLatest round Series C\n\n...\n\nThe company generates revenue based on a subscription model and charges USD 99 for the Starter plan.\n\nWho invested in ComplyAdvantage\n\n3 investors across 3 rounds\n\n...\n\nWebsite\nWork email Sign up for free\n\nFunding rounds\n\n1. Series C\nJul 17, 2020\nAmount\n$63M\nInvestors\nLocked\n2. Series B\nDec 27, 2018\nAmount\n$27M\nInvestors\nLocked\n3. Series A\nMar 7, 2016\nAmount\n$8.3M\n\n...\n\nWho invested in ComplyAdvantage?\nComplyAdvantage has 3 investors on record across 3 venture rounds. Sign up free to see every VC on the cap table and the rounds they joined. How much funding has ComplyAdvantage raised?\n\n...\n\nComplyAdvantage's most recent round on record is a Series C, in Jul 2020. What does ComplyAdvantage do?"
+    ]
+   },
+   {
+    "url": "https://buildersinfintech.ai/companies/complyadvantage",
+    "title": "ComplyAdvantage — Fintech company | Builders in Fintech",
+    "excerpts": [
+     "ComplyAdvantage is a company based in United Kingdom. Builders in Fintech has recorded 3 equity rounds for ComplyAdvantage, most recently a series c round of $70M on 20 May 2021.\nUnited Kingdom Website\nAdded · 1 October 2026\nFounder of ComplyAdvantage? Pitch us\nAlso an investor → view investor profile\nCountry\nUnited Kingdom\nWebsite\ncomplyadvantage.com\nProducts\n\n...\n\n$78.2M + €26M · equity rounds with a stated amount\nLast round\nSeries C · $70M · 20 May 2021\nInvestors\nFinoa\n\nSummary from Builders in Fintech data\n\n...\n\nIt has raised 3 rounds on Builders in Fintech, most recently a Series C of $70M announced in May 2021. It appears as an investor in 1 round, including Vyne; the most recent was Vyne in September 2021. Builders in Fintech has published 1 news item about it, most recently \"Dig Ventures closes a $120M Fund III to back Europe's AI infrastructure startups\" (1 Oct 2026).\nUpdated 21 November 2026"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/complyadvantage",
+    "title": "ComplyAdvantage company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Save\nComplyAdvantage is the financial industry’s leading source of AI-driven financial crime risk data and detection technology.\nHQ location\nLondon, United Kingdom\nWebsite\ncomplyadvantage.com\nLaunch date\nFeb 2014\nEmployees\n501-1000people\nEnterprise value\n$250m\nCompany register number\n08964733\nRecent deals\n* Golden\n\n...\n\n* Date | Investors | Amount | Round\n* Oct 2016 * | * Balderton Capital | $8.2m | Series A\n* Jan 2019 | * Balderton Capital\n* * Index Ventures | $30.0m | Series B\n* Mar 2020 | * Tech Nation | N/A | Support Program\n* Jul 2020 | * Balderton Capital\n* Index Ventures\n* * Ontario Teachers’ Pension Plan | $50.0m | Series C\n* May 2021 | * Goldman Sachs | $20.0m Valuation:$250m 12.6x EV/Revenue -11.0x EV/EBITDA | Series C\n* Total Funding |  | 000k | \nUpgrade to view funding data\nUpgrade plan\nFinancials\nEstimates*"
+    ]
+   }
+  ],
+  "decision_id": "decisions_818b1a0888668b585e80be20b46d3377"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Owl.co",
+  "website": "https://owl.co",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Owl.co",
+   "website": "https://owl.co",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.474,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.035330814170207524
+   }
+  },
+  "usage": {
+   "input_tokens": 2476,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://owl.co/products",
+    "title": "Owl: The products",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\n01 The platform\n\nOne AI platform for the entire claim file.\n\nOwl is four products with a single job — turning every document, signal, and record in the claim into structured, cited evidence your team can act on. Built for insurance.\n\n...\n\n3 Prior loss history shows two claims in the trailing 14 months, flagged for SIU review. 5\nDate\nApr 19\n0.99\nSeverity\n$48k\n0.94\nLiability\n70 / 30\n0.88\nSubro\nHigh\n0.87\n0.0 B\nclaim pages read\n0.0 M\nexaminer questions answered\n0.0 M\nclaimant records enriched\n0.0 M\neligibility insights delivered\n02 The products\n\nAI products, agnostic to line and lifecycle.\n\nEach product is built for insurance and indifferent to the rest.\n\n...\n\n3.2B Claim documents read Explore Vision\nOwl Signal It watches what the file alone cannot show. 9.2M Eligibility insights delivered Explore Signal\nOwl Assist It has read every page. Ask it anything. 47.6M Examiner questions answered Explore Assist"
+    ]
+   },
+   {
+    "url": "https://owl.co/about",
+    "title": "About | Mission and Philosophy",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\n01 About Owl\n\nWe built Owl for the person on the other end of the file.\n\nEvery year, tens of millions of people file an insurance claim on the worst day of their year, and then they wait. Behind every claim is a file of 800 to 2,400 pages no single examiner can read in full. Owl is the company that decided that wait is the problem worth solving.\n02 In production\n0.0 M\nclaimants helped in 2025\n0.0 B\nclaim pages read\n0\ncarriers in production\n0\ndays saved per file, median\n01 Our mission\n\nWe Strive to Provide Knowledge\n\nWith every claim, insurers have the possibility to make a positive difference in someone’s life.We aim to liberate claims teams with intelligence so they can do their best work helping claimants and you can build a human-first future for insurance."
+    ]
+   },
+   {
+    "url": "https://owl.co/",
+    "title": "Owl.co | Enterprise AI Solutions for Insurance Claims",
+    "excerpts": [
+     "Enterprise AI Solutions\n\nHuman-Centric\n\nAI for Insurance Claims\nUtilize AI that fuels creativity, empowers human ingenuity, and liberates insurance teams to act with accuracy, speed, and compassion.\nBook Demo\n     \n\nTransform Data into Decisions\n\nTackle Complexity with Claims Intelligence\n\nRedefine the claims process with adaptive and evidence-driven knowledge from AI that's accountable, effective, and ethical.\nLearn More\n\nSupercharge Your Claims Team\n\nOwlVision\n\nReview Documents at Scale\n\nAdvanced document-processing technology that quickly extracts critical claim data from medical documents, legal papers, and more—with precision.\nLearn More\nOwlAssist\n\nInvestigate Any Detail\n\nGenerative technology that summarizes document information, answers custom queries, and builds comprehensive reports at your fingertips.\nLearn More\nOwlSignal\n\nGet Actionable Insights"
+    ]
+   },
+   {
+    "url": "https://www.owl.co/owlassist",
+    "title": "OwlAssist | Generative AI for Claims Processing | Owl.co",
+    "excerpts": [
+     "Owl Labs Inc.\nSolutions\nWhy Owl.co\nCompany\nResources\nBook Demo\nOwlAssist\n\nResearch Claims Like a Superhero\n\nOwlAssist unravels complex details and generates helpful resources to free claims, fraud, and legal teams from tedious tasks and unleash their creativity.\n\nAn AI Assistant That Unlocks Human Potential\n\nConversational Research\n\nAsk questions to generative AI that adapts to human feedback & relevant data and uncover information updated in real time to make accurate & fast decisions.\n\nPersonalized Overview\n\nSave custom query responses as widgets on claimant profiles to quickly review automatically updated details unique to a particular claim.\n\nNon-Textual Responses\n\nAsk AI for charts, tables, files, images, or rich text of medical appointments, legal conditions, workplace information, and more to free up time for creative decision-making."
+    ]
+   },
+   {
+    "url": "https://owl.co/about?sa=X&ved=2ahUKEwip2t-6iOKSAxWZEFkFHfk6JsgQwgUoA3oECBAQEg",
+    "title": "About | Mission and Philosophy | Owl.co",
+    "excerpts": [
+     "Empowering Insurance Teams\n\nOwl.co is a forward-thinking AI company committed to helping claims leaders transform insurance.\nOur technology equips insurers with human-first intelligence for ethical, informed, and swift decisions.\nOur Mission\n\nWe Strive to Provide Knowledge\n\nWith every claim, insurers have the possibility to make a positive difference in someone’s life.\nWe aim to liberate claims teams with intelligence so they can do their best work helping claimants and you can build a human-first future for insurance.\nOur Philosophy\n\nWe Care About Truth\n\nWith clarity and knowledge, insurers have the confidence they need to make impactful claims decisions.\nWe believe insurance should be powered by truth, not guesswork. Our AI enables accountability and fairness so insurers have the right data at the right time to act decisively.\n\nWhere We Work"
+    ]
+   },
+   {
+    "url": "https://owl.co/terms",
+    "title": "Terms and Conditions",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\nLegal Terms of Use\n\nTerms of Use\n\nLast updated\nApril 2, 2026\nVersion\n3.0\nThese terms govern access to owl.co and to Owl’s products. For enterprise customers, a signed Master Subscription Agreement and its order forms control over anything below; these Terms fill the gaps and govern general website use.\nOn this page\n01 Acceptance of terms 02 Definitions 03 Use of the Services 04 Accounts and security 05 Acceptable use 06 Customer Data and outputs 07 Intellectual property 08 Confidentiality 09 Fees 10 Disclaimers\n\n...\n\nAccess for enterprise customers is governed by the fees in the applicable order form. Unless stated otherwise, fees are non-refundable, exclusive of taxes, and due per the order form’s payment terms. The public website is provided free of charge.\n10\n\nDisclaimers\n\nThe Services assist human reviewers; they do not provide legal, medical, or actuarial advice and do not issue claim determinations."
+    ]
+   },
+   {
+    "url": "https://owl.co/documentation",
+    "title": "Documentation, Owl",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\nDocumentation\n\nBuild on Owl.\n\nEverything your team needs to deploy Owl on your claims systems: concepts, API reference, integrations, and the security model behind it.\n01 Documentation\n\nStart where you are.\n\nEight categories, from the first connection to the model cards behind every output. Pick the one that matches the question in front of you.\n01\n\nGetting started\n\nProvision your single-tenant VPC, connect your first claims system, and read your first file with Owl in under a day.\nView →\n02\n\nCore concepts\n\nHow Owl models the file, and why every output carries a span-grounded citation back to the page it came from.\nView →\n03\n\nAPI reference\n\nEndpoints, request and response schemas, authentication, rate limits, and webhooks for every Owl product.\nView →\n04\n\nIntegrations"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/owl-co",
+    "title": "Owl.co — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nProfiles / Companies / Owl.co\nOwl.co logo O\nCOMPANY PROFILE\n\nOwl.co\n\nRequest full access →\nA data aggregator/analyzer that helps Financial Institutions know their customers like never before\nVancouver, Canada Founded 2017 Fintech\n\nAbout Owl.co\n\nOwl.co is a pioneering company that provides customer insight solutions specifically for the insurance industry. By utilizing cutting-edge technology like data analytics and machine learning, Owl.co helps insurance companies access unbiased information about claimants.\n\n...\n\nTechnology Artificial Intelligence, Machine Learning\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nRevenue $10–50M Latest reported FY"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/owl_co",
+    "title": "Owl.co company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nOwl.co\nSave\n\nOwl.co\n\nSave\nA data aggregator/analyzer that helps Financial Institutions know their customers like never before.\nHQ location\nVancouver, Canada\nWebsite\nowl.co\nLaunch date\nAug 2017\nEmployees\n51-200people\nEnterprise value\n$88—132m\nhttps://twitter.com/owldotco https://www.linkedin.com/company/owldotco/\nSomething missing? Suggest an update\n* B2B\n* saas\n* commission\n* fintech\n* marketing\n\n...\n\nLogin Book a Demo\nMore about Owl.co\nMade with AI Edit\nOwl.co is a pioneering company that provides customer insight solutions specifically for the insurance industry.\n\n...\n\nOwl.co's mission is to streamline the claim process, ensuring that decisions benefit the claimants and lead to quicker resolutions."
+    ]
+   },
+   {
+    "url": "https://owl.co/solutions/life-and-health",
+    "title": "OwlSolutions: Life & Health",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\nSolutions, Life & Health\n\nEvery L&H claim, scored on arrival\n\nBuilt for carriers, reinsurers, and TPAs, Owl instantly reads every record the day it lands across all group and individual lines. By resolving claimant records against external data and matching them against your existing book, we provide the immediate answers needed to accurately manage duration and offsets.\n$2.4M\nAvg. savings per 100K claims\n100%\nRecords read on arrival\n97%\nIdentity-match accuracy\n01 By line of business\n\nPick the line of business you write.\n\nEvery L&H line is supported in production today. Each page drops you straight into the file, the external signals and the work product.\nGroup LTD → Group STD → Individual Disability → Group Life → Critical Illness →\n02 The toolkit"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f12e0821fe73d287d8d89db67ccecfa7"
+ }
+}

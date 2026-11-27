@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Funnel",
+  "website": "https://funnel.io",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Funnel",
+   "website": "https://funnel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.634,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9986200968072998
+   }
+  },
+  "usage": {
+   "input_tokens": 4289,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://funnel.io/funnel-information-security-overview",
+    "title": "Funnel Information Security Overview",
+    "excerpts": [
+     "Funnel Information Security Overview At Funnel we take information security very seriously. Protecting your data is one of our most important responsibilities. We strongly believe in being transparent with how we work and this must also apply to our security practices so that you as a customer understand our approach and commitment.\n\nOrganizational security Funnel has designed a security program that we work according to. The program is based on the global ISO 27001 standard and gives us an opportunity to work in a structured way to protect our organization and our customers' data. The program is led by our Chief Information Security Officer (CISO) which has the task of ensuring that we have appropriate security measures implemented and that these are continuously evaluated and improved.\n\nOur approach to security compliance In order to make our continuous security work verified, we have adopted several of the most accepted global security standards applicable to the SaaS industry (SOC 2 Type II and ISO 27001). As part of these standards, it is included that we annually conduct security audits with external independent auditors. To support our customers in their internal compliance processes, customers are given the opportunity to get access to Funnel's security compliance profile* where we share audit reports and other associated compliance content. With this transparent approach to our security compliance work, we would like to argue that our customers receive a strengthened assurance process that is more suitable and facilitates Security Due Diligence of SaaS products. Due to this, we have also decided that we do not support the traditional approach of filling out vendor security questionnaires, simply because these questions can rarely be applied well in a SaaS context and the security domains that questionnaires are based on are covered in audit reports that customers can take part of. * Existing customers who would like to get access to our security compliance profile can contact their sales representative\n\nPolicies We do not externally share policy documentation. Please reference our SOC 2 Type 2 report for more detail surrounding the policies and procedures that we have in place.\n\niso27001_badge.ac1ea71e (kopia)\n\nISO 27001:2022 Funnel's security program is certified according to the ISO 27001 standard, which means that we work structurally and long-term to protect our organization and our customers' data. Our Chief Information Security Officer (CISO) ensures that we have appropriate security measures in place and that these measures are continuously evaluated and improved.\n\nsoc2_badge.ac7ad1ad\n\nSOC 2 Type II Funnel has undergone a SOC 2 Type 2 attestation. SOC 2 is an attestation framework developed by the American organization AICPA that is perfectly suited for SaaS companies. The purpose of the framework is to be able to ensure that an organization has adequate security controls in place to protect its customers' data.\n\nStar-Level-One\n\nCSA STAR Level 1 We have evaluated our cloud service security capabilities using the Consensus Assessment Initiative Questionnaire (CAIQ) and submitted the result to the STAR Registry\n\n...\n\nCritical dependence\nIs your product a system that your customers critically depends on (e.g., mission-critical)?\nNo\nHosting\nAre you hosted on one of the major cloud providers or do you have any on-premise systems?\nMajor cloud provider - AWS\nProtection of our customers data\nThe core of our security program is to prevent unauthorized access to our customers' data. All data is handled carefully according to a defined model and throughout the entire information life cycle using an associated set of security controls.\n\nInformation handling\n\n...\n\nAll data is encrypted at rest using the Advanced Encryption Standard (AES256).\n\nData segmentation\n\nOur product operates in a Virtual Private Cloud and each customer's data are logically separated.\nRisk management\nRisk management is a central activity within Funnel and it is of fundamental importance for our long-term stability to have a sound risk culture and effective risk management.\n\nRisk life cycle"
+    ]
+   },
+   {
+    "url": "https://funnel.io/funnel-data-privacy-and-security",
+    "title": "Funnel data privacy and security",
+    "excerpts": [
+     "Secure data handling. Always. At Funnel, we take privacy, security and integrity seriously. To help our customers meet their compliance and security requirements, we work according to the most common security standards and best practices within the areas of people, processes, and technology.\n\nIc_checkmark\n\nISO 27001 certified\n\nWe are ISO 27001 certified and compliant with the data protection and privacy frameworks outlined in the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).\nIc_checkmark\n\n...\n\nGDPR and CCPA\n\nFunnel is fully compliant with applicable data privacy legislation, such as GDPR in the EU and CCPA in California, USA. For further information, please see our terms and conditions.\n\nISO\n\nFunnel's security program is certified according to the ISO 27001 standard, which means that we work structurally and long-term to protect our organization and our customers' data. Our Chief Information Security Officer (CISO) ensures that we have appropriate security measures in place and that these measures are continuously evaluated and improved.\n\nSOC 2\n\nFunnel has undergone a SOC 2 Type 2 attestation. SOC 2 is an attestation framework developed by the American organization AICPA that is perfectly suited for SaaS providers. The purpose of the framework is to be able to ensure that an organization has adequate internal controls in place to protect its customers' data.\nFurther details about Funnel’s security program can be found under the Infosec overview.\n\nGDPR and CCPA\n\nFunnel is fully compliant with applicable data privacy legislation, such as GDPR in the EU and CCPA in California, USA. For further information, please see our terms and conditions.\nSee terms and conditions\n\nISO\n\nFunnel’s implemented security program is certified according to the ISO 27001 standard, which allows us to work in a structured way to protect our organization and our customers' data. The program is led by our Chief Information Security Officer (CISO) who ensures that we have implemented all appropriate security measures and that those measures are continuously evaluated and improved.\nSee Information Security Overview"
+    ]
+   },
+   {
+    "url": "https://help.funnel.io/en/articles/9330958-i-received-a-link-to-give-someone-access-to-a-platform-using-funnel-how-does-it-work",
+    "title": "I received a link to give someone access to a platform using Funnel. How does it work? | Funnel Knowledge Base",
+    "excerpts": [
+     "What is Funnel?\n\nFunnel is the leading marketing data hub designed to help marketing teams own their performance. Funnel is ISO and SOC2 certified, and trusted by 2000+ companies. Visit funnel.io to learn more.\n​\nPrivacy and Cookie notice\n​\nIf you have any questions, please reach out to support@funnel.io and let us know the email address of the generator of the link you once received, we'll help you out!\nDid this answer your question?\nDisappointed Reaction Neutral Reaction Smiley Reaction"
+    ]
+   },
+   {
+    "url": "https://funnel.io/?r=imc-cmktgs",
+    "title": "Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "Funnel unifies it and keeps it reliable.\n### Centralize your marketing data once. Use it everywhere. A scalable foundation for marketing data to power your reports, agents, applications and workflows. * More than 600 connectors * Standardize every channel * Store complete historical data * Send data anywhere * Use in-app or via MCP Learn more\nAutomate reporting Fast, accurate, repeatable reports and dashboards from one trusted source.\n\n...\n\n600+ connectors available\n\n500,000+ active data sources\n\n$80 billion annual ad spend processed\n\n26% average increase in ROAS\n\nPRODUCTS ## Trust the data. Then act on it. One connected way to manage your data, measure impact and make better decisions.\nCentralize marketing data 2 ### Funnel Data Hub Every source, prepared and contextualized, so the numbers are the same everywhere they land. * hub-managed-connectors Managed connectors * hub-custom-imports Custom imports * hub-semantic-layer Semantic layer * hub-currency-conversion Currency conversion * hub-built-in-dashboards Built-in-dashboards * hub-funnel-ai-and-mcp Funnel AI and MCP Explore Data Hub Enable marketing measurement 2 ### Funnel Measure See what your marketing actually drives, so you can put budget where it works. * hub-built-in-dashboards Marketing Mix Modeling * measure-multi-touch-attribution Multi-Touch Attribution * measure-incrementality-testing Incrementality testing * measure-budget-optimization Budget optimization * measure-scenario-simulation Scenario simulation * measure-data-science-workflows Data science workflows Explore Measure\n\nOne system, every way of working Every workflow runs on the same dependable data foundation, trusted, complete and version-controlled, so nothing drifts out of sync as your team grows.\n\nfunnel-diagram-mobile-animated-corrected (1)-1\nfunnel-diagram-desktop-animated-corrected\nGet a product demo\nINTERFACES ## Work with your data, your way."
+    ]
+   },
+   {
+    "url": "https://funnel.io/?google_ads_device=c&google_ads_network=g",
+    "title": "Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "600+ connectors available\n\n500,000+ active data sources\n\n$80 billion annual ad spend processed\n\n26% average increase in ROAS\n\nPRODUCTS ## Trust the data. Then act on it. One connected way to manage your data, measure impact and make better decisions.\nicon-centralize-data ### Funnel Data Hub Every source, prepared and contextualized, so the numbers are the same everywhere they land. * hub-managed-connectors Managed connectors * hub-custom-imports Custom imports * hub-semantic-layer Semantic layer * hub-currency-conversion Currency conversion * hub-built-in-dashboards Built-in-dashboards * hub-funnel-ai-and-mcp Funnel AI and MCP Explore Data Hub icon-enable-measurement ### Funnel Measure See what your marketing actually drives, so you can put budget where it works. * hub-built-in-dashboards Marketing Mix Modeling * measure-multi-touch-attribution Multi-Touch Attribution * measure-incrementality-testing Incrementality testing * measure-budget-optimization Budget optimization * measure-scenario-simulation Scenario simulation * measure-data-science-workflows Data science workflows Explore Measure\n\nOne system, every way of working Every workflow runs on the same dependable data foundation, trusted, complete and version-controlled, so nothing drifts out of sync as your team grows.\n\nfunnel-diagram-mobile-animated-corrected (1)-1\nfunnel-diagram-desktop-animated-corrected\nGet a product demo\nINTERFACES ## Work with your data, your way.\n\nOne platform, built for different ways of working. Marketers can work in a no-code interface, AI tools can access data through MCP, and data teams can manage workflows as code, without forcing everyone into the same way of working."
+    ]
+   },
+   {
+    "url": "https://funnel.io/",
+    "title": "Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "Marketing data is fragmented and inconsistent.\n\nFunnel unifies it and keeps it reliable.\n### Centralize your marketing data once. Use it everywhere. A scalable foundation for marketing data to power your reports, agents, applications and workflows. * More than 600 connectors * Standardize every channel * Store complete historical data * Send data anywhere * Use in-app or via MCP Learn more\nAutomate reporting Fast, accurate, repeatable reports and dashboards from one trusted source. Learn more Enable measurement Clean, connected data so modeling and budget optimization aren't held back. Learn more Power agentic workflows Trusted, contextualized data for reliable AI answers. Learn more Deliver data to a warehouse Marketing-specific ingestion and exports your warehouse can depend on. Learn more Build data products Repeatable data products, built on a dependable foundation. Learn more\n\n600+ connectors available\n\n500,000+ active data sources\n\n$80 billion annual ad spend processed\n\n26% average increase in ROAS\n\nPRODUCTS ## Trust the data. Then act on it. One connected way to manage your data, measure impact and make better decisions.\nCentralize marketing data 2 ### Funnel Data Hub Every source, prepared and contextualized, so the numbers are the same everywhere they land. * hub-managed-connectors Managed connectors * hub-custom-imports Custom imports * hub-semantic-layer Semantic layer * hub-currency-conversion Currency conversion * hub-built-in-dashboards Built-in-dashboards * hub-funnel-ai-and-mcp Funnel AI and MCP Explore Data Hub Enable marketing measurement 2 ### Funnel Measure See what your marketing actually drives, so you can put budget where it works. * hub-built-in-dashboards Marketing Mix Modeling * measure-incrementality-testing Incrementality testing * measure-budget-optimization Budget optimization * measure-scenario-simulation Scenario simulation * measure-data-science-workflows Data science workflows * icon-check-mark-dark-green Built on Data Hub Explore Measure\n\nMarketing Intelligence Summit 2026 ### **Your marketing always needed dependable data.\n\n** Now your AI does too. Catch the Marketing Intelligence Summit on demand: live demos, customer stories and what’s next for marketing data.\nWatch now\n\nOne system, every way of working Every workflow runs on the same dependable data foundation, trusted, complete and version-controlled, so nothing drifts out of sync as your team grows.\n\nfunnel-diagram-mobile-animated-corrected (1)-1\nfunnel-diagram-desktop-animated-corrected\nGet a product demo\nINTERFACES ## Work with your data, your way.\n\nOne platform, built for different ways of working. Marketers can work in a no-code interface, AI tools can access data through MCP, and data teams can manage workflows as code, without forcing everyone into the same way of working.\n\nno code ic_no_code-1 ### Web app Use Funnel AI or our click-based interface to connect, organize, transform, and explore marketing data without writing code. Explore Funnel web app mcp ic_mcp ### Funnel MCP External LLMs and AI platforms query your Funnel data over the Model Context Protocol, using the same definitions your reports run on. Explore Funnel MCP as code ic_as_code private beta ### Funnel as Code Version-controlled configuration for data teams: review, version, and deploy your setup the way you ship everything else. Explore Funnel as Code\n\nPurpose built for marketing data."
+    ]
+   },
+   {
+    "url": "https://funnel.io/product-overview",
+    "title": "Funnel Platform Overview | The Marketing Data Foundation",
+    "excerpts": [
+     "img_orbit\n\nOne robust foundation for all your marketing data Funnel gives companies a governed foundation for all their marketing data. Funnel's Data Hub collects and prepares your data for any use case. Funnel Measure turns that data into insights you can act on. G2 badges, Spring 2026\n\nGet a demo\n\nMarketing intelligence, powered by agentic AI Funnel is the first AI-native platform that automates your data aggregation, measurement, and reporting. Specialized agents handle the complexity of data collection and modeling under the hood, so your team can focus on driving results. g2_bagdes_26\n\nGet a demo\n\nTrusted by 3000+ leading companies worldwide\n\nSamsung logo\nUber logo\nSpotify logo\nAdidas logo\nSkyscanner logo\n\nThe missing layer in your data stack #### AI is reshaping how people interact with data, and it's happening faster than most companies are ready for.\n\nic_data-Oct-28-2026-12-52-43-2972-PM\n\nMarketing data today\n\nMarketing data has long been a fragmented mess of spreadsheets and broken pipelines. Metrics that don't align across platforms, definitions that drift between teams, and pipelines that quietly break when an API changes.\nic_funnel_logo\n\nFunnel\n\nFunnel provides the governed marketing data layer that modern companies have been missing. It sits between your fragmented sources and your business decisions, providing a pre-built base and semantic layer that ensures all teams operate on the same truth.\nfunnel DATA HUB ## A single source of truth for your marketing data Collect, store, and model all your marketing data in one governed layer."
+    ]
+   },
+   {
+    "url": "https://funnel.io/platform-overview?sa=X",
+    "title": "Product overview | Data that makes sense to you | Funnel",
+    "excerpts": [
+     "FUNNEL MARKETING INTELLIGENCE # Go from data to intelligence Funnel helps you to get more out of your marketing data. We help you fully understand what you've achieved and calculate the best move forward.\nGet a demo\nFUNNEL MARKETING INTELLIGENCE # Go from data to intelligence Funnel helps you to get more out of your marketing data. We help you fully understand what you've achieved and calculate the best move forward.\nGet a demo\n2000+ modern, data-driven marketers use Funnel to unlock their potential\n\n...\n\nAll together now To get better performance from every channel, you need a foundation that does more than measure. Funnel brings your marketing data together and activates it, so your insights can turn into real impact. Four powerful capabilities. One connected hub.\n\nDATA HUB ### All your marketing data in one Hub Funnel’s Data Hub is the foundation to advancing your marketing intelligence. It automatically manages connections to thousands of sources without skipping a beat. Smart API optimization, a data model built specifically for marketing data, and transformations that preserve your original data put you in position to steal the spotlight."
+    ]
+   },
+   {
+    "url": "https://funnel.io/funnel-gdpr-data-processing-agreement",
+    "title": "Funnel GDPR Data Processing Agreement",
+    "excerpts": [
+     "FUNNEL GDPR DATA PROCESSING AGREEMENT\n\n1. Background 1.1 This Funnel GDPR Data Processing Agreement (“GDPR DPA”) supplements the Funnel General Terms and Conditions available at funnel.io/general-terms-and-conditions , as updated from time to time (the “General Terms”), or the other agreement between Customer and Funnel, and applies between Funnel and the Customer when the GDPR applies to the Customer’s use of the Service. 1.2 The purpose of this GDPR DPA is to fulfil the requirements of a written agreement pursuant to Article 28 of the GDPR. ### 2. Definitions In this DPA the following terms shall have the following meanings:"
+    ]
+   },
+   {
+    "url": "https://help.funnel.io/en/articles/8020917-introduction-to-funnel",
+    "title": "Introduction to Funnel | Funnel Knowledge Base",
+    "excerpts": [
+     "Home Funnel account Start free trial\nSearch ⌘ K\nAll Collections Getting started with Funnel Understanding Funnel Introduction to Funnel\n\nIntroduction to Funnel\n\n...\n\nHow Funnel works\n\nFunnel has two products:\n​\n* Funnel Data Hub : Data Hub is the core platform. You use Data Hub to connect, store and organize marketing data. You also visualize and share that data in Data Hub.\n* Funnel Measure : Measure is an add-on for marketing measurement. Measure uses data from Data Hub.\n​\n\nWhat you can do with Funnel\n\n* Connect : You can collect marketing data from any source. Funnel connects to more than 600 marketing platforms and sources. If Funnel does not support a source or a field yet, you can submit a data request to import the data that you need."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ae93473b00cd4abae4d0755287492d9a"
+ }
+}

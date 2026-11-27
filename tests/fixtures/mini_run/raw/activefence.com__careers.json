@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Alice (Formerly ActiveFence)",
+  "website": "https://activefence.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Alice (Formerly ActiveFence)",
+   "website": "https://activefence.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.759,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.9301124523315839
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.9371795249629055
+   }
+  },
+  "usage": {
+   "input_tokens": 5009,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://alice.io/positions/position-a5_f69",
+    "title": "GenAI Account Executive | Alice Careers",
+    "excerpts": [
+     "Sales\nSan Francisco, USA\nFull-time\nApply Now\n\nAbout the Position\n\nAlice partners with the world’s leading AI labs and GenAI-native companies to help them build safer, more trustworthy models. We’re looking for an Account Executive to lead new customer acquisition and expansion into net new accounts across our GenAI Safety Services portfolio.\nIn this role, you will own the full sales cycle for new GenAI customers, from first conversation through close, working closely with technical and delivery teams to position Alice as a long-term strategic partner. You’ll engage with senior business, product, research, and safety stakeholders, helping them understand how AI safety, red teaming, and model evaluation programs can support their most critical initiatives.\nThis role is ideal for someone who thrives in complex, consultative sales environments and is excited to sell into fast-moving, frontier-AI organizations.\nWhat You’ll Do\n* Own the end-to-end sales cycle for new LLMs and GenAI native customers\n* Engage senior stakeholders across product, research, safety, and leadership functions\n* Lead discovery conversations to understand customer goals, technical context, and risk profiles\n* Position Alice's AI Security & Safety, Red Teaming, Model Evaluation, and Post-Training Data services as strategic solutions\n* Work closely with solutions and delivery teams during pre-sales to scope programs and shape proposals\n* Drive deal strategy, pricing, and negotiations through close\n* Maintain accurate pipeline forecasting and reporting\nWhy Alice\n* Sell into some of the most influential AI organizations in the world"
+    ]
+   },
+   {
+    "url": "https://alice.io/positions/position-cd_171",
+    "title": "Data Science Engineering Manager | Alice Careers",
+    "excerpts": [
+     "Data Science Engineering Manager\n\nR&D\nRamat Gan, IL\nFull-time\nApply Now\n\nAbout the Position\n\nWe are hiring an Engineering Manager to own and grow the Data Science group - the R&D team behind Alice's security and safety AI models and the data platform that powers them. You will lead a multidisciplinary team of ML engineers, data scientists, and software engineers who ship real-time inference at scale, automated red-teaming of GenAI systems, and the Databricks/Spark data platform underneath. This is a hands-on people-leadership role: you set technical direction, are accountable for delivery and quality, and you build and grow the team.\nWhat your team owns\nThe group is responsible for a large Python + Rust + PySpark monorepo (dozens of production services and shared libraries) spanning three connected domains:\n1. Content-moderation inference at scale\nReal-time, multi-tenant detection across text, image, video, and audio - hate speech, CSAM, nudity, child grooming, extremism, PII, prompt injection, age estimation, and more - served through an in-house ActiveServe framework over NVIDIA Triton and a Rust detection monolith, on latency-sensitive, SLA-bound, customer-facing traffic with per-customer custom models.\n2. GenAI safety & red-teaming\nAutomated red-teaming that attacks customers' LLM applications with a research-driven attack taxonomy and measures attack-success rate, alongside the defensive side - LLM-as-judge escalation to cut false positives and the tooling that authors and refines moderation policies - built on a multi-provider LLM foundation (Bedrock, Anthropic, OpenAI, Gemini, xAI Grok) and forming Alice's leading edge into agentic-AI safety.\n3. Data platform & MLOps\nAn end-to-end lakehouse and MLOps stack on Databricks - bronze/silver/gold ingestion, PySpark pipelines, and model training, versioning, and promotion through MLflow / Unity Catalog into Triton serving - with the performance-critical hot paths engineered in Rust (PyO3/maturin) for sub-millisecond, high-QPS matching and detection.\nWhat you'll do\n* Lead and grow the team - mentor ML engineers, data scientists, and software engineers, and own hiring, onboarding, 1:1s, career development, and performance.\n\n...\n\nRequirements\n\nWhat we're looking for (must-have)\n* Leadership & communication - a proven people manager of engineering or data-science teams (or a strong tech lead ready to step into formal management), with excellent communication and stakeholder management.\n* Hands-on engineering and ML at scale - strong production Python and software-engineering background with solid ML / data-science foundations (training, evaluation, deployment, monitoring), running services at scale on AWS and Kubernetes and large-scale data on Spark/PySpark and a lakehouse (Databricks or equivalent)."
+    ]
+   },
+   {
+    "url": "https://alice.io/positions/position-b2_47d",
+    "title": "Senior Responsible AI Researcher | Alice Careers",
+    "excerpts": [
+     "Alice Partners with Inflection AI and AI21 to Advance NVIDIA Nemotron Safety [ Read the news ]\nProduct\nWonderSuite\nWonderSuite platform Red teaming Custom guardrails Red teaming in production Rabbit Hole intelligence engine\nSolutions\nBy use case\nInternal & employee Customer-facing\nBy industry\nFinancial and banking services Healthcare Education Insurance\nBy compliance\nEU AI Act NIST OWASP\nResources\nResources\nDocs Integrations Blogs\nTechnical Reading\nTechnical research Engineering Intelligence\nAI skills scanner Podcast Glossary\nCustomers\nCompany\nCompany\nAbout Careers We’re hiring Partners\nWhat's on\nNewsroom\nAlice Collaborates with AI21 & Inflection AI to Demonstrate NVIDIA Nemotron Open Models Can Be Trained for Frontier Safety\nRead more\nEvents\nCurious to meet you @\nAWS re:Invent 2026\nRead more\nAlice Labs Trust & Safety\nBook a demo\nAlice Labs Trust & Safety\nBook a demo\nBack\n\nSenior Responsible AI Researcher\n\nIntelligence\nSan Francisco, USA\nFull-time\nApply Now\n\nAbout the Position\n\n...\n\nSuccessful candidates are expected to drive self-initiated research, design evaluation methodologies for emerging risks (e.g., persuasion, manipulation, sycophancy, agentic safety), and build safety benchmarks across Generative AI modalities (Text, Image, Multimodal, and Autonomous Agents).\nKey Responsibilities\n1. Frontier AI Safety & Evaluation Research\n\n...\n\nRequirements\n\nMust Haves:\n﻿Education & Track Record\n* PhD in Computer Science, Science, Technology and Society Studies (STS), Machine Learning, AI Ethics, Social Data Science or a closely related research domain.\n* Proven Research Record: Demonstrated academic excellence with a strong portfolio of peer-reviewed publications and conference presentations at top-tier venues (e.g., NeurIPS, ICML, ICLR, ACL, IEEE, CVPR, or dedicated AI Safety conferences).\nTechnical & Domain Expertise"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/alice",
+    "title": "Alice (Formerly ActiveFence) careers: 39 open roles | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Alice (Formerly ActiveFence)\nAlice (Formerly ActiveFence)\nAI native\n\nAlice (Formerly ActiveFence) careers\n\nOfficial careers page: comeet.com/jobs/alice/D5.005 ↗\n39 open roles · updated 21 Nov 2026\nRemote 28% of roles 11 of the 39 newest roles\nAlice (Formerly ActiveFence) is hiring: 39 open roles as of Nov 21 (7 new this week, 4 closed). Most are in Ramat Gan, London and San Francisco; 11 are remote. 1 is entry level or internships.\nSecurity 16 open\nAI Platform Engineer Ramat Gan Technical Fraud Threat Analyst London Fraud Threat Analyst London\nResearch & science 8 open\nChild Safety Researcher London Senior GenAI Safety Researcher: Frontier Risk Remote Principal AI Research Cybersecurity Scientist (Bay Area) Remote\nAI & machine learning 5 open\nAI Safety & Red Teaming Lead London Principal Data Scientist Ramat Gan\nSee all 39 roles\nSecurity 16 Research & science 8 AI & machine learning 5 Product management 3 Program & project management 2 Software engineering 2\n\n...\n\n* Open roles | 39\n* This week | 7 new roles, 4 roles closed.\n* 12 weeks | 28 → 39 open\n* Top cities | Ramat Gan 21 · London 7 · San Francisco 3\n* Remote | 11 roles\n* Posted pay | not posted\n* Freshers | 1 open\nThis week at Alice (Formerly ActiveFence): 7 new roles, 4 roles closed.\n39 open\n\nOpen roles at Alice (Formerly ActiveFence)\n\nChecked on Alice (Formerly ActiveFence)’s careers page Nov 21, 2026\nAlice AI Platform Engineer Alice Ramat Gan, IL AI Platform Engineer Ramat Gan, IL Pay not posted 1d ago Alice AI Labs Operations Lead Alice Ramat Gan, IL AI Labs Operations Lead Ramat Gan, IL Pay not posted 2d ago Alice AI Safety & Red Teaming Lead Alice London, UK AI Safety & Red Teaming Lead London, UK Pay not posted 2d ago\n\n...\n\nFrequently asked\n\nIs Alice (Formerly ActiveFence) hiring right now?\nYes. Alice (Formerly ActiveFence) has 39 open roles live on its own careers page today, and the list above refreshes daily. Does Alice (Formerly ActiveFence) hire remote?\nAbout 11 of Alice (Formerly ActiveFence)’s 39 open roles (28%) are remote. The rest are based in its offices, including Tel Aviv, IL."
+    ]
+   },
+   {
+    "url": "https://alice.io/positions/position-95_47a",
+    "title": "Head of AI Safety & Security Research | Alice Careers",
+    "excerpts": [
+     "Alice Partners with Inflection AI and AI21 to Advance NVIDIA Nemotron Safety [ Read the news ]\nProduct\nWonderSuite\nWonderSuite platform Red teaming Custom guardrails Red teaming in production Rabbit Hole intelligence engine\nSolutions\nBy use case\nInternal & employee Customer-facing\nBy industry\nFinancial and banking services Healthcare Education Insurance\nBy compliance\nEU AI Act NIST OWASP\nResources\nResources\nDocs Integrations Blogs\nTechnical Reading\nTechnical research Engineering Intelligence\nAI skills scanner Podcast Glossary\nCustomers\nCompany\nCompany\nAbout Careers We’re hiring Partners\nWhat's on\nNewsroom\nAlice Collaborates with AI21 & Inflection AI to Demonstrate NVIDIA Nemotron Open Models Can Be Trained for Frontier Safety\nRead more\nEvents\nCurious to meet you @\nAWS re:Invent 2026\nRead more\nAlice Labs Trust & Safety\nBook a demo\nAlice Labs Trust & Safety\nBook a demo\nBack\n\nHead of AI Safety & Security Research\n\nSecurity\nRamat Gan, IL\nFull-time\nApply Now\n\nAbout the Position\n\nYou will define Alice's research agenda in AI safety, security, and model evaluation - and drive the science that delivers it. The benchmarks you design will become the new world-standards. The methods you develop will run inside the labs defining what AI becomes.\nSpecifically, the org you will be leading technically, is Alice Labs, that includes AI researchers from across Alice departments and directly within the Alice Labs department.\nThis is a role for someone whose strength is in scientific pragmatism. Pushing the envelope on how new frontier research should apply to AI safety and security.\nYou will ship three new benchmarks/evals every month, one breakthrough benchmark each quarter, and at least one paper per quarter at top-tier conferences (eg. NeurIPS, ICML, ICLR, ACL, or IEEE S&P etc)\nYou will also represent Alice externally - at conferences and events, with research partners, and on visits to frontier labs. Travel is an important part of this role: it is how science stays sharp and how Alice stays at the frontier.\nWhat you will own\n* The research roadmap - safety, security, red teaming, adversarial robustness, LLMs, agents, and multimodal systems and more.\n* Benchmark and evaluation design - frameworks and methods that surface real vulnerabilities in frontier models\n* Research relationships with leading frontier labs and academic institutions\n* Collaborative engagements with technical teams at partner organizations\n* Alice's published research output and scientific reputation\n* The pipeline from research to product - working with engineering and product to ship findings at scale\n\nRequirements"
+    ]
+   },
+   {
+    "url": "https://devjobs.co.il/company-details/activefence",
+    "title": "ActiveFence Careers - Jobs In ActiveFence | DevJobs",
+    "excerpts": [
+     "Latest open developer jobs\n\nAlice (Formerly ActiveFence)\nAI/ML\nAlice (Formerly ActiveFence) Data Science Engineering Manager\nRamat Gan (On-site) Nov 22, 2026\n* Python Python\n* ML ML\n* Spark Spark\n* AWS AWS\n* Kubernetes Kubernetes\n* +3\nApply now \nAlice (Formerly ActiveFence)\nAI/ML 6 Years\nAlice (Formerly ActiveFence) Senior AI Engineer\nRamat Gan (On-site) Nov 19, 2026\n\n...\n\n* +1\nApply now \nAlice (Formerly ActiveFence)\nAI/ML 8 Years\nAlice (Formerly ActiveFence) Director of AI Research & Data Operations\nRamat Gan (Hybrid) Nov 19, 2026\n* ML ML\nApply now \nAlice (Formerly ActiveFence)\nAI/ML\nAlice (Formerly ActiveFence) Senior AI Researcher\nRamat Gan (Remote) Nov 17, 2026\n* PyTorch PyTorch\n* Docker Docker\n* Harbor\nApply now \nAlice (Formerly ActiveFence)\nAI/ML 6 Years\nAlice (Formerly ActiveFence) Senior AI Engineer\nRamat Gan (Remote) Nov 17, 2026\n\n...\n\n* +5\nApply now \nAlice (Formerly ActiveFence)\nAI/ML\nAlice (Formerly ActiveFence) Principal AI Research Scientist (Israel / UK)\nRamat Gan (Remote) Oct 18, 2026\n* Python Python\n* PyTorch PyTorch\nApply now \nAlice (Formerly ActiveFence)\nAI/ML 8 Years\nAlice (Formerly ActiveFence) Director of AI Research & Data Operations\nRamat Gan (Remote) Oct 18, 2026\n* ML ML ꞏ 8y\nApply now \nActiveFence Ramat Gan\n* Sector / Industry Security Technologies\n* Location Ramat Gan, Israel\n* Employees 201-500\n* Funding Stage B\n* Total Funding $100M\n* Founded 2018\n* Total Dev Jobs Posted 10\nCopyright © 2026. DevJobs all right reserved\nDevJobs\nPrivacy Policy Terms & Conditions"
+    ]
+   },
+   {
+    "url": "https://jobspipe.dev/hiring/alice.io",
+    "title": "Alice (Formerly ActiveFence) Careers & Jobs - Hiring - JobsPipe",
+    "excerpts": [
+     "Where Alice (Formerly ActiveFence) posts\n\n* Cut | Open roles\n* LinkedIn | 63\n\nLatest 10 postings\n\n* Title | Location | Advertised pay | Posted\n* Principal Data Scientist | Ramat Gan, IL | - | 17 Nov 2026\n* Senior Data Product Manager, AI | Ramat Gan, IL | - | 17 Nov 2026\n* Director of Product, UGC Platforms | Ramat Gan, IL | - | 17 Nov 2026\n* Senior GenAI Analyst | Ramat Gan, IL | - | 12 Nov 2026\n* Senior GenAI Safety Researcher: Frontier Risk | US | - | 11 Nov 2026\n* AI Platform Engineer | Ramat Gan, IL | - | 10 Nov 2026\n* Senior Responsible AI Researcher | San Francisco Bay Area, US | - | 9 Nov 2026\n* Sales Development Representative | San Francisco Bay Area, US | $130,000–$148,000 | 7 Nov 2026\n* Malware Researcher | Ramat Gan, IL | - | 7 Nov 2026\n* Malware Research (Mid-Level) | Ramat Gan, IL | - | 7 Nov 2026\nThe full list is at jobspipe.dev/hiring/alice.io/jobs (browser only).\n\nFAQ"
+    ]
+   },
+   {
+    "url": "https://www.justconnectus.com/jobs/alice-formerly-activefence-principal-ai-research-cybersecurity-scientist-israel",
+    "title": "Principal AI Research Cybersecurity Scientist (Israel / UK) at Alice (Formerly ActiveFence) — Ramat Gan | JustConnectUs",
+    "excerpts": [
+     "A(\n\nPrincipal AI Research Cybersecurity Scientist (Israel / UK)\n\nAlice (Formerly ActiveFence) is hiring · From alice.io\nRamat Gan\nFull time Hybrid Security Researcher\n\nAbout the Role\n\nDescription We are seeking a highly technical, hands-on Principal AI Research Cybersecurity Scientist to drive fast-paced research in frontier AI models, benchmarking, and evaluation. The ideal candidate combines strong research credentials with exceptional engineering capabilities and a proven ability to execute rapid research cycles, moving quickly from identifying research questions to building prototypes, running experiments, and delivering actionable results. The role requires deep expertise in LLMs, foundation models, reasoning, agents, and model evaluation, alongside the ability to translate complex customer challenges into measurable research outcomes. Key Responsibilities • Conduct hands-on research in frontier AI models, reasoning, agents, and multimodal systems. • Design, implement, and iterate on AI benchmarks, evaluation frameworks, and experimental pipelines. • Execute short, high-impact research cycles, rapidly moving from hypotheses to experiments, prototypes, and validated findings. • Identify model limitations, evaluation gaps, and emerging research opportunities. • Work directly with customers and technical stakeholders to translate complex challenges into actionable research. • Collaborate with engineering and product teams to turn research findings into practical solutions. Requirements Qualifications • PhD or MSc in Computer Science, AI, Machine Learning, or a related field, with strong relevant research experience.\n\n...\n\nWorkplace\n\n* Ramat Gan\n\nJob Details\n\nRamat Gan\nFull time · Hybrid\nPosted 31 October 2026\nOpen until 8 December 2026\n\nKnow someone for this?\n\nPass it along. Alice (Formerly ActiveFence) will see who passed it on, so they can thank you.\nPass It Along\nAlice (Formerly ActiveFence) takes applications on its own site.\nApply on Their Site See Who You Know at Alice (Formerly ActiveFence) Get openings like this sent to you\nIs this your company? Claim it\nLogo\nConnecting real-world communities through technology\nFollow us\n* \n* \n*"
+    ]
+   },
+   {
+    "url": "https://hiring.camp/company/activefence",
+    "title": "Activefence Jobs | Hiring.Camp",
+    "excerpts": [
+     "Hiring .Camp\nFind Jobs Saved Applied Resume\nAll jobs Companies\nA\n\nActivefence\n\n34 open roles Updated 3h ago\nJob Alerts Careers page\nWork style: Remote (7) On-site (3)\nTop skills: Compliance AWS Python Cybersecurity LLM Machine Learning Data Science Docker\nj / k navigate · Enter view · s save · / search\n A\n\nSenior Data Product Manager, AI\n\nActivefence\nSeen today\nApply\n A\n\nPrincipal AI Research Cybersecurity Scientist (Israel / UK)\n\nActivefence\nSeen today\nApply\n A"
+    ]
+   },
+   {
+    "url": "https://www.justconnectus.com/jobs/alice-formerly-activefence-ai-red-team-genai-adversarial-evaluation",
+    "title": "Adversarial AI Research Scientist (Red Team) at Alice (Formerly ActiveFence) — Ramat Gan | JustConnectUs",
+    "excerpts": [
+     "A(\n\nAdversarial AI Research Scientist (Red Team)\n\nAlice (Formerly ActiveFence) is hiring · From alice.io\nRamat Gan\nFull time Hybrid AI Red Teamer\n\nAbout the Role\n\nDescription As an Adversarial AI Evaluation Scientist, you will design, analyze, and validate adversarial agent tasks: indirect prompt-injection (IPI), data-exfiltration, tool-misuse, and related attack scenarios. Ensuring each one is realistic, fair, reproducible, and correctly graded. You will author new attack scenarios and graders from scratch, pressure-test and review existing ones, and decide whether a scenario genuinely demonstrates a model vulnerability or merely an artifact of how the task was built.\n\n...\n\nWe have some of the most forward-thinking and passionate minds in the world working to safeguard over 3 billion users across the largest AI and tech platforms. If you're creative and driven to secure the future of AI, we want to hear from you!\n\nWorkplace\n\n* Ramat Gan\n\nJob Details\n\nRamat Gan\nFull time · Hybrid\nPosted 31 October 2026\nOpen until 8 December 2026\n\nKnow someone for this?\n\nPass it along. Alice (Formerly ActiveFence) will see who passed it on, so they can thank you.\nPass It Along\nAlice (Formerly ActiveFence) takes applications on its own site.\nApply on Their Site See Who You Know at Alice (Formerly ActiveFence) Get openings like this sent to you\nIs this your company? Claim it\nLogo\nConnecting real-world communities through technology\nFollow us\n* \n* \n*"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0f641f774b1fba613f497e64853f49c0"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aviso AI",
+  "website": "https://aviso.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviso AI",
+   "website": "https://aviso.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.532,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9995574055673343
+   }
+  },
+  "usage": {
+   "input_tokens": 2568,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.aviso.com/compliance",
+    "title": "Compliance - GDPR & SOC2 | Aviso AI",
+    "excerpts": [
+     "published: \"Nov 9, 2026, 7:36 AM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\n\nCompliance\n\n...\n\nAviso has strong measures in place to ensure that our data is secure and protected by employing frequent security scans, penetration tests, and leveraging industry standard technologies to ensure that our data is safe.All personal data will be encrypted at rest and in transit.\n\nSOC 2: Security, Availability & Confidentiality\n\nAviso has successfully completed our annual SOC 2 security audit. Aviso System and Organization Controls (SOC 2 Type II) Report provides our customers and users, an independent Service Auditor’s assessment of controls at Aviso that meet the AICPA Trust services Security, Availability, and Confidentiality Principles and Criteria.\n\nScope\n\nThis report is based on an independent auditors examination of Aviso, Inc’s sales vision platform based on the criteria"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/data-security-at-aviso-ai",
+    "title": "Data Security at Aviso AI",
+    "excerpts": [
+     "title: Data Security at Aviso AI description: Aviso safeguards storage resources and the data held in them using an array of best-in-class security measures. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n...\n\nAviso safeguards storage resources and the data held in them using an array of best-in-class security measures.\n\nHow Aviso Keeps Your Data Safe And Secure\n\nData Encryption\n\nAviso encrypts your data with edge encryption, while it’s at rest and in transit between Aviso and its APIs. A combination of industry-standard HTTPS/TLS over public networks and AES-256-bit encryption in AWS is used to encrypt data during transit.\n\nData Resilience\n\nAs per SOC II requirements, Aviso’s auditor-approved disaster recovery plan ensures that services remain recoverable and available in case of failures, corruption or outages."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/privacy-policy",
+    "title": "Privacy Policy | Aviso AI",
+    "excerpts": [
+     "Information We Collect When You Use Our Products\n\n* Device and Usage Information. We automatically collect information about the device and software you use to access our Products, including IP address (which may provide general location information), device type, operating system and version, web browser type and version, and certain device or session identifiers. We also collect information about your interactions with our Products, such as the pages you view, features you use, referrer information, and dates and times of your visits.\n* Product Usage Data.\n\n...\n\nWe follow generally accepted industry standards to protect the Personal Data submitted to us, both during transmission and once we receive it.\n\n...\n\nOur information security management system is certified to ISO/IEC 27001:2022, and our controls are independently audited annually under the SOC 2 Type II framework."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/compliance-at-aviso-ai",
+    "title": "Compliance at Aviso AI",
+    "excerpts": [
+     "Aviso runs on AWS, has different levels of compliance and security as dictated by ISO 27001, PCI DSS Service Provider Level 1, and SOC 2 Type II. In addition, we also participate in yearly audits with third-party suppliers to ensure our offerings meet compliance requirements.\n\nISO 27001\n\nAviso is certified with ISO 27001 and adheres to its security frameworks. As a result, the company is more resistant to cyberattacks and guarantees overall security while preserving data availability, confidentiality, and integrity.\n\n...\n\nAviso has completed the internal assessment and compliance review as per GDPR regulations and has put air-tight regulations in place regarding data protection and privacy.\n\nSOC 2 Type II\n\nSOC 2 Type II’s rigorous audit of Aviso’s Revenue Intelligence Platform and our results underscore our continued dedication to delivering best-in-breed compliance, robust security and protection for customer data."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/privacy-at-aviso-ai",
+    "title": "Privacy at Aviso AI",
+    "excerpts": [
+     "title: Privacy at Aviso AI description: Aviso has a robust framework to implement different control measures for securing data and avoiding data breaches. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n...\n\nAviso works with state-of-the-art technology to guarantee protection for your personally identifiable and enterprise data. Let us worry about keeping your data private, while you focus on selling.\n\nOur Control Measures To Keep Your Data Private\n\nAviso runs on AWS, has different levels of compliance and security as dictated by ISO 27001, PCI DSS Service Provider Level 1, and SOC 2 Type II. In addition, we also participate in yearly audits with third-party suppliers to ensure our offerings meet compliance requirements.\n\nApplication Access Management\n\nAviso’s use of Security Access Markup Language(SAML) ensures users can execute Single-Sign-On (SSO). This means you only need to log in on a single screen in order to use multiple applications."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/blog/governed-ai-for-revenue-teams-building-trust-security-and-predictability",
+    "title": "Governed AI for Revenue Teams: Building Trust, Security, and Predictability | Aviso Blog",
+    "excerpts": [
+     "teams, with SOC2 Type II attested and ISO 27001-certified security, secure data control, risk management, and audit-ready records for the future of AI. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to All Posts\n\nGoverned AI for Revenue Teams: Building Trust, Security, and Predictability\n\nDec 12, 2025\n\n...\n\nThis blog explains what that framework looks like. The key question for revenue organizations is no longer “Can AI improve decision-making?” but “Can we trust the AI systems that influence our most important decisions?”\n\n...\n\nGovernance ensures that AI is controlled, monitored, verified, and secured at every level, including data ingestion, model training, inference, and the delivery of insights to sellers.\n\n...\n\nWe maintain compliance and certification with frameworks including SOC 2 Type II, **ISO 27001 **and GDPR, giving customers verifiable assurance in our security and operational reliability."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/resources/whitepaper/aviso-data-privacy-security-and-compliance",
+    "title": "Aviso’s Data Privacy, Security, And Compliance | Aviso AI",
+    "excerpts": [
+     "With customers’ heightened expectations around handling data, organizations need to prioritize control measures to meet compliance requirements and build trust and transparency around data.Aviso has a robust framework to implement different control measures for securing data and avoiding data breaches. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n...\n\nData privacy and security are now the top buying criteria for organizations purchasing sales technology.\nWith customers’ heightened expectations around handling data, organizations need to prioritize control measures to meet compliance requirements and build trust and transparency around data.  Aviso has a robust framework to implement different control measures for securing data and avoiding data breaches. Download this whitepaper to:"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/blog/aviso-ai-attains-soc2-type2-certification",
+    "title": "Aviso AI Attains Coveted SOC 2 Type II Certification. Yet Again. | Aviso Blog",
+    "excerpts": [
+     "Aviso, the leading end-to-end AI revenue operating system, has achieved the prestigious SOC 2 Type II certification, yet again. This achievement underscores our continuous commitment to data security and customer trust.  The rigorous examination was conducted by a renowned third-party auditor, Prudence Advisors/Jay Maru CPA LLC, and reaffirms that Aviso AI has met all necessary safeguards and measures to protect customer data effectively.  The SOC 2 Type II certification is governed by the American Institute of Certified Public Accountants (AICPA) and is anchored in five core principles: security, availability, processing integrity, confidentiality, and privacy.\n\n...\n\nAviso AI Attains Coveted SOC 2 Type II Certification. Yet Again.\n\nSep 5, 2023\nNews\nKevin Cheng\nNo time to lose? Summarize with AI\nChatGPT\nClaude\nWe're thrilled to share a significant milestone in our journey! Aviso, the leading end-to-end AI revenue operating system, has achieved the prestigious SOC 2 Type II certification, yet again."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/blog/building-trust-in-the-genai-era",
+    "title": "Building Trust in the GenAI Era: Aviso's Framework for Advanced Data Security and Governance | Aviso Blog",
+    "excerpts": [
+     "title: \"Building Trust in the GenAI Era: Aviso's Framework for Advanced Data Security and Governance | Aviso Blog\" description: \"Learn about Aviso's strategies for secure, effective AI use, ensuring optimal data governance in the era of Generative AI.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to All Posts\n\nBuilding Trust in the GenAI Era: Aviso's Framework for Advanced Data Security and Governance\n\nNov 21, 2024\nData Governance\nData Security\nGenerative AI\nBithika Bishesh\nNo time to lose?\n\n...\n\nGenAI's ability to craft new content from existing data, coupled with its simple natural language interface, has made tools like ChatGPT, Gemini, and others indispensable for organizations striving for efficiency.\n\n...\n\nAviso's AI governance is structured around five key pillars, each designed to uphold the highest standards of data security, integrity, and compliance.\n1. Data Security Measures"
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/aviso-ai",
+    "title": "Aviso AI Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "* Pricing\nPricing on request\n* Best for\nEstablished teams needing customizable forecasting\n* Free plan\nNo\n* AI forecasting\nYes\n* Founded\n2012 · Redwood City, California, United States\n* Facts checked\n20 Sep 2026\nAviso AI screenshot\n* \n\nWhere it wins\n\n* AI forecasting with customizable hierarchies and models\n\n...\n\nPlans Pricing on request Paid No free plan — trial or paid only. Prices checked 20 Sep 2026.\nSee plans on aviso.com\n\nAviso AI fact sheet\n\n* Free plan | No\n* Paid from | Not verified\n* Deal risk alerts | Yes\n* Pipeline trend analysis | Yes\n* AI forecasting | Yes\n* Recommended actions | Yes\n* Forecast customization | Yes\n* Connected data sources | Multi_source\n* Historical data import | Yes\n* Deployment | Cloud, Mobile\n* Platforms | Web\n* Compliance & security | SOC 2, GDPR\n* Support | Tickets, Docs\n* Built for | Mid-market, Enterprise (editorial estimate)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4a2b298af419c4c7d6ceca2050b7c551"
+ }
+}

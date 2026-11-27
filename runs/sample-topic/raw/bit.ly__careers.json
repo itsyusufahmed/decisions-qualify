@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Bitly",
+  "website": "https://bit.ly",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bitly",
+   "website": "https://bit.ly",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.82,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.06764237958080721
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.26416403785261783
+   }
+  },
+  "usage": {
+   "input_tokens": 5382,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.careersincreative.com/jobs/48203-bitly-director-website-strategy",
+    "title": "Director, Website Strategy at Bitly | Careers In Creative",
+    "excerpts": [
+     "Careers In Creative Careers In Creative\nJobs Pricing Blog About FAQ Night mode Day mode\n\nDirector, Website Strategy\n\nBitly\nThe Director, Website Strategy owns website strategy and non-paid acquisition across Bitly's brands, covering SEO, AEO, CRO, analytics, reporting, AI-first content tools, personalization, and website experimentation. Bitly describes itself as an AI-first marketing organization whose product connects people through links.\nLocation United States\nArrangement Remote\nLevel Senior\nEmployment Full time\nDate posted 2026-11-08\nLast checked 2026-11-09\nApply\n\nAbout the Role\n\n...\n\nYou must have a thirst for changes in the industry across SEO, AEO, and website best practices to keep us on the leading edge. You also have a knack for numbers and growth and are excited to dive in and be accountable for growing and reporting on our non-paid acquisition engine for two of the world's leading brands. Bitly is an AI first marketing organization. Humans are at the center of our strategic thinking, and the right candidate for this role is obsessed with learning how to leverage AI tools to scale the team's efforts for driving outcomes. We are allergic to AI slop (please don't do that) and at the same time love to geek out over new tools, systems, and strategies that help our business, team, and outcomes scale. The leader who drives this organization forward isn't afraid to roll up their sleeves and execute with a lean team while testing the art of possible in this new way of working.\n\nResponsibilities\n\n* Develop, execute, and scale our website strategy across all Bitly brands; driving qualified traffic, performance growth, and overall acquisition for all non-paid efforts\n* Own qualified traffic, signups from non paid acquisition channels: driving quality top of funnel that converts to revenue through our PLG or Sales Assisted motions\n\n...\n\n* Apply AI-powered behavioral analysis and personalization tools to identify visitor friction, surface high-impact UX improvements, and prioritize tests by predicted impact\n* Champion AI adoption across the team—evaluating and scaling AI-first tools, and building a culture of experimentation so each person works faster and more effectively without added headcount\n* Enable the marketing team to safely manage both websites through the CMS as part of ongoing site development\n\nMust Have\n\n...\n\n* Demand Generation Campaign Manager at RSM US LLP\n* [Senior] Designer - UI/UX, Product & Creative / Brand Design for TV, Mobile & Web (261101-9) at JND Inc.\n* Creative Director, Motion - The Heist at Thinkingbox\n\nEvery live role\n\nThis board re-checks every posting it carries, so a role that has closed leaves rather than sitting here. See all creative strategy jobs . Open the board ."
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/careers",
+    "title": "Careers at Bitly",
+    "excerpts": [
+     "Careers\n\nJoin us at Bitly\n\nAt Bitly, we believe in the power of the click or scan – to start a conversation, build a relationship or grow a business.\nSee open positions\nHere at Bitly, we’re driven by our mission to turn every click and scan into a catalyst for connections. This mission motivates us to help people share, promote, and engage everywhere on the internet. Our collaborative culture values diverse perspectives and fosters the free-flowing exchange of ideas as we work to redefine how brands engage with their audiences in the digital landscape.\n01 — Why Bitly\n\nYour ideas matter here\n\n...\n\nHave fun\nBuilding a memorable work experience comes both through driving meaningful impact while also not taking ourselves too seriously. We work hard but that doesn’t mean we don’t have fun.\nShow integrity\nWe don’t cut corners. We don’t look for the easy way out. We approach every day with a shared mindset – let’s do the right thing, even if it’s the harder thing.\n04 — What we offer\n\nBenefits, time off and perks\n\nBenefits Time off Perks\nWe offer a comprehensive benefits package to support your health, financial security, and overall well-being, giving you and your family the tools to thrive.\nCore Benefits (US Employees)\nRobust health, retirement, and income protection benefits, including medical, dental, vision, 401(k) with company match, life, and disability insurance.\nEnhanced Care Programs\nSpecialized support for growing families and mental wellness\n05 — Join us\n\nOpen positions\n\n06 — Applying\n\nCome as you are\n\nWe know the best teams bring different backgrounds, perspectives, and lived experiences. If you’re excited about a role and believe your skills and experiences align meaningfully with it, we encourage you to apply.\nAs part of our hiring process, we conduct routine measures to verify the authenticity of candidate applications and credentials. These steps help us maintain a fair, secure, and high-quality recruitment experience for all applicants.\n07 — Resources\n\nCareer resources at Bitly\n\nWe want every candidate to feel informed, supported, and confident as they explore opportunities with us. This page is here to help you understand what it’s like to apply, interview, and grow at Bitly.\nHow we hire How we hire Read the guide Preparing for your interview Preparing for your interview Read the guide Candidate FAQs Candidate FAQs Read the guide\n\nMore than a link shortener"
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/careers?department=design",
+    "title": "Careers at Bitly",
+    "excerpts": [
+     "Have fun\nBuilding a memorable work experience comes both through driving meaningful impact while also not taking ourselves too seriously. We work hard but that doesn’t mean we don’t have fun.\nShow integrity\nWe don’t cut corners. We don’t look for the easy way out. We approach every day with a shared mindset – let’s do the right thing, even if it’s the harder thing.\n04 — What we offer\n\nBenefits, time off and perks\n\nBenefits Time off Perks\nWe offer a comprehensive benefits package to support your health, financial security, and overall well-being, giving you and your family the tools to thrive.\nCore Benefits (US Employees)\nRobust health, retirement, and income protection benefits, including medical, dental, vision, 401(k) with company match, life, and disability insurance.\nEnhanced Care Programs\nSpecialized support for growing families and mental wellness\n05 — Join us\n\nOpen positions\n\n06 — Applying\n\nCome as you are\n\nWe know the best teams bring different backgrounds, perspectives, and lived experiences. If you’re excited about a role and believe your skills and experiences align meaningfully with it, we encourage you to apply.\nAs part of our hiring process, we conduct routine measures to verify the authenticity of candidate applications and credentials. These steps help us maintain a fair, secure, and high-quality recruitment experience for all applicants.\n07 — Resources\n\nCareer resources at Bitly\n\nWe want every candidate to feel informed, supported, and confident as they explore opportunities with us. This page is here to help you understand what it’s like to apply, interview, and grow at Bitly.\nHow we hire How we hire Read the guide Preparing for your interview Preparing for your interview Read the guide Candidate FAQs Candidate FAQs Read the guide"
+    ]
+   },
+   {
+    "url": "https://remoteroles.so/companies/bitly",
+    "title": "Bitly Product Jobs | remoteroles",
+    "excerpts": [
+     "Opportunity Remote work from LinkedIn, X, Reddit and Upwork, in one list . Find me work ×\nCompanies › Bitly\nB\n\nBitly product jobs\n\n1 live role · 1 remote\nBitly has 1 role open: product management.\nWhere we have enough comparable postings, the range shown below is our own estimate.\n\nAt a glance\n\nRoles Product Management\nLevels * Senior 1\nRemote 1 of 1 (100%)\nStated pay 0 of 1\nPosted 1 in the last 30 days\nVerified Nov 22, 2026\n\n1 open role\n\nNewest first All jobs →\nPay marked e is our estimate. Everything else is the employer's own figure.\nBI Sr. Growth Product Manager Remote · US · Product Management $155,400–$214,500 e added 2d ago\nOpportunity by the team behind remoteroles\n\nRemote work from LinkedIn, X, Reddit and Upwork, in one list .\n\nEach morning you get everything that fits, strongest first.\nFind me work\n\nHiring history\n\nProduct Management 1 posting · open now"
+    ]
+   },
+   {
+    "url": "http://bitly.com/pages/ta/careers",
+    "title": "Careers at Bitly",
+    "excerpts": [
+     "Benefits Time off Perks\nWe offer a comprehensive benefits package to support your health, financial security, and overall well-being, giving you and your family the tools to thrive.\nCore Benefits (US Employees)\nRobust health, retirement, and income protection benefits, including medical, dental, vision, 401(k) with company match, life, and disability insurance.\nEnhanced Care Programs\nSpecialized support for growing families and mental wellness\n05 — Join us\n\nOpen positions\n\n06 — Applying\n\nCome as you are"
+    ]
+   },
+   {
+    "url": "https://spoor.fyi/company/bit.ly",
+    "title": "Bitly jobs: 11 open roles — Spoor",
+    "excerpts": [
+     "* Profile\n\nBitly\n\nbit.ly\nX LinkedIn YouTube Instagram\nOverview Open roles\nBitly 11 open\n11 open All time -2 (-15.4%)\n30d All\n0 5 10 15 20 23 Aug 7 Oct 21 Nov\n\nHiring for\n\n5 job groups\n* Data and AI 4\n* Legal and Compliance 1 $242K\n* Marketing 1 $204K\n* People 1 $284K\n* Sales 1 $218K\n\nHow fast roles close\n\n34 days\n0 1 2 3 4 5 <2mo 2–4mo 4–6mo 6–8mo 8–10mo 10–12mo 5 1y+\n\nWhere\n\n27% remote Top 15% of companies by remote share\nUnited States 4 Irvine 1\n1. United States 4\n2. Boston 1\n3. Irvine 1\n\nPosted and closed in 30 days\n\n1 posted 5 closed\n* Posted\n* Closed\n0 1 2 3 4 17 Aug 5 Oct 16 Nov\nSpoor © 2026 Privacy Terms"
+    ]
+   },
+   {
+    "url": "https://mkt.bitly.net/careers",
+    "title": "Careers at Bitly",
+    "excerpts": [
+     "Career Resources\n\nat Bitly\nWe want every candidate to feel informed, supported, and confident as they explore opportunities with us. This page is here to help you understand what it’s like to apply, interview, and grow at Bitly.\nBeing a Bitizen means living our mission, embodying our values, and practicing our shared competencies. These principles define who we are, how we show up for each other, and how we create meaningful connections in everything we do.\nHow we hire How we hire Preparing for your interview Preparing for your interview Candidate FAQs Candidate FAQs\n\nMore than a link shortener"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written. Teams hiring immediately for a new quarter usually say so in the title, and part-time or commission-only roles carry their terms, so those words work in the search box. The page covers the United States, Canada, the United Kingdom and Europe, and Australia by default, with sales jobs from every other country a location search away; type a city or country to narrow it. Remote and field roles are both marked on the card. Reps know the first applications get read; the AI agent that applies for you sends yours within minutes of the posting, after you approve it.\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\n...\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n* SmartRecruiters 8 of 196\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\n* Sales Development Representative, Outbound (Hybrid - NYC) Hybrid | New York, NY | Salary not listed | Posted 3y ago | View →\n\nFrequently asked questions\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\nSales Development Representative jobs at every company, by place"
+    ]
+   },
+   {
+    "url": "https://techsalesjobs.org/jobs/remote/sdr-bdr",
+    "title": "Remote SDR / BDR Jobs (97 open) | TechSalesJobs.org",
+    "excerpts": [
+     "4. Remote SDR / BDR Jobs\n\nRemote SDR / BDR Jobs (97 open)\n\nLast updated 2026-11-23\nBest value\n3 months of fresh tech sales jobs for $49\n30-day money-back guarantee\nStraight from company career pages. Full refund within 30 days if it's not for you.\nJoin for $49 / 3 months Cancel anytime.\n97 open tech-sales jobs at 72 companies. 21 new in the last 7 days. Top hiring companies: Atlassian (5), EvenUp (5), Alcumus (4), Codekeeper (4), Acumatica (2). 100% mention remote work. Posted ranges: median $60,000–$80,000 across 48 listings.\nThese remote listings use the existing United States applicant-eligibility rule; unqualified remote listings use the site's US default.\n\nFreshest open jobs\n\n...\n\n* Page 1 of 2\n* Next page\n\nPosted salary ranges\n\nBased on 48 salary ranges posted in job listings on TechSalesJobs.org between 2026-10-25 and 2026-11-22\n* Percentile | Posted minimum | Posted maximum\n* 25th | $54,000 | $60,000\n* 50th | $60,000 | $80,000\n* 75th | $83,500 | $117,500\nThese are amounts advertised in listings, not verified earnings or outside salary estimates.\n\n...\n\nSDR / BDR Jobs in New York, NY (43)\nSDR / BDR Jobs in San Francisco, CA (24)\nSDR / BDR Jobs in Chicago, IL (22)\nSDR / BDR Jobs in Boston, MA (19)\nSDR / BDR Jobs in Atlanta, GA (17)\nSDR / BDR Jobs in Austin, TX (13)\nSDR / BDR Jobs in Denver, CO (12)\nSDR / BDR Jobs in Lehi, UT (10)\nSDR / BDR Jobs (865)\nSDR / BDR Salaries (236)\nRemote SDR / BDR Salaries (48)\nCompanies Hiring SDR / BDR This Week (102)\nCompanies Hiring Tech Sales Reps This Week (3453)\nSales jobs at Atlassian (101)\nSales jobs at EvenUp (66)\nSales jobs at Alcumus (9)\nSales jobs at Codekeeper (6)\nSales jobs at EverCommerce (14)\n\nQuestions about these listings\n\nHow many remote sdr / bdr jobs are listed?\n\n97 active, non-expired tech-sales listings are in this slice of our latest daily snapshot.\n\nWhich companies are hiring?\n\nAtlassian: 5 open listings; EvenUp: 5 open listings; Alcumus: 4 open listings; Codekeeper: 4 open listings; Acumatica: 2 open listings.\n\nHow many listings mention remote work?\n\n97 of 97 listings (100%) mention remote work.\n\nWhat salary data is available?\n\n48 parsed annual USD ranges were posted between 2026-10-25 and 2026-11-22. The median posted minimum is $60,000 and the median posted maximum is $80,000."
+    ]
+   }
+  ],
+  "decision_id": "decisions_49b58f80635e7bb96229fe96b3fadd96"
+ }
+}

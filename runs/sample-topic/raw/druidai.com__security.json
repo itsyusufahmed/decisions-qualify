@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Druid Ai",
+  "website": "https://druidai.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Druid Ai",
+   "website": "https://druidai.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9944123382174909
+   }
+  },
+  "usage": {
+   "input_tokens": 2398,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.druidai.com/platform/security",
+    "title": "Enterprise AI Security and Governance - Druid AI Platform",
+    "excerpts": [
+     "Governance, Compliance, And Control\n\nEnterprise-Grade Security For Trusted AI Agents At Scale\n\nDruid gives you all the security, privacy, and governance features enterprises require - end-to-end encryption, strict RBAC and SSO, tenant isolation, comprehensive auditing, and controls for compliant AI. Deployed in your cloud, hybrid, or on-prem.\nRequest a Demo\ndruid-ai-enterprise-security\ndruid-ai-security-soc-type2\nCompliance You Can Trust\n\nBuilt To Meet Your Regulatory Requirements\n\nCCPA, GDPR, HIPAA, SOC 2, ISO 27001, and EU AI Act readiness, backed by process controls, audit trails, and data minimization so security teams can stay confident.\nContainer (2)\nIdentity & Access\n\nEnterprise SSO, MFA, And Granular RBAC\n\nIntegrate with Azure AD, SAML, OAuth2/OpenID, and LDAP.\n\n...\n\nAll interactions are logged with encryption and optional PII redaction/anonymization; access is controlled and fully auditable. ### Is there evidence of secure deployments in production?\nYes. Druid powers secure AI agent use cases across government, military, healthcare, banking, and insurance with on-prem deployments, SSO, RBAC, and compliant workflows."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/platform/ai-governance?sa=X",
+    "title": "Enterprise AI Governance - Druid AI Platform",
+    "excerpts": [
+     "ai-governance-observability-explainability\n\nCompliance across models and geographies\n\nMeet enterprise compliance without slowing deployment. Make secure deployment practical across geographies, cloud, hybrid, and on-prem environments while keeping the same control framework and operational model.\nCompliance certifications\nSupport SOC 2 Type II, ISO 27001:2022, GDPR, EU AI Act, CCPA, HIPAA, NHS DTAC, and related enterprise requirements through a documented control framework that is audited and continuously validated.\n\n...\n\nCompliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA, EU AI Act, NHS DTAC embedded in platform design. Privacy: PII masking, tokenization, pseudonymization, consent management, data residency enforcement."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/platform/ai-governance",
+    "title": "Enterprise AI Agent Builder - Druid AI Platform",
+    "excerpts": [
+     "Content moderation and policy enforcement\nFilter off-limit topics and keywords by company policy, agent, intent, and business domain with enforcement that stays consistent across every channel and conversation.\n\n...\n\nSupport SOC 2 Type II, ISO 27001:2022, GDPR, EU AI Act, CCPA, HIPAA, NHS DTAC, and related enterprise requirements through a documented control framework that is audited and continuously validated.\n\n...\n\nor bring your own LLM model and switch providers without rewriting agents while keeping data out of third-party model training loops.\nai-governance-soc2-iso-gdpr-hipaa\n\nFrequently asked questions\n\n...\n\nCompliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA, EU AI Act, NHS DTAC embedded in platform design. Privacy: PII masking, tokenization, pseudonymization, consent management, data residency enforcement."
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/docs/Content/Governance%20&%20Security/AI%20Evaluation%20and%20Response%20Guardrails.htm",
+    "title": "AI Evaluation and Response Guardrails",
+    "excerpts": [
+     "Druid provides a comprehensive set of native guardrails to ensure AI Agent reliability and factual integrity. These controls govern how models interpret user intent and generate content, ensuring that every interaction remains within authorized business boundaries and adheres to enterprise safety standards.\n\nHallucination Prevention (Knowledgebase with GPT V4)\n\nTo eliminate the risk of fabricated information, Druid uses Retrieval-Augmented Generation (RAG) and Graph RAG to ground AI Agent responses in verified enterprise data.\n* Factual Grounding : Instead of relying on general model knowledge, the AI Agent specifically queries your uploaded documents and data services to construct answers.\n* Source Citations : Every response generated through this framework includes built-in citations. These citations provide a transparent link to the source documentation, allowing users and auditors to verify the evidence chain for any given answer."
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/docs/Content/Governance%20&%20Security/Governance%20&%20Security.htm",
+    "title": "Governance & Security - Druid AI Documentation",
+    "excerpts": [
+     "The Druid AI Platform provides a comprehensive governance framework designed to ensure that AI Agent deployments are secure, compliant, and transparent. Rather than treating security as a post-deployment layer, Druid embeds governance directly into the platform architecture.\n\n...\n\nThe AI Governance framework provides administrators and compliance officers with the tools necessary to mitigate risks associated with Generative AI, such as hallucinations, data leakage, and unauthorized access.\n\n...\n\nThis pillar establishes a \"Zero Trust\" environment by securing user identity and enforcing field-level encryption across all conversational data.\n\n...\n\nCompliance Standards\n\nThe Druid AI Platform is designed to support deployments that must meet the following standards:\n* Standard | Scope"
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/docs/Content/Governance%20&%20Security/Observability%20and%20Explainability.htm",
+    "title": "Observability and Explainability",
+    "excerpts": [
+     "Governance requires the technical ability to audit and explain the specific logic behind every AI Agent decision. Druid provides deep visibility into the conversational reasoning process, transforming the \"Black Box\" of generative AI into a transparent, auditable evidence chain.\nBy using these tools, administrators and compliance officers can verify that AI Agent execution remains within defined policy boundaries.\n\nConversation Trace\n\nThe Conversation Trace provides an immutable, step-by-step audit of the AI Agent reasoning chain for every interaction. This tool allows you to deconstruct a session to verify the exact logic path the system followed.\n* Knowledge Retrieval : View the specific knowledge chunks retrieved from the Knowledge Base to ground the response."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/blog/hipaa-compliant-ai-agents-what-compliance-actually-requires-and-what-vendors-hope-you-do-not-ask",
+    "title": "Your vendor says they are HIPAA compliant. Ask these five questions and watch what happens.",
+    "excerpts": [
+     "For HIPAA-compliant AI agents, that means the following has to be true, in production, not just in a security questionnaire. * All patient data must be encrypted in transit and at rest.\n\n...\n\nCan it be purged on demand?\n* Does the LLM powering the agent have access to PHI? If the system uses a third-party model, does patient data leave the environment?\n\n...\n\n## Why certifications matter but are not sufficient SOC 2 Type II, ISO 27001, GDPR, HITRUST. These are all important.\n\n...\n\nAt DRUID, we handle this at both layers. The platform holds SOC 2 Type II, ISO 27001, and GDPR certifications. On-premise deployment is available. But we also require that healthcare solutions on the marketplace follow specific data handling standards before they go live."
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/docs/Content/Governance%20%26%20Security/Governance%20%26%20Security.htm",
+    "title": "Governance & Security",
+    "excerpts": [
+     "The AI Governance framework provides administrators and compliance officers with the tools necessary to mitigate risks associated with Generative AI, such as hallucinations, data leakage, and unauthorized access.\n\n...\n\nDruid Governance is structured around four primary pillars of control:\n\nData Privacy and Identity Protection\n\nThis pillar establishes a \"Zero Trust\" environment by securing user identity and enforcing field-level encryption across all conversational data."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/platform/enterprise-agentic-platform",
+    "title": "Agentic AI Platform Overview - Druid AI",
+    "excerpts": [
+     "Get answers to the most common questions about Druid's AI agents and the platform's capabilities before your demo.\nWhat components make up the Druid AI Platform stack?\nThe platform combines an NLU/NLP engine, generative AI layer (multi-model support), graph RAG-backed knowledge retrieval with embeddings and entity data model, integration module, the Conductor\n\n...\n\nWhat is the multi-layer security architecture?\nFive defense layers: (1) Infrastructure: hardened Kubernetes, TLS 1.2+, AES-256, BYOK; (2) Access Control: zero-trust RBAC, SSO/AD, MFA; (3) Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA, NHS embedded in design; (4) Privacy: PII masking, tokenization, consent management, data residency; (5) Audit: complete conversation logging, decision tracing, SIEM integration, anomaly detection. What edge deployment capabilities exist?\nDruid supports fully air-gapped edge deployments using the same containerized Kubernetes architecture."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/privacy-policy",
+    "title": "Privacy Policy - DRUID AI",
+    "excerpts": [
+     "data by DRUID S.A, a company incorporated under Romanian law with its headquarters at Opera Center, Costache Negri Street, No. 1-5, 6th floor, 5th District, Bucharest, Romania, registered with the Trade Register under J29/2089/05.11.2020 , sole registration code 38909947 (hereinafter “ Druid ”).\n\n...\n\n1.2. The categories of data processed in this context are generally your name position, e-mail, phone, as well as other personal data provided to Druid, usually by you, if needed to fulfill the above purposes.\n\n...\n\nThe categories of data processed in this context are the hour and date of accessing the Internet website and the IP address from which our Internet website was accessed.\n\nProviding The Personal Data\n\n...\n\nYou may exercise your aforementioned rights freely and at any time and find out more about such rights by filing with us, as data controller, a written request at Druid S.A., Opera Center, Costache Negri Street, No."
+    ]
+   }
+  ],
+  "decision_id": "decisions_be1fc0ea6cfbfc6477c3ac26f03de08d"
+ }
+}

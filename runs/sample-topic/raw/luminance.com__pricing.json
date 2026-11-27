@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Luminance",
+  "website": "https://luminance.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luminance",
+   "website": "https://luminance.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.441,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.005516321916513256
+   }
+  },
+  "usage": {
+   "input_tokens": 2748,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bindlegal.com/resources/comparisons/luminance-pricing-2026",
+    "title": "Luminance Pricing 2026: Full Cost Breakdown - Bind Legal",
+    "excerpts": [
+     "March 26, 2026 Updated November 5, 2026 6 min read\nLuminance Pricing 2026: What It Costs and What to Expect\n\nLuminance Pricing 2026: What It Costs and What to Expect\n\nLuminance does not publish pricing on its website. Like most enterprise legal AI platforms, it requires a sales consultation to get a quote. This makes it difficult for legal teams to budget for Luminance or compare it against alternatives without committing to a multi-week evaluation process.\nThis guide covers what is actually knowable about Luminance's cost, what drives the number you will be quoted, what to insist on in writing, and how the alternatives that do have public or independently reported pricing compare at every budget level.\n\n...\n\nLuminance's own website and Vendr marketplace, checked August 2026\nTwo things are verifiable. First, Luminance's own site lists modules but no prices."
+    ]
+   },
+   {
+    "url": "https://www.aivortex.io/legal/compare/luminance-pricing-2026/",
+    "title": "Luminance Pricing 2026: No Public Price, Demo Only | AI Vortex",
+    "excerpts": [
+     "We read luminance.com on October 30, 2026: the /pricing address returns a 404 page, and the only route to commercial terms on the pages we read is \"Request a Demo.\" There are no editions, tiers, self-serve plan or trial.\nBy Manu Ayala Published October 30, 2026 Sources checked October 30, 2026\nRead the guide Questions and answers\n\nWhat Luminance publishes (read October 30, 2026)\n\n* Item | What we found | Where\n* Price | None, in any form | luminance.com home and product pages\n* Pricing page | /pricing returns 404 Not Found | luminance.com/pricing\n\n...\n\nQuestions and answers\n\nHow much does Luminance cost?\nLuminance doesn't publish a price. Its site, read October 30, 2026, offers only a demo request, and /pricing returns a 404 page. Any figure you see elsewhere is unconfirmed by the vendor. Does Luminance have a pricing page?\nNo. luminance.com/pricing returned \"Not Found\" on October 30, 2026, and the navigation has no pricing link."
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/platform/product",
+    "title": "Contract Intelligence Platform | Luminance",
+    "excerpts": [
+     "[Company]\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nPRODUCT\n\nContract Intelligence that drives action\n\nTurn your contract portfolio into actionable intelligence, enabling your enterprise to negotiate smarter, uncover risk and commercial opportunity, and keep contracts moving.\nRequest a demo\ntrench group\n80%\nof contracts handled by the wider business\nAMD\n<2 mins\nto source precedent language\nfluence\nUp to 50%\nfewer negotiation turns\n\nOne source of intelligence at every contract touchpoint.\n\n...\n\nEXPLORE CUSTOMERS\nDISCOVER\n\nThe intelligence you need, surfaced in seconds.\n\nGet source-backed answers that help teams identify what matters and act with confidence. Ask Lumi questions across your contract portfolio and surface risks, obligations, renewals, and commercial opportunities in seconds.\nSurface the intelligence in your contracts\nNEGOTIATE"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/legal/support-datasheet",
+    "title": "Support Datasheet — Luminance",
+    "excerpts": [
+     "title: Support Datasheet — Luminance description: Read Support Datasheet for Luminance, the Contract Intelligence platform. published: \"Nov 23, 2026, 2:14 PM UTC\"\n\n[Platform]\n[Solutions]\nSecurity\nCustomers\nResources\n[Company]\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nLegal Hub\nAgreements & Terms\nSupport Datasheet\n\nSupport Datasheet\n\nDownload PDF\n3.1\nLast updated\nOct 6, 2026\n\n1. OVERVIEW\n\nThe Product includes Luminance’s standard Support as detailed herein and comprising: (i) Product availability and (ii) maintenance services.\n\n...\n\nLuminance provides telephone assistance from its Support personnel from Monday – Sunday, 24/7. Telephone Support will be available in the English language.\n\n...\n\nPRODUCT MAINTENANCE\n\nA. Updates\n\nLuminance will deliver regular updates to the Product, for no additional charge."
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/legal/master-agreement",
+    "title": "Master Agreement — Luminance",
+    "excerpts": [
+     "Copies of, or references to, those licences may be set out in the Product Order Form, the Third-Party Software packaging and/or the “About” page within the Product. Luminance shall be solely responsible for obtaining and maintaining (at its sole expense) all necessary licences, permissions, exceptions, and other rights to enable Customer to use the Product and to otherwise exploit the rights granted hereunder.\n\n...\n\nOn expiry of the Initial Term, the Product Order Form shall renew automatically for successive periods equal in duration to the Initial Term (each a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Party gives written notice of non-renewal not less than ninety (90) days before the end of the then-current Term.\n12.1.2 Fees for a Renewal Term shall not exceed the Fees for the immediately preceding Term increased by the annual percentage change in the Consumer Prices"
+    ]
+   },
+   {
+    "url": "https://luminance.com/?via=topaitools",
+    "title": "Luminance: Legal-Grade™ AI",
+    "excerpts": [
+     "Legal-Grade™ AI for Legal Compliance Procurement Finance HR Sales Marketing Executives\n\nLuminance harnesses Legal-Grade™ agents to automate, expedite and enhance every touchpoint a business has with its contracts.\n\nRequest a demo Resources\n\nTrusted by Future-Focused Businesses\n\nEnd-to-End AI for Every Contract Touchpoint\n\nDraft\nNegotiate\nAnalyze\nComply\nInvestigate\nCollaborate\nDraft\n\nDraft Contracts with Speed and Confidence\n\nAccelerate time to signature, reduce bottlenecks and ensure business-wide consistency with automated contract generation.\nLearn more\nNegotiate\n\nReduce Back-and-Forth During Negotiation\n\nFocus time and attention where needed, automating and augmenting negotiations with AI-powered review within Microsoft Word.\nLearn more\nAnalyze\n\n...\n\nEnhance and expedite a range of investigations, arbitrations and litigation matters to save time, economize resource and ensure nothing is missed.\nLearn more\nCollaborate"
+    ]
+   },
+   {
+    "url": "https://caseclerk.ai/blog/luminance-pricing",
+    "title": "Luminance Pricing and Luminance AI Cost for Legal Teams",
+    "excerpts": [
+     "How much does Luminance cost?\n\nLuminance costs whatever the sales process sets, because it has no rate card. The quote depends on how many people use it, which modules you buy (Luminance's site groups them as Negotiate, Discover and Automate), and how many contracts you store and analyze. The only widely cited dollar figure is a derived average of about $42,857 a year, and a single deal can sit far above or below it.\nHere is everything public, and what each item actually is:\n* What is out there | What it actually is\n* Luminance's website | No price, no plan names, no checkout. The route in is a demo request\n* AWS Marketplace listing | Listed as \"Luminance Corporate, Legal-Grade AI (Private Offer Only)\". Even the marketplace page hides the price behind a private offer"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/press-releases/luminance-enhances-the-legal-industrys-only-100-ai-autonomous-contract-negotiation-tool-to-show-the-why-behind-every-decision-and-opens-it-to-the-entire-enterprise",
+    "title": "Luminance Enhances the Legal Industry's Only 100% AI Autonomous Contract Negotiation Tool to Show the Why Behind Every Decision, and Opens It to the Entire Enterprise - Accelerate legal work with Contract Intelligence | Luminance",
+    "excerpts": [
+     "Read our Cookie Policy .\nPlatform\nSolutions\nSecurity\nCustomers\nResources\nCompany\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nMar 11, 2026\n\nLuminance Enhances the Legal Industry's Only 100% AI Autonomous Contract Negotiation Tool to Show the Why Behind Every Decision, and Opens It to the Entire Enterprise\n\nMarch 11th | New York Luminance, the global leader in Legal-Grade™ AI for the enterprise, today announced upgrades to its autonomous contract negotiation capabilities, unveiled at Legalweek, the leading conference for the legal technology industry.\n\n...\n\nfully autonomous, with zero human intervention required. Previously known as Autopilot , Luminance’s Autonomous Negotiation made history three years ago with a live demonstration of the world’s first completely AI-powered contract negotiation, and it remains without peer in the market today."
+    ]
+   },
+   {
+    "url": "http://www.luminance.com/",
+    "title": "Luminance: Legal-Grade™ AI",
+    "excerpts": [
+     "We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.\n\n...\n\ntime-savings when responding to business queries\nyokogawa\n\n<5 min\n\nto review 80-page MSA\nNTT Data\n\n500+\n\nhours saved on contract generation\nThe text \"HITACHI Inspire the Next\" in bold, stylized font.\n\n...\n\n500+ hours saved on contract generation\n\n“Luminance is far above the competition.”\n\nAMD\n\n“With Luminance, we have everything we need in one place.”\n\nKoch\n\n“Luminance is far above the competition.”\n\nAMD\n\n“With Luminance, we have everything we need in one place.”\n\nKoch\n\n“Luminance is far above the competition.”\n\nAMD\n\n“With Luminance, we have everything we need in one place.”\n\nKoch\n\nRequest a Demo\n\nFirst Name *\nLast Name *\nWork Email *\nCompany Name *\nRole *\nPhone Number\nUnited States +1\n+1\n244 results found\n* Afghanistan +93\n* Åland Islands +358\n* Albania +355\n* Algeria +213"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/?utm=theseaitools",
+    "title": "Accelerate legal work with Contract Intelligence | Luminance",
+    "excerpts": [
+     "title: \"Accelerate legal work with Contract Intelligence | Luminance\" description: Luminance provides a Contract Intelligence Platform that turns business language into actionable insights that mitigate risk and unlock value for every team across the enterprise. published: \"Nov 20, 2026, 5:13 PM UTC\"\n\n[Platform]\n[Solutions]\nSecurity\nCustomers\nResources\n[Company]\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nCONTRACT INTELLIGENCE\n\nContracts are everyone's business.\n\nAccelerate legal work and unlock the value of contracts across the enterprise.\n\n...\n\nReview faster, negotiate stronger, and protect the terms that matter.\nAutomate Keep contracts moving through connected workflows that bring every stakeholder, system, and action into one process from intake to signature.\nContract Intelligence in Action\n\nHelping teams drive value across the enterprise\n\n5,000+\nLuminance users per company\n75%\nReduction in repetitive contract review work\n1.3M+"
+    ]
+   }
+  ],
+  "decision_id": "decisions_dacc48e3d3fbc1057c10101ba06f760d"
+ }
+}

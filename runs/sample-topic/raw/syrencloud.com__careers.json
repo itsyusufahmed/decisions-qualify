@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Syren",
+  "website": "https://syrencloud.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Syren",
+   "website": "https://syrencloud.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:00-05:00",
+ "http_status": 200,
+ "latency_s": 0.608,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.11108309209684966
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.8867544961278508
+   }
+  },
+  "usage": {
+   "input_tokens": 2734,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://hirly.me/companies/syren-cloud-careers",
+    "title": "Syren Cloud Careers jobs — 14 open roles | hirly",
+    "excerpts": [
+     "Syren Cloud Careers has 14 open roles on its own career site, as read by hirly on 21 November 2026 — most of them in India.\n\n...\n\nNo sign-up to see your matches.\nOpen roles 14\nNew, last 7 days 1\nNew, last 30 days 2\nSay remote 7.1%\n\n...\n\nhirly shows pay only when a posting states it.\n\nNewest open roles at Syren Cloud Careers\n\n14 roles\n1. \n\nData Scientist\n\nHyderabad, India\nPosted 16 Nov\n2. \n\nSenior Data Scientist\n\nHyderabad, India\nPosted 12 Nov\n3. \n\nBDC Platform Lead\n\nLocation unstated\nPosted 25 Sept\n4. \n\nEngineering & Delivery Manager\n\nHyderabad, India\nPosted 23 Sept\n5. \n\nSr Azure Data Engineer\n\n...\n\nPosted 3 Sept\n7. \n\nFabric Platform Engineer\n\nHyderabad, India\nPosted 13 Aug\n8. \n\nDatabricks Data Engineer\n\nHyderabad, India\nPosted 4 Aug\n9. \n\nData/Solutions Architect\n\nHyderabad, India\nPosted 29 Jun"
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/syren-cloud-careers",
+    "title": "Syren careers: 5 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Syren\n\nJobs at Syren\n\nSyren is a data and AI solutions provider.\n\n...\n\nIndustry AI & Machine Learning, Data & Analytics, Logistics & Supply Chain\nCompany size 501–1,000 employees\nOpen roles 5\nGet Syren job alerts\nAll 5 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Data Scientist Hyderabad, Togo + 1 more Full-time · On-site — 6 days ago\n2. Senior Data Scientist Hyderabad, Togo + 1 more Full-time · On-site — 1 week ago\n3. BDC Platform Lead — Full-time · On-site — 1 month ago\n4. Sr Azure Data Engineer United States + 2 more Full-time · On-site — 2 months ago\n5. Senior/Lead AI Engineer — Full-time · On-site — 2 months ago\n\nSee all 5 Syren roles\n\nFree account."
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/10037215/data-scientist-syren-cloud-careers",
+    "title": "Data Scientist at Syren | Emploive",
+    "excerpts": [
+     "Syren · Hyderabad, Telangana · On-site · Full-time · Mid level, 2–5 years · Listed 6 days ago\nApply now\n\nAbout this role\n\n...\n\nIn this role, you will be responsible for designing, developing, and deploying machine learning models to optimize business operations. You will work closely with cross-functional teams to drive data-driven decision-making through accurate demand predictions, customer insights, and end-to-end machine learning model deployment . Key Responsibilities: - Develop and implement statistical and machine learning models to forecast product demand, sales, and inventory needs.\n\n...\n\nLocation Hyderabad, Telangana, Togo, India\nWork model On-site\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Nov 16, 2026\n\nGet alerts for jobs like this"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9796620/senior-data-scientist-syren-cloud-careers",
+    "title": "Senior Data Scientist at Syren | Emploive",
+    "excerpts": [
+     "Syren · Hyderabad, Telangana · On-site · Full-time · Senior, 5–8 years · Listed 1 week ago\nApply now\n\nAbout this role\n\n...\n\nIn this role, you will be responsible for designing, developing, and deploying machine learning models to optimize business operations. You will work closely with cross-functional teams to drive data-driven decision-making through accurate demand predictions, customer insights, and end-to-end machine learning model deployment . Key Responsibilities: - Develop and implement statistical and machine learning models to forecast product demand, sales, and inventory needs. - Use time-series analysis, regression models, and other predictive modeling techniques to accurately predict demand trends. - Design and implement customer segmentation models based on behavior, demographics, RFM analysis, and other relevant features."
+    ]
+   },
+   {
+    "url": "https://bebee.com/us/jobs/sales-development-representative-syren-cloud-careers--techmap_us_syrencloud_137129",
+    "title": "Sales Development Representative - Syren Cloud Careers | BeBee",
+    "excerpts": [
+     "Oregon, United States 2 months ago Until10/9/2026\nFull time\nSave Apply now\nAdapt my CV to this job\n\nJob description\n\nWork Location: India\n\nTarget Market: North America\n\nAbout Syren\n\n...\n\nWe are building our North America growth engine and are looking for an experienced Sales Development Representative who wants to be part of that journey.\n\nThe Role\n\nThis is not a traditional activity-driven SDR role.\nWe’re looking for someone who knows how to find the signal behind an account —someone who can research a company, understand what matters to the business, identify who owns the problem, develop a point of view, and turn that insight into a meaningful conversation.\n\n...\n\n* Build and execute account-based outbound campaigns across a targeted North American account universe."
+    ]
+   },
+   {
+    "url": "http://syrencloud.com/careers",
+    "title": "Careers | Syren",
+    "excerpts": [
+     "\nWhy Syren?\n\nYour Growth, Our Mission\n\nJust starting your journey or bringing years of expertise, Syren provides the platform, mentorship, and opportunities to help you thrive.\nView Openings\nWhat We Value \n\nWhat We Value\n\nDiversity & Inclusion ​\nDifferent backgrounds, experiences, and ideas come together to shape our vibrant, innovative culture. Collaboration & Openness ​\n\n...\n\nAdvance your Career with us\n\nLife at Syren\n\nSyren beyond work | Our people, our culture, our everyday.\nFollow Us On Instagram\nLooking for opportunities ?\n\nDon’t see the right role\n\nfor you?\nWe’re always on the lookout for exceptional talent. If you don’t find a position that matches your skills or interests, feel free to send us your resume:\nFor opportunities in India: careers@syrencloud.com\nFor opportunities in US: usta@syrencloud.com\n\nUS Labor Condition Applications"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/4966326/bdc-platform-lead-syren-cloud-careers",
+    "title": "BDC Platform Lead at Syren | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Syren › BDC Platform Lead\n\nBDC Platform Lead\n\nSyren · On-site · Full-time · Senior, 5–8 years · Listed 1 month ago\nApply now\n\nAbout this role\n\nBDC Platform Lead SAP platform knowledge - SAP Business Data Cloud architecture — formations, tenant topology, and how Datasphere, SAC, Databricks and BW components fit together - Capacity Unit (CU) model: what consumes CUs, how storage and premium outbound are metered, and how entitlements are contracted - BTP global account, directory and subaccount structure; entitlement and quota management - Working familiarity with Datasphere spaces and SAC tenant concepts — enough to judge a design, not to configure it\n\n...\n\nSalary Not listed Cloud engineer pay\nLocation Not listed\nWork model On-site\nExperience Senior, 5–8 years\nRole type Full-time\nListed Sep 25, 2026"
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/who-we-are",
+    "title": "About Syren - Leading Supply Chain Optimization Solution",
+    "excerpts": [
+     "\n\"Coming together is a beginning. Keeping together is progress. Working together is success.\"\n\n– Henry Ford\n\nWho We Are\n\nWe’re committed to the transformation of supply chains and commercial operations with AI-powered insights to drive efficiency, collaboration, and resilience for businesses worldwide.\n\nOur Vision\n\nTo empower enterprises with data-driven commercial intelligence and seamless supply chain operations, fully optimized for efficiency, collaboration, and resilience.\n\nOur Mission\n\nTo leverage advanced AI-driven technologies to deliver data-driven commercial intelligence and seamless supply chain processes at every tier, enhancing efficiency, collaboration, and resilience to drive superior business performance.\n\nShape the future of supply chain and commercial innovation with us\n\nTalk to our team\n\nMeet Our Leaders\n\nFounder\nKiran Meduri\nFOUNDER & CEO\nCoFounder\nVasim M"
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/data-science-ml-llmops/",
+    "title": "Data Science, ML & LLMOps Services | Syren",
+    "excerpts": [
+     "Syren’s data science and ML services connect prediction, optimization, and execution that turn data into actionable insights for teams and AI agents.\n\nFive layers, delivered by one team\n\nFoundation: Data Engineering & Modernization\n* Data platforms & Lakehouse\n* Canonical & feature data layers\n* Data quality & lineage\n* Data products\n* Knowledge graphs Intelligence: Data Science & Advanced Analytics\n* Predictive analytics & machine learning\n* NLP & document intelligence\n* Computer vision\n* Search & recommendations\n* Responsible ML & model operations Decision: Optimization & Decision Intelligence\n* Mixed-integer & constraint optimization\n* Simulation & digital twins\n* Causal inference & experimentation\n\n...\n\n1 Data Foundataion 2 Reporting ​ 3 Analytics​ 4 Prediction ​ 5 Optimization ​ 6 Decision Intelligence ​ 7 Agentic Intelligence\nStage\n\n1\n\nData foundation\n\n\"Is our data in one trustworthy place?\""
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/3551727/sr-azure-data-engineer-syren-cloud-careers",
+    "title": "Sr Azure Data Engineer at Syren | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Syren › Sr Azure Data Engineer\n\nSr Azure Data Engineer\n\nSyren · Oregon, United States, Togo, India · On-site · Full-time · Mid level, 2–5 years · Listed 2 months ago\nApply now\n\nAbout this role\n\nMandatory Skills :\n\nAzure Data engineering, Pyspark, Python, Azure Data Bricks, Azure Data Factory, SQL.\n\nResponsibilities - Design and develop business-critical backend systems using stream processors and high-quality data pipelines.\n\n...\n\n- Build a data pipeline to provide actionable insights into customer acquisition, operational efficiency, and other key business performance metrics. - Ability to automate data pipelines using DevOps tools - Perform root cause analysis on external and internal processes and data to identify opportunities for\n\n...\n\nLocation Oregon, United States, Togo, India\nWork model On-site\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Sep 15, 2026\n\nGet alerts for jobs like this"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6d1178ac4ff6d3898f8aa81cdc01b113"
+ }
+}

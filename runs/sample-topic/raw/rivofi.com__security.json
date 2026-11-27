@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Rivo",
+  "website": "https://rivofi.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rivo",
+   "website": "https://rivofi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.477,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996965186568355
+   }
+  },
+  "usage": {
+   "input_tokens": 2465,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.rivofi.com/",
+    "title": "Trust Center - Rivo",
+    "excerpts": [
+     "Logo\n\nTrust Center\n\nGet Access\n\nRivo\n\nTrust is our most valuable asset. At Rivo, we believe you shouldn't have to choose between high yield and high security. Our Trust Center offers a real-time look into how we protect your data and your capital. We handle the complexities of financial security so you can focus on your financial future.\nCompliance\nDocuments\nControls\nSub-processors\n\nCompliance\n\nsoc 2\n\nSOC 2\n\nccpa\n\nCCPA\n\nDocuments\n\nAll\n\nPublic\n\nPrivate\n\nCompliance\n\nSOC 2\n\n2 documents\n\nCompliance\n\nCCPA\n\n1 document\n\nPolicies\n\nSecure Development a...\n\n1 document\n\nPolicies\n\nRisk Management Proc...\n\n1 document\n\nPolicies\n\nPassword Policy\n\n1 document\n\nPolicies\n\nNetwork Management P...\n\n1 document\n\nShow More\n\nControls\n\nLegal\n\nMaster Services Agreement\nPrivacy Policy\nTerms of Service\n\nView all\n\nCorporate Security\n\nInternal Assessments\nIncident Response\nEmployee Training\n\nView all\n\nEndpoint Security"
+    ]
+   },
+   {
+    "url": "https://www.rivo.io/legal/dpa",
+    "title": "Rivo | Data Processing Addendum (DPA)",
+    "excerpts": [
+     "Legal\nData Processing Addendum (DPA)\n\nData Processing Addendum (DPA)\n\nLast updated on\nJune 9, 2026\nLegal\nLegal Overview\nTerms of Service\nPrivacy Policy\nData Processing Addendum (DPA)\nData Subject Access Request (DSAR)\nCookie Policy and Preferences\nGDPR Compliance\nSubprocessors\nSecurity\nWebsite Terms of Use\nShare this page\nCopy link\nLast updated:\nJune 9, 2026\nThis Data Processing Addendum (“DPA”) is incorporated by reference into Rivo’s Terms of Service available at https://www.rivo.io/legal/terms or other agreement governing the use of Rivo’s services\n\n...\n\nDetails of Processor's technical and organizational measures are as set forth in the Processor's Trust Center located at trust.rivo.io , which is incorporated herein by reference (\"Trust Center\").\n\n...\n\nRivo operates its systems in compliance with SOC 2 Type II standards, and is SOC 2 Type II certified to ensure an appropriate level of security of the Personal Data.\n‍\n\n4. Data Incident Management; Notification"
+    ]
+   },
+   {
+    "url": "https://www.rivo.io/legal/security",
+    "title": "Rivo | Security",
+    "excerpts": [
+     "Legal\nSecurity\n\nSecurity\n\nLast updated on\nJanuary 14, 2026\nLegal\nLegal Overview\nTerms of Service\nPrivacy Policy\nData Processing Addendum (DPA)\nData Subject Access Request (DSAR)\n\n...\n\nRivo is built for commerce security, protecting customer data, purchase history, and reward value with enterprise-grade controls across infrastructure, access, and operations.\n‍\n\nIs Rivo SOC 2 Type II Certified?\n\n‍\nYes. Rivo is SOC 2 Type II certified. Our controls are audited annually by an independent third party and continuously monitored. Access our latest report, security posture, and policies on our Trust Center.\n* Report access: request the full SOC 2 report and security documents via our Trust Center.\n* Scope: controls across security, availability, and confidentiality.\n* Continuous monitoring: automated evidence collection and control tracking."
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/is-it-safe-to-connect-bank-account-to-rivo/",
+    "title": "Is It Safe to Connect Your Bank Account to Rivo?",
+    "excerpts": [
+     "One permission may allow account and transaction data to be read. Another authorization may support money movement. Identity verification and brokerage onboarding involve additional data.\n\n...\n\nThe product site also identifies 256-bit encryption and SOC 2-compliant infrastructure .\n\nWhat SOC 2 does and does not prove\n\nSOC 2 is an assurance framework used to evaluate controls at a service organization. The phrase \"SOC 2-compliant infrastructure\" is not the same as a promise that no breach, outage, employee mistake, phishing event, or vendor failure can occur.\nAsk the practical questions:\n* What part of the system is in scope?\n* Is a current report available under appropriate confidentiality?\n\n...\n\nDoes Rivo Sell Your Personal Information?\n\nThe privacy policy states that personal information is not sold or shared for advertising purposes.\nThat does not mean data is never shared."
+    ]
+   },
+   {
+    "url": "https://trust.rivo.io/controls",
+    "title": "Controls - Trust Center - Rivo",
+    "excerpts": [
+     "Rivo runs a continuously monitored and third-party-audited security program. This page provides access to our trust resources including policies, certifications, audits, and real-time status of our security controls.\nlegal@rivo.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\n\nControls\n\nUpdated 5 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n\n...\n\n| \n* Employee background checks performed The company performs background checks on new employees. |\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/faqs/",
+    "title": "FAQs | Rivo - Money Working While You Sleep",
+    "excerpts": [
+     "05 Liquidity & access 3questions 06 Safety & security 8questions 07 Account management 3questions 08 Roadmap & support 1question\n01 · About Rivo\n\nWhat Rivo is, how it works, and who's behind it.\n\nWhat is Rivo?\nRivo is a technology company, not a bank. Rivo invests idle cash sitting in your bank account in short-duration U.S. Treasury Bills through Jiko Bank and Jiko Securities.\n\n...\n\nIt takes 1-3 business days for transfers to complete.\n06 · Safety & security\n\nInsurance, regulated partners, and data protection.\n\nHow does Rivo ensure my money is safe?\nRivo is a technology company, not a bank, broker-dealer, or investment adviser. All U.S. Treasury investments are held through Jiko Securities, Inc. (member FINRA/SIPC), and banking services are provided by Jiko Bank (FDIC). Rivo does not store or have access to your banking credentials."
+    ]
+   },
+   {
+    "url": "https://trust.rivo.io/resources",
+    "title": "Trust Center - Rivo",
+    "excerpts": [
+     "Rivo runs a continuously monitored and third-party-audited security program. This page provides access to our trust resources including policies, certifications, audits, and real-time status of our security controls.\nlegal@rivo.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\n\nResources\n\nBulk download Opens in new tab\n* SOC 2\n* Legal\n* GDPR\n* [Other resources](https://trust.rivo.io/resources#Other resources)\n\nSOC 2\n\n|#### SOC 2 Type II Report 2026\nCopy link for SOC 2 Type II Report 2026\n* View SOC 2 Type II Report 2026\n* #### SOC 2 Type I Report 2025\nCopy link for SOC 2 Type I Report 2025\n* View SOC 2 Type I Report 2025\n* #### SOC 2 Type II Report 2025\nCopy link for SOC 2 Type II Report 2025\nSOC 2 Type II Report 2025\nView SOC 2 Type II Report 2025 |\n\nLegal\n\n|#### Privacy Policy\nCopy link for Privacy Policy\n* View Privacy Policy"
+    ]
+   },
+   {
+    "url": "https://rivofi.com/",
+    "title": "Rivo",
+    "excerpts": [
+     "Your cash goes into U.S. Treasury Bills, protected by SIPC insurance. Just like banks.\n\nPay zero state and local taxes\n\nInterest from US Treasuries is exempt from state and local income taxes * , letting you keep more of your earnings, especially if you live in a high-tax area.\n\nAlways accessible\n\nFunds stay liquid. Rivo moves money back into checking before bills or transfers hit, so it’s there when you need it.\n\nSerious security\n\n256-bit encryption, SOC 2 compliant infrastructure and bank-level security protocols protect every transaction.\n\nTotal control\n\nPause automations, move money yourself, or disconnect anytime. Rivo runs in the background; you’re still in charge.\n\nTrusted team\n\nRivo was founded by a team of experienced AI and fintech builders who’ve spent decades building products for Fortune 100 in banking, automation and consumer trust."
+    ]
+   },
+   {
+    "url": "https://www.rivo.io/pricing",
+    "title": "Rivo Pricing: Loyalty, Referrals and Memberships Plans for Shopify",
+    "excerpts": [
+     "* Customer Success Manager\n* Slack Connect\n* +150 more features\n\nWhat comes included on every plan\n\nEvery Rivo plan comes packed with essential features to help you succeed\nRequest a demo\nFeatures Grid ICon\nDedicated Support\nBest-in-class support through chat, email or Slack. Learn through help docs & our resource library.\nFeatures Grid ICon\n150+ Features\nGet access to 150+ features to build whatever you want from the ground up.\nFeatures Grid ICon\nPartner Network\nExplore our integration and tech partners to work with the best in the world\nFeatures Grid ICon\nSOC 2 Type II Compliant\nRivo is SOC 2 Type II compliant.\nFeatures Grid ICon\n50+ Integrations\nConnect Rivo with unlimited integrations on every paid plan. Connect your tech stack with Rivo.\nFeatures Grid ICon\nDeveloper API Toolkit"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/rivo/",
+    "title": "Rivo Trust Center Profile: SOC 2, GDPR and 7 Subprocessors",
+    "excerpts": [
+     "Synergetic Solutions\n* Home\n* Resources\n* Articles\n* Contact\nTrust Center Directory / Rivo\n\nRivo\n\nRivo publicly advertises 3 compliance frameworks through a trust center hosted by Vanta.\n\n...\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n* CCPA\n\n...\n\nPublished controls\n\nControls Rivo chose to publish on its trust center , last updated November 3, 2026.\n\n...\n\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nCompliance timeline\n\n1. March 2025"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f05fef033a30c5153e8b1987ff8a327a"
+ }
+}

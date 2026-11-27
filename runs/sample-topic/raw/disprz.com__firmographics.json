@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Disprz",
+  "website": "https://disprz.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Disprz",
+   "website": "https://disprz.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.516,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9633518498508357,
+     "canada": 0.00041677245041082353,
+     "united_kingdom": 0.004672711988782396,
+     "germany": 0.0001680788323731281,
+     "france": 0.00011368434293985421,
+     "netherlands": 0.00015407124058688284,
+     "israel": 0.0003810704145713121,
+     "india": 0.026836135274586174,
+     "australia": 0.00018513320700908292,
+     "singapore": 0.0002633547895540862,
+     "other": 0.001584725548388839,
+     "unknown": 0.0018724120599618187
+    },
+    "confidence": 0.9600201998372753
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0003919863490237339,
+     "51_200": 0.008763322238851276,
+     "201_1000": 0.9586958058195648,
+     "1001_plus": 0.0006286677419960939,
+     "unknown": 0.03152021785056401
+    },
+    "confidence": 0.9483697572744559
+   }
+  },
+  "usage": {
+   "input_tokens": 3167,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.disprz.com/about-us",
+    "title": "About Disprz | Our Mission, Team & Story",
+    "excerpts": [
+     "And in our quest to level the playing field, we harness the power of technology to create equal opportunities for growth and advancement.\n\nWe have grown from a garage to a global company.\n\nWith a global presence spanning every continent, we are proud to have a diverse team of over 300 colleagues and a growing customer base of 350+.\nOur reach extends far and wide, impacting the lives of over 2.8 million learners worldwide.\nAbout-map-heading\nlocation-pin\nNorth America HQ\n395 Pleasant Valley Way, West Orange NJ 07052, USA\nlocation-pin\nUK & Europe HQ\nUnit 7b Bbk, Cranbrook House, 61, Cran brook Road, Illford, United Kingdom, IG1 4PG\nlocation-pin\nMiddle East Regional HQ\n11th floor, Office number 1104, Ibn Batuta Gate Office Buidling, Jebel Ali First, Dubai, UAE , PO box - 415073\nlocation-pin\nSouth-East Asia Singapore\n#36, Robinson road, #20-01, Singapore, 06887\nlocation-pin"
+    ]
+   },
+   {
+    "url": "https://www.disprz.com/contact-us",
+    "title": "Contact Us | Disprz",
+    "excerpts": [
+     "Humanly Speaking Episode 7: Resilience, Reinvention & Leadership with Saurabh (Pixie) Jaggi | Episode 7 Part 2\nWatch Now\nBook a demo\nProduct tour\nEnglish\n* العربية\n\nContact Disprz\n\nSend us your message\nlocation-pin\nNorth America HQ\n395 Pleasant Valley Way, West Orange NJ 07052, USA\nlocation-pin\nEurope Regional HQ\nUnit 7b Bbk, Cranbrook House, 61, Cran brook Road, Illford, United Kingdom, IG1 4PG\nlocation-pin\nMiddle East Regional HQ\n11th floor, Office number 1104, Ibn Batuta Gate Office Buidling, Jebel Ali First, Dubai, UAE , PO box - 415073\nlocation-pin\nSouth-East Asia Singapore\n#36, Robinson road, #20-01, Singapore, 06887\n\n...\n\nSouth-East Asia Indonesia\nAXA Tower, 36th Floor, Kuningan City, J1.Prof.Dr.Satrio Kav.18, South Jakarta, 12940\nlocation-pin\nIndia Regional HQ\nOffice No."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/disprz",
+    "title": "Disprz | LinkedIn",
+    "excerpts": [
+     "Powering modern enterprises with an AI-powered learning and skills platform to build workforce capability at scale.\n\nSee jobs Follow\n* Discover all 294 employees\n* Report this company\n\nAbout us\n\nDisprz is a leading provider of GenAI-powered, learning and skilling suite (LMS, LXP, and FLE) helping organizations unlock business potential by enabling personalized learning for both knowledge and frontline workers.\n\n...\n\nWe firmly believe in creating a global learning community where everyone, from knowledge workers to frontline employees, has equitable access to skill development opportunities. Disprz was ranked as a Leader by G2 for Summer 2023 under the category of Learning Experience Platforms (LXP), a testimony to our commitment to customer success and delight. Wikipedia Page : https://en.wikipedia.org/wiki/Disprz\nWebsite https://disprz.ai\nExternal link for Disprz\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters West Orange, New Jersey\nType Privately Held\nFounded 2015\nSpecialties Microlearning, Digital Onboarding, AI Based Training, Gamified Learning, Blended Learning, Mobile Learning, LMS,"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/contact-us",
+    "title": "Contact Us | Disprz",
+    "excerpts": [
+     "Contact Disprz\n\nSend us your message\nlocation-pin\nNorth America HQ\n395 Pleasant Valley Way, West Orange NJ 07052, USA\nlocation-pin\nUK & Europe HQ\nUnit 7b Bbk, Cranbrook House, 61, Cran brook Road, Illford, United Kingdom, IG1 4PG\nlocation-pin\nMiddle East Regional HQ\n11th floor, Office number 1104, Ibn Batuta Gate Office Buidling, Jebel Ali First, Dubai, UAE , PO box - 415073\nlocation-pin\nSouth-East Asia Singapore\n#36, Robinson road, #20-01, Singapore, 06887\nlocation-pin\nSouth-East Asia Malaysia\nLOT 306, 3rd Floor, Tower 2, Faber Towers, Jalan Desa Bahagia, Taman Desa, Kuala Lumpur, Wilayah Persekutuan - 58100, Malaysia\nlocation-pin\nSouth-East Asia Indonesia\nAXA Tower, 36th Floor, Kuningan City, J1.Prof.Dr.Satrio Kav.18, South Jakarta, 12940\nlocation-pin\nIndia Regional HQ\nOffice No."
+    ]
+   },
+   {
+    "url": "https://craft.co/disprz/locations",
+    "title": "Disprz Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Disprz\n* / Locations\n\nDisprz Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nDisprz is headquartered in West Orange, 395 Pleasant Valley Way, United States, and has 8 office locations.\n\nLocations\n\n* Country | City | Address\n* United States | West Orange | 395 Pleasant Valley Way HQ\n* India | Chennai | Saravana Matrix Tower, Seevaram, OMR\n* India | Mumbai | B-802, 8th floor, Lotus corporate park, off Western Express Highway, Geetanjali Railway Colony, Laxmi Nagar\n* Indonesia | Jakarta | AXA Tower, 36th Floor J1.Prof.Dr.Satrio Kav.18\n* Malaysia | Kuala Lumpur | 18-2, Jalan, 2/114, Kuchai Business Centre, OFF Jalan Klang\n* Singapore | Singapore | #19-08 Prudential Tower, 30 Cecil St"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/13366982",
+    "title": "Disprz | LinkedIn",
+    "excerpts": [
+     "Powering modern enterprises with an AI-powered learning and skills platform to build workforce capability at scale.\n\nSee jobs Follow\n* View all 326 employees\n* Report this company\n\nAbout us\n\n...\n\nWebsite https://disprz.ai\nExternal link for Disprz\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters West Orange, New Jersey\nType Privately Held\nFounded 2015\nSpecialties Microlearning, Digital Onboarding, AI Based Training, Gamified Learning, Blended Learning, Mobile Learning, LMS, Corporate Training, Employee Engagement, Real-time Learning, Learning Management System, Video-based Learning, Corporate Learning, Learning Experience Platform, Gamification, Learning & Development, reskilling, L&D, LXP, Employee training, continuous learning, upskilling, capability building, and Frontline enablement"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/blog/disprz-launches-autonomous-enablement-os",
+    "title": "Disprz Launches Autonomous Enablement OS, Crosses ₹130 Crore ARR | Disprz",
+    "excerpts": [
+     "The launch comes as Disprz crosses ₹130 crore in ARR, with 500+ enterprises across 25+ countries. MUMBAI, India — Disprz, the AI-powered enterprise learning and skilling platform trusted by 500+ enterprises and 3.5 million+ learners across 25+ countries, has unveiled Autonomous Enablement OS , a bold AI-native system that autonomously does enablement work end to end and coaches every employee in the flow of their work, with a human reviewing and approving what reaches them. With it, Disprz vaults beyond the traditional learning and skilling category toward a far bigger ambition: the autonomous enterprise. ₹130 cr\nARR crossed\n500+\nenterprises\n3.5M+\nlearners\n25+\ncountries The launch caps a breakout period of growth, with the company recently crossing ₹130 crore in ARR. With its suite finding breakthrough success in India and global markets, Disprz is now ready to accelerate that momentum with Autonomous Enablement OS."
+    ]
+   },
+   {
+    "url": "https://disprz.ai/company/about-us",
+    "title": "Why Choose Disprz for all of your L&D software needs",
+    "excerpts": [
+     "A AI-powered learning and skilling platform that closes capability gaps, builds careers, and ties learning directly to business outcomes. Today, 3.5M+ learners across 500+ enterprises trust us to move their people and their business forward.\n\nWe are a global learning and skilling company, and we are just getting started\n\nToday we are a team of 200+ colleagues spread across every continent, partnering with 500+ enterprises and proud to be part of the careers of 3.5 million learners worldwide.\n* \n\nNorth America HQ\n\n395 Pleasant Valley Way, West Orange NJ 07052, USA\n* \n\nUK & Europe HQ\n\nUnit 7b Bbk, Cranbrook House, 61, Cran brook Road, Illford, United Kingdom, IG1 4PG\n* \n\nMiddle East Regional HQ\n\n11th floor, Office number 1104, Ibn Batuta Gate Office Buidling, Jebel Ali First, Dubai, UAE, PO box - 415073\n* \n\nSouth-East Asia Singapore\n\n#36, Robinson road, #20-01, Singapore, 06887"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/169456-51",
+    "title": "Disprz 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2015\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 296\nEmployees\n\n* Latest Deal Type\n\n* Series C\n\n* Latest Deal Amount\n\n* $30M\n\n* Investors\n\n* 18\n\nDisprz General Information\n\nDescription\n\nDeveloper of a mobile learning and engagement platform designed to help organizations digitally onboard, up-skill, continuously develop, and empower employees across organizational ranks.\n\n...\n\nenabling enterprises to positively impact their business by helping their workforce integrate knowledge into their daily work.\n\nContact Information\n\nWebsite\n\nwww.disprz.ai"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/disprz",
+    "title": "Disprz company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "One-of-its-kind “knowledge-tech start-up that strives to make people knowledgeable, productive and smarter at what they do.\nHQ location\nChennai, India\nWebsite\ndisprz.ai\nLaunch date\n2015\nEmployees\n201-500people\nEnterprise value\n$120—180m\nJobs\nView job openings\nhttps://twitter.com/disprzofficial https://www.facebook.com/disprzofficial https://www.linkedin.com/company/disprz/ https://apps.apple.com/app/id1458716803 https://play.google.com/store/apps/details?id=com.disprz\n\n...\n\n* EV / revenue | 00.0x | 00.0x | 00.0x | 00.0x\n* EV / EBITDA | 00.0x | 00.0x | 00.0x | 00.0x\n* R&D budget | 0000 | 0000 | 0000 | 0000\nSource: Dealroom estimates\nSign in to unlock notes & more\n\n...\n\nDisprz.ai operates in the HR technology sector, providing a customizable learning management system (LMS) designed to enhance employee skills and career advancement. The platform serves a diverse range of clients, including small and medium-sized businesses (SMBs), midmarket companies, and large enterprises."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a24ea36cb13fb89e0aa3b0d6ddca7425"
+ }
+}

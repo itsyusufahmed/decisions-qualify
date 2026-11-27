@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Abacus.AI",
+  "website": "https://abacus.ai",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Abacus.AI",
+   "website": "https://abacus.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.68,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9923058529048141
+   }
+  },
+  "usage": {
+   "input_tokens": 2333,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://abacus.ai/security",
+    "title": "Abacus.AI Security Policy | AI Security & Compliance",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nCompany\n\nAbacus.AI Security Policy\n\nProtecting your data is one of our most important responsibilities, and we're committed to being transparent about how we do it.\nSubmit Compliance Request Data Protection Addendum\nSecurity questions: security@abacus.ai\nOverview Controls FAQ Documents Contact\nOverview\n\nStandards and frameworks\n\nOur compliance program aligns with globally recognized security and privacy standards and frameworks.\n* SOC 2 Type II badge\n\nSOC 2 Type II\n\nSecurity, availability and confidentiality controls\n* ISO/IEC 27001 badge\n\nISO/IEC 27001\n\nInformation security management system\n* HIPAA badge\n\nHIPAA\n\nSafeguards for protected health information\n* GDPR badge\n\nGDPR\n\nEU General Data Protection Regulation\n* CCPA badge\n\nCCPA\n\nCalifornia Consumer Privacy Act\nControls · 01\n\nGovernance"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/static/security/AbacusSecurityPaper.pdf",
+    "title": "Information Security And Compliance Paper",
+    "excerpts": [
+     "Information Security And Compliance Paper\n\nAbacus.AI Security Posture 3\nProduct offering 3\nAdministrative & Organizational controls 3\nEmployee Background Checks: 3\nSecurity Awareness Training: 3\nData Policies 4\nSoftware development life cycle 4\nSource Code Policies 4\nStatic Code Analysis 5\nContinuous Integration and Deployment 5\nInfrastructure & Operational controls 5\n\n...\n\nVulnerability testing\n\n8\n\nStandards & Regulatory Compliance 8\nSecurity Standards: CIS v1.2.0 & PCI DSS 3.2.1 8\nGDPR 8\nCCPA 8\nHIPAA\n\n9\n\nConclusion 9\n\nPage 2\n\nAbacus.AI Security Posture\n\nAbacus.AI has implemented comprehensive security controls across every\n\naspect of product development, hosting, and delivery life cycles. These\n\n...\n\nSource Code Policies\n\nAbacus.AI’s source code is stored in a central repository where both\n\ncurrent and past versions of the service are auditable. The"
+    ]
+   },
+   {
+    "url": "https://security.abacus.ai/",
+    "title": "AI Pentesting for Web Apps | Abacus AI Security",
+    "excerpts": [
+     "01 Map 02 Attack 03 Prove 04 Fix\nTarget staging.ledgerline.example\nAbacus AI Security\nHow it works Features Reports FAQ\nLog in Start free\nAI pentesting\n\nFind the way in before anyone else does.\n\nAI penetration testing for your website and web app. A swarm of superintelligent AI agents pentests your live app as every kind of user, proves each way in, and sends you the fix.\n\n...\n\nThe stop button works on the sample run at the top of this page.\nFor your auditor\n\nPentest reports for SOC 2.\n\nReady when the questionnaire is.\nAuditors and enterprise buyers ask for a recent pentest. Every run produces the documents they want, retests included.\nAbacus AI Security NOV 4, 2026\n\nPenetration test report\n\n2 critical · 1 high\nInvoices readable across companies CRIT\n\n...\n\nScope, method, every door tried, every finding with its evidence.\nAbacus AI Security NOV 6, 2026\n\nCustomer letter\n\nLedgerline tested NOV 4\nCritical findings open 0\nAll fixes retested YES"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/llms-full.txt",
+    "title": "https://abacus.ai/llms-full.txt",
+    "excerpts": [
+     "Abacus.AI\n\nThe AI super assistant for professionals and enterprises. GPT-6 Astra, Opus 5.5, Fable 5.2, Gemini 4 Argon and more — 100+ AI models in one place.\n\n...\n\nOur mission is simple: give every professional and every enterprise a super assistant that automates all their work.\n\nAt a glance\n\n* 1M+ customers, incl. Fortune 500s\n* 100+ AI models in one place\n* 1.5M apps built\n* SOC 2 Type 2 · HIPAA\n* Headquarters: San Francisco, CA. Founders: Bindu Reddy (CEO & Co-Founder), Arvind Sundararajan (CTO & Co-Founder).\n\nProducts\n\n...\n\n* AI Agent conversations\n* Personal agents\n* Connects to Slack, Microsoft Teams, Google Drive, SharePoint, Confluence, Salesforce and Zendesk\n* Data never used for training; SOC 2 Type 2 and HIPAA\n\n...\n\n* Personal agents\n* Connects to Slack, Microsoft Teams, Google Drive, SharePoint, Confluence, Salesforce and Zendesk\n* Data never used for training; SOC 2 Type 2 and HIPAA"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/genai_security",
+    "title": "Abacus.AI - Enterprise Gen AI Platform for Workflows & Chatbots",
+    "excerpts": [
+     "Governance, Security & Compliance\n\nAI Excellence With Robust Security\n\nAbacus.AI prioritises the security of your data to protect your information while revolutionising enterprise AI at scale.\nSecurity Shield\nSeamless Security Governance for the AI-Powered Enterprise.\nProtecting Your Data with Certified Compliance and Governance.\nDesigned to Protect your Enterprise\nAccess Management\nAccess Management\nAbacus.AI offers built-in OAuth2 single sign-on with multi-factor authentication, allowing customers to manage users, assign privileges, and control data access.\nVulnerability Management\nVulnerability Management\nAbacus.AI ensures robust security through periodic third-party scans, penetration testing, software security reviews, and external audits\n\n...\n\nMonitoring and Alerting\nMonitoring and Alerting"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/teams/desktop/faq?token=desktop",
+    "title": "Abacus.AI - Desktop FAQ",
+    "excerpts": [
+     "Abacus AI Desktop provides access to multiple state-of-the-art models optimized for different coding and reasoning tasks. The available models include Sonnet 5.5, GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Opus 5.5, Qwen 3.8 and the Abacus AI Agent, which automatically routes to the best LLM based on your specific task.\nWhat are the other benefits of Abacus AI Desktop?\n\n...\n\nRead Abacus AI Agent FAQs for detailed Abacus AI Agent capabilities.\nHow is my data protected?\nWe don't use your data for training, it's always encrypted at all times and we have enterprise compliance including SOC-2 Type-2 and HIPAA.\n* CoWork operates within a secure, isolated environment on your machine. File access requires explicit user permission, and destructive actions (e.g., file deletion) require confirmation before execution.\nHow much is the Abacus AI Desktop subscription?"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/teams/agent/faq?token=agent",
+    "title": "Abacus.AI - Abacus AI Agent FAQ",
+    "excerpts": [
+     "Abacus.AI\nSign Up\n\nAbacus AI Agent FAQ\n\nWhat is Abacus AI Agent?\nAbacus AI Agent is a very powerful general-purpose agent capable of complex tasks. It can do deep research, integrate with Google Workspace, create presentations, and build apps! These apps can be deployed and shared with others.\nHow does it work?\n\n...\n\nAbacus AI Agent comes with ChatLLM, which has many AI features and tools. Your one-stop shop for all things AI\nHow is my data protected?\nWe don't use your data for training, it's always encrypted at all times and we have enterprise compliance, including SOC-2 Type-2 and HIPAA\nWhat are the benefits of the combined Abacus AI Agent and ChatLLM package?\nAbacus AI Agent is our top-tier AI agent, which lets you create apps, presentations, and documents and automate all work."
+    ]
+   },
+   {
+    "url": "https://desktop.abacus.ai/faq",
+    "title": "Abacus.AI - Abacus AI Desktop",
+    "excerpts": [
+     "You may check out more about Abacus AI Desktop on our help documentation here\nNote: Currently, some features like Abacus AI Listener are exclusively available on macOS and Windows only.\nWhat are the different models available in Abacus AI Desktop?\nAbacus AI Desktop provides access to multiple state-of-the-art models optimized for different coding and reasoning tasks. The available models include Sonnet 5.5, GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Opus 5.5, Qwen 3.8 and the Abacus AI Agent, which automatically routes to the best LLM based on your specific task."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/teams/agent/faq",
+    "title": "Abacus.AI - Deep Agent FAQ",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nBack to Abacus AI Agent\n\nAbacus AI Agent FAQ\n\nSearch questions\nExpand all\nWhat is Abacus AI Agent?\nAbacus AI Agent is a very powerful general-purpose agent capable of complex tasks. It can do deep research, integrate with Google Workspace, create presentations, and build apps! These apps can be deployed and shared with others. How does it work?\nUsing Abacus AI Agent is very simple."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/generative-ai-security",
+    "title": "Abacus.AI - Generative AI Security & Compliance Platform",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nAI Excellence With Robust Security\n\nGovernance, Security & Compliance\n\nAbacus.AI prioritises the security of your data to protect your information while revolutionising enterprise AI at scale.\n\nSeamless Security Governance for the AI-Powered Enterprise.\n\nProtecting Your Data with Certified Compliance and Governance.\n\nDesigned to Protect your Enterprise\n\n* Access Management\n\nAccess Management\n\nAbacus.AI offers built-in OAuth2 single sign-on with multi-factor authentication, allowing customers to manage users, assign privileges, and control data access.\n* Vulnerability Management\n\nVulnerability Management\n\nAbacus.AI ensures robust security through periodic third-party scans, penetration testing, software security reviews, and external audits\n* Malware Prevention"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b5c0ae4e86dc9079286f0420adfa2ad0"
+ }
+}

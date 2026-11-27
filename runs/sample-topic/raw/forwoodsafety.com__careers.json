@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Forwood Safety",
+  "website": "https://forwoodsafety.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Forwood Safety",
+   "website": "https://forwoodsafety.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.625,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.7199344774784383
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.008760745846138639
+   }
+  },
+  "usage": {
+   "input_tokens": 2665,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://forwoodsafety.bamboohr.com/careers",
+    "title": "\n\t\tBambooHR\n\t",
+    "excerpts": [
+     "Forwood Safety\n\nCurrent Openings\n\nThanks for checking out our job openings. See something that interests you? Apply here.\nAccount Executive - Enterprise SaaS Sales\nSales\nRemote\nRoma, Rome (Remote)\nSales\nFull-Time\nIndustry & Critical Risk Management Specialist\nPartner Success\nRemote\nItaly (Remote)\nPartner Success\nDeel EOR - Full Time\nSenior Enterprise Sales Executive (SaaS)\nSales\nRemote\nBrazil (Remote)\nSales\nDeel EOR - Full Time\nIndustry & Critical Risk Management Specialist\nPartner Success\nRemote\nBrazil (Remote)\nPartner Success\nDeel EOR - Full Time\nPrivacy Policy • Terms of Service\n•\n© BambooHR All rights reserved."
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/forwood-safety",
+    "title": "Forwood Safety jobs — 5 open roles",
+    "excerpts": [
+     "Home / Companies / Forwood Safety\nEmployer\n\nJobs at Forwood Safety\n\nSales and business development 5 open roles board last read November 22, 2026\n* \n\nIndustry & Critical Risk Management Specialist\n\nforwoodsafety.bamboohr.com\n* \n\nAccount Executive - Enterprise SaaS Sales\n\nforwoodsafety.bamboohr.com\n* \n\nSenior Enterprise Sales Executive (SaaS)\n\nforwoodsafety.bamboohr.com\n* \n\nIndustry & Critical Risk Management Specialist\n\nforwoodsafety.bamboohr.com\n* \n\nTechnical Pre-Sales Specialist\n\nforwoodsafety.bamboohr.com\n\nSearch every one of these at once\n\nDescribe the job you want in one sentence. We read these boards live, rank every match against what you wrote, and you keep the good ones on a board you track.\nTry a search\njob-boards .io\nOpenings are pulled from public company job-board APIs. Companies · FAQ · Privacy · Terms"
+    ]
+   },
+   {
+    "url": "https://career.io/job/remote-technical-pre-sales-specialist-forwood-safety-1a8b641a60ef46c8fe9fdac5d605927c",
+    "title": "Technical Pre-Sales Specialist in United States - Career.io",
+    "excerpts": [
+     "Back\n1. Jobs\n2. Technical Sales Specialist\n3. United States\nForwood Safety · Sales\n\nTechnical Pre-Sales Specialist\n\nView this on the employer's website\n* Remote\n* Full-time\n* Mid level\nUnited States Posted 9 days ago Don’t miss applying before this opening closes\nApply for this job\n\n...\n\nForwood, a global provider of a SaaS-based Critical Risk Management System focused on fatality prevention, is seeking a Technical Pre-Sales Specialist to support sales opportunities with technical expertise. The role delivers product demonstrations and consultations, shapes solutions with Account Executives, translates technical capabilities into business value, and supports RFPs, RFIs, and proposals.\n\nSkills\n\nRequired\n* Pre-Sales Technical Consulting\n* Product Demonstration\n* Technical Consultation\n* Customer Discovery\n* Solution Architecture\n* Saas Applications\n* Communication"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/technical-pre-sales-specialist-forwood-safety-2336723",
+    "title": "Technical Pre-Sales Specialist at Forwood Safety · TalentApply",
+    "excerpts": [
+     "All jobs\nFS\n\nTechnical Pre-Sales Specialist\n\nForwood Safety\nPosted Nov 10, 2026\nFull-time\nApply on TalentApply\n\nAbout this role\n\nDrive Meaningful Impact at Forwood – Join Us as a Technical Pre-Sales Engineer\nForwood is a global organisation comprising of a team of passionate, values driven professionals with a laser focus on fatality prevention.\n\n...\n\nWe’re looking for a Technical Pre-Sales Specialist based in the US to join our Global Sales team. You will primarily with our US & Europe based Account Executives, providing technical expertise and solutions throughout the sales process to potential clients. teams.\nWhat you’ll be doing\n\n...\n\n* Collaborate with colleagues across our global sales team.\nWhat we’re looking for\n* 3–5+ years’ experience in technical pre-sales, solutions engineering, or a similar customer-facing technical role."
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9887240/technical-pre-sales-specialist-forwood-safety",
+    "title": "Technical Pre-Sales Specialist at Forwood Safety | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Forwood Safety › Technical Pre-Sales Specialist\n\nTechnical Pre-Sales Specialist\n\nForwood Safety · Remote · Full-time · Mid level, 2–5 years · Listed 6 days ago\nApply now\n\nAbout this role\n\nDrive Meaningful Impact at Forwood  – Join Us as a Technical Pre-Sales Engineer\n\n...\n\nWe’re looking for a Technical Pre-Sales Specialist based in the US to join our Global Sales team.\n\n...\n\nWhat you’ll be doing\n- Deliver engaging product demonstrations and technical consultations to prospective customers.\n\n...\n\n- 3–5+ years’ experience in technical pre-sales, solutions engineering, or a similar customer-facing technical role.\n- Strong understanding of SaaS platforms and solution architecture."
+    ]
+   },
+   {
+    "url": "https://remotive.com/remote/jobs/sales/technical-pre-sales-specialist-6592606",
+    "title": "[Hiring] Technical Pre-Sales Specialist @Forwood Safety",
+    "excerpts": [
+     "* Collaborate with colleagues across our global sales team.\nQualifications\n* 3–5+ years’ experience in technical pre-sales, solutions engineering, or a similar customer-facing technical role.\n\n...\n\nMore technical support specialist jobs in USA\n* Technical Support Specialist • Apply for the Remote Technical Support Specialist job Apply for the Remote Technical Support Specialist job\nCustomer Service full-time mid-level 28-32 per hour\nUSA\nNew\nView Job >\n* Technical Support Specialist • International Data Group International Data Group\nCustomer Service full-time mid-level $65,000 – $82,0..\nUSA\nNew\nView Job >\n* Senior Project Specialist • American Institutes for Research American Institutes for Research\n\n...\n\n* Employment Type full-time | Posted 6d ago\nApply for this position\nDid not apply ✓\nApplied ✓\nSent Follow-Up ✓"
+    ]
+   },
+   {
+    "url": "https://dailyremote.com/remote-job/account-executive-enterprise-saa-s-sales-5778108",
+    "title": "Account Executive - Enterprise SaaS Sales at Forwood Safety",
+    "excerpts": [
+     "Remote Jobs / Remote Sales Jobs / Remote Sales Jobs in Italy · Remote Account Executive Jobs / Remote Account Executive Jobs in Italy\nForwood Safety is hiring for remote Account Executive - Enterprise SaaS Sales ## Forwood Safety\n\nAccount Executive - Enterprise SaaS Sales\n\nNot on LinkedIn No matching listing on LinkedIn as of Nov 9, 2026.\nPosted 25 days ago\nItaly\n5-10 years experience\nApply Now Save\nPlease mention DailyRemote when applying\n×\n\n...\n\nYou’ll open doors, build relationships with senior decision-makers, develop a high-value pipeline and lead complex enterprise opportunities through to close.\n\n...\n\nThis is an opportunity to join a global, remote-first SaaS company where your work has a clear purpose.\nYou’ll have the opportunity to:"
+    ]
+   },
+   {
+    "url": "https://kickstartremote.com/remote-jobs/client-success-manager-italy-remote-9594",
+    "title": "Client Success Manager at Forwood Safety | Remote Job | Kickstart Remote",
+    "excerpts": [
+     "Kickstart Remote\nAdvice\nWe got the knowledge.\nHow to find remote work? What skills are in demand? We can answer all your remote work questions.\nBrowse all articles\n\n...\n\nContact Us Get in touch with our team for support or inquiries.\nPrivacy Policy Learn how we protect your privacy and data.\nLog in Sign up\n\nClient Success Manager\n\nPosted 129ds ago\n\nEmployment Information\n\nIndustry 🤝 Client Partner\nEducation Not specified\nSalary Not specified\nExperience Mid Level Senior\nJob Type Contractor\nLocation 🇮🇹 Italy\nApply Now\n\nReport this job\n\n...\n\n* Work closely with Product, Engineering, Support, Sales, and Marketing teams to ensure exceptional customer experiences.\n\n...\n\nSave job\nAxios logo\n18d\nSave job\n\nAssociate Director, Local Client Partnerships\n\n#### Axios\nAssociate Director driving new advertiser acquisition and account expansion for Axios, a growth-stage digital news company."
+    ]
+   },
+   {
+    "url": "https://remotive.com/remote/jobs/sales/senior-enterprise-sales-executive-6328698",
+    "title": "[Hiring] Senior Enterprise Sales Executive @Forwood Safety",
+    "excerpts": [
+     "* High Performance Closer | Consultative Sales – Leadership Niche • X Level Sales X Level Sales\nSales full-time 3500 per month\nBrazil\nNew\nView Job >\n* Junior Sales Representative • RH Grandes Talentos RH Grandes Talentos\nSales full-time junior 2200 per month\nBrazil\nNew\nView Job >\n* Sales Development Representative • Billor Billor\nSales full-time mid-level\nBrazil\nNew\nView Job >\nView more similar jobs\nKickstart Your Job Search\n⚡ 22,462 remote jobs added this week You're seeing 0.4% of available roles Unlock 135,000+ jobs →\nMeet JobCopilot: Your Personal Al Job Hunter Automatically Apply to Remote Jobs Try it now →\n\n...\n\n* Employment Type full-time | Posted 6d ago\nApply for this position\nDid not apply ✓\nApplied ✓\nSent Follow-Up ✓\nInterview Scheduled ✓\nInterview Completed ✓\nOffer Accepted ✓\nOffer Declined ✓\nApplication Denied ✓\nUnlock 135,000+ Remote Jobs"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/senior-enterprise-sales-executive-saas-forwood-safety-2336714",
+    "title": "Senior Enterprise Sales Executive (SaaS) at Forwood Safety · TalentApply",
+    "excerpts": [
+     "All jobs\nFS\n\nSenior Enterprise Sales Executive (SaaS)\n\nForwood Safety\nPosted Oct 20, 2026\nFull-time\nApply on TalentApply\n\nAbout this role\n\nDrive Meaningful Impact at Forwood – Join Us as a Senior Enterprise Sales Executive (SaaS) - (South America)\nForwood is a global organisation comprising of a team of passionate, values driven professionals with a laser focus on fatality prevention.\n\n...\n\nWe're looking for a high-performing Enterprise Account Executive to accelerate our growth across South America.\n\n...\n\n* Develop account strategies and weekly activity plans focused on securing new business from priority organisations."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c15d67f84266e0513ea3562d3d63900a"
+ }
+}

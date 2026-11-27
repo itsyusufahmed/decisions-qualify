@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Abacus.AI",
+  "website": "https://abacus.ai",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Abacus.AI",
+   "website": "https://abacus.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.739,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.776394046818697
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.8994554681293155
+   }
+  },
+  "usage": {
+   "input_tokens": 2930,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/abacus-ai",
+    "title": "Abacus.AI careers: 37 open roles, 62% remote | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Abacus.AI\nAbacus.AI\nAI native\n\nAbacus.AI careers\n\nOfficial careers page: job-boards.greenhouse.io/abacus ↗\n37 open roles · updated 21 Nov 2026\nRemote 62% of roles 13 of the 37 newest roles\nAbacus.AI is hiring: 37 open roles as of Nov 21 (5 new this week, 6 closed). Most are in Chennai, Orlando and Frisco; 13 are remote.\n\n...\n\n* Sr Talent Acquisition Specialist Atlanta Let landed apply\n10 free applications · no card\nOpen roles 37\nRemote 62%\nHeadcount 278\nFounded 2019\nUpdated 21 Nov 2026\n\n...\n\nOpen roles at the end of each week, counted from Abacus.AI’s careers page.\nLocations\n\nWhere Abacus.AI is hiring\n\nMost of Abacus.AI’s open roles are in Chennai (5), Orlando (4), Frisco (4).\n\n...\n\nGet 5x interviews\n\nFrequently asked\n\nIs Abacus.AI hiring right now?\nYes. Abacus.AI has 37 open roles live on its own careers page today, and the list above refreshes daily. Does Abacus.AI hire remote?"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/jobs?locations=United%20States",
+    "title": "Abacus.AI - Careers & Jobs",
+    "excerpts": [
+     "Candidates will need to have a PhD preferably in Artificial Intelligence or Machine Learning. We are looking for people who have done research / published papers in one of the following areas:\n* LLM tuning techniques\n\n...\n\nWhen Associates consistently hit goals, they will be promoted to boot camp to begin taking the lead on the full sales cycle.\nWe are seeking candidates who have at least 2 years of experience in sales at a fast-paced tech company (preferably a startup), in addition to the following:\n\n...\n\n* Cold calling, email sequencing, and LinkedIn prospecting to book meetings with enterprise key decision-makers\n* Self-driven execution—ability to work independently with minimal supervision\n* Problem-solving and adaptability—ability to experiment with new messaging and strategies to improve outreach effectiveness\nApply now\n\nJunior Sales Development Representative (Jr SDR)\n\nResponsible for supporting outbound prospecting and pipeline generation for our AI-driven SaaS solutions."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/jobs",
+    "title": "Abacus.AI - Careers & Jobs",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nCompany\n\nJobs\n\nJoin a high performing, elite, well experienced and credentialed team (worked at Google, Amazon, Uber and Facebook; key developers of\n\n...\n\nResearch Scientist\n\nResponsible for coming up with new techniques in Generative AI that push the boundaries on what is possible with LLMs.\n\n...\n\nWe are looking for people who have done research / published papers in one of the following areas:\n* LLM tuning techniques\n* LLM Evaluation frameworks\n\n...\n\n* Ability to use AI to uplevel yourself for skill and productivity\n* High degree of agency and ownership\nApply now\n* \n\nJunior Sales Development Representative (Jr SDR)\n\nResponsible for supporting outbound prospecting and pipeline generation for our AI-driven SaaS solutions. This role focuses on learning the fundamentals of B2B sales, driving top-of-funnel activity, and setting high-quality sales meetings."
+    ]
+   },
+   {
+    "url": "https://www.creonjobs.com/job/4ea04a37-4383-4319-8eb3-b5034085ca01",
+    "title": "Forward Deployed Engineer - AI Agentic Platform at Abacus.AI | Creon",
+    "excerpts": [
+     "Abacus.AI Estimated $180k - $240k/year\n5+ Years Exp\nApply Now\n\nThe Opportunity\n\nForward Deployed Engineer - AI Agentic Platform\nCompany: Abacus.AI\nLocation: Remote\nType: Full-time\nAbout Abacus.AI:\n\n...\n\nWe also contribute to the AI community through LiveBench.ai benchmarking and open-source projects like Dracarys and Smaug.\n\n...\n\nThe right person has spent their career deploying software into customer environments: scoping architecture, writing integration code, debugging in production, and sitting shoulder-to-shoulder with customer engineering teams. This is not a coordination role.\n\n...\n\n* Generative AI & LLM Literacy: Solid understanding of the GenAI landscape, including Hands-on experience with Prompt Engineering, RAG (Retrieval-Augmented Generation) architectures, and the nuances of deploying LLMs in a corporate environment."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/help/case-studies/job-matching",
+    "title": "AI-Powered Job Matching - abacus.ai",
+    "excerpts": [
+     "🚀 DeepAgent is now Abacus AI Agent\nOn this page\n\nAI-Powered Job Matching\n\nBusiness Need ​\n\nAutomatically match candidate resumes to open job positions by analyzing skills, experience, and qualifications, reducing manual screening time and improving hiring quality.\n\nSolution Overview ​\n\nThis solution leverages Abacus.AI's AI Workflow capabilities to create an intelligent candidate matching system:\nStep 1: Document Ingestion & Parsing\n* Input : Recruiters upload PDF resumes through a web interface\n* PDF Parsing : AI Workflow automatically extracts text, structure, and metadata from resume PDFs\n* Entity Extraction : Identifies key information including skills, experience, education, certifications, and contact details\n* Normalization : Standardizes extracted data for consistent matching"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/generative-ai",
+    "title": "Enterprise AI Platform for Agents & ML | Abacus.AI",
+    "excerpts": [
+     "Research Areas Explore our research initiatives Publications Read our latest papers Open-Source AI Community-driven AI projects\nCompany\n\n...\n\nThree tiers of agents\n\nAgents At Every Level Of Your Company\n\nOne shared brain. Three tiers of autonomous agents, each with exactly the scope and governance it needs.\n* Master agent · for admins\n\n...\n\nBuild a pipeline app for my sales team from Salesforce and Snowflake, with forecasts, a deal board and our top deals.\nENTERPRISE DATA · SSO ↑\nSTEP 2 · BUILD & SHIP Connects to your enterprise data.\nSTEP 2 · BUILD & SHIP Writes the full-stack app and adds access rules on its own.\nSTEP 2 · BUILD & SHIP Tests every rule, then hosts the app for you.\nPlanning the app: data sources, pages and who should see what Plan ready: 2 sources · 4 pages · access by role, from Salesforce\nConnect Data\nSalesforce 12,480 deals\nSnowflake 3 tables · 2.1M rows"
+    ]
+   },
+   {
+    "url": "https://www.indeed.com/q-abacus-l-remote-jobs.html",
+    "title": "Flexible Abacus Jobs – Apply Today to Work From Home in Remote (November 24, 2026) | Indeed",
+    "excerpts": [
+     "Pay\nRemote\nEasily apply\nJob type\nExperience level\nResidency Requirement\nEducation\nDate posted\nUpload your resume - Let employers find you\n \n\nabacus jobs in Remote\n\nSort by: relevance - date\n\n...\n\n* This role supports a variety of clients, primarily those within the financial sector, by providing practical cybersecurity guidance, helping mature information…\n\n...\n\n* How to Write a Job Description -* How to Hire Employees\nReturn to Search Result\n\nJob Post Details\n\nSupport Engineer - Software\n\nABACUS\n·\n2.7\nRemote\n\nSupport Engineer - Software\n\nABACUS\n•\nRemote\nApply with Indeed\n\n...\n\n* 1-2 years of experience in an software development role\n* Open to possible weekend work and possible on-call schedule\nThe Benefits of Working for Abacus:\n* Exposure to a diverse array of technologies\n\n...\n\nAt this time, we are unable to provide employment-based visa sponsorship for this position, now or in the future.\n\nUse of Artificial Intelligence in Hiring\n\nWe may use artificial intelligence (AI) and other technology-assisted tools to support certain aspects of our recruiting and hiring process. These tools may assist with activities such as organizing, reviewing, or summarizing candidate information."
+    ]
+   },
+   {
+    "url": "https://jobs.khoslaventures.com/companies/abacus-ai/jobs/83521056-junior-sales-development-representative-jr-sdr",
+    "title": "Junior Sales Development Representative (Jr SDR) @ Abacus.AI | Khosla Ventures Job Board",
+    "excerpts": [
+     "Join the teams that make the Impossible Happen.\n\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nJunior Sales Development Representative (Jr SDR)\n\nAbacus.AI\nAbacus.AI\nSales & Business Development\nSan Francisco, CA, USA\nPostedon Jun 21, 2026\nApply now\nResponsible for supporting outbound prospecting and pipeline generation for our AI-driven SaaS solutions. This role focuses on learning the fundamentals of B2B sales, driving top-of-funnel activity, and setting high-quality sales meetings. Jr SDRs who consistently meet targets and demonstrate growth will have a clear path to transitioning into a full SDR role and eventually an Account Executive position. We are seeking motivated, coachable candidates who are eager to start their careers in tech sales."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/enterprise",
+    "title": "Enterprise AI Platform for Agents & ML | Abacus.AI",
+    "excerpts": [
+     "AND MANY MORE\nThree tiers of agents\n\nAgents At Every Level Of Your Company\n\nOne shared brain. Three tiers of autonomous agents, each with exactly the scope and governance it needs.\n\n...\n\nBuild a pipeline app for my sales team from Salesforce and Snowflake, with forecasts, a deal board and our top deals.\nENTERPRISE DATA · SSO ↑\nSTEP 2 · BUILD & SHIP Connects to your enterprise data.\nSTEP 2 · BUILD & SHIP Writes the full-stack app and adds access rules on its own.\nSTEP 2 · BUILD & SHIP Tests every rule, then hosts the app for you.\nPlanning the app: data sources, pages and who should see what Plan ready: 2 sources · 4 pages · access by role, from Salesforce\nConnect Data\nSalesforce 12,480 deals\nSnowflake 3 tables · 2.1M rows\nOwners & Regions mapped to SSO users\nWrite The App\nprisma/schema.prisma\nlib/access-rules.ts\napp/api/deals/route.ts\napp/(dash)/page.tsx\n// access-rules.ts role === ~~'manager'~~ ?"
+    ]
+   },
+   {
+    "url": "https://jobs.khoslaventures.com/companies/abacus-ai/jobs/82936915-junior-sales-development-representative-jsdr",
+    "title": "Junior Sales Development Representative (JSDR) @ Abacus.AI | Khosla Ventures Job Board",
+    "excerpts": [
+     "Join the teams that make the Impossible Happen.\n\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nJunior Sales Development Representative (JSDR)\n\nAbacus.AI\nAbacus.AI\nThis job is no longer accepting applications\nSee open jobs at Abacus.AI. See open jobs similar to \"Junior Sales Development Representative (JSDR)\" Khosla Ventures.\nSales & Business Development\nUnited States\nUSD 50k-80k / year\nPostedon Jun 16, 2026\nWe're looking for a Jr SDR to help us build our sales pipeline through strategic cold calling and lead generation. Recent graduates with strong academic performance and sales or customer-facing experience will work directly with our Sr SDRS and Account Executives to receive training and identify and qualify prospects.\nResponsibilities\n• Generate qualified leads through strategic cold calling and outbound prospecting campaigns"
+    ]
+   }
+  ],
+  "decision_id": "decisions_23b58400c629b21326a87dd0e780dbda"
+ }
+}

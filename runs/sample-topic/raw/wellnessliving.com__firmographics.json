@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "WellnessLiving",
+  "website": "https://wellnessliving.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WellnessLiving",
+   "website": "https://wellnessliving.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.48,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "canada",
+    "probabilities": {
+     "united_states": 0.006286496460245346,
+     "canada": 0.9861454004526773,
+     "united_kingdom": 0.0002924868493770012,
+     "germany": 0.00011568161669063293,
+     "france": 0.00011580690061926274,
+     "netherlands": 0.00012540904504655952,
+     "israel": 0.0002562071486803871,
+     "india": 0.0001496934272027956,
+     "australia": 0.0001328452067268521,
+     "singapore": 9.116174508443185e-05,
+     "other": 0.0010179764209978038,
+     "unknown": 0.005270834726651662
+    },
+    "confidence": 0.9848858914029207
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.001913699603890431,
+     "51_200": 0.06360541040405157,
+     "201_1000": 0.8768038290769845,
+     "1001_plus": 0.0012648154761495912,
+     "unknown": 0.056412245438923966
+    },
+    "confidence": 0.8460047863462306
+   }
+  },
+  "usage": {
+   "input_tokens": 2647,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.zoominfo.com/c/wellnessliving-systems-inc/372575710",
+    "title": "WellnessLiving - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for WellnessLiving\n\nWellnessLiving\n\nEnterprise Resource Planning (ERP) · Canada · 201-500 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n175 Commerce Valley Dr W 320, Thornhill,...\n\nPhone Number\n\n(888) 668-7728\n\nWebsite\n\nwww.wellnessliving.com\n\nRevenue\n\n$74.1 Million\n\nIndustry\n\nEnterprise Resource Planning (ERP) Software Customer Engagement Platforms\n* About\n* Org Chart\n* Similar Companies ## About WellnessLiving\n\n...\n\nCompare insights from companies similar to WellnessLiving, focusing on performance, financial data, growth"
+    ]
+   },
+   {
+    "url": "http://wellnessliving.com/",
+    "title": "All-In-One Business Software Solution - WellnessLiving",
+    "excerpts": [
+     "- [Book Online Empower your clients to schedule appointments, classes, and events online.](https://www.wellnessliving.com/features/online-booking/)\n\n...\n\n- [Book-a-Spot Give your equipment its very own schedule and let clients reserve their favorite options.](https://www.wellnessliving.com/features/book-a-spot/)\n* Run Your Business\nRun Your Business\n* Staff Management Create unique staff profiles and log-ins, customize permission settings, and manage payroll.\n* Client Management Save time, interact, and gain full access to all of your client data.\n* Advanced Reporting Gain insights into your business by staying on top of your facts and figures.\n\n...\n\n* 1 888-668-7728\n* Email Us\nAsk AI how WellnessLiving helps business owners\n* \n* \n* \n* \nCompare\n* vs Mindbody\nBBB\nSOC logo\nHIPAA\nfast500\nfast500\nfast50\nlogo © 2026 WellnessLiving Systems Inc."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/5306592",
+    "title": "WellnessLiving | LinkedIn",
+    "excerpts": [
+     "Thornhill, Ontario 17,993 followers\n\nThe all-in-one business management tool trusted by wellness businesses worldwide. Voted #1 Studio Software on G2.\n\nSee jobs Follow\n* View all 389 employees\n\n...\n\nOur mission is to provide the wellness industry with the most comprehensive tool set available to better manage their existing clients while helping them grow their business.\nWebsite http://www.wellnessliving.com\nExternal link for WellnessLiving\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Thornhill, Ontario\nType Privately Held\nFounded 2012\nSpecialties Business Management, Email Marketing, Customer Relationship Management, Detailed Reporting, Software, ecommerce, SMS Marketing, CRM, Online Scheduling, Merchant Processing, Online Booking, Health and Wellness, and Gift Cards"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/wellnessliving/372575710",
+    "title": "WellnessLiving - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "logo for WellnessLiving\n\nWellnessLiving\n\nEnterprise Resource Planning (ERP) · Canada · 201-500 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n320-175 Commerce Valley Drive West, Thor...\n\nPhone Number\n\n(888) 668-7728\n\nWebsite\n\nwww.wellnessliving.com\n\nRevenue\n\n$74.1 Million\n\nIndustry\n\nEnterprise Resource Planning (ERP) Software Customer Engagement Platforms ZI Rank: 3\nSignal Type\nDec\nJan\nFeb\nMar\nApr\nMay\nZI Rank\n3\n5\n3\n6\n2\n3\n* About\n* Org Chart\n* Similar Companies\n* Company Insights\n\n...\n\nSee more top companies ## Frequently Asked Questions Regarding WellnessLiving\nWhat is"
+    ]
+   },
+   {
+    "url": "https://craft.co/wellnessliving",
+    "title": "WellnessLiving Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / WellnessLiving\n\nWellnessLiving\n\nWellnessLiving Summary\n\nCompany Summary\n\nOverview WellnessLiving (formerly known as Wellness Living Systems) is a company that develops cloud-based business management software. Its features include real-time appointment and class scheduling, point of sale, email and SMS marketing, customer review management, rewards programs, and a client mobile app. The company serves spas, salons, fitness centers, and yoga studios.\nType Private\nStatus Active\nFounded 2012\nHQ Thornhill, CA | view all locations\nWebsite https://www.wellnessliving.com/\n\n...\n\nUsers\n20M 33.3%\nOct, 2023\nIntegration Partners\n13\nOct, 2023\n\nLocations View all\n\n1 location detected\n\n* \n\nThornhill, ON HQ\n\nCanada\n320-175 Commerce Valley Drive West"
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/about",
+    "title": "Learn About Our Business Management Software - WellnessLiving",
+    "excerpts": [
+     "* Integrative Health Center Unify treatments and daily tasks under one roof\n* Salon Style with ease and manage appointments and sales effortlessly\n* Barbershop Keep your barbershop running smoother than a fresh shave\n* Dental Practice Book more consultations and grow revenue with an AI-powered receptionist\n\n...\n\n1 (888) 668-7728\nStaff sign in Get a demo\n\nAbout Us\n\nThe Software Company\n\nWith a Heart\nOur customers are the heart and soul of our business! That's why we go above and beyond to serve and take the customer experience to whole new heights!\nJoin Our Team\n\nAs Seen In\n\n...\n\nWe're a dynamic blend of leaders and action-takers, united by a shared drive to disrupt the business management software space in new and creative ways. That mindset fuels our passion and commitment — to our product, our customers, and each other.\n\n...\n\nSelect Business Type.\n1 Location 2-9 Locations 10+ Locations Number of Locations*\nSelect Number of Locations.\nWebsite*"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/wellnesslivingsoftware",
+    "title": "WellnessLiving | LinkedIn",
+    "excerpts": [
+     "AI-powered software to run and grow your business. Trusted by 10,000+ fitness, wellness and beauty businesses.\n\nSee jobs Follow\n* View all 389 employees\n* Report this company\n\nAbout us"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/wellnessliving",
+    "title": "WellnessLiving - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "WellnessLiving serves gyms, yoga studios, spas, salons, and related businesses. It was founded in 2012 and is based in Thornhill, Ontario.\n\nHeadquarters Location\n\n175 Commerce Valley Dr W 320\nThornhill, Ontario, L3T 7P6,\nCanada\n1 (888) 668-7728\nLoading...\n\nESPs containing WellnessLiving\n\n...\n\nWellnessLiving, the fastest-growing all-in-one business management software for the fitness, wellness, and beauty industry, today announced the general availability of CAASI\n\n...\n\nWellnessLiving Frequently Asked Questions (FAQ)\n\n* When was WellnessLiving founded?\nWellnessLiving was founded in 2012.\n* Where is WellnessLiving's headquarters?\nWellnessLiving's headquarters is located at 175 Commerce Valley Dr W, Thornhill.\n* What is WellnessLiving's latest funding round?\nWellnessLiving's latest funding round is Private Equity."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/blog/wellnessliving-selected-as-software-provider-for-all-romp-n-roll-us-locations",
+    "title": "WellnessLiving Selected for All Romp n' Roll U.S. Locations",
+    "excerpts": [
+     "— Michael Barnett, Co-Founder and CEO of Romp n’ Roll\nWellnessLiving, the all-in-one business management software trusted by thousands of fitness, wellness, and family-focused businesses worldwide, today announced that Romp n’ Roll has selected WellnessLiving as its system-wide platform.\nThe agreement covers all 15 current Romp n’ Roll locations across eight U.S. states, plus seven additional locations preparing to open. It also covers all future locations, with 13 additional franchise agreements already sold.\nThe selection follows two decades of growth for Romp n’ Roll, which has helped hundreds of thousands of families build foundational skills since 2004. It also marks the brand’s first system-wide platform change, after operating on Mindbody for almost 20 years.\n\n...\n\nIts locations offer instructor-led classes in gym, art, music, science, cooking, and dance, alongside birthday parties and summer camps."
+    ]
+   },
+   {
+    "url": "https://www.signalhire.com/companies/wellnessliving",
+    "title": "WellnessLiving Information | SignalHire Company Profile",
+    "excerpts": [
+     "The number of employees ranges from 25 to 100. The annual revenue of WellnessLiving varies between 100M and 500M. To connect with WellnessLiving employee register on SignalHire.\n\n...\n\n* WellnessLiving Headquarters address | 175 Commerce Valley Dr W, Thornhill, Ontario, L3T 7P6 CA\n* Company Size | 200-500 employees\n* Specialties | Business Management, Email Marketing, Customer Relationship Management, Detailed Reporting, Software, ecommerce, SMS Marketing, CRM, Online Scheduling, Merchant Processing, Online Booking, Health and Wellness, Gift Cards\n\n...\n\nWellnessLiving operates in the Software Development industries. More details can be found on the official website: wellnessliving.com.\nWhere is WellnessLiving's headquarters?\nThe headquarters of WellnessLiving are located in Thornhill, Canada.\nHow many employees does WellnessLiving have?\nWellnessLiving currently employs 200-500 people.\nWhat is WellnessLiving's revenue?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_bc50137e07d2a55e67e5e88d71e23573"
+ }
+}

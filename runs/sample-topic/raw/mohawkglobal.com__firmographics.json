@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Mohawk Global",
+  "website": "https://mohawkglobal.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Mohawk Global",
+   "website": "https://mohawkglobal.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.594,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9988901944374542,
+     "canada": 0.00016375914464932065,
+     "united_kingdom": 5.6441407521175046e-05,
+     "germany": 7.303729970409664e-05,
+     "france": 2.0653364263992258e-05,
+     "netherlands": 2.3313231821486634e-05,
+     "israel": 7.02066034213917e-05,
+     "india": 2.0629151670543094e-05,
+     "australia": 2.163003355856056e-05,
+     "singapore": 1.6022391830596876e-05,
+     "other": 0.00026157882824229923,
+     "unknown": 0.00038253410586225556
+    },
+    "confidence": 0.9987893030226773
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007622594381910819,
+     "51_200": 0.019389691487291257,
+     "201_1000": 0.8822810083259979,
+     "1001_plus": 0.0012200827334984596,
+     "unknown": 0.09634695801502136
+    },
+    "confidence": 0.8528512604074973
+   }
+  },
+  "usage": {
+   "input_tokens": 5852,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://mohawkglobal.com/where-we-are",
+    "title": "Where We Are - Mohawk Global",
+    "excerpts": [
+     "1. Home Mohawk Global\n2. \n3. Where We Are\n\nHeadquarters | Syracuse\n\nMailing Address\n\nPO Box 3065 Syracuse, NY 13220\n\nShipping Address\n\n123 Air Cargo Road Hancock Airport North Syracuse, NY 13212\nPhone (315) 455-3003 Fax (315) 455-3032\n\nRochester\n\nMailing Address\n\n120 Corporate Woods, Suite 250 Rochester, NY 14623\nPhone (585) 426-0340 Fax (585) 426-5249\n\nChicago\n\nMailing Address\n\n150 Pierce Road, Suite 120 Itasca, IL 60143\nPhone (630) 994-3030 Fax (630) 529-1830\n\nCleveland\n\nMailing Address\n\n7530 Lucerne Drive, Suite 410 Middleburg Heights, OH 44130\nPhone (440) 243-6940 Fax (440) 243-6945\n\nNewark\n\nMailing Address\n\n105 Fieldcrest Ave Suite 404 Edison, NJ 08837\nPhone (732) 603-1973\n\nAtlanta\n\nMailing Address\n\n510 Plaza Drive, Suite 1247 Atlanta, GA 30349\nPhone (470) 639-9399\n\nBuffalo\n\nMailing Address\n\n4455 Genesee Street, Suite 521 Buffalo, NY 14225\nPhone (716) 580-5072 Fax (716) 932-7852\n\nBoston\n\nMailing Address\n\n1001 Hingham Street, 3rd Floor Rockland MA 02370\nPhone (508) 257-1052\n\nLos Angeles\n\nMailing Address\n\n879 W 190th Street Suite 400 Gardena, CA 90248\n\nCanada\n\nMailing Address\n\n600 Matheson Blvd W Unit 5 Mississauga, ON L5R 4B8\nPhone (289) 801-2192\n\nMGL Europe | Germany\n\nMailing Address\n\nMGL Europe GmbH Industrial road 4 70565 Stuttgart\nPhone +49(0)711 49064040\n———————–\nMailing Address MGL Europe GmbH Sögestrasse 18 28195 Bremen\nPhone +49(0)421 37703644\n———————–\nMailing Address MGL Europe GmbH Cargo building module G 85356 Munich-Airport\nPhone +49(0)89 54197010\n———————–\nMailing Address MGL Europe GmbH The Squaire Business Center 5th floor Am Flughafen 12 60549 Frankfurt\nPhone +49(0)711 34067995\n———————–\nMailing Address MGL Europe GmbH Georgsplatz 1 20099 Hamburg\nPhone +49(0)40 22898-661\n———————–\n\nMGL Europe | Italy\n\nMailing Address\n\n...\n\nMGL Asia | Vietnam\n\nMailing Address\n\n11th Floor, Satra Building 275B Pham Ngu Lao Street, Pham Ngu Lao Ward, DIST. 01, HCMC, Vietnam\nPhone ( +84) 28 710 96 011\nWe help customers move goods around the world while moving their business forward. Through a combination of data, technology and human expertise, we’re standing out in a complex industry – and ensuring a stronger, smarter supply chain for everyone.\nWho we are\n\nCorporate News\n\nMohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\n\nMohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\n\nMohawk Global, a family-owned supply chain services company, is proud to announce that it has ranked No. 8 among 20…\nRead More Read All Corporate News Posts\n© 2026 Mohawk Global OTI No. 003952NF Terms of Use Privacy Policy"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/about-us",
+    "title": "About Us - Mohawk Global",
+    "excerpts": [
+     "About Us\n\nWe are supply chain solutions and trade experts dedicated to being your strategic business partner.\n1. Home Mohawk Global\n2. \n3. About Us\nAt Mohawk Global®, we focus on streamlining operations, controlling costs, and taking supply chain management off your mind, by putting it on our shoulders. We enhance business operations by integrating data and technology with a human touch, bringing you the imagination and creativity to turn numbers on spreadsheets into ideas and actions in the real world.\nSince its foundation in 1993, Mohawk Global has grown beyond its headquarters in Syracuse, New York to nine offices in six states, with a worldwide reach. We strive to create an environment of growth, and as a family-owned and operated business, everything we do is guided by our core values – Enrich. Care. Deliver.\n\nOur Vision\n\nBy enriching the lives of our people, Mohawk Global will inspire operational excellence and deliver world class, personalized logistics solutions .\n\nOur Mission"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/mohawk-global",
+    "title": "Mohawk Global | LinkedIn",
+    "excerpts": [
+     "* Games\nSign in Join now \nMohawk Global’s cover photo\n\nMohawk Global\n\nTransportation, Logistics, Supply Chain and Storage\n\nN Syracuse, NY 8,004 followers\n\nEnrich. Care. Deliver.\n\nSee jobs Follow\n* View all 306 employees\n* Report this company\n\nAbout us\n\nMohawk Global is a team of supply chain and trade specialists dedicated to fulfilling your supply chain needs with a strong emphasis on customs brokerage, domestic and international transportation, trade compliance, education, and consulting. Mohawk Global Trade Advisors is our consulting division, which offers expert project support, guidance, and training in supply chain management, import/export trade compliance, C-TPAT, and free trade agreements. Our vision: By enriching the lives of our people, Mohawk Global is a leader in delivering world class, personalized logistics solutions.\nWebsite mohawkglobal.com\nExternal link for Mohawk Global\nIndustry Transportation, Logistics, Supply Chain and Storage\nCompany size 201-500 employees\nHeadquarters N Syracuse, NY\nType Privately Held\nFounded 1993\nSpecialties International & Domestic Freight Forwarding, Customs Brokerage, Cargo Insurance, and Trade Consulting\n\nEmployees at Mohawk Global\n\n* ### Andrew Hadley\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 306 employees at Mohawk Global\n\nSign in\n\n...\n\nLocations\n\n* Primary\n123 Air Cargo Road\nN Syracuse, NY 13212, US\nGet directions\n* 200 Canal View Blvd\nSuite 302\nRochester, NY 14623, US\nGet directions\n* 4 Automation Lane, Suite 250\nAlbany, NY 12205, US\nGet directions\n* 4455 Genesee Street\nSuite 521\nBuffalo, NY 14225, US\nGet directions\n* 150 Pierce Road\nSuite 120\nItasca, IL 60143, US\nGet directions\n* 7530 Lucerne Drive\nSuite 410\nMiddleburg Heights, OH 44130, US\nGet directions\n* 220 Fernwood Ave\nEdison, New Jersey 08837, US\nGet directions\n* 1169 Washington St\nSuite F\nHanover, Massachusetts 02339, US\nGet directions\n* 510 Plaza Dr\nSuite 1247\nAtlanta, Georgia 30349, US\nGet directions\nShow more locations Show fewer locations\n\nUpdates\n\n* \nMohawk Global\n8,004 followers\n3d"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/mohawk-global-logistics",
+    "title": "Mohawk Global | LinkedIn",
+    "excerpts": [
+     "Mohawk Global’s cover photo\n\nMohawk Global\n\nTransportation, Logistics, Supply Chain and Storage\n\nN Syracuse, NY 7,330 followers\n\nEnrich. Care. Deliver.\n\nSee jobs Follow\n* Discover all 289 employees\n* Report this company\n\nAbout us\n\nMohawk Global is a team of supply chain and trade specialists dedicated to fulfilling your supply chain needs with a strong emphasis on customs brokerage, domestic and international transportation, trade compliance, education, and consulting. Mohawk Global Trade Advisors is our consulting division, which offers expert project support, guidance, and training in supply chain management, import/export trade compliance, C-TPAT, and free trade agreements. Our vision: By enriching the lives of our people, Mohawk Global is a leader in delivering world class, personalized logistics solutions.\nWebsite mohawkglobal.com\nExternal link for Mohawk Global\nIndustry Transportation, Logistics, Supply Chain and Storage\nCompany size 201-500 employees\nHeadquarters N Syracuse, NY\nType Privately Held\nFounded 1993\nSpecialties International & Domestic Freight Forwarding, Customs Brokerage, Cargo Insurance, and Trade Consulting\n\nLocations\n\n* Primary\n123 Air Cargo Road\nN Syracuse, NY 13212, US\nGet directions\n* 200 Canal View Blvd\nSuite 302\nRochester, NY 14623, US\nGet directions\n* 4 Automation Lane, Suite 250\nAlbany, NY 12205, US\nGet directions\n* 4455 Genesee Street\nSuite 521\nBuffalo, NY 14225, US\nGet directions\n* 150 Pierce Road\nSuite 120\nItasca, IL 60143, US\nGet directions\n* 7530 Lucerne Drive\nSuite 410\nMiddleburg Heights, OH 44130, US\nGet directions\n* 220 Fernwood Ave\nEdison, New Jersey 08837, US\nGet directions\n* 1169 Washington St\nSuite F\nHanover, Massachusetts 02339, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/",
+    "title": "Supply Chain Management - Mohawk Global",
+    "excerpts": [
+     "Empowering global supply chains with expert people, innovative technology, and personalized solutions that move businesses forward. Built for complexity. Trusted for clarity.\n\nInternational ## International\nDomestic ## North American Transportation\nTrade Advisors ## Trade Advisors\n\nLatest news in global trade\n\nGlobal News Market Updates\n\nVincent Thomas Bridge Closure Could Impact Port of Los Angeles Trucking and Drayage"
+    ]
+   },
+   {
+    "url": "https://fortune.com/company/mohawk-global/",
+    "title": "Mohawk Global Logistics Company Profile, Stock Price, News, Rankings | Fortune",
+    "excerpts": [
+     "* Market value ($M):\n* Number of employees:\n* # of millennial employees: 170\n* Millennials as % of total workforce: 32%\n* Founded: 1993\n* Industry: Transportation\n* Industry Vertical: Other\n* U.S. Employees: 316\n* Sites: 10\n* HQ Location: North Syracuse, N.Y.\n* Web Address: mohawkglobal.com\n* Date info provided (companies may opt to keep some data confidential): May 10, 2023\n* Founded: 1993\n* Sites: 10\n* Industry Vertical: Other\n* Founded: 1993\n* Sites: 10\n* Industry Vertical: Other\n* Founded: 1993\n* Sites: 9\n\nMohawk Global Logistics in Fortune Rankings"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/mohawk-global-revenue",
+    "title": "Mohawk Global Revenue, Funding & Valuation",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nMohawk Global\n\nMohawk Global Revenue\n\nTransportation, Logistics, Supply Chain and Storage • Flag of US Salina, New York, United States • 201-500 Employees\nView Financials And Employees At Mohawk Global\n$\nMohawk Global revenue & valuation\n* Annual revenue | $110,000,000\n* Revenue per employee | $405,000\n* Estimated valuation ? This valuation is estimated based on industry average for the Transportation, Logistics, Supply Chain and Storage industry and current estimated revenues | $352,000,000\n* Total funding | No funding\nKey Contacts at Mohawk Global\nFlag of US\nRichard Schuyler\nChief Technology Officer\nMobile @mohawkglobal.com\nView Details\nFlag of US\nGar Grannell\nChairman and Chief Executive Officer\nMobile @mohawkglobal.com\nView Details\nView All Employees\nOverview Emails Format About Employees Insights Funding Tech Stack Trending Companies FAQ\nCompany overview\n* Headquarters | 123 Air Cargo Road, N Syracuse, NY 13212, US\n* Phone number | +18009966429\n* Website | mohawkglobal.com\n* NAICS | 488\n* SIC | 449\n* Keywords | Customs Brokerage, Cargo Insurance, Trade Consulting, International & Domestic Freight Forwarding\n* Founded | 1993\n* Employees | 201-500\n* Socials | \n\nMohawk Global Email Formats\n\nMohawk Global uses 4 email formats .The most common is {first initial}{last name} (e.g., jdoe@mohawkglobal.com ),used 45.8% of the time.\n* Format | Example | Percentage\n* {first initial}{last name} | jdoe@mohawkglobal.com | 45.8%\n* {first name}{last name} | johndoe@mohawkglobal.com | 43.9%\n* {last name}{last name} | doedoe@mohawkglobal.com | 6.5%\n* {first initial}.{last name} | j.doe@mohawkglobal.com | 1.4%\nGet Verified Emails\n\nAbout Mohawk Global\n\nMohawk Global is a team of supply chain and trade specialists dedicated to fulfilling your supply chain needs with a strong emphasis on customs brokerage, domestic and international transportation, trade compliance, education, and consulting. Mohawk Global Trade Advisors is our consulting division, which offers expert project support, guidance, and training in supply chain management, import/export trade compliance, C-TPAT, and free trade agreements. Our vision: By enriching the lives of our people, Mohawk Global is a leader in delivering world class, personalized logistics solutions.\nView contact profiles from Mohawk Global\n\nEmployees by Management Level\n\nTotal employees: 201-500\nSeniority\nEmployees\nManager\n146\nEntry\n51\nSenior\n13\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nMohawk Global has 194 employees across 12 departments.\nDepartments\nNumber of employees\nOperations\n109\nSales\n38\nLegal\n17\nShow all departments\nSee all employees\n\nFunding Data\n\nMohawk Global has never raised funding before.\n\n...\n\nThe company has established itself as a significant player in its industry over this time.\nHow many employees does Mohawk Global have?\nMohawk Global has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contacts at Mohawk Global\nFlag of US\nRichard Schuyler\nChief Technology Officer\nMobile @mohawkglobal.com\nView Details\nFlag of US\nGar Grannell\nChairman and Chief Executive Officer\nMobile @mohawkglobal.com\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/mohawk-global",
+    "title": "Mohawk Global - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nMohawk Global company logo\n\nMohawk Global\n\nUnclaimed\nmohawkglobal.com\n* Overview & Products\n* People\n* Alternatives & Competitors\n\nAbout Mohawk Global\n\nMohawk Global is a company involved in supply chain management within the logistics and trade sectors. They provide services including customs brokerage, transportation solutions for domestic and international needs, and consulting on trade compliance, such as import/export regulations and free trade agreements. The company serves sectors that require supply chain and trade management. It is based in Syracuse, New York.\n\nHeadquarters Location\n\n123 Air Cargo Road\nSyracuse, New York, 13212,\nUnited States\nLoading...\nLoading...\n\nLatest Mohawk Global News\n\nMohawk Global is named one of the Best Medium Workplaces™ in 2023 by Great Place to Work® and Fortune Magazine\nSep 5, 2023\nNews provided by Share this article Share toX SYRACUSE, N.Y., Sept. 5, 2023 /PRNewswire/ -- Great Place to Work® and Fortune magazine have honored Mohawk Global as one of this year's Best Medium Workplaces.\n\n...\n\nThe Best Medium Workplaces list is highly competitive. Great Place to Work selected the list using rigorous analytics and confidential employee feedback. Companies are assessed on how well they are creating a great employee experience that cuts across race, gender, age, disability status, or any aspect of who employees are or what their role is. To be considered for the list, companies must be Great Place To Work-Certified™ and have 100 to 999 U.S. employees. Mohawk Global is proud to be represented alongside the impressive companies on the Best Medium Workplaces list, ranking at #83. Learn more about Mohawk Global's survey results here . About Mohawk Global Mohawk Global is a leading supply chain services provider headquartered in Syracuse, New York. Mohawk Global strives to create an environment of growth, and as a family-owned and operated business, everything is guided by the core values – Enrich. Care. Deliver.\n\n...\n\nSOURCE Mohawk Global\nJul 31, 2023\nIntroducing MGL Europe, a Mohawk Global European Venture\nJun 20, 2022\nMohawk Global is named one of the Best Workplaces in New York™ in 2022 by Great Place to Work® and Fortune Magazine\nJun 20, 2022\n12:11 EDT Mohawk Global is named one of the Best Workplaces in New York™ in 2022 by Great Place to Work® and Fortune Magazine\nApr 14, 2022\nFive Ways To Walk The Compassionate Leadership Talk\nLearn more by requesting a demo\n\nMohawk Global Frequently Asked Questions (FAQ)\n\n* Where is Mohawk Global's headquarters?\nMohawk Global's headquarters is located at 123 Air Cargo Road, Syracuse.\n* Who are Mohawk Global's competitors?\nCompetitors of Mohawk Global include Farrow, Trans American Customhouse Brokers, World Wide International Logistics, eezyimport, Transiteo and 7 more.\nLoading..."
+    ]
+   },
+   {
+    "url": "https://craft.co/mohawk-global-logistics",
+    "title": "Mohawk Global Logistics Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* / Mohawk Global Logistics\n\nMohawk Global Logistics\n\nMohawk Global Logistics Summary\n\nCompany Summary\n\nOverview Mohawk Global Logistics is a provider of supply chain and trading services. It offers international and domestic freight forwarding, customs brokerage, cargo insurance, and trade consulting, etc.\nType Private\nStatus Active\nFounded 1970\nHQ North Syracuse, NY, US | view all locations\nWebsite mohawkglobal.com\nCybersecurity rating\nSectors * Automotive & Transportation\n* logistics\n* shipping\n* Homepage\n* Linkedin\n* facebook\n* twitter\n\nTable of Contents\n\n* Key People\n* Locations\n* Competitors\n\nKey People\n\n* Gar Grannell\n\nGar Grannell, Chairman, Chief Executive Officer\n\n* Linkedin\n* Mike Kuhn\n\nMike Kuhn, President, Chief Operating Officer\n\n* Linkedin\n* Gerry McDevitt\n\nGerry McDevitt, Senior Vice President, Domestic Services\n\n* Alicia Kirkby\n\nAlicia Kirkby, Chief People Officer\n\n* Linkedin\n* Jeff Parker\n* Anthony Pagnotto\n* and 4 others\n\nLocations View all\n\n9 locations detected\n\n* \n\nNorth Syracuse, NY HQ\n\nUnited States\nHancock International Airport, 123 Air Cargo Rd\n* \n\nAtlanta, GA\n\nUnited States\n510 Plaza Dr #1247\n* \n\nBuffalo, NY\n\nUnited States\n4455 Genesee St #521\n* \n\nEdison, NJ\n\nUnited States\n220 Fernwood Ave\n* \n\nHanover, MA\n\nUnited States\n1165 Washington St f\n* \n\nItasca, IL\n\nUnited States\n150 Pierce Rd STE 120\nand 3 others"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/corporate-news/mohawk-global-ranks-no-8-on-2026-fortune-best-workplaces-in-transportation-list/",
+    "title": "Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List - Mohawk Global",
+    "excerpts": [
+     "Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\n\nOctober 20 , 2026 Corporate News\n1. Home Mohawk Global\n2. \n3. Corporate News\n4. \n5. Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\nMohawk Global, a family-owned supply chain services company, is proud to announce that it has ranked No. 8 among 20 companies on the 2026 FORTUNE Best Workplaces in Transportation™ list . This achievement recognizes the company’s commitment to its people and celebrates a workplace culture built on trust, meaningful relationships, and a shared dedication to caring for employees, clients, and communities.\nMohawk Global has been Great Place To Work® Certified™ for 13 consecutive years. In its 2026 employee survey, 94% of employees said Mohawk Global is a great place to work , which is well above the U.S. average. The company’s ranking reflects the importance of employee feedback and the experiences employees share across the organization.\n“This recognition is especially meaningful to me because it reflects the people who make Mohawk Global what it is every day,” said Gar Grannell, CEO and Chairman of Mohawk Global. “I’m incredibly proud of our team and the way they care for one another, our clients, and our communities. Our people are what make this company special, and knowing that 94% of our employees say Mohawk Global is a great place to work is something I’m truly proud of.”\nMohawk Global’s latest recognition adds to its history of workplace honors from Great Place To Work and FORTUNE. In 2026, the company was also named to the FORTUNE Best Small/Medium Workplaces in New York list for the third time. Previous honors include recognition as a FORTUNE Best Workplace for Millennials in 2024 , as well as inclusion on both the FORTUNE Best Workplaces in New York and FORTUNE Best Medium Workplaces in the U.S. lists in 2023.\nThe FORTUNE Best Workplaces in Transportation™ list is produced by Great Place To Work® in partnership with FORTUNE."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e341612340fd8a9beeaa8862aed74036"
+ }
+}

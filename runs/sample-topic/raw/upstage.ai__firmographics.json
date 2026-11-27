@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Upstage",
+  "website": "https://upstage.ai",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Upstage",
+   "website": "https://upstage.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.502,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "other",
+    "probabilities": {
+     "united_states": 0.17602646671912786,
+     "canada": 0.001396458192447374,
+     "united_kingdom": 0.0006349320028265016,
+     "germany": 0.0005186448072572421,
+     "france": 0.0005110241318730124,
+     "netherlands": 0.0006241381889245136,
+     "israel": 0.0014255349073679859,
+     "india": 0.0009203756407400757,
+     "australia": 0.0006316374772358629,
+     "singapore": 0.0012729164557448438,
+     "other": 0.7957310888458478,
+     "unknown": 0.02030678263060698
+    },
+    "confidence": 0.7771611878318339
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.002251143426741692,
+     "51_200": 0.3812011327142986,
+     "201_1000": 0.46358715780852555,
+     "1001_plus": 0.003222936973632209,
+     "unknown": 0.14973762907680185
+    },
+    "confidence": 0.3294839472606569
+   }
+  },
+  "usage": {
+   "input_tokens": 2996,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.upstage.ai/about",
+    "title": "About Us | Upstage AI",
+    "excerpts": [
+     "We build intelligencefor the future of work\n\nOur mission\n\nAt Upstage, our mission is to build intelligence for the future of work. By building advanced language models and document processing engines, we help organizations redefine the way they work — making processes smarter, more efficient, and ultimately more human-centered.\n\nOur team\n\nFounded in 2020, we’re a dynamic team of 100+ top AI researchers, engineers, and business leaders with a proven track record of building AI solutions trusted by major enterprises worldwide. Our team collaborates remotely, with hubs in Seoul, San Francisco, and Tokyo.\n\nOur investors\n\nRaised over $100M from incredible investors like SoftBank Ventures Asia, SK Networks, Korea Telecom, Company K Partners, Primer Sazze Partners, and more.\nBusiness Information\nUpstage Co., Ltd. (주식회사 업스테이지) | CEO: Sunghun Kim (김성훈) | Business Reg."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/upstageai",
+    "title": "Upstage | LinkedIn",
+    "excerpts": [
+     "San Jose, California 14,642 followers\n\nUpstage builds enterprise AI, from powerful LLMs to agents, that transforms workflows for businesses like yours.\n\nFollow\n* View all 263 employees\n\n...\n\nYou can deploy through our API, through the AWS, Azure and Snowflake marketplaces, or on-prem inside your own infrastructure. Trusted by Hanwha Life, Sendbird, Verra and Beach & Company. Named to the CB Insights AI 100, with 140+ papers at top AI conferences. SOC, HIPAA, ISO 27001 and ISO 27701 certified.\nWebsite https://upstage.ai\nExternal link for Upstage\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Jose, California\nType Privately Held\nFounded 2020\nSpecialties AI Agents, Agentic AI, Large Language Models, Enterprise AI, Insurance AI, Underwriting Automation, Claims Automation, Submission Intake, Financial Services AI, Healthcare AI, Workflow Automation, Intelligent Document Processing, On-Prem AI, and Sovereign AI"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/upstage/employees",
+    "title": "Upstage Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at Upstage?\n\nUpstage Co., Ltd. has approximately463 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Upstage’s total headcount has grown84.4% from 251 employees in 2023 to 463 in 2026.\n\n...\n\nUpstage had45 active job postings in 2026, a 43.2% increase from 2025— see job openings & hiring trends .\n\nAbout Upstage’s Workforce\n\nUpstage Co., Ltd. is an Information Technology Services company that employs 463 people worldwide as of March 2026. It is the 7th-largest by headcount among its peers . Founded in 2020, the company is headquartered in Seoul, South Korea.\nUpstage's workforce has grown 84.4% from 2023 to 2026, up 15.0% year over year in 2026.\n\n...\n\nHeadquarters Seoul, South Korea\nFounded 2020\nIndustry Information Technology Services\nEmployees 463\nYoY +15.0% (+170)\nAs of March 2026\n\nUpstage workforce metrics\n\nHeadcount 463 ▲15.0% YoY\nAvg."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/upstage",
+    "title": "Upstage Funding: $151.9M Raised, Investors & History (2026 ...",
+    "excerpts": [
+     "Building intelligence for the future of work\nSave\nFollow\nUpstage is an artificial intelligence company in Seoul, South Korea, founded in 2020. It has raised $223.9M across 4 rounds, most recently a $122.1M Series C in April 2026.\nArtificial Intelligence Developer Tools\nShare Claim or update this profile Report data issue\nHeadquarters Seoul, Seoul\nEmployees 51–200\nFounded 2020\nBusiness Model B2B\nWebsite upstage.ai\nTotal Funding $223.9M\nLast Round $122.1M Series C Apr 2026\nRounds 4\n\n...\n\nIndexed holds 4 funding rounds and 3 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nUpstage is a Seoul-founded (2020) enterprise AI company building large language models and document-processing engines — including its flagship 'Solar' LLM — that help organizations automate workflows and extract structured data from documents."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/454835-53",
+    "title": "Upstage 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* IPO Registration\n\n* Employees\n\n* 200\nEmployees\n\n* Latest Deal Type\n\n* IPO\n* (Announced)\n\n* Investors\n\n* 35\n\nUpstage General Information\n\nDescription\n\nDeveloper of a large language model platform designed to transform workflows. The company's platform uses advanced artificial intelligence technologies for information extraction, fact-checking, enterprise search, and document generation, streamlining the resources required for AI technology development and maintenance, enabling businesses to achieve operational efficiency and"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/contact-us",
+    "title": "Contact Us | Upstage AI",
+    "excerpts": [
+     "Contact Us\n\nAutomate tasks with superhuman Document AI and unlock the powerful capabilities of Solar LLM. Contact us to elevate your work intelligence today.\nFor technical support, please visit our support portal.\nSupport Portal\nName *\nWork email *\nPhone *\n🇰🇷 +82\nCompany *\nInterests *\nDocument AI Solar LLMs\nAI Education Studio\nOther Solutions\n\n...\n\nEmail us directly at contact@upstage.ai . To report any unethical practices, please submit a report .\nOK\nBusiness Information\nUpstage Co., Ltd. (주식회사 업스테이지) | CEO: Sunghun Kim (김성훈) | Business Reg. No. (사업자등록번호): 830-88-01918 | E-Commerce Reg. No. (통신판매번호): 2026-서울강남-02376\nTel (대표번호): 070-8098-3023 | Email (이메일): contact@upstage.ai | Hosting Provider (호스팅제공자): Amazon Web Services\nRooms 812–817, Spark Plus Gangnam Branch 5, Hall 2, Korea Science and Technology Center, 22 Teheran-ro 7-gil, Gangnam-gu, Seoul"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/news/upstage-launches-studio-advancing-intelligent-document-processing-from-data-extraction-to-business-action",
+    "title": "Upstage Launches Studio, Advancing Intelligent Document Processing from Data Extraction to Business Action",
+    "excerpts": [
+     "Upstage Launches Studio, Advancing Intelligent Document Processing from Data Extraction to Business Action\nThe new Upstage Studio product connects contracts, invoices, and records scattered across organizations, catching revenue leaks, cutting manual work, and getting to market faster.\nSAN JOSE, Calif. (October 6, 2026) Today, Upstage, an enterprise AI company, today launched Upstage Studio , the next-generation of its intelligent document processing (IDP) platform. The latest version of Upstage Studio transforms scattered unstructured documents into organized intelligence that is put to work in customized workflows.\n\n...\n\nCustomers, suppliers, contracts, shipments, and invoices are linked together and kept current as new documents arrive, so the answers are there when a team needs them. The platform leverages Upstage’s sophisticated document models to accurately read documents, flagging for human review as needed."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/upstage",
+    "title": "Upstage - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "It was founded in 2020 and is based in Seoul, South Korea.\n\nHeadquarters Location\n\nKorea Science and Technology Center, 22 Teheran-ro 7-gil, Gangnam-gu 812–817, Spark Plus Gangnam Branch 5, Hall 2\nSeoul,\nSouth Korea\n070-8098-3023\n\n...\n\nGet data-driven expert analysis from the CB Insights Intelligence Unit.\nCB Insights Intelligence Analysts have mentioned Upstage in 11 CB Insights research briefs , most recently on Aug 13, 2026.\n\n...\n\nUpstage Frequently Asked Questions (FAQ)\n\n* When was Upstage founded?\nUpstage was founded in 2020.\n* Where is Upstage's headquarters?\nUpstage's headquarters is located at Korea Science and Technology Center, 22 Teheran-ro 7-gil, Gangnam-gu, Seoul.\n* What is Upstage's latest funding round?\nUpstage's latest funding round is Series C - II.\n* How much did Upstage raise?\nUpstage raised a total of $682.37M.\n* Who are the investors of Upstage?"
+    ]
+   },
+   {
+    "url": "https://content.pitchbook.com/profiles/company/454835-53",
+    "title": "Upstage",
+    "excerpts": [
+     "Upstage\nName: Upstage Legal name: Upstage Co., Ltd. Headquarters: Seoul, South Korea Website: www.upstage.ai Founded: 2020 Primary industry: Information Technology > Software > Business/Productivity\n\n...\n\nDeveloper of a large language model platform designed to transform workflows. The company's platform uses advanced artificial intelligence technologies for information extraction, fact-checking,\n\n...\n\nOwnership status: In IPO Registration (as of 2025-12-02) Financing status: Venture Capital-Backed (as of 2025-12-02) Last financing date: 2025-12-02 Last financing deal types: IPO Total raised:"
+    ]
+   },
+   {
+    "url": "https://huggingface.co/upstage",
+    "title": "upstage (upstage)",
+    "excerpts": [
+     "# upstage\ncompany\nVerified\nhttps://upstage.ai\nupstageai\nupstageai\nActivity Feed\nFollow\n1,229\n\nAI & ML interests\n\nBuilding intelligence for the future of work.\n\nRecent Activity\n\nohtae updated a Space about 1 month ago\nupstage/ko-freshqa-leaderboard\nSSON9 published a model about 2 months ago\nupstage/solar-pro4-tokenizer\nSSON9 updated a model about 2 months ago\nupstage/solar-pro4-tokenizer\nView all activity\n\nPapers\n\nUser-Oriented Multi-Turn Dialogue Generation with Tool Use at scale Solar Open Technical Report\nView all Papers\n\nTeam members 118\n\n...\n\nOrganization Card\nCommunity About org cards\nAt Upstage, our mission is to build intelligence for the future of work. By building advanced language models and document processing engines, we help organizations redefine the way they work — making processes smarter, more efficient, and ultimately more human-centered."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e54d4e34879932230f7fee67db83726f"
+ }
+}

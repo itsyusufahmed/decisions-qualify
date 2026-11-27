@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Luciq",
+  "website": "https://instabug.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luciq",
+   "website": "https://instabug.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.457,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9160032048725918
+   }
+  },
+  "usage": {
+   "input_tokens": 2277,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.instabug.com/docs/enterprise-plan",
+    "title": "Enterprise Plans | Luciq Docs",
+    "excerpts": [
+     "{% hint style=\"warning\" %} Important Notice\nLuciq has officially deprecated its self-serve pricing plans.\n\n...\n\n* Self-serve pricing plans are no longer available for new sign-ups.\n* Existing self-serve customers can only upgrade to an Enterprise plan.\n\n...\n\n* Full access to Luciq’s suite of products, including Bug Reporting, Crash Reporting, Performance Monitoring, and Surveys.\n* Advanced team management and access control, including SSO, and SCIM.\n* Dedicated customer success manager and 24/7 premium support.\n* Customized SLAs to match your operational needs.\n* Tailored pricing based on your app size, user base, and usage requirements.\nFor detailed pricing information, please contact our sales team to discuss your specific needs.\nIn addition to unlocking all of the Luciq features available on other plans, Enterprise plans are custom-tailored to your workflow needs."
+    ]
+   },
+   {
+    "url": "https://instabug.com/pricing/",
+    "title": "Luciq Pricing | Transparent Mobile Observability Plans",
+    "excerpts": [
+     "Pricing that scales with you\n\nGet full platform access with one transparent plan, priced on DAU and Seats. No hidden fees. No surprise overages.\nBook a demo See how it works\nTrusted by the world's most beloved brands.\n\nHow your plan works\n\nMost mobile observability tools leave you guessing with charges for sessions, crash limits, or usage spikes. Luciq keeps it simple with one transparent plan that scales only as your app succeeds.\nDaily Active Users\nWe charge only for users. Not logs, sessions, or traces. So you're free to collect all the data you need.\nObservability Platform\nAll-in-one, built for mobile products covering the full lifecycle, from testing to production monitoring.\nMember Seats\nFlexible seats as your team grows. Add seats anytime.  Only pay for who needs access.\n\nBuilt for the World’s Most Demanding Mobile Teams"
+    ]
+   },
+   {
+    "url": "https://www.instabug.com/faq",
+    "title": "Luciq FAQ | Agentic Mobile Observability for Enterprise Teams",
+    "excerpts": [
+     "Frequently asked questions\n\nLearn how Luciq’s Agentic AI delivers mobile observability, proactive issue detection, and enterprise-grade performance.\nBook a demo See how it works\nWhat is Luciq?\nLuciq is the first and leading Agentic Mobile Observability platform built exclusively for mobile. Powered by AI agents, Luciq autonomously detects, diagnoses, and resolves mobile app issues—transforming maintenance from a reactive chore into an automated process.\n\n...\n\nInstead of just monitoring, Luciq’s AI agents act: detecting anomalies, ranking issues by business impact, and surfacing root causes to resolve problems before users are affected.\nClick here to learn more!\nWhy does Luciq matter now?\n\n...\n\nWhat is Luciq’s pricing model?\nLuciq offers a transparent, scalable plan based on Daily Active Users (DAU) and team seats.\n\n...\n\nLuciq bridges the gap between legacy infrastructure and modern mobile demands. Its agentic architecture enables proactive issue resolution, helping enterprises modernize without overhauling their entire stack."
+    ]
+   },
+   {
+    "url": "https://instabug.com/enterprise",
+    "title": "Luciq Pricing | Transparent Mobile Observability Plans",
+    "excerpts": [
+     "Pricing that scales with you\n\nGet full platform access with one transparent plan, priced on DAU and Seats. No hidden fees. No surprise overages.\nBook a demo See how it works\n\n...\n\nLuciq keeps it simple with one transparent plan that scales only as your app succeeds.\nDaily Active Users\nWe charge only for users. Not logs, sessions, or traces. So you're free to collect all the data you need.\nObservability Platform\nAll-in-one, built for mobile products covering the full lifecycle, from testing to production monitoring.\nMember Seats\n\n...\n\nLuciq provides the security, compliance, and global infrastructure required to scale with confidence. Every Enterprise plan includes our core \"Foundation\" support, with the option to upgrade to \"Premier\" for teams requiring an accelerated engineering partnership.\n\n...\n\nWe price by DAU tiers to provide more price consistency. If your average DAU consistently exceeds your current tier we’ll reach out to discuss moving to the next tier."
+    ]
+   },
+   {
+    "url": "https://www.instabug.com/pricing?sa=X",
+    "title": "Pricing | Instabug",
+    "excerpts": [
+     "Join CTO Moataz Soliman as he explores the potential impact poor performance can have on your bottom line. 👉 Register Today\nStarts at $ 45,000 per year\n\nPricing That Scales With You\n\nGet full platform access with one transparent plan, priced on DAU and seats. No hidden fees. No surprise overages. No fine print.\nRequest A Demo\n25,000+ Mobile Teams Rely on Instabug\nFigma Logo\nLyft logo\nDoorDash logo\nT-mobile logo\nEmirates logo\nAsana logo\nToyota logo\n\nHow Your Plan Works\n\nMost mobile observability tools leave you guessing with charges for sessions, crash limits, or usage spikes. Instabug keeps it simple with one transparent plan that scales only as your app succeeds.\n\nDaily Active Users\n\nPay for users, not noise We charge only for users.\n\n...\n\nWe price by DAU tiers to provide more price consistency. If your average DAU consistently exceeds your current tier we’ll reach out to discuss moving to the next tier."
+    ]
+   },
+   {
+    "url": "https://votefirst.app/en/pricing/instabug",
+    "title": "Instabug pricing 2026: now Luciq, by demo, was $249",
+    "excerpts": [
+     "The last price the page printed, in August 2025, was \"Starts at $45,000 per year\". Before that, from late 2023 to spring 2025, Instabug sold three plans anyone could buy, at $249, $499 and $749 a month billed yearly.\nEvery current detail here was read on luciq.ai/pricing on 4 October 2026, including the answers under its questions, and every older price on the Internet Archive's copies of instabug.com/pricing.\n\nWhat does Instabug cost now?\n\n* Plan | Price | Support\n\n...\n\nA spike does not change the bill; an average that stays above your tier brings a call about moving to the next one. Seats can be added at any time.\n\nIs there a free plan or a trial?\n\nNeither is listed."
+    ]
+   },
+   {
+    "url": "https://www.instabug.com/product/luciq",
+    "title": "Luciq Platform | Agentic AI Mobile Observability",
+    "excerpts": [
+     "Intelligence Analyze & Prioritize\nTurn noise into actionable clarity\nPrevention Govern & Protect\nRelease with confidence: Safe rollouts & rollbacks\nResolution Remediate & Fix\nFixes on autopilot withcontext, clarity& automation\n\nThe Future of Mobile Development\n\nis Agentic with Luciq\nStop fighting fires and start building. Luciq combines mobile-first observability with agentic AI to capture every crash and visual bug, automating the path from discovery to resolution for a flawless mobile experience.\n\nMobile teams need more than dashboards.\n\nTraditional dashboards stop at surface-level metrics. Luciq goes further, embedding directly in your app to capture real-time signals from every user session, turning raw data into automated actions that resolve issues, protect revenue, and elevate mobile experiences.\nBook a demo See how it works\nPlatform\n\nAgentic observability built exclusively for mobile."
+    ]
+   },
+   {
+    "url": "https://www.luciq.ai/customer-agreement",
+    "title": "Customer Agreement | Luciq Mobile Observability",
+    "excerpts": [
+     "With respect to Luciq SDK Services (as described in Exhibit A, which is attached hereto and incorporated herein) received by Customer for which an Order Form is not in effect, Customer shall pay Luciq for such Luciq SDK Services in accordance with the pricing set forth in Exhibit A. If an Order Form is not in effect, when you subscribe to a paid Customer plan, you will be asked to select a plan to access the Services, which includes: (a) the Services you will receive and  (b) the fee you must pay to Luciq in exchange for your right to access the Services. You will also have the ability to select additional services beyond your plan. All such information is incorporated into this Agreement by reference. The fees for any additional Services shall be set forth in the applicable Order Form(s). Customer may also make purchases, or incur pass-through fees, via the Luciq SDK or the Services."
+    ]
+   },
+   {
+    "url": "https://instabug-docs.luciq.ai/docs/enterprise-plan",
+    "title": "instabug-docs.luciq.ai",
+    "excerpts": [
+     "This change is based on our belief that customers get the most out of Instabug when they’re at a stage where stability and performance are critical for their growth.\nThis change means:\n* Self-serve pricing plans are no longer available for new sign-ups.\n\n...\n\nInstabug’s Enterprise Plan is designed to meet the needs of organizations looking for advanced mobile app monitoring, enhanced security, and dedicated support. Our Enterprise offering includes:\n* Full access to Instabug’s suite of products, including Bug Reporting, Crash Reporting, Performance Monitoring, and Surveys.\n* Advanced team management and access control, including SSO, and SCIM.\n* Dedicated customer success manager and 24/7 premium support.\n* Customized SLAs to match your operational needs.\n* Tailored pricing based on your app size, user base, and usage requirements.\nFor detailed pricing information, please contact our sales team to discuss your specific needs.\nIn addition to unlocking all of the Instabug features available on other plans, Enterprise plans are custom-tailored to your workflow needs.\n\nEnterprise Features\n\nImproved Data Retention"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0416524ef92c4d10628d4d827bdf16e1"
+ }
+}

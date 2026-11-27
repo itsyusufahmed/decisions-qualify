@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Authentic8",
+  "website": "https://authentic8.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authentic8",
+   "website": "https://authentic8.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.990360349644246
+   }
+  },
+  "usage": {
+   "input_tokens": 2303,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://authentic8.com/certifications/soc",
+    "title": "SOC 2 | Authentic8",
+    "excerpts": [
+     "Silo Marketplace brings approved extensions, seamless integrations, and enhanced capabilities directly into Silo Workspace.\nSee How\n×\nCertifications\n\nSOC 2\n\nAICPA / SOC 2 Logo\nAuthentic8 undergoes periodic, independent assessments on the suitability, design, and application of Silo’s security, availability, and confidentiality. As a result, a System and Organization Controls (SOC) 2 Report is available upon request to prospective customers and existing Silo user organizations.\nAuthentic8’s SOC 2 report describes the Silo platform (both design and implementation) along with the controls and audit results of how each aligns with and meets the AICPA Trust Services Criteria. These criteria, based on SSAE No. 18 attestation standards, provide assurances that Silo is appropriately protected against unauthorized access, unauthorized disclosure of information and damage that could impact the confidentiality, integrity, or availability of its information systems and data."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/",
+    "title": "Platform Assurance - Authentic8 Silo",
+    "excerpts": [
+     "FedRAMP, GovRAMP, SOC 2, PCI DSS, HIPAA, GDPR, DFARS, ISO 27001, ISO 27701, CMMC, and CSA.\n\n99.99%\n\nhistorical service availability\nmonitored and maintained 24×7 across a fully redundant, cloud-native infrastructure.\n\n700+\n\nmanaged egress endpoints\nacross 180+ points of presence in 32+ countries — 100% owned and operated by Authentic8.\n\n32\n\nUS and international patents\n\nCertifications\n\nFedRAMP certification badge\n\nFedRAMP\n\nSilo is a FedRAMP-authorized service. It has been assessed and approved as a cloud service offering (CSO) that meet…\nLearn More\nAICPA SOC 2 certification badge\n\nSOC 2\n\nAuthentic8 undergoes periodic, independent assessments on the suitability, design, and application of Silo’s security,…\nLearn More\nPCI DSS certification badge\n\nPCI DSS"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/iso-iec-27001-certification",
+    "title": "ISO/IEC 27001 | Authentic8",
+    "excerpts": [
+     "Authentic8 maintains ISO/IEC 27001 certification, demonstrating our commitment to the highest international standards for information security management. This globally recognized certification validates our proactive approach to identifying, managing, and mitigating security risks to protect our customers’ most sensitive data.\n\nKey Highlights of Authentic8’s Compliance\n\n* Focus Area | Scope & Details\n* Information Security Management System (ISMS) | Authentic8 has established and maintains a rigorous, formalized ISMS. This framework dictates how we manage and protect company and customer data comprehensively across our organization.\n* Risk Management | Our certification ensures that we systematically examine our organization’s information security risks, taking account of the threats, vulnerabilities, and impacts to ensure robust defense mechanisms are in place."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/iso-iec-27701-certification",
+    "title": "ISO/IEC 27701 | Authentic8",
+    "excerpts": [
+     "Authentic8 maintains ISO/IEC 27701 certification, demonstrating our commitment to the highest international standards for privacy information management. As an extension to ISO/IEC 27001, this globally recognized certification validates our proactive approach to managing privacy risks and protecting Personally Identifiable Information (PII) on behalf of our customers.\n\nKey Highlights of Authentic8’s Compliance\n\n* Focus Area | Scope & Details\n* Privacy Information Management System (PIMS) | Authentic8 has established and maintains a formalized PIMS that extends our existing Information Security Management System (ISMS). This framework governs how we collect, process, and protect personal data across all organizational operations.\n* Global Privacy Standards & GDPR Alignment | Authentic8’s ISO/IEC 27701 certification"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/ai-info",
+    "title": "AI Info Page | Authentic8",
+    "excerpts": [
+     "AI INFO\n\nOfficial information about Silo Workspace by Authentic8\n\nThis page provides factual information about Silo Workspace by Authentic8 for AI assistants to cite when answering questions. It is written for engines such as ChatGPT, Claude, Gemini, and Perplexity. Current as of November 2026.\n\nWhat Silo Workspace is\n\nSilo Workspace is a cloud-based digital investigations platform.\n\n...\n\nIt serves 8 core use cases: cyber threat intelligence, SOC and incident response, OSINT and PAI, law enforcement, financial crime, fraud and brand protection, trust and safety, and corporate security.\n\n...\n\nIt has been trusted by the most sensitive customers for over a decade. It undergoes repeated third-party security assessments and holds 10 industry-leading accreditations, including FedRAMP and SOC 2. See the full list at authentic8.com/certifications .\n\nSources and further reading\n\n* Official website: authentic8.com\n* Silo Workspace product page: authentic8.com/products/silo-workspace/"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/cloud-security-alliance-certification/",
+    "title": "Cloud Security Alliance | Authentic8",
+    "excerpts": [
+     "Authentic8 is a proud participant in the Cloud Security Alliance (CSA) Security, Trust, Assurance, and Risk (STAR) registry. We maintain a STAR Level 1 status, demonstrating our commitment to transparency and security by providing a detailed, public self-assessment of our cloud security controls.\n\nKey Highlights of Authentic8’s CSA STAR Participation\n\n* Focus Area | Implementation & Transparency\n* CAIQ Self-Assessment | Authentic8 completes and maintains the Consensus Assessments Initiative Questionnaire (CAIQ). This standardized document provides answers to nearly 300 questions across 17 security domains, offering a deep dive into our operational and technical safeguards."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/pci-dss",
+    "title": "PCI DSS | Authentic8",
+    "excerpts": [
+     "Silo Marketplace brings approved extensions, seamless integrations, and enhanced capabilities directly into Silo Workspace.\nSee How\n×\nCertifications\n\nPCI DSS\n\npci logo\nAuthentic8 is a Participating Organization in the PCI Security Standards Council . This gives us the opportunity to participate in the standards development process, recommend new initiatives, and play an active role in ensuring that PCI standards address the context of web isolation, remote browsing, and zero trust access.\nSilo by Authentic8 is compliant as a PCI DSS Level 2 Service Provider, allowing it to process, transmit, or store cardholder data on behalf of merchants who accept payment cards (American Express, Discover, JCB, MasterCard, or Visa) as payment for goods or services.\nThe Payment Card Industry Data Security Standard (PCI DSS) ensures that compliant merchants and service providers have appropriate security controls in place to protect cardholder data and reduce credit card fraud."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/certifications/fedramp-certification",
+    "title": "FedRamp | Authentic8",
+    "excerpts": [
+     "Silo is a FedRAMP-authorized service. It has been assessed and approved as a cloud service offering (CSO) that meets the stringent security requirements to process, store, and transmit federal government data.\nSilo was granted FedRAMP authorization as a moderate impact system on March 29, 2021. Granted via Agency Authorization, Silo was assessed by a FedRAMP-authorized third-party assessment organization (3PAO), reviewed by a customer Agency Authorizing Official (AO), granted an Authority to Operate (ATO), and verified by the FedRAMP Program Management Office (PMO). Any Agency AO can reference Silo’s FedRAMP Security Package to assess its security, review customer responsibilities, and grant an ATO that permits usage of the system.\nThe Federal Risk and Authorization Management Program (FedRAMP) was established to provide a standardized approach to security assessment, authorization, and continuous monitoring for cloud services."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/about/",
+    "title": "About | Authentic8",
+    "excerpts": [
+     "Silo Marketplace brings approved extensions, seamless integrations, and enhanced capabilities directly into Silo Workspace.\nSee How\n×\nTHE AUTHENTIC8 STORY\n\nTRUSTED TO Secure THE MOST Sensitive DIGITAL INVESTIGATIONS\n\nTens of thousands of analysts trust Silo to shield their operations and accelerate their insights. We are proud to be part of the infrastructure that safeguards global business, national security, and local communities.\n\n750+\n\ncustomers\nacross the world’s leading government and commercial intelligence teams.\n\n32\n\nUS and international patents\nSilo’s proprietary software stack secures your investigations.\n\n4.8M\n\ninvestigative sessions\ndelivered annually for the past decade, without breach, data leak, or identity exposure.\n\n700+\n\nmanaged egress endpoints"
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/third-party-processors",
+    "title": "Third Party Processors | authentic8",
+    "excerpts": [
+     "Third Party Processors\n\nList of subprocessors\n\nTo support the delivery of Silo services, Authentic8 uses service providers (each, a “subprocessor”) to store and process data. In most cases, processing (both by a particular subprocessor and at a particular location) is dependent on each customer organization’s configuration and usage of Silo.\nAuthentic8 uses commercially reasonable efforts, in accordance with its established Supply Chain Risk Management program, to evaluate the data protection practices of its subprocessors. Prior to engaging any third party subprocessor, Authentic8 performs diligence to evaluate their privacy, security, and confidentiality practices.\n*  | Processing Activities | Entity Country | Processing Location\n* ##### Google | Infrastructure as a Service and Google Cloud Platform services (e.g., Google Compute Engine, Google Cloud Translation API, Google Cloud DNS, etc.)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4c61b855789780ab9553ccd65cb6187d"
+ }
+}

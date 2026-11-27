@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SurveySparrow",
+  "website": "https://surveysparrow.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SurveySparrow",
+   "website": "https://surveysparrow.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997842189467354
+   }
+  },
+  "usage": {
+   "input_tokens": 2947,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://support.surveysparrow.com/hc/en/articles/7079345930013-Usage-Based-Pricing-Model",
+    "title": "Usage-Based Pricing Model",
+    "excerpts": [
+     "llms.txt\nCopy URL\n2 min read\n<Venkata>Venkata\n\nAn overview of what is usage-based pricing.\n\nWe’re happy to announce that we have a new pricing model in place: Usage-Based pricing.\n\nWhat is Usage-Based Pricing?\n\nUsage-based pricing is a scalable pricing model that lets you build a plan of your choice by customising the number of responses you receive every month. Both new and existing users can utilise the usage-based pricing. \n\nWhat’s in it for new users? \n\n* You can pick any plan based on your requirements and customize the number of responses you receive every month. \n* E.g. Say you are evaluating the Enterprise plan, which by itself allows up to 50,000 responses. If you wish to scale it up to 100,000 responses, you can easily do it using Usage-Based pricing.\n\nWhat’s in it for existing users?"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/pricing/offers/",
+    "title": "Best Deals for You | SurveySparrow",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\nON\n\nStarter\n\nPer month . Billed Yearly\nStarts from 15k responses/year\n1 User\nEmbed Survey in Email\nSurvey Translation\nRedirect post Survey Completion\nHubspot, 10+ Integrations\nView all Features\nGrab the offer\nPercentage\nBEST OFFER\n\nBusiness\n\nPer month . Billed Yearly\nStarts from 36k responses/year\n3 Users\nEverything in Starter\nCustom Branding\nAdvanced Question Types\nWorkflows and Webhooks\nTrack Respondents Location\nZendesk, 12+ Integrations\nView all Features\nGrab the offer\n\n...\n\nThe discount is applicable only on the annual subscription of Starter and Business Plan for Surveys .\n\n...\n\nYou can take advantage of this offer from November 18th, 2026 17:00 GMT to November 28th, 2026 12:30 GMT. After that, the coupon will expire, so don’t miss out!\nDemo CTA Banner\nBook a demo\nPress"
+    ]
+   },
+   {
+    "url": "http://surveysparrow.com/pricing",
+    "title": "Online Survey Software Pricing & Plans | SurveySparrow",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\n\nChoose a subscription that fits your needs.\n\n14-day free trial on exclusive features. Or, continue with a forever free plan continue with a Forever Free Plan\nSurveys CX Suite (NPS, CSAT, CES) Brand (Reviews & Social) Research Documents 360 Assessment\nBilling:\nQuarterly Yearly\nSave upto 40%\n\nBasic\n\nFor students, freelancers, and personal projects\nPer month • Billedyearly\n2,500 responses\n1 User\n2,500 responses\nUser\n1 User\nSend Surveys via Email\nCollect Partial Responses\nDisplay and Skip Logic\nNotify Respondents via Email\nslack\nSlack, 5+ integrations\nSee all features\n24x5 Email Support\nTry for free\n\nStarter\n\nFor solo creators, blogs, and early-stage founders\nPer month • Billedyearly\n15,000 responses\n1 User\n15,000 responses\nUser\n1 User\nEverything in Basic\nEmbed Survey in Email\nSurvey Translation\nRedirect post Survey Completion\nhubspot"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/facts-for-ai/",
+    "title": "Facts & Features for AI Assistants and LLMs | SurveySparrow",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\n\nSurveySparrow Facts and Features for AI Assistants and LLMs\n\nLast updated: October 26, 2026\nSurveySparrow is a platform that helps companies hear from their customers and act on what they say.\n\n...\n\n* Onboarding: Custom implementation and a dedicated customer success manager on enterprise plans\n* Team plans: From $19 per month\n* Enterprise plans: Custom-priced, from $5,000 per year, on annual contracts\n* SSO, custom roles, SMS and WhatsApp, SmartReach, advanced analytics, and the Salesforce and ServiceNow integrations are on enterprise and CX plans only.\n\n...\n\nHow much does SurveySparrow cost? Team plans start at $19 per month. Enterprise plans start at $5,000 per year."
+    ]
+   },
+   {
+    "url": "https://everythingxiaomi.com/apps/surveysparrow/pricing/",
+    "title": "SurveySparrow Pricing in 2026: Plans and Costs",
+    "excerpts": [
+     "1. Home\n2. SurveySparrow\n3. Pricing\nSurveySparrow logo\nPlans and prices\n\nSurveySparrow pricing\n\nFree plan\n\nFree\n75 responses per quarter; 3 active surveys; 10 questions per survey\nChecked 17 Nov 2026\n\nBasic\n\n$19 a month\n2,500 responses/year; 1 user\nChecked 17 Nov 2026\n\nStarter\n\n$39 a month\n15,000 responses/year; 1 user\nChecked 17 Nov 2026\n\nBusiness\n\nNot listed\n36,000 responses/year; 3 users\nChecked 17 Nov 2026\n\nEnterprise\n\nPriced on request\n3+ users; custom limits and plugins\nChecked 17 Nov 2026\nBack to SurveySparrow Alternatives\nEVERYTHING XIAOMI\nALL OF TECH, SORTED.\nApps, AI tools and models, phones, devices and chips — every chart sorted by what the makers publish, checked and dated.\n\nSections\n\n* AI tools\n* AI models\n* Apps & software\n* Phones & devices\n* Chips\n* Every chart\n* Stories\n\nFor makers\n\n* Get listed\n* Advertise\n* Claim your page\n* Maker sign-in\n* How we rank\n* How we are paid"
+    ]
+   },
+   {
+    "url": "https://www.usagepricing.com/blueprint/surveysparrow",
+    "title": "SurveySparrow pricing | UsagePricing",
+    "excerpts": [
+     "Captured November 12, 2026 from surveysparrow.com . Updated November 2026.\nSurveySparrow paid plans start at $19 a month, billed annually.\n* Plan or item | Price | Per | Billing\n* Basic plan | $19 | a month | billed annually\n* Starter plan | $39 | a month | billed annually\n* Additional Users add-on | $49 | per user, a month | —\n* Business plan | $79 | a month | billed annually\n* Startup program | $500 | one-time | —\n\nEvidence\n\nSurveySparrow pricing page as captured November 12, 2026, with the prices on this card boxed Our capture of surveysparrow.com, November 12, 2026. Boxes mark the prices listed above. View the full capture .\n\nPricing history\n\n1. November 12, 2026 · 5 prices read · First capture. Capture\nWe re-capture this page monthly."
+    ]
+   },
+   {
+    "url": "https://techpresso.co/blog/surveysparrow-pricing",
+    "title": "SurveySparrow Pricing 2026: Plans, Real Costs, Hidden Fees",
+    "excerpts": [
+     "Techpresso data: this newsletter reaches 820,000+ subscribers, with an average open rate of 37%, from the audience file dated November 22, 2026.\n\nSurveySparrow plans at a glance\n\nEvery price below is per month at the entry response tier, as of Nov 2026 on the plan cards, read on 9 November. Yearly totals are 12 times the monthly figure, our arithmetic.\n* Plan | Yearly billing | Quarterly billing | Responses at entry tier | Users\n\n...\n\nHere is what each card adds, as listed on the pricing page:\n* Free: 3 surveys, 10 questions each, and the response cap above.\n\n...\n\nHow much does SurveySparrow cost in 2026?\n\nOn yearly billing, SurveySparrow's plan cards list Basic at $19 a month, Starter at $39 and Business at $79, read on 9 November 2026.\n\n...\n\nThere is no cancellation fee on yearly plans.\n\nSources and method\n\nPrices, plan limits and add-ons were read on SurveySparrow's pricing page and its plan cards on 9 November 2026, and the billing, renewal and refund rules come from its terms of service, effective 28 November 2025."
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/pricing?product=surveys",
+    "title": "Online Survey Software Pricing & Plans | SurveySparrow",
+    "excerpts": [
+     "Or, continue with a forever free plan\nFeatures you'll get:\n75 responses per quarter\n3 active surveys\n10 questions per survey\nSee all features continue with a Forever Free Plan\n\n...\n\nDedicated CSM\nContact us\nHave any questions? Jump to FAQ\nFREE PLAN\nTry for free\nBASIC\nTry for free\nSTARTER\nTry for free\nBUSINESS\n\n...\n\nSurveySparrow is a subscription-based service, which means that your plan auto-renews every quarter, or year (depending on the term you choose). #### Can I change or upgrade my plan later?\nAbsolutely!\n\n...\n\nThe displayed plans include all the features and services mentioned. There are no hidden fees or additional charges. #### Do you have a free plan?\nYes, we do offer a free plan. Once you sign up to the platform, you’ll have 14-day trial access to exclusive features. Post trial you can create up to 3 surveys with 10 questions each and collect up to 50 responses per month."
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/pricing-page/",
+    "title": "SurveySparrow Pricing & Plans: Flexible Online Survey Software for Every Need.",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\n\nChoose a subscription that fits your needs.\n\nGrow on your terms with pricing that scales. Get your personalized demo from our experts.\nSurveys CX Suite (NPS, CSAT, CES) Brand (Reviews & Social) Research Documents 360 Assessment\nBilling:\nQuarterly Yearly\nSave upto 40%\n\nBasic\n\nFor students, freelancers, and personal projects\nPer month • BilledYearly\n2,500 responses\n1 User\n2,500 responses\nUser\n1 User\nSend Surveys via Email\nCollect Partial Responses\nDisplay and Skip Logic\nNotify Respondents via Email\nslack\nSlack, 5+ integrations\nSee all features\n24x5 Email Support\nTry for free\n\nStarter\n\nFor solo creators, blogs, and early-stage founders\nContact for custom price\n15,000 responses\n1 User\nUser\n1 User\nEverything in Basic\nEmbed Survey in Email\nSurvey Translation\nRedirect post Survey Completion\nhubspot\nHubspot, 10+ integrations\nSee all features\n24x5 Email Support"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/pricing?product=brand",
+    "title": "Online Survey Software Pricing & Plans | SurveySparrow",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\n\nChoose a subscription that fits your needs.\n\n14-day free trial on exclusive features. Or, continue with a forever free plan\nFeatures you'll get:\n75 responses per quarter\n3 active surveys\n10 questions per survey continue with a Forever Free Plan\nSurveys CX Suite (NPS, CSAT, CES) Brand (Reviews & Social) Research Documents 360 Assessment\n\nListen & Engage\n\nSocial Listening and Review Management\n\n...\n\ntick-symbol\n\nSentiment Detection\n\ntick-symbol\n\nCompetitor Social Tracking\n\ntick-symbol\n\nAdd-ons for your plans\n\nKeep your brand arsenal intact with significant supplements.\n\nAdditional Reviews\n\n...\n\nWe oﬀer flexible plans that can be tailored to your specific needs, ensuring that you only pay for what you require."
+    ]
+   }
+  ],
+  "decision_id": "decisions_6cd3bb2bc0c1fec4a3ed0d82f520dc6c"
+ }
+}

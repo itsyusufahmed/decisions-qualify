@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Incorta",
+  "website": "https://incorta.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Incorta",
+   "website": "https://incorta.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.537,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9973542924541887,
+     "canada": 0.0003294960639388024,
+     "united_kingdom": 0.00011635812980122435,
+     "germany": 7.403508521922509e-05,
+     "france": 7.985463483322857e-05,
+     "netherlands": 9.306777192349703e-05,
+     "israel": 0.00010045363623192142,
+     "india": 5.331186943921741e-05,
+     "australia": 6.054831352580963e-05,
+     "singapore": 4.873334061665323e-05,
+     "other": 0.000518089845938202,
+     "unknown": 0.0011717588543436255
+    },
+    "confidence": 0.9971137735863876
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00040430736819076343,
+     "51_200": 0.0031285715558943606,
+     "201_1000": 0.9772699606895947,
+     "1001_plus": 0.00035968227575601064,
+     "unknown": 0.018837478110564118
+    },
+    "confidence": 0.9715874508619934
+   }
+  },
+  "usage": {
+   "input_tokens": 2895,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.incorta.com/contact",
+    "title": "Contact Us | Incorta",
+    "excerpts": [
+     "Trusted by your teams. Recognized by Gartner® →\n\nContact us\n\nAmericas\n\nMain Headquarters\n\n950 Tower LaneSuite 1550, Foster City, CA 94404\n+1 (408) 458-9267\nGet Directions\nMiddle East\n\nAlexandria, Egypt\n\n1 Amir Al Behar Mahmoud Hamza, Abu an Nawatir,Sidi Gaber, Alexandria Governorate 21531, Egypt\n+20 3 5224780\nGet Directions\nMiddle East\n\nNew Cairo, Egypt\n\nBlock 3E First Settlement Services Center The 1st SettlementNew Cairo, Cairo Governorate 11865, Egypt\n+20 2 2473324\nGet Directions\n\nGet more from Incorta\n\nThe latest news, updates and resources from Incorta in your inbox"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/incorta",
+    "title": "Incorta | LinkedIn",
+    "excerpts": [
+     "Incorta’s cover photo\n\nIncorta\n\nSoftware Development\n\nFoster City, CA 76,673 followers\n\nHeaded to Google Cloud Next '26? Come find us at Booth #2811\n\nSee jobs Follow\n* View all 348 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nIncorta is the first and only open data delivery platform that enables real-time analysis of live, detailed data across all systems of record—without the need for complex ETL processes. By enabling direct analysis on raw, source-identical data, Incorta provides faster, more accurate insights while removing barriers to exploration.\n\n...\n\nWebsite http://www.incorta.com\nExternal link for Incorta\nIndustry Software Development\n\n...\n\nLocations\n\n* Primary\n950 Tower Lane\nSuite 1550\nFoster City, CA 94404, US\nGet directions\n\nEmployees at Incorta\n\n* ### Rolf Heimes\n* ### Anurag Malik"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/about-us",
+    "title": "About Us | Incorta",
+    "excerpts": [
+     "Departing Oracle, Incorta’s founders create the first prototypes for the Incorta Platform and Direct Data Mapping®.\n\n2015\n\nIncorta raises $25M from GV, Kleiner Perkins, M12, Telstra Ventures and Ron Wohl.\n\n2017\n\nFounders raise seed funding to develop the first commercial version of the Incorta platform and hire its first employees. Incorta lands its first three customers: Broadcom, Stanford University and a Fortune 500 Consumer Technology company.\n\n2019\n\nIncorta raises $30M Series C funding, led by Sorenson Capital and Wipro Ventures.\n\n2021\n\nCompany expands globally, along with 200+ new hires. Incorta raises $120M Series D funding, led by Prysm Capital.\n\n2022\n\n...\n\nIncorta acquires Layout.dev, a no-code, AI application building platform that simplifies and accelerates intelligent app deployment."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/incorta",
+    "title": "Incorta — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Foster City, United States Founded 2013 Other B2B Software\n\nAbout Incorta\n\nIncorta is a technology startup that offers a smart lakehouse solution, which is essentially a data management platform that combines the best features of data lakes and data warehouses.\n\n...\n\nIncorta's business model is based on providing its clients with a platform that can integrate data from complex sources directly into various data management systems, such as ADLS for PowerBI, Synapse, Databricks, and Snowflake, or GCS for BigQuery and Databricks. This allows businesses to save time and resources on data aggregation and reshaping, and to access business-ready data for immediate use.\n\n...\n\nThis can result in significant cost savings for businesses.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 348\nOpen positions 1\nDealroom signal 86.0 /100\n\n...\n\nTotal funding $100–500M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Incorta and the history behind them.\nWorkforce by country 8 countries\n* 🇪🇬 Egypt 60%"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/62315-56",
+    "title": "Incorta 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2013\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 321\nEmployees\n\n* Latest Deal Type\n\n* Series D\n\n* Latest Deal Amount\n\n* $120M\n\n* Investors\n\n* 18\n\nIncorta General Information\n\nDescription\n\nDeveloper of a real-time analytics platform designed to aggregate large and complex business data.\n\n...\n\nContact Information\n\nWebsite\n\nwww.incorta.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 950 Tower Lane\n* Suite 1550\n* Foster City, CA 94404\n* United States\n+1 (650)\n\n\nPrimary Industry"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/press-releases/incorta-intelligence-moves-enterprise-analytics-from-dashboards-to-decisions",
+    "title": "Incorta Intelligence Moves Enterprise Analytics From Dashboards to Decisions | Press Release | Incorta",
+    "excerpts": [
+     "FOSTER CITY, Calif., June 30, 2026 — Incorta, the pioneering open data delivery platform, today announced the general availability of Incorta Intelligence, a unified decision intelligence platform\n\n...\n\nRather than stopping at insights, organizations can operationalize decisions directly where their data lives.\n\n...\n\nWhile generative AI has accelerated innovation, many organizations struggle to balance self-service AI with governance, business context, security, and cost control.\n\n...\n\nThe platform combines trusted enterprise data, AI-powered analysis, application generation, and workflow automation to transform every business user into an AI-powered analyst capable of asking questions, generating insights, building solutions, and taking action in minutes.\n\n...\n\nAvailability\n\nIncorta Intelligence, including Incorta Builder and Incorta Smart Agent, is generally available beginning June 30, 2026."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/3610041",
+    "title": "Incorta | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nIncorta’s cover photo\n\nIncorta\n\nSoftware Development\n\nFoster City, CA 80,937 followers\n\nSee jobs Follow\n* View all employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nIncorta is the first and only open data delivery platform that enables real-time analysis of live, detailed data across all systems of record—without the need for complex ETL processes. By enabling direct analysis on raw, source-identical data, Incorta provides faster, more accurate insights while removing barriers to exploration.\n\n...\n\nCompany size 201-500 employees\nHeadquarters Foster City, CA\nType Privately Held\nFounded 2013\nSpecialties Data Intelligence, Data Integration, Data Mapping, Data Preparation, Data Analytics, Data Movement, Operational Lakehouse, Data Warehousing, Oracle Connectors, SAP Connectors, and Workday Connectors"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/incorta",
+    "title": "Incorta - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "The platform allows for the integration and analysis of operational data from various enterprise systems without the need for complex ETL processes. It was founded in 2013 and is based in Foster City, California.\n\nHeadquarters Location\n\n950 Tower Lane Suite 1550\nFoster City, California, 94404,\nUnited States\n650-250-1481\nLoading...\nLoading...\n\nIncorta Patents\n\nIncorta has filed 1 patent.\npatents chart\nView Patents Chart\n* Application Date | Grant Date | Title | Related Topics | Status\n\n...\n\nIncorta Adds Governed Data Transformation for Agentic Workflows with Incorta Intelligence\nLearn more by requesting a demo\n\nIncorta Frequently Asked Questions (FAQ)\n\n* When was Incorta founded?\nIncorta was founded in 2013.\n* Where is Incorta's headquarters?\nIncorta's headquarters is located at 950 Tower Lane, Foster City.\n* What is Incorta's latest funding round?\nIncorta's latest funding round is Series D."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/support",
+    "title": "Contact Us | Incorta",
+    "excerpts": [
+     "Coming to Google Next '26? Stop by Booth #2811\nIncorta logo\nWhy Incorta\nWhy Incorta?\nCustomers Partners\nOur Platform\nOur Platform\nOverview Incorta Intelligence Incorta Connect Data Applications\nSolutions\nSolutions\nBy Industry By System By Destination By Migration\nResources\nResources\nAll Resources Incorta Blog Press Releases Demo Center Customers\nCompany\nCompany\nAbout Us Leadership Contact Us Legal\nLogin Try Incorta\n\nContact us\n\nAmericas\n\nMain Headquarters\n\n950 Tower LaneSuite 1550, Foster City, CA 94404\n+1 (650) 250-1481\nGet Directions\nMiddle East\n\nAlexandria, Egypt\n\n1 Amir Al Behar Mahmoud Hamza, Abu an Nawatir,Sidi Gaber, Alexandria Governorate 21531, Egypt\n+20 3 5224780\nGet Directions\nMiddle East\n\nNew Cairo, Egypt\n\nBlock 3E First Settlement Services Center The 1st SettlementNew Cairo, Cairo Governorate 11865, Egypt\n+20 2 2473324\nGet Directions\nHow can we help? *"
+    ]
+   },
+   {
+    "url": "http://www.incorta.com/legal-pages/global-privacy-policy",
+    "title": "Global Privacy Policy | Incorta",
+    "excerpts": [
+     "Thanks for joining us at Workday Rising! →\n\nGlobal Privacy Policy\n\nWho We Are\n\nIncorta, Inc. (“Incorta”, “we”, “us”, or “our”) is a business analytics software company headquartered in San Mateo, California, United States. We provide a unified data and analytics platform that enables organizations to connect, ingest, enrich, analyze, and visualize enterprise data in real time. Our platform is designed to help businesses simplify complex data environments and empower users to gain insights without the need for traditional data modeling or transformation.\nThis Global Privacy Notice applies to personal data collected and processed by Incorta and its affiliated entities globally, including through:\n* Our websites (e.g., www.incorta.com )\n\n...\n\n* Controlled by the customer (the data controller)\n* May include personal information of individuals known to the customer (e.g., employees, clients)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f83fe2cc6206cc05d0bf4e869790f9ec"
+ }
+}

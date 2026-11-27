@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Abacus.AI",
+  "website": "https://abacus.ai",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Abacus.AI",
+   "website": "https://abacus.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.681,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9971350716271821,
+     "canada": 0.0004022027222088821,
+     "united_kingdom": 0.00018224122520822466,
+     "germany": 9.209730141913406e-05,
+     "france": 8.975554067618817e-05,
+     "netherlands": 0.00010592649105840252,
+     "israel": 0.000743449146144168,
+     "india": 0.0002161000249511661,
+     "australia": 6.427392464034174e-05,
+     "singapore": 9.212954097567013e-05,
+     "other": 0.0005257231253758645,
+     "unknown": 0.0003510293301599354
+    },
+    "confidence": 0.9968746235932895
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0012610214203793112,
+     "51_200": 0.25067838166342093,
+     "201_1000": 0.5402557433480604,
+     "1001_plus": 0.0010165771401597981,
+     "unknown": 0.20678827642797967
+    },
+    "confidence": 0.4253196791850754
+   }
+  },
+  "usage": {
+   "input_tokens": 2689,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://dealroom.co/companies/realityengines",
+    "title": "Abacus.AI — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nAI assistants and agents for professionals and enterprises\nSan Francisco, United States Founded 2019 AI\n\nAbout Abacus.AI\n\n...\n\nThousands of AI-native businesses have been started on our platform! With over 2 million customers and several F500 Companies, we are automating white-collar work and building the AGI control center of the future.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 249\nOpen positions 22\nDealroom signal 92.8 /100\nIndustry Enterprise Software\n\n...\n\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nHeadcount 100–500 Current team size\nTotal funding $50–100M Disclosed equity funding\n\n...\n\nWorkforce by country\n🇺🇸 United States · San Francisco HQ\n🔒 Book a demo for the full country breakdown →\n\nSee Abacus.AI’s full profile on Dealroom"
+    ]
+   },
+   {
+    "url": "https://www.abacus.ai/about",
+    "title": "Abacus.AI - The World's First Super Assistant For Professionals And Enterprises.",
+    "excerpts": [
+     "We offer two products: ChatLLM for professionals and small teams and Abacus.AI Enterprise for enterprises and companies.\n\n...\n\nIt's your all-in-one AI assistant and increases individual productivity by 15% to 75%.\nAbacus.AI Enterprise is a state-of-the-art generative AI platform that combines the AI super assistant available to all your employees with an AI brain that can connect to your enterprise software systems, automate business processes, increase revenue, and be a powerful force multiplier.\n\n...\n\nAdopt the Abacus.AI super assistant today - Request an expert consultation for Abacus.AI Enterprise or sign up for ChatLLM.\nHeadquartered in San Francisco, we are backed by world-class investors including Mike Volpi (Index Ventures), Eric Schmidt (ex-CEO and Chairman of Google), Ram Shriram (board member of Google), Coatue, Khosla Ventures, Tiger Global, and others. Our talented and experienced founding team have degrees from premier universities such as Stanford, UC Berkeley, Dartmouth, and IIT, and have shipped high-profile products at Google, Amazon Web Services, and Uber."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/about?redirect_from_re=1",
+    "title": "About Abacus.AI | The AI Super Assistant for Professionals and Enterprises",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nCompany\n\nAbout Us\n\nAbacus.AI builds the state-of-the-art agentic platform for work: frontier models, autonomous agents and an organizational memory that let a company run on AI rather than merely use it.\n\n...\n\nWe work with top enterprises to create custom models that may be plugged into our state-of-the-art agentic platform. Learn more\nOur mission is simple: give every professional and every enterprise a super assistant that automates all their work.\nHeadquartered in San Francisco, Abacus.AI is backed by world-class investors including Mike Volpi (Index Ventures), Eric Schmidt (former CEO and Chairman of Google), Ram Shriram (Google board member), Coatue, Khosla Ventures, and Tiger Global. The company was founded by Google, Amazon, and Uber veterans Bindu\n\n...\n\nPrior to that, she was the CEO and co-founder of Post Intelligence, a deep-learning company that created services for social media influencers that was acquired by Uber."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/19205405",
+    "title": "Abacus.AI | LinkedIn",
+    "excerpts": [
+     "Abacus.AI’s cover photo\n\nAbacus.AI\n\nSoftware Development\n\nSan Francisco, California 215,077 followers\n\nAbacus AI is your very own AGI control center from where you can create, deploy and monitor AI agents.\n\nSee jobs Follow\n* View all 288 employees\n* Report this company\n\nAbout us\n\nAbacus AI is the world's best AI super assistant and general-purpose agent! Customers use Abacus AI as their AI control center from where they can create, deploy, and monitor AI agents.\n\n...\n\nWebsite https://abacus.ai\nExternal link for Abacus.AI\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2019\n\nLocations\n\n* Primary\n1 Sutter St\n300\nSan Francisco, California 94104, US\nGet directions\n\nEmployees at Abacus.AI\n\n* ### Arvind Sundararajan\n* ### Patrick Nussbaumer\n* ### Jose Solorzano"
+    ]
+   },
+   {
+    "url": "https://research.crustdata.com/company/abacus-ai",
+    "title": "Abacus.AI: org chart, alumni mafia and talent flow | Crustdata Research",
+    "excerpts": [
+     "Crustdata Research\nCompanies Get more Insights\n\nAbacus.AI\n\nSoftware Development San Francisco, California, United States Founded 2019 278 employees $90M raised\n\n...\n\nAbout\n\nAbacus.AI provides a platform for creating and managing AI agents that handle tasks ranging from document creation to complex decision-making.\n\n...\n\nThe company has scaled to 278 employees since its 2019 founding, with backing from investors including Coatue and Decibel Partners. Its $90M funding includes a Series C round in 2021, though recent headcount growth data is unavailable.\n\nFounders and leadership\n\nEngineering is the largest function at Abacus.AI, with 69 employees.\n\n...\n\nCareer opportunities 4.30 / 5\nSenior management 4.10 / 5\nWork-life balance 4.00 / 5\n\nFrequently asked\n\nHow many employees does Abacus.AI have?\nAbacus.AI has 278 employees as of September 2026."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/abacusai",
+    "title": "Abacus.AI | LinkedIn",
+    "excerpts": [
+     "\nAbacus.AI\n\nSoftware Development\n\nSan Francisco, California 182,870 followers\n\nAbacus AI is your very own AGI control center from where you can create, deploy and monitor AI agents.\n\nSee jobs Follow\n* Discover all 247 employees\n* Report this company\n\nAbout us\n\nAbacus AI is the world's best AI super assistant and general-purpose agent! Customers use Abacus AI as their AI control center from where they can create, deploy, and monitor AI agents.\n\n...\n\nWe are leaders in agentic research, and our state-of-the-art AI agent, Abacus AI Agent, can create entire software systems, including vibe-code SaaS apps, from agentic templates.\n\n...\n\nExternal link for Abacus.AI\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2019\n\nLocations\n\n* Primary\n1 Sutter St\n300"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/about?sa=X",
+    "title": "About Abacus.AI | The AI Super Assistant for Professionals and Enterprises",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nCompany\n\nAbout Us\n\nAbacus.AI builds the state-of-the-art agentic platform for work: frontier models, autonomous agents and an organizational memory that let a company run on AI rather than merely use it. Thousands of enterprises, including several of the Fortune 500, and 3 million professionals and small businesses run on Abacus.AI."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/about?trk=public_post-text",
+    "title": "About Abacus.AI | The AI Super Assistant for Professionals and Enterprises",
+    "excerpts": [
+     "🔥 New! ChatLLM - Abacus AI Agent\nCompany\n\nAbout Us\n\nWe're at an inflection point in the history of work, and we're building the platform that runs on the other side of it.\nAbacus.AI builds the state-of-the-art agentic platform for work: frontier models, autonomous agents and an organizational memory that let a company run on AI rather than merely use it."
+    ]
+   },
+   {
+    "url": "https://ventureloop.com/companies/abacus-ai",
+    "title": "Abacus.ai | VentureLoop Company Profile | VentureLoop",
+    "excerpts": [
+     "Abacus AI is the world’s best AI super assistant and general-purpose agent! Customers use Abacus AI as their AI control center from where they can create, deploy, and monitor AI agents. These agents can do any task from creating documents to automating workflows and complex decisions. We are leaders in agentic research, and our state-of-the-art AI agent, Abacus AI Agent, can create entire software systems, including vibe-code SaaS apps, from agentic templates. Thousands of AI-native businesses have been started on our platform! With over 2 million customers and several F500 Companies, we are automating white-collar work and building the AGI control center of the future.\n\n...\n\nOpen roles 8 8 executive roles\nHeadquarters San Francisco, California, United States abacus.ai\nVerification Verified company link Profile available\nCompany overview\n\nWhat Abacus.ai builds"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/llms-full.txt",
+    "title": "https://abacus.ai/llms-full.txt",
+    "excerpts": [
+     "Abacus.AI\n\nThe AI super assistant for professionals and enterprises. GPT-6 Astra, Opus 5.5, Fable 5.2, Gemini 4 Argon and more — 100+ AI models in one place. Or hand a task to the agent and get back a finished app, deck or report.\nBring a new product, internal tool, or entire company to life. Describe it, and Abacus builds and runs it. Our mission is simple: give every professional and every enterprise a super assistant that automates all their work.\n\nAt a glance\n\n* 1M+ customers, incl. Fortune 500s\n* 100+ AI models in one place\n* 1.5M apps built\n* SOC 2 Type 2 · HIPAA\n* Headquarters: San Francisco, CA. Founders: Bindu Reddy (CEO & Co-Founder), Arvind Sundararajan (CTO & Co-Founder).\n\nProducts\n\nCreate, run, and manage products from a single prompt. Chat, agents, apps, and media in one workspace.\n\nEvery top AI model in one assistant"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a7e9f4c4e15dc1153f00df8bea6941de"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "CompanyCam",
+  "website": "https://companycam.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CompanyCam",
+   "website": "https://companycam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.803,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996319674152166
+   }
+  },
+  "usage": {
+   "input_tokens": 4448,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.companycam.com/",
+    "title": "Trust Center - CompanyCam",
+    "excerpts": [
+     "CompanyCam logo Opens in new tab\n|\nCompanyCam's Trust Center\nSubscribe to updates Request access\n\nCompanyCam\n\nsecurity@companycam.com\nPrivacy Policy Opens in new tab\nOverview Resources Subprocessors FAQ Updates\nAt CompanyCam, we help contractors build trust with their customers through honesty and transparency—and we approach our own customer relationships the exact same way. We’re committed to clearly communicating how we keep your data safe and secure, backed by independent, third-party audits.\nProtecting your data is our top priority. We follow industry-leading best practices, maintain rigorous security standards, and stay proactive in compliance so you can have peace of mind.\nBelow, you'll find our latest SOC 2 Type 2 report, real-time monitoring of our security controls, answers to frequently asked questions, and clear documentation outlining exactly how we handle and protect your information. We regularly update our Trust Center to ensure you always have access to the most current information about our security and compliance practices.\nIf you have questions or need help, please don’t hesitate to reach out to us using the contact email provided below.\n\nCompliance\n\nSOC 2\nGDPR\nCCPA\nData Privacy Framework\n\nResources\n\nView all\nPenetration Test - 2025 Report Summary\nCompanyCam SOC 2 Type 2 Report 2026.pdf\n\nSubprocessors\n\nView all\nAmazon Web Services • Cloud server\nUnited States\nLogo for MongoDB\nMongoDB • Data Storage and Processing\nUnited States\nSnowflake • Data storage\nUnited States\nFivetran • Infrastructure\nUnited States\n\nFAQ\n\nView all\n\nWhat encryption standard does CompanyCam use to protect user data?\n\nWhere are CompanyCam's servers located?\n\nWhat data does CompanyCam collect?\n\nDoes CompanyCam offer AI functionality within our product?\n\nUpdates\n\nView all\n\nNGINX2Root (CVE-2026-123007)\n\nSecurity\n· Published Fri, Nov 20, 2026\nCompanyCam is aware of the NGINX security advisories published on November 18, 2026, which address ten vulnerabilities in the NGINX web server, including CVE-2026-123007 (“NGINX2Root”). Our review found that the affected features were not enabled on CompanyCam’s NGINX deployments, so these vulnerabilities were not reachable in our production environment. As a precaution, CompanyCam upgraded its production systems to a patched NGINX version on November 19, 2026, the day after public disclosure. Our third-party hosting providers have each confirmed that the sites they operate for CompanyCam are patched or were not affected. No customer action is required.\nRead more Read more about NGINX2Root (CVE-2026-123007)"
+    ]
+   },
+   {
+    "url": "https://companycam.com/trust-center",
+    "title": "CompanyCam Trust Center | Security & Compliance | CompanyCam",
+    "excerpts": [
+     "Tough security built for tough jobs.\n\nCompanyCam’s expert-verified security is designed to safeguard project photos and sensitive data.\nView Trust Center\nSOC 2 Type II certified security GDPR compliant data protection CCPA compliant privacy standards Data Privacy Framework certified\n\nEnterprise-Grade Security\n\nBuilt to Protect\n\nSecurity isn’t just an add-on—it’s how we’re built. CompanyCam is SOC 2 Type II certified, GDPR and CCPA compliant, and undergoes annual third-party penetration testing. Our vendor management program ensures every partner in our ecosystem meets the same rigorous standards.\n\nCertifications and Standards\n\n* SOC 2 Type II certified\n* GDPR & CCPA Compliant\n* Annual third-party penetration test\n* Vendor security reviews across all integrations\n\nYour Data, Your Control\n\nWe protect what matters most—your photos, documents, and project details. Your data is encrypted at rest and in transit, hosted exclusively on US-based AWS servers, and accessible only to authorized users.\n\nData Protection\n\n* Encryption at rest and in transit\n* Hosted on AWS infrastructure inside the United States\n* Strict access controls and permissions\n* Data never shared without business consent\n* Document data download and retention policies\n\nReliability and Transparency\n\nYou need security that works as hard as you do. Our infrastructure is monitored 24/7 for performance, and uptime history is publicly available. Transparency is part of our commitment to building trust.\nView Status Center\n\nMonitoring and Tracking\n\n* Continuous monitoring and alerting\n* Real-time infrastructure monitoring\n* Public status and incident history\nEnterprise security features and compliance monitoring\n\nSee security up close\n\nNeed the technical breakdown? Check out detailed security documentation, security FAQs, and the latest compliance reports.\nView Trust Center\n\nSecurity FAQ\n\n* ### Is CompanyCam SOC 2 Type II certified?\nYes. CompanyCam maintains active SOC 2 Type II certification, verified through annual third-party audits.\n* ### Where is CompanyCam data stored?\nAll data is hosted on US-based AWS infrastructure, encrypted at rest and in transit.\n* ### Does CompanyCam comply with GDPR and CCPA?\nYes. CompanyCam complies with GDPR and CCPA, ensuring users can access, delete, or control their data as required by law.\n* ### Does CompanyCam perform regular security testing?\nYes. Our systems undergo annual penetration testing and continuous internal reviews to identify and resolve potential vulnerabilities.\n\nTry CompanyCam today.\n\nEasy rollout. Secure from day one.\nStart a Free Trial Book a Call\nReviewed by CompanyCam’s Information Security Team Last reviewed: November 2025\nCompanyCam helps contractors build trust with their crews and customers through photo documentation. We make it easy to keep everyone on the same page with an actively growing list of features and integrations.\n* support@companycam.com\n* press@companycam.com\n\nProduct"
+    ]
+   },
+   {
+    "url": "https://trust.companycam.com/faq",
+    "title": "Trust Center - CompanyCam",
+    "excerpts": [
+     "trust.companycam.com/faq?s=g3hdts2kk2h4u9a19x72kr\nHow does CompanyCam review its third-party vendors?\nCompanyCam carefully evaluates each vendor to ensure they meet our security and compliance standards. This process includes reviewing relevant certifications (such as SOC 2 or ISO 27001) or requiring the completion of a security assessment questionnaire. Our most critical vendors are re-evaluated annually to confirm they continue to uphold these standards.\ntrust.companycam.com/faq?s=blpt912hg2aobpaou7pdg\nDoes CompanyCam conduct penetration tests?\nYes. CompanyCam engages a qualified third-party security firm to perform an annual penetration test of the product. These tests validate our security controls and help us continuously improve. A high-level summary of the most recent assessment is available in this Trust Center.\ntrust.companycam.com/faq?s=70cfba432vcqu7flb8byf\nWhat compliance frameworks is CompanyCam compliant with?\nCompanyCam maintains compliance with industry-recognized frameworks to demonstrate our commitment to security and privacy. We are SOC 2 Type II certified and comply with applicable data protection laws such as GDPR and CCPA/CPRA. These frameworks help ensure we meet high standards of security, availability, and confidentiality for our customers.\ntrust.companycam.com/faq?s=fjmn8v2d4r16341w4cs52g\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://companycam.com/resources/blog/companycam-pricing-plan-overview",
+    "title": "CompanyCam Pricing Plan Overview: Tools to… | CompanyCam Blog",
+    "excerpts": [
+     "* Single Sign-On (SSO): Let your team log in to CompanyCam using your company’s existing credentials so there’s one less password to manage and IT stays in control of access.\n* Custom Implementation: Work with CompanyCam’s team to configure the platform around your specific workflows, integrations, and business requirements so you’re up and running the right way from day one.\n* VIP Priority Support: Get direct access to dedicated support so any issues get resolved fast and your team never loses time waiting in a queue when something needs attention.\n* Security: CompanyCam is SOC 2 Type II Certified and built to meet GDPR and CCPA compliance standards, so you can trust that your project data, customer information, and internal workflows stay secure and properly managed.\nCompany Cam Icon White\nKeep every job on track.\nRun every job with clarity and confidence using CompanyCam.\nBook a Demo"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/companycam/",
+    "title": "CompanyCam Trust Center Profile: SOC 2 and 12 Subprocessors",
+    "excerpts": [
+     "* Contact\nTrust Center Directory / CompanyCam\n\nCompanyCam\n\nCompanyCam publicly advertises 4 compliance frameworks through a trust center hosted by Vanta.\nVertical SaaS\n4\nAdvertised frameworks\nVanta\nTrust center platform\nDecember 2014\nFirst observed\nCapture work, track job progress, and stay connected from the field to the office with photo documentation and AI tools that keep work moving.\nSummary from the company’s website.\nBuilding your own compliance program?\nGet help\nSynergetic Solutions is independent of CompanyCam. This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n* CCPA\nPublicly advertised on the organization’s trust center.\n* EU-US DPF\nPublicly advertised on the organization’s trust center.\n\nPublic security hygiene\n\nFour public signals on companycam.com, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n* ✓ security.txt : a contact file at /.well-known/security.txt\n* ✓ SPF : an SPF record on the domain\n* ✓ DMARC enforced : policy p=quarantine\n* ✗ DNSSEC : signed zone\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nPublished controls\n\nControls CompanyCam chose to publish on its trust center . A published list is the organization's own selection; it is not a statement of coverage.\n76\nControls published\n0\nMarked passing by the platform\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nCompliance timeline\n\n1. December 2014\nCompany domain first observed in public web archives (trust center capture not found)\n2. November 3, 2026\nPosture last observed by Trust Center Directory\n\nSubprocessors\n\nCompanyCam discloses 12 third-party subprocessors on its trust center.\nCloud infrastructure on the list:\n* Amazon Web Services\n* Google Cloud\n83% chain trust: 10 of 12 disclosed subprocessors are themselves in the Trust Center Directory.\nThe rest of the subprocessor list, with purpose, location and AI-provider flags, and the dependency graph across the index are part of the directory's enriched dataset. Contact us for access.\nGet the full subprocessor list for CompanyCam over x402, with no account: request GET /api/trust/companycam/enriched from an x402 client. Priced per request via x402 (USDC on Base); the current price is in the 402 response.\nBuy the dataset : every profile in the directory, with full subprocessor lists, as a licensed bulk export.\n\nAbout this data\n\nThe Trust Center Directory reports only what organizations publicly advertise. A missing framework here means no public claim was observed as of November 3, 2026; it never means an organization is non-compliant. Request a correction ; corrections are verified against public evidence. Read the full methodology .\n\nLinks\n\n* Website →\n* Trust center →\n* BuiltWith profile →\n* More on Vanta →\n* Request a correction →\n\nFacts\n\nDomain companycam.com\nSegment Vertical SaaS\nTrust center platform Vanta\nTrust center first observed December 2014\nTrust center access Public\nSecurity hygiene 3/4\nData as of November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://companycam.com/who-we-serve/enterprise-business",
+    "title": "Who We Serve: Enterprise Teams | CompanyCam",
+    "excerpts": [
+     "Protect Your Business from Liabilities\n\nProve work completion—from safety and compliance regulations to customer complaints, always have the proof you need to protect your business.\nTIME-STAMPED PHOTOS\nPROOF OF WORK\nCompanyCam security\n\nTough security\n\nbuilt for tough jobs.\nCompanyCam’s expert-verified security is designed to safeguard project photos and sensitive data.\nView Trust Center\nSOC 2 Type II certified security GDPR compliant data protection CCPA compliant privacy standards Data Privacy Framework certified\n\nIntegrate with Your Other Tech\n\nWith over 50 direct integrations, adding CompanyCam into your current workflow is easy.\nSee All Integrations\nHubspot\nJobnimbus\nRoofr\nZapier\nHands-On Implementation\nGet dedicated onboarding so you and your team can hit the ground running.\nPriority Support\nGet access to a priority support email and phone number, as well as in-app chat support."
+    ]
+   },
+   {
+    "url": "https://app.vanta.com/companycam.com/trust/0y0s0adlv9iacaua93f4i",
+    "title": "Trust Center - CompanyCam",
+    "excerpts": [
+     "CompanyCam logo Opens in new tab\n|\nCompanyCam's Trust Center\nRequest access\n\nCompanyCam\n\nsecurity@companycam.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors FAQ\nAt CompanyCam, we help contractors build trust with their customers through honesty and transparency—and we approach our own customer relationships the exact same way. We’re committed to clearly communicating how we keep your data safe and secure, backed by independent, third-party audits.\nProtecting your data is our top priority. We follow industry-leading best practices, maintain rigorous security standards, and stay proactive in compliance so you can have peace of mind.\nBelow, you'll find our latest SOC 2 Type 2 report, real-time monitoring of our security controls, answers to frequently asked questions, and clear documentation outlining exactly how we handle and protect your information. We regularly update our Trust Center to ensure you always have access to the most current information about our security and compliance practices.\nIf you have questions or need help, please don’t hesitate to reach out to us using the contact email provided below.\n\nCompliance\n\nSOC 2\nGDPR\nCCPA\nData Privacy Framework\n\nResources\n\nView all\nPenetration Test - 2025 Report Summary\nCompanyCam SOC 2 Type 2 Report 2026.pdf\n\nControls\n\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Encryption key access restricted\n* Unique account authentication enforced\nView 18 more Infrastructure security controls\n### Organizational security\n* Asset disposal procedures utilized\n* Production inventory maintained\n* Portable media encrypted\nView 11 more Organizational security controls\n### Product security\n* Data encryption utilized\n* Control self-assessments conducted\n* Penetration testing performed\nView 1 more Product security control\n### Internal security procedures\n* Continuity and Disaster Recovery plans established\n* Continuity and Disaster Recovery plans tested\n* Cybersecurity insurance maintained\nView 31 more Internal security procedures controls\n### Data and privacy\n* Data retention procedures established\n* Data classification policy established\n* Customer data deleted upon request\n\nSubprocessors\n\nView all\nAmazon Web Services\n•\nCloud Infrastructure\nUS\nLogo for MongoDB\nMongoDB\n•\nData storage and processing\nUS\nSnowflake\n•\nData analytics\nUS\nLogo for Snowplow\nSnowplow\n•\nData analytics\nUS\n\nFAQ\n\nView all\n\nWhat encryption standard does CompanyCam use to protect user data?"
+    ]
+   },
+   {
+    "url": "https://companycam.com/?source=himalayas.app",
+    "title": "CompanyCam | How Field Work Moves Forward",
+    "excerpts": [
+     "- [Download App](companycam.com/download)\nLogin\nSign Up\ntwo men working on a roofing project\n\nHow field work moves forward.\n\nTake photos, track progress, and collaborate on tasks with job site management tools and AI shortcuts for every phase of any project.\nStart a Free Trial Book a Call\nApp Store logo 4.8 star icon 25,000 App Store Reviews Google Play logo 4.8 star icon 6,700 Google Play Reviews\n1. Dollare Symbol Icon\nNo more expensive delays\n2. Chat Icon\nNo more miscommunications\n* Calendar Icon\nNo more chasing down project updates\n\nBuilt for the job,\n\nfrom start to finish.\nFrom first walkthrough to final payment—CompanyCam tools do it all.\nCapture every project detail.\nTake job site photos and videos, and use AI to add even more context with just your voice. Keep it all organized with unlimited cloud-based storage.\nTrack progress in real time."
+    ]
+   },
+   {
+    "url": "http://companycam.com/",
+    "title": "CompanyCam | How Field Work Moves Forward",
+    "excerpts": [
+     "How field work moves forward.\n\nTake photos, track progress, and collaborate on tasks with job site management tools and AI shortcuts for every phase of any project.\nStart a Free Trial Book a Call\nApp Store logo 4.8 star icon 25,000 App Store Reviews Google Play logo 4.8 star icon 6,700 Google Play Reviews\n1. Dollare Symbol Icon\nNo more expensive delays\n2. Chat Icon\nNo more miscommunications\n* Calendar Icon\nNo more chasing down project updates\n\nBuilt for the job,\n\nfrom start to finish.\nFrom first walkthrough to final payment—CompanyCam tools do it all.\nCapture every project detail.\nTake job site photos and videos, and use AI to add even more context with just your voice. Keep it all organized with unlimited cloud-based storage.\nTrack progress in real time.\nKeep a close eye on your projects and what your team is doing with a steady flow of photos, updates, checklists, and reports coming straight from the field.\nAutomate day-to-day operations.\nUse field-ready AI tools, 60+ integrations, and straightforward processes to make your daily tasks easier than ever. Build reports, collect signatures, and get paid, all without the hassle.\n\n...\n\n* Pricing\n* Referrals\n* System Status\n\nLearn\n\n* Resource Hub\n* Classes\n* Demo\n* Help Center\n* Centro de Ayuda\n* FAQ\n* Partners\n\nAbout\n\n* Our Story\n* Careers\n* Legal\n* Trust Center\n* Press\n* * ©2026\n* CompanyCam | Terms & Conditions | Privacy Notice | Cookie Policy\n* Cookie Preferences | Do Not Sell or Share My Personal Information | Notice at Collection\n*"
+    ]
+   },
+   {
+    "url": "https://companycam.com/about",
+    "title": "About CompanyCam | Connecting Field + Office Teams",
+    "excerpts": [
+     "ABOUT COMPANYCAM\n\nWe’re not like the other apps.\n\nThe #1 visual-first job site documentation app\n\nwas built by real contractors.\n\nCo Cam Hero 2x\n\nLet’s Go Back to the Beginning\n\nCompanyCam’s success story started in a hipster coffee shop in Silicon Valley. Wait, no, we’re not one of those apps. CompanyCam is an app built for contractors, and our story started the only place it could’ve — on a roof.\nCompanyCam’s CEO Luke was born into the contractor life. As a member of the Hansen family, he was also an employee of the Hansen family roofing business. While they were roofing houses and trying to keep everything organized, taking photos became an important part of their process. The more photos they took, the harder it was to keep them organized.\nLuke set out to find a solution for their photo issues, but he came up empty-handed. That’s when the Hansens decided to build their own app. How hard could it be?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_05e9e44476491c477adfd7043bd12f46"
+ }
+}

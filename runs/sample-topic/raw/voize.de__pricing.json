@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "voize",
+  "website": "https://voize.de",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "voize",
+   "website": "https://voize.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:05-05:00",
+ "http_status": 200,
+ "latency_s": 0.479,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.323005236524176
+   }
+  },
+  "usage": {
+   "input_tokens": 2760,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://voize.de/us/preise",
+    "title": "voize Preise & Refinanzierung | Pflegesoftware Kosten",
+    "excerpts": [
+     "DE\nFR\n* \nBook a demo\nWeicher Farbverlauf mit Blau- und Beigetönen.\nvoize preise\n\nInvestition in tragfähige Pflege\n\nvoize ist keine zusätzliche Software.\n\n...\n\nÄltere Frau sitzt am Klavier und lächelt einen Mann an, der sich zu ihr dreht.\nrefinanzierung\n\nvoize finanziert sich oft selbst.\n\nVier anerkannte Wege, wie Einrichtungen die Investition über bestehende Budgets abbilden – ohne neue Mittel beantragen zu müssen.\nWichtigster Hebel – Weg 01\n\n...\n\nSanfter Farbverlauf von Blau links zu Orange rechts mit weißem Übergang in der Mitte.\nDemo anfordern\nJetzt sprechen statt tippen.\nKostenlose Demo vereinbaren\nDE +49 30 91735702\n\n...\n\nBeobachtungen jederzeit einsprechen, statt später am PC abtippen. voize erkennt Teilhabeziele, Maßnahmen und erstellt vollständige Einträge direkt ins Dokusystem."
+    ]
+   },
+   {
+    "url": "https://www.voize.de/",
+    "title": "voize – KI-Sprachassistent für Pflegedokumentation",
+    "excerpts": [
+     "New voice, same voize.\nLearn more\n\nDoku einfach sprechen\n\nvoize erstellt automatisch die richtige Dokumentation im bestehenden System.\nKostenlose Demo vereinbaren Referenzen entdecken\n\nDoku frisst Zeit – Zeit, die in der Pflege fehlt.\n\nWenig Zeit?\nPflegekräfte sparen bis zu 30% Dokuzeit pro Schicht dank voize, das ergab eine Studie mit der Charité\nLückenhafte Doku?\nMit voize wird in Echtzeit dokumentiert und alles, einheitlich, in die bestehenden Dokusysteme übertragen.\nMitarbeiter-fluktuation?\nPflegekräfte lieben voize, weil es ihnen den Rücken frei hält.\n\n...\n\nMithilfe einer Schnittstelle werden alle Informationen in das bestehende System integriert.\nKostenlose Demo vereinbaren\nIhr Bestandssystem ist nicht dabei? Zusätzliche Integrationen anfragen\n\nEntdecke voize\n\n...\n\nProbieren Sie voize und gewinnen Sie Zeit für das Wesentliche.\nKostenlose Demo vereinbaren +49 30 91735702\nANWENDUNGEN\nStationäre Pflege Ambulante Pflege Eingliederungshilfe Pflege im Klinikum"
+    ]
+   },
+   {
+    "url": "https://en.voize.de/",
+    "title": "voize – AI Companion for Nurses",
+    "excerpts": [
+     "voize was developed from the ground up together with caregivers in order to provide optimal support in the hectic daily care routine.\n\nMobile care assistant\n\nWith voize, you can not only record documentation, but always have complete care planning, master data, and historical history of reports and vital signs right in your pocket. voize helps with needs-based care.\nProduct Mockup: Shows list of residents in a care facility\n\nDocumentation directly with the care\n\n...\n\nProduct Mockup: Shows documentation process in nursing care\n\nWound doc with photos\n\nThe wound history can be created directly with wound photo from the smartphone.\nProduct Mockup: Shows wound documentation feature\n\nMedication plan\n\nThe integrated medication plan makes it possible to check this directly during doctor visits.\nProduct Mockup: Medication Plan\n\nSupport in case of emergency"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/voize",
+    "title": "voize: We build the AI companion for nurses, to create time for care. | Y Combinator",
+    "excerpts": [
+     "We build the AI companion for nurses, to create time for care.\nWinter 2022\nActive\nMachine Learning Speech Recognition Healthcare NLP\nCompany\nJobs 0\nNews\nhttps://voize.de/\n\n...\n\nToday, that time is lost to admin work that pulls nurses away from what matters most: people. We’re changing that by building the AI companion that frees nurses from admin, giving them back up to 30% of time. We don’t replace humans - we support and amplify their impact. Today, 1,500+ care facilities trust voize, and over 100,000 nurses rely on our AI companion** to ease their daily workload. Our mission is backed with a $50M Series A funding led by Balderton Capital, with support from HV Capital, Y Combinator and other leading VCs.\nActive Founders\nFabio Schmidberger\nFabio Schmidberger\n\n...\n\nVoize raises $50 million Series A for AI nurse scribing\nNov 17, 2025\nVoize raises $9M to streamline healthcare admin with AI - Tech.eu"
+    ]
+   },
+   {
+    "url": "https://lemstudio.co/yc-companies/voize-25691/pricing",
+    "title": "voize pricing (2026): what it costs and how to check",
+    "excerpts": [
+     "* Company Intelligence\nBack to voize\n\nvoize pricing\n\nTL;DR: voize does not publish a price list we can verify, which is normal for B2B at this stage. Below: what we can confirm, how to get a real quote, and comparable tools to benchmark the number against.\n\nDoes voize publish its pricing?\n\nNot in any source we can verify. voize is a Y Combinator-backed B2B from the Winter 2022 batch, and companies at this stage usually quote per customer rather than publish rate cards. We will not guess at a number — anything quoted elsewhere without a source is guesswork too.\n\nHow to get an accurate voize quote\n\n1. Ask for pricing at your actual volume, not the headline tier — per-seat and usage pricing diverge fast.\n2. Ask what happens at renewal. Uplift caps matter more than the first-year discount.\n3. Get onboarding, migration and support costs in writing separately.\n4. Ask for a month-to-month option. If it does not exist, that tells you about the annual price.\n5."
+    ]
+   },
+   {
+    "url": "https://caritas-digital.de/landing/voize",
+    "title": "Neuer Rahmenvertrag: Sprachdokumentation mit VOIZE",
+    "excerpts": [
+     "Der Deutsche Caritasverband e.V. hat für alle Mitgliedsorganisationen einen Rahmenvertrag mit voize ausgehandelt.\n\n...\n\nFür Systeme, die oben nicht genannt sind, prüft voize die Anbindung im Einzelfall. Nach Angaben von voize bestehen bereits über 20 Anbindungen an andere Systeme.\n\n...\n\n* E-Mail | claudia.neuz@caritas.de\nNachricht senden\n\nFragen zum Rahmenvertrag mit voize\n\nBei inhaltlichen und technischen Fragen zur Sprachdokumentationssoftware ist Dean Schröter von voize der direkte Ansprechpartner.\n\n...\n\nIm Gespräch zwischen Euch und voize wird geklärt, wie viele Geräte benötigt werden. Die Anzahl wird mit dem aktuellen Preis der von voize empfohlenen Geräte (Geräteempfehlung) multipliziert.\n\n...\n\nHat sich das Preismodell von voize geändert? Ja. Nach unserem Kenntnisstand hat voize Anfang 2026 von „Anzahl der Mitarbeitenden und Geräte“ auf „Anzahl der Bewohner:innen“ umgestellt."
+    ]
+   },
+   {
+    "url": "http://www.voize.de/impressum",
+    "title": "Impressum | voize GmbH",
+    "excerpts": [
+     "h222\n* Produkt\nLösungen\n* Altenpflege\n* Krankenhäuser\n* Ambulante Pflege\n* Eingliederungshilfe\nAnwendung\n* Intelligente SIS\n* Schichtübergabe\n* Smarte Pflegeplanung\n\n...\n\n20.11.2025 5 Min Lesedauer\nInterviews\n\nWarum parallele Veränderungen in der Pflege gut funktionieren\n\n16.02.2026 6 Min Lesedauer\nInterviews\n\n...\n\nMenschen sitzen in einem Meetingraum und lachen während einer Besprechung.\n* \nDemo vereinbaren\nMeta Info\n\nImpressum\n\nName und Anschrift\n\nvoize GmbH  Fabio Schmidberger  Dircksenstraße 47  10178 Berlin\n\n‍\n\nRegistrierung\nAmtsgericht Potsdam  HRB 33938\n\nUmsatzsteuer-ID\n\nUSt-IdNr: DE330586102\n\nGeschäftsführung\n\nFabio Schmidberger, Erik Ziegler und Marcel Schmidberger\n\nKontakt\n\ninfo@voize.de\n\nFooter\n\nFür Pflege gemacht.\nNewsletter"
+    ]
+   },
+   {
+    "url": "https://trust.voize.ai/faq?s=wzv3avaae50fr5npw5mtrn",
+    "title": "Trust Center - voize",
+    "excerpts": [
+     "voize is the AI standard for care documentation and care planning — care workers speak, voize structures and thinks along, the care worker confirms. For those who care.\ndatenschutz@voize.de\n\n...\n\n[EN] Is voize HIPAA compliant, and do you sign a Business Associate Agreement (BAA)? Copy link for FAQ: [EN] Is voize HIPAA compliant, and do you sign a Business Associate Agreement (BAA)?\n\nAll FAQs\n\n...\n\n[EN] Do you sign a Data Processing Agreement?\nYes. We provide a standard Data Processing Agreement (Auftragsverarbeitungsvertrag, AVV) under Art. 28 GDPR with every customer contract. Our AVV is publicly available at voize.de/avv. It is structured around the modules a customer actually uses (core on-device, hosted text inference, hosted audio transcription, optional KI-Learning) and includes: - Annex 1: Subject matter, nature, purpose, and protection level of the processing, with a per-module description and a reference to the current sub-processor list at voize.de/unterauftragnehmer."
+    ]
+   },
+   {
+    "url": "http://voize.de/us",
+    "title": "voize – AI Companion for Nurses",
+    "excerpts": [
+     "A nurse looks at a smartphone in a corridor and illustrates how to use the VOIZE app for digital care documentation.\nStep 1\n\nAll your patients, at a glance.\n\nLog into voize on your mobile device. Residents’ profiles, care plans, medications, and tasks are all quickly accessible in an intuitive interface. Step 2\n\nSpeak naturally,\n\nvoize documents as you work.\nPatient names are recognized, care notes and data points are structured, and documentation is comprehensive. Step 3\n\nReview and approve.\n\nNurses stay in control.\n\n...\n\nOffline capabilities\nName recognition\nEHR synchronization\nReal-time sync\nGrammar correction\n\nNatural speech becomes structured documentation.\n\nvoize is more than just a scribe. Caregivers speech becomes structured, compliant documentation categorized into relevant forms, such as vital signs, fluid intake, and care reports.\nFrom the floor"
+    ]
+   },
+   {
+    "url": "https://www.voize.de/blog/series-a-funding",
+    "title": "voize sichert sich 50 Mio. US-Dollar Series A – KI-Dokumentation für die Pflege",
+    "excerpts": [
+     "50 Mio US Dollar um Pflege von Bürokratie zu befreien – voize schließt erfolgreich die Series-A Finanzierungsrunde ab\n\nvoize hat eine Series-A-Finanzierung über $50 Mio.\n\n...\n\nTitelbild zur Pressemitteilung über die Series-A-Finanzierungsrunde von voize.\nWir bei voize haben ein Ziel: Pflegekräfte von Bürokratie zu befreien – damit sie wieder Zeit für das haben, was wirklich zählt – Menschen.\n\n...\n\nWarum kann man das nicht einfach per Sprache erledigen?\nAus dieser Idee entstand voize – und daraus eine Bewegung für mehr Menschlichkeit in der Pflege.\n\nKI, die Pflege wirklich versteht\n\nvoize setzt auf eine eigene, domänenspezifische KI , entwickelt speziell für den Pflegealltag.\n\n...\n\nIm Gegensatz zu vielen anderen Anbietern basiert voize nicht auf generischen Large Language Models wie ChatGPT oder anderen Cloud-KIs. Stattdessen haben wir ein eigenes Sprachmodell entwickelt, das auf reale Pflegeprozesse trainiert ist – sicher, erklärbar und praxiserprobt."
+    ]
+   }
+  ],
+  "decision_id": "decisions_86d9e9c187b482fe07d70e11ae5d3b06"
+ }
+}

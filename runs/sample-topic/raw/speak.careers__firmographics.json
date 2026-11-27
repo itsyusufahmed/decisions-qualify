@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Speak_",
+  "website": "https://speak.careers",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Speak_",
+   "website": "https://speak.careers",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.601,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9883057899073407,
+     "canada": 0.0007724327666763964,
+     "united_kingdom": 0.0003724576559123814,
+     "germany": 0.00020905577410773476,
+     "france": 0.00016965021752626903,
+     "netherlands": 0.0008494686548780711,
+     "israel": 0.00046817899776655035,
+     "india": 0.00016353609922696623,
+     "australia": 0.00018437164554276197,
+     "singapore": 0.0001421830666442238,
+     "other": 0.004955060524371543,
+     "unknown": 0.0034078146900061975
+    },
+    "confidence": 0.9872426798989172
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9164122426260236,
+     "51_200": 0.06087015459940319,
+     "201_1000": 0.0027412213510516403,
+     "1001_plus": 0.0008439055828798104,
+     "unknown": 0.01913247584064205
+    },
+    "confidence": 0.8955153032825294
+   }
+  },
+  "usage": {
+   "input_tokens": 5001,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/speakcareers",
+    "title": "Speak_ | LinkedIn",
+    "excerpts": [
+     "Speak_\n\nSoftware Development\n\nBoulder, Colorado 21,552 followers\n\nAI Resume Screening Software: Speak_ is your AI recruiting assistant that finds top applicants in your ATS.\n\nSee alumni Follow\n* View all open jobs\n* View all 18 employees\n* Report this school\n* Overview\n* Alumni\n\nAbout us\n\nAI Resume Screening Software: Speak_ is your AI recruiting assistant that finds top applicants in your ATS.\nWebsite speak.careers/\nExternal link for Speak_\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Boulder, Colorado\nType Privately Held\nFounded 2021\n\nLocations\n\n* Primary\n1564 North St\nBoulder, Colorado 80304, US\nGet directions\n\nEmployees at Speak_\n\n* ### Glenn Flores\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 18 employees at Speak_\n\nSign in\n\n...\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nUpdates\n\n* \nSpeak_\n21,552 followers\n11mo"
+    ]
+   },
+   {
+    "url": "https://speak.com/careers",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Our Mission\n\nTo reinvent the way people learn, starting with language.\n\nSpeak makes language learning apps that help you get real conversational practice without needing a live tutor on the other end.\nView open roles\nOur Story\nWe believe that learning a language is one of the most life-changing and life-improving skills a person can acquire. It enables you to connect with new cultures, improve your economic condition, and generally live a richer life.\n\n...\n\nTraction\nWe've quickly grown to become the #1 English app in our first market, South Korea, and now serve hundreds of thousands of subscribers in over 30 countries\nInvestment\nWe've thoughtfully raised over $150m from leading institutions like Accel, OpenAI Startup Fund, and Founders Fund, and individual investors including Sam Altman, Peter Thiel, and Lachy Groom.\nPeople\nTeam of 130 people across offices in San Francisco, Seoul, Tokyo, Taipei, and Ljubljana, with backgrounds at companies like Meta, Google, Doordash, Block, and Dropbox.\nFounders\nFounders have previous exits in the education space, including Flashcards+ (#1 education app, acquired by Chegg).\nOpen roles\n\nLife at Speak— \n\nA global family\nSpeak Seoul\nOur office in Korea is in Seongsu, \"The Brooklyn of Seoul.\" This is where our marketing and ops teams work their magic.\n\n...\n\nS t a r t l e a r n i n g a n e w l a n g u a g e t o d a y .\n\nGet started for free\n© 2026 Speakeasy Labs, Inc. All rights reserved\nThis website uses cookies to ensure you get the best experience on our website. Learn More\nManage Cookies\nDecline Allow All Dismiss Banner\nClose\nCookie Preferences\nThis website uses the following types of services. Learn more from our Cookie Policy ."
+    ]
+   },
+   {
+    "url": "http://speak.com/careers?ashby_jid=e91eb4bc-93bf-4e3a-b7c9-4a2f506df43f",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Our Mission\n\nTo reinvent the way people learn, starting with language.\n\nSpeak makes language learning apps that help you get real conversational practice without needing a live tutor on the other end.\nView open roles\nOur Story\nWe believe that learning a language is one of the most life-changing and life-improving skills a person can acquire. It enables you to connect with new cultures, improve your economic condition, and generally live a richer life.\n\n...\n\nGet started for free\n© 2026 Speakeasy Labs, Inc. All rights reserved\nClose\nCookie Preferences\nThis website uses the following types of services. Learn more from our Cookie Policy .\nStrictly Necessary\nAlways Active\nStrictly Necessary cookies are absolutely necessary for core functions such as navigating the page or accessing secure areas. The website cannot function properly without these cookies."
+    ]
+   },
+   {
+    "url": "https://www.speak.com/careers?ashby_jid=91e2f881-d4ee-44ac-84f1-632c2f53cfac",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Our Mission\n\nTo reinvent the way people learn, starting with language.\n\nSpeak makes language learning apps that help you get real conversational practice without needing a live tutor on the other end.\nView open roles\nOur Story\nWe believe that learning a language is one of the most life-changing and life-improving skills a person can acquire. It enables you to connect with new cultures, improve your economic condition, and generally live a richer life.\n\n...\n\nA global family\nSpeak Seoul\nOur office in Korea is in Seongsu, \"The Brooklyn of Seoul.\" This is where our marketing and ops teams work their magic.\nSpeak Ljubljana\nWe have an engineering office in the city center of Ljubljana, the product and design team flies in often to collaborate out there!\nSpeak San Francisco\nSpeak started in San Francisco, and today the U.S team works out of a sunny penthouse office in Jackson Square.\nPet friendly\nLumie is our official company dog, and our #pets slack channel features over 100 pictures of our various dogs, cats, and bunnies.\nAnnual offsites\nWe take swag, and happy hours very seriously here in the Speak community.\n\n...\n\nBenefits\nWe offer all the standard benefits you'd expect at a tech startup, along with stipends for wellness and language learning!\nIn addition, team members are encouraged to travel between offices and we also host an annual company offsite.\nCompetitive salary and equity\nComprehensive medical, dental, and vision insurance\nUnlimited PTO\nParental leave\n401(k)\nMonthly wellness stipend\nMonthly language learning stipend\n\nOpen Roles\n\nAny questions or want to chat?\nShoot us a note!\njobs@speak.com\n\nStart learning a new language today.\n\nGet started for free\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "https://www.speak.com/careers?ashby_jid=9fe4ab05-3871-4f3f-bed2-3b97bf9b077c",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "People\nTeam of 130 people across offices in San Francisco, Seoul, Tokyo, Taipei, and Ljubljana, with backgrounds at companies like Meta, Google, Doordash, Block, and Dropbox.\nFounders\nFounders have previous exits in the education space, including Flashcards+ (#1 education app, acquired by Chegg).\nOpen roles\n\nLife at Speak— \n\nA global family\nSpeak Seoul\nOur office in Korea is in Seongsu, \"The Brooklyn of Seoul.\" This is where our marketing and ops teams work their magic.\nSpeak Ljubljana\nWe have an engineering office in the city center of Ljubljana, the product and design team flies in often to collaborate out there!\nSpeak San Francisco\nSpeak started in San Francisco, and today the U.S team works out of a sunny penthouse office in Jackson Square.\nPet friendly\nLumie is our official company dog, and our #pets slack channel features over 100 pictures of our various dogs, cats, and bunnies.\nAnnual offsites\nWe take swag, and happy hours very seriously here in the Speak community.\n\n...\n\nAny questions or want to chat?\nShoot us a note!\njobs@speak.com\n\nStart learning a new language today.\n\nGet started for free\nSpeak\nAbout us\nSpeak For Business Careers FAQ support@speak.com Blog press@speak.com Instagram\nPolicy\nPrivacy Terms\nLanguages\n한국어 日本語 Español 繁體中文 繁體中文 (港) 简体中文 Português Français Deutsch English\nDownload\niOS Android Gift Speak\n© 2025 Speakeasy Labs, Inc. All rights reserved"
+    ]
+   },
+   {
+    "url": "https://speak.com/jobs",
+    "title": "Careers - Speak",
+    "excerpts": [
+     "Get started for free\n© 2026 Speakeasy Labs, Inc. All rights reserved\nClose\nCookie Preferences\nThis website uses the following types of services. Learn more from our Cookie Policy .\nStrictly Necessary\nAlways Active\nStrictly Necessary cookies are absolutely necessary for core functions such as navigating the page or accessing secure areas. The website cannot function properly without these cookies."
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Speak-23309",
+    "title": "Speak_ - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United States › Speak_\nSpeak_ logo\n\nSpeak_\n\nSpeak_ is a community-based diversity recruiting platform that prepares underrepresented talent for interviews at top tech companies that demand diversity. Revenue:$1M - $2.5M\nDownload Speak_ Employee Directory\nGet Speak_ Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 21 Employees Found Boulder, United States Founded 2021 10 Similar Companies\n21 Employees Found\n95% Email Coverage\n$1.0M Est Revenue\n1 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format\n\nSpeak_ Email Format\n\nThe widely used Speak_ email format is {first_initial}{last}@speak.careers (e.g. jsmith@speak.careers), which is used 75.00% of the time.\n* {first_initial}{last} | jsmith@speak.careers | 75.00%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nSpeak_ – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2021 2021\nEmployees\n11-50 employees [View all View all Speak\\_ employees]()\nHQ\n1564 North St, Boulder, Colorado, 80304, US 1564 North St, Boulder, Colorado, 80304, US\nContact Number\n[\\+1-415-555-0199](tel:+14155550199) [\\+1-415-555-0199](tel:+14155550199)\nWebsite\n[speak.careers](speak.careers/) [speak.careers](speak.careers/)\n\nSpeak_ Competitors\n\nView all\nIntegware, Inc\nIntegware, Inc\ncomputer software\nReadycom Inc\nReadycom Inc\nComputer Software\nMoxtra\nMoxtra\ncomputer software\nCOLUMN ENGINEERING\nCOLUMN ENGINEERING\ncomputer software\n2GIS, local search service\n2GIS, local search service\ncomputer software\nImport.io\nImport.io\ncomputer software\n\nFrequently asked questions about Speak_\n\nWhat is Speak_ email format?\nThe widely used Speak_ email format is {first_initial}{last} (e.g. jsmith@speak.careers) with 75.00% adoption across the company.\nWhat is Speak_ customer service number?\nTo contact Speak_ customer service number call here +1-415-555-0199. To contact Speak_ customer service number in your country click here to find .\nWho is the CEO of Speak_?\nAndrea Guendelman is the CEO of Speak_.\nWho are the decision makers in Speak_?\nThe decision makers in Speak_ are Andrea Guendelman , Rob Lingham , etc. Click to Find Speak_ decision makers emails .\nWhere is Speak_ headquarters located?\nSpeak_ headquarters is located at 1564 North St, Boulder, Colorado 80304, US.\nWhat is Speak_'s annual revenue?\nSpeak_ generates an estimated $1M–$5M annually, based on industry analysis and publicly available market data.\nHow can I contact Speak_?\nYou can contact Speak_ by calling +1-415-555-0199.\nWhat is Speak_ Contact number?\nYou can contact Speak_ at +1-415-555-0199 . For faster support, we recommend reaching out via email or the contact form on their website.\n\nSpeak_ Staff Directory\n\nAndrea Guendelman AG\nAndrea Guendelman\nCEO\nView\n(••) ••• ••• •••\n******@speak.careers\nRob Lingham RL\nRob Lingham\nHead of Product & Growth\nView\n(••) ••• ••• •••\n******@speak.careers\nJannie Nelson JN\nJannie Nelson\nProgram Manager\nView\n(••) ••• ••• •••\n******@speak.careers\nDownload the complete 2026 Speak_ Employees List\nNikhil K NK\nNikhil K\nLead Generation Manager\nView\n(••) ••• ••• •••\n******@speak.careers\nPihu Rani PR\nPihu Rani\nCall Center Team Lead\nView\n(••) ••• ••• •••\n******@speak.careers\nLauren Fox LF\nLauren Fox\nAdvisor\nView\n(••) ••• ••• •••\n******@speak.careers\nEric S Chien EC\nEric S Chien\nProduct & Growth\nView\n(••) ••• ••• •••\n******@speak.careers\nView all employees\nData confidence score\nWork Email\n90%\nPersonal Email\n96%\nPhone Number\n80%\nScore captured via SMTP verification, engagement signals, and last seen activity. Updated monthly\nSearching for a particular employee from Speak_?\nFind accurate personal emails, work emails and phone numbers for 13 employees\nEmployee name (at least 2 characters)\nEnter at least 2 characters to search.\nSearch\n\nBrowse Similar Companies\n\nSoftware Development • United States Software Development • France Software Development • 51–200 Employees\nContactOut\n© 2026 ContactOut. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://speak.careers/",
+    "title": "Speak_",
+    "excerpts": [
+     "Speak_ Logo - visit speak.careers to learn more\nFeatures Testimonials Pricing Book a Demo Become an affiliate\nLog In Try for free →\n\nUse AI to evaluate every applicant\n\nThe reality is – you're being asked to do more with less. Speak_ is your customizable AI recruitment partner that reviews every resume and helps you find the needle in the haystack .\nGet started for free →\nor\nBook a Call\n\n...\n\nSpeak_ can help.\nThere's never enough time.\nsmall green arrow\nSpeak_ evaluates candidates asynchronously, saving you hours of sifting through unsorted resumes looking for the good ones.\nResume review is prone to bias.\nsmall green arrow\nYou’ll remove the potential for unconscious bias by setting custom signals that teach our platform how to find the ideal candidate.\nThe resume pile is huge, but only a small percentage of them are qualified.\nsmall green arrow\nOur technology will screen every resume using your custom signals and find the most qualified candidates more efficiently.\n\nTrusted by leading companies\n\nCircle logo Socotra Logo Alpine Home Air logo Evidence Action logo Prepared Hero logo\nCircle logo Socotra Logo Alpine Home Air logo Evidence Action logo Prepared Hero logo\n\n...\n\nFrequently asked questions\n\nHave questions? We've got answers. For everything else email us at support@speak.careers.\n\nHow does Speak_ work?\n\n➕\nSpeak_ uses AI to evaluate every applicant based on custom criteria (called \"Signals\") that you set.\n\nWhich applicant tracking systems (ATS) are you integrated with?\n\n➕\nWe're currently integrated with Ashby, Lever, Greenhouse, and Workable, with more integrations on the way."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/speak-",
+    "title": "Speak_ - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Speak_\n\nUnclaimed\nspeak.careers\n* Overview & Products\n* Financials\n* People\n\nFounded Year\n\n2021\n\nStage\n\nSeed | Alive\n\nTotal Raised\n\n$1.12M\n\nLast Raised\n\n$120K | 2 yrs ago\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-46 points in the past 30 days\n\nAbout Speak_\n\nSpeak_ focuses on resume screening and candidate evaluation. The company's main offering is a platform that assists recruiters by reviewing and scoring resumes based on custom criteria. Speak_ integrates with various applicant tracking systems (ATS) to provide insights and facilitate candidate management. Speak_ was formerly known as WB Labs. It was founded in 2021 and is based in Boulder, Colorado.\n\nHeadquarters Location\n\n1564 North Street\nBoulder, Colorado, 80304,\nUnited States\n505-205-2723\nLoading...\nLoading...\n\nExpert Collections containing Speak_\n\nExpert Collections are analyst-curated lists that highlight the companies you need to know in the most important technology spaces.\nSpeak_ is included in 1 Expert Collection, including HR Tech .\nH\n\nHR Tech\n\n6,137 items\nThe HR tech collection includes software vendors that enable companies to develop, hire, manage, and pay their workforces. Focus areas include benefits, compensation, engagement, EORs & PEOs, HRIS & HRMS, learning & development, payroll, talent acquisition, and talent management.\nLearn more by requesting a demo\n\nSpeak_ Frequently Asked Questions (FAQ)\n\n* When was Speak_ founded?\nSpeak_ was founded in 2021.\n* Where is Speak_'s headquarters?\nSpeak_'s headquarters is located at 1564 North Street, Boulder.\n* What is Speak_'s latest funding round?\nSpeak_'s latest funding round is Seed.\n* How much did Speak_ raise?\nSpeak_ raised a total of $1.12M.\n* Who are the investors of Speak_?\nInvestors of Speak_ include Techstars Workforce Development Accelerator, Precursor Ventures, The Venture Collective, Wade Foster, Isaac Saldana and 9 more.\nLoading...\nLoading...\nCB Insights\n498 Seventh Avenue 12th floor New York, NY 10018 info@cbinsights.com 212 292 3148\nFollow Us On Social\nTwitter Linkedin Facebook"
+    ]
+   },
+   {
+    "url": "https://speak.careers/about",
+    "title": "About",
+    "excerpts": [
+     "Candidates Employers\n\nAbout\n\nOnce upon a time there was a dream job opportunity, and the perfect applicant came skipping along, was handed the position, and everyone worked happily ever after…\nMeanwhile, in the real world, great applicants miss out on great opportunities all the time, simply because they’re not prepared for the most crucial part of the hiring process - the interview. The truth is - if you want the dream job, you’ve got to have a dream interview, and that’s where we come in.\nAt Speak_, we want you to crush it. That’s why we offer tailored company insights, community support, and in-depth interview kits, all designed to help you stand out from the crowd. At a critical time when it’s easy to feel alone and in the dark - we’ve got your back.\nSo let’s ace your next interview. Let’s put in the work to outshine the others. Let’s combine your skills for the job with our skills for getting the job, and let’s get you hired.\n\nMeet the Team\n\nAndrea Guendelman\n\nCo-founder & CEO\n\"Talent is equally distributed. Opportunity is not.\"\n\nAnthony Rotoli\n\nCo-founder & Head of Product\n\"Everyone deserves the opportunity to succeed.\"\n\nStuart Hahn\n\nHead of Operations\n\"Be clear about where you want to go and what you need to do to get there.\"\n\nJannie Fernandez\n\nCommunity Manager\n\"Looking for a job should not be a job in itself.\"\n\nCandidates\n\nCommunity Blog Newsletter\n\nEmployers\n\nOur Services Talent Tactics Updates\n\nCompany\n\nHome About Contact\n©2024 Speak_\nPrivacy Terms"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fee8c1156fc1e85cafd39cd69dc7ac94"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Disprz",
+  "website": "https://disprz.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Disprz",
+   "website": "https://disprz.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.479,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.941250661910917
+   }
+  },
+  "usage": {
+   "input_tokens": 2676,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://disprz.ai/pricing",
+    "title": "Disprz Pricing & Plans | Essentials and Enterprise",
+    "excerpts": [
+     "Disprz Plans and Pricing\n\nBuilt for performance. Priced to fit your needs.\nSee Plans & Pricing Talk to an Expert\nEssentials\n\nLearning\n\nStarts at $2 per learner / month\nRun structured learning at scale with AI.\nA powerful LMS that simplifies training delivery, automates administration, and provides clear visibility into learning progress without added complexity.\n\n...\n\n* Skills ontology, job architecture, and skill-based assessments\n* Career pathways, IDPs, and systematic skilling plans\n* Embedded nudges, engagement mechanics, and AI-assisted content creation\nGET YOUR PRICING\n\n...\n\nDisprz follows an enterprise subscription model based on your organization’s scale and requirements. Pricing is structured around platform capabilities, usage scope, and deployment complexity rather than flat packages.\nIs the Disprz subscription linked to the number of learners?\nYes."
+    ]
+   },
+   {
+    "url": "https://pricingsaas.com/companies/disprz/diffs/2026W28",
+    "title": "Disprz: Essentials plan price revealed ($3/learner/month) — Jul 6, 2026 · PricingSaaS Pulse",
+    "excerpts": [
+     "Detected Jul 5, 2026, 9:37 PM ET Workforce Management Direction: neutral\nThe change Price revealed\nBefore · Jun 29 UTC Price hidden\nAfter · Jul 6 UTC Price listed: $3\nrevealed\n1 change 2 captures Jun 29 → Jul 6, 2026 UTC\n\nWhat happened\n\nBetween the Jun 29, 2026 and Jul 6, 2026 captures of Disprz's pricing page, Pulse recorded one change: Essentials plan price now publicly displayed as \"Starts at $3 per learner / month\", previously hidden behind a GET YOUR PRICING contact-sales CTA. In detail: Essentials plan price now publicly displayed: \"Starts at $3 per learner / month\" (previously hidden behind \"GET YOUR PRICING\" CTA only). Pulse files it as a pricing change (price revealed) with a neutral direction. Pulse's latest capture (Nov 16, 2026) lists Essentials at $3.\nThis is the first pricing-page change Pulse has recorded for Disprz."
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/disprz",
+    "title": "Disprz Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "Where it doesn't\n\n* Pricing is handled through a sales conversation\n* Platform coverage is limited to web and Android\n* Its broad enterprise scope may exceed simpler learning needs\nFor the maker\n\n...\n\nPricing is handled through a sales conversation, which suits organizations evaluating a tailored enterprise deployment.\n\n...\n\nYour product? Our editors can test Disprz in depth and publish a review, labelled as paid · from $149/mo →\n\nDisprz pricing\n\nPlans Pricing on request Paid No free plan — trial or paid only. Prices checked 20 Sep 2026.\nSee plans on disprz.ai\n\nDisprz fact sheet\n\n* Free plan | Not verified\n* Paid from | Not verified\n* Multi-source content | Yes\n* Personalized paths | Yes\n* AI recommendations | Yes\n* Content formats | Multi-format\n* Mobile apps | Yes\n* SCORM support | Yes\n* xAPI support | Yes\n* Deployment | Cloud, Mobile"
+    ]
+   },
+   {
+    "url": "https://www.g2.com/products/disprz/pricing",
+    "title": "Disprz Pricing November 2026",
+    "excerpts": [
+     "Disprz Reviews\nDisprz Reviews\n\nDisprz Pricing Overview\n\nedit\n\nDisprz Pricing Key Insights\n\nInformation about Disprz pricing, plan availability, and costs is not listed on G2 by the vendor. Buyers typically need to engage directly with the vendor to understand pricing options. Final cost negotiations to purchase Disprz must be conducted with the seller.\nRated 4.4 / 5\n*Pricing information is supplied by the software provider or retrieved from publicly accessible pricing materials. Final cost negotiations must be conducted with the seller.\nEnterprise\n$ $ $ $\n\n2% less expensive\n\nthan the avg. Learning Experience Platforms (LXP) product\n\n...\n\nCustom |Please request a custom quote |* Please request a custom quote |\n\n|Docebo\nDocebo\n\nElevate |Contact vendor for details |* Blended Learning & ILT\n\n* AI-Powered Content Creation (Usage-Based AI Credits)"
+    ]
+   },
+   {
+    "url": "http://disprz.com/",
+    "title": "Skills & Learning Platform | Learning, Upskilling & Mobility",
+    "excerpts": [
+     "A curated library of skills-first content, always current. Ready-made for your workforce, across roles, industries, and regions.\nExplore\n\nBuilt for every stage of workforce readiness\n\nEmployee-Onboarding\n\nEmployee Onboarding\n\n...\n\nReady to build a workforce that stays ahead\n\nSee how Disprz closes skill gaps and turns learning into measurable business results.\nBook a Demo\n\nFrequently asked questions\n\nWhat is Disprz?\n\n...\n\nDisprz helps mid-market and enterprise organizations scale learning, skilling, and enablement across employees, frontline teams, partners, and customers. It is used across industries such as retail, BFSI, manufacturing, IT/ITeS, and services, and supports organizations of all sizes, from growing teams to large enterprises. Companies like Amazon, Axis Bank, Starbucks, and Bharat Petroleum trust Disprz to power workforce capability at scale.\nHow does Disprz use AI in enterprise learning?\nDisprz uses AI to help organizations create learning content faster, map skills to roles, personalize learning journeys, and provide insights into workforce capability development."
+    ]
+   },
+   {
+    "url": "https://disprz.ai/compare/disprz-vs-litmos",
+    "title": "Disprz vs Litmos (2027): Features, Reviews and Fit Compared",
+    "excerpts": [
+     "Home / Comparisons / Disprz vs Litmos\n\nDisprz vs Litmos\n\nDisprz is built around skills intelligence and mobile-first frontline reach, whereas Litmos is built around quick compliance training and simplicity.\n\n...\n\nData reviewed 2026-09-15 · 6 sources · How we compared these\nSee the verdict Book a Disprz demo\nDisprz\n4.7 Capterra, 138 reviews\nPositioning not verified from the vendor site.\nQuote only no public list price\nLitmos\n4.3 G2, 698 reviews\nMid-market to enterprise (200 to 5,000). Compliance-heavy and partner-training use cases\nPer-user tiers see pricing section\nKey takeaways\n\n...\n\nLitmos states 2 that Disprz does not: Deep configuration; Partner and customer academies.\n* Pricing\nNeither publishes list pricing.\n\n...\n\nNeither of these is a rate card. It is how the quote is built.\nDisprz\nRead from the Disprz public pricing and product pages, September 2026.\nQuoted On request\nPriced on headcount and modules"
+    ]
+   },
+   {
+    "url": "https://www.disprz.com/about-us",
+    "title": "About Disprz | Our Mission, Team & Story",
+    "excerpts": [
+     "We are rank outsiders of the “HR” function upending it with passion and innovation!\n\nWe bring a customer-first perspective to what drives people. We believe humans are not mere “resources” and the term “employee” is an industrial-age relic. We believe people care about advancement more than compensation. And in our quest to level the playing field, we harness the power of technology to create equal opportunities for growth and advancement.\n\nWe have grown from a garage to a global company.\n\nWith a global presence spanning every continent, we are proud to have a diverse team of over 300 colleagues and a growing customer base of 350+.\nOur reach extends far and wide, impacting the lives of over 2.8 million learners worldwide.\nAbout-map-heading\nlocation-pin\nNorth America HQ\n395 Pleasant Valley Way, West Orange NJ 07052, USA"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/legal/terms-of-service",
+    "title": "Policies, Terms and Conditions",
+    "excerpts": [
+     "These Global Terms of Service (the \"Terms\") are entered into by and between You (collectively referred to as \"Licensee\", \"Customer\", or \"Client\" or “Your” or “Yours”) and Us (collectively referred to as \"Company\", \"Disprz\", \"we\", \"us\" or \"our\").\n\n...\n\nLimitations of Grant: You and Your Authorized Users' access to the Services is limited to the functionality available at the time of signing of the Order Form and does not cover any feature or functionality or additional content planned for release at a future date, unless expressly set out in the Order Form. Enhancements to existing features of the Platform shall be made available at no additional charge.\n\n...\n\nAny reduction during renewal shall result in a price increase as per Our prevailing rates.\n\n...\n\nPremium and Premium Plus Support: SLA commitments for Premium and Premium Plus Support plans are not governed by these standard terms."
+    ]
+   },
+   {
+    "url": "https://disprz.ai/faq/how-much-does-an-lxp-cost",
+    "title": "How Much Does an LXP Cost? | Disprz FAQ",
+    "excerpts": [
+     "Home / FAQ / How Much Does an LXP Cost?\n1 min read • Published Nov 2026 • Updated Nov 2026\n\nHow Much Does an LXP Cost?\n\nDZ\nWritten by\nDisprz Editorial Team\nLearning & Development\nLD\nReviewed by\nDisprz L&D Experts\nSubject matter review\nShare in · LinkedIn X 🔗 Copy link\nQuick answer: LXP cost varies widely with features, customization level, number of users and integrations. Pricing is usually a per-user, per-month subscription or a tiered enterprise package. Large workforces or needs like content curation, AI-driven personalization and analytics push toward …\nLXP cost varies widely with features, customization level, number of users and integrations.\nPricing is usually a per-user, per-month subscription or a tiered enterprise package. Large workforces or needs like content curation, AI-driven personalization and analytics push toward more significant investment."
+    ]
+   },
+   {
+    "url": "https://disprz.ai/compare/disprz-vs-talentlms",
+    "title": "Disprz vs TalentLMS (2027): Features, Reviews and Fit Compared",
+    "excerpts": [
+     "Data reviewed 2026-09-15 · 6 sources · How we compared these\nSee the verdict Book a Disprz demo\nDisprz\n4.7 Capterra, 138 reviews\nPositioning not verified from the vendor site.\n\n...\n\nTalentLMS states 3 that Disprz does not: Deep configuration; Partner and customer academies; Third-party content marketplace.\n* Pricing\nNeither publishes list pricing.\n\n...\n\nWhat each one costs, and what moves the number\n\nNeither of these is a rate card. It is how the quote is built.\nDisprz\nRead from the Disprz public pricing and product pages, September 2026.\nQuoted On request\nPriced on headcount and modules\nNo pricing model was verified from the vendor site.\nNo public list price, so the only way to compare is to ask for a three-year total.\n\n...\n\nPer-user tiers, free starter plan (Yes, published); Free plan and trial\nPublishes at least part of its pricing, so you can sanity check a quote against it."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c3cc16638f20cd9a5b6d3710f28c18a1"
+ }
+}

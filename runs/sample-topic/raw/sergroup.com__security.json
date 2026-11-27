@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SER Group",
+  "website": "https://sergroup.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SER Group",
+   "website": "https://sergroup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.787,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9994269227422699
+   }
+  },
+  "usage": {
+   "input_tokens": 2600,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.sergroup.com/en/business-platform/certification/soc2.html",
+    "title": "SER Group is SOC 2 Type 1 & 2 certified - Doxis",
+    "excerpts": [
+     "SOC 1, SOC 2 & SOC 3 certification\n\nECM secure in the cloud\n\nDoxis Cloud Services have been successfully certified according to the international SOC 1 Type 2, SOC 2 Type 1 & 2 and SOC 3 standards, confirms the independent auditing firm CyberGuard Compliance LLP in its audit report. A \"type 1\" certification refers to the successful testing of the control system itself. In receiving the SOC 2 Type 2 certification the SER Group continuously and fully demonstrates in annual reviews that it consistently applies the effective controls and processes, to ensure the highest level of security and availability in the cloud.\n\nThe highest cloud standards\n\nThe SER Group takes the security and availability of its customers’ data very seriously, particularly when it comes to the cloud.\n\n...\n\nSOC 1 Typ 2, SOC 2 Typ 1 & 2 and SOC 3 attest that the controls of Doxis Cloud Services are suitably designed and implemented."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/about-us/news-press/ser-achieves-soc-2-type-2-certification-for-its-doxis-cloud-services.html",
+    "title": "SER achieves SOC 2 Type 2 certification for its Doxis Cloud Services - Doxis",
+    "excerpts": [
+     "SER achieves SOC 2 Type 2 certification for its Doxis Cloud Services\n\n(June 14, 2022 - Bonn) SER, a leading global vendor of intelligent content automation solutions, announces it has successfully achieved Service Organization Control (SOC 2) Type 2 certification for its Doxis Cloud Services. This additional SOC 2 certification highlights once again SER’s commitment to fulfilling industry-leading standards for the management of company data in the cloud.\n“Our SOC 2 certification — first Type 1 and now also Type 2 — is further compelling evidence of the complete effectiveness of the controls and processes we have put in place to offer our customers the highest standards of data protection, privacy, processing integrity, availability and security in the cloud. We are delighted to add this new certification to our portfolio,” says Dr. Gregor Joeris, CTO of SER.\nSecurity & compliance in accordance with global standards"
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/de/business-plattform/zertifizierungen/iso-27001.html",
+    "title": "SER ist ISO/IEC 27001:2022 zertifiziert - SER Group",
+    "excerpts": [
+     "Informationssicherheit nach internationalem Standard\n\nISO 27001:2022-Zertifizierung\n\nDie SER Group hat mit ihrem Managementsystem für Informationssicherheit (Information Security Management System ISMS) erfolgreich das Zertifizierungsverfahren nach ISO/IEC 27001:2022 absolviert und das ISO-Zertifikat von der internationalen Zertifizierungsstelle ABS Quality Evaluations, Inc. erhalten.\n\n...\n\nZertifikat jetzt herunterladen\n\nZertifizierte Qualität in Entwicklung und Informationssicherheit\n\n...\n\nNeben der Zertifizierung der SER-Entwicklungsgesellschaft SER Software Technology GmbH nach ISO-9001:2015 ist auch die SERgroup Holding International mit ihrem Informationssicherheits-Managementsystem (ISMS) nach ISO/IEC 27001:2022 zertifiziert worden."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/about-us/news-press/doxis4-cloud-services-from-ser-group-receive-soc-2-type-1-certification.html",
+    "title": "Doxis4 Cloud Services from SER Group receive SOC 2 Type 1 certification - Doxis",
+    "excerpts": [
+     "Issued by the independent auditing firm CyberGuard Compliance LLP and certified by the American Institute of Certified Public Accountants (AICPA), the audit report validates in detail SER Group's internal controls and processes for ensuring the availability and security of its Doxis4 Cloud Services.\nWith successful audit and SOC 2 certification, the SER Group has documented the effective end-to-end controls that ensure the security and availability of its Doxis4 Cloud Services. CyberGuard Compliance LLP, an independent third-party auditor, evaluated and certified the services. The new certificate further expands the SER Group's series of certifications.\nSecurity & compliance in line with global standards: Doxis4 meets SOC 2 trust service principles\nAs part of the audit, the five trust principles of AICPA were evaluated: data privacy, confidentiality, integrity, availability and security."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/knowledge-center/blog/what-does-soc-2-certification-mean-for-cloud-security.html",
+    "title": "SOC 2 certification for cloud security - SER Group",
+    "excerpts": [
+     "* Careers\n* Live demo\nEnglish English\nCareers\nMarketplace\nContact\nLogin\nSER Blog Information Governance\n\nWhat does SOC 2 certification mean for cloud security?\n\n...\n\n• SOC 2®— SOC for Service Organizations: Trust Services Criteria\n• SOC 3® —SOC for Service Organizations: Trust Services Criteria for General Use Report\n• SOC for Cybersecurity\n• SOC for Supply Chain\nSOC 2 is used to certify cloud service providers after they meet certain trusted criteria for data security and data privacy.\n\nThe 5 trusted criteria\n\n...\n\nThe Doxis Cloud Services from the SER Group have been certified according to the SOC 2 Type 1 standard, as confirmed by the independent auditing company CyberGuard Compliance LLP in its audit report as part of AICPA certification. Find out first-hand which solutions can be implemented securely in the cloud in a live demo – with no obligation."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/business-platform/certification.html",
+    "title": "Doxis-Certified - SER Group",
+    "excerpts": [
+     "Certified security\n\nWhether legal requirements, regulatory standards or manufacturer-specific interfaces, Doxis ensures you demonstrably stay compliant . Doxis is certified numerous times over. Here are some:\nDoxis Cloud Services are SOC 1, SOC 2 and SOC 3 certified »\nDeloitte certifies Doxis's compliance with IDW PS 880 »\nEbner Stolz certifies Doxis for compliant eInvoicing »\nDoxis is certified for records management in accordance with ISO 16175:2020 »\nTÜV Rheinland certifies SER Group according to ISO 9001:2015 »\nSER is ISO 27001 certified »\nDoxis is EU GDPR-certified »\nSER is a certified Microsoft Gold Partner »\nDoxis is a certified SAP partner »\n\nCertified security with Doxis"
+    ]
+   },
+   {
+    "url": "https://ir.linkedin.com/company/sergroup",
+    "title": "SER Group | LinkedIn",
+    "excerpts": [
+     "SER’s AI-powered Doxis Intelligent Content Automation platform and its solution suites for business-critical processes automate content understanding across enterprise ecosystems. Acclaimed by market analysts, SER’s cutting-edge solutions make daily work easier for more than five million users. With 40 years of experience, SER’s dedicated team works from 22 locations around the globe. Published by SERgroup Holding International GmbH Joseph-Schumpeter-Allee 19 53227 Bonn Germany Telephone: +49 228 90896-0 Fax: +49 228 90896-222 Email: info@sergroup.com Managing Directors: Dr. John Bates (CEO), Dr. Gregor Joeris, Johannes Klutz. Registry Court: AG Bonn Commercial Registry Number 25126 VAT ID Number: DE 226 304 630 Data Protection Policy: https://www.sergroup.com/en/data-protection-policy.html"
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/de/knowledge-center/blog/soc-2-zertifizierung.html",
+    "title": "Zertifizierte Sicherheit in der Cloud - SER Group",
+    "excerpts": [
+     "SOC steht für „System and Organization Controls“, also die internen Kontrollen und Verfahren, mit denen ein System vor unautorisiertem Zugang, Benutzung und Veränderung geschützt ist. Der international anerkannte Standard SOC wird von der renommierten Auditierungsstelle American Institute of Certified Public Accountants (AICPA) herausgegeben.\n\n...\n\n* SOC 1®— SOC for Service Organizations: Tipp: Internal Control over Financial Reporting (ICFR)\n* SOC 2®— SOC for Service Organizations: Trust Services Criteria\n\n...\n\nFür der Zertifizierung von Cloud-Anbietern kommt der Standard SOC 2 zum Einsatz, nach dem sie mit ihren Cloud-Lösungen bestimmte „Trusted Criteria“ an Datensicherheit und Datenschutz erfüllen müssen.\n\nDie 5 Trusted Criteria\n\nDie internen Kontroll-Parameter dieser Vertrauensgrundsätze umfassen die wichtigen Kriterien Sicherheit, Verfügbarkeit, Integrität der Verarbeitung, Vertraulichkeit und Datenschutz .\n\n...\n\nerfolgreich nach dem Standard SOC 2 Typ 1 zertifiziert, wie die unabhängige Wirtschaftsprüfungsgesellschaft CyberGuard Compliance LLP in ihrem Prüfbericht zur AICPA-Zertifizierung bestätigt."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/business-platform/information-governance.html",
+    "title": "Compliance Management Solution: stay compliant - Doxis",
+    "excerpts": [
+     "Documented compliance builds trust to help you attract and retain customers and win more business.\nQuestions such as 'Which loan processes were in place on March 14, 2015?' and 'Which internal instructions were used at that time?'\n\n...\n\nCertified Doxis software demonstrates to external auditors that compliance has top priority and delivers all the information required for audits faster than ever.\n\nControl over all compliance measures\n\nYou know at all times which personal data and which information subject to retention is in your company and how it is protected.\n\nThese companies already rely on Doxis to ensure compliance\n\n...\n\nEU GDPR, records management and fiscal code requirements, electronic archiving requirements, audit security: When it comes to editing, storing and deleting information, you have to fulfill — and document — a wide range of compliance requirements.\n\n...\n\nWith Doxis you can meet compliance requirements for all information and in all areas of the company."
+    ]
+   },
+   {
+    "url": "https://mergr.com/company/ser-group",
+    "title": "SER Group - Ownership and Business Overview | Mergr",
+    "excerpts": [
+     "SER Group is a software company.\n\nWhen was SER Group founded?\n\nSER Group was founded in 1984.\n\nSoftware M&A Summary in 2024\n\n...\n\nAcquired by TA Associates (Investor) on 2024-03-21\n\nSER Group\n\nSER Solutions International GmbH\n\nJoseph-Schumpeter-Allee 19, Bonn, 53227 Germany , +49 228 90896-0 www.sergroup.com\n* Profile\n* Investors (3)\n* Analytics\nSER Group is a European enterprise content management solutions (ECM) software company. SER began as a provider of electronic archiving and has grown into a supplier of state-of-the-art ECM solutions to companies throughout Europe. SER Group was founded in 1984 and is headquartered in Bonn, Germany.\n\nCompany Summary\n\nSECTOR\n\nSoftware\n\nEstablished\n\n1984\n* Investor History\n* 2024-03-21\n\nSecondary Buyout\n\nTA Associates PE"
+    ]
+   }
+  ],
+  "decision_id": "decisions_eb086e4827138d3ab94dcaabef93df1e"
+ }
+}

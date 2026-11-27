@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Alice (Formerly ActiveFence)",
+  "website": "https://activefence.com",
+  "band": "thin"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Alice (Formerly ActiveFence)",
+   "website": "https://activefence.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.721,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9993643257812539
+   }
+  },
+  "usage": {
+   "input_tokens": 5067,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://alice.io/blog/alice-raises-140m",
+    "title": "Alice Raises $140M for AI Trust, Safety, and Security",
+    "excerpts": [
+     "Alice Raises $140M to Make Sure AI Does Exactly What It's Supposed to Do\n\nWhite stylized letter A on a pink square background.\nAlice Staff\n-\nAug 25, 2026\nAlice raised $140M led by Apax Digital\nRead all about it\n\nTable of Contents\n\nTL;DR\n\nAlice, an AI trust, safety, and security company, has raised $140 million led by Apax Digital, bringing its total funding to $280 million. The company works with 8 of the 10 top AI labs, protects over 3 billion people online, and is nearing $100 million in annual recurring revenue.\n\nTrusted by Anthropic, Google, and Cohere, Alice brings nearly a decade of real-world adversarial intelligence to frontier AI - and is approaching $100M in ARR.\n\n...\n\nAlice Raises $140M\n\nAlice, an AI trust, safety, and security company, today announced a $140 million funding round led by the Apax Digital Funds, with participation from Samsung, SentinelOne, Maj Invest, MoreTech and Phoenix Phoenix Financial, alongside existing investors Resolute Ventures, Grove Ventures, CRV, Highland Europe, Vintage Investments, Norwest Venture Partners, NFX and Claltech. The round brings total funding to $280 million. Apax Digital will join the company's board.\nThere are infinite ways to break an AI system, and you cannot defend against what you have never seen. Since its inception, Alice has tracked how malicious actors exploit the world's largest digital platforms, building a proprietary dataset of real-world attacks.\n\n...\n\nAbout Alice\n\nAlice, formerly ActiveFence, is a trust, safety, and security company built for the AI era. Founded in 2018 and headquartered in New York and Tel Aviv, the company is home to one of the world's largest AI security research labs, with more than 150 researchers dedicated to understanding how AI systems can be manipulated, misbehave, or fail. Alice works with 8 of the 10 leading AI model labs and safeguards more than 3 billion people across the world's largest online platforms. Its platform is powered by Rabbit Hole, the world's largest dataset of adversarial and harmful content."
+    ]
+   },
+   {
+    "url": "https://en.globes.co.il/en/article-israeli-ai-security-co-alice-raises-140m-1001553384",
+    "title": "Israeli AI security co Alice raises $140m - Globes English - גלובס",
+    "excerpts": [
+     "Globes English\nsearch\nFront > News\n   \n\nIsraeli AI security co Alice raises $140m\n\n   [](javascript:toSmallFont();ruleriGeneralArticleEvent('smallFont','Main text_nextarticle_click');) [](javascript:toBigFont();ruleriGeneralArticleEvent('bigFont','Main text_nextarticle_click');)\nEl Al to renew Morocco flights next month El Al to renew Morocco flights next month\n25 Aug, 2026 16:33\nשלח תגובה במייל Meytal Vaizberg\n\nThe company’s Rabbit Hole is a proprietary dataset of real-world adversarial and harmful content.\n\nIsraeli AI trust, safety, and security company Alice today announced the completion of a $140 million financing round led by Apax Digital, with participation from new and existing investors including Samsung, SentinelOne, Maj Invest, MoreTech, Phoenix Insurance, Norwest, CRV, Vintage, Grove and Highland Europe.\nSources inform \"Globes\" that the financing round, which brings the total amount raised by Alice to $280 million, was completed at a company valuation of $800 million. The company's annual recurring revenue (ARR) is approaching $100 million.\nFounded in 2018 as ActiveFence by CEO Noam Schwartz, CTO Iftach Orr, CCO Alon Porat, and president Eyal Dykan. Initially the company developed systems that helped social networks and internet platforms detect violent content, fraud, extremist propaganda, disinformation and coordinated activity. This activity required the company to monitor how hostile actors changed methods and tried to bypass defense mechanisms."
+    ]
+   },
+   {
+    "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/alice-raises-140m-to-make-sure-ai-does-exactly-what-its-supposed-1210967",
+    "title": "Alice Raises $140M to Make Sure AI Does Exactly What It's Supposed to Do",
+    "excerpts": [
+     "Back to the Newsroom\nFacebook X LinkedIn Email\nAlice Raises $140M to Make Sure AI Does Exactly What It's Supposed to Do\n\nAlice Raises $140M to Make Sure AI Does Exactly What It's Supposed to Do\n\nTuesday, 25 August 2026 09:30 AM\nTopic:\n\nFinancing\n\nTrusted by Anthropic, Google, and Cohere, Alice brings nearly a decade of real-world adversarial intelligence to frontier AI - and is approaching $100M in ARR.\nNEW YORK CITY, NY / ACCESS Newswire / August 25, 2026 / Alice, an AI trust, safety, and security company, today announced a $140 million funding round led by the Apax Digital Funds, with participation from MoreTech and Phoenix Financial, alongside existing investors Resolute Ventures, Grove Ventures, CRV, Highland Europe, Vintage Investments, Norwest, NFX and Claltech. The round brings total funding to $280 million. Apax Digital will join the company's board.\nThere are infinite ways to break an AI system, and you cannot defend against what you have never seen. Since its inception, Alice has tracked how malicious actors exploit the world's largest digital platforms, building a proprietary dataset of real-world attacks."
+    ]
+   },
+   {
+    "url": "https://www.grovevc.com/news/alice-140m-funding-ai-trust-safety-security",
+    "title": "Alice Raises $140M to Expand AI Trust, Safety, and Security",
+    "excerpts": [
+     "Aug 27, 2026\nimg img img img img Link Copied img img\nMore insights\n* Founder Stories: Betting on a New Way to Generate Power | LAVA img\n* FormX Raises $12.5M Seed Led by Grove Ventures img\n* Founder Stories: From Cyber to Impact, Building Navina for Better Healthcare img\nimg img img img img img Link Copied img img\nAlice Raises $140M to Expand AI Trust, Safety, and Security\nAs enterprises give AI agents access to real systems, data, and the ability to take action, Grove Ventures-backed Alice is raising fresh capital to close the gap between a model’s built-in guardrails and what enterprises actually need.\nWidely covered across major media, Alice , a Grove Ventures portfolio company focused on AI trust, safety, and security, has raised $140 million in a funding round led by Apax Digital , with participation from Samsung, SentinelOne, Maj Invest, MoreTech and Phoenix Financial, alongside existing investors including Grove Ventures . The round brings Alice’s total funding to $280 million , with Apax Digital joining the company’s board.\nFounded in 2018 as ActiveFence, Alice has spent nearly a decade tracking fraud, abuse, manipulation, cyberattacks and other adversarial behavior across major digital platforms. Today, the company applies that intelligence to AI trust, safety, and security. Grove Ventures invested in Alice early, with Lotan Levkowitz working closely with the team throughout the years.\n\nHow Does Alice Protect AI Systems Across the Deployment Lifecycle?\n\n...\n\nHow Alice Will Use the $140M\n\nThe new funding will support Alice’s platform, Rabbit Hole, its research team, and its work with both frontier AI labs and enterprises deploying AI in production. The company describes its mission simply: to make sure AI does exactly what it is supposed to do.\nRead more in TheMarker and Globes .\nFAQs\nQ: What does Alice do?\nA: Alice is an AI trust, safety, and security company that applies nearly a decade of intelligence on real-world adversarial behavior to protect AI systems.\nQ: How much did Alice raise?\nA: Alice raised $140 million in a funding round led by Apax Digital, bringing its total funding to $280 million.\nQ: Who invested in Alice’s latest funding round?\nA: The round was led by Apax Digital, with participation from Samsung, SentinelOne, Maj Invest, MoreTech and Phoenix Financial, alongside existing investors including Grove Ventures, Resolute Ventures, CRV, Highland Europe, Vintage Investments, Norwest, NFX and Claltech.\nQ: Which companies and AI labs work with Alice?"
+    ]
+   },
+   {
+    "url": "https://www.calcalistech.com/ctechnews/article/a8lj22cfo",
+    "title": "Alice raises $140 million at $700-800 million valuation after betting that AI will ne | Ctech",
+    "excerpts": [
+     "More news\nRecently Read\nCISOs cannot say yes to AI one agent at a time CISOs cannot say yes to AI one agent at a time\nBreaking down the resurgence of M&As in times of economic uncertainty Breaking down the resurgence of M&As in times of economic uncertainty\nFive minutes on WhatsApp is no way to let an employee go Five minutes on WhatsApp is no way to let an employee go\nRecommended videos\nKape Technologies CEO: “People are now much more aware that they need to be better protected” Kape Technologies CEO: “People are now much more aware that they need to be better protected”\n\"We're the first hospital outside the US that gets the latest capabilities of OpenAI\" \"We're the first hospital outside the US that gets the latest capabilities of OpenAI\"\nAlice founders. Photo: Eduardo Feldman\n\nAlice raises $140 million at $700-800 million valuation after betting that AI will need a new security layer\n\nThe Israeli company is applying years of intelligence on malicious online behavior to the rapidly expanding market for AI model and agent security.\n\nMeir Orbach\n16:30, 25.08.26\nAlice has raised $140 million in a funding round led by Apax Digital, with participation from new and existing investors including Samsung, SentinelOne, Maj Invest, MoreTech, Phoenix Insurance, Norwest, CRV, Vintage, Grove and Highland Europe.\nFull list of Israeli high-tech funding rounds in 2026\nThe round brings the total amount raised by the company since its founding to $280 million and values Alice at between $700 million and $800 million.\n1 View gallery\nמייסדי אליס מייסדי אליס - מימין יפתח אור CTO, אלון פורת Chief Customer Officer , אייל דייקן President , נועם שוורץ CEO מייסדי אליס מייסדי אליס - מימין יפתח אור CTO, אלון פורת Chief Customer Officer , אייל דייקן President , נועם שוורץ CEO\nAlice founders."
+    ]
+   },
+   {
+    "url": "https://siliconangle.com/2026/08/25/alice-raises-140m-as-its-ai-security-business-grows-more-than-500",
+    "title": "Alice raises $140M as its AI security business grows more than 500% - SiliconANGLE",
+    "excerpts": [
+     "SiliconANGLE home\n[the voice of enterprise and emerging tech]\n* OUR NETWORK\n* theCUBE\n* theCUBE Research\n* search Search SiliconANGLE search Submit search\nUPDATED 18:53 EDT / AUGUST 25 2026\nSECURITY\n\nAlice raises $140M as its AI security business grows more than 500%\n\nAvatar photo\nby Duncan Riley\nAI trust, safety and security company Alice today announced a $140 million funding round led by Apax Digital Funds.\nUntil a rebrand earlier this year the company was called ActiveFence. It sells adversarial testing and guardrails for AI models, with frontier labs and large enterprises as customers.\nAlice began in 2018 as a trust and safety vendor for consumer platforms. For most of its first decade, its analysts tracked fraud rings, extremist networks and coordinated manipulation across those services.\n\n...\n\nNearly a decade spent watching people abuse technology at the scale of billions is what the company brings to the model era, he said, and the round is about closing that gap.\nPatrick Kane, a partner at Apax Digital, drew a comparison with the cloud transition and said the AI platform shift is “opening a rapidly growing attack surface that will only widen as enterprises roll out agents.” Apax Digital will take a seat on the board.\nSamsung, SentinelOne Inc., Maj Invest, MoreTech and Phoenix Insurance also put money into the round. Existing backers Resolute Ventures, Grove Ventures, CRV, Highland Europe, Vintage Investments, Norwest Venture Partners, NFX and Claltech returned.\nCalcalist reported that the round was raised on a valuation of between $700 million and $800 million, but Alice did not disclose the valuation. The new funding takes to total raised by Alice to $280 million.\n\nImage: Alice"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/277456-33",
+    "title": "Alice 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Want to dig into this profile?\n\nWe’ll help you find what you need\nLearn more\n\nAlice Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 7. Later Stage VC | 25-Aug-2026 | $140M |  |  | Completed | Generating Revenue\n* 6. Secondary Transaction - Private |  |  |  |  | Completed | Generating Revenue\n* 5. Accelerator/Incubator | 06-Jan-2024 |  |  |  | Completed | Generating Revenue"
+    ]
+   },
+   {
+    "url": "https://thenextweb.com/news/alice-140m-funding-ai-security-apax-digital",
+    "title": "Alice raises $140mn to stress-test the models Anthropic and Google ship",
+    "excerpts": [
+     "This article was published on August 25, 2026 GMT\n* Investors and funding\n\nAlice raises $140mn to stress-test the models Anthropic and Google ship\n\nAlice, the Israeli firm that red-teams models for Anthropic, Google and Cohere, has raised $140mn led by Apax Digital. Its own announcement gives no valuation. According to Bloomberg it is worth close to $1bn, while Israeli outlets put it at $700mn to $800mn.\nAugust 25, 2026 - 7:00 pm GMT\nShare on Facebook Share on X Share on Flipboard Share on LinkedIn Share on Telegram Share on Email\nAdd as a preferred source Read more TNW news\nAlice raises $140mn to stress-test the models Anthropic and Google ship\nNoam Schwartz, CEO and co-founder of Alice.\nImage Credits Credit: Alice\nOne company spent eight years cataloguing the worst material on the internet. It has now raised $140mn to point that archive at AI models.\nAlice, formerly ActiveFence, announced the round on Tuesday . Apax Digital Funds led it, and will take a board seat. Total funding now stands at $280mn.\nThe announcement names MoreTech and Phoenix Financial as the new participants. Existing backers including Resolute Ventures, Grove Ventures, CRV, Highland Europe, Norwest, NFX and Claltech also joined.\nBloomberg and the Israeli press add two names the release leaves out. Samsung Electronics took part, and so did the listed cybersecurity company SentinelOne. That last one now holds a stake in a firm selling into the same buyers.\n\nNobody agrees what it is worth\n\nThe company’s own announcement gives no valuation at all.\nChief executive Noam Schwartz told Marissa Newman at Bloomberg that the round values Alice close to $1bn. Meir Orbach put it lower in Calcalist, at $700mn to $800mn. Globes reported $800mn.\nThe gap between the low figure and the high one runs to roughly $300mn. That is more than twice the size of the round itself.\n\nWhat the company actually does\n\nBefore a model ships, Alice researchers try to break it. They simulate malicious prompts and agentic tasks, probing for jailbreaks, prompt injection and behaviour the lab did not intend.\nThe release names Anthropic, Google and Cohere among the frontier labs it works with. Schwartz declined to tell Bloomberg which specific models, citing confidentiality.\nOnce a model is live, the work changes. Enterprises set their own policies on top of the guardrails the lab built in. They run simulated attacks to find data leaks and compliance gaps, and they monitor inputs and outputs as they happen.\n\n...\n\nIt used to be a content moderation company\n\nSchwartz, Iftach Orr, Alon Porat and Eyal Dykan founded ActiveFence in 2018 to moderate content for social media platforms. It raised $100mn in 2021 without disclosing a valuation.\nThe company began handling generative AI work in 2022. It started with Cohere, before ChatGPT reached the mainstream, and concluded that its data mattered to model safety, Schwartz told Calcalist.\nIn January it renamed itself Alice, after the Lewis Carroll character, and turned towards securing models directly.\n\nIndependent research supports the market, not the numbers"
+    ]
+   },
+   {
+    "url": "http://www.jpost.com/business-and-innovation/tech-and-start-ups/article-906615",
+    "title": "Israeli AI security co Alice raises $140m | The Jerusalem Post",
+    "excerpts": [
+     "* ABOUT US\nJerusalem Post / Business & Innovation / Tech & Start-ups\n\nIsraeli AI security company Alice raises $140m. in latest financing round\n\nAlice provides AI safety solutions across the full lifecycle of AI systems. The financing round brings the total amount raised to $280 million\n\nFollow us on Google\nAI is reshaping the digital world, raising questions about who owns and controls our personal data.\nAI is reshaping the digital world, raising questions about who owns and controls our personal data.\n(photo credit: SHUTTERSTOCK )\nBy MEYTAL VAIZBERG/GLOBES/TNS\nAUGUST 26, 2026 09:35\nUpdated: AUGUST 26, 2026 09:56\nIsraeli AI trust, safety, and security company Alice today announced the completion of a $140 million financing round led by Apax Digital, with participation from new and existing investors including Samsung, SentinelOne, Maj Invest, MoreTech, Phoenix Insurance, Norwest, CRV, Vintage, Grove and Highland Europe.\nSources inform \" Globes \" that the financing round, which brings the total amount raised by Alice to $280 million, was completed at a company valuation of $800 million. The company's annual recurring revenue (ARR) is approaching $100 million.\nFounded in 2018 as ActiveFence by CEO Noam Schwartz, CTO Iftach Orr, CCO Alon Porat, and president Eyal Dykan. Initially the company developed systems that helped social networks and internet platforms detect violent content, fraud, extremist propaganda, disinformation and coordinated activity. This activity required the company to monitor how hostile actors changed methods and tried to bypass defense mechanisms.\nWith the launch of ChatGPT in 2022 and the rapid penetration of generative AI into the market, the company realized that the same knowledge could also be used to protect models and the systems based on them. On the one hand, criminal actors began to use AI tools to produce fraud, phishing attacks and misleading content on a larger scale."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/news/146846-alice-raises-140m-series-d-at-800m-valuation-to-secure-ai-models",
+    "title": "Alice raises $140M Series D at $800M valuation to secure AI models | Dealroom News",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nNews › Alice raises $140M Series D at $800M valuation to secure AI …\nFundraise Aug 25, 2026, 15:35 UTC\n\nAlice raises $140M Series D at $800M valuation to secure AI models\n\nWhat's the deal? Israeli AI security company Alice has raised $140 million in a Series D round led by Apax Digital Dealroom has a profile for this one. Try Dealroom → , valuing the company at $800 million. New and existing investors joined, including Samsung Dealroom has a profile for this one. Try Dealroom → , SentinelOne , Maj Invest Dealroom has a profile for this one. Try Dealroom → , MoreTech, Phoenix Insurance Dealroom has a profile for this one. Try Dealroom → , Norwest , CRV , Vintage , Grove , and Highland Europe .\nWhat's the endgame? Alice, formerly ActiveFence Dealroom has a profile for this one. Try Dealroom → , tests AI models for vulnerabilities and defends them against misuse. It works with labs including Anthropic Dealroom has a profile for this one. Try Dealroom → , Google Dealroom has a profile for this one. Try Dealroom → , and Nvidia during training to simulate malicious prompts and harden models against jailbreaks and prompt-injection attacks.\nWhy now? Demand has grown as companies and AI labs face pressure to secure models and agents against a rising threat from bad actors. Founded in 2018 to moderate content on social platforms, Alice began working with AI labs in 2022 and rebranded in January to reflect the shift.\nBy the numbers: The round brings Alice's total raised to $280 million, and its annual recurring revenue is approaching $100 million. The company runs an AI security research lab with more than 150 researchers and protects eight of the world's 10 leading AI model developers."
+    ]
+   }
+  ],
+  "decision_id": "decisions_14ade8163fba2fe0dea77354a55300a8"
+ }
+}

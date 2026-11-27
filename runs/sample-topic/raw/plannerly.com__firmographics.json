@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Plannerly - The BIM Management Platform",
+  "website": "https://plannerly.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Plannerly - The BIM Management Platform",
+   "website": "https://plannerly.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.67,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9942157311851593,
+     "canada": 0.0007165852127928178,
+     "united_kingdom": 0.0003881675870928901,
+     "germany": 0.0002661165188406126,
+     "france": 0.00011942619646968452,
+     "netherlands": 0.00029363254079878997,
+     "israel": 0.0009229641675912362,
+     "india": 0.0001003450143360573,
+     "australia": 0.00015059864881064632,
+     "singapore": 9.782721256502297e-05,
+     "other": 0.000857630798559745,
+     "unknown": 0.0018709749169832067
+    },
+    "confidence": 0.9936898885656283
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9584867176615548,
+     "51_200": 0.0005103416276295524,
+     "201_1000": 0.0003173700788132705,
+     "1001_plus": 0.00023595087843015808,
+     "unknown": 0.04044961975357206
+    },
+    "confidence": 0.9481083970769435
+   }
+  },
+  "usage": {
+   "input_tokens": 5207,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/plannerly",
+    "title": "Plannerly - The BIM Management Platform | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nPlannerly - The BIM Management Platform’s cover photo\n\nPlannerly - The BIM Management Platform\n\nSoftware Development\n\nIrvine, CA 31,846 followers\n\nPlannerly simplifies BIM planning, management and compliance to ISO 19650.\n\nFollow\n* View all 17 employees\n* Report this company\n\nAbout us\n\nWe believe that you should have fewer administration burdens, your team should experience less waste/rework, your customers should receive the BIM they need and everyone on your projects should walk around with a smile on their face. Find out more: plannerly.com/about\nWebsite plannerly.com\nExternal link for Plannerly - The BIM Management Platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Irvine, CA\nType Privately Held\nFounded 2017\nSpecialties BIM, Lean, Planning, Digital Engineering, Digital Construction, Building Information Modeling, BIM Management, BIM Execution Plans, Level of Information Need, ISO 19650, BEP, and LOD\n\nEmployees at Plannerly - The BIM Management Platform\n\n* ### Olli Seppänen\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 17 employees at Plannerly - The BIM Management Platform\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n3333 Michelson Dr\nSuite 300\nIrvine, CA 92612, US\nGet directions\n\nUpdates\n\n* \nPlannerly - The BIM Management Platform\n31,846 followers\n3d"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/17905231",
+    "title": "Plannerly - The BIM Management Platform | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nPlannerly - The BIM Management Platform’s cover photo\n\nPlannerly - The BIM Management Platform\n\nSoftware Development\n\nIrvine, CA 31,840 followers\n\nPlannerly simplifies BIM planning, management and compliance to ISO 19650.\n\nFollow\n* View all 17 employees\n* Report this company\n\nAbout us\n\nWe believe that you should have fewer administration burdens, your team should experience less waste/rework, your customers should receive the BIM they need and everyone on your projects should walk around with a smile on their face. Find out more: plannerly.com/about\nWebsite plannerly.com\nExternal link for Plannerly - The BIM Management Platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Irvine, CA\nType Privately Held\nFounded 2017\nSpecialties BIM, Lean, Planning, Digital Engineering, Digital Construction, Building Information Modeling, BIM Management, BIM Execution Plans, Level of Information Need, ISO 19650, BEP, and LOD\n\nEmployees at Plannerly - The BIM Management Platform\n\n* ### Olli Seppänen\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 17 employees at Plannerly - The BIM Management Platform\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n3333 Michelson Dr\nSuite 300\nIrvine, CA 92612, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/plannerly/__J-D8i-wylqGr6ep6bHt9LEW_h90IHPC0LOT2E74kBlA",
+    "title": "Plannerly - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website plannerly.com\nSocial X Facebook\nKey Metrics\nFounded Year\n2015\nLocation\nIrvine, United States\nStage\nFunding Raised\nInvestors\nShadow Ventures\nRanked\n96 th among 2491 active competitors\nEmployee Count\n17 as on Aug 31, 2026\nSimilar Companies\nProcore & 2727 more\nView Plannerly's full profile\nPDF Illustration Image\nSign up to download Plannerly's company profile\nSign Up for Free\n\nPlannerly's funding and investors\n\nPlannerly is a funded company.Plannerly has1 institutional investor .\nView details of Plannerly's funding rounds and investors"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/lodplanner",
+    "title": "Plannerly - The BIM Management Platform | LinkedIn",
+    "excerpts": [
+     "* Games\nSign in Join for free\nPlannerly - The BIM Management Platform’s cover photo\nPlannerly - The BIM Management Platform\n\nPlannerly - The BIM Management Platform\n\nSoftware Development\n\nIrvine, CA 29,273 followers\n\nPlannerly simplifies BIM planning, management and compliance to ISO 19650.\n\nFollow\n* Discover all 16 employees\n* Report this company\n\nAbout us\n\nWe believe that you should have fewer administration burdens, your team should experience less waste/rework, your customers should receive the BIM they need and everyone on your projects should walk around with a smile on their face. Find out more: plannerly.com/about\nWebsite plannerly.com\nExternal link for Plannerly - The BIM Management Platform\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Irvine, CA\nType Privately Held\nFounded 2017\nSpecialties BIM, Lean, Planning, Digital Engineering, Digital Construction, Building Information Modeling, BIM Management, BIM Execution Plans, Level of Information Need, ISO 19650, BEP, and LOD\n\nLocations\n\n* Primary\n3333 Michelson Dr\nSuite 300\nIrvine, CA 92612, US\nGet directions\n\nEmployees at Plannerly - The BIM Management Platform\n\n* Click here to view Olli Seppänen’s profile ### Olli Seppänen\n* Click here to view Clive Jordan’s profile ### Clive Jordan\n* Click here to view Dan Fauchier, Lean LCI-CPC-SME, CMF’s profile ### Dan Fauchier, Lean LCI-CPC-SME, CMF\n* Click here to view Ergo Pikas’ profile ### Ergo Pikas\nSee all employees"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/plannerly-the-bim-management-platform",
+    "title": "Plannerly - The BIM Management Platform Overview, Address & Contact",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nPlannerly - The BIM Management Platform\n\nPlannerly - The BIM Management Platform\n\nSoftware Development • Flag of US Irvine, California, United States • 11-20 Employees\nView Top Employees At Plannerly - The BIM Management Platform\nCompany overview\n* Headquarters | 3333 Michelson Dr, Suite 300, Irvine, CA 92612, US\n* Website | plannerly.com\n* Keywords | Planning, BIM, Lean, Building Information Modeling, Bim Management, Digital Engineering, BEP, Digital Construction, LOD, Bim Execution Plans, Iso 19650, Level Of Information Need\n* Founded | 2017\n* Employees | 11-20\n\n...\n\nEmployees by Management Level\n\nTotal employees: 11-20\nSeniority\nEmployees\nEntry\n7\nFounder/Owner\n2\nC-Suite\n1\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nPlannerly - The BIM Management Platform has 5 employees across 4 departments.\nDepartments\nNumber of employees\nSales\n2\nConsulting\n1\nEngineering & Technical\n1\nShow all departments\nSee all employees\n\nFunding Data\n\nPlannerly - The BIM Management Platform has never raised funding before.\n\nPlannerly - The BIM Management Platform Tech Stack\n\n...\n\nFrequently asked questions\n\nWhat is the address of Plannerly - The BIM Management Platform?\nPlannerly - The BIM Management Platform is located in Irvine, California, US.\nWhen was Plannerly - The BIM Management Platform founded?\nPlannerly - The BIM Management Platform was founded in 2017 , making it 9 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Plannerly - The BIM Management Platform have?\nPlannerly - The BIM Management Platform has approximately 11-20 employees. The company continues to grow its workforce to support its business operations and expansion."
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Plannerly-The-BIM-Management-Platform-99498",
+    "title": "Plannerly - The BIM Management Platform - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United States › Plannerly - The BIM Management Platform\nPlannerly - The BIM Management Platform logo\n\nPlannerly - The BIM Management Platform\n\nWe believe that you should have fewer administration burdens, your team should experience less waste/rework, your customers should receive the BIM they need and everyone on your projects should walk around with a smile on their face. Find out more: plannerly.com/about\nDownload Plannerly - The BIM Management Platform Employee Directory\nGet Plannerly - The BIM Management Platform Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 17 Employees Found Irvine, United States Founded 2017 10 Similar Companies\n17 Employees Found\n93% Email Coverage\n$1.1M Est Revenue\n1 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format Headquarters\n\n...\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2017 2017\nEmployees\n11-50 employees [View all View all Plannerly - The BIM Management Platform employees]()\nHQ\n3333 Michelson Dr, Irvine, CA, 92612, US 3333 Michelson Dr, Irvine, CA, 92612, US\nContact Number\n[\\+43 1 1234567](tel:+4311234567) [\\+43 1 1234567](tel:+4311234567)\nWebsite\n[plannerly.com](plannerly.com/) [plannerly.com](plannerly.com/)\nKeywords\nPlanning BIM Lean Building Information Modeling BIM Management Digital Engineering BEP Digital Construction LOD BIM Execution Plans ISO 19650 Level of Information Need\n\nPlannerly - The BIM Management Platform Competitors\n\nView all\nBluebeam, Inc.\nBluebeam, Inc.\nSoftware Development • 501-1,000 employees • London, United Kingdom\n\n...\n\nTo contact Plannerly - The BIM Management Platform customer service number in your country click here to find .\nWho is the CEO of Plannerly - The BIM Management Platform?\nClive Jordan is the CEO of Plannerly - The BIM Management Platform.\nWho are the decision makers in Plannerly - The BIM Management Platform?\nThe decision makers in Plannerly - The BIM Management Platform are Clive Jordan , Akos Hamar , David Porter, etc. Click to Find Plannerly - The BIM Management Platform decision makers emails .\nWhere is Plannerly - The BIM Management Platform headquarters located?\nPlannerly - The BIM Management Platform headquarters is located at 3333 Michelson Dr, Suite 300, Irvine, CA 92612, US.\nWhat is Plannerly - The BIM Management Platform's annual revenue?\nPlannerly - The BIM Management Platform generates an estimated $1M–$5M annually, based on industry analysis and publicly available market data.\nHow can I contact Plannerly - The BIM Management Platform?\nYou can contact Plannerly - The BIM Management Platform by calling +43 1 1234567.\nWhere is Plannerly - The BIM Management Platform headquarters located?\nPlannerly - The BIM Management Platform headquarters is located at 3333 Michelson Dr, Suite 300, Irvine, CA 92612, US.\nWhat is Plannerly - The BIM Management Platform's annual revenue?\nPlannerly - The BIM Management Platform generates an estimated $1M–$5M annually, based on industry analysis and publicly available market data."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/plannerly",
+    "title": "Plannerly | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nPlannerly logo\n\nPlannerly\n\n11 people · 0 jobs\nFollow\nPlannerly is a BIM management platform that provides BIM execution planning.\nIndustries\nSoftware, Architecture +1\nHeadquarters\nIrvine, United States\nEmployees\n11-50\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nClive Jordan\nCo-founder & CEO 5\nClive Jordan\nCollapse\nAkos Hamar\nCo-founder & COO 3\nDavid Porter\nCo-Founder, VP of Product, and Lead Software Engineer 0\n\nTeams\n\nThis company has no teams yet\n\nOffices\n\n* HQ\n2 people · 0 jobs\nCompany\nAbout Contact Blog\nBusiness\nSolutions Trust Pricing\nDirectory\nCompanies People\nFeatures\nEmployer Branding Professional Networking Job Discovery\nSocial\n   \n© 2026 Orgio, Inc.\nTerms Privacy Do not sell my info"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/plannerly",
+    "title": "Plannerly - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Resources Advanced Search\nStart Free Trial Talk With Sales Pricing Log In\nLog In Plannerly CB Rank 375157 Heat Score 50\nSave Actions\nPlannerly is a BIM management platform that provides BIM execution planning.\nFounded obfuscated\nobfuscation Private Irvine , California , United States 11-50 plannerly.com/  \nArchitecture Construction Software\nPlannerly\nSection: Overview Actions\nOverview\nPlannerly\nHeat Score 50 Unlock best-in-class private company insights with Crunchbase Pro\n\n...\n\nGrowth Score - The measure of growth based on company activity, operational metrics, and investments\nGrowth Trend - The change in the growth score over the given time period\nHeat Score - The measure of the market interest, media activity, and Crunchbase profile activity\nHeat Trend - The change in the heat score over the given time period\nLearn More >\n3M 1Y 2Y 5Y 10Y\nSee more interactive data and historical milestones on desktop for the best experience ## About Plannerly\nCB Rank 375157\nPlannerly is a BIM management platform that provides BIM execution planning.\nFounded obfuscated\nobfuscation Private Irvine , California , United States 11-50 plannerly.com/  \nArchitecture Construction Software ## Key People\n\n...\n\n* Search 6M+ private companies\nTry Pro Free People\nView Profiles & Contacts\nHeadcount 11-50 Employee Profiles 2 Contacts 5 ## Employee Profiles\n* Photo of Clive Jordan\nClive Jordan CEO & Co-Founder\n* Photo of David Porter\nDavid Porter Co-Founder, VP of Product, and Lead Software Engineer\nView All News\n\nNews and Press\n\nNews • Jul 22, 2024\nobfuscated\nobfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated\nNews • Sep 20, 2023\nobfuscated\nobfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated\nNews • Aug 9, 2023\nobfuscated\nobfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated\nNews • Jul 20, 2023\nobfuscated\nobfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated obfuscated\nAccess a complete feed of recent news and press, from product launches to leadership changes.\n\n...\n\nLists Featuring This Company\n\nArchitecture Companies With Fewer Than 100 Employees (Top 10K)\n9,373 Number of Organizations  • $4.1B Total Funding Amount  • 1,726 Number of Investors\nTrack\nWestern US Architecture Companies (Top 10K)\n9,930 Number of Organizations  • $11B Total Funding Amount  • 460 Number of Investors\nTrack\nConstruction Companies With Less Than $500M in Revenue (Top 10K)\n9,963 Number of Organizations  • $99B Total Funding Amount  • 7,037 Number of Investors\nTrack\nArchitecture Companies With Fewer Than 1000 Employees (Top 10K)\n9,039 Number of Organizations  • $12.5B Total Funding Amount  • 2,149 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is Plannerly 's headquarters? Plannerly is located in Irvine , California , United States . Who are Plannerly 's competitors? Alternatives and possible competitors to Plannerly may include Autodesk , Trimble , and Woolpert .\nWho We Are"
+    ]
+   },
+   {
+    "url": "https://enterpriseleague.com/company/plannerly-the-bim-management-platform",
+    "title": "Plannerly - The BIM Management Platform | Irvine, United States (US) | Enterprise League",
+    "excerpts": [
+     "Enterprise League logo\nSearch Enterprise League Results update as you type. Use up and down arrows to review, Enter to open.\nHome Home Company Search Company Search\nAwards Awards\nPlannerly - The BIM Management Platform Logo\n\nPlannerly - The BIM Management Platform\n\nIrvine, United States (US) · Information Technology\nSave Contact\nAbout Products Services\n\nDo you work at Plannerly - The BIM Management Platform?\n\nClaim this profile to manage your company.\nClaim Profile\nVerified by Enterprise League\nData quality\nComplete · Accuracy\n#bim #lean #planning #digital engineering #digital construction #building information modeling #bim management #bim execution plans #level of information need #iso 19650\nPlannerly - The BIM Management Platform is a Information Technology company based in Irvine, United States (US), founded in 2017, with 10-20 employees. Plannerly - The BIM Management Platform's profile is verified on Enterprise League.\n\nOverview\n\nPlannerly is a US-based BIM Management Platform provider specializing in simplifying BIM planning, management, and compliance to ISO 19650 standards.\nWe help construction and engineering firms streamline their BIM workflows, reduce administrative burdens, and ensure adherence to industry best practices. Plannerly’s platform provides a centralized solution for managing BIM standards, creating BIM Execution Plans, and verifying BIM compliance, ultimately improving project outcomes and team collaboration.\nPlannerly distinguishes itself through its intuitive Scope tool for visual scoping, automated BIM checking capabilities, and comprehensive ISO 19650 training resources. We’re trusted by over 100,000 teams globally, empowering them to maximize productivity and achieve seamless project delivery.\nOur commitment to innovation and user-friendliness makes Plannerly the ideal partner for organizations seeking to embrace digital construction and achieve ISO 19650 compliance.\nVisit Official Website\nMost teams do this before shortlisting\n\nContact Details\n\nhello@plannerly.com\nIrvine, United States (US), 3333 Michelson Dr\nFounded\n2017 Company Type\nPrivate Limited Company Employees\n10-20\n\nCategories\n\nWeb Development Developer Tools Software\n\nKeywords"
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/plannerly",
+    "title": "Plannerly | Valuation, Funding Rounds & Stock Price | Caplight",
+    "excerpts": [
+     "Caplight Logo\nProducts\nSolutions\nResources\nLog in Book a demo\nCompanies Plannerly\nPlannerly\n\nPlannerly\n\nPrivate\nIrvine, California Enterprise Software plannerly.com\nLast Round\nAccelerator\nApr 3, 2019\n\nCompany Overview\n\nPlannerly operates in Enterprise Software and is based in Irvine, California. Its latest recorded funding round was an Accelerator round in April 2019.\nPlannerly is a software company that provides a cloud-based Building Information Modeling (BIM) management platform for architecture, engineering, and construction professionals.\nSector\nEnterprise Software\nVerticals\nConstruction Tech, Building Information, Project Management, Vertical SaaS\nBusiness Model\nB2B\nCustomer Profile\nSubscription SaaS, Freemium\nAI Layer\nApplication\n\n...\n\nCaplight facilitates secondary market transactions for accredited investors. When was Plannerly's last funding round?\nPlannerly's most recent funding round was Accelerator on April 3, 2019. Who are the main investors in Plannerly?\nKey investors in Plannerly include Shadow Ventures. Will Plannerly IPO soon?\nNo public IPO plans have been announced for Plannerly. How can I track Plannerly secondary market activity?\nCaplight tracks bids, offers, and trades in Plannerly's shares on secondary markets.\n\nFirmographic Details\n\nHeadquarters Irvine, California\nEmployee Range 17\nYear Founded 2015\nLast Funding Apr 3, 2019\n\nInstitutional Data Access"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6ac0a4a4f0254472046fab5e2a62db97"
+ }
+}

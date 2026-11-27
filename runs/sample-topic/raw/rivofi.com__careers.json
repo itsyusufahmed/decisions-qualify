@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Rivo",
+  "website": "https://rivofi.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rivo",
+   "website": "https://rivofi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.594,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.13270816952660333
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.05270135498121193
+   }
+  },
+  "usage": {
+   "input_tokens": 5387,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.rivofi.com/blog/funding-announcement/",
+    "title": "Rivo Raises $3.1M and Comes Out of Beta",
+    "excerpts": [
+     "Rivo Raises $3.1M and Comes Out of Beta\n\nRivo raises $3.1M to build autonomous cash management, helping people earn more on idle cash without changing how they bank.\nBy Ambrish Tyagi September 7, 2026 5 min read\nRivo announces $3.1 million in funding and its public launch out of beta\nToday, we are announcing that Rivo has raised $3.1 million in total funding, including a $2.7 million seed round, with backing from South Park Commons, Wisdom Ventures, Script Capital, 645 Ventures, 20VC, and Jag Duggal, former Chief Product Officer at Nubank, who joins as an angel investor and advisor. This Week in Fintech covered the full story here .\nWith today's launch, Rivo is open to the public. If you have idle cash sitting in your bank account earning close to nothing, you can start earning more without switching banks. Get started here .\n\n...\n\nThe Team\n\nBuilding autonomous cash management is an engineering challenge as much as a financial one. The system has to make the right decision every time under constantly changing conditions. Pay cycles shift, bills land early, shared accounts run low, unexpected charges show up. The system has to know when to move money, when to bring it back, and when to do nothing.\nBefore starting Rivo, I led AI at Cruise during the launch of its commercial robotaxi service in San Francisco and previously worked on applied AI at Amazon. What made self-driving difficult was never the open road. It was the hard cases: a cyclist swerving or a truck stopping where it shouldn't be. The system only worked once it could handle those situations reliably. Rivo applies that same discipline to household cash.\nVince Maniago, our Head of Product, was formerly Chief Product Officer at Personal Capital (acquired for approximately $1 billion) and a product leader at Mint, where he helped scale the platform to more than 20 million users. Raj Kiran, our CTO, built foundation models previously at Krutrim and Microsoft. Shruti Sharma, our Head of Risk and Compliance, has prior experience at Capital One, JPMorgan Chase, and LinkedIn.\n\nWhat Comes Next"
+    ]
+   },
+   {
+    "url": "https://www.rivo.io/about",
+    "title": "About Rivo: The Loyalty and Retention Platform for Shopify",
+    "excerpts": [
+     "Explore 115+ new product updates\nRivo AI, Discount Functions, Subscription Loyalty & more.\nLearn More\nOpen\n\nAbout Rivo\n\nRivo is a loyalty and referrals platform for Shopify created to drive revenue and retention. Our platform is used by brands like HexClad, Ridge, True Classic, Kitsch, Laura Geller, ALOHA, Pier1, Caraway, Heights, nuuds, Princess Polly and over 7,000 more.\n\nWhen and where\n\nOur team of 23 people bring experience from Shopify, Airbrake, InVision, Github, Retention.com, Yotpo, Sendlane and Shogun. We're headquartered in Las Vegas, Nevada, USA and work remotely around the world.\nVisit our events page to find out what's new or connect with us on LinkedIn .\nThree men standing on a sidewalk with backpacks and sunglasses.\n$1.5B\nrevenue driven by Rivo\n$0\nIn venture capital, 100% bootstrapped\n7000+\nBrands on Rivo\n19*\nTeam members worldwide\n\nBootstrapped and built to scale\n\n*And growing!\nFeatures Grid ICon\nour team\n\nMeet the Rivo team\n\nGet in touch We're hiring!\nStuart Chaney\nFounder & CEO\n \nAlex Lazoff\nCRO"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9168799/new-business-sales-representative-20-42-hr-rivo-holdings-llc",
+    "title": "New Business Sales Representative ($20-$42/hr) at RIVO Holdings, LLC | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › RIVO Holdings, LLC › New Business Sales Representative ($20-$42/hr)\n\nNew Business Sales Representative ($20-$42/hr)\n\nRIVO Holdings, LLC · San Diego, California · On-site · Full-time · New grad, 0–1 years · Listed 3 weeks ago\nApply now\n\nAbout this role\n\nCompany Description\n\nAt RIVO, you will find we  recognize hard work and performance, foster a culture of growth,  and  encourage collaboration  across departments. We value the unique skills and experiences that each employee brings to the table, recognizing that this diversity strengthens our company and helps us fulfill our core values:  Respect, Integrity, Value, and Opportunity .\n\n...\n\nSalary Not listed Sales pay in San Diego\nLocation San Diego, California, United States\nWork model On-site\nExperience New grad, 0–1 years\nRole type Full-time\nListed Oct 28, 2026\n\nGet alerts for jobs like this\n\n* Sales new-grad job alerts\n* New-grad job alerts in the US\n* New-grad job alerts at fintech and payments companies\n* Entry-level jobs\nEmail me similar jobs\n\nRIVO Holdings, LLC\n\nrivoholdings.com · 201–500 employees\n* Fintech & Payments\n* Banking & Insurance\nRIVO Holdings is a San Diego financial technology company. It provides business support across sales, customer service, underwriting, and delinquency management. The company also works to expand consumer access to credit through technology and financial services.\nAll 7 roles at RIVO Holdings, LLC"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9214620/inside-sales-representative-rivo-holdings-llc",
+    "title": "Inside Sales Representative at RIVO Holdings, LLC | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › RIVO Holdings, LLC › Inside Sales Representative\n\nInside Sales Representative\n\nRIVO Holdings, LLC · San Diego, California · On-site · Full-time · Junior, 1–2 years · Listed 2 weeks ago\nApply now\n\nAbout this role\n\nCompany Description\n\nJoin a high-energy inside sales team located in the heart of downtown San Diego. You will work with a steady stream of warm leads helping customers secure financial services over the phone. This is a performance-driven environment where your earning potential is directly tied to your success.\nEnjoy paid training and a full-time Monday-Friday schedule with no nights or weekends.\n\n...\n\nSalary Not listed Sales pay in San Diego\nLocation San Diego, California, United States\nWork model On-site\nExperience Junior, 1–2 years\nRole type Full-time\nListed Oct 29, 2026\n\nGet alerts for jobs like this\n\n* Entry-level sales jobs\n* Entry-level jobs in the US\n* Entry-level jobs at fintech and payments companies\n* Junior jobs\nEmail me similar jobs\n\nRIVO Holdings, LLC\n\nrivoholdings.com · 201–500 employees\n* Fintech & Payments\n* Banking & Insurance\nRIVO Holdings is a San Diego financial technology company. It provides business support across sales, customer service, underwriting, and delinquency management. The company also works to expand consumer access to credit through technology and financial services.\nAll 7 roles at RIVO Holdings, LLC"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written.\n\n...\n\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\nThe list above opens on the US, Canada, the UK and Europe, and Australia, and the index covers every country. Type any city, state or country into the location box to see only sales jobs near you, posted in the last 24 hours, or start with one of these:\n* New York\n* Los Angeles\n* Chicago\n* Austin\n* Toronto\n* Vancouver\n* London\n* Manchester\n* Dublin\n* Berlin\n* Amsterdam\n* Paris\n* Sydney\n* Melbourne\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n* SmartRecruiters 8 of 196\n\n...\n\nGet jobs like these matched to you\n\nHiringNow reads these career sites all day and matches each new job to your resume, so you can apply while the posting is still fresh.\nGet started free\n\nMore jobs posted today\n\nAll jobs posted today\n\nBy role\n\n17 roles, busiest first\n* Entry-level jobs 298 new today\n* Sales jobs 196 new today\n* Operations jobs 132 new today\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found."
+    ]
+   },
+   {
+    "url": "https://apiva.ai/sales/rivoholdingsllc/new-business-sales-representative-20-42-hr-0a8a523b",
+    "title": "New Business Sales Representative ($20-$42/hr) at RIVO Holdings, LLC — Apiva",
+    "excerpts": [
+     "← All roles at RIVO Holdings, LLC\n\nNew Business Sales Representative ($20-$42/hr)\n\nRIVO Holdings, LLC · San Diego, CA, us\n\nThe role\n\nThis is a call center sales position where the representative contacts new customers by phone, voicemail, and email to promote and sell financial loan products. Warm leads are provided daily, and the role carries individual and team sales targets. The posting emphasizes a schedule without evening or weekend work and performance-based bonus potential.\nLocation San Diego, CA, us\nLevel Junior\nEducation None\nWhat we know that the posting doesn’t say\n* Seen 2 days ago still listed on the employer’s careers page\n* Posted 24 days ago the date on the employer’s posting\nApply with Apiva Apply on the company site\n\nAbout RIVO Holdings, LLC\n\nRIVO Holdings offers financial lending products and services to consumers.\n\nWhat you would do\n\n...\n\nKey skills\n\n* phone sales\n* telesales\n* objection handling\n* negotiation\n* persuasion\n* follow-up\n* customer communication\nJoin our dynamic Sales team where every call you make as a New Business Sales Representative puts you one step closer to unlocking unlimited earning potential! Elevate your sales career and increase your income with better work-life balance! No more late nights or weekends. Join a company where you…\nExtracted from the employer’s posting. Read it in full on RIVO Holdings, LLC’s careers page\n\nApply without filling the form\n\nApprove this role and the application is completed for you, including a résumé tailored to it. You get a confirmation when it lands, and a credit is only spent when a submission is confirmed.\nClaim 25 free applications\n\nOther roles at RIVO Holdings, LLC\n\n* Inside Sales Representative San Diego, CA, us\nAll 2 roles at RIVO Holdings, LLC →\nApiva is operated by KITEJOBS PRIVATE LIMITED. Job applications, sent for you, with a confirmation for every one."
+    ]
+   },
+   {
+    "url": "https://www.rivoholdings.com/",
+    "title": "Rivo Holdings",
+    "excerpts": [
+     "* What We Do\n* Who We Are\n* Endorsements\n* Careers\n* Contact\n\nRESPECT.\n\nINTEGRITY.\n\nVALUE.\n\nOPPORTUNITY.\n\nFor the last decade, Rivo Holdings has been a leader in Financial Technology. We provide exceptional support for every facet of your business. From sales and customer service to underwriting and delinquencies, our well-trained team is built to seamlessly make your company more efficient and profitable.\nSEE HOW WE DO IT\n\n...\n\nCAREERS\n\nAT RIVO\nHeadquartered in the financial district of downtown San Diego, Rivo Holdings offers a diverse, vibrant, and professional work environment.  We are a creative, innovative, and goal-oriented company that understands the value of work/life balance.  Rivo provides challenging and rewarding opportunities to talented and driven individuals.  To join our fun, fast-paced, and energetic team, we encourage you to apply today!\nLEARN MORE ABOUT CAREERS AT RIVO\n619.436.1100 530 B. Street, Suite 2300 San Diego, CA 92101\n  \nfooter-logo\nCalifornia Privacy Policy · CCPA: Do Not Sell My Information\n© 2026 Rivo Holdings, LLC. All Rights Reserved."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\n...\n\nPages with enough open roles to compare\nSoftware Engineer jobs at Rippling 82 Account Executive jobs at Rippling 26 Engineering Manager jobs at Rippling 19 Account Manager jobs at Rippling 15 Marketing Manager jobs at Rippling 6 Project Manager jobs at Rippling 6 Accountant jobs at Rippling 6 Customer Support jobs at Rippling 5\nSee how you match to open Sales Development Representative roles at Rippling — free, no spam.\nJoin Dreamwork — free →\nHiring data on this page comes from dreamwork 's index of public job postings.\nUpdated November 23, 2026"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\nWith Aerovy, OEMs:"
+    ]
+   },
+   {
+    "url": "https://www.trabal.io/jobs/titles/sdr-bdr",
+    "title": "SDR & BDR jobs in Europe: 290 open, 28% in English",
+    "excerpts": [
+     "SDR & BDR jobs in Europe\n\n290 open SDR & BDRroles across Europe right now, at 136companies, collected straight from their own career pages.54were posted in the last 7 days.\nUpdated 24 November 2026 · checked every day · How we count\n\nHiring right now\n\n290 open roles\n54 new this week\n136 companies\nS Salesforce · 25 Perk (TravelPerk) logo Perk (TravelPerk) · 13 Zendesk logo Zendesk · 9 Checkout.com logo Checkout.com · 6 Fivetran logo Fivetran · 6 Aircall logo Aircall · 6 Greenly logo Greenly · 5 SoSafe logo SoSafe · 5 + 128 more\n\n...\n\nWhat an SDR or BDR does\n\nSales and business development representatives (SDRs and BDRs) open the sales process: they research companies, reach out by email, phone and LinkedIn, and book first meetings for account executives. It's the most common way into tech sales, and many SDRs move up to account executive within one or two years.\nWe count a role here when its job title says it is one (including the usual variants, abbreviations and local-language titles), so the list matches what companies actually call the job. It sits in our sales area, next to other sales, business development and partnerships roles.\n\n...\n\nWhich companies are hiring for SDR & BDR roles in Europe?\n\nRight now: Salesforce (25), Perk (TravelPerk) (13), Zendesk (9), Checkout.com (6) and Fivetran (6), and 131 more companies. Every role comes straight from the company's own career page, checked every day.\n\nWhere are most SDR & BDR jobs in Europe?\n\nDublin (52), London (48), Barcelona (42), Paris (33) and Berlin (30)."
+    ]
+   }
+  ],
+  "decision_id": "decisions_27f571219497db3344da762a4a343acd"
+ }
+}

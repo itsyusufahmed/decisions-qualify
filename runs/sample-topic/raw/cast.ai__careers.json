@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Cast AI",
+  "website": "https://cast.ai",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Cast AI",
+   "website": "https://cast.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.661,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.9831871492413305
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.9272402421535809
+   }
+  },
+  "usage": {
+   "input_tokens": 4990,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/cast-ai",
+    "title": "Cast AI careers: 32 open roles, 94% remote | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Cast AI\nCast AI\n\nCast AI careers\n\nOfficial careers page: job-boards.greenhouse.io/castaigroupinc ↗\n32 open roles · updated 21 Nov 2026\nRemote 94% of roles 30 of the 32 newest roles\nCast AI is hiring: 32 open roles as of Nov 21 (5 closed). Most are in Boston, Bengaluru and New York City; 30 are remote.\nSoftware engineering 18 open\nSenior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Remote Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Remote Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Remote\nSales & business development 8 open\nVP of Channel | USA Remote Account Executive | Enterprise | United States (Kimchi) Remote Regional Vice President, Sales, AMER (Kimchi) Remote\nAI & machine learning 2 open\nSenior Applied ML Engineer | Kimchi (Model Router) Remote Senior ML Engineer | Kimchi (Inference Stack Optimization) Remote\nSee all 32 roles\nSoftware engineering 18 Sales & business development 8 AI & machine learning 2 Data science & analytics 1 Product management 1 Solutions & developer relations 1\n\n...\n\n* Open roles | 32\n* This week | 5 roles closed.\n* 12 weeks | 31 → 32 open\n* Top cities | Boston 2 · Bengaluru 2 · New York City 2\n* Remote | 30 roles\n* Posted pay | not posted\nThis week at Cast AI: 5 roles closed.\n32 open\n\nOpen roles at Cast AI\n\nChecked on Cast AI’s careers page Nov 21, 2026\nCast AI VP of Channel | USA Cast AI United States VP of Channel | USA United States Pay not posted 1w ago Cast AI Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Cast AI Cyprus; Finland; Ireland; Malta; Montenegro; Sweden Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Cyprus; Finland; Ireland; Malta;\n\n...\n\nFrequently asked\n\nIs Cast AI hiring right now?\nYes. Cast AI has 32 open roles live on its own careers page today, and the list above refreshes daily. Does Cast AI hire remote?\nAbout 30 of Cast AI’s 32 open roles (94%) are remote. The rest are based in its offices, including Miami, US. Does Cast AI hire freshers?\nNot right now: none of Cast AI’s 32 open roles is marked entry level or internship. landed checks its careers page every day and can apply the day one opens. How do I apply to Cast AI?\nCast AI takes applications on Greenhouse. Every role above links to Cast AI’s own application. Or let landed apply for you: it fills the company’s form with your profile and writes the answers for each role."
+    ]
+   },
+   {
+    "url": "https://cast.ai/careers/apply/?gh_jid=4363796009",
+    "title": "Business Development Representative | Singapore - Careers @ Cast AI",
+    "excerpts": [
+     "Business Development Representative | Singapore\n\nAPAC; Singapore\nApply for this role\n\nWhy Cast AI?\n\nCast AI is an automation platform that operates cloud-native and AI infrastructure at scale. By embedding autonomous decision-making directly into Kubernetes and cloud environments, Cast AI continuously optimizes performance, reliability, and efficiency in production.\nThe old way doesn’t work. As Kubernetes and AI environments grow, manual decisions don’t. Cast AI replaces tickets, alerts, and manual tuning with continuous automation that adapts infrastructure as conditions change. Efficiency and cost savings follow naturally from that automation.\nOver 2,100 companies already rely on Cast AI, including Akamai, BMW, Cisco, FICO, HuggingFace, NielsenIQ, Swisscom, and TGS.\n**Global team, diverse perspectives ** We’re headquartered in Miami, but our impact is international. We take a global and intentional approach to diversity. Today, Cast AI operates across 34 countries spanning Europe, North America, Latin America, and APAC, bringing a wide range of perspectives into how we build and lead.\n**Unicorn momentum ** In January 2026, we achieved unicorn status with a strategic investment from Pacific Alliance Ventures, the corporate venture arm of Shinsegae Group (a $50+ billion Korean conglomerate). Our valuation now exceeds $1 billion, and we’re just getting started.\nJoin us as we build the future of autonomous infrastructure.\n\nAbout the role\n\nAs a Business Development Representative at Cast AI, you’ll be on the front lines of pipeline generation for our APAC business. Your mission is to identify high-value accounts, engage technical and business buyers, and create meaningful first conversations that develop into qualified sales opportunities.\nYou’ll work closely with Account Executives, Marketing, and the broader global BDR organization to execute territory strategies, test new messaging, and build predictable pipeline across the region.\nThis is a high-impact role for someone who enjoys prospecting, learning complex technology, experimenting with new approaches, and taking ownership of their results.\n\nRequirements:\n\n* Demonstrated success in business development, sales development, or a similar prospecting-focused role.\n* Strong written and verbal communication skills, with the ability to tailor messaging to different personas.\n* Proven ability to execute cold outbound prospecting and conduct thoughtful account research.\n* Ability to understand and communicate the value of complex technical products.\n\n...\n\nHiring process\n\n* Screening call with Recruiter\n* Hiring Manager interview\n* 1-2 additional interviews based on the role"
+    ]
+   },
+   {
+    "url": "https://cast.ai/careers/apply?gh_jid=4455343009",
+    "title": "Business Development Representative | French Speaking - Careers @ Cast AI",
+    "excerpts": [
+     "Back to Careers\n\nBusiness Development Representative | French Speaking\n\nLondon, England, United Kingdom\nApply for this role\n\nWhy Cast AI?\n\nCast AI is an automation platform that operates cloud-native and AI infrastructure at scale. By embedding autonomous decision-making directly into Kubernetes and cloud environments, Cast AI continuously optimizes performance, reliability, and efficiency in production.\nThe old way doesn’t work. As Kubernetes and AI environments grow, manual decisions don’t. Cast AI replaces tickets, alerts, and manual tuning with continuous automation that adapts infrastructure as conditions change. Efficiency and cost savings follow naturally from that automation.\nOver 2,100 companies already rely on Cast AI, including Akamai, BMW, Cisco, FICO, HuggingFace, NielsenIQ, Swisscom, and TGS.\n\n...\n\nAbout the role\n\nFrance is one of the markets Cast AI is moving into across EMEA, and we’re looking for a French-speaking BDR in London to open it up.\nYou’ll be the person starting conversations with engineering, DevOps, and cloud leaders at French and francophone companies – in their language, with outreach that’s clearly been researched rather than templated. There’s no inherited playbook for this market. What works in France, which accounts to go after first, and how Cast AI shows up there will be shaped by what you build.\nYou’ll do it from a BDR team that’s actively scaling in EMEA, alongside AEs who turn your conversations into deals, and with a product whose value is easy to land once the conversation starts. If you want to grow into an AE seat, sales leadership, or the person who writes the playbook for the next French-speaking hire, this is the place to start."
+    ]
+   },
+   {
+    "url": "https://companies.morningstack.app/company/greenhouse-castaigroupinc",
+    "title": "Cast AI engineering jobs: 12 open roles | Morning Stack",
+    "excerpts": [
+     "Morning Stack · hiring index\nMethodology morningstack.app ↗\nCompanies › Cast AI\n\nEngineering roles at Cast AI\n\n12 open roles in our catalog, collected from Cast AI's own Greenhouse feed. Last seen 21 November 2026. Every link below goes to Cast AI's posting, not to us.\nJump to a lane: Software engineering (8) · Data and machine learning (2) · Platform, infrastructure and SRE (2)\n\nSoftware engineering · 8\n\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Cyprus; Finland; Ireland; Malta; Montenegro; Sweden Posted 12 November 2026\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) European Union Posted 12 November 2026\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Estonia; Greece; Latvia; Lithuania; Poland; Slovakia; Ukraine Posted 12 November 2026\n* Senior Software Engineer | Database Optimization European Union Posted 6 November 2026\n* Senior Software Engineer | Kubernetes Automation Estonia; Greece; Latvia; Montenegro; Slovakia Posted 26 October 2026\n\n...\n\n* Senior Software Engineer | Product Foundations Moldova; Montenegro; North Macedonia; Ukraine Posted 26 October 2026\n\nData and machine learning · 2\n\n* Senior Applied ML Engineer | Kimchi (Model Router) Austria; France; Germany; Italy; Netherlands; Poland; Spain; United Kingdom Posted 15 October 2026\n* Senior ML Engineer | Kimchi (Inference Stack Optimization) Austria; France; Germany; Italy; Netherlands; Poland; Spain; United Kingdom Posted 15 October 2026\n\nPlatform, infrastructure and SRE · 2"
+    ]
+   },
+   {
+    "url": "https://cast.ai/careers/apply?gh_jid=4011646009",
+    "title": "Senior Data Scientist - Careers @ Cast AI",
+    "excerpts": [
+     "* Company\nBook a call Sign in Start free trial\nBack to Careers\n\nSenior Data Scientist\n\nBulgaria; Croatia; Czechia; Greece; Hungary; Latvia; Lithuania; Poland; Romania; Ukraine\nApply for this role\n\nWhy Cast AI?\n\nCast AI is the leading Application Performance Automation (APA) platform, enabling customers to cut cloud costs, improve performance, and boost productivity – automatically.\nBuilt originally for Kubernetes, Cast AI goes beyond cost and observability by delivering real-time, autonomous optimization across any cloud environment. The platform continuously analyzes workloads, rightsizes resources, and rebalances clusters without manual intervention, ensuring applications run faster, more reliably, and more efficiently.\nHeadquartered in Miami, Florida, Cast AI has employees in more than 32 countries worldwide and supports some of the world’s most innovative teams running their applications on all major cloud, hybrid, and on-premises environments. Over 2,100 companies already rely on Cast – from BMW and Akamai to Hugging Face and NielsenIQ.\nWhat’s next? Backed by our $108M Series C, we’re doubling down on making APA the new standard for DevOps and MLOps, and everything in between.\n\nAbout the role\n\nWe are seeking a dynamic and innovative Senior Data Scientist to join our forward-thinking team. In this pivotal role, you will leverage data to drive operational excellence and spearhead the development of sophisticated machine learning models. Collaborate with top-tier Machine Learning and Data Engineers to bring these models into production and provide AI expertise across the organization, ensuring data-driven decision-making and innovative solutions."
+    ]
+   },
+   {
+    "url": "https://firmhistory.com/company/castaigroupinc",
+    "title": "Cast AI: technology history, hiring, team and filings",
+    "excerpts": [
+     "Companies › Cast AI\nC\n\nCast AI\n\n≈ 610 employees estimated from hiring · 201–1,000 people\nIn its own words: \"Cast AI continuously optimizes Kubernetes and the resources beneath it. Start read-only, automate when you’re ready, and verify the results in production.\" (its homepage)\n* Website cast.ai\n* Tracked since October 21, 2026\n* Jobs: its Greenhouse board\n* Homepage history: Common Crawl\n* Homepage today: our own read\n* Team: its own page\nCast AI has 32 open jobs on its Greenhouse board, 4 of them in the US and 0 in engineering. We have read 3 captures of its homepage, from 2022 to 2026: 16 technologies in the newest, 26 technologies in all.\n* Open jobs 32\n* In the US 4\n* Engineering 0\n* Technologies now 16\n* Switches 0\n* People named 5\nAt a glance Technology Hiring Team Its size Like it Jobs\nEach dimension\n\nIn one sentence each\n\n...\n\nHiring by month\n\nAs of November 21, 2026\nOpen now, by role: solutions engineers 4.\njobs posted that month jobs open at the month’s last read before we first read the board: only jobs still open then Every month, in numbers\n* Month | Posted | Closed | Open\n* November 2026 | 10 | 21 | 32\n* October 2026 | 28 | 8 | 41\n* September 2026 | 14 | 0 | —\n* August 2026 | 2 | 0 | —\n* July 2026 | 2 | 0 | —\n* June 2026 | 2 | 0 | —\n* April 2026 | 1 | 0 | —\n* February 2026 | 1 | 0 | —\n* August 2025 | 1 | 0 | —\nPosted counts each job once, in the month its board dates it, from the day we first saw it; closed, the jobs that left the board that month; open, the jobs on it at the month’s last read. We first read its board on October 21, 2026: before then, a month counts only the jobs still open that day.\n\nTeam\n\n...\n\n* Job | Team | Where | Posted\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) | Technology | Cyprus; Finland; Ireland; Malta; Montenegro; Sweden | Nov 2026\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) | Technology | Estonia; Greece; Latvia; Lithuania; Poland; Slovakia; Ukraine | Nov 2026\n* VP of Channel | USA | Sales | United States | Nov 2026\n\n...\n\n* Sales Engineer | Germany | Sales | Germany | Oct 2026\n* Senior ML Engineer | Kimchi (Inference Stack Optimization) | Technology | Austria; France; Germany; Italy; Netherlands; Poland; Spain; United Kingdom | Oct 2026\n* Senior Applied ML Engineer | Kimchi (Model Router) | Technology | Austria; France; Germany; Italy; Netherlands; Poland; Spain; United Kingdom | Oct 2026"
+    ]
+   },
+   {
+    "url": "https://cast.ai/careers/apply/?gh_jid=4383244009",
+    "title": "Sales Engineer | Kimchi | EMEA - Careers @ Cast AI",
+    "excerpts": [
+     "Sales Engineer | Kimchi | EMEA\n\nEMEA; European Union\nApply for this role\nWhy Kimchi?\nKimchi is the enterprise AI coding platform from Cast AI , the automation company behind cloud-native infrastructure optimization for 2,100+ organizations, including Akamai, BMW, Cisco, and HuggingFace. We took six years of autonomous-infrastructure engineering and pointed it at how enterprises write software.\nKimchi is a multi-session, multi-model coding harness with an OpenAI-compatible inference gateway and model router, IDE and desktop clients, and autonomous agents like our Code Reviewer. It reached general availability in July 2026 and is already displacing incumbent coding assistants in enterprise accounts, at a fraction of the inference cost, with the cost attribution and governance FinOps and platform teams actually need.\nYou’ll be the technical lead on our fastest-moving product line in EMEA: the person who runs the proofs of concept that decide whether an engineering org moves its coding agents onto Kimchi.\nAbout the role\nAs a Sales Engineer based in EMEA, you will be a founding member of our regional Go-to-Market organization and play a critical role in landing and expanding Kimchi within large engineering organizations across Europe, the Middle East, and Africa."
+    ]
+   },
+   {
+    "url": "https://cast.ai/careers/apply/?gh_jid=4436798009",
+    "title": "AI Solutions Architect - Careers @ Cast AI",
+    "excerpts": [
+     "Back to Careers\n\nAI Solutions Architect\n\nAtlanta, Georgia, United States; Boston, Massachusetts, United States; New York, New York, United States; Seattle, Washington, United States\nApply for this role\n\nWhy Cast AI?\n\nCast AI is an automation platform that operates cloud-native and AI infrastructure at scale. By embedding autonomous decision-making directly into Kubernetes and cloud environments, Cast AI continuously optimizes performance, reliability, and efficiency in production.\nThe old way doesn’t work. As Kubernetes and AI environments grow, manual decisions don’t. Cast AI replaces tickets, alerts, and manual tuning with continuous automation that adapts infrastructure as conditions change. Efficiency and cost savings follow naturally from that automation.\nOver 2,100 companies already rely on Cast AI, including Akamai, BMW, Cisco, FICO, HuggingFace, NielsenIQ, Swisscom, and TGS.\n**Global team, diverse perspectives ** We’re headquartered in Miami, but our impact is international. We take a global and intentional approach to diversity. Today, Cast AI operates across 34 countries spanning Europe, North America, Latin America, and APAC, bringing a wide range of perspectives into how we build and lead.\n**Unicorn momentum ** In January 2026, we achieved unicorn status with a strategic investment from Pacific Alliance Ventures, the corporate venture arm of Shinsegae Group (a $50+ billion Korean conglomerate). Our valuation now exceeds $1 billion, and we’re just getting started.\nJoin us as we build the future of autonomous infrastructure.\n\nAbout this role:\n\nYou’ll be the founding customer-facing engineer for our flagship Kimchi product within our Customer Success organization. Kimchi executes multi-model LLM workflows and autonomous agents with embedded governance and cost control."
+    ]
+   },
+   {
+    "url": "https://findcryptojobs.com/companies/cast-ai.html",
+    "title": "Cast AI Jobs — 32 Open Roles | FindCryptoJobs",
+    "excerpts": [
+     "Cast AI Jobs\n\nCast AI has 32 open roles tracked here across AMER, Atlanta, Georgia, United States; Boston, Massachusetts, United States; Charlotte, North Carolina, United States; New York, New York, United States; Raleigh, North Carolina, United States; Seattle, Washington, United States, Atlanta, Georgia, United States; Boston, Massachusetts, United States; New York, New York, United States; Seattle, Washington, United States, pulled directly from their careers page and updated daily.\n\n32 open roles right now\n\n* Role | Location | Salary | Posted\n* VP of Channel | USA Cast AI · United States | United States | — | 2026-11-13\n* Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team) Cast AI · European Union | European Union | — | 2026-11-12\n\n...\n\n* Account Executive | Enterprise | United States (Kimchi) Cast AI · United States | United States | — | 2026-11-11\n* Technical Support Engineer | India Cast AI · Bengaluru, Karnataka, India | Bengaluru, Karnataka, India | — | 2026-11-09\n* Senior Software Engineer | Database Optimization Cast AI · European Union | European Union | — | 2026-11-06\n* Sales Engineer | South India Cast AI · Bengaluru, Karnataka, India; India | Bengaluru, Karnataka, India; India | — | 2026-11-05\n* Senior Data Scientist Cast AI · Bulgaria; Croatia; Czechia; Greece; Hungary; Latvia; Lithuania; Poland; Romania; Ukraine | Bulgaria; Croatia; Czechia; Greece; Hungary; Latvia; Lithuania; Poland; Romania; Ukraine | — | 2026-11-05\n* Regional Vice President, Sales, AMER (Kimchi) Cast AI · AMER | AMER | — | 2026-11-04"
+    ]
+   },
+   {
+    "url": "https://wantremote.com/company/cast-ai-362",
+    "title": "Cast AI - Remote Hiring Profile",
+    "excerpts": [
+     "Updated Nov 22, 2026\nOpen remote roles 26\nNew this week 2\nPrimary locations Poland · Bulgaria · Croatia\nCompany website cast.ai\nOpen filtered search\n26 Open Remote Jobs Flat since previous snapshot\n$104k Est. Median Salary 6 salary samples\n62% Software Engineer Roles\n8 Active Locations\n\nRole distribution\n\nCast AI\nSoftware Engineer 62%\nSite Reliability Engineer 31%\nCloud Engineer 27%\nMachine Learning Engineer 19%\nDevOps Engineer 19%\nBackend Developer 19%\n\nHiring locations\n\nPoland Bulgaria Croatia Greece Hungary Latvia Lithuania Romania\nLocation labels are normalized from job source data. Verify eligibility on the employer application page."
+    ]
+   }
+  ],
+  "decision_id": "decisions_0b8d3d74d97049a11c3db5784bfe27c2"
+ }
+}

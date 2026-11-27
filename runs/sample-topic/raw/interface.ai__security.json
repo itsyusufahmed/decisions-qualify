@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "interface.ai",
+  "website": "https://interface.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "interface.ai",
+   "website": "https://interface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.55,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.999538483452155
+   }
+  },
+  "usage": {
+   "input_tokens": 4516,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.interface.ai/",
+    "title": "interface.ai Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "interface.ai Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nGet access\n​\nControl K\n​\n\nOverview\n\nWelcome to interface.ai's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* CCPA\n* CSA STAR Attestation\n* CSA STAR Level 1\n* GDPR\n* GLBA\n* ISO/IEC 27001:2022\n* SOC 2 Type 2\n* CSA STAR Level 2\n\ninterface.ai is reviewed and trusted by\n\n*  Dupaco Credit Union\n*  America's Credit Union\n*  Bank of Guam\n*  Ent Credit Union\n*  Greater Alliance\n*  Great Lakes Credit Union\n*  River Valley Credit Union\n*  Neighborhood Credit Union\n*  Northern Credit Union\n*  Securityplus Federal Credit Union\n*  University Credit Union\n*  U of I Community Credit Union\n*  UnitedOne Credit Union\n*  Prescient Assurance\n\nDocuments\n\nAll Public Private\nGet access Bulk download\nREPORTS ISO 27001 Year1 Surveillance Audit Certificate\nREPORTS Other Reports\nREPORTS Pentest Report\nREPORTS Security Whitepaper\nREPORTS SOC2 + CSA Star Bridge Letter 2026\nCOMPLIANCE CCPA\nCOMPLIANCE CSA STAR Attestation\nCOMPLIANCE CSA STAR Level 1\nCOMPLIANCE CSA STAR Level 2\nCOMPLIANCE GDPR\nCOMPLIANCE GLBA\nCOMPLIANCE ISO/IEC 27001:2022\nView all documents\n\nProduct Security\n\n* Data Security\n* Integrations\n* Service-Level Agreement\n\nReports\n\n* Other Reports\n* SOC2 + CSA Star Bridge Letter 2026\n* ISO 27001 Year1 Surveillance Audit Certificate\n* View more\n\nData Security\n\n* Access Monitoring\n* Data Backups\n* Data Erasure\n* View more\n\nApp Security\n\n* Bot Detection\n* Secure Development Training\n* Software Development Lifecycle\n* View more\n\nLegal\n\n* Subprocessors + Zoho + Neustar + Twilio + Microsoft Azure + Amazon Web Services (AWS)\n* Cyber Insurance\n* Data Processing Agreement\n* View more\n\nData Privacy\n\n* Cookies\n* Data Breach Notifications\n* Data Into System\n* View more\n\nAccess Control\n\n* Data Access\n* Logging\n* Password Security\n\nInfrastructure\n\n* Amazon Web Services\n* Azure\n* BC/DR\n* View more\n\nEndpoint Security\n\n* Disk Encryption\n* DNS Filtering\n* Endpoint Detection & Response\n* View more\n\nPolicies\n\nWe do not externally share policy documentation. Please reference our SOC 2 Type 2 report and or Security & Compliance Overview documentation for more details on the policies and procedures that we have in place.\n\nSecurity Grades\n\n* SecurityScorecard interface.ai Security Scorecard A grade\n* Qualys SSL Labs interface.ai A\n* UpGuard interface.ai A\n\nTrust Center Updates\n\nSubscribe\n\nLatest Pentest report and COI\n\nCompliance\nPentest report for 2026 and updated Certificate of Insurance is now available.\n\nISO 27001:2022 Year1 Surveillance Audit Certificate and SOC2+CSA Star Bridge Letter\n\nCompliance\nISO 27001:2022 Year1 Surveillance Audit Certificate and SOC2+CSA Star Bridge Letter is available now.\n\nSOC2 Type2 + CSA STAR Report 2025 is now available\n\nCompliance\nSOC2 Type2 + CSA STAR Report 2025 is now available. We have successfully completed our SOC2 Type2 annual attestation and CSA STAR Level 2 Attestation. Report is available for download\n\nISO 27001:2022 certificate and SOC2 Bridge Letter are now available.\n\nCompliance\nISO 27001:2022 certificate and SOC2 Bridge Letter are now available.\nIf you need help using this Trust Center, please contact us.\nContact support\nIf you think you may have discovered a vulnerability, please send us a note.\nReport issue\nBuilt on SafeBase by Drata Logo"
+    ]
+   },
+   {
+    "url": "https://interface.ai/data-compliance",
+    "title": "Fully Managed Intelligent Virtual Assistant Implementation | interface.ai",
+    "excerpts": [
+     "Secured Data, Safe interfaces\n\nWe at interface.ai take utmost care of your sensitive data with security, availability, processing integrity, confidentiality and privacy.\nData security becomes the foremost concern when organizations engage with third-party vendors. We ensure the maximum protection of data for our partners and our assurance is acknowledged by the SOC 2 Attestation.\nInfographic of data security\nAICPA SOC logo\n\nWe are proud to be accredited with SOC 2\n\nSOC, the “System and Organization Controls”, has affirmed that interface.ai’s information security practices, policies, procedures, and operations meet the SOC 2 standards. We are dedicated to be at the highest level of security and compliance and we are striving to become more diligent to data security.\n\nSOC2 Attestation\n\nThe SOC2 Attestation of interface.ai addresses the third-party risk concerns by assessing policies, internal controls, and procedures that directly relate to the AICPA’s Trust Services Criteria. The Trust Services Criteria (TSC) has checked interface.ai on various parameters which were successfully validated by us. This prestigious certification has affirmed that interface.ai is a secured enterprise for businesses whose regulators, auditors, compliance officers, business partners, and executives require documented standards.\ninterface.ai certificate explanation\nAI letter with icons orbiting\n\n...\n\nWe are proud to announce that interface.ai has achieved ISO 27001:2022 certification, reaffirming our commitment to the highest standards of information security. This milestone reflects our dedication to safeguarding our clients’ data and maintaining robust security practices.\nCSA STAR Level 2 badge\n\nWe achieved CSA STAR Level 2\n\nWe’re thrilled to announce our achievement of CSA STAR Level 2. At interface.ai, we take cloud security and compliance seriously. In our continuous commitment to trust and transparency, we’ve successfully completed our annual SOC 2 Type II audit with Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM) mapping and testing.\nReady for an upgrade?\nBook A Demo\n\nIndustry’s First BankGPT for Credit Unions & Community Banks\n\nAmerican Banker CUNA Finovate\nCopyright © 2026. interface.ai"
+    ]
+   },
+   {
+    "url": "https://interface.ai/platform/security-compliance",
+    "title": "Security & Compliance | interface.ai",
+    "excerpts": [
+     "Security that stands scrutiny\n\nWe believe in providing a highly secure infrastructure for Intelligent Virtual Assistants. The platform complies with all the bank-level security norms and standards defined for applications and integrating Intelligent Virtual Assistants to them.\n\nSecurity\n\nEnterprise-grade security and encryption at the core with in-built systems for protecting sensitive user data and information.\n\nPrivacy\n\nCustomizable data protection framework to define the sensitivity of different data types, such as private, public or protected.\n\nData Protection\n\nMultiple methods for masking and redacting PII and other sensitive information shared with the AI assistant.\n\nThird-party Audits\n\nSOC II attested.\n\nData Encryption"
+    ]
+   },
+   {
+    "url": "https://trust.interface.ai/subprocessors",
+    "title": "interface.ai Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Documents\n\nAll Public Private\nGet access Bulk download\nREPORTS ISO 27001 Year1 Surveillance Audit Certificate\nREPORTS Other Reports\nREPORTS Pentest Report\nREPORTS Security Whitepaper\nREPORTS SOC 2 Report\nREPORTS SOC2 + CSA Star Bridge Letter 2026\nCOMPLIANCE CCPA\nCOMPLIANCE CSA STAR Attestation\nCOMPLIANCE CSA STAR Level 1\nCOMPLIANCE GDPR\nCOMPLIANCE GLBA\nCOMPLIANCE ISO/IEC 27001:2022\nView all documents\n## ## Product Security\n* Data Security * Integrations * Service-Level Agreement\n## ## Reports\n* Other Reports * SOC2 + CSA Star Bridge Letter 2026 * ISO 27001 Year1 Surveillance Audit Certificate * View more\n## ## Data Security\n* Access Monitoring * Data Backups * Data Erasure * View more\n## ## App Security\n* Bot Detection * Secure Development Training * Software Development Lifecycle * View more\n## ## Legal\n* Subprocessors Zoho-company-logo Neustar-company-logo Twilio-company-logo Microsoft Azure-company-logo Amazon Web Services (AWS)-company-logo * Cyber Insurance * Data Processing Agreement * View more\n## ## Data Privacy\n* Cookies * Data Breach Notifications * Data Into System * View more\n## ## Access Control\n* Data Access * Logging * Password Security\n## ## Infrastructure\n* Amazon Web Services * Azure * BC/DR * View more\n## ## Endpoint Security\n* Disk Encryption * DNS Filtering * Endpoint Detection & Response * View more\n\n## Policies\n\nWe do not externally share policy documentation. Please reference our SOC 2 Type 2 report and or Security & Compliance Overview documentation for more details on the policies and procedures that we have in place.\n## ## Security Grades\n* SecurityScorecard interface.ai Security Scorecard A grade * Qualys SSL Labs interface.ai A * UpGuard interface.ai A\nTrust Center Updates\nSubscribe\n\nLatest Pentest report and COI\n\nCopy link\nCompliance\nPentest report for 2026 and updated Certificate of Insurance is now available.\n\nISO 27001:2022 Year1 Surveillance Audit Certificate and SOC2+CSA Star Bridge Letter\n\nCopy link\nCompliance\nISO 27001:2022 Year1 Surveillance Audit Certificate and SOC2+CSA Star Bridge Letter is available now.\n\nSOC2 Type2 + CSA STAR Report 2025 is now available\n\nCopy link\nCompliance\nSOC2 Type2 + CSA STAR Report 2025 is now available. We have successfully completed our SOC2 Type2 annual attestation and CSA STAR Level 2 Attestation. Report is available for download\n\nISO 27001:2022 certificate and SOC2 Bridge Letter are now available.\n\nCopy link\nCompliance\nISO 27001:2022 certificate and SOC2 Bridge Letter are now available.\nIf you need help using this Trust Center, please contact us.\nContact support\nIf you think you may have discovered a vulnerability, please send us a note.\nReport issue\nBuilt on SafeBase by Drata Logo"
+    ]
+   },
+   {
+    "url": "http://interface.ai/why-interface",
+    "title": "Why interface.ai | interface.ai",
+    "excerpts": [
+     "Don't be limited by basic channel AI from CCaaS vendors. interface.ai's One AI Brain seamlessly powers conversations in every channel and every frontline employee. One AI Brain is always learning from all the conversations and getting better every day.\nPurpose-built\n\nPurpose-built Banking AI for credit unions and community banks\n\nAt interface.ai, we are focused only on Banking AI for credit unions and community banks. With over a decade of working with 100s of credit unions and community banks, our Banking AI platform has the benefit of learning from over 500 million conversations.\nBuilt for credit unions and community banks: 500M+ conversations learned from, 100+ institutions live, 10+ years in banking only\nSOC 2 and GLBA: human-in-the-loop, real-time monitoring, full audit trails, encrypted and private\nSecurity & Compliance\n\nSecure, accountable, and fully compliant\n\ninterface.ai delivers the highest industry standards in safety through multiple robust measures, including human-in-the-loop reviews for sensitive processes, real-time monitoring for security and accuracy, and full audit trails for transparency.\n* Jack Henry\n* Fiserv\n* Alkami\n* Q2\n* nCino\n* NCR\n* Episys\n* MeridianLink\n* MDT\nIntegrations\n\nOut-of-the-box integration ecosystem\n\ninterface.ai offers out-of-the-box integrations with all core banking, CRM, and LOS systems to enable rapid time to market, efficient workflows, and hyper-personalized support. All of this plus no-cost integration and ongoing support."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/interface/",
+    "title": "Interface Trust Center Profile: SOC 2, CSA STAR",
+    "excerpts": [
+     "* Contact\nTrust Center Directory / Interface\n\nInterface\n\nInterface publicly advertises 3 compliance frameworks through a trust center hosted by SafeBase.\nFintech & Financial Services\n3\nAdvertised frameworks\nSafeBase\nTrust center platform\nAI that answers is table stakes. Ours completes the transaction on your core and turns every service moment into growth.\nSummary from the company’s website.\nBuilding your own compliance program?\nGet help\nSynergetic Solutions is independent of Interface. This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* CSA STAR\nPublicly advertised on the organization’s trust center.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n\nPublic security hygiene\n\nFour public signals on interface.ai, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory.\n* ✗ security.txt : a contact file at /.well-known/security.txt\n* ✓ SPF : an SPF record on the domain\n* ✓ DMARC enforced : policy p=reject\n* ✗ DNSSEC : signed zone\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nPublished controls\n\nControls Interface chose to publish on its trust center . A published list is the organization's own selection; it is not a statement of coverage.\n46\nControls published\nBuy the dataset : every profile in the directory, with full subprocessor lists, as a licensed bulk export.\n\nAbout this data\n\nThe Trust Center Directory reports only what organizations publicly advertise. A missing framework here means no public claim was observed as of November 3, 2026; it never means an organization is non-compliant. Request a correction ; corrections are verified against public evidence. Read the full methodology .\n\nLinks\n\n* Website →\n* Trust center →\n* BuiltWith profile →\n* More on SafeBase →\n* Request a correction →\n\nFacts\n\nDomain interface.ai\nSegment Fintech & Financial Services\nTrust center platform SafeBase\nTrust center access Public\nSecurity hygiene 2/4\nData as of November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://uat.interface.ai/data-compliance",
+    "title": "Fully Managed Intelligent Virtual Assistant Implementation | interface.ai",
+    "excerpts": [
+     "Secured Data,\n\nSafe interfaces\n\nWe at interface.ai take utmost care of your sensitive\n\ndata with security, availability, processing integrity, confidentiality and privacy.\nData security becomes the foremost concern when organizations engage with third-party vendors. We ensure the maximum protection of data for our partners and our assurance is acknowledged by the SOC 2 Attestation.\nInfographic of Data Security\nAICPA SOC logo\n\nWe are proud to be\n\naccredited with SOC 2\nSOC, the “System and Organization Controls”, has affirmed that interface.ai’s information security practices, policies, procedures, and operations meet the SOC 2 standards. We are dedicated to be at the highest level of security and compliance and we are striving to become more diligent to data security.\n\nSOC2 Attestation\n\nThe SOC2 Attestation of interface.ai addresses the third-party risk concerns by assessing policies, internal controls, and procedures that directly relate to the AICPA’s Trust Services Criteria. The Trust Services Criteria (TSC) has checked interface.ai on various parameters which were successfully validated by us. This prestigious certification has affirmed that interface.ai is a secured enterprise for businesses whose regulators, auditors, compliance officers, business partners, and executives require documented standards.\nInterface Certificate Explaination\n\nStay protected from data tempering and be a partner of interface.ai\n\nOur experience in cutting-edge AI empowers you with developer-friendly, omnichannel AI assistants while keeping your data secured from unauthorized access. Be our partner and ensure the security of data.\nAI letter with icons orbiting\nSecurity Trust Assurance & Risk Stamp\n\n...\n\nWe achieved CSA STAR Level 2\n\nWe’re thrilled to announce our achievement CSA STAR Level 2 .At interface.ai , we take cloud security and compliance seriously. In our continuous commitment to trust and transparency, we’ve successfully completed our annual SOC 2 Type II audit with Cloud Security Alliance (CSA) Cloud Controls Matrix (CCM) mapping and testing.\nClose icon\n\nReady for an upgrade?\n\nBook A Demo\nlogo\nIndustry’s First BankGPT for Credit Unions & Community Banks\nfinovate-img finovate-img cuna-img\nCopyright © 2026. interface.ai"
+    ]
+   },
+   {
+    "url": "https://www.aba.com/experts-peers/partner-network/directory/interface-ai",
+    "title": "interface.ai | American Bankers Association",
+    "excerpts": [
+     "Processing nearly 1.5 million conversations daily (and over 500 million to date), interface.ai delivers measurable business outcomes for its partners: - Operational Efficiency: Achieves 40% to 60% automation of incoming call volume. - Staff Optimization: Drives a 40% boost in employee productivity across front- and back-office teams. - Revenue Growth: Yields an average 30% increase in revenue per customer through intelligent, personalized engagement.\nEnterprise-Grade Security, Compliance & Trust For community bank executives, trust and compliance are non-negotiable. Regulatory adherence has been a core pillar of interface.ai since inception. The platform ensures bank-grade data protection, risk mitigation, and strict compliance through industry-standard certifications and alignments, including: - Certifications: ISO 27001 certified, SOC 2 Type II attested, and CSA STAR Level 2 certified. - Regulatory Alignment: Fully aligned with GLBA, CCPA, and GDPR standards."
+    ]
+   },
+   {
+    "url": "https://uat.interface.ai/platform/virtual-assistant-security-and-compliance",
+    "title": "Enterprise Grade Secured & Compliant Virtual Assistant | interface.ai| interface.ai",
+    "excerpts": [
+     "Multiple methods for masking and redacting PII and other sensitive information shared with the AI assistant.\n\nThird-party Audits\n\nSOC II attested\n\nData Encryption\n\ninterface.ai as a platform helps build AI assistants with data encrypted both in transit and at rest.\n\nAudit Logging\n\nEnterprise grade user activity audit logging for all Apps and Platform Components.\n\nAccess and Authentication\n\nAuthorization combined with authentication, logging and access reporting mitigates security risks. Granular control to manage roles and permissions.\n\nCloud Security"
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/interface/",
+    "title": "Interface Trust Center - SOC 2 Type II, ISO 27001, GDPR | TrustLists",
+    "excerpts": [
+     "Interface\n\nSafeBase\nInterface's trust center is at trust.interface.ai, hosted on SafeBase.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\ntrust.interface.ai Trust Center interface.ai Website\n\nSecurity and compliance\n\nAssurance and certifications\n\nSOC 2 Type II ISO 27001 CSA STAR\n\nPrivacy and regulatory\n\nGDPR CCPA\n\nFrequently Asked Questions\n\nDoes Interface have SOC 2 Type II?\nThe trustlists record for Interface includes SOC 2 Type II, ISO 27001, GDPR, CCPA, and CSA STAR. Confirm details on their trust center at trust.interface.ai. Where can I find Interface's security documentation?\nInterface publishes a trust center on SafeBase at trust.interface.ai. The listing includes SOC 2 Type II, ISO 27001, GDPR, CCPA, and CSA STAR. How do I get Interface's SOC 2 report?\nRequest the SOC 2 report through Interface's trust center at trust.interface.ai. trustlists links there and does not host the report. Does Interface have ISO 27001?\nISO 27001 is included on the trustlists record for Interface. The certificate details are on their trust center at trust.interface.ai."
+    ]
+   }
+  ],
+  "decision_id": "decisions_80007e12f72d41955039b995678cf072"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Plannerly - The BIM Management Platform",
+  "website": "https://plannerly.com",
+  "band": "thin"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Plannerly - The BIM Management Platform",
+   "website": "https://plannerly.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.757,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.06203760723760156
+   }
+  },
+  "usage": {
+   "input_tokens": 2699,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://plannerly.com/faq",
+    "title": "Plannerly FAQ: Pricing, Regions, Security and Training",
+    "excerpts": [
+     "FAQ\n\nPlannerly questions, answered\n\nShort answers to the questions people ask us most: what Plannerly does, what it costs, where your data lives and how the free training works.\n\n...\n\nWhat is Plannerly?\nPlannerly is the BIM and information management platform for ISO 19650. Teams use it to write the plan together, agree who delivers what and when, check the models against what was agreed, and hand over information the client can trust. See the product . Who uses Plannerly?\nWhoever runs information management - BIM managers, information managers and digital leads - at owners, contractors, architects, consultants and universities.\n\n...\n\nYes, to start. Free covers your first five projects, with no expiry date and no card, and everyone you invite joins free. See pricing for what Free includes. How much is Pro?\nPro is priced per project for the modules you choose, with editors and viewers unlimited, paid monthly or yearly. The current prices are on the pricing page , in your currency. Can I try Pro before I pay?"
+    ]
+   },
+   {
+    "url": "http://plannerly.com/pricing",
+    "title": "Plannerly Pricing: Free, Pro per Project and Company",
+    "excerpts": [
+     "\nPlannerly pricing - start free, pay per project when you need more\n\nFree covers your first five projects. Pro adds the paid features in the modules you choose, priced per project, with editors and viewers unlimited - and you can try it free for 14 days.\nMonthly Yearly - two months free\n\nFree\n\nCreate and collaborate, with Plannerly branding on your PDF exports.\n$0 forever\nNo card needed, and no expiry date.\n* Five projects included\n* The account owner edits; everyone they invite can view\n* 100 MB of project files\n* Explore Docs, Scope and Verify\nStart free\n5 projects included free\n\nPro\n\nIssue professional work with paid features in the modules you choose.\nChoose your modules\n\n...\n\n* Quote, purchase order and invoice | Not included | Not included | Included\nTry Pro free\n\nEverything in Pro, free for 14 days - no card, nothing to cancel"
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/51-how-much-does-plannerly-cost",
+    "title": "Plannerly Pricing Overview | Plannerly Help Articles",
+    "excerpts": [
+     "Compare Plannerly's Free, Pro and Company plans, see where your plan and billing live in Account Settings, and learn how to try Pro or ask about Company.\nContents\n* Who this is for\n* Why it matters\n\n...\n\nOn Pro , your whole team and every company you work with can edit and view, with no cap. Company adds as many projects as your business needs, custom roles and your choice of data region. See your plan under Account Settings , then Subscription . For current prices, see plannerly.com/pricing .\nPlay video: Pro and Company: everyone on every project\n\n...\n\nNo card needed and no expiry date.\n\nPro\n\nIssue professional work in the modules you choose. Pro includes unlimited editors and viewers, in your company and in the companies you work with; 50 GB of project files; your own branding on everything you export; included AI and model processing; and API keys.\n\n...\n\nregion you choose (the US, the EU or Canada), and onboarding for your teams. Company is quoted to your scope."
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/53-what-is-plannerly",
+    "title": "Plannerly BIM Platform Overview and Key Features | Plannerly Help",
+    "excerpts": [
+     "Help Center General BIM + ISO 19650 Getting Started\n\nWhat is Plannerly?\n\nPlannerly is a powerful cloud-based Building Information Modeling (BIM) management platform designed to help architecture, engineering, and construction (AEC) professionals plan, manage, and verify BIM projects with greater efficiency and clarity.\nContents\n* Overview\n* Key Features\n* 1.\n\n...\n\nGetting Started with Plannerly - Key Resources and Global Support Plannerly is used by teams around the world to standardize BIM and information management workflows, reduce reliance on spreadsheets, and align projects with ISO 19650.\n\n...\n\nRead article How to Create or Launch a New Project in Plannerly Creating a new project in Plannerly is easy - but depending on your role and permissions, the steps can vary slightly. Here’s what you need to know: Read article\nFree certified training\n\nBecome a certified Information Manager - free\n\nThree self-paced levels, with a certificate and a badge at each."
+    ]
+   },
+   {
+    "url": "http://plannerly.com/product",
+    "title": "What Is Plannerly? BIM and ISO 19650 Management Platform",
+    "excerpts": [
+     "* Task descriptions and acceptance criteria drafted for you\n* Pictures of each level of geometry, drawn by AI\nStart the BEP from the EIR (AI can draft it)\napp.plannerly.com\nPlannerly Scope: a task's details, with a description and acceptance criteria drafted by AI\nProject management\n\nA plan with owners, dates and reminders that teams actually follow\n\nThe programme lives in one tool, the deliverables in a spreadsheet, and you end up as the reminder system. In Plannerly the plan is the schedule: every task has an owner, start and end dates and its dependencies on the timeline. Reminders go out 7 days before a start, 3 days before a deadline and when a task is overdue, and the Kanban board and charts show where everything stands."
+    ]
+   },
+   {
+    "url": "http://plannerly.com/",
+    "title": "Plannerly - The BIM Management Platform for ISO 19650",
+    "excerpts": [
+     "* PDF MEP design report ME Pass\nChecks passed Delivered Progress\nWeekly report\nWeekly report sent to the team\nWatch the 1-minute video\nStart with one job\n\nPick the job you're stuck on\n\n### Run the MIDP Every deliverable defined, agreed by the team that owns it and tracked, without a spreadsheet to keep alive. Free kit ### Agree the RACI One accountable company per task, agreed by the people named in it, and evidenced when somebody asks. ### Write the BEP From the tender promise to the plan every team actually reads, with the responsibilities and delivery plan joined up.\n\n...\n\nEach team sees its own gaps, and the dashboards update as they fix them.\n* Checks against your own requirements, which also export as IDS\n* ACC and BIM 360 versions synced into Verify"
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/73-plannerly-pricing-options-how-to-request-a-quotation-for-plannerly",
+    "title": "Plannerly Pricing Plans, Training and ISO 19650 Programs",
+    "excerpts": [
+     "* Free Training and Certification\n* 60-Day ISO 19650 Implementation Program\n* How to Get a Quotation\n* What to Include in Your Request\n* Full Support and Onboarding\n* Useful Links\nPlannerly has three plans, so you can start small and grow:\n* Free - Great for getting started. Explore Docs, Scope and Verify on five projects, with 100 MB of project files. The account owner edits, everyone they invite can view the work, and PDF exports carry Plannerly branding.\n* Pro - For teams that issue professional work, in the modules you choose.\n\n...\n\nTry it free for 14 days, no card needed.\n* Company - For organizations that want one agreement for everyone, with central standards and access controls: single sign-on, custom roles, your data in the region you choose, API access and onboarding for your teams.\n\n...\n\nCompany is quoted to your scope and the way your organization works, and it follows your quote, purchase order and invoice workflow.\nAlready on one of Plannerly's earlier paid plans?"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/uses/",
+    "title": "Plannerly Use Cases and Customer Testimonials - Plannerly",
+    "excerpts": [
+     "🇸🇬 Singapore JTC Corporation\n95% faster\nModel validation time\n\nFrom 11,000 Excel Rows to Automated Checks\n\nJTC Corporation · Government Agency\nEliminated 11,000 Excel rows and automated compliance checks across 2,000+ object types and 27 model categories with Plannerly's Verify module.\n“Before Plannerly, it took weeks to do model checks.\n\n...\n\nLIMSEN Consultants · BIM Management\nCoordinated 50 companies and 45 BIM models on one of Portugal's largest mixed-use developments. BEP planning time dropped from 100+ hours to under 30.\n\n...\n\nFilipe Lima, Managing Partner · LIMSEN\n50 companies ISO 19650 BEP\nRead more 🇭🇰 Hong Kong MTECH\n80% time saving\nBIM & ESG verification\n\nNo More 90-Day BIM Setup Delays\n\nMTECH Engineering · Digital Construction\nDelivered 16+ major projects at Hong Kong International Airport.\n\n...\n\nTrusted by one of the world's most iconic architecture practices to manage BIM requirements at a global scale.\nArchitecture Global BIM Management\nRead more 🇺🇸 United States\n53% fewer clashes"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/about",
+    "title": "About Plannerly: Clarity Before Complexity for BIM Teams",
+    "excerpts": [
+     "About Plannerly\n\nWe started Plannerly because we've lived the pain\n\nWe've sat in the meetings where nobody was sure what was agreed. We've watched great teams buried in admin, unclear requirements and models that didn't match what was needed. We love this industry, so we built a simpler way to work together.\nStart free Read the case studies\nTrusted by nearly 150,000 teams in 100+ countries.\n\nPlannerly today\n\n* Nearly 150,000 Teams in 100+ countries Plannerly, October 2026\n* 39 App languages, regional versions included The language menu in Plannerly: 34 languages, with versions such as English (UK) and English (US)\n* 17,441 Learners on the free BIM and ISO 19650 courses Plannerly's training records\n* 4.90 ★★★★★\nAverage course rating From 7,353 learner reviews\nOur story"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/press/",
+    "title": "The BIM Management Platform - Plannerly",
+    "excerpts": [
+     "* About Us\n\nSmarter Project Management\n\nfor Owners\nISO 19650-aligned AI that automates 80% of project admin with visual project databases, automated tracking, model checking, and an integrated CDE .\nAlways a free plan. Upgrade anytime.\nWatch Demo Free BIM Courses Prefer a live demo?\nScroll\n\nBuilt for BIM Managers.\n\nLoved by Project Managers.\n\nChris Everist\nBIM Manager\nBNBuilders\n\n...\n\nPlannerly is easy to put together, organize, view, and customize - and inviting team members is simple. It's changed how we manage project information.\nSimply Certification icon\nAustin Gibbons\n\n...\n\nBIM Execution Planning (BEP)\nOne Click Smart Documents\nBIM Scoping using Level of Information Need and ISO 19650\nSimple Visual Scoping\nAutomatic BIM Model Checking and Verification\n\n...\n\nWith support for 80+ BIM file formats (yes, including Revit and IFC!), getting compliant 3D models has never been easier!\nPlus, by linking up with Autodesk Construction Cloud (ACC) , versions are automatically synced and verified too!"
+    ]
+   }
+  ],
+  "decision_id": "decisions_39ebdc19918818caa2587a1d5f04324d"
+ }
+}

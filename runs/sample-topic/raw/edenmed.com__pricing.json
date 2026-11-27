@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Eden",
+  "website": "https://edenmed.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Eden",
+   "website": "https://edenmed.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.916,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.44345448687676586
+   }
+  },
+  "usage": {
+   "input_tokens": 4911,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://edenmed.com/",
+    "title": "Eden — Clinical Superintelligence for Medical Imaging",
+    "excerpts": [
+     "global\nVariables\nUtilities\nCUSTOM STYLES\nEden\nTechnology Impact Research About\nLog In\nBook a Demo\n\nClinical Superintelligence\n\nWe build the infrastructure and frontier AI that turn diagnostic data into precise clinical answers.\nHow Eden Works\n\nTurning data into intelligence.\n\nSoftware and workflows defined the last era of medicine. Intelligence defines the next.\nA radiologist reviewing a chest study on the Eden imaging workstation\n\nEden is architected to solve medical diagnostics.\n\nBy providing the full stack, we make precise diagnostics available at the scale of an entire health system.\n01\nDiagnostic OS\n02\nDataset\n03\nFrontier AI\n\nDiagnostic OS\n\nThe operating system for end-to-end diagnostic workflows. Orchestrates how studies are routed, read, and reported across every site in a health system.\n\nDataset\n\nWith over 6.5B medical images processed every year across our data partner network, Eden powers one of the world's largest and highest-quality diagnostic imaging datasets, enabling frontier AI built on real-world clinical practice.\n\nFrontier AI\n\nCutting-edge research and state-of-the-art architectures that turn imaging into precise clinical answers, at work across thousands of facilities.\nLearn More\n\nThe diagnostic backbone of leading health systems\n\n6.5\nmedical images processed each year\n2800\nimaging departments deployed\n20\ncountries\nISO 27001 certification badge ISO 9001 certification badge ISO 13485 certification badge INVIMA logo ANVISA logo HIPAA logo FDA logo AWS logo\nPROA logo\nScaled to 379 facilities while retaining full operational control.\nMédica Sur logo\nReduced dictation by 40% with report-specialized AI.\nDasa logo\nUnified 100+ teleradiology clients in a matter of days.\nPulso Salud logo\nAutomatically detects findings in 17,000 monthly studies with Eden AI.\nStar Médica logo\nUnified 17 hospitals into one network and grew productivity by 11%.\nDr. Simi logo\nBuilt a national diagnostic network of 177 facilities in one platform.\nAnd 1,900+ institutions\nPowering 20M+ reads a year\n\nResources\n\n...\n\nSimplify radiology reporting with variable fields in Eden PACS\nVariable Fields let radiologists insert and complete customizable fields within Eden PACS report templates, reducing manual editing while keeping a consistent reporting structure.\nVariable fields marked as required or optional in the Eden PACS report template editor \nGreater visibility into deleted and merged studies in Eden Intelligence\nEden Intelligence now offers a detailed breakdown of deleted and merged studies, helping institutions reconcile uploaded study volumes with billing records.\n\n...\n\nMarch 1, 2026\nThe RSNA Lumbar Degenerative Imaging Spine Classification (LumbarDISC) Dataset\nMarch 1, 2026\nReporting checklist for foundation and large language models in medical research (REFINE): an international consensus guideline\nFebruary 26, 2026\nPixel Tampering: Does Face Redaction Harm Medical AI Performance?\nDecember 16, 2025\nPixel Tampering: Does Face Redaction Harm Medical AI \n\nJoin the team building Clinical Superintelligence\n\nTalk to Eden\nPrecise clinical answers for all humanity.\n   \nProduct\nTechnology Research Whitepapers\nCompany\nAbout Contact Impact\nLegal\nPrivacy Policy Terms of Service\n© Eden All rights reserved\nen\nes\npt"
+    ]
+   },
+   {
+    "url": "https://internal.edenmed.com/en/pacs",
+    "title": "PACS - Eden",
+    "excerpts": [
+     "* Products\nEden PACS Eden Management Eden Intelligence\nThe most advanced cloud PACS. Imagen pacs Learn more\nYour entire operation in one place. Imagen pacs Learn more\nThe productivity of your medical institution powered by data. Imagen pacs Learn more\n* Tools\nBlog Success stories\nBlog\nGet the latest in the healthcare industry.\nCasos de éxito\nHistorias del impacto que han tenido las soluciones y productos de Eden.\nCasos de éxito\nHistorias del impacto que han tenido las soluciones y productos de Eden.\nMost recent entries\nApril 30, 2025\nSecurity and Compliance: Two Reasons to Switch to a Cloud PACS\nLearn how a cloud PACS system ensures advanced security and regulatory compliance for your radiology department.\nRead more\nMarch 26, 2025\nSeñales de que es momento de cambiar tu sistema PACS\nUn PACS obsoleto afecta la eficiencia y calidad del servicio en radiología.\n\n...\n\ndelivery of results.\nOur team of engineers has designed a revolutionary product: a PACS designed specifically to empower patients.\nComprueba tú mismo cómo tus pacientes recibirán resultados por WhatsApp.\nRegresar\n\nHeading\n\nWe will contact you within the next 24 hours to book a demonstration.\nResults were successfully sent to 55 26 38 33\nDownload\n+52\nYour phone number\nYour first name\nInstitución a la que perteneces*\nEnviar resultados\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n\n...\n\nDemonstration schedule\nImagen pacs\nProduct\nEden PACS Eden Management Eden Intelligence\nTools\nBlog Success stories Guides\nAbout us\nAbout Eden Join Eden\nExperience Eden\nInteractive demonstration Schedule a demonstration\nPlatform\nEden PACS Eden Management Eden Intelligence\nTools\nBlog Success stories\nGet to know us\nAbout Eden Join Eden\nExperience Eden\nSchedule a demonstration Interactive demonstration\n© Eden All rights reserved\ncontact@edenmed.com Terms and conditions \n    \n* Products\nEden PACS Eden Management Eden Intelligence\nThe most advanced cloud PACS. Imagen pacs Learn more\nYour entire operation in one place. Imagen pacs Learn more\nThe productivity of your medical institution powered by data. Imagen pacs Learn more"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/blog/como-elegir-el-ris-pacs-correcto-para-tu-institucion-de-salud",
+    "title": "Cómo elegir el RIS/PACS correcto para tu institución de salud - Eva",
+    "excerpts": [
+     "Cómo elegir el RIS/PACS correcto para tu institución de salud\n\nPor\nEden Experts\nSeptember 17, 2024\n  \nLa tecnología correcta puede transformar tus operaciones de radiología e imagen. Por eso, es vital elegir el sistema RIS/PACS adecuado para las necesidades de tu institución, con un visor DICOM que potencie la productividad de tus radiólogos en lugar de trabajar en su contra.\nA continuación, te presentamos cuatro puntos clave que debes considerar antes de elegir un nuevo sistema de radiología digital.\n‍"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/edenmed-ai",
+    "title": "Eden | LinkedIn",
+    "excerpts": [
+     "Eden\n\nArtificial Intelligence\n\nPalo Alto, California 16,140 followers\n\nBuilding the infrastructure and frontier AI that transform diagnostic data into precise clinical answers.\n\nFollow\n* View all 541 employees\n* Report this company\n\nAbout us\n\nEden is building Clinical Superintelligence. We create the infrastructure and frontier AI that turn diagnostic data into precise clinical answers. Our Diagnostic OS supports the care of more than one patient every two seconds across 2,800+ healthcare systems in 20 countries. We believe medicine is humanity’s most sacred work and we build the tools it deserves: Tools for Miracles.\nWebsite edenmed.com\nExternal link for Eden\nIndustry Artificial Intelligence\nCompany size 201-500 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2016\nSpecialties Innovación tecnológica, Tecnología de la salud, Medicina, Tecnología, Mapeo en tres dimensiones, PACS, RIS, Radiología, and Healthtech\n\nEmployees at Eden\n\n* ### Mark Fernandes\n* \n\nLinkedIn Member"
+    ]
+   },
+   {
+    "url": "https://optimly.ai/brand/eden-medical",
+    "title": "Eden Medical — Optimly Brands",
+    "excerpts": [
+     "description: Eden Medical builds software, workflows, datasets, and AI for medical diagnostics. Its platform supports diagnostic imaging workflows across health systems, hospitals, teleradiology operations, and medical institutions. title: Eden Medical — Optimly Index image: optimly.ai/static/og-default.png\n\n<Eden Medical logo> E\n\nEden Medical\n\nUnclaimed edenmed.com\nIs this your brand? Claim it — free, and takes a minute with your business email.\nCheck your own brand\nSee your company’s Brand Profile.\n\nOverview\n\nTagline Brand's website · 2026-11-11\n\nEden Medical provides a full-stack diagnostic platform combining cloud PACS, medical imaging operations management, intelligence, and frontier AI.\n\nDescription Brand's website · 2026-11-11\n\nEden Medical builds software, workflows, datasets, and AI for medical diagnostics. Its platform supports diagnostic imaging workflows across health systems, hospitals, teleradiology operations, and medical institutions.\n\nIdentity\n\nMission Brand's website · 2026-11-11\n\nTo build Clinical Superintelligence and enable accurate and timely clinical answers for all of humanity; Eden also states that its mission is to bring exceptional healthcare to everyone.\n\nFounders & leadership Brand's website · 2026-11-11\n\n...\n\nWebsite Brand's website · 2026-11-11\n\nedenmed.com\n\nVoice & tone Brand's website · 2026-11-11\n\nAmbitious, mission-driven, patient-centered, highly technical, and design-conscious, with an emphasis on diagnostic excellence and innovation.\n\nHeadquarters Brand's website · 2026-11-11\n\nSilicon Valley, Mexico City, and São Paulo.\n\nOfferings\n\nProblem solved Brand's website · 2026-11-11\n\nEden Medical addresses fragmented and inefficient medical diagnostic operations by providing a unified platform for routing, reading, reporting, managing, analyzing, and applying AI to medical imaging studies across health systems.\n\nCore capabilities Brand's website · 2026-11-11\n\n* End-to-end diagnostic workflow orchestration through a Diagnostic OS\n* Cloud PACS for medical image viewing, reporting, study comparison, fusion, and advanced visualization\n* Medical imaging operations management, including BI-RADS templates, notifications, follow-up scheduling, and operational workflows\n* Diagnostic intelligence and institutional data visibility\n* Frontier AI and specialized medical imaging AI for clinical findings and reporting\n* Large-scale medical imaging dataset development based on data partner networks\n* Support for distributed hospital and teleradiology operations across multiple sites\n\nProducts / SKUs Brand's website · 2026-11-11\n\n* Eden PACS\n* Eden Management\n* Eden Intelligence\n* Diagnostic OS\n* Eden AI\n\nAudience\n\n...\n\n* Delivery of diagnostic imaging services across multiple countries and institutions\n\nIs this your business?\n\n...\n\n{\"@context\": \"schema.org\", \"@type\": \"Organization\", \"@id\": \"optimly.ai/brand/eden-medical#organization\", \"name\": \"Eden Medical\", \"url\": \"edenmed.com\", \"description\": \"Eden Medical builds software, workflows, datasets, and AI for medical diagnostics."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/180838-18",
+    "title": "Eden (Healthcare Technology Systems) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Developer of non-invasive breast health technology designed to democratize access to early breast cancer risk assessment. The company's wearable device is equipped with tactile sensors that are designed to map the surface of the breast and surrounding areas, enabling women to keep track of changes in breast temperature, size, and weight with the help of biosensors inside the cup, which constantly monitor information.\n\nContact Information\n\nWebsite"
+    ]
+   },
+   {
+    "url": "https://www.facebook.com/p/Eden-Med-61562719427139",
+    "title": "Eden Med | Mexico City  | Facebook",
+    "excerpts": [
+     "Eden Med\n\n6.1K followers • 0 following\nPosts\nAbout\nReels\nPhotos\nMore\nPosts About Reels Photos\nEden Med\n\nIntro\n\nDeveloping AI to unleash diagnostic abundance: accurate, timely medical imaging for all of humanity.\nPage · Medical & health\nAvenida Horacio 632, Mexico City, Mexico\n+52 55 7974 8904\ncontacto@edenmed.com\nlinkedin.com/company/edenmedicalglobal/\nedenmed.com\nNot yet rated (0 Reviews) ﻿\n\nPhotos\n\nSee all photos\n* Privacy ·\n* Consumer Health Privacy ·\n* Terms ·\n* Advertising ·\n* Ad Choices ·\n* Cookies ·\n* More\n\nEden Med\n\n5d ·\nReading mammograms in dense tissue means working at the limit of what the standard view can show. …\nSee more\n1\nLike\nComment\nSee more from Eden Med | Mexico City\nSee more from Eden Med | Mexico City\nEmail or phone number\nPassword\nLog In\nForgot password?\nor\nCreate new account\nScan the QR code and confirm the codes match to log in.\nAYE-VYK-BQYC"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/eden-74ee",
+    "title": "Eden - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Resources Advanced Search\nStart Free Trial Talk With Sales Pricing Log In\nLog In Eden Growth Score 88 CB Rank 19212 Heat Score 76\nSave Actions\nEden is a medtech agency that develops non-invasive health technology designed to democratize access to early cancer risk assessment.\nFounded obfuscated\nobfuscation Private Series A Palo Alto , California , United States 101-250 edenmed.com/ \nArtificial Intelligence (AI) Health Care Oncology\nEden\nSection: Overview Actions\nOverview\nEden\nTotal Funding obfuscated\nobfuscation\nGrowth Score 88 Heat Score 76 Unlock best-in-class private company insights with Crunchbase Pro\n\n...\n\nFounded obfuscated\nobfuscation Private Series A Palo Alto , California , United States 101-250 edenmed.com/ \nArtificial Intelligence (AI) Health Care Oncology ## Funding Rounds\nSeries A obfuscated\nOBF in obfuscated\nobfuscation\nSeries A obfuscated\nOBF in obfuscated\nobfuscation\nView all 2 rounds ## Key People\n* Photo of Raymundo González\nRaymundo González: CTO, CPO, and Founder\n* Photo of Julian Cantu\nJulian Cantu: CEO and Co-Founder ## Details\nAlso Known As Higia, Inc. Operating Status Active Company Type For-profit Founders Jose Torres , Julian Cantu , Raymundo González\nContact Email contact@edenmed.com Predictions & Insights"
+    ]
+   },
+   {
+    "url": "https://startupintros.com/orgs/eden",
+    "title": "Eden: Funding, Team & Investors",
+    "excerpts": [
+     "3. / Eden\nEden logo\n§ Private Profile · Miguel Hidalgo, Tabasco, Mexico\n\nEden\n\nHealth technology company developing health products to improve breast cancer diagnosis for women in Latin America.\nActive Human Resources IT Management SaaS Software\nWebsite LinkedIn X GitHub YouTube Subscribe Copy .md\nShare\nUpdated: Jul 13, 2026 Suggest an Edit\nAbout News Financials Team Deep Dive FAQs\n\nQuick Facts\n\nType Startup\nStatus Active\nFounded 2016\nHQ Miguel Hidalgo, Tabasco, Mexico\nEmployees 10000+\nIPO Status Private\nRounds 3\nRaised $34.0M\n\nSubscribe, Save or Share\n\nCopy .md\nShare\nSubscribe\nJoin 25K+ founders & VCs who start their week informed.\n\nAbout\n\nEden Medical is a Mexico-based health technology enterprise that develops medical products designed to empower patients in managing their own healthcare, with an initial strategic focus on improving breast cancer diagnostics. The organization addresses systemic deficiencies in traditional medical infrastructure by creating specialized diagnostic, treatment, and follow-up care solutions tailored specifically for the broader Latin American healthcare market. Operating primarily within the oncology and preventative medicine sectors, the company has achieved a substantial operational scale by facilitating care and treatment for more than four million patients. By deploying these proprietary medical devices, the firm seeks to transform regional health systems and improve clinical outcomes for underserved demographics facing severe illnesses. Originating from initial diagnostic research conducted when its chief executive was sixteen years old, the enterprise was established by co-founders Julián Ríos, Raymundo González, and Antonio Torres.\n\nRecent News & Mentions\n\nOct 16, 2025 Funding Eden - Series A Aug 8, 2024 Funding Eden - Other Equity Sep 8, 2015 Funding Eden - Seed Extension\n\nFinancial History\n\n...\n\nDeep Dive\n\nSources\n\n1. edenmed.com/en/about-us\n2. insider.fitt.co/eden-health-clubs-co-founders-adam-mcbride-josh-khan\n3. aqpsearch.com/news/an-interview-with-matt-mccambridge-co-founder-ceo-of-eden-health\n4. cbinsights.com/company/eden-health/people\n5. companyventures.com/post/eden-health-hybrid-concierge-care-employees-company-ventures\n6. myedenmedspa.com/meet-the-founders\n7. youtube.com/watch?v=KgMTDkw_pLU"
+    ]
+   },
+   {
+    "url": "https://plexusdx.com/blogs/learn/eden-cost",
+    "title": "Eden Cost Guide: Subscription Tiers, Pricing, and Costs",
+    "excerpts": [
+     "Eden vs PlexusDx: cost, microdose, semaglutide and tirzepatide (2026)\n\nMedically reviewed by Dr. Jayden Lee, PharmD · Checked Oct 20, 2026\nEden costs less month to month, $99 vs $149 for semaglutide, but PlexusDx's tirzepatide microdose is $99 against Eden's $129. PlexusDx also offers a free 15-minute PharmD consult and sells genetic and blood tests separately.\nEden reviews: 4.5/5 on Trustpilot (4,971 reviews)\n* Checkout price | PlexusDx | Eden\n* Semaglutide month to month | $149 /mo | $99 /mo\n* Tirzepatide month to month | $189 /mo | $129 /mo\n* Microdose tirzepatide month to month | $99 /mo | $129 /mo\n* Microdose semaglutide month to month | $99 /mo | $99 /mo\nStart your online visit\nPlexusDx Eden\nPlan lengths PlexusDx: 1, 3, 6 or 12 months Eden: Monthly only\nWhen you're charged PlexusDx: When your prescription goes to the pharmacy Eden: Not until you are medically approved\nLab work PlexusDx: Sold separately Eden: \"Provider-directed labwork, included when needed\"\nResults warranty PlexusDx: None Eden: Money back if you don't lose at least 15% in 6 months, as Eden advertises; conditions apply\nSame at both 24/7 support · No membership fee\n\n...\n\n* Most-mentioned topics include customer service, delivery and staff.\nRead Eden on Trustpilot →\nRead at source on Oct 20, 2026. Ratings belong to the platform, not to PlexusDx.\n\nWhat do longer plans cost at PlexusDx?\n\nPlexusDx sells 3-, 6- and 12-month plans that lower the monthly price; Eden sells monthly plans only.\n* PlexusDx plan | 3 months | 6 months | 12 months\n\n...\n\nHow did we check these prices and reviews?\n\nWe completed Eden's sign-up to checkout on Oct 20, 2026, without paying, and read its pricing page and Trustpilot page the same day.\nWe recorded the standard and microdose plans for both drugs. Eden's checkout and its pricing page showed the same prices, with no membership line. PlexusDx prices come from our product pages on the same day.\nWho wrote this.\n\n...\n\n* Eden's GLP-1 pricing page\n* Eden on Trustpilot\n* PlexusDx semaglutide injection\n* PlexusDx tirzepatide injection\n* PlexusDx refund and cancellation policy\n* PlexusDx microdose GLP-1\n\n...\n\nFrequently Asked Questions\n\nHow much is Eden a month?\n\nEden's checkout price is $99 a month for semaglutide and $129 a month for tirzepatide, the same for its microdose versions. Eden's pricing page shows the same price for month 1, 2, 3 and every month after, and it sells monthly plans only. Checked Oct 20, 2026.\n\nDoes Eden have a membership fee?\n\nNo membership line appeared at checkout. Eden's pricing page says \"No membership fees,\" and its order summary showed only the medication, the warranty and shipping. PlexusDx has no membership fee.\n\n...\n\nMonth to month, yes for standard doses; for a tirzepatide microdose, no. Eden is $99 for semaglutide and $129 for tirzepatide against PlexusDx's $149 and $189. PlexusDx's microdose is $99 a month for either drug against Eden's $99 and $129.\n\nDoes Eden have 3-, 6- or 12-month plans?\n\nNo. Eden sells monthly plans only. Its pricing page says \"no annual or long term plans required.\" PlexusDx sells 1-, 3-, 6- and 12-month plans."
+    ]
+   }
+  ],
+  "decision_id": "decisions_0573336c88335561af619b90e02d7b20"
+ }
+}

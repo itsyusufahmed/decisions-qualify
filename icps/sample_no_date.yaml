@@ -1,0 +1,28 @@
+# The sample ICP with the evidence-date preference switched off on the funding question (use_after_date: false).
+# Same five requests per company as sample.yaml; only the funding request differs. Used to measure what
+# advanced_settings.after_date does to the funding criterion.
+
+name: sample-us-midmarket-seller-no-date
+description: Same rule as sample.yaml, no evidence-date preference on the funding question.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+use_after_date: false
+
+params:
+  since: "2025-05-10"
+
+gates:
+  - criterion: hq_country
+    accept: [united_states]
+  - criterion: employee_band
+    accept: ["51_200", "201_1000", "1001_plus"]
+
+triggers:
+  - criterion: hiring_sales_now
+  - criterion: raised_since
+
+soft:
+  - criterion: states_soc2
+  - criterion: public_pricing
+  - criterion: hiring_ai_ml_now

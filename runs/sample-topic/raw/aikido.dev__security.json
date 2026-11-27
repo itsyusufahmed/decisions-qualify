@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aikido",
+  "website": "https://aikido.dev",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aikido",
+   "website": "https://aikido.dev",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.547,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.999276334804661
+   }
+  },
+  "usage": {
+   "input_tokens": 2390,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trustcenter.aikido.dev/",
+    "title": "Trust Center - Aikido Security",
+    "excerpts": [
+     "FedRAMP Moderate Rev. 5\n\nResources\n\nView all\n\nCertificates and Reports\n\n2026 SOC 2 Report\n2026 ISO 27001:2022\nAikido Security - ISO Statement of Applicability.pdf\n\n...\n\nPublished July 21, 2026\nOur latest SOC 2 Type II audit report is officially complete, covering the audit period from July 4, 2025, to July 3, 2026 .\nAs part of our commitment to continuous improvement and transparency, we expanded the scope of our audit this year to include both Security and Availability Trust Services Criteria:\n* Scope Expansion: We added the Availability criterion to evaluate our operational resilience and keep raising the bar for our customers.\n* What’s Covered: The audit validates our practices around system uptime, proactive performance monitoring, established RTO/RPO targets, and disaster recovery testing."
+    ]
+   },
+   {
+    "url": "https://trustcenter.aikido.dev/?requestAccessOpen=true&requestedResources=690b20388b56979a0d3c5f2c",
+    "title": "Trust Center - Aikido",
+    "excerpts": [
+     "OpenAI Developer API Access • AI Inference\nEU/US\n\nUpdates\n\nView all\nCompliance\n\nSOC 2 Type II Update\n\nPublished July 21, 2026\nOur latest SOC 2 Type II audit report is officially complete, covering the audit period from July 4, 2025, to July 3, 2026 .\nAs part of our commitment to continuous improvement and transparency, we expanded the scope of our audit this year to include both Security and Availability Trust Services Criteria:\n* Scope Expansion: We added the Availability criterion to evaluate our operational resilience and keep raising the bar for our customers.\n\n...\n\nThis update reflects our dedication to maintaining strong controls and our commitment to always doing better.\nRead more Read more about SOC 2 Type II Update\nCompliance\n\nPublic Policy Updates"
+    ]
+   },
+   {
+    "url": "https://help.aikido.dev/compliance-and-reporting/soc-2-and-iso-27001-audit-evidence",
+    "title": "SOC 2 and ISO 27001 Audit Evidence | Aikido",
+    "excerpts": [
+     "The checks named below are summaries. The report lists each individual check against each resource.\n\n...\n\n* A.8.9 | Configuration management | Up to date cloud instance versions, lockfiles\n* A.8.12 | Data leakage prevention | Secure file storage, encryption at rest and in transit, protection against remote code execution (RCE), SSRF, SQL injection, and XSS\n* A.8.13 | Backups | Backups for stateful resources, cross account backups\n* A.8.15 | Logging | Security logging for cloud instances\n* A.8.16 | Monitoring activities | Connected cloud, real time security alerts, threat detection\n\n...\n\nYou choose its sections, for example SLA compliance, scan history, and compliance frameworks.\n\n# Does Aikido keep an audit trail of accepted risks and suppressed findings?\n\nYes."
+    ]
+   },
+   {
+    "url": "https://aikido.dev/security",
+    "title": "Trust Center | Aikido Security",
+    "excerpts": [
+     "Aikido is in full compliance of the General Data Protection Regulation (GDPR).\nLearn more\n\nCompliance\n\nAikido is both ISO 27001:2022 & AICPA's SOC 2 Type II compliant, and is actively implementing FedRAMP.\nRequest Certificates\n\nPentesting & Bug Bounties\n\nAikido conducts annual external pentests and maintains an active bug bounty program.\nMessage help@aikido.dev with your Intigriti username to get invited to the bug bounty program.\n\n...\n\nWe’re doing everything we can to be fully secure & compliant. Aikido has been examined to attest that its system and the suitability of the design of controls meets the AICPA's SOC 2 Type II & ISO 27001:2022 requirements."
+    ]
+   },
+   {
+    "url": "http://aikido.dev/trust-center",
+    "title": "Trust Center | Aikido Security",
+    "excerpts": [
+     "Due to the sensitivity of the data stored in Aikido, security on our own platform is our highest priority.\n\nPrivacy & GDPR\n\nAikido is in full compliance of the General Data Protection Regulation (GDPR).\nLearn more\n\nCompliance\n\nAikido is both ISO 27001:2022 & AICPA's SOC 2 Type II compliant, and is actively implementing FedRAMP.\nRequest Certificates\n\nPentesting & Bug Bounties\n\n...\n\nWe’re doing everything we can to be fully secure & compliant. Aikido has been examined to attest that its system and the suitability of the design of controls meets the AICPA's SOC 2 Type II & ISO 27001:2022 requirements.\n\n...\n\n<Blue circular emblem with white text reading 'AICPA SOC' and the URL 'aicpa.org/soc4so', surrounded by the phrase 'SOC for Service Organizations | Service Organizations'.>\nSOC 2\n<Aikido>\nAikidosec Benchmark\nSecurity Reports\n\nGet an instant SOC 2, ISO 27001 or OWASP Top 10 report"
+    ]
+   },
+   {
+    "url": "https://trustcenter.aikido.dev/ai-policy",
+    "title": "Trust Center - Aikido",
+    "excerpts": [
+     "FedRAMP Moderate Rev. 5\n\nResources\n\nView all\n\nCertificates and Reports\n\n2026 SOC 2 Report\n2026 ISO 27001:2022\nAikido Security - ISO Statement of Applicability.pdf"
+    ]
+   },
+   {
+    "url": "http://aikido.dev/",
+    "title": "Aikido Security | Unified Security Platform from Code to Runtime",
+    "excerpts": [
+     "By bringing together multiple tools in one platform, we’re able to contextualize vulnerabilities, filter out false positives and reduce noise by 95%.\nHow can I trust Aikido?\nWe’re doing everything we can to be fully secure & compliant. Aikido has been examined to attest that its system and the suitability of the design of controls meets the AICPA's SOC 2 Type II & ISO 27001:2022 requirements. Find out more on our Trust Center.\n\n...\n\n\"name\": \"Home\"\n        }\n      ]\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"@id\": \"https://www.aikido.dev/#faq\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\","
+    ]
+   },
+   {
+    "url": "https://help.aikido.dev/compliance-and-reporting/reports/compliance-reporting",
+    "title": "Compliance Reporting | Aikido",
+    "excerpts": [
+     "Aikido provides dedicated compliance pages for each supported framework. Each page gives you a focused overview of your alignment with that specific standard, including control coverage and related findings.\nBelow is the full list of available compliance reports. Each links to its own detailed page in the platform.\n\nAvailable Compliance Pages\n\n* Pentest Reports\n* SLA Insights and Issues\n* ISO 27001:2022 Compliance\n* SOC 2 Compliance\n* OWASP Top 10 Compliance\n* CIS v8.1 Controls Compliance\n* CIS AWS Benchmark\n* CIS Kubernetes Benchmark\n* NIS2 Compliance\n* NIST 800-53 Compliance\n* PCI DSS v4.0 Compliance\n* HIPAA Compliance\n* DORA Compliance\n* HITRUST LVL3 Compliance\n* ENS Compliance\n* GDPR\n* UK Cyber Essentials\nEach page provides a structured breakdown of relevant control domains and shows your current level of alignment based on active scans and findings.\nYou can access these pages directly from Reports and then Compliance section in Aikido.\n\nAgent Instructions"
+    ]
+   },
+   {
+    "url": "https://trustcenter.aikido.dev/faq",
+    "title": "Trust Center - Aikido",
+    "excerpts": [
+     "Aikido is a developer-first software security platform. We scan your source code, cloud, and runtime to show you which vulnerabilities are actually important to solve.\nWith Noon, our modern workforce security platform, we also protect your people: securing inboxes, protecting devices, governing AI use, and training your teams.\nSecurity is built into the fabric of our products, team, infrastructure, and processes, so you can rest assured your data is safeguarded.\nPolicies and procedures both apply to Aikido and Noon.\n\n...\n\nData is processed transiently and is not stored by the AI service. Processing takes place either in private environments operated by Aikido Security, or at approved providers under zero data retention terms and a data processing agreement.\n\n...\n\nhttps://trustcenter.aikido.dev/faq?s=eszmu15417xv6g48d89z4\nWhere is our data hosted and stored?\nThe Aikido Security platform runs on Amazon Web Services and Noon Security runs on Google Cloud Platform."
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/blog/soc-2-compliance-type-1-and-type-2",
+    "title": "SOC 2 Type 1 and Type 2 Compliance with Aikido",
+    "excerpts": [
+     "Here's how it maps to what SOC 2 actually asks for, and where it fits differently depending on whether you're pursuing a Type 1 or Type 2 report.\n\nSOC 2 Type 1 vs. Type 2\n\nThe licensed CPA firm running your audit is evaluating your controls against whichever Trust Services Criteria you've scoped in. Security is the only mandatory category, but most companies add availability, confidentiality, or both (privacy and processing integrity are the other two categories). Ultimately, the categories a company chooses after security depend on its business needs.\nThe report type, SOC 2 Type 1 or Type 2, changes what type of evidence is needed:\n* Type 1 is a point-in-time snapshot. The auditor checks whether your controls are designed appropriately as of a specific date. You're showing your system and proving that the controls exist and are configured correctly today.\n* Type 2 covers a period (typically 3 to 12 months) and attests that controls operated effectively throughout that window."
+    ]
+   }
+  ],
+  "decision_id": "decisions_60a25c554747aab6166250847dc2409b"
+ }
+}

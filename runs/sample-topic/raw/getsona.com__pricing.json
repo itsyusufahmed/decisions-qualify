@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sona",
+  "website": "https://getsona.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sona",
+   "website": "https://getsona.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.563,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6786354732585153
+   }
+  },
+  "usage": {
+   "input_tokens": 2470,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.getsona.com/pricing",
+    "title": "Pricing | Sona",
+    "excerpts": [
+     "Built for complex operations\n\nAI for the real economy\n\nOur AI workforce management platform is fully configurable around your business - and because our product is adaptable, so is our pricing. Book a free consultation to find out exactly how much time and money your organisation could save.\nBook a free consultation Book a demo\nBackground-Mar-05-2026-07-06-55-6207-PM\nRetail_15\nmanager-greyscale-1\nBackground-12-3\nBackground-2-3\nHosp_16\nHotel_13\nBackground-11-3\nBackground-4-3\nBackground-8-1\nHotel_5\nHotel_8\nBackground-Mar-05-2026-07-06-55-6207-PM\nRetail_15\nmanager-greyscale-1\n\n...\n\nYou'll leave knowing exactly what implementation looks like, how long it takes, and what it costs.\nSpeak to a specialist\nWorking with Sona\n\nProduct excellence meets partnership commitment\n\nProduct\n\n...\n\nProven Track Record\nJoin hundreds of organisations who have transformed their workforce operations with measurable improvements.\nSpeak with us\n\nRequest a custom quote\n\nFirst name *"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/pricing?hsLang=en",
+    "title": "Pricing | Sona",
+    "excerpts": [
+     "A single source of truth for your employee data and management.\n\nLearn more\n##### Employee directory View and manage all your staff. ##### Employee records Key employment data in one place.\n\n...\n\nIs Sona the right fit for organisations of all sizes?\n\nSona is built on a state of the art code base and makes use of large language models (LLMs) to offer true AI and seamless workflows for complex organisations. That requires a large amount of data, which right now means Sona is only available to teams of 250+ staff.\n\nIs Sona right for any sector?\n\nSona is focused on building amazing features for frontline organisations in sectors such as Hotels, Restaurants, QSRs, Competitive Socialising, Social Care, and Retail.\n\n...\n\nGet a custom pricing quote\n\nFill out the form and schedule a meeting to discover how Sona can impact your organisation."
+    ]
+   },
+   {
+    "url": "http://www.getsona.com/",
+    "title": "Sona | AI for better workforce decisions",
+    "excerpts": [
+     "AI Workforce Management\n\nAI for better workforce decisions\n\nSona helps large organisations improve efficiency and performance by raising the quality of workforce decisions across every location.\nBook a demo Take a tour\nWhy Sona\n\nClear decisions. Lower costs. Better performance.\n\nWorkforce efficiency\n\nReduce overstaffing by matching staffing to real demand.\n\nService quality\n\nEnsure a great customer experience across every location.\n\nManager performance\n\nGive managers the insights they need to make better decisions.\nHow Sona Works\n\nOne platform for all of your workforce decisions\n\nSona brings your systems and data together, providing clear insights and recommendations.\nForecasting\nUnderstand demand as it changes, using real-time operational data to optimise labour productivity.\nDemand planning Labour optimisation Real-time insights\nScheduling\nTrack time and attendance."
+    ]
+   },
+   {
+    "url": "https://getsona.com/about/",
+    "title": "About | Sona",
+    "excerpts": [
+     "About Sona\n\nSona is the leading AI workforce management platform for frontline organisations.\n\nFrom Hawksmoor, to Popeyes, Paul Bakeries and Voyage Care, Sona helps large frontline organisations save millions in labour costs while delivering better service at scale.\nWithin the first month, customers typically reduce labour costs by at least 1%.\n\n...\n\nHandle multi-site scheduling, variable demand patterns, and real-time adjustments with ease.\n\nExpert led implementations\n\nGo live in weeks, not monthswith a dedicated expert-led implementation team\n\n...\n\nThere are hundreds of these decisions to be made every day, across every location. Get them right, and your business operates efficiently: the right people in the right place at the right time, labour costs optimised, and service quality protected.\n\n...\n\nFounded in 2021 and backed by Google's AI fund, Sona was purpose-built from day one with AI at its core."
+    ]
+   },
+   {
+    "url": "https://docs.sona.com/docs/api-and-developer-reference/api-pricing",
+    "title": "API Pricing | Sona Docs",
+    "excerpts": [
+     "API Pricing\n\nAll Sona customers have at least basic access to Sona's public APIs. More advanced API access is dependent on your organization's current Sona plan. Check out Sona's pricing page for more details.\n\nCredit-Consuming Endpoints ​\n\nCalls to these endpoints will consume credits:\n\nEnrichment ​\n\n* Profile360 ( /api/profile360 ) - Turn fragmented data into prospect and customer intelligence\n* Account360 ( /api/account360 ) - 360° view of account intent and activity.\n* Company Enrichment ( /api/companies/enrich ) - Enhance company data for accuracy and scale.\n* Company Logo ( /api/companies/logo ) - Instantly fetch any company’s verified logo.\n\n...\n\nLast updated on Oct 2, 2026 by Sona\nPrevious Test API Key Next API Endpoints\n* Credit-Consuming Endpoints\n* Enrichment\n* Search & Discovery\n* Endpoints That Don't Consume Credits"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/products/integrations",
+    "title": "Integrations | Sona",
+    "excerpts": [
+     "Integrations\n\nConnect to the tools you already use\n\nSona integrates with your existing systems, from payroll and finance to HR and operations, enabling intelligent automation throughout your technology stack.\nBook a demo\nATS\nLMS\nPOS\nBOOKINGS\nNEUTRAL VENDOR\nCOMMS\nEWA\nCARE PLANNING\nHR\nPAYROLL\nOur integrations\n\nAll the tools you already use\n\nSona comes with 50+ integrations, with the option to add any extra tools you need to keep operations running.\nView all 50+ integrations\n01 ATS\nTalentFunnel\n02 POS\nTenzo\n03 Care Planning\nNourish\n04 LMS\nYour Hippo\n05 Tipping\nTipjar\n06 Neutral Vendor\nNeuven\n07 EWA\nStream\n08 POS\nComtrex (Zonal)\nHow it works\n\nIntegrations that work for you\n\nSona connects seamlessly to your existing tech stack, keeping data accurate and automation flowing.\nPre-built integrations"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/about?hsLang=en",
+    "title": "About | Sona",
+    "excerpts": [
+     "##### Payroll Bureau Let our experts take payroll off your plate.\n\nEngagement Cloud\n\nKeep your staff motivated, engaged, and productive.\n\nLearn more\n\n...\n\n#### Hotel Groups #### Casual Dining #### QSR #### Retail #### Social Care\n\nSona for Hotel Groups\n\nMore time to focus on guest experience\n\nHandle the complexity of managing a hotel seamlessly.\n\n...\n\nMore learning from Sona\nPricing\nAgentic AI Get started\n#### Explore Sona in your own time Let our Head of Product, Richard, talk you through the platform.\n\n...\n\nTeam Sona is made up of passionate people with deep sector expertise eager to bring consumer-grade AI to all deskless professionals.\n\nThis is what we have achieved so far:\n\n0 +\n\nShifts created\n\n0 +\n\n...\n\nTenured executive (Chairman, CEO) of multiple Hospitality businesses\n\nOur values\n\nMove at full speed"
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/sona",
+    "title": "Sona Review 2026: Pricing, Features and Limits | Search Legion",
+    "excerpts": [
+     "Sona's pricing page lists a Custom enterprise plan for frontline organizations with 250+ staff. The price is a custom quote based on sites, team size and requirements. The vendor does not publish a starting price, monthly or annual rates, or a per-employee figure, so there is no reliable public number to budget against.\nThere is no published jump between tiers to compare: the listed pricing information has one plan, not a public tier table. It also lists no add-on prices. Seat and usage limits are not published, and the billing schedule, contract length and renewal terms are not stated in the plan details. Ask the sales team to spell out those terms in the quote.\n\n...\n\nSona's pricing page lists custom quotes and does not publish monthly or annual prices or a starting price. The listed quote depends on sites, team size and requirements."
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/products/lms",
+    "title": "Train, track and grow your frontline workforce",
+    "excerpts": [
+     "Learning Management [In beta]\n\nTrain, track and grow your frontline workforce\n\nBook a demo\nSona LMS makes it easy to build courses, assign training, and track compliance across every location — with AI that does the heavy lifting so your teams can focus on delivering great care.\nAI Course Builder Compliance tracking Manager dashboards\nLoading...\nPaul\nVoyage Care\nPizza Pilgrims\nCaring Homes\n\n...\n\nFrontline training is inconsistent, hard to track, and impossible to audit at scale.\n01\nThe problem\n\nTraining that doesn't keep up\n\n...\n\nCourses are created in minutes with AI, delivered on mobile, and compliance is tracked automatically against employee records and role requirements.\n\n...\n\nAutomatically flag overdue and expiring certifications before they lapse. Audit-ready reports are always one click away.\nAuto-reminders Expiry tracking Audit-ready\nValues, Behaviours & Skills"
+    ]
+   },
+   {
+    "url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/196631126822513",
+    "title": "\n  Sona Workforce Management - Digital Marketplace\n",
+    "excerpts": [
+     "* Reduction of agency spend due to better utilisation of staff\n* Time reduction of admin task for Ops staff/front line\n\nPricing\n\n£3 to £20 a user a month\n* Education pricing available\n\nService documents\n\n* \nPricing document\nPDF\n* \nService definition document\nPDF\n* \nTerms and conditions\nPDF\nRequest an accessible format\nIf you use assistive technology (such as a screen reader) and need versions of these documents in a more accessible format, email the supplier at tristan.spencer@getsona.com .\n\n...\n\nThe app gives the organisation the opportunity to check in with their staff and monitor their wellbeing on a daily, weekly basis\n\nPricing\n\nPrice £3 to £20 a user a month\nDiscount for educational organisations Yes\nFree trial available No\n\nService documents\n\n* \nPricing document\nPDF\n* \nService definition document\nPDF\n*"
+    ]
+   }
+  ],
+  "decision_id": "decisions_43ccfcbda4b4303257e113626e47bf32"
+ }
+}

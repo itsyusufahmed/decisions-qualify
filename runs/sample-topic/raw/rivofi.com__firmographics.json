@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Rivo",
+  "website": "https://rivofi.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rivo",
+   "website": "https://rivofi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.469,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9906051831962844,
+     "canada": 0.0005818409678603825,
+     "united_kingdom": 0.0002990424137584396,
+     "germany": 0.0001327621778990694,
+     "france": 0.00016123745639684819,
+     "netherlands": 0.00029251709626404394,
+     "israel": 0.00045797731882229044,
+     "india": 0.00017589347091462345,
+     "australia": 0.0001679837225258818,
+     "singapore": 0.00018724280356776553,
+     "other": 0.0009687024921306898,
+     "unknown": 0.005969616883575549
+    },
+    "confidence": 0.9897511089414012
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9278545974112641,
+     "51_200": 0.0022011737907729903,
+     "201_1000": 0.000861409398454157,
+     "1001_plus": 0.000491670330288754,
+     "unknown": 0.06859114906921987
+    },
+    "confidence": 0.90981824676408
+   }
+  },
+  "usage": {
+   "input_tokens": 2979,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.rivo.io/about",
+    "title": "About Rivo: The Loyalty and Retention Platform for Shopify",
+    "excerpts": [
+     "Explore 115+ new product updates\nRivo AI, Discount Functions, Subscription Loyalty & more.\nLearn More\nOpen\n\nAbout Rivo\n\nRivo is a loyalty and referrals platform for Shopify created to drive revenue and retention. Our platform is used by brands like HexClad, Ridge, True Classic, Kitsch, Laura Geller, ALOHA, Pier1, Caraway, Heights, nuuds, Princess Polly and over 7,000 more.\n\nWhen and where\n\nOur team of 23 people bring experience from Shopify, Airbrake, InVision, Github, Retention.com, Yotpo, Sendlane and Shogun. We're headquartered in Las Vegas, Nevada, USA and work remotely around the world.\nVisit our events page to find out what's new or connect with us on LinkedIn .\nThree men standing on a sidewalk with backpacks and sunglasses.\n$1.5B\nrevenue driven by Rivo\n$0\nIn venture capital, 100% bootstrapped\n7000+\nBrands on Rivo\n19*\nTeam members worldwide"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/tryrivo",
+    "title": "Rivo | LinkedIn",
+    "excerpts": [
+     "San Francisco, CA 506 followers\n\nSelf-driving finance. The AI layer on top of your bank.\n\nFollow\n* View all 8 employees\n* Report this company\n\nAbout us\n\nRivo is the AI intelligence layer that optimizes your money across the bank accounts you already use. Over $5 trillion sits in US checking accounts earning near zero.\n\n...\n\nBacked by South Park Commons, Wisdom Ventures, and strategic angels and partners.\nWebsite https://www.rivofi.com?utm_source=linkedin&utm_medium=bio&utm_campaign=rivo_profile\nExternal link for Rivo\nIndustry Financial Services\nCompany size 2-10 employees\nHeadquarters San Francisco, CA\nType Privately Held\nFounded 2025\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nSan Francisco, CA, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/faqs/",
+    "title": "FAQs | Rivo - Money Working While You Sleep",
+    "excerpts": [
+     "05 Liquidity & access 3questions 06 Safety & security 8questions 07 Account management 3questions 08 Roadmap & support 1question\n01 · About Rivo\n\nWhat Rivo is, how it works, and who's behind it.\n\nWhat is Rivo?\nRivo is a technology company, not a bank. Rivo invests idle cash sitting in your bank account in short-duration U.S. Treasury Bills through Jiko Bank and Jiko Securities.\n\n...\n\nHow does Rivo Autopilot manage household cash?\nRivo Autopilot monitors your income, expenses, and idle cash in real time.\n\n...\n\nRivo is a technology company, not a bank, broker-dealer, or investment adviser. All U.S. Treasury investments are held through Jiko Securities, Inc. (member FINRA/SIPC), and banking services are provided by Jiko Bank (FDIC). Rivo does not store or have access to your banking credentials."
+    ]
+   },
+   {
+    "url": "http://www.rivofi.com/",
+    "title": "Rivo: Earn on your idle cash automatically. No bank switch.",
+    "excerpts": [
+     "Your money is safe. And secure. And protected.\n\nGovernment backed securities\n\nYour cash goes into the U.S. Treasury Bills, which are fully backed by the U.S. government. They are also protected by SIPC insurance up to $500,000\n\nPay zero state and local taxes\n\nInterest from US Treasuries is exempt from state and local income taxes * , letting you keep more of your earnings, especially if you live in a high-tax area.\n\nAlways accessible\n\nFunds stay liquid. Rivo moves money back into checking before bills or transfers hit, so it’s there when you need it.\n\n...\n\nNote: Rivo does not provide tax or investment advice. Talk to your advisor about your specific situation.\n\n...\n\nSee all FAQs\n\nFooter\n\nGet started Get started\nGet started\n© {{year}} Rivo All rights reserved.\n   \nRivo is a technology company, not a bank."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/rivo_8",
+    "title": "Rivo company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nRivo\nSave\n\nRivo\n\nSave\nAutomated cash management for maximizing idle cash returns.\nHQ location\nSan Francisco, United States\nWebsite\nrivofi.com\nLaunch date\n2025\nEmployees\n2-10people\nEnterprise value\n$11—16m\n\n...\n\n* cash management\n* robo advisory\n* treasury management\nOverview Similar companies\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Aug 2026 * | * 645 Ventures\n* 20VC\n* Jag Duggal\n\n...\n\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about Rivo\nMade with AI Edit\nRivo is a financial technology company that provides an automated cash optimization service designed to maximize returns on idle funds in users' checking accounts. Founded in 2025 by Ambrish Tyagi, the former Director of AI at Cruise, Rivo applies an autonomous systems architecture, similar to that used in self-driving vehicles, to personal finance."
+    ]
+   },
+   {
+    "url": "https://f4.fund/startups/rivofi",
+    "title": "Rivo | Fintech & Payments",
+    "excerpts": [
+     "F4 Fund Fund\nTeam Portfolio Raise Essays\nF4 / Rivo\nSign in\nCompany Overview Team Backed By Recent Activity Similar Companies Startup DNA\n\nRivo\n\nConsumer fintech platform and AI money manager that connects to users’ existing bank accounts, analyzes cash flow and upcoming bills, and automatically invests idle cash in short-term U\nrivofi.com San Francisco, CA, United States Founded 2025 1-10 employees\nFintech & Payments\nSector\n2025\nFounded\nConsumer fintech app\nModel\nFintech & Payments\n01 Company Overview\nConsumer fintech platform and AI money manager that connects to users’ existing bank accounts, analyzes cash flow and upcoming bills, and automatically invests idle cash in short-term U.S.\n\n...\n\nQuick Reference\nSector\nFintech & Payments · Consumer Apps & Social\nLocation\nSan Francisco, CA, United States\nFounded\n2025\nTeam Size\n1-10 employees\nWebsite\nrivofi.com\nTags\nFintech & Payments"
+    ]
+   },
+   {
+    "url": "https://www.rivofi.com/blog/what-is-rivo",
+    "title": "What Is Rivo? The Autopilot for Idle Checking Cash Explained",
+    "excerpts": [
+     "Money Safety at Rivo: FDIC, SIPC, Jiko, and Treasury Bills Explained\n\nRivo's safety answer has several layers. You need to separate Rivo the technology company, Jiko Bank, Jiko Securities, U.S. Treasury Bills, FDIC insurance, and SIPC protection.\nRivo is a technology company, not a bank. Banking services are provided by Jiko Bank, a division of Mid-Central National Bank. U.S.\n\n...\n\nIs Rivo a bank or a high-yield savings account?\n\nNo. Rivo is a financial technology company, not a bank. Banking services are provided by Jiko Bank, a division of Mid-Central National Bank, and U.S. Treasury investments and related services are provided by Jiko Securities.\n\n...\n\nRates are subject to change. Minimum balance of $100 is required to earn the stated rate.\nRivo is a fintech company, not a bank."
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260804547168/en/Rivo-Raises-%243.1M-to-Build-Self-Driving-Money-and-End-the-Inertia-Tax?ref=runtimewire",
+    "title": "Rivo Raises $3.1M to Build Self-Driving Money and End the Inertia Tax",
+    "excerpts": [
+     "SAN FRANCISCO--( BUSINESS WIRE )-- Rivo , a consumer fintech building autonomous cash management on top of existing bank accounts, today launched out of beta alongside its $2.7 million seed round, bringing its total funding to $3.1 million.\n\n...\n\nThe company is attacking the Inertia Tax: the gap between what consumers earn on idle checking balances and what banks earn holding those deposits. U.S.\n\n...\n\nRivo is now out of beta and open to the public. Read the full announcement here .\nDisclosures:\nRivo is a technology company, not a bank.\n\n...\n\n* Artificial Intelligence\nRivo Logo\n\nRivo\n\nDetails\nHeadquarters: San Francisco, United States\nWebsite: https://www.rivofi.com/\nCEO: Ambrish Tyagi\nEmployees: 10-20\nOrganization: PRI\nRelease Summary\nRivo raises $3.1M to build the AI layer for personal finance, starting with autonomous cash management.\nRelease Versions\nEnglish\n\nContacts\n\nMedia Contact Ellie Tippett ellie@kcpr.com 415.328.8079"
+    ]
+   },
+   {
+    "url": "https://www.datanyze.com/companies/rivo/5000881345",
+    "title": "Rivo Company Profile | Management and Employees List",
+    "excerpts": [
+     "Rivo logo\nCompany Name\n\nRivo\n\nMain Industry\nInvestment Banking, Finance\nWebsite\nwww.rivofi.com Rivo on Linkedin ## Rivo Profile and History\n\n...\n\nRivo\n\nPrimary Industries\n\nFinance Investment Banking ### Contact Information\nHeadquarters\nSan Francisco, California, United States\nAmbrish Tyagi\n\nCEO\n\nAmbrish Tyagi\n\nRevenue\n\n$4.1 M\n\nEmployees\n\n8\n\nFounded\n\n2025\n\nFunding History\n\nRivo raised a total of $2.7 M in funding over 1 rounds.\n\nRivo Email Formats\n\n...\n\nYour Questions, Our Answers\n\nGet Free Access to Rivo Contacts Info\n\nWhat is Rivo revenue?\n\nRivo revenue is $4.1 M\n\nHow many employees does Rivo have?\n\nRivo has 8 employees\n\nWhere is Rivo headquarters located?\n\nRivo headquarters are located in San Francisco, California, United States\n\nWhat are Rivo’s primary industries?"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1375675-21",
+    "title": "Rivo (Financial Services) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* FAQs\n* Data Transparency\n\nRivo (Financial Services) Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2025\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 5\nEmployees\n\n* Latest Deal Type\n\n...\n\nProvider of automated cash management service intended to optimize idle cash balances, and generate automatic earnings.\n\n...\n\nContact Information\n\nWebsite\n\nwww.rivofi.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* San Francisco, CA\n\n...\n\nRequest a free trial\n\nRivo (Financial Services) FAQs\n\n* \n\nWhen was Rivo (Financial Services) founded?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f736fa4a86c0a224c5894613fca208fa"
+ }
+}

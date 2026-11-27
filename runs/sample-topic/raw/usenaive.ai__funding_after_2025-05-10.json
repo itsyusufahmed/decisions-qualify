@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Naïve",
+  "website": "https://usenaive.ai",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Naïve",
+   "website": "https://usenaive.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.491,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.999851053191308
+   }
+  },
+  "usage": {
+   "input_tokens": 3045,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://techcrunch.com/2026/08/06/naive-raises-28-5m-to-automate-the-grunt-work-of-setting-up-and-running-a-company",
+    "title": "Naïve raises $28.5M to automate the grunt work of setting up and running a company | TechCrunch",
+    "excerpts": [
+     "Naïve raises $28.5M to automate the grunt work of setting up and running a company\n\nRam Iyer\n10:00 AM PDT · August 6, 2026\n\n...\n\nAnd Naïve has scaled annual run-rate revenue by 10x to the low double-digit millions over the past six months, CEO and co-founder Sean Dorje said.\nImage Credits: Naïve /\nBased on that traction, the company has now raised $28.5 million in a Series A funding round led by Nexus Venture Partners, TechCrunch has exclusively learned.\nDorje told TechCrunch that his customers are using Naïve to run autonomous businesses such as AI automation agencies, “face-less” online content channels on TikTok and YouTube, and even a rental car agency.\n\n...\n\nDorje said proceeds from the Series A will be used to hire researchers and develop the company’s four infrastructure projects: virtualized sandboxes for agents; model routing and inference optimization; a memory layer; and governance and orchestration."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/",
+    "title": "Naive: Build Your Autonomous Company",
+    "excerpts": [
+     "The Frontier of Autonomous Companies\n\nIn the next decade, agents will run entire companies. We develop the environments & infrastructure required for AI to run the world's companies end-to-end.\nDeploy a Company\n\nOur Latest Company Templates\n\nDeploy autonomous companies with pre-built agent teams and tools.\n* Clip: Jynxzi\nClip: IShowSpeed\nClip: Kai Cenat\nClip: Jynxzi\n\nGTA VI Clipping Company\n\nGTA VI Clipping Company is a template that builds an agent team that runs a clip channel for you, finding the biggest moments in the GTA VI streams you pick and cutting them into captioned clips. Post the first reactions, the chaos and the Easter eggs while everyone is watching the launch.\nBuilt on Clipping Company by Naïve\n+1\n* \n\nShort-Form Video Company\n\n...\n\nAccount audits, campaign plans, the creative to run them and a weekly report, per client. Every ad waits for your review, and the team proposes every spend change but makes none.\nby Naïve\n+3\n* Clip: OpTic Gaming, CC BY 3.0\nClip: NASA, public domain"
+    ]
+   },
+   {
+    "url": "https://www.goodwinlaw.com/en/news-and-events/news/2026/08/announcement-technology-goodwin-advises-naive-28-5-million-series-a",
+    "title": "Goodwin Advises Naïve on $28.5M Series A | News & Events | Goodwin",
+    "excerpts": [
+     "Press Release\nAugust 14, 2026\n\nGoodwin Advises Naïve on $28.5M Series A\n\nProfessionals\nOra Grinberg Andrew Harper Monica Patel Justin C. Pierce Izzy Greenblatt Mira Pranav Daisy Ramos Garcia\nView PDF\nShare\n* \n* \n* \n* \nThe Technology team advised Naïve on raising a $28.5 million Series A to build autonomous company infrastructure. The round was led by Nexus, with participation from Y Combinator, Zetta, Liquid 2, and more. With the new capital, the company intends to invest in their new lab with four research areas: serverless agents, inference, brain, and agent workforce orchestration.\nNaïve is an artificial intelligence lab that is developing autonomous agents capable of setting up and running entire businesses. The company provides developers with tools to provision entire operating stacks, including identity verification, cloud storage, and governance gateways, allowing agents to function as secure, economic entities."
+    ]
+   },
+   {
+    "url": "https://siliconangle.com/2026/08/06/naive-bags-28-5m-funding-automate-creation-day-day-running-almost-business/",
+    "title": "Naïve bags $28.5M in funding to automate the creation and day-to-day running of almost any business - SiliconANGLE",
+    "excerpts": [
+     "UPDATED 22:23 EDT / AUGUST 06 2026\nAI\n\nNaïve bags $28.5M in funding to automate the creation and day-to-day running of almost any business\n\nby Mike Wheatley\nPalo Alto-based Naïve Inc. , an artificial intelligence lab that’s developing autonomous agents capable of setting up and running entire businesses, said today it has closed on a $28.5 million Series A round of funding. Nexus Venture Partners led the round, which saw participation from Y Combinator, Zetta, Liquid 2 and a host of angel investors.\n\n...\n\nNow it wants to advance this and use AI automation to perform basically all of the work that’s required to get an established business up and running. It’s an enticing concept, and so far Naïve has already attracted more than 30,000 developer customers to its platform.\nNaïve goes further than traditional vibe coding. It has developed the infrastructure for AI agents to automate all of the steps required to establish a company and then run it on a day-to-day basis, so long as the customer provides the actual agents and the token budget."
+    ]
+   },
+   {
+    "url": "http://www.finsmes.com/2026/08/naive-raises-28-5m-in-series-a-funding.html",
+    "title": "Naïve Raises $28.5M in Series A Funding",
+    "excerpts": [
+     "Home USA Naïve Raises $28.5M in Series A Funding\nUSA\n\nNaïve Raises $28.5M in Series A Funding\n\nFinSMEs\nBy FinSMEs\n-\nAugust 7, 2026\nFacebook Twitter WhatsApp Linkedin\nNaïve , a Palo Alto, CA-based provider of an infrastructure platform for AI agents, raised $28.5M in Series A funding.\nThe round was led by Nexus Venture Partners with participation from Y Combinator, Zetta, Liquid 2, Gokul Rajaram, Tim Zheng, JD Sherman, Gert Lanckriet, Robert Chatwani, and Zachary Sim.\nThe company intends to use the funds to advance frontier research across four core pillars: serverless runtimes, inference, memory, and multi-agent orchestration\nFounded by Sean Dorje and Dennis Zax, Naïve provides an API that empowers AI agents with real-world business needs, including legal incorporation, virtual cards, compute, memory, and multi-agent orchestration."
+    ]
+   },
+   {
+    "url": "https://fundraisebase.com/company/naive",
+    "title": "Naïve funding and investors: $28.5M Series A (Aug 2026)",
+    "excerpts": [
+     "Naïve\n\nRaised $28.5M in a Series A round, announced 6 August 2026.\nTotal raised $28.5M\nLatest round Series A Country 🇺🇸 United States Sector AI\n\n...\n\nSponsor The Labs Company Reserve your .labs domain → .labs, the new domain for the people who build what comes next.\nSponsor? Get your ad here →\n\nRound\n\n$28.5M Series A, 6 August 2026\n\nNaïve raised a $28.5 million Series A led by Nexus Venture Partners after scaling to more than 30,000 developer customers.\nAmount $28.5M Stage Series A Announced 6 August 2026 Lead Nexus Venture Partners Other investors Y Combinator , Zetta , Liquid 2 , Gokul Rajaram , Tim Zheng , JD Sherman , Gert Lanckriet , Robert Chatwani , Zachary Sim Use of funds Advance frontier research across four pillars: serverless runtimes, inference, memory, and multi-agent orchestration."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/funding/usenaive.ai",
+    "title": "Naïve funding: Series A, US$29 million | Present of AI",
+    "excerpts": [
+     "* Latest round\n* Series A, US$29 million, August 2026\n* Lead investor\n* Nexus Venture Partners\n* Source\n\n...\n\n* Based in\n* San Francisco, United States\n* Sector\n* AI and developer tools\n\nReported rounds\n\n* Date | Round | Amount | Lead | Source\n* August 2026 | Series A | US$29 million | Nexus Venture Partners | caplight.compress report citing the company\n* November 2025 | Seed | US$2 million | Y Combinator | caplight.compress report citing the company\n\nWhat stands out\n\n...\n\nIts two most recent rounds are Series A (US$29 million, August 2026) and Seed (US$2 million, November 2025).\n\nSeries A rounds in developer tools"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/na_ve_1",
+    "title": "Naïve company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "AI agent infrastructure for running businesses.\nHQ location\nSan Francisco, United States\nFounding location\nSan Francisco, United States\nWebsite\nusenaive.ai\nLaunch date\n2025\nEmployees\n11-50people\nEnterprise value\n$114—171m\nJobs\nView job openings\nhttps://x.com/usenaive https://www.linkedin.com/company/usenaive/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* marketing\n\n...\n\n* Mar 2025 | * Y Combinator | $125k | Seed\n* Nov 2025 * | * Y Combinator\n* 468 Capital\n* Vijay Krishnan\n* DG Daiwa Ventures\n* * Z21 Ventures | $2.0m | Seed\n* Aug 2026 * | * Y Combinator\n* Nexus Venture Partners\n* Zetta Venture Partners\n* Gert Lanckriet\n* Liquid 2 Ventures\n* Gokul Rajaram\n* JD Sherman\n* Allison Pickens\n* Deepcore\n* Vijay Krishnan\n* Zach Sims\n* Z21 Ventures\n* Tim Zheng\n* Eric Ciarla\n* * Robert Chatwani | $28.5m | Series A"
+    ]
+   },
+   {
+    "url": "https://www.vcbacked.co/company/naive",
+    "title": "Naive Funding & Investors - Series A - San Francisco | VCBacked",
+    "excerpts": [
+     "VCbacked\nSearch Jobs Digest YC Research\nLog in Get Started\n1. Home\n2. / Directory\n3. / Companies\n4. / Naive\nNA\n\nNaive\n\n \nSan Francisco, United States\nLast funding\n$28.5M\nSeries A Aug 2026\nNaïve provides infrastructure and AI agents for building and operating applications, businesses, and automated workflows.\n\n...\n\nAbout Naive\n\nHow much funding has Naive raised?\nNaive has raised $28.5M in total funding. The most recent round was Series A. The last funding was announced in August 2026. Who are Naive's investors?\nNaive's investors include Nexus Venture Partners, Y Combinator, Zetta Venture Partners, Liquid 2 Ventures, Gokul Rajaram. Where is Naive headquartered?\n\n...\n\nStable URL — will not change.Data on this page last updated August 7, 2026 .\nMLA Copy\n\"Naive — Funding & Investors.\" VCBacked, August 7, 2026, https://www.vcbacked.co/company/naive."
+    ]
+   },
+   {
+    "url": "https://seedlist.com/startups/naive",
+    "title": "Naïve · seedlist",
+    "excerpts": [
+     "Naïve is a Palo Alto–based AI infrastructure company building the unified API that lets AI agents provision and run entire businesses — including payments, email, phone numbers, cloud infrastructure, storage, and company incorporation — from a single interface 1 , 2 , 3 .\n\n...\n\nAs of the Series A, cumulative funding stands at approximately $32M 1 .\nDisclaimer: This is a lean profile built from initial round coverage and may be expanded as more information becomes available.\n\nFunding History\n\n* Date | Round | Amount | Lead | Co-investors\n* 2026-08-06 | Series A | $28.5M | Nexus Venture Partners | Y Combinator, Zetta, Liquid 2, Gokul Rajaram, Tim Zheng, JD Sherman, Gert Lanckriet, Robert Chatwani, Zachary Sims 1 , 2 , 3 , 4\n\n...\n\n— Sean Dorje, CEO & Co-Founder 2\n\nSources\n\n1. TechCrunch, “Naïve raises $28.5M to automate the grunt work of setting up and running a company,” August 6, 2026, accessed August 2026."
+    ]
+   }
+  ],
+  "decision_id": "decisions_82eeff1703f3b7dbf65c67e639eb4488"
+ }
+}

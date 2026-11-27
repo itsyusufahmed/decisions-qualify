@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Kojo",
+  "website": "https://usekojo.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Kojo",
+   "website": "https://usekojo.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.476,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.996513502331063
+   }
+  },
+  "usage": {
+   "input_tokens": 2400,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.usekojo.com/blog/kojo-completes-soc-2-certification",
+    "title": "Kojo Completes SOC-2 Certification | Kojo Blog",
+    "excerpts": [
+     "Kojo Completes SOC-2 Certification\nShare\n   \ntable of contents\nWe're proud to announce that we have completed a System and Organization Controls (SOC) 2 Type 1 audit. This rigorous, independent assessment of our internal security controls has confirmed Kojo’s adherence to the highest standards for data security. Earning our SOC 2 Type 1 certification is a big milestone for Kojo. As part of our growth efforts, this certification opens the door to serving more customers in the enterprise and public sectors.\nDeveloped by the American Institute of CPAs (AICPA), SOC2 is an extensive auditing procedure that ensures a technology company is handling customer data securely.\n\n...\n\nKojo’s information security practices, policies, procedures, and operations have been verified to meet the rigorous SOC2 Trust Service Criteria.\nOur customers trust us with sensitive business data related to procurement and accounting, and we do not take their trust for granted."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/security",
+    "title": "Security | Kojo",
+    "excerpts": [
+     "At Kojo, we take information security seriously. Below is a summary of the policies, protocols, and protections we have in place to safeguard the privacy and security of your account and its data.\n\nData Encryption & Protection\n\n‍ When you submit sensitive information via the website or our app, your information is protected both online and offline. Wherever we collect sensitive information, that information is encrypted and transmitted to us in a secure way, as well as stored encrypted at rest.\n\n...\n\nKojo’s commitment to security is validated by external certifications. Our successful completion of the SOC 2 audit attests to our adherence to information security practices.\n\n...\n\nAccess to the audit report is available for our customers and partners upon request.\n\nLearn More\n\nWhether you are a current Kojo customer or exploring Kojo as a solution for your business, please do not hesitate to reach out to support@usekojo.com with any questions you have about security and data protection at Kojo."
+    ]
+   },
+   {
+    "url": "https://apis.io/security/kojo-technologies/kojo-technologies-trust-center",
+    "title": "Kojo Technologies Trust Center | APIs.io Security",
+    "excerpts": [
+     "1. Home\n2. Kojo Technologies\n3. Security\nKojo Technologies · Trust Center\n\nKojo Technologies Trust Center\n\nTrust center\nKojo Technologies maintains a public trust center documenting SOC 2 compliance.\nCompany Construction Construction Technology Procurement Supply Chain Materials Management Inventory Accounts Payable Field Service Management Software-as-a-Service\nTrust center: https://www.usekojo.com/security\n\nCertifications & Compliance\n\nSOC 2\n\nSource\n\nTrust Center\n\nkojo-technologies-trust-center.yml YAML JSON Download Raw ↑ Copy\ngenerated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://www.usekojo.com/security\nurl: https://www.usekojo.com/security\ncertifications:\n- SOC 2\nevidence:\n- source: https://www.usekojo.com/security\n  keywords:\n  - soc 2\n  - soc2\n\nWork with this as data\n\nEvery security artifact here is available over the APIs.io API and to AI agents over MCP.\n\nMCP server"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/kojotechnologies",
+    "title": "Kojo | LinkedIn",
+    "excerpts": [
+     "Kojo saves your organization 3-5% on material spend and 95% of the overhead that goes into running the procurement process. Kojo cuts the repetitive work behind every order and surfaces the information your team needs to make better buying decisions.\n\n...\n\nWebsite www.usekojo.com\nExternal link for Kojo\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\n\n...\n\nKojo has achieved SOC 2 Type II compliance. That's not just a badge — it means independent auditor Insight Assurance spent months verifying that our security, availability, and confidentiality controls actually held up in practice, not just on paper. Want to see the report?"
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/kojo",
+    "title": "Report: Kojo Business Breakdown & Founding Story | Contrary Research",
+    "excerpts": [
+     "The company describes itself as a “one-stop shop for purchasing and inventory” that provides an “all-in-one system for contractors to handle all of their material and inventory needs.”\nThe Kojo platform is accessible through both its website and its mobile app which is available on Google Play and the Apple App Store . In September 2023, Kojo launched its AI-powered “Kojo Intelligence Layer” which Davidson described as follows:\n\"By adding this AI-powered layer to our platform, we've simplified materials sourcing for contractors by helping them answer questions like who has what they need in stock now, how much they've paid for an item in the past, and how much of an item did they buy last year, driving smarter decisions. The Kojo Intelligence Layer… [allows] contractors to make informed decisions about sourcing the right materials at the right time for the right price.\"\n\nPurchasing\n\nSource: Kojo\n\n...\n\nKojo was also named the winner of the best “SaaS Product for the Construction Industry” by SaaS Awards in September 2022 . As of November 2023, Kojo had powered over 25K construction projects across 47 states and was being used by more than 15K construction professionals."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/",
+    "title": "Kojo Construction Material Management Software",
+    "excerpts": [
+     "Kojo IntegratIONS\nVIew all\nSuppliers\nWesco\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nresources icon\n\n...\n\nThere are a million products out there, and every once in a while you get a product that really does speed things up a little for you, and is really good product. And Kojo is one of them.\nDavid Bonadio, President, Enterprise Electrical Contractors\n\n...\n\nMiller Paneling Specialists - quote 2\nMiller Paneling Specialties\n,\nCOO\nRead more\n\"One of the easiest sells of Kojo is the simplicity of it. If you can find a software that is intuitive, does what it says it’ll do, and solves your problem, then go for it. For us, it was largely inventory tracking and the transparency that came with it. If that's what they're looking for, then Kojo is going to do it.\"\nMiller Paneling Specialists - quote 1\nMiller Paneling Specialties\n,\nChief Operating Officer\nRead more"
+    ]
+   },
+   {
+    "url": "https://www.teardown.ai/companies/kojo",
+    "title": "Kojo: business model, traction, and outlook — Teardown",
+    "excerpts": [
+     "Can Kojo stay the neutral transaction layer between contractors and distributors when the largest distributor node both funds it and can build punchout/EDI procurement itself, or does the network tilt toward one supplier and lose the neutrality that is the whole point?\n\n...\n\nHeadcount ~130 (2024 est.; Contrary Research / after 2023 layoffs likely lower) Screen Raised >$100M-adjacent ($94M) — scaled private; also fast riser Published 2026-07-16 Web www.usekojo.com Elsewhere LinkedIn · Crunchbase\n\n...\n\nIn 2022 the company rebranded from Agora to Kojo and widened into eight trades, repositioning from an electrical tool into a horizontal procurement platform for specialty contractors.\n\nHow it works\n\nFollow one order. A contractor does a takeoff — the list of what a job needs — and in Kojo that becomes a quote request fired at multiple vendors at once, with price and stock pulled back in real time via direct supplier and EDI integrations instead of phone tag.\n\n...\n\n* Nov 2023 | 25K projects, 15K+ pros, 47 states | $30M+ saved for customers | — | $83.6M\n* Mar 2024 | — | ~$2B/yr materials orders | ~129 | $83.6M"
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/privacy",
+    "title": "Privacy | Kojo",
+    "excerpts": [
+     "Who we are\n* About\n* Careers\n* Security\n* How We Support Customers\n* News and Press\nLOG IN get a demo\nGet a demo\nLOG IN\nLegal\n\nPrivacy Policy\n\nThis privacy notice discloses the privacy practices for www.usekojo.com and www.kojo.app. This privacy notice applies solely to information collected by this website. It will notify you of the following: What personally identifiable information is collected from you through the website, how it is used and with whom it may be shared; What choices are available to you regarding the use of your data; The security procedures in place to protect the misuse of your information; How you can correct any inaccuracies in the information.\n\n...\n\nWhile we use encryption to protect sensitive information transmitted online, we also protect your information offline."
+    ]
+   },
+   {
+    "url": "https://www.kojo.build/",
+    "title": "Kojo: one workspace for your team and your agents",
+    "excerpts": [
+     "Every day, eLLMo (opens in a new tab) sends simulated buyers through a store. None of them sees what the others see. That is the point: the store looks different from every side.\nOne day we noticed we were building software the same way. Many agents, each with its own angle, and people deciding. We needed a place for that to happen. Kojo is that place. Then we opened it to other companies, as a factory of co-working teams and agents.\nRead why we built it →\nArmando Murga (opens in a new tab) , CTO, eLLMo AI (opens in a new tab)\n\nOne live session for your team and your agents.\n\nPeople and AI agents build software together in persistent cloud sessions. Share the conversation, the computer and the repositories, and keep work moving when your laptop closes.\n\n...\n\nKojo’s API covers what the app does: sessions, messages, approvals, activity, commands, ports and preview links."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3f1ab7b8152bfd9920b683e5a246addb"
+ }
+}

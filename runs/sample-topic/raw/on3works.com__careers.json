@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "On3 Works",
+  "website": "https://on3works.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "On3 Works",
+   "website": "https://on3works.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.497,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.20991489191258253
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.12325819626804979
+   }
+  },
+  "usage": {
+   "input_tokens": 3033,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://on3works.com/",
+    "title": "ON3 Works — Hire the top 3% of engineers in the UK & Spain",
+    "excerpts": [
+     "Our own database. Our own network.\nWe focus on developers, engineers, and IT professionals across the UK and Spain — people who have already done the work, can pass a serious technical bar, and are worth your team's interview time.\n\n...\n\nTechnical hiring expertise.Neither alone is good enough.\n\nI.\nAI-powered search at scale\nOur proprietary AI searches across the open web, public code repositories, professional networks, hiring signals, and our own indexed database. It matches against the real requirements of a role — not just the job title — and it moves fast. We cover ground that would take a traditional team weeks.\nII.\n\n...\n\n0 1What makes you different from a normal recruitment agency?+\nWe are AI-native recruiters. Our process is built around proprietary AI, our own technical talent database, and a curated network of top developers and IT professionals across the UK and Spain.\n\n...\n\nEngineering, development, and IT roles: backend, frontend, full-stack, platform, DevOps and cloud, data, ML and AI, cybersecurity, IT infrastructure, and staff, principal, and technical leadership roles."
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   },
+   {
+    "url": "https://job.careers/",
+    "title": "AI Jobs — Machine Learning, LLM & Data Science Careers ...",
+    "excerpts": [
+     "AI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nSearch jobs... Ctrl K Post a Job\nAI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nPost a Job\n17,421 AI job listings\n\nAI & Machine Learning\n\nJobs\nFind your next role in ML engineering, LLMs, research or MLOps. Explore US, UK, European and remote opportunities, then apply on the employer’s site.\nAll Categories LLM & NLP Computer Vision AI Research ML Engineering MLOps & Infra Data Engineering Data Science Robotics Software Engineering AI Product Design Go-To-Market Operations & People Search\n🧠 ML Engineering 💬 LLM & NLP 🔬 AI Research 👁 Computer Vision 📊 Data Science ⚙ MLOps & Infra 🗄 Data Engineering 🤖 Robotics\n\n...\n\nBaseten · Mid-level Operations & People $170K – $210K/yr fulltime · Remote · San Francisco 24 Nov 2026 View job Retell AI ### Sales Development Representative (Outbound) Retell AI · Mid-level"
+    ]
+   },
+   {
+    "url": "https://jobs.airtree.vc/companies/firmable-2/jobs/100524652-sales-development-representative",
+    "title": "Sales Development Representative @ Firmable | Airtree Job Board",
+    "excerpts": [
+     "Come build the future\nAll the best tech roles. At all the best startups. In one place.\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSales Development Representative\n\nFirmable\nFirmable\nSales & Business Development\nSan Francisco, CA, USA\nPostedon Nov 22, 2026\nApply now\nFirmable is the market-leading B2B sales intelligence platform in Asia-Pacific.\n\n...\n\nNow we're scaling it across Southeast Asia and the US.\nSales Development Representative sits at the front line of Firmable's outbound growth engine. You will own the top of the funnel: identifying the right prospects, opening conversations cold, and booking high-quality meetings that convert into pipeline for our Account Executives.\nThis is not a script-reader role. You'll think commercially about who to target and why, run your own research on accounts and personas, and tailor every outreach to land."
+    ]
+   },
+   {
+    "url": "https://www.on3.com/news/intel-one-school-moves-into-the-lead-of-bronny-james-recruitment/",
+    "title": "INTEL: One school moves into the lead of Bronny James recruitment - On3",
+    "excerpts": [
+     "There are many ties between the James family and Oregon. The connections mostly center around Nike. Oregon is the flagship school for the Nike brand.\n\n...\n\nAs we learn about visits, official offers, and any new schools that may jump into the mix. However, at this time, signs are pointing directly toward Oregon .\n\nOn3 Recruiting Prediction Machine\n\nThis afternoon I set my expert pick in On3’s Recruiting Prediction Machine (RPM) for Bronny James to choose Oregon .\nThe On3 engineering group teamed up with Spiny.ai to create the industry’s first algorithm and machine learning-based product to predict where athletes will attend college. Starting from the ground up, On3 built an entirely new product that utilizes data, human expertise, and machine learning.\nLike this story 0 Share article\n\nSee more On3 on Google"
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://www.fivex.com/careers/sales-development-representative",
+    "title": "Sales Development Representative | Careers | FiveX",
+    "excerpts": [
+     "Back to careers\nCareers at FiveX\n\nSales Development Representative (BDR/SDR) - SaaS & E-commerce\n\nOwn the first steps of the sales process: find target accounts, follow up qualified leads, open conversations and help ecommerce teams understand where FiveX fits.\ninfo@fivex.com?subject=Application%20%E2%80%94%20FiveX%20%E2%80%94%20Sales%20Development%20Representative%20(BDR%2FSDR)%20-%20SaaS%20%26%20E-commerce All open roles\nLocation Amsterdam\nTeam Sales\nType Full-Time\nSalary 34K - 46K + Bonus / Year\n\nAbout the role\n\nFiveX sells into ecommerce operators whose calendars are crowded, marketplace leads, commercial directors and agencies juggling catalogs and profitability pressure.\nYou create disciplined pipeline motion: research, outreach, thoughtful follow-up and crisp qualification so account executives spend time on real opportunities."
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "Hiring Now\nHow it works Pricing\nSign in Get started\n1. Home\n3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours.\n\n...\n\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\n\n...\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here."
+    ]
+   },
+   {
+    "url": "https://workinsiders.com/whos-hiring/",
+    "title": "Who Is Hiring? Daily Hiring Signals by Company - Work Insiders",
+    "excerpts": [
+     "Which companies are adding recruiters, posting in bursts, reopening roles and struggling to fill them, read from each company's own job board about once a day.\n* 2,891 companies tracked\n\n...\n\nLatest hiring signals\n\n2,244 signals in the last 45 days.\nFirst role, New location and Reposted signals start on 25 November. They compare a company with its own last two weeks, and we began reading boards for this page on 11 November 2026. Hiring recruiters, Hiring spike and Hard to fill use the dates on each job board, so they are live now.\n\nToday\n\n* Hiring recruiters 24 Nov\n\n...\n\nInfor HCM reposted a role: Marketing AI Specialist, Associate(Looking for Marketing background with Agentic AI experience) (opens the job posting in a new tab)\nFirst seen 11 Nov 2026."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_bbcc63d29a907918a8ae5e58c4b02daa"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Quantum Metric",
+  "website": "https://quantummetric.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Quantum Metric",
+   "website": "https://quantummetric.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.513,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.7623722396451557
+   }
+  },
+  "usage": {
+   "input_tokens": 2326,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://certreports.com/vendors/quantum-metric-inc/regulations/soc-2-vendor-management",
+    "title": "Quantum Metric and SOC 2 CC9.2: the vendor evidence for CC9.2 and more | CertReports",
+    "excerpts": [
+     "* ISO 27701\n* ISO 42001\n* Regulations\n* Alternatives\nAICPA Trust Services Criteria (2017, revised points of focus 2022), CC9.2\n\nQuantum Metric against SOC 2 CC9.2’s vendor requirements\n\n...\n\nA current SOC 2 report or ISO/IEC 27001 certificate is the usual evidence that a supplier operates appropriate security measures.\n* Security testing and documentation\nNo public evidence\nA penetration test report, a completed standard questionnaire (SIG, CAIQ, HECVAT) or security documentation shows how the supplier tests and runs its controls.\nCC9.2, points of focus\n\nVendor commitments and their monitoring\n\n...\n\nNo public evidence\nA current list of subprocessors, with purpose and location, is how a customer knows who else touches its data.\n\nQuestions buyers ask\n\nIs Quantum Metric SOC 2 CC9.2 compliant?"
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/platform/data-privacy-security",
+    "title": "Data Privacy & Security in Your Digital Analytics",
+    "excerpts": [
+     "Due to the nature of e-commerce, there may be situations where sensitive customer data is inputed, or displayed on a particular webpage. This data could be Personally Identifiable Information (PII) such as social security numbers, or PCI DSS classified data such as credit card numbers. Due to the extreme sensitivity of this type of data, we make sure to never capture it in the first place. Therefore, by default out-of-the-box, Quantum Metric automatically blocks the capture of any sensitive data, such as passwords, credit cards and CVV2 fields on any of your digital platforms.\n\n...\n\nIndustry Certifications\n\nAs noted above, Quantum Metric manages an extensive set of IT security controls and policies, taking stringent measures to ensure the security of all data. Quantum Metric regularly conducts and maintains independent verification of security and privacy controls of our internal products and services."
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/legal/privacy-policy",
+    "title": "Privacy Practices & Data Protection Policy Overview",
+    "excerpts": [
+     "Additional information regarding the EEA, Switzerland and the UK 15. Quantum Metric cookie policy\nLAST REVISED: JUNE 24, 2026\n\n1. Introduction\n\nQuantum Metric, Inc. and its affiliates (collectively, the “ Company ,” “ we ,” or “ us ”) values your trust and wants you to be familiar with how we collect, use and disclose information. This Privacy Policy describes our practices in connection with information that we collect through:\n\n...\n\n* Our social media pages that we control from which you are accessing this Privacy Policy (our “ Social Media Pages ”)\n\n...\n\n* Data Privacy Framework: Quantum Metric in the United States has certified to the EU-US Data Privacy Framework, the UK Extension to the EU-US Data Privacy Framework, and the Swiss-US Data Privacy"
+    ]
+   },
+   {
+    "url": "https://cloud.google.com/customers/quantum-metric",
+    "title": "Quantum Metric Case Study  |  Google Cloud",
+    "excerpts": [
+     "* Provides near-instant results, helping close deals 3x faster and driving 50% growth\n* Meets enterprise security requirements such as SOC 2 and ISO 27001\nCloud hosting costs cut approximately 50%\n\n...\n\nMetric , an experience analytics company that helps large e-commerce sites reclaim lost revenue.\n\n...\n\n“For the types of queries we run, Google BigQuery is a perfect fit, reducing our overall cloud hosting costs by approximately 50% compared to using large CPU instances with SSDs,” says Mario.\n\n...\n\nGoogle BigQuery data is always encrypted, at rest and in transit. Additionally, Google Cloud Platform meets SOC 2 controls over security, availability, and confidentiality, and has earned ISO 27001 certification for its systems, applications, people, technology, processes, and data centers.\n\n...\n\nAs Quantum Metric grows, it will continue to leverage its relationship with Google to add value for its customers. For example, Quantum Metric is now giving customers access to raw data and giving them the option to use Google BigQuery to merge other datasets, such as digital marketing data."
+    ]
+   },
+   {
+    "url": "https://iam.quantummetric.com/terms-and-conditions",
+    "title": "Terms and Conditions | Quantum Metric IAM Platform",
+    "excerpts": [
+     ", POWER, AND AUTHORITY TO ENTER INTO THIS EULA ON BEHALF OF CUSTOMER AND BIND CUSTOMER TO ITS TERMS. IF CUSTOMER DOES NOT AGREE TO THE TERMS OF THIS EULA, QUANTUM WILL NOT AND DOES NOT GRANT AND/OR LICENSE THE RIGHT TO USE THE QUANTUM SERVICE TO CUSTOMER AND CUSTOMER AND/OR ANY INDIVIDUAL ACTING ON BEHALF OF CUSTOMER MUST NOT ACCESS OR INSTALL THE QUANTUM SERVICE.\n\n...\n\nCUSTOMER'S USE OF THE QUANTUM TECHNOLOGY, INCLUDING CONTENT WITHIN THE QUANTUM TECHNOLOGY, IS AT CUSTOMER'S OWN RISK AND QUANTUM DOES NOT REPRESENT, PROMISE, OR WARRANT THAT THE QUANTUM TECHNOLOGY WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE.\n\n...\n\nQuantum shall maintain and implement disaster recovery and avoidance procedures and a business continuity plan reasonably designed to prevent the Quantum Service from being materially interrupted during any disaster.\n\n2. \n\nData Security. In addition to the obligations relating to Confidential Information stated above, Quantum shall protect and maintain the confidentiality, security and"
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/quantum-metric/",
+    "title": "Quantum Metric trust center | trustlists",
+    "excerpts": [
+     "Quantum Metric\n\nConveyor\nQuantum Metric's trust center is at trust.quantummetric.com, hosted on Conveyor.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\ntrust.quantummetric.com Trust Center quantummetric.com Website\n\nRelated listings on Conveyor\n\n129companies useConveyor on trustlists\nDarktrace Bentley Systems Sapiens Chronosphere Aristotle Unity Vertex Tax Compliance Weights and Biases"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/quantum-metric",
+    "title": "Quantum Metric | LinkedIn",
+    "excerpts": [
+     "Our platform delivers in-depth customer understanding that is quantified and directly tied to core business objectives. By capturing insights from 50% of the world’s internet users, we empower global brands in every industry to get to the heart of their customer's needs with greater speed and efficiency.\nWebsite https://www.quantummetric.com\nExternal link for Quantum Metric\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Colorado Springs, CO\nType Privately Held\nFounded 2015\nSpecialties Continuous Product Design, Product Analytics, Session Replay, and Performance Metrics\n\nLocations\n\n* Primary\n10807 New Allegiance Dr\n#155\nColorado Springs, CO 80921, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://quantummetric.com/",
+    "title": "Digital Analytics Platform | Quantum Metric",
+    "excerpts": [
+     "Data that answers before you ask.\n\nFelix Agentic is your always-on analyst. Finally, AI that makes understanding your digital business effortless.\nView product tour library\nVideo poster\nVirgin Atlantic Logo\nClient Logo\nClient Logo\nClient Logo\nWestern union logo\nClient Logo\nQuantum Metric named a Strong Performer in the 2025 Forrester Wave™ for Digital Analytics.\nSee why Forrester ranked Quantum Metric among top vendors in the market.\n\nData that works harder, turning insight into action at every moment.\n\nWhen enterprises connect the right data to real-time insights and action, they drive measurable value for both their business and their customers.\nGet to know our platform\nDATA\n\nThe right data, captured instantly.\n\nSeamlessly and automatically collect data across web, mobile, other digital channels, so you can make fast, informed decisions.\nSee autocapture in action\nINSIGHT"
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/press-releases/quantum-metric-introduces-ai-agent-visibility",
+    "title": "Quantum Metric Launches AI Agent Visibility & Scoring",
+    "excerpts": [
+     "Quantum Metric introduces AI Agent Visibility to help businesses convert agentic traffic into revenue\n\nLN\nLori Niquette\nSep 18, 2026\nAdd as a preferred source on Google\n\n...\n\nPowered by a new Agent Probability Score, technology and digital leaders will now be able to identify likely agent activity, investigate its business impact, and improve experiences for valuable agentic traffic.\n\n...\n\nBusinesses need to understand which agent journeys create value and what stops them from succeeding.\nToday, Quantum Metric captures 2,700 times more data than traditional web analytics, providing a granular record of interactions, technical conditions, and outcomes within a session. This helps teams reconstruct the sequence of actions as an agent evaluates options, selects a product, and attempts a purchase."
+    ]
+   },
+   {
+    "url": "https://www.quantummetric.com/press-releases/quantum-metric-launches-next-evolution-of-enterprise-agentic-analytics",
+    "title": "Next Evolution of Felix Agentic | Quantum Metric",
+    "excerpts": [
+     "MONUMENT, CO. — July 16, 2026 — Quantum Metric , the leader in agentic digital analytics for the enterprise, today unveiled its Summer 2026 product capabilities, led by the general availability of Felix\n\n...\n\nThe updates reflect Quantum Metric's continued investment in the platform infrastructure enterprises need to move faster from digital signals to intelligent action, giving enterprises complete, trusted context to understand what changed, why it changed, and what it means to the business, without requiring teams to know every question in advance. The release follows record company growth and accelerating customer adoption of agentic analytics with Felix Agentic.\n\n...\n\nFelix Agentic is now generally available for enterprise: here's what it does.\n\nFelix Agentic is Quantum Metric's enterprise agentic analytics platform, which continuously monitors digital customer"
+    ]
+   }
+  ],
+  "decision_id": "decisions_cd64057bd06805e957d333a4c6fbf472"
+ }
+}

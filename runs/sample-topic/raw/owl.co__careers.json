@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Owl.co",
+  "website": "https://owl.co",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Owl.co",
+   "website": "https://owl.co",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.573,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.1573162959151179
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.22050042293653221
+   }
+  },
+  "usage": {
+   "input_tokens": 2714,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://owl.co/careers",
+    "title": "Careers | Join Our Team",
+    "excerpts": [
+     "They’re everyone’s job, every day.\n02 Open roles\n\n10 roles open right now.\n\nTeam All Review Engineering Sales\nLocation All Toronto New York Vancouver\nPart-time Data Quality Analyst Join Owl.co as a Part-time Data Quality Analyst: work remotely 15+ hrs/week, use open data to ensure claim accuracy, and make impact with a supportive, secure team. Review Toronto View → Senior Product Manager Senior Product Manager needed to lead an AI-powered insurance product from discovery to delivery. Collaborate across teams, shape strategy, and ship enterprise-ready solutions on-site in ... Engineering New York View → Senior Product Manager Senior Product Manager needed to own AI-powered insurance solutions from discovery to delivery.\n\n...\n\nEngineering Toronto View → Solutions Engineer Join Owl.co in Toronto as a Solutions Engineer: own the technical relationship, deliver seamless AI integrations, and drive real-world impact in insurance."
+    ]
+   },
+   {
+    "url": "https://owl.co/careers/principal-software-engineer-583383",
+    "title": "Principal Software Engineer, Careers at Owl",
+    "excerpts": [
+     "In this role, you will drive our technical strategy, tackle our most complex engineering challenges, and lead the integration of advanced AI models into highly scalable, production-grade features.\nWe have engineering hubs in New York City and Toronto, and this role is 5 days per week onsite in one of those offices. We optimize for people who like to think deeply, whiteboard with other sharp engineers, and ship ambitious systems together in person.\n\n...\n\n* Own the end-to-end system architecture of our core platform, ensuring it is highly scalable, secure, and capable of processing large-scale unstructured data.\n* Spearhead the engineering effort to seamlessly integrate, scale, and maintain applied AI and machine learning models in a high-stakes production environment.\n\n...\n\n* 7+ years of experience in software development, with a proven track record operating at a Staff or Principal level within a product-driven organization.\n* Deep, hands-on experience designing, deploying, and scaling AI/Machine Learning systems or LLM-based applications in a production environment."
+    ]
+   },
+   {
+    "url": "https://owl.co/careers/principal-software-engineer-583382",
+    "title": "Principal Software Engineer, Careers at Owl",
+    "excerpts": [
+     "* Own the end-to-end system architecture of our core platform, ensuring it is highly scalable, secure, and capable of processing large-scale unstructured data.\n* Spearhead the engineering effort to seamlessly integrate, scale, and maintain applied AI and machine learning models in a high-stakes production environment."
+    ]
+   },
+   {
+    "url": "https://owl.co/careers/senior-software-engineer-product-597662",
+    "title": "Senior Software Engineer (Product), Careers at Owl - Owl.co",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\n← All roles\nCareers Engineering\n\nSenior Software Engineer (Product)\n\nTeam\nEngineering\nLocation\nToronto\nWe’re building applied AI systems for high‑stakes, real‑world decisions . Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\nThe single gnarliest, most impact‑heavy place this problem shows up is in insurance claims, so that’s where we’re deployed today, running in production at some of the largest carriers in North America.\n\n...\n\nWe have engineering hubs in New York City, Toronto and Vancouver, and this role is 5 days per week onsite in one of those offices. We optimize for people who like to think deeply, whiteboard with other sharp engineers, and ship ambitious systems together in person.\nJoin us at Owl.co and become an integral part of a forward-thinking team dedicated to transforming the insurance industry through technology. Your contributions will play a crucial role in enhancing our products and delivering value to our clients.\nApply for this role\nOn this page"
+    ]
+   },
+   {
+    "url": "https://careers.fuse.vc/companies/owl-co-2/jobs/89052948-senior-product-manager",
+    "title": "Senior Product Manager @ Owl.co | FUSE Job Board",
+    "excerpts": [
+     "Edge Network Portfolio Team Careers Login\n\nPortfolio Careers\n\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSenior Product Manager\n\nOwl.co\nOwl.co\nProduct\nNew York, NY, USA\nUSD 170k-220k / year\nPostedon Aug 7, 2026\nApply now\nWe're building applied AI systems for high-stakes, real-world decisions. Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\n\n...\n\nWe're seeking an ambitious Senior Product Manager to lead the creation of a new product line. In this role, you'll own discovery through delivery across multiple workstreams, applying the latest in AI, SaaS workflows, and data sourcing to transform the insurance industry."
+    ]
+   },
+   {
+    "url": "https://careers.fuse.vc/companies/owl-co-2/jobs/89052956-enterprise-account-executive",
+    "title": "Enterprise Account Executive @ Owl.co | FUSE Job Board",
+    "excerpts": [
+     "Edge Network Portfolio Team Careers Login\n\nPortfolio Careers\n\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nEnterprise Account Executive\n\nOwl.co\nOwl.co\nSales & Business Development\nVancouver, BC, Canada\nPostedon Aug 7, 2026\nApply now\nWe’re building applied AI systems for high‑stakes, real‑world decisions . Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\n\n...\n\nIf you thrive in ambiguity, love discovery, and can sell both product and outcomes, you’ll fit right in.\nWhat you’ll do:\n* Own the full cycle from discovery → solution mapping → business case → security/legal → close → handoff.\n* Build and manage a 3× pipeline coverage target with a disciplined methodology\n* Run executive-level conversations with insurers and ecosystem partners; tailor narratives to CCO/CFO/CIO and line-of-business leaders."
+    ]
+   },
+   {
+    "url": "https://earlystagestartups.com/companies/owl-ai",
+    "title": "Owl AI Jobs and Careers - earlystagestartups.com",
+    "excerpts": [
+     "Hired for before, nothing open right now: Data & AI .\n\nHiring trends at Owl AI\n\nOpen roles, day by day\n\nHow many roles were open at Owl AI at the end of each day.\n* 0 Roles open, at the end of 23 November 2026\n* 0 New roles posted, 27 October 2026 to 23 November 2026\n* 1 Roles closed, 27 October 2026 to 23 November 2026\n* −1 Posted minus closed, 27 October 2026 to 23 November 2026\nRoles open at the end of each day, 18 September 2026 to 23 November 2026. History starts 18 September 2026. No count was taken from 24 September 2026 to 26 September 2026, so the line has a gap there.\n\nPosted and closed, week by week\n\nHow many roles were posted and how many closed in each week.\n* 0 Roles posted, 16 November 2026 to 22 November 2026\n\n...\n\n4 Oct 11 Oct 18 Oct 25 Oct 1 Nov 8 Nov 15 Nov 22 Nov\nData & AI 1 1 1 1 0 0 0 0\n\nJobs at Owl AI\n\nOpen ▾\nNewest ▾\nRemote 0roles\nNo jobs match. Try removing a filter.\n\nRoles no longer open at Owl AI\n\nRoles Owl AI has hired for before."
+    ]
+   },
+   {
+    "url": "https://owlco.na.teamtailor.com/jobs/559258-enterprise-account-executive",
+    "title": "\n      Enterprise Account Executive - Owl.co\n    ",
+    "excerpts": [
+     "Enterprise Account Executive\n\nJoin Owl as an Enterprise Account Executive: own full-cycle, multi‑stakeholder sales; shape business cases and land strategic, measurable outcomes with our AI‑driven platform.\n\nJoin Owl\nWe’re building applied AI systems for high‑stakes, real‑world decisions . Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\nThe single gnarliest, most impact‑heavy place this problem shows up is in insurance claims, so that’s where we’re deployed today, running in production at some of the largest carriers in North America.\nWe’re hiring an IC hunter who can run and close complex, multi-stakeholder enterprise cycles.\n\n...\n\n* Own the full cycle from discovery → solution mapping → business case → security/legal → close → handoff.\n* Build and manage a 3× pipeline coverage target with a disciplined methodology"
+    ]
+   },
+   {
+    "url": "https://owlco.na.teamtailor.com/jobs/583383-principal-software-engineer",
+    "title": "\n      Principal Software Engineer - Owl.co\n    ",
+    "excerpts": [
+     "Engineering · New York\n\nPrincipal Software Engineer\n\nLead the architecture of a scalable AI platform for real-world insurance decisions, mentor engineers, and ship high-impact features in NYC or Toronto. Join Owl.co.\n\nJoin Owl!\nWe’re building applied AI systems for high‑stakes, real‑world decisions. Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\n\n...\n\nIn this role, you will drive our technical strategy, tackle our most complex engineering challenges, and lead the integration of advanced AI models into highly scalable, production-grade features.\nWe have engineering hubs in New York City and Toronto, and this role is 5 days per week onsite in one of those offices."
+    ]
+   },
+   {
+    "url": "https://owlco.na.teamtailor.com/jobs/653696-senior-product-manager",
+    "title": "Senior Product Manager - Owl.co - Owl.co career site - Teamtailor",
+    "excerpts": [
+     "Senior Product Manager\n\nSenior Product Manager needed to own AI-powered insurance solutions from discovery to delivery. Lead cross-functional teams, define value, and ship enterprise-ready, fair, auditable produ...\n\nJoin owl\nWe're building applied AI systems for high-stakes, real-world decisions. Our platform ingests and reasons over large, messy data to surface evidence with hard constraints around fairness, auditability, and low bias.\n\n...\n\nWe're seeking an ambitious Senior Product Manager to lead the creation of a new product line. In this role, you'll own discovery through delivery across multiple workstreams, applying the latest in AI, SaaS workflows, and data sourcing to transform the insurance industry."
+    ]
+   }
+  ],
+  "decision_id": "decisions_dfd14236d96513a3b01d1b6199156bf2"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "ComplyAdvantage",
+  "website": "https://complyadvantage.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "ComplyAdvantage",
+   "website": "https://complyadvantage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.621,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 2.486908053787903e-05,
+     "canada": 1.1836589667458953e-05,
+     "united_kingdom": 0.9997135091053359,
+     "germany": 3.3940239448750646e-05,
+     "france": 3.492693382397402e-05,
+     "netherlands": 2.7051171179658507e-05,
+     "israel": 4.364732404955545e-05,
+     "india": 8.66293567677657e-06,
+     "australia": 8.776088270472063e-06,
+     "singapore": 1.5245123915846494e-05,
+     "other": 2.8188759794054802e-05,
+     "unknown": 4.9346648299400774e-05
+    },
+    "confidence": 0.9996874644785482
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0008549711421778966,
+     "51_200": 0.005584208724496279,
+     "201_1000": 0.9663262159432326,
+     "1001_plus": 0.0011705070391687627,
+     "unknown": 0.02606409715092439
+    },
+    "confidence": 0.9579077699290408
+   }
+  },
+  "usage": {
+   "input_tokens": 3052,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://linkedin.com/company/complyadvantage?trk=products_details_guest_organization_page",
+    "title": "ComplyAdvantage | LinkedIn",
+    "excerpts": [
+     "\nComplyAdvantage\n\nSoftware Development\n\nLondon, England 67,670 followers\n\nFinCrime compliance re-engineered for the age of AI\n\nSee jobs Follow\n* Discover all 472 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nOur mission is to empower every business to eliminate financial crime.\n\n...\n\nComplyAdvantage is headquartered in London and has global hubs in New York, Lisbon, Singapore, and Cluj-Napoca. It is backed by Balderton Capital, Index Ventures, Ontario Teachers’ Pension Plan, Goldman Sachs, and Andreessen Horowitz.\n\n...\n\nWebsite https://complyadvantage.com\nExternal link for ComplyAdvantage\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters London, England\nType Privately Held\nFounded 2014\nSpecialties AML KYC Solutions, Transaction Monitoring, PEPs and Sanctions Screening, Adverse Media, and Fraud Detection\n\nLocations\n\n* Primary\nFetter Lane\n2nd Floor, Fetter Yard"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/contact",
+    "title": "Contact us",
+    "excerpts": [
+     "- [Financial crime risk applications](https://complyadvantage.com/mesh/financial-crime-risk-applications/)\n  - [Customer Screening](https://complyadvantage.com/mesh/aml-customer-screening/)\n\n...\n\n- [Contact us](https://complyadvantage.com/contact-us/)\n* Careers\n* Open positions Login\nGet a demo\n* Solutions\n  + [ComplyAdvantage Mesh](https://complyadvantage.com/mesh/)\n\n...\n\nIf you’re interested in working for us, or for other HR related enquiries contact people.queries@complyadvantage.com .\npeople.queries@complyadvantage.com\n\nRegional Hubs\n\nUnited States\n\nAmericas\n33 Irving Place Suite 7107 New York NY 10003 United States of America\n\nUnited Kingdom\n\nEMEA\n2nd Floor, Fetter Yard Fetter Lane London EC4A 1EN United Kingdom\n\nSingapore\n\nAPAC\n26 China Street #02-01 Far East Square West Plaza Singapore 049568\n\nRomania\n\nEMEA\n34-36 Somesului street Cluj-Napoca Romania 400145\n\n* \n* \n* \n* \n* EN\n* FR\n* ComplyAdvantage Mesh\n* Customer Screening"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/complyadvantage",
+    "title": "ComplyAdvantage — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "FinCrime compliance re-engineered for the age of AI.\nSave\nFollow\nComplyAdvantage is an artificial intelligence company in London, United Kingdom, founded in 2014. It has raised $110.9M across 6 rounds, most recently a Venture Round in September 2024.\nArtificial Intelligence Cybersecurity Fintech\nShare Claim or update this profile Report data issue\nHeadquarters London, England\nEmployees 201–500\nFounded 2014\nBusiness Model B2B\nWebsite complyadvantage.com\nTotal Funding $110.9M\nLast Round Venture Round Sep 2024\nRounds 6\n\n...\n\nComplyAdvantage is a London-based regtech company founded in 2014 by Charles Delingpole. Its ComplyAdvantage Mesh platform provides AI-native SaaS tools for anti-money laundering (AML) compliance, including customer and company screening, sanctions and watchlist checks, PEP screening, adverse media monitoring, transaction monitoring, and payment screening."
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/contact-us/",
+    "title": "Contact us",
+    "excerpts": [
+     "We’re building the future of financial crime risk management. Explore open roles and find out how you can make an impact with us.\n* Open positions\nLogin\nGet a demo\n\nContact us\n\nWhat would you like help with?\n\nSales\n\n...\n\nFor press inquiries please email us at press@complyadvantage.com .\npress@complyadvantage.com\n\nPeople\n\nIf you’re interested in working for us, or for other HR related enquiries contact people.queries@complyadvantage.com .\npeople.queries@complyadvantage.com\n\nRegional Hubs\n\nUnited States\n\nAmericas\n33 Irving Place Suite 7107 New York NY 10003 United States of America\n\nUnited Kingdom\n\nEMEA\n2nd Floor, Fetter Yard Fetter Lane London EC4A 1EN United Kingdom\n\nSingapore\n\nAPAC\n26 China Street #02-01 Far East Square West Plaza Singapore 049568\n\nRomania\n\nEMEA\n34-36 Somesului street Cluj-Napoca Romania 400145"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/contact?sa=X",
+    "title": "Contact Us",
+    "excerpts": [
+     "* State of Financial Crime 2025 The State of Financial Crime 2025\n* EN\n* FR\nRequest Demo\n* EN\n* FR\nGet a Demo Login\n\nContact Us\n\nWhat would you like help with?\n\nSales\n\n...\n\nContact Support\n\nSecurity & Privacy\n\nFor any questions relating to privacy or to report any security vulnerabilities email us at dpo@complyadvantage.com .\nContact DPO\n\nPress\n\nFor press inquiries please email us at press@complyadvantage.com .\nContact Press\n\nPeople\n\nFor people related queries contact people.queries@complyadvantage.com .\nContact People\n\nRegional Hubs\n\nUnited States (Americas)\n\n33 Irving Place Suite 7107 New York NY 10003 United States of America\n\nUnited Kingdom (EMEA)\n\n2nd Floor, Fetter Yard Fetter Lane London EC4A 1EN United Kingdom\n\nSingapore (APAC)\n\n26 China Street #02-01 Far East Square West Plaza Singapore 049568\n\nRomania"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/contact-us?sa=X",
+    "title": "Contact us",
+    "excerpts": [
+     "- [Press & media](https://complyadvantage.com/press-media/)\n  - [Contact us](https://complyadvantage.com/contact-us/)\n* Careers\nWe’re building the future of financial crime risk management.\n\n...\n\nContact Support\n\nSecurity & Privacy\n\nFor any questions relating to privacy or to report any security vulnerabilities email us at dpo@complyadvantage.com .\nContact DPO\n\nPress\n\nFor press inquiries please email us at press@complyadvantage.com .\nContact Press\n\nPeople\n\nIf you’re interested in working for us, or for other HR related enquiries contact people.queries@complyadvantage.com .\nContact People\n\nRegional Hubs\n\nUnited States (Americas)\n\n33 Irving Place Suite 7107 New York NY 10003 United States of America\n\nUnited Kingdom (EMEA)\n\n2nd Floor, Fetter Yard Fetter Lane London EC4A 1EN United Kingdom\n\nSingapore (APAC)\n\n26 China Street #02-01 Far East Square West Plaza Singapore 049568"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/complyadvantage",
+    "title": "ComplyAdvantage - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "ComplyAdvantage serves sectors requiring compliance and risk management, such as financial institutions and businesses dealing with sensitive financial data. It was founded in 2014 and is based in London, United Kingdom.\n\nHeadquarters Location\n\nFetter Yard, Fetter Lane 2nd Floor\n\n...\n\n* When was ComplyAdvantage founded?\nComplyAdvantage was founded in 2014.\n* Where is ComplyAdvantage's headquarters?\nComplyAdvantage's headquarters is located at Fetter Yard, Fetter Lane, London.\n* What is ComplyAdvantage's latest funding round?\nComplyAdvantage's latest funding round is Incubator/Accelerator - IV.\n* How much did ComplyAdvantage raise?\nComplyAdvantage raised a total of $108.2M.\n* Who are the investors of ComplyAdvantage?\n\n...\n\nIt serves the financial technology, cryptocurrency, transportation, trading, e-commerce, and gaming industries. It was founded in 2015 and is based in London, United Kingdom.\nLoading..."
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/comply-advantage",
+    "title": "ComplyAdvantage - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "About the Company\nComplyAdvantage offers AI-driven financial crime risk data and detection technology.\n\n...\n\nStart Free Trial ## Products & Services\n\nKnow what they sell. Find where you fit.\n\nExplore a company's products and services to assess its market position, identify relevant prospects, and tailor your outreach.\n\n...\n\nHeadcount 101-250 Employee Profiles 18 Board Members and Advisors 9 Contacts 345 ## Employee Profiles\n* Photo of Oliver Furniss\nOliver Furniss Chief Product Officer\n* Photo of Richard Orme\nRichard Orme Chief Technology Officer\n* Photo of Nabeel Vilcassim\nNabeel Vilcassim Chief Financial Officer\n* Photo of Bhanu Chawla\nBhanu Chawla Global Director of Demand Generation\n\n...\n\nView All Sub-Organizations Frequently Asked Questions\nWhere is ComplyAdvantage 's headquarters? ComplyAdvantage is located in London , England , United Kingdom . Who invested in ComplyAdvantage ?"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/complyadvantage/__KbcBkG4kfgp6dMYIDNIZ7CBb14-5N7MRNhXg4OlC0Xs",
+    "title": "ComplyAdvantage - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "* Sign Up for Free\n1. Discover\n2. Companies ComplyAdvantage\nLogo for ComplyAdvantage\n\nComplyAdvantage - Company Profile\n\nsoonicorn\nLast updated: November 15, 2026\nClaim Profile Suggest Edits\n\n...\n\n£10M - £50M as on Mar 31, 2025\nEmployee Count\n505 as on Sep 30, 2026\n\n...\n\nComplyAdvantage is associated with 1 legal entity given below:\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Reports\n\n...\n\nComplyAdvantage's employee count trend\n\nComplyAdvantage has 505 employees as of Sep 26. Here is ComplyAdvantage's employee count trend over the years:\nEmployee count trend"
+    ]
+   },
+   {
+    "url": "https://fintech-index.com/companies/complyadvantage/",
+    "title": "ComplyAdvantage Rating And Review | The Fintech Index",
+    "excerpts": [
+     "Funding Raised $70M in its 2020–21 Series C, from Ontario Teachers', Index Ventures, Balderton and others\nRating\n80 /100\nIdentity For banks\nComplyAdvantage scores well for AML screening and monitoring, with its own sanctions, PEP and adverse media data, agentic workflows and published starter prices. The company states that it does not verify customer identities, so buyers need a separate identity provider.\n\nAssessment\n\nScreening at ComplyAdvantage uses its own data: sanctions from HM Treasury, OFAC and the EU, along with more than 60 further jurisdictions, PEPs across four FATF-aligned classes, and adverse media in 34 categories of financial crime, drawing on more than 11,000 sources across 200+ countries."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8f6c635cd1e564c4c079b03f1e5e2001"
+ }
+}

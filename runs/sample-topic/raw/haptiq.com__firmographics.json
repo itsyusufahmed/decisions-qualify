@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Haptiq",
+  "website": "https://haptiq.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Haptiq",
+   "website": "https://haptiq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.524,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9972953441135176,
+     "canada": 0.00010781789934601663,
+     "united_kingdom": 0.00012189076863239371,
+     "germany": 4.0065569465377486e-05,
+     "france": 3.841807385578275e-05,
+     "netherlands": 4.110001910347569e-05,
+     "israel": 0.0010112412255885253,
+     "india": 0.0001233758097516651,
+     "australia": 3.0814419015601845e-05,
+     "singapore": 3.576838623774818e-05,
+     "other": 0.0009083711588532178,
+     "unknown": 0.0002457925566325216
+    },
+    "confidence": 0.9970494663056556
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00038015412095317457,
+     "51_200": 0.005280067157552336,
+     "201_1000": 0.9759554571554637,
+     "1001_plus": 0.000484491990144137,
+     "unknown": 0.017899829575886612
+    },
+    "confidence": 0.9699443214443295
+   }
+  },
+  "usage": {
+   "input_tokens": 4691,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/haptiqtech",
+    "title": "Haptiq | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nHaptiq’s cover photo\n\nHaptiq\n\nSoftware Development\n\nNew York, NY 60,678 followers\n\nAI-native enterprise PaaS for public & private companies, asset management, governments, institutions, & family offices.\n\nSee jobs Follow\n* View all 297 employees\n* Report this company\n\nAbout us\n\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for private equity firms, institutional organizations, government entities, and large-scale operating environments. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments\nWebsite haptiq.com/\nExternal link for Haptiq\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2009\nSpecialties Portfolio managment, Performance Management, Scenario Analysis, Relationship Management, Compliance, Product Strategy, Marketing Strategy, Product Development, Custom Software Development, Intelligent Automation, and Staff Augmentation\n\nLocations\n\n* Primary\n155 E 44th St\nNew York, NY 10017, US\nGet directions\n\nEmployees at Haptiq\n\n* ### Mike Sirotin\n* ### Brandon Palatt\n* ### Yeshasvi Pachpore\n* ### Craig Lightfoot\nSee all employees"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/391436",
+    "title": "Haptiq | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nHaptiq’s cover photo\n\nHaptiq\n\nSoftware Development\n\nNew York, NY 60,858 followers\n\nAI-native enterprise PaaS for public & private companies, asset management, governments, institutions, & family offices.\n\nSee jobs Follow\n* View all 297 employees\n* Report this company\n\nAbout us\n\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for private equity firms, institutional organizations, government entities, and large-scale operating environments. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments\nWebsite haptiq.com/\nExternal link for Haptiq\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2009\nSpecialties Portfolio managment, Performance Management, Scenario Analysis, Relationship Management, Compliance, Product Strategy, Marketing Strategy, Product Development, Custom Software Development, Intelligent Automation, and Staff Augmentation\n\nEmployees at Haptiq\n\n* ### Mike Sirotin\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 297 employees at Haptiq\n\n...\n\nLocations\n\n* Primary\n155 E 44th St\nNew York, NY 10017, US\nGet directions\n\nUpdates\n\n* \nHaptiq\n60,858 followers\n5mo\n* Report this post\nCompanies that scale intentionally don't separate people strategy from business strategy. They integrate them. When your HR team is embedded in how the business makes decisions, structure, growth, speed, everything changes. You're not building teams after the fact. You're building the organizational foundation that lets ambition actually work."
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/faqs/where-is-haptiq-located",
+    "title": "Haptiq",
+    "excerpts": [
+     "General Information\n\nWhere is Haptiq located?\n\nHaptiq is headquartered in New York with offices in Poland, Saudi Arabia, India, and Canada, and a team of 300+ specialists including software engineers, UX experts, and business analysts.\n← Back to the sorted list of FAQ items"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/post/haptiq-expands-u-s-presence-in-new-york-city",
+    "title": "Haptiq Opens New York City Headquarters | Haptiq",
+    "excerpts": [
+     "All Articles\n\nHaptiq Expands U.S. Presence with New Headquarters at 10 Grand Central in New York City\n\nAI-Native enterprise operations leader strengthens domestic footprint in the heart of U.S. private equity\nAlon Tvina\nSeptember 10, 2025\n2\nmin read\nNEW YORK--( BUSINESS WIRE )--Haptiq, the AI-native enterprise operations platform purpose-built for private equity and portfolio operations teams, today announced the official opening of its New York City headquarters, located at 10 Grand Central. The move marks a significant milestone in the company’s domestic growth strategy, cementing its presence in one of the world’s most influential financial hubs and the epicenter of private equity in the United States.\nThe new headquarters will serve as a central hub for client engaging clients, product innovation, and service delivery, accelerating the adoption of Haptiq Core , the company’s AI-powered platform designed to unify operations, streamline decision-making, and drive measurable value creation across enterprises.\n“Haptiq Core eliminates data silos, automates complex workflows, and delivers predictive insights that help firms generate alpha at scale,” said Alon Tvina, CEO at Haptiq. “Expanding our presence in New York brings us closer to the firms we serve and reinforces our commitment to transforming operational performance through AI.”\nBuilt for the speed and complexity of today’s private equity environment, Haptiq Core centralizes operational, financial, and strategic data into a real-time single source of truth. This empowers portfolio teams to optimize processes, enhance cross-functional visibility, and scale with confidence."
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/post/haptiq-opens-poland-office-to-expand-global-engineering-hub",
+    "title": "Haptiq Opens Poland Engineering Hub | Haptiq",
+    "excerpts": [
+     "All Articles\n\nHaptiq Opens Poland Office to Expand Global Engineering Hub\n\nNew location expands delivery capabilities and access to engineering and operations talent across the region.\nAlon Tvina\nFebruary 10, 2026\n2\nmin read\nWARSAW, Poland--( BUSINESS WIRE )-- Haptiq , an enterprise technology solutions provider for private equity, government and institutional organizations, today announced the opening of its new office in Warsaw, Poland. The expansion strengthens Haptiq’s ability to support European clients with enterprise-grade delivery, implementation, and operational enablement designed to drive repeatable value creation at scale.\nThe Poland office will operate as a core enterprise delivery and operations hub, supporting its global client base as well as product research and development. By expanding its on-the-ground presence in the region, Haptiq enhances its ability to deliver complex enterprise technology solutions, accelerate platform deployments, and support operational transformation initiatives across multi-entity, multi-region environments.\n“Private equity firms, governments and institutional organizations require enterprise solutions that can be implemented, governed, and scaled reliably,” said Alon Tvina , CEO of Haptiq. “Poland gives us access to world-class engineering and delivery talent while allowing us to support European clients more closely with the rigor, consistency, and execution discipline they expect from an enterprise partner.”\nThe expansion also significantly broadens Haptiq’s global enterprise talent pool. The company will continue to invest in AI, engineering, data, and delivery professionals globally to support the implementation and ongoing operation of its enterprise platforms across private equity, institutions, and government environments.\nThe Poland office will support Haptiq’s enterprise technology platform portfolio enabling clients to operationalize strategy, standardize execution, and build durable enterprise capabilities that drive measurable performance and long-term value.\nAbout Haptiq\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for private equity firms, institutional organizations, government entities, and large-scale operating environments. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments. For more information, please visit haptiq.com/ .\nMedia Contact\nNina Zenni\nZCG / Principal, Head of Media & Global Communications\nTel. 212-595-8400\n‍ Direct. 646-787-2365\n‍\n\n...\n\nBhuvan Khanna September 10, 2025 — 10 min ### Venture Capital vs Private Equity: Key Differences Explained\nAlon Tvina September 10, 2025 — 2 min ### Haptiq Expands U.S. Presence with New Headquarters at 10 Grand Central in New York City\nHaptiq Team September 9, 2025 — 11 min ### AI Platforms for Post-Merger Integration: From Roll-Ups to Operational Integration\nTugrul Guner September 4, 2025 — 11 min ### AI Business Process Optimization Solutions: Redefining Enterprise Efficiency Through Intelligent Automation"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/company/about-us",
+    "title": "About Us | Haptiq Enterprise Operations & Asset Management",
+    "excerpts": [
+     "Asset Managers\n\nFull investment lifecycle visibility—from sourcing to exit.\n\nInstitutions\n\nConnect departments and give leadership real-time clarity.\n\nGovernments\n\nDeliver faster public services—without replacing existing systems.\n\nPrivate Companies\n\nUnified operations across every department.\n\nFamily Offices\n\nMulti-asset consolidation with principal-level oversight.\n\nPublic Companies\n\nCross-division visibility with regulatory-grade reporting.\nAsset Managers\nFull investment lifecycle visibility—from sourcing to exit.\nLearn more\nInstitutions\nConnect departments and give leadership real-time clarity.\nLearn more\nGovernments\nDeliver faster public services—without replacing existing systems.\nLearn more\nPrivate Companies\nUnified operations across every department.\nLearn more\nFamily Offices\nMulti-asset consolidation with principal-level oversight.\nLearn more\nPublic Companies\nCross-division visibility with regulatory-grade reporting.\nLearn more\nOUR OFFICES\n\nGlobal presence. One team.\n\nOur offices are located in the USA, Canada, India, and Poland.\nWorld map showing Haptiq office locations\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nloc\n\nStop waiting for answers. Start making decisions.\n\nBook a call and we'll show you how Haptiq works for your business.\nLet’s Talk\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/post/haptiq-launches-credit-ai-module-to-accelerate-analytics-and-portfolio-intelligence-for-credit-investors",
+    "title": "Haptiq Launches Credit AI Module | Haptiq",
+    "excerpts": [
+     "“By unifying disparate data sources and applying advanced intelligence, we’re enabling firms to unlock insights faster, capture opportunities sooner, and compete more effectively.”\nAbout Haptiq\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for public & private companies, governments, institutions, asset managers and family offices. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments. For more information, please visit haptiq.com/ .\n\n...\n\nBhuvan Khanna September 10, 2025 — 10 min ### Venture Capital vs Private Equity: Key Differences Explained\nAlon Tvina September 10, 2025 — 2 min ### Haptiq Expands U.S. Presence with New Headquarters at 10 Grand Central in New York City\nHaptiq Team September 9, 2025 — 11 min ### AI Platforms for Post-Merger Integration: From Roll-Ups to Operational Integration\nTugrul Guner September 4, 2025 — 11 min ### AI Business Process Optimization Solutions: Redefining Enterprise Efficiency Through Intelligent Automation\nHaptiq Team September 2, 2025 — 13 min ### AI Business Process Automation: From Idea To Implementation"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/post/haptiq-releases-ai-workflow-capabilities-for-global-private-equity-platform",
+    "title": "Haptiq Releases AI Workflow Capabilities for Global Private ...",
+    "excerpts": [
+     "Haptiq Releases AI Workflow Capabilities for Global Private Equity Platform\n\nHaptiq launches AI workflow capabilities in Olympus™, helping PE firms automate workflows, accelerate decisions, and unlock portfolio intelligence.\nAlon Tvina Chief Executive Officer\n2\nMin Read\n—\nApril 23, 2026\nApril 23, 2026\nOlympus™’ new capabilities enable private equity firms to automate workflows, accelerate decision-making, and unlocking intelligence\nNEW YORK--( BUSINESS WIRE )-- Haptiq , an AI-native enterprise solutions company today announced the release of new AI workflow capabilities within its Olympus™ Alternative Investment Platform (“Olympus™”), designed to help private equity firms accelerate decision-making, automate complex operational processes, and unlock portfolio intelligence to drive repeatable value creation.\n\n...\n\nThe new Olympus™ capabilities are available immediately for enterprise deployment and are designed to integrate securely with existing enterprise systems while scaling across portfolios, teams, and operating environments.\nAbout Haptiq\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for public & private companies, governments, institutions, asset managers and family offices. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments. For more information, please visit haptiq.com/ .\n\nContacts\n\nMedia Contact: ZCG Media & Communications Tel. 212-595-8400 zcgmedia@zcg.com\n‍\nBook a Demo\nShare this article"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260209226989/en/Haptiq-Opens-Poland-Office-to-Expand-Global-Engineering-Hub",
+    "title": "Haptiq Opens Poland Office to Expand Global Engineering Hub",
+    "excerpts": [
+     "Feb 10, 2026 6:00 AM Eastern Standard Time\n\nHaptiq Opens Poland Office to Expand Global Engineering Hub\n\nShare\nNew location expands delivery capabilities and access to engineering and operations talent across the region\nWARSAW, Poland--( BUSINESS WIRE )-- Haptiq , an enterprise technology solutions provider for private equity, government and institutional organizations, today announced the opening of its new office in Warsaw, Poland. The expansion strengthens Haptiq’s ability to support European clients with enterprise-grade delivery, implementation, and operational enablement designed to drive repeatable value creation at scale.\nThe Poland office will operate as a core enterprise delivery and operations hub, supporting its global client base as well as product research and development. By expanding its on-the-ground presence in the region, Haptiq enhances its ability to deliver complex enterprise technology solutions, accelerate platform deployments, and support operational transformation initiatives across multi-entity, multi-region environments.\n“Private equity firms, governments and institutional organizations require enterprise solutions that can be implemented, governed, and scaled reliably,” said Alon Tvina , CEO of Haptiq. “Poland gives us access to world-class engineering and delivery talent while allowing us to support European clients more closely with the rigor, consistency, and execution discipline they expect from an enterprise partner.”\nThe expansion also significantly broadens Haptiq’s global enterprise talent pool. The company will continue to invest in AI, engineering, data, and delivery professionals globally to support the implementation and ongoing operation of its enterprise platforms across private equity, institutions, and government environments.\nThe Poland office will support Haptiq’s enterprise technology platform portfolio enabling clients to operationalize strategy, standardize execution, and build durable enterprise capabilities that drive measurable performance and long-term value.\nAbout Haptiq\nHaptiq is an AI-native enterprise solutions company with purpose-built technology for private equity firms, institutional organizations, government entities, and large-scale operating environments. With headquarters in New York City and four global offices, Haptiq is supported by more than 300 engineers and delivery professionals across the globe. By centralizing and unifying data, automating workflows, and surfacing predictive insights, Haptiq enables organizations to scale operational excellence and generate alpha across complex enterprise environments. For more information, please visit haptiq.com/ .\n\nContacts\n\nNina Zenni ZCG / Principal, Head of Media & Global Communications Tel. 212-595-8400 Direct. 646-787-2365\nIndustry:\n* Professional Services\n* Engineering\n* Technology\n* Manufacturing\n* Finance\n* Fintech\n* Artificial Intelligence\nHaptiq Logo\n\n...\n\n## Haptiq Expands U.S. Presence with New Headquarters at 10 Grand Central in New York City\nNEW YORK--( BUSINESS WIRE )--Haptiq, the AI-native enterprise operations platform purpose-built for private equity and portfolio operations teams, today announced the official opening of its New York City headquarters, located at 10 Grand Central. The move marks a significant milestone in the company’s domestic growth strategy, cementing its presence in one of the world’s most influential financial hubs and the epicenter of private equity in the United States. The new headquarters will serve as a...\nHaptiq_Logo.jpg"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/haptiq/__5cM6-0IW6vUIbcyiHjXcUqV1Jrh5KmwJzyk_6PUf-ko",
+    "title": "Haptiq - 2026 Company Profile & Competitors - Tracxn",
+    "excerpts": [
+     "The platform integrates AI and data science capabilities to unlock insights from diverse data sources, facilitating streamlined operations and strategic planning. Services include cloud engineering, consulting, and system integrations to support comprehensive business transformation.\nKey Metrics\nFounded Year\n2009\nLocation\nNew York, United States\nStage\nUnfunded\nRanked\n51 st among 201 active competitors\nEmployee Count\n341 as on Apr 30, 2026\nSimilar Companies\nTeamshares & 208 more\nView Haptiq's full profile\nPDF Illustration Image\nSign up to download Haptiq's company profile\nSign Up for Free"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f69869684ad7cd36fcb82e2c7ef5eabe"
+ }
+}

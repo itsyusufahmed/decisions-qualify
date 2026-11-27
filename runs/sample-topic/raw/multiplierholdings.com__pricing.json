@@ -1,0 +1,96 @@
+{
+ "company": {
+  "name": "Multiplier",
+  "website": "https://multiplierholdings.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Multiplier",
+   "website": "https://multiplierholdings.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.676,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6754515055689521
+   }
+  },
+  "usage": {
+   "input_tokens": 1671,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://multiplierholdings.com/about",
+    "title": "About | Multiplier Holdings",
+    "excerpts": [
+     "PORTFOLIO IDEAS CAREERS ABOUT\nCONTACT US\n\nAbout us\n\nMission\nMultiplier is on a mission to bridge the AI adoption gap in professional services by partnering with the best customer-focused firms and deploying custom AI technology to scale the number of clients they can serve, elevate the experience for clients and staff and increase the impact they have on their industry.\nMULTIPLIER\nOur Values\n01\nPremium Service\nWe are nothing without our customers. The most important principle in our business is a relentless focus on serving our clients well. We deliver quality work and excellent customer service. We never reach for efficiencies where it would come at the expense of work quality or client satisfaction.\n02\nAlignment\n\n...\n\nIf your firm is ready to explore innovation, scale, and reach with us, we'd love to hear from you.\ncontact us \nMULTIPLIER\nPORTFOLIO Ideas Careers ABOUT\nLocations\nSingapore\nSan Francisco\nLondon"
+    ]
+   },
+   {
+    "url": "https://multiplierholdings.com/",
+    "title": "Multiplier",
+    "excerpts": [
+     "rocket We're hiring!\nOverview\nMultiplier is a technology company that acquires and transforms high-stakes [0] service businesses.\nIn the future all successful professional services firms will be technology companies.\nThe biggest challenge for any high-end service firm is hiring and retaining enough top-tier talent to meet demand.\nWe find great customer-focused teams and deploy AI technology to scale the number of clients they can serve to meet growing demand, while elevating the experience for clients and staff and increasing the impact they have on their industry.\n\n...\n\nThese firms operate in information heavy areas like tax, accounting, audit, and other administrative industries.\nMission\nOur mission is to Multiply the return on talent.\nThe Multiplier Model starts off by working with established leading businesses in high value professional services niche industries (e.g."
+    ]
+   },
+   {
+    "url": "https://www.multiplierholdings.com/terms",
+    "title": "Terms of Use",
+    "excerpts": [
+     "* The relevant Portfolio Company controls User role assignments and the access rights available for each workspace.\n\n5. Account creation, access and security\n\n* The relevant Portfolio Company invites you to use the Platform and creates and/or initiates your access. There is no separate public registration process.\n\n...\n\n* Dates, reminders and status indicators are generated from information provided by the relevant Portfolio Company and are displayed for information and convenience purposes only. You should contact that Portfolio Company if you have any questions about the deadline or action shown on the Platform.\n* Multiplier provides AI Features as part of the Platform. The relevant Portfolio Company decides whether they are enabled for your engagement, and the Platform will indicate where you are interacting with an AI Feature or where content has been generated or pre-filled by one."
+    ]
+   },
+   {
+    "url": "https://www.multiplierholdings.co/",
+    "title": "Home | Multiplier Holdings",
+    "excerpts": [
+     "Citrine International Tax\nSERVICE\nGlobal expat tax firm specialising in personalised US and UK cross-border tax compliance and advisory.\nExpattaxprofessionals.com\nThe Multiplier partnership has opened doors we couldn't have opened alone. There are key people on our team today who wouldn't have joined us without it. For a firm building into new markets, that recognition is invaluable.\nJoshua Ashman\nCEO and Founder\nExpat Tax Professionals\nSERVICE\nAccounting and tax firm supporting technology startups and high-growth businesses in the UK.\nonsideaccounting.com\nEverybody is wondering what to do about AI - I feel like we have the right strategic partner in [Multiplier] for the long term, and that will take the business to new heights in a technology-led future."
+    ]
+   },
+   {
+    "url": "https://multiplier.ai/",
+    "title": "Multiplier | AI for Asset Managers",
+    "excerpts": [
+     "“We tried nearly every tool on the market and ended up with an unwieldy collection of fragmented point solutions...\n\n...\n\nMercator Partners\n\nOne command center\n\nChannel checks, expert calls, sellside research, company financials, portfolio risk measures and trade history – all at your fingertips. Where connectors are flaky or nonexistent, we build our own.\nMSCI\nTradeweb\nEnfusion\nSnowflake\nTeams\nTegus\nAlphaSense\nJP Morgan\nOpenBB\nFactSet\nYipitData\nLinear\nAxioma\nInteractive Brokers\nAladdin\n\n...\n\nDocument, web, and email sources feeding a rounded investment-process arch with check-or-x judgment.\n\nYour firm's processes\n\nMultiplier learns where you seek edge, how you model a business, and what you care about.\nSix stock research jobs with frozen loading indicators at different phases, a third-row thesis review, and a final completed row.\n\nAutomated research\n\nAgents can research every stock on Earth, every day, watching for setups or updating projections."
+    ]
+   },
+   {
+    "url": "https://www.usemultiplier.com/pricing?sa=X&ved=2ahUKEwi4ptSy0q2TAxW9liYFHejfOd8QqyQoA3oECBgQEw",
+    "title": "Flat Pricing for Global Employment Solutions | Multiplier",
+    "excerpts": [
+     "\nFlat and transparent pricing\n\nPricing plans designed to accelerate your business. Start today, cancel anytime. No credit card required. No hidden fees.\n\nEmployer of Record\n\nOnboard full time employees in 150+ countries. No entity needed.\nStarting at\n\n$400\n\nper month\nGet Started\n\nWhat's Covered\n\n* Instant Employment Contracts\n* Multi-country payroll\n* Multi-currency payments\n* ESOPs, Benefits and Insurance administration\n* Expense and Leave Management\n* 24/5 support from local HR and legal experts, no third-party delays\n* Employee Payslips\n\n...\n\nManage global payroll accurately, on-time, in one platform.\nSpeak to sales\n\nWhat's Covered\n\n...\n\nPHP USD EUR GBP CAD AUD SGD INR JPY BRL CNY CHF RUB\nCalculate\n\nSave up to 70% in payroll costs\n\nwith Multiplier\n\nOthers\n\nEmployee onboarding\nContract generation in under 5 minutes"
+    ]
+   },
+   {
+    "url": "https://multiplier.club/about",
+    "title": "About Multiplier — a private-markets platform",
+    "excerpts": [
+     "Access for eligible investors, with regulated participants.\nCompany\n\nCompany and contact.\n\nCompany\nMultiplierMultiplier is a trading name of Sirius Consulting FZCO, licence 43190, Dubai Silicon Oasis, United Arab Emirates.\nEnquiries\nTo get in touch, use the request access form.\n<Dark teal abstract fluid forms>\nMultiplier\n\nRequest access to the platform.\n\nTell us who you are and we will be in touch.\nRequest access\nmultiplier\nA technology platform for private markets.\nPlatform\n* For investors\n* For sponsors\n\n...\n\nMultiplier is a technology platform, not a broker or investment adviser. Nothing here is an offer or investment advice.\n\n...\n\nBefore you continue\n\nWho is visiting today?\n\nMultiplier is a technology platform for regulated advisers, deal sponsors and eligible investors. This website is not intended for retail clients."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3290b8f8dbce7432e06735d8883bf126"
+ }
+}

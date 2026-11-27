@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Luminance",
+  "website": "https://luminance.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luminance",
+   "website": "https://luminance.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.452,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 0.0022420987726486266,
+     "canada": 0.0003983105061197774,
+     "united_kingdom": 0.9810659472560724,
+     "germany": 0.0006655855842622804,
+     "france": 0.00020991690699059777,
+     "netherlands": 0.0003726027400731628,
+     "israel": 0.001152228755865451,
+     "india": 0.00035482580885498307,
+     "australia": 0.000268728350952288,
+     "singapore": 0.0002126965023676438,
+     "other": 0.0015640345267046959,
+     "unknown": 0.01149302428908781
+    },
+    "confidence": 0.9793446697338972
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0011584181623195528,
+     "51_200": 0.010933929699312107,
+     "201_1000": 0.9695012227209195,
+     "1001_plus": 0.0006453981452285813,
+     "unknown": 0.01776103127222021
+    },
+    "confidence": 0.9618765284011493
+   }
+  },
+  "usage": {
+   "input_tokens": 2936,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/10880283",
+    "title": "Luminance | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nLuminance’s cover photo\n\nLuminance\n\nSoftware Development\n\nContract Intelligence\n\nSee jobs Follow\n* View all 417 employees\n* Report this company\n\nAbout us\n\nLuminance is the Contract Intelligence platform that turns the language that defines a business into the intelligence it runs on.\n\n...\n\nIt enables enterprises to learn from their contracts, while contracts learn from the enterprise, helping businesses make better decisions and move forward with confidence.\nWebsite http://www.luminance.com\nExternal link for Luminance\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Cambridge\nType Privately Held\nFounded 2015\nSpecialties Contract Automation, Contract Negotiation, Contract Management, Contract Review, Legal Technology, Legal Operations, Artificial"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/luminancetech",
+    "title": "Luminance | LinkedIn",
+    "excerpts": [
+     "See jobs Follow\n* View all 417 employees\n* Report this company\n\nAbout us\n\nLuminance is the Contract Intelligence platform that turns the language that defines a business into the intelligence it runs on.\n\n...\n\nWebsite http://www.luminance.com\nExternal link for Luminance\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Cambridge\nType Privately Held\nFounded 2015\nSpecialties Contract Automation, Contract Negotiation, Contract Management, Contract Review, Legal Technology, Legal Operations, Artificial Intelligence, Machine Learning, Unsupervised Learning, Data Visualisation, Risk Management, Due Diligence, eDiscovery, and Contract Intelligence\n\nProducts\n\n...\n\n* Bernabéu First in Paseo de la Castellana\nMadrid, ES\nGet directions\n* 3090 Nowitzki Way\nDallas, Texas 75219, US\nGet directions\n* 595 Market St\nSan Francisco, California 94104, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.weforum.org/organizations/luminance",
+    "title": "Luminance | World Economic Forum",
+    "excerpts": [
+     "Reject optional cookies Allow selected cookies Cookie settings Accept all cookies\nHeadquarters United Kingdom\n\nLuminance\n\nLuminance is the world’s most advanced artificial intelligence platform for legal contract review. The organisation was founded in September 2015 by machine learning experts from the University of Cambridge who are applying years of research and development into new applications for AI techniques.\n\n...\n\nInitially focused on delivering contract review to law firms for M&A due diligence, Luminance has been used in over 200 transactions, with customers spanning five continents, including top tier firms in 16 countries. The company has dual headquarters in London and Chicago, with plans to open an office in Singapore in January 2018.\nVisit the Luminance website\n       \nPrivacy Policy & Terms of Service\nSitemap\n© 2026World Economic Forum\nEN ES 中文 日本語\nRemove menu"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/luminance/employees",
+    "title": "Luminance Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Companies\n3. Luminance Technologies Ltd.\n5. Employees\n\nHow many employees does Luminance have?\n\nLuminance Technologies Ltd. has approximately522 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Luminance’s total headcount has grown153.9% from 206 employees in 2023 to 522 in 2026.\n\n...\n\nLuminance Technologies Ltd. is an Information Technology Services company that employs 522 people worldwide as of June 2026. It is the 9th-largest by headcount among its peers . Founded in 2015, the company is headquartered in London, United Kingdom .\nLuminance's workforce has grown 153.9% from 2023 to 2026, up 20.6% year over year in 2026.\n\n...\n\nOverall employee sentiment is negative and declining.\nSourced from Revelio Labs workforce data.\nHeadquarters London, United Kingdom\nFounded 2015\nIndustry Information Technology Services\nEmployees 522"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/166369-51",
+    "title": "Luminance 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Luminance Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2015\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 427\nEmployees\n\n* Latest Deal Type\n\n* Series C\n\n* Latest Deal Amount\n\n* $75M\n\n* Investors\n\n* 13\n\nLuminance General Information\n\nDescription\n\nDeveloper of legal AI software intended for contract review, negotiation, and document analysis.\n\n...\n\nContact Information\n\nWebsite\n\nwww.luminance.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\n\n...\n\nDeveloper of legal AI software intended for contract review, negotiation, and document analysis. The company offers cont"
+    ]
+   },
+   {
+    "url": "https://craft.co/luminance/locations",
+    "title": "Luminance Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Luminance\n* / Locations\n Luminance\n* Overview\n* Locations\n* Financials\n* Operating Metrics\n* Human Capital\n* Competitors\n* Supplier Risk\n\nLuminance Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nLuminance is headquartered in London, 6 Duke Street St James's, United Kingdom, and has 4 office locations.\n\nLocations\n\n* Country | City | Address\n* United Kingdom | London | 6 Duke Street St James's HQ\n* United States | New York | 1230 6th Ave #1909\n* Singapore | Singapore | 12 Marina View, #11-01, Asia Square Tower 2\n* United Kingdom | Cambridge | 9 Hills Rd\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams"
+    ]
+   },
+   {
+    "url": "http://www.luminance.com/company/about?content=board-of-directors",
+    "title": "About Luminance | Contract Intelligence",
+    "excerpts": [
+     "Read here ↗\nAbout Luminance\n\nContracts are everyone’s business\n\nBorn out of the University of Cambridge, Luminance turns the language that defines a business into Contract Intelligence, helping organizations understand risk, act on obligations and make better decisions across the enterprise.\nTrusted by 1,000+ enterprises worldwide\n1,000+, Customers, 70+, Countries, 220M+\nLegally verified documents informing our AI\nOur Mission\n\nMake every contract work harder\n\nContracts define how organizations operate. They contain obligations, risks, commercial relationships and decisions that shape the wider business, yet much of that intelligence remains difficult to access and apply.\nLuminance turns contractual language into usable business intelligence."
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/press-releases/luminance-expands-apac-presence-with-first-office-in-australia",
+    "title": "Luminance Expands APAC Presence with First Office in Australia - Accelerate legal work with Contract Intelligence | Luminance",
+    "excerpts": [
+     "enterprise, today announced the opening of its first Australian office in Sydney, further strengthening its… published: \"Nov 20, 2026, 5:13 PM UTC\"\n\n[Platform]\n[Solutions]\nSecurity\nCustomers\nResources\n[Company]\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nJun 10, 2025\n\nLuminance Expands APAC Presence with First Office in Australia\n\nLuminance, the pioneer of Legal-Grade™ AI for enterprise, today announced the opening of its first Australian office in Sydney, further strengthening its footprint across the Asia-Pacific (APAC) region. The company has served APAC customers since 2017 and has an established regional office in Singapore.\nThe Sydney office marks the latest move in Luminance’s global expansion following its $75M Series C led by Point72 Private Investments."
+    ]
+   },
+   {
+    "url": "https://www.spark-intel.co.uk/companies/luminance",
+    "title": "Luminance: who owns it, who runs it and what the accounts show | Spark Intel",
+    "excerpts": [
+     "What did Luminance file?\n\nLuminance Technologies Ltd reported turnover of $37m (about £28m) in the year to December 2025. That was up 81.1% on $20m (about £16m) the year before.\nIt reported 326 employees.\n\n...\n\n* Pre-tax profit | -$42m (about -£32m) (filed) | -$18m (about -£14m) (filed)\n* Employees | 326 | 195\n* Staff costs | $39m (about £30m) | $20m (about £16m)\n\n...\n\nQuestions about Luminance\n\nWhat does Luminance do?\nLuminance makes artificial intelligence software for lawyers, used to draft, review, negotiate and manage contracts and other legal documents.\n\n...\n\nHow many people work at Luminance?\nLuminance Technologies Ltd reported 326 employees in the year to December 2025. Who runs Luminance?\n\n...\n\nCite this page\nSpark Intel, “Luminance: who owns it, who runs it and what the accounts show”, updated 16 November 2026."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/luminance",
+    "title": "Luminance company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Specialized legal-grade AI for end-to-end contract management.\nHQ location\nCambridge, United Kingdom\nWebsite\nluminance.com\nLaunch date\n2015\nEmployees\n201-500people\nEnterprise value\n$300—450m\nCompany register number\n11080342\nJobs\nView job openings\nhttps://twitter.com/luminancetech https://www.linkedin.com/company/luminancetech/\nSomething missing? Suggest an update\n* B2B\n* saas\n\n...\n\nLogin Book a Demo\nMore about Luminance\nMade with AI Edit\nLuminance is an artificial intelligence company specializing in legal technology, developed by AI experts and mathematicians from the University of Cambridge.\n\n...\n\nThe company's core technology, \"Legal-Grade™ AI,\" is built on a proprietary legal Large Language Model (LLM) and employs a \"Mixture of Experts\" (MoE) approach, which it calls the \"Panel of Judges\". This system uses multiple specialized AI models that work together to automate and augment every stage of the contract lifecycle, from initial drafting and negotiation to post-execution analysis and repository management."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8e98cab972e88363c707387f517ba1e2"
+ }
+}

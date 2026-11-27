@@ -1,0 +1,96 @@
+{
+ "company": {
+  "name": "Aurora Solar",
+  "website": "https://aurorasolar.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aurora Solar",
+   "website": "https://aurorasolar.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.44,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9990186252461727
+   }
+  },
+  "usage": {
+   "input_tokens": 1927,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://help.aurorasolar.com/hc/en-us/articles/46345597349907-Self-Serve-Plans-Basic-and-Premium",
+    "title": "Self Serve Plans: Basic and Premium – Aurora Solar Help Center",
+    "excerpts": [
+     "Articles in this section\n\n* Enterprise Plans: Build, Grow, and Scale\n* Self Serve Plans: Basic and Premium\n* Self Serve Plans: Foundation and Build\n* How to Upgrade a Self Serve Plan\n\n...\n\nSelf Serve Plans: Basic and Premium\n\nAvatar\nNiel\n* April 15, 2026 14:34\n* Updated\nOverview\nAurora’s self-serve license plans allow customers to pay a monthly fee for a set number of projects and selection of features. Customers can choose from two plans, Basic and Premium. For more information on what is available in each plan and how they differ from our Enterprise plans, please refer to the Aurora Pricing Page .\nNote: Are you on a self serve Foundation or Build plan? Please click here for more information on your plan.\nWas this article helpful?\n \n0 out of 0 found this helpful\nHave more questions? Submit a request\nReturn to top"
+    ]
+   },
+   {
+    "url": "https://docs.aurorasolar.com/reference/pricing",
+    "title": "Pricing - Aurora API",
+    "excerpts": [
+     "Aurora enables you to calculate and present to the homeowner pricing for a solar system design, storage design, or both. The pricing is determined by pricing defaults in your tenant, automatic pricing components applied by Aurora, and pricing selections made by your users in Aurora.\n\n...\n\nSystem Pricing\n\nThe photovoltaic system pricing, pricing for all components except storage, is a sum of the following components.\n\nStarting Price\n\nStarting price is a fixed price that is applied to every design.\n\nBase Price\n\nBase price for a design is determined using one, and only one, of the following methods.\n* Flat price. The amount is set by an Aurora user.\n* Price per watt (PPW). The amount is a product of system size in watts and a price per watt.\n* Price per component."
+    ]
+   },
+   {
+    "url": "https://help.aurorasolar.com/hc/en-us/articles/30551226386707-Self-Serve-Plans-Foundation-and-Build",
+    "title": "Self Serve Plans: Foundation and Build – Aurora Solar Help Center",
+    "excerpts": [
+     "* Contract Manager\n* Expert Design Service\n* Features\n* Frequently Asked Questions\n\nOverview\n\nAurora's self-serve credit model pricing allows customers to purchase a bundle of credits directly from the Aurora website with no annual contract required. Aurora users can apply their credit balance toward any combination of products and services in their selected plan. Users now have the flexibility to try all the features of Aurora, but without the need to commit to an extended contract.\n\nHow does it work?\n\n...\n\nOn the credit pricing model, you consume Aurora Credits as you create projects and use add-on products and services in the Aurora platform.\n1. Select your tier\nSSCM is available for two plans: Foundation and Build. Select the tier that accommodates your feature needs for solar projects."
+    ]
+   },
+   {
+    "url": "https://www.aurorasolar.com/pricing/",
+    "title": "Pricing | Aurora Solar",
+    "excerpts": [
+     "Aurora Solar\n\nAurora Pricing\n\nPlans for teams of all sizes, designed to grow with your organization\nMonthly Annual\nSave 15% on annual plans\nBasic\n$ 159\nuser/mo Billed monthly\nGet started quickly with Aurora's solar sales and design essentials\nGet started\n* Tablet-friendly sales proposals\n* Industry-leading design accuracy\n* HD imagery\n* Access to on-demand site models\n\n...\n\nUnlock premium Aurora features and volume-based discounts on credit purchases\nContact Sales\nAll features from Basic and Premium Additional features\n* AI-assisted site models\n* Drone mapping\n\n...\n\n* Basic : Perfect for solar professionals just getting started, the Basic Plan provides all the essential tools for residential design and sales, including 3D visualizations, financial analysis, and automatic system design.\n\n...\n\n* Enterprise : Ideal for teams scaling up and seeking enterprise capabilities, the Enterprise Plan encompasses all Premium features and adds enterprise functionalities such as API integration, secure user permissions, and access to premium services, like plan sets and engineering stamps."
+    ]
+   },
+   {
+    "url": "https://www.solar-directory.com/software/aurora-solar/pricing",
+    "title": "Aurora Solar Pricing (2026): Plans, Costs & Alternatives",
+    "excerpts": [
+     "Plans and prices as published on Aurora Solar's own pricing page , checked Nov 16, 2026 . Prices can change: confirm with Aurora Solar before you buy.\nVisit website Book demo Aurora Solar profile\n\nHow Aurora Solar prices\n\nAurora Solar's Basic and Premium plans are priced per user, and each includes 1 user and 50 projects per month.\n\n...\n\nOther solar design tools in the directory, with the pricing each vendor publishes on its own site. Pricing units differ (per user, per company, per year, per month), so compare the units, not just the figures.\n* Tool | Pricing, as published\n\n...\n\n* SolarPlus | Subscription: from US$135 per month, billed yearly source (opens in a new tab) · checked Oct 13, 2026\n* Enact | Subscription: Design & proposals $279 per month billed annually, or $299 per month for 2 users source (opens in a new tab) · checked Nov 15, 2026\n\nAurora Solar pricing FAQ\n\nIs there a minimum commitment?\n\nNot on the monthly Basic and Premium plans. The annual Basic and Premium plans have a one-year commitment, and Aurora Solar asks Enterprise customers to contact sales about theirs."
+    ]
+   },
+   {
+    "url": "https://www.aurorasolar.com/pricing?sa=X",
+    "title": "Pricing - SSLM update | Aurora Solar",
+    "excerpts": [
+     "Aurora Solar\n\nAurora Pricing\n\nPlans for teams of all sizes, designed to grow with your organization\nMonthly Annual\nSave 15% on annual plans\nBasic\n$ 135\nuser/mo Billed monthly info icon $159 user/mo, billed annually — save $288 per year\nGet started quickly with Aurora's solar sales and design essentials\nGet started\n* Tablet-friendly sales proposals\n\n...\n\n* LIDAR-assisted modeling\n* Bankable shade reports\n* Battery storage and backup sizing\n* Advanced storage modeling\nEnterprise\nCustom per project\nContact us for custom pricing\n\n...\n\nTrusted by industry leaders\n\nFrequently asked questions\n\nchevron What plan is right for me?\n* Basic : Perfect for solar professionals just getting started, the Basic Plan provides all the essential tools for residential design and sales, including 3D visualizations, financial analysis, and automatic system design."
+    ]
+   },
+   {
+    "url": "https://helioscope.aurorasolar.com/pricing",
+    "title": "Pricing | HelioScope",
+    "excerpts": [
+     "* Simulation Solutions\n* Sales Solutions\n* Pricing\n* Help Center\ntoggle menu\nFree Trial Log in\n©2026 Helioscope, an Aurora Inc. Company\n\nHelioScope pricing\n\nPlans to meet your business’s needs\nMonthly Yearly (Save 15%)\nFor small teams\n\nBasic Plan\n\n$ 159 USD\n$ 1,620 USD\nper license* per month *Includes 1 user and 10 projects per month\nper license* per year (a 15% discount!) *Includes 1 user and 120 projects\nGet started with foundational tools for accurate commercial solar-plus-storage design and simulation\n\n...\n\n* Designs up to 1.25 MW (DC)\nGet started now\nFor growing teams\n\nPro Plan\n\n$ 259 USD\n$ 2,640 USD\nper license* per month *Includes 1 user and 10 projects per month\nper license* per year (a 15% discount!) *Includes 1 user and 120 projects\nGrow your business with advanced tools for commercial solar-plus-storage design, simulation, and sales\n\nFeatures\n\nAll features from Basic Additional features:"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1ac9548a78b3e8b92a58200c2d2a93ac"
+ }
+}

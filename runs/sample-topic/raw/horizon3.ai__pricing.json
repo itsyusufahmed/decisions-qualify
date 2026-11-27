@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Horizon3",
+  "website": "https://horizon3.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Horizon3",
+   "website": "https://horizon3.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.637,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9928774180815019
+   }
+  },
+  "usage": {
+   "input_tokens": 5367,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://horizon3.ai/pricing",
+    "title": "NodeZero Packages: Flex, Core, Pro, and Elite | Horizon3",
+    "excerpts": [
+     "NodeZero ® Packaging\n\nList prices in US dollars, per asset. Core, Pro, and Elite are annual subscriptions with unlimited testing : each asset counts once a year, however often you test it. Flex is for occasional testing: each asset counts every time it’s tested\nNodeZero Flex\nEpisodic Autonomous Penetration Testing\n$15\nper asset, per test\nAn asset is any server, workstation, network device, cloud resource, or internet-facing service that NodeZero identifies in your environment. NodeZero matches on hostnames, IP addresses, domains, certificates, and other identifiers. A machine that shows up under several names or addresses counts as one asset.\nSee Terms for more information.\nAssets count each time they are tested. 12-month term. No add-ons.\nGet a quote\nAutonomous Pentesting\nInternal, external, cloud (AWS and Azure) and Kubernetes pentests, plus Active Directory password audits, insider threat and phishing impact testing.\n\n...\n\nGet a quote\nAutonomous Web Application Pentesting\nAdd-on to any Package, or standalone\nNodeZero WebApp Continuous\nContinuous Autonomous Web Application Pentesting\nCustom pricing\nPriced per app. Volume pricing when you cover more of your estate.\nGet a quote\nAutonomous Web Application Pentesting\nUnlimited Testing of Each Licensed App\nAdd-on to any Package, or standalone\n\nPremium Support\n\nSupport is included with every NodeZero subscription, with premium options available to provide greater responsiveness, more proactive engagement, and a higher-touch partnership as your security program grows.\nStandard\nSelf-service-led model\nIncluded\nwith every subscription.\nIncluded support\nCustomer community access\nFoundational education\nEnhanced\nHigher responsiveness + more proactive guidance\n10%\nof your annual subscription\n$7,500 per year minimum.\nFaster support\nQuarterly engagement\nLive-agent chat\nRemediation advisory\nAssigned CSM\nPremier\nFor larger, more strategic + more complex programs\n20%\nof your annual subscription\n$25,000 per year minimum.\nHighest-priority support\nMonthly engagement\nStrategic planning\nArchitecture guidance\nOptional designated Support Engineer, $50,000 per year\nLet our experts walk you through a demonstration of NodeZero, so you can see how to put it to work for your organization.\nGet a quote Book a demo\n×"
+    ]
+   },
+   {
+    "url": "https://www.usagepricing.com/blueprint/horizon3-ai",
+    "title": "Horizon3.ai pricing | UsagePricing",
+    "excerpts": [
+     "UsagePricing Toggle Menu\n* Free Tools\n* Pricing Blueprint\n* Resources\n* Guides Research\nAsk Abhilash Join Newsletter\nBlueprint / Horizon3.ai\n\nHorizon3.ai pricing\n\nCaptured November 12, 2026 from horizon3.ai . Updated November 2026.\nHorizon3.ai paid plans start at $50 per asset, a year, billed annually.\n* Plan or item | Price | Per | Billing\n* NodeZero Core | $50 | per asset, a year | billed annually\n* NodeZero Pro | $65 | per asset, a year | billed annually\n* NodeZero Elite | $85 | per asset, a year | billed annually\n* Premium Support Enhanced minimum | $7,500 | a year | —\n* Premium Support Premier minimum | $25,000 | a year | —\n* Premier optional designated Support Engineer | $50,000 | a year | —\n* NodeZero Flex | $15 | per asset, per test | —\n* NodeZero WebApp Flex | $10,000 | per app, per test | —"
+    ]
+   },
+   {
+    "url": "https://pentestcompare.com/pricing/horizon3/",
+    "title": "Horizon3 pricing: $15 to $85 per asset, Nov 2026 | PentestCompare",
+    "excerpts": [
+     "11. Horizon3 NodeZero pricing\n\nHorizon3 NodeZero pricing\n\nHorizon3.ai publishes NodeZero list prices per discovered asset: Flex $15 per asset per test, and Core $50, Pro $65 and Elite $85 per asset per year with unlimited testing. WebApp Flex is $10,000 per app per test. Support costs extra. The total depends on the asset count, which is often unknown before the first scan. Checked 9 November 2026.\n* By Excession Labs\n* 9 November 2026\n* Updated 10 November 2026\n* 4 min read\nHorizon3 pricing for NodeZero is a public list with one variable the buyer rarely has in advance: the number of discovered assets. Four of the five list prices are per asset. All figures come from the vendor's pricing page, which we checked on 9 November 2026.\n\nWhat does Horizon3.ai publish about NodeZero price? #\n\nHorizon3.ai lists five prices on its pricing page . Flex is billed per test. Core, Pro and Elite are annual subscriptions with unlimited testing.\n* Plan | Price | Unit | What it covers (per the page)\n* Flex | $15 | per asset, per test (12-month term) | Internal, external, cloud (AWS and Azure) and Kubernetes pentests, reports, fix verification; no add-ons\n* Core | $50 | per asset, annual subscription | Unlimited testing; each asset billed once per 12 months; adds scheduling\n* Pro | $65 | per asset, annual subscription | Core plus tripwires and rapid response\n* Elite | $85 | per asset, annual subscription | Pro plus insights, high-value targeting, advanced data pilfering, threat actor intelligence and vulnerability prioritization\n* WebApp Flex | $10,000 | per app, per test (12-month term) | Web application pentesting, sold as an add-on or standalone; the page does not define the scope of one test\nSource for every row: NodeZero pricing , checked 9 November 2026.\n\nWhat is the price unit, and what does it buy? #\n\nThe unit is a discovered asset: a server, device, cloud resource or service. A machine found under several names counts as one asset. The bill therefore follows the size of the network. On Flex it also follows the number of test runs; on the subscription tiers it does not. Flex charges each time an asset is tested. Core, Pro and Elite charge each asset once per 12 months and then allow unlimited testing. WebApp is the exception: it is priced per app, and the page does not say what one app test covers.\nPer-asset prices and per-test prices, such as the ones in our penetration testing cost guide , cannot be compared line by line.\nWorked example with fictional numbers\nThis is a demonstration."
+    ]
+   },
+   {
+    "url": "https://www.stingrai.io/blog/horizon3-nodezero-alternatives-2026",
+    "title": "Horizon3.ai NodeZero Alternatives 2026: Compared - Stingrai",
+    "excerpts": [
+     "Horizon3.ai Pricing, and What Every Alternative Charges\n\nHorizon3.ai publishes NodeZero list prices per asset on its own website, and packaged list prices are public on AWS Marketplace. As read on 20 November 2026, its pricing page lists NodeZero Flex at US$15 per asset per test, Core, Pro and Elite at US$50, US$65 and US$85 per asset with unlimited tests for 12 months, and WebApp Flex at US$10,000 per app per test; WebApp Continuous is custom-priced. As of August 2026 the Horizon3.ai NodeZero Platform listing shows the following, sold by Horizon3.ai on 12-month, 24-month and 36-month contract terms, and the figures were unchanged when re-read on 20 November 2026:\nBar chart of Horizon3.ai NodeZero packaged list prices on AWS Marketplace, August 2026 and re-read 20 November 2026: Flex US$15,000 for a one-time test of 1,000 assets, and Core US$25,000, Pro US$32,500 and Elite US$42,500 per 12 months for 500 assets, matching the per-asset prices on Horizon3.ai's own pricing page.\n* NodeZero package | Marketplace description | List price\n* Flex (1,000 assets) | \"Autonomous pentest for one-time test of an asset\" | US$15,000\n* Core (500 assets) | \"Autonomous Pentesting Platform\" | US$25,000 / 12 months\n* Pro (500 assets) | \"Autonomous Pentesting Platform + Tripwires + Rapid Response\" | US$32,500 / 12 months\n* Elite (500 assets) | \"Autonomous Pentesting Platform + Insights + Tripwires + Rapid Response\" | US$42,500 / 12 months\n* Core to Pro upgrade | \"Upgrade Core Package to Pro adding Tripwires + Rapid Response\" | US$7,500 / 12 months\n* Pro to Elite upgrade | \"Pro package upgrade adding Insights\" | US$10,000 / 12 months\n* Premium Support Gold (up to 25K assets) | \"24x7 support, Implementation up to 90 days, Customer Success Monthly\" | US$100,000 / 12 months\nTreat these as list prices for a defined asset count, not as your quote. Direct enterprise pricing, multi-year terms and larger asset counts are negotiated, and Horizon3's own site routes to a quote or a demo rather than a checkout. Always confirm current figures with the vendor.\nAcross the field:\n* Platform | Pricing model | Published figures\n* Stingrai | Annual one-time pentest or continuous program | Yes, on the pricing page\n* Horizon3.ai NodeZero | Asset-count tiers (Flex, Core, Pro, Elite) | Yes: per-asset list prices on horizon3.ai/pricing , and packaged list prices on AWS Marketplace, above\n* Cobalt | Flexible credit model | US$3,500 per test for the Autonomous Pentest, a limited-time offer for tests completed before 31 December 2026, on cobalt.io/platform/pricing ; credit packages quoted\n\n...\n\nHow much does Horizon3.ai NodeZero cost?\n\nHorizon3.ai's pricing page lists NodeZero per asset: Flex at US$15 per asset per test , Core at US$50 per asset with unlimited tests for 12 months, and WebApp Flex at US$10,000 per app per test , as read on 20 November 2026. Packaged list prices are public on AWS Marketplace: as of August 2026 the listing shows NodeZero Flex at US$15,000 for a one-time test of 1,000 assets , Core at US$25,000 per 12 months for 500 assets , Pro at US$32,500 and Elite at US$42,500 , with a Core to Pro upgrade at US$7,500 and Premium Support Gold at US$100,000. Contract terms of 12, 24 and 36 months are offered."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-l4tou5vhpvarm?ref_=srh_res_product_title",
+    "title": "Horizon3 NodeZero® Platform | AWS Marketplace",
+    "excerpts": [
+     "Pricing\n\nHorizon3 NodeZero® Platform\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor. This entitles you to a specified quantity of use for the contract duration. If you choose not to renew or replace your contract before it ends, access to these entitlements will expire.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 12-month contract\n* 24-month contract\n* 36-month contract\n\n12-month contract (9)\n\nInfo\n* 1\n* Dimension | Description | Cost/12 months\n\n...\n\nWhat does the Core to Pro, Core to Elite, or Pro to Elite upgrade add?\nUpgrade SKUs add features to a package you already hold without rebuying the base. Core to Pro adds Tripwires and Rapid Response. Core to Elite adds Tripwires, Rapid Response, and Insights. Pro to Elite adds Insights. Each upgrade covers 500 assets, matching the package it extends.\nhorizon3.ai +2\nHelpful?\n\nVendor refund policy\n\nAll fees are non-cancellable and non-refundable except as required by law.\n\nCustom pricing options\n\nRequest private offer\nRequest a private offer to receive a custom quote."
+    ]
+   },
+   {
+    "url": "https://xhack.io/blog/horizon3-vs-xhack",
+    "title": "Horizon3 vs XHack: An Honest 2026 Buyer's Comparison",
+    "excerpts": [
+     "The Bottom Line\nBy Salman Khan , OSCP+, Founder of XHack, SRT (Synack Red Team member)\nRead this in 30 seconds: Both products break into internal networks and both work Active Directory. What you are really choosing between is a proven, expensive platform and a cheaper, broader one.\n* NodeZero’s prices are now published, per asset. Horizon3’s own pricing page lists $15 per asset per test (Flex) and $50, $65 or $85 per asset per year for Core, Pro and Elite. On AWS Marketplace that becomes a $15,000 Flex package for 1,000 assets and annual packages from $25,000 for 500. XHack’s company plan is $560 a month, and a solo researcher pays $20.\n\n...\n\nXHack covers more ground for less money and will sell to one person.\nNeither of those cancels the other out, so the rest of this is about which one fits the situation you are actually in.\nHorizon3 vs XHack AI pentesting platforms compared side by side for pricing and scope Horizon3 NodeZero vs XHack: comparing autonomous pentesting platforms in 2026\n\nHorizon3 vs XHack at a Glance\n\n*  | Horizon3 (NodeZero) | XHack\n* Cheapest way in | $15 per asset per test (Flex), sold on AWS as a $15,000 package for 1,000 assets | $560/mo company, $20/mo individual\n* Can you see the price? | Yes: per-asset list prices on its own pricing page and on AWS Marketplace | Yes, published\n* Annual tiers | $50, $65, $85 per asset per year; AWS packages $25,000, $32,500, $42,500 (500 assets) | $6,720, $13,188, $36,000\n* Test volume | Unlimited runs on annual tiers, priced by asset count | 2, 5 or 12 asset scans a month\n* Internal network and AD | Yes, its speciality | Yes\n\n...\n\nWhere it falls short\n\nEntry price depends on your asset count. Horizon3 now publishes list prices on its own site : Flex is $15 per asset per test, and Core, Pro and Elite are $50, $65 and $85 per asset per year with unlimited testing. On its AWS Marketplace listing the same prices are packaged as $15,000 for Flex covering 1,000 assets, then $25,000, $32,500 and $42,500 a year for 500 assets. I found no minimum order on the pricing page, but support add-ons cost extra and the calls to action are still “Get a quote” and “Book a demo”.\n“Unlimited” means unlimited runs, not unlimited assets. The annual tiers count each asset once a year however often you test it, so the bill scales with your asset count.\n\n...\n\nBuying one test with humans on it\n\nXHack’s Essential engagement is $2,500: one unauthenticated web app or up to 50 host IPs, four days, retest included, scope agreed before anyone starts. Real testers working with the agent.\nHorizon3 sells human compliance testing as well, staffed with OSCP-certified people. I found no published price for it on its pricing page, so there is nothing honest to compare it against.\n\nBuying as one person\n\nThis is not about which number is smaller. It is about whether you are allowed through the door. XHack sells to a single researcher for $20 a month. NodeZero has no individual plan at any price.\n*  | Horizon3 (NodeZero) | XHack\n* Company subscription | $15 per asset per test (Flex), or $25,000/yr for 500 assets (Core) | $560/mo, $6,720/yr\n* Reported deals | $18,600/yr median, up to $59,720 (Vendr, 3 purchases) | Too small to appear in pricing trackers\n\n...\n\nWhat does Horizon3 NodeZero actually cost?\n\nHorizon3 now publishes per-asset prices on its own pricing page, and its AWS Marketplace listing packages them: $15,000 once for Flex covering 1,000 assets, then $25,000, $32,500 and $42,500 a year for 500 assets. Vendr, a procurement brokerage rather than an auditor, lists a median of $18,600 a year and a high of $59,720, from only three purchases. The detail most buyers miss is the asset count, because the bill scales with it. The AWS packages are sized for 500 assets, and the only listed way to a bigger package is a $100,000 Gold support package covering up to 25,000.\n\nCan one person buy NodeZero?\n\nI found no individual plan. Whether Horizon3 would refuse a solo sale is not something anyone outside the company can answer. Its pricing page prices by asset with no stated minimum, its AWS packages start at $15,000, and its site links a free-trial sign-up whose terms I could not read. A recent G2 review says the old 30-day trial is gone, so check before you count on it."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-l4tou5vhpvarm",
+    "title": "Horizon3 NodeZero® Platform | AWS Marketplace",
+    "excerpts": [
+     "What does the Core to Pro, Core to Elite, or Pro to Elite upgrade add?\nUpgrade SKUs add features to a package you already hold without rebuying the base. Core to Pro adds Tripwires and Rapid Response. Core to Elite adds Tripwires, Rapid Response, and Insights. Pro to Elite adds Insights. Each upgrade covers 500 assets, matching the package it extends.\nhorizon3.ai +2\nHelpful?\n\nVendor refund policy\n\nAll fees are non-cancellable and non-refundable except as required by law.\n\nCustom pricing options\n\nRequest private offer\nRequest a private offer to receive a custom quote."
+    ]
+   },
+   {
+    "url": "https://toolradar.com/tools/horizon3-ai-nodezero/pricing",
+    "title": "Horizon3.ai (NodeZero) Pricing 2026: Plans & Costs",
+    "excerpts": [
+     "4. Pricing\nHorizon3.ai (NodeZero) logo\n\nHorizon3.ai (NodeZero) Pricing 2026\n\n...\n\nIs Horizon3.ai (NodeZero) worth the price?\n\nGood value\nHorizon3.ai's NodeZero pricing is fair for autonomous penetration testing, with the Core tier at $50 per asset/year offering strong value for continuous testing.\nThe Elite tier at $85 per asset/year adds advanced features like risk-based exposure management, making it best for security teams needing deep vulnerability prioritization.\n\nPricing Plans\n\nNodeZero Flex\n\n$15 / asset/test\nNo add-ons\n* Episodic autonomous penetration testing\n* Assets count each time they are tested\n* 12-month term\n\nNodeZero Core\n\n$50 / asset/year\nAnnual subscription\n* Continuous autonomous penetration testing\n* Unlimited pentests\n* Each asset counts once per 12 months\n\nNodeZero Pro\n\n$65 / asset/year\nAnnual subscription\n* Everything in Core\n* Tripwires\n* Rapid Response\n\nNodeZero Elite\n\n$85 / asset/year\nAnnual subscription\n* Everything in Pro\n* Risk-Based Exposure Management\n* Vulnerability Prioritization\n* High Value Targeting\n* Advanced Data Pilfering\n\n...\n\nHorizon3.ai (NodeZero) Pricing FAQ\n\nHow much does Horizon3.ai (NodeZero) cost?\n\nHorizon3.ai (NodeZero) starts at $4.17/mo on the annual plan (NodeZero Core). It offers 4 paid tiers ranging from $4.17/mo on the annual plan to $15/mo.\n\nDoes Horizon3.ai (NodeZero) have a free plan?\n\nNodeZero is a paid product and does not include a permanently free tier. Organizations interested in using it should contact sales for pricing details.\n\nWhat is the cheapest Horizon3.ai (NodeZero) paid plan?"
+    ]
+   },
+   {
+    "url": "https://horizon3.ai/",
+    "title": "Home | Horizon3.ai",
+    "excerpts": [
+     "Run AI-driven attacks,\n\nsafely in production.\nHorizon3’s NodeZero® autonomously executes real attack techniques, without agents or disruption. We proactively show exactly how attackers move, what they access, how to stop them, and verify fixes instantly.\n\nProactively prove that you’re resilient.\n\nNodeZero® isn’t a scanner. We show you the real risk and impact on your business. Know exactly where you stand so you can stop guessing and start proving your security posture with confidence.\nSee it in action\nTRADITIONAL SECURITY\nStatic pre-defined analysis\nTests what you already know.\nTheoretical risk\nDelivers opinion-based risk scores."
+    ]
+   },
+   {
+    "url": "https://toolradar.com/tools/horizon3-ai-nodezero/calculator",
+    "title": "Horizon3.ai (NodeZero) Pricing Calculator",
+    "excerpts": [
+     "4. Calculator\nHorizon3.ai (NodeZero) logo\nPricing Calculator\n\nHorizon3.ai (NodeZero) Pricing Calculator\n\nEstimate your monthly and annual cost for Horizon3.ai (NodeZero) based on team size. Compare 4 plans side-by-side, then jump straight to cheaper alternatives if the total looks high.\nPublications that cover the tools tracked here\n4 plans\nTeam size\n10 seats\n1 50 100 200\nNodeZero Flex\n$15\nFlat monthly rate\nAnnual cost: $180/yr\n* Episodic autonomous penetration testing\n* Assets count each time they are tested\n* 12-month term\nBest fit for 10 seats\nNodeZero Core\n$4.17\nFlat monthly rate\nAnnual cost: $50.04/yr\n* Continuous autonomous penetration testing\n* Unlimited pentests\n* Each asset counts once per 12 months\nNodeZero Pro\n$5.42\nFlat monthly rate\nAnnual cost: $65.04/yr\n* Everything in Core\n* Tripwires\n* Rapid Response\nNodeZero Elite\n$7.08\nFlat monthly rate\nAnnual cost: $84.96/yr"
+    ]
+   }
+  ],
+  "decision_id": "decisions_3d2b7d9219bd2efbbf24ba82ffcd06ac"
+ }
+}

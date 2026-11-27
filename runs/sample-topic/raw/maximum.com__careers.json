@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Maximum",
+  "website": "https://maximum.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Maximum",
+   "website": "https://maximum.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.617,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.47323498986257195
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.34489235083526804
+   }
+  },
+  "usage": {
+   "input_tokens": 2937,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://maximum.com/careers",
+    "title": "Maximum · Careers",
+    "excerpts": [
+     "Maximum is building a core banking platform. Not a layer on top of a legacy core: the ledger, product, payments, card and compliance systems a bank actually runs on.\n\n...\n\nWhen a change touches twelve other services, you follow it into all twelve. We use AI coding agents heavily, and directing them is part of the job.\n\nResponsibilities\n\n* Own a domain service end to end: schema, gRPC API, workflows, event consumers, tests, and the docs that explain why you built it the way you did.\n* Design tables and queries in our schema DSL.\n\n...\n\nWe use AI coding agents heavily, and directing them is part of the job.\n\nResponsibilities\n\n* Own a domain service end to end: schema, gRPC API, workflows, event consumers, tests, and the docs that explain why you built it the way you did.\n\n...\n\nWe can teach the domain. We would rather hire for judgment.\nTo apply, email your resume to careers@maximum.com?subject=Application%3A%20Senior%20Software%20Engineer with the subject line “Senior Software Engineer”."
+    ]
+   },
+   {
+    "url": "https://webflow.getmaxim.ai/jobs/developer-relations",
+    "title": "Careers - Founding Developer Relations Engineer | Maxim AI",
+    "excerpts": [
+     "← Back to Careers\n\nDeveloper Relations Engineer\n\nSan Francisco\nApply Now\n\nAbout Maxim\n\nAt Maxim AI, we are building the production infrastructure for AI. Maxim’s stack comprising gateway and governance, observability, and evals empowers AI teams to ship agents with the reliability and speed required for real-world use.\n\nAbout the Developer Relations Role\n\nWe're looking for a Developer Relations Engineer to join our core team and act as the first voice of Maxim within the developer community.\n\n...\n\nYou’ll be defining processes, developing content, and laying the foundation for our future DevRel success.\n\nResponsibilities\n\nCommunity Engagement and Education\n\n...\n\n* Create engaging technical content, including blog posts, tutorials, and documentation.\n* Develop and deliver workshops, webinars, and conference talks to educate developers about AI application evaluation and Maxim's solutions."
+    ]
+   },
+   {
+    "url": "https://tools.yukai.uk/hiring/company/maxima.ai",
+    "title": "Maxima jobs: 16 open roles, hiring by role and location (2026-11-22)",
+    "excerpts": [
+     "Engineering & manufacturing 3\nData science & AI 2\nData & analytics 1\nMarketing & communications 1\nQA & testing 1\nSales & business development 1\n\nOpen roles by country\n\nUnited States 9\nCanada 5\n\n...\n\nEngineering & Product / Engineering & Product 13\nCustomer Support / Customer Support 1\nMarketing / Marketing 1\nSales / Sales 1\n\nMost common job titles\n\n* Title | Openings\n* Business Development Representative | 1\n\n...\n\nOpen roles by posting month\n\nMonth of the posting date the ATS gives, for roles still open on 2026-11-22.\n2026-09 14\n2026-07 1\n2026-05 1\n\nMaxima in hiring lists\n\n* Data scientists and AI engineers in United States 2\n* Software engineers in Canada 2\n* Software engineers in United States 2\n* Consultants in Canada 1\n\n...\n\nCompanies like Maxima across the whole index: Job Search API .\nExport the jobs →\n\nFAQ\n\nIs Maxima hiring? Yes. As of 2026-11-22, Maxima has 16 open roles on its career site."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/maxima",
+    "title": "Maxima careers: 16 open roles, 7% remote - landed.jobs",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Maxima\nMaxima\nAI native\n\nMaxima careers\n\nOfficial careers page: jobs.ashbyhq.com/maxima ↗\nMaxima is hiring: 15 open roles as of November 24, 2026, 8% remote, 54% of them mid level. The roles ask most for distributed systems, Go and TypeScript.\n15 open roles · updated 24 Nov 2026\n\n...\n\nlanded reads each role against your resume and applies to the ones that fit.\nSoftware engineering · 10 open Customer success & support · 2 open Sales & business development · 1 open Solutions & developer relations · 1 open Marketing & growth · 1 open\n\n...\n\nMaxima is in AI native companies AI agents Fintech\nOpen roles\n15\nFounded\n2024\nHeadcount\n51-200\nRemote roles\n8%\n15 open\n\nOpen roles at Maxima\n\nChecked on Maxima’s careers page Nov 24, 2026\n\n...\n\nGet 5x interviews\n\nFrequently asked\n\nIs Maxima hiring right now?\nYes. Maxima has 15 open roles live on its own careers page today, and the list above refreshes daily."
+    ]
+   },
+   {
+    "url": "https://roles.directory/jobs/business-development-representative-maxima-50d338a9-d0f1-4203-8f74-ea01a0647b82",
+    "title": "Business Development Representative at Maxima | Roles Directory",
+    "excerpts": [
+     "roles . directory\nTop 100 Browse roles Companies\nBack to results\n\nBusiness Development Representative\n\nM\nMaxima\nFunding stage Series A\nTeam size 1–50 employees\nLocation Remote; New York; San Mateo\nWorkplace Remote\nEmployment Full-time\nJob function Sales & GTM\nPosted September 10, 2026\nApply on company site\n\nAbout the role\n\nAbout Maxima\n\n...\n\nOur agents do the accounting work itself: journal entries, transaction matching, reconciliations, and flux analysis, continuously and with a full audit trail. Accountants review and approve. Nothing posts without a person signing off. We remove the grind, not the human.\nMaxima is the agentic AI platform for enterprise accounting.\n\n...\n\n* Experience with CRM and sales engagement tools such as Salesforce, Amplemarket, Sales Navigator, or Nooks\n* CPA or Big Four experience\n\nWhere and how you'll work"
+    ]
+   },
+   {
+    "url": "https://www.maxcontact.com/careers/business-development-representative",
+    "title": "BDR Careers | Apply Now | MaxContact",
+    "excerpts": [
+     "We are looking for an ambitious and commercially driven BDR/SDR to join our growing sales department.\n‍\n\n​ Role Purpose\n\nGenerate qualified pipeline for the MaxContact sales team through smart outbound prospecting and responsive inbound handling.\n\n...\n\n* Build rapport quickly and uncover business challenges that MaxContact can solve\n* Work alongside AEs and BDMs to coordinate account-based outreach\n* Attend team stand-ups and share learnings openly — one team, one pipeline​\nProcess (Delivery, Commercial & Operational Discipline)\n* Execute outbound sequences targeting ideal customer profile accounts\n* Follow up on inbound leads quickly and qualify to a defined standard"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\n\n...\n\nAs the first Business Development Representative at Aerovy, you’ll report directly to the CEO. The job has two halves.\n\n...\n\n* Write down what works so the next BDR starts from your process.\nJob Requirements\n* 1 to 3 years in a BDR, SDR, or sales support role selling B2B software, or a track record of persistent, organized outreach from another field."
+    ]
+   },
+   {
+    "url": "https://www.manchesterdigital.com/job/maxcontact/business-development-representative",
+    "title": "Business Development Representative | Manchester Digital",
+    "excerpts": [
+     "Business Development Representative\n\nMaxContact -\n\nApply Now\nFull-time (Permanent)\nPublished on\n24 September 2026\nWe're the team behind the AI-powered customer engagement platform that's transforming how businesses connect with their customers - turning every conversation into a revenue-driving moment.\n\n...\n\nWe are looking for an ambitious and commercially driven BDR/SDR to join our growing sales department.\nRole Purpose\nGenerate qualified pipeline for the MaxContact sales team through smart outbound prospecting and responsive inbound handling. This is a high-impact, high-energy role for someone early in their sales career who wants to learn fast, use cutting-edge tools, and build the foundation for a career in SaaS sales."
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "Application method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n\n...\n\n* |### Channel Sales Development Representative, Outbound\nRippling\n* DUBLIN 2, County Dublin\nView similar jobs with this employer\n\n...\n\n* For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\n* This role will own all operational aspects within…\n* View all Dublin jobs\n\n...\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n·\n2.3\nDUBLIN 2, County Dublin\n•\nHybrid work\nFull-time\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n•\nDUBLIN 2, County Dublin • Hybrid work\nApply on company site\n\nJob details\n\nPay information not provided\nAnnual leave, Life insurance, Work from home\nFull-time"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a255472558631c911f0936fd1ca3e3e3"
+ }
+}

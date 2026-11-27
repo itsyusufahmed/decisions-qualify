@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Neostella",
+  "website": "https://neostella.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Neostella",
+   "website": "https://neostella.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.465,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9966395579254004,
+     "canada": 0.0006093790436300611,
+     "united_kingdom": 0.00014857894798401636,
+     "germany": 0.00013758956665002896,
+     "france": 5.908684317167068e-05,
+     "netherlands": 0.00011212504068252046,
+     "israel": 0.0002146595027090082,
+     "india": 6.894762211343545e-05,
+     "australia": 4.5488661567583344e-05,
+     "singapore": 6.0561121727858165e-05,
+     "other": 0.0011727485616327105,
+     "unknown": 0.000731277162730649
+    },
+    "confidence": 0.9963340631913459
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007510380769391883,
+     "51_200": 0.045576925376639,
+     "201_1000": 0.9374588391896937,
+     "1001_plus": 0.0010822541850986189,
+     "unknown": 0.015130943171629396
+    },
+    "confidence": 0.921823548987117
+   }
+  },
+  "usage": {
+   "input_tokens": 2931,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.neostella.com/about/",
+    "title": "Neostella, a Global Enterprise Software Company",
+    "excerpts": [
+     "Neostella Home\n* Work-Relay\n* Custom Services\n* Careers\n* Press\n* Partners\nNeostella Home\nContact Us\n\nNeostella\n\nCompany Information\n\nNeostella is a global enterprise software company that empowers organizations with the technology solutions needed to exceed goals and push the boundaries of what is possible. With offices across the globe, the Neostella team is committed to providing exceptional customer support and services.\n\nOur Worldwide Offices\n\n### Neostella, Inc. – Headquarters\n325 E Chicago St, 5th Floor\nMilwaukee, Wisconsin USA\n+1.414.251.0980\nsales@neostella.com\n### Neostella Chicago\n200 W Madison St, 7th Floor, Suite 700\nChicago, Illinois USA\n+1.414.251.0980\n\n...\n\nJosie has led 75+ major product introductions and guided companies through acquisitions, transformations, and global expansion."
+    ]
+   },
+   {
+    "url": "https://neostella.com/",
+    "title": "Enterprise Legal Case Management Software | Neostella",
+    "excerpts": [
+     "Neostella\n* Platform\n\nplatform\n\nEverything you need to beat complexity.\nSee platform\n\nlatest blog\n\n* the legal productivity puzzle: why data matters more than ever.\n  ARTICLE\n  \n  ## [the legal productivity puzzle: why data matters more than ever.](https://neostella.com/blogs/the-legal-productivity-puzzle-why-data-matters-more-than-ever/)\n  \n  September 18, 2025\n\n...\n\nlegal tech insights\n\n* why legal teams should stop treating every case like a blank slate\nARTICLE\n\nwhy legal teams should stop treating every case like a blank slate\n\nNovember 20, 2026\n* Partnerships\n\n...\n\n* the legal productivity puzzle: why data matters more than ever.\nARTICLE\n\nthe legal productivity puzzle: why data matters more than ever.\n\nSeptember 18, 2025\n* Pricing\n* Company\n\nabout us\n\nMeet the vision, values, and team behind us.\n\n...\n\nYour team needs a place where communication lives with the work.\n* Keep emails, SMS, notes, and calendar updates tied directly to cases.\n* Ask AI questions and get summaries about the case."
+    ]
+   },
+   {
+    "url": "https://www.neostella.com/about-us",
+    "title": "About us - Neostella",
+    "excerpts": [
+     "* Login\n\nupcoming events\n\n* EVENT\n\nNeoSummit\n\nMay 6-7, 2026\nLogin\nRequest a demo\nABOUT US\n\nwhy we exist .\n\nCourage. The courage to question what’s always been and the determination to build what the world needs next.\nNeostella legal technology company office in Medellín, Colombia.\n\nwho we are.\n\nWe are a legal technology company. We serve legal pros who want clarity, control, and time back. We know the pace and pressure of this work because we’ve lived it.\n\nwe’re built differently because you are.\n\nleadership cascade.\n\nMatt Lautz\n\nCEO – Milwaukee, WI\n\nLead with vision, build with principle, always put the customer first.\n\nChad Empey\n\nCFO – Milwaukee, WI\n\n...\n\nA Neostella team member engaged with a client.\nA Neostella team member attending the flagship event, NeoSummit.\n\nfast facts.\n\nfounded in 2019\nin Milwaukee, WI. 250+ employees\nacross the globe."
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/neostella",
+    "title": "Neostella | LinkedIn",
+    "excerpts": [
+     "See jobs Follow\n* View all 313 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nNeostella builds enterprise case management software for modern legal teams who need clarity, control, and connection across every part of their work.\n\n...\n\nOur connected case platform unifies operations, insights, and communications so firms can work faster, collaborate effortlessly, and scale without limitations.\n\n...\n\nWebsite https://www.neostella.com\nExternal link for Neostella\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Milwaukee, Wisconsin\nType Privately Held\nFounded 2019\nSpecialties Legal Case Management, Process Automation, Workflows, Task Management, Legal Operations, Client Communications, Analytics and Reporting, and Integrations\n\nEmployees at Neostella\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n200 N Jefferson Street\nMilwaukee, Wisconsin 53202, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.jsonline.com/story/money/real-estate/commercial/2026/11/16/software-maker-neostella-moves-to-bigger-milwaukee-headquarters/92710019007",
+    "title": "Software maker Neostella moves to bigger Milwaukee headquarters",
+    "excerpts": [
+     "Neostella sees growth from new platform\n\nPortrait of Tom Daykin Tom Daykin\nMilwaukee Journal Sentinel\nNov. 16, 2026, 5:03 a.m. CT\n  \n* Legal technology company Neostella is opening a new, larger headquarters in Milwaukee's Historic Third Ward.\n* The company has grown from around 50 employees five years ago to over 500 globally today.\n* Neostella was the only Wisconsin company named to Forbes' 500 Best Startup Employers for 2025.\n\n...\n\nMilwaukee-based legal technology company Neostella LLC is opening a new headquarters in Milwaukee's Historic Third Ward.\nThe 12,333-square-foot office, 200 N.\n\n...\n\nNeostella has around 30 people based at its headquarters. It has more than 500 employees globally – compared to around 50 total employees just five years ago."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/509417-74",
+    "title": "Neostella 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Neostella Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2019\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 340\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Latest Deal Amount\n\n* $10.7M\n\nNeostella General Information\n\nDescription\n\nOperator of an enterprise software company intended to improve operational efficiency across various industries.\n\n...\n\nContact Information\n\nWebsite\n\nwww.neostella.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 325 East Chicago Street\n* 5th Floor\n* Milwaukee, WI 53202\n* United States\n+1 (414)\n\n"
+    ]
+   },
+   {
+    "url": "https://ibmadison.com/software-firm-neostella-moves-to-bigger-space",
+    "title": "Software firm Neostella moves to bigger space",
+    "excerpts": [
+     "Software firm Neostella moves to bigger space\n\nJoe Vanden Plas\nBy Joe Vanden Plas\nNovember 16, 2026\nShare\nCopy URL Email Facebook X Linkedin\nPrefer us on Google\nGet Our Email Newsletter The companies, people and issues shaping business in Madison and the Capital Region.\nNeostella, a maker of software for the legal industry, has moved into a larger headquarters in Milwaukee’s historic Third Ward, according to a report in the Milwaukee Journal Sentinel .\nThe firm, which now employs more than 500 people worldwide, has moved to a 12,333-square-foot office at 200 N. Jefferson St. to accommodate its growing workforce.\nNeostella was the only Wisconsin company to be listed among Forbes’ 500 Best Startup Employers for 2025.\nThe company is led by founder and CEO Matt Lautz.\n\nDigital Partners\n\nIn Business Madison"
+    ]
+   },
+   {
+    "url": "https://wislawjournal.com/2026/11/18/legal-tech-firm-neostella-opens-new-milwaukee-headquarters",
+    "title": "Legal tech firm Neostella opens new Milwaukee headquarters - Wisconsin Law Journal - WI Legal News & Resources",
+    "excerpts": [
+     "Legal technology company Neostella LLC has relocated to a new headquarters at 200 N. Jefferson St., in Milwaukee's Historic Third Ward. (USA Today Network)\n\n...\n\n* Milwaukee-based legal technology company Neostella LLC has opened a new 12,333-square-foot headquarters at 200 N. Jefferson St. in Milwaukee’s Historic Third Ward.\n* Founded in 2019, Neostella has expanded from approximately 50 employees five years ago to about 250 globally, including roughly 30 based at its Milwaukee headquarters.\n* The company attributes its growth to increasing demand for legal case management software .\nMilwaukee-based legal technology company Neostella LLC is opening a new headquarters in Milwaukee’s Historic Third Ward.\n\n...\n\nChicago St.\nNeostella has around 30 people based at its headquarters. It has around 250 employees globally – compared to around 50 total employees just five years ago."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/11312411",
+    "title": "Neostella | LinkedIn",
+    "excerpts": [
+     "Milwaukee, Wisconsin 51,514 followers\n\nEmpowering Legal Teams with Intelligent Software & Automation Solutions | Streamlining Case Management and Legal Ops\n\nSee jobs Follow\n* View all employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nNeostella builds enterprise case management software for modern legal teams who need clarity, control, and connection across every part of their work.\n\n...\n\nToday, we serve enterprise firms and high-volume legal teams in mass tort, personal injury, veterans’ benefits, immigration, and more—areas of law where precision matters, deadlines define success, and connected work drives outcomes."
+    ]
+   },
+   {
+    "url": "https://hoodline.com/2026/11/legal-software-firm-neostella-grows-tenfold-moves-into-bigger-third-ward-hq",
+    "title": "Neostella Moves to Bigger Milwaukee Third Ward Headquarters",
+    "excerpts": [
+     "More forecasts: Atlanta 30 day forecast\nMilwaukee / Real Estate & Development\n\nLegal Software Firm Neostella Grows Tenfold, Moves Into Bigger Third Ward HQ\n\nAI Assisted Icon\nBy Lyndsey Parker\nPublished on November 16, 2026\n200 N. Jefferson St. — Site of Neostella Headquarters Google Street View\nA Milwaukee software company that helps law firms manage their caseloads has outgrown its old digs. Neostella moved in October from another Third Ward address at 325 E. Chicago St. into a new 12,333-square-foot headquarters at 200 N. Jefferson St., reflecting a workforce that has ballooned from around 50 employees five years ago to more than 500 globally today.\nRoughly 30 people now work out of the new Milwaukee headquarters, according to the Milwaukee Journal Sentinel , even as the company's global headcount has topped 500."
+    ]
+   }
+  ],
+  "decision_id": "decisions_559f167cc495ed57a579e51ec78938e5"
+ }
+}

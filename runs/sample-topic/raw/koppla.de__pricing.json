@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "koppla",
+  "website": "https://koppla.de",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "koppla",
+   "website": "https://koppla.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.53,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9908711627489928
+   }
+  },
+  "usage": {
+   "input_tokens": 2866,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.koppla.de/preise",
+    "title": "Ein Preis für alle Nutzer. Ganz ohne versteckte Kosten.",
+    "excerpts": [
+     "title: \"koppla Preise | Unbegrenzte Nutzer & intuitive Terminplanung\" description: \"Starter-, Plus- und Enterprise-Lizenzen ✓ Bei allen Paketen: unlimitierte Nutzer ✓ alle Basis-Funktionen inklusive ✓ persönliches Onboarding ✓ Jetzt kostenlos testen.\" published: \"Jun 8, 2026, 2:38 PM UTC\"\n\nUnser Preismodell\n\nEin Preis für alle Nutzer. Ganz ohne versteckte Kosten.\n\nEhrliche und durchdachte Preise für dein Unternehmen.\nStarter\n\nab 500 € / Monat\n\nFür bis zu 5 Einzelprojekte\nUnbegrenzte Nutzer\n12 Monate Laufzeit\nInklusive\nProjektbezogene Umsetzungsbegleitung\nTechnischer Support\nZugriff auf Basis-Funktionen\nMobile App für die Baustelle\nDSGVO- und ISO27001-konform\nKontinuierliche Weiterentwicklung der Software\nJetzt anfragen\nEnterprise\n\nIndividuell\n\nFlexibel skalierbar für eure Bedürfnisse\nUnbegrenzte Nutzer und Projekte\nLangfristige strategische Partnerschaft\nInklusive\nStrategisches Onboarding für das ganze Unternehmen"
+    ]
+   },
+   {
+    "url": "https://koppla.ai/de/preise/",
+    "title": "KI-Empfang Preise – ab 129 €/Monat | Koppla AI",
+    "excerpts": [
+     "· Zusätzliche SMS: 0,18 €/SMS\n\nCustom\n\nFür größere Unternehmen mit eigenen Systemen und höherem Volumen.\nAngebot – ab ca. 890 € / Monat. Maßgeschneidertes Konzept und Preis.\n* Alles aus Standard\n\n...\n\nWie lange dauert es, bis man loslegen kann?\n\nSchnell! 1–5 Tage für Standard. Bei einem individuellen Paket hängt es davon ab, wie umfangreich es ist.\n\nKann ich die Informationen der KI-Rezeption selbst ändern?\n\n...\n\nWas kostet es, wenn wir mehr als 300 Minuten nutzen?\n\nDer Monatspreis für Standard beträgt 129 €, darin sind 300 Minuten enthalten. Jede weitere Minute kostet 0,22 €. 500 Minuten kosten also 173 € im Monat, 800 Minuten 239 € im Monat. Mit dem Regler oben sehen Sie Ihren genauen Preis.\n\n...\n\n* Antwortet auf Deutsch – und bei Bedarf in weiteren Sprachen\n* Persönlicher Support und Einrichtung gemeinsam mit uns\n\nIm Gespräch\n\n* Auf Ihre Unternehmensangaben und Abläufe trainiert"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/",
+    "title": "Der smarteste Terminplan für dein Bauvorhaben",
+    "excerpts": [
+     "title: Der smarteste Terminplan für dein Bauvorhaben description: koppla ist die smarteste Lösung für intuitive und kollaborative Terminplanung und Steuerung – in Echtzeit für alle Bauprojekte, Phasen und Projektbeteiligten. published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nBauterminplan-Software\n\nHalte Bauprojekte in Zeit und Budget\n\nMit koppla beschleunigen Generalunternehmen, Generalplaner, Projektentwickler und Architekten ihre Terminplanung, reduzieren Risiken im Projektablauf und steigern ihre Profitabilität.\nErstgespräch buchen\n[Produktvideo ansehen], Start Rohbau, Import mit KI, Abnahme Bauherr, Export\n\nÜber 100 Unternehmen vertrauen auf koppla.\n\n100+ Bauunternehmen nutzen koppla.\nMehr als 600 Projekte live.\nÜber 15 Mrd. € gemanagtes Bauvolumen.\nUnsere Nutzer\n\nEin gemeinsamer Terminplan für alle Beteiligten.\n\nGeschäftsführung\n\nStabilität und höhere Gewinne für dein Unternehmen."
+    ]
+   },
+   {
+    "url": "https://omr.com/en/reviews/product/koppla",
+    "title": "koppla Reviews & Features 2026 | OMR Reviews",
+    "excerpts": [
+     "Construction Management\nLogo\n\nkoppla\n\n(0 reviews)\nClaim this profile\nWhat is Koppla?\nKoppla is a collaborative scheduling tool specifically designed for the planning and management of construction projects. It connects all participants and optimizes construction processes using data. Koppla consists of an interactive schedule for the construction office and a mobile app for all participants on the construction site.\n\n...\n\nPricing is based on the number and size of construction projects and starts at €500 per month.\nOverview Alternatives Global features Pricing Reviews\n\n...\n\nPricing details\nLast edited: September 2023\n* Plan 3\n1,200.00 € / Month\nInteraktiver Terminplan\nMobile App für die Baustelle\nVersionsverlauf der Planung\nAlle Nutzer inklusive\nPersönliches Onboarding & Support\n* Plan 2\n900.00 € / Month\nInteraktiver Terminplan"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/das-ist-koppla",
+    "title": "Über koppla: Wer wir sind und was wir tun",
+    "excerpts": [
+     "title: \"Über koppla: Wer wir sind und was wir tun\" description: \"Unsere Mission bei koppla: Den intuitivsten Terminplan der Branche bauen! 🚀 | Unsere Geschichte & die Köpfe hinter koppla.\" published: \"Oct 23, 2026, 7:11 AM UTC\"\n\nÜber uns\n\nWir sind koppla\n\nBewirb dich jetzt\n\nUnsere Werte\n\nVollgas\n\nWir sind motiviert, haben richtig Lust auf das, was wir tun, und geben dafür jeden Tag unser Bestes.\n\nTeamwork\n\nSpaß, zusammen lachen und ehrliche Wertschätzung füreinander gehören bei uns fest dazu.\n\nTransparenz\n\nInformationen sind für alle da – egal ob Studi oder Gründer, Entwickler oder Sales.\n\nkoppla in Zahlen\n\n38 Mitarbeitende\n\n12 Sprachen\n\n26 % Frauenanteil\n\n12 koppla-Haustiere\n\nWie alles begann\n\nEs ist 2020. Die Digitalisierung ist in anderen Branchen bereits fest etabliert, nur auf Baustellen bewegen wir uns weiterhin im Neuland."
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/impressum",
+    "title": "koppla Impressum",
+    "excerpts": [
+     "title: koppla Impressum description: \"Impressum: Hier findest du alle Angaben zu rechtlichen Hinweisen, Verantwortlichen und Datenschutz.\" published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nkoppla GmbH\n\nImpressum\n\nAngaben gemäß §5 Telemediengesetz (TMG)\n\nkoppla GmbH  Schopenhauerstraße 19  14467 Potsdam  Deutschland\n\nEintragung im Handelsregister\n\nHRB 33808P  Amtsgericht Potsdam\nUSt.-ID: DE331077354  St.-Nr.: 046/112/05800\n\nVertreten durch\n\nMarco Trippler und Lasse Steffen\n\nKontakt\n\nWeb\nwww.koppla.de\nE-Mail\ninfo@koppla.de\n\nHaftung für eigene Inhalte\n\nWir sind für die eigenen Inhalte, die wir zur Nutzung bereithalten, nach den allgemeinen Gesetzen verantwortlich.\n\n...\n\nVerwantwortlicher im Sinne des Rundfunkstaatsvertrages\n\nVerantwortlicher gemäß § 55 Abs. 2 RStV (V.i.S.d.P.):\n\nMarco Trippler koppla GmbH Schopenhauerstraße 19 14467 Potsdam Deutschland\n\nAlternative Streitbeilegung und OS-Plattform"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/kontakt",
+    "title": "Dein Kontakt mit koppla | Lerne uns kennen",
+    "excerpts": [
+     "title: \"Dein Kontakt mit koppla | Lerne uns kennen\" description: \"Lerne den smartesten Terminplan für dein Bauprojekt kennen. Jetzt Kontaktformular einsenden!\" published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nDein Kontakt mit koppla\n\nDanke für dein Interesse an koppla! Hast du Feedback, eine Frage oder möchtest einfach etwas loswerden? Dann nimm Kontakt mit uns auf und wir melden uns schnellstmöglich zurück.\n\nHilfecenter\n\nHier beantworten wir alle Fragen rund um koppla.\nHilfecenter\n\nPreise\n\nEntdecke unser Preismodell für verschiedene Projektgrößen.\nPreisübersicht\n\nNavigation\n\n* Preise\n* KI\n* Termin buchen\n* Login\n* Geschäftsführung\n* Standortleitung\n* Lean Management\n* Projekt-/Bauleitung\n* Planung der Planung\n* Ausschreibung & Vergabe\n* Bauausführung\n* Qualitäts-Check\n* Planung\n* Steuerung & Kollaboration\n* Standardisierung\n* Sicherheit & Transparenz"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/planung-der-planung",
+    "title": "koppla | Die smarteste Terminplan-Software für die Planung der Planung",
+    "excerpts": [
+     "title: \"koppla | Die smarteste Terminplan-Software für die Planung der Planung\" description: Mit dem smarten Planungsterminplan von koppla steuerst du die Termine für alle Fachplaner effizient, damit es später nicht zu Verzögerungen, Mehrarbeit und Zusatzkosten kommt. published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nBauterminplan-Software\n\nHalte Bauprojekte in Zeit und Budget.\n\nMit koppla beschleunigen Generalunternehmen, Generalplaner, Projektentwickler und Architekten ihre Terminplanung, reduzieren Risiken im Projektablauf und steigern ihre Profitabilität.\nErstgespräch buchen\n[Produktvideo ansehen]\n\nErleichtere deine Projektplanung\n\nMit dem Planungsterminplan von koppla steuerst du die Termine für Architekten, Statiker und alle Planer effizient, damit es später nicht zu Verzögerungen, Mehrarbeit und Zusatzkosten kommt.\n\nMeilensteine für wichtige Ziele des ganzen Planungsprojekts\n\nStandardisierte Planungsleistungen, Aufgaben und Terminplanstruktur"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/kopplasoftware",
+    "title": "koppla | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nkoppla’s cover photo\n\nkoppla\n\nSoftware Development\n\nBerlin, BE 5,621 followers\n\nWe turn chaos into ease! The intuitive scheduling tool for construction.\n\nSee jobs Follow\n* View all 41 employees\n* Report this company\n\nAbout us\n\nkoppla is the intuitive and collaborative schedule for construction sites. Plan, manage and optimize your projects with ease. Access all information in one tool, add real-time views of your site and team up all subcontractors. Our data-driven software helps you to easily react to difficulties and re-plan construction processes. Your single source of truth that makes staying in time fun!\nWebsite https://koppla.de\nExternal link for koppla\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Berlin, BE"
+    ]
+   },
+   {
+    "url": "https://www.capterra.ie/software/1011797/koppla",
+    "title": "\n      koppla Pricing, Cost & Reviews - Capterra Ireland 2026\n    ",
+    "excerpts": [
+     "koppla Software - Intuitive planning with trade sequences and drag&drop\nkoppla Software - Site app gives an overview of appointments, tasks, status reports and photo documentation\n\n...\n\nkoppla Software - Site app gives an overview of appointments, tasks, status reports and photo documentation\n\nOverall rating\n\nSee all reviews\nBased on 12 reviews\n4.5 Show more details\nWrite a Review!\n\nStarting Price\n\n€500.00\nFlat Rate / month\nFree trial\n\nAbout the vendor\n\n* koppla\n\nkoppla support\n\n* Phone Support\n* 24/7 (Live rep)\n* Chat\n\nCountries available Show more details\n\nAustria, Germany, Switzerland\n\nLanguages Show more details\n\nEnglish, German\n\nCompare with a popular alternative Show more details\n\nkoppla\n\nkoppla\n\n4.5 (12) Reviews\n€500.00\nmonth\nFree version\nFree trial\n4.8 (12)\n4.1 (12)\n5.0 (12)\nVS.\nStarting Price\nPricing Options\nEase of Use\nValue for Money\nCustomer Service\nProcore Procore\n\nProcore\n\n4.5 (2,680) Reviews\nVisit Website\nNo pricing found"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9e7b249ca859943e45f503fc3cde5410"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Forwood Safety",
+  "website": "https://forwoodsafety.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Forwood Safety",
+   "website": "https://forwoodsafety.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.567,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9989592711038797
+   }
+  },
+  "usage": {
+   "input_tokens": 2274,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.forwoodsafety.com/",
+    "title": "Forwood Trust Center - Forwood Safety",
+    "excerpts": [
+     "Forwood logo Opens in new tab\n|\nForwood's Trust Center\nRequest access\n\nForwood Enterprises\n\n...\n\nPrior to engaging any third party Sub-processor, Forwood undertakes diligence to ensure they meet our standards of privacy and security.\nA current list of Sub-processors is set out below. Note that this list may change from time to time and will be updated as change occur.\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nCompliance\n\nISO 27001:2022\nSOC 2\n\nResources\n\nView all\nGCC Certificate\n\nControls\n\nUpdated less than a minute ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Encryption key access restricted\n* Unique account authentication enforced\nView 16 more Infrastructure security controls\n### Organizational security\n* Anti-malware technology utilized"
+    ]
+   },
+   {
+    "url": "https://forwoodsafety.com/forwood-is-proud-to-be-soc-2-type-2-compliant/",
+    "title": "Forwood is proud to be SOC 2 Type 2 compliant - Forwood Safety",
+    "excerpts": [
+     "For Software as a Service (SaaS) companies like Forwood, this means implementing the proper cybersecurity controls to keep client data safe from unauthorised access, data breaches, and other cyberattacks.\nSOC 2 Type 2 certification indicates our controls are compliant with the requirements of a respected international framework for cybersecurity.\n\n...\n\nSystem and Organisation Controls (SOC) compliance refers to a specialised reporting process that enables service and/or software organisations to demonstrate their ability to securely manage data.\n\n...\n\nAt Forwood, SOC 2 Type 2 certification was achieved through a dedicated effort from all our teams, led by a company-wide commitment to ensuring the integrity of our information systems.\n\nWhat does SOC 2 Type 2 compliance mean to Forwood?\n\nSOC 2 Type 2 compliance demonstrates our ability as an organisation to securely manage and protect our customers’ sensitive information."
+    ]
+   },
+   {
+    "url": "https://trust.forwoodsafety.com/controls",
+    "title": "Trust Center - Forwood",
+    "excerpts": [
+     "Forwood logo Opens in new tab\n|\nForwood's Trust Center\nRequest access\n\nForwood Enterprises\n\n...\n\nPrior to engaging any third party Sub-processor, Forwood undertakes diligence to ensure they meet our standards of privacy and security.\nA current list of Sub-processors is set out below.\n\n...\n\n* Control self-assessments conducted The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively.\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report | \n* Board oversight briefings conducted The company's board of directors or a relevant subcommittee is briefed by senior management at least annually on the state of the company's cybersecurity and privacy risk."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/forwoodsafety/",
+    "title": "Forwood Safety Trust Center Profile: SOC 2 and Subprocessors",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n\nPublic security hygiene\n\nFour public signals on forwoodsafety.com, one point each, checked at the November 3, 2026 refresh.\n\n...\n\nControls Forwood Safety chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n\n...\n\n* Request a correction →\n\nFacts\n\nDomain forwoodsafety.com\nSegment Vertical SaaS\nTrust center platform Vanta\nTrust center access Public\nSecurity hygiene 2/4\nData as of November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://trust.forwoodsafety.com/sitemap.xml",
+    "title": "Trust Center - Forwood",
+    "excerpts": [
+     "Prior to engaging any third party Sub-processor, Forwood undertakes diligence to ensure they meet our standards of privacy and security.\nA current list of Sub-processors is set out below. Note that this list may change from time to time and will be updated as change occur.\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nCompliance\n\nISO 27001:2022\nSOC 2\n\nResources\n\nView all\nGCC Certificate\n\nControls\n\nUpdated 1 minute ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Encryption key access restricted\n* Unique account authentication enforced\nView 15 more Infrastructure security controls\n### Organizational security\n* Production inventory maintained\n* Performance evaluations conducted\n* Portable media encrypted\nView 1 more Organizational security control\n### Product security\n* Control self-assessments conducted"
+    ]
+   },
+   {
+    "url": "https://trust.forwoodsafety.com/resources",
+    "title": "Trust Center - Forwood",
+    "excerpts": [
+     "Forwood logo Opens in new tab\n|\nForwood's Trust Center\nRequest access\n\nForwood Enterprises\n\nTo support delivery of our services, Forwood engages a limited number of selected data processors (“Sub-processors”) who may have access to certain Customer Data. Prior to engaging any third party Sub-processor, Forwood undertakes diligence to ensure they meet our standards of privacy and security.\nA current list of Sub-processors is set out below. Note that this list may change from time to time and will be updated as change occur.\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nResources\n\nBulk download Opens in new tab\n|#### GCC Certificate\nCopy link for GCC Certificate\n* Request access GCC Certificate\n Opens in new tab"
+    ]
+   },
+   {
+    "url": "https://forwoodsafety.com/privacy-policy",
+    "title": "Privacy Policy - Forwood Safety",
+    "excerpts": [
+     "Cyber Security Incident – one or more information security events where information security is breached, and systems or information can be accessed and used maliciously.\nExternal Party – a contractor or company that has a business relationship with Forwood but is neither owned nor controlled by Forwood.\nIncident – a single or series of unwanted events that have a potential of breaching the law, compromising operations or threatening information security.\nInformation Security – the practice of protecting information by mitigating information risk.\nInformation Security Incident – one or more events that could compromise the security of information and weaken or impair operations.\n\n...\n\nWe may also collect personal data about you from other sources, for example:\n* your employer\n* our affiliated and related companies\n* third party suppliers and contractors who assist us to operate our business"
+    ]
+   },
+   {
+    "url": "https://trust.forwoodsafety.com/subprocessors",
+    "title": "Trust Center - Forwood",
+    "excerpts": [
+     "Forwood logo Opens in new tab\n|\nForwood's Trust Center\nRequest access\n\nForwood Enterprises\n\nTo support delivery of our services, Forwood engages a limited number of selected data processors (“Sub-processors”) who may have access to certain Customer Data. Prior to engaging any third party Sub-processor, Forwood undertakes diligence to ensure they meet our standards of privacy and security.\nA current list of Sub-processors is set out below. Note that this list may change from time to time and will be updated as change occur.\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nSubprocessors\n\n* Amazon Web Services • Cloud provider\n* Jira • Collaboration\n* Intercom • Customer service\n* Logo for Zoho Zoho • Sales and marketing\n1-4 of 4 results\nShow 10 results per page\nPrevious Next"
+    ]
+   },
+   {
+    "url": "https://forwoodsafety.com/resources/news-articles",
+    "title": "News and Articles – Forwood Safety",
+    "excerpts": [
+     "* 2 engineers wearing helmets and holding laptops in front of a factory\n\n7 Ways Leaders Can Improve Safety with Critical Control Verifications\n\nMost managers conduct safety walks or inspections.\n\n...\n\nAt the start of each shift, teams come together to plan the work ahead—reviewing[...]\nLearn More\n* \n\nChoosing the Right EHS Software for Your Business\n\nChoosing the Right EHS Software for Your Business Choosing the right EHS software is crucial[...]\nLearn More\n* \n\nreporting of incidents and accidents\n\nReporting of incidents and accidents Incident and accident reporting is vital for workplace safety. It[...]\nLearn More\n\n...\n\nA bowtie analysis captures the scenarios, causes, and potential impacts of risk for the strategic[...]\nLearn More\n* \n\nForwood is proud to be SOC 2 Type 2 compliant\n\nWe’ve demonstrated our commitment to protecting customer data by achieving SOC 2 Type 2[...]\nLearn More\n* \n\nCelebrating a successful CRM Bootcamp with Deloitte and Vale in Brazil"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/forwood-safety",
+    "title": "Forwood Safety | LinkedIn",
+    "excerpts": [
+     "To eliminate and totally eradicate fatalities from the workplace and to see all employees and contractors return home each day safe and sound. Locations: Like many modern organizations, Forwood has a multitude of satellite offices strategically positioned around the globe.\nWebsite http://www.forwoodsafety.com\nExternal link for Forwood Safety\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Brisbane\nType Privately Held\nFounded 1995\nSpecialties Fatality Prevention, Critical Risk Management, Safety, Safety Innovation, Safety Apps, Safety Technology, Artificial Intelligence, Mining and Minerals, Mining Risk Management, Mining\n\n...\n\nserious injuries and fatalities (SIFs): ▪️ Recognise the presence and impact of high energy, high hazards, and the stuff that can kill you (STCKY) ▪️ Respond by putting direct controls in place ▪️ Respect every hazard, every life and every role in safety."
+    ]
+   }
+  ],
+  "decision_id": "decisions_da5f6950563af66627ccfb92920ebe1b"
+ }
+}

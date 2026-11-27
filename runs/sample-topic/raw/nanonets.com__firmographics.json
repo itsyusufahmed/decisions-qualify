@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Nanonets",
+  "website": "https://nanonets.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Nanonets",
+   "website": "https://nanonets.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.712,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9990468541962451,
+     "canada": 0.00013758060364644836,
+     "united_kingdom": 5.061194129102459e-05,
+     "germany": 1.609189012691219e-05,
+     "france": 1.5833300689322297e-05,
+     "netherlands": 1.7503041480081195e-05,
+     "israel": 7.19157926575272e-05,
+     "india": 0.00025493396220467596,
+     "australia": 1.4319720814928841e-05,
+     "singapore": 1.6640475856874944e-05,
+     "other": 0.00016213453800626072,
+     "unknown": 0.00019558053698060884
+    },
+    "confidence": 0.9989602045777218
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0015738486211461006,
+     "51_200": 0.26291909024316107,
+     "201_1000": 0.7020489259799944,
+     "1001_plus": 0.0014359912322679563,
+     "unknown": 0.03202214392343059
+    },
+    "confidence": 0.6275611574749929
+   }
+  },
+  "usage": {
+   "input_tokens": 5631,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/13236595",
+    "title": "Nanonets | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nNanonets’ cover photo\n\nNanonets\n\nSoftware Development\n\nSan Francisco, California 96,057 followers\n\nAgents that apply thousands of business rules with context graphs, automating invoice and PO processing into SAP, SFDC\n\nSee jobs Follow\n* View all 327 employees\n* Report this company\n\nAbout us\n\nNanonets agents understand key details in files – like invoices, POs, BoL & clinical documents – work through complex processes and act with transparency, making them the most reliable foundation for building workflows where details matter. Nanonets reduces processing time by 95% by automating messy manual processes from end-to-end and delivering clean data to systems of record like SAP, SFDC and more. That’s why Nanonets is the automation layer global enterprises reach for when accuracy is non-negotiable. Nanonets is used by global leaders including P&G, Bayer, Roche, Schneider Electric, Mondelez, Asian Paints, and more.\nWebsite nanonets.com\nExternal link for Nanonets\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2017\n\nProducts\n\nNo more previous content\n* Nanonets, Data Extraction Software\n\nNanonets\n\nData Extraction Software\n\n* Nanonets AP Automation, Accounts Payable (AP) Automation Software\n\nNanonets AP Automation\n\nAccounts Payable (AP) Automation Software\n\n* PO Automation, Optical Character Recognition (OCR) Software\n\nPO Automation\n\nOptical Character Recognition (OCR) Software\n\nNo more next content\n\nEmployees at Nanonets\n\n* ### Bharat Shyam\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 327 employees at Nanonets\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n2261 Market St\n#4010\nSan Francisco, California 94114, US\nGet directions\n* Wework - The Masterpiece, Marol Metro Station\n3rd Floor\nMumbai, Maharashtra 400059, IN\nGet directions\n\nUpdates\n\n* \n* \n* \nNanonets\n96,057 followers\n2mo Edited\n* Report this post\nOur team won the Mastra x Elastic Agent Memory Hack Night in San Francisco this week! Congrats to Ali Shehral! Every AI memory system asks the same question. How long ago did you tell me this? Not one of them asks the question that actually matters: is it still true? Here's the problem. Give a coding agent memory and it keeps a diary of what your team decided."
+    ]
+   },
+   {
+    "url": "https://nanonets.com/about",
+    "title": "About Us | Nanonets",
+    "excerpts": [
+     "New Meet Trail, the company brain for AI agents , from the team behind Nanonets . Explore Trail\nNanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\nAbout\n\nTo make machine learning as ubiquitous as databases.\n\nEvery company runs on databases. We believe every company will run on machine learning — not as a research project, but as the layer that reads documents, applies rules, and keeps systems of record up to date. That is what we are building.\n10,000+\ncustomers worldwide\n34%\nof Fortune 500 trust Nanonets\n1B+\ndocuments processed\nWhat we do\n\nAI agents for the work that happens inside documents.\n\nMost enterprise data lives in documents — invoices, purchase orders, bills of lading, EOBs, clinical notes, contracts. Getting that data into the systems that need it has always required people. Nanonets replaces that manual loop with agents that read, validate, route, and post — automatically.\nWe are not a general-purpose AI platform. We are purpose-built for document-heavy business processes: accounts payable, order management, logistics, healthcare revenue cycle, and the dozens of other workflows where teams spend hours each day moving data from one place to another.\nToday we serve 10,000+ customers across the globe — including 34% of Fortune 500 companies — processing over a billion documents a year.\nHow we think\n\n...\n\nSome rules conflict. Some situations need a call. We route those to a person — with context, not just a flag. The goal was never zero humans. It was never wasting a human on something a machine could handle.\nBacked by\nElevation Capital Y Combinator Accel SVAngel Avalon Ventures FundersClub Soma Capital\nWhere we are\n\nSan Francisco, CA.\n\nAddress\n2261 Market Street #4010, San Francisco, CA 94114\nEmail\ninfo@nanonets.com\nPhone\n+1 (650) 381-0077\nView open roles\n\nSee it run on your process.\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Trail: company brain for AI agents\n* Trail-code (open source)\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Free AI Tools\n* Customers\nGet in touch\n* +1 (650) 381-0077\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nLinkedIn X GitHub Hugging Face Y Combinator\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/?via=hachlyai.com",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "Nanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\n\nTurn your business processes into AI agents\n\nNanonets converts policies, procedures, systems, knowledge into AI agents that run your business. business processes.\nBook a demo\nGet started for free $50 free credits, no card required.\nUsed by 35% of the Fortune 500 and 10,000+ enterprises\nSchneider Electric\nVolkswagen\nMondelez\nProcter & Gamble\nRyanair\nNovo Nordisk\nRoche\nBayer\nUniPro Foodservice\nSchneider Electric\nVolkswagen\nMondelez\nProcter & Gamble\nRyanair\nNovo Nordisk\nRoche\nBayer\nUniPro Foodservice\nSchaeffler\nPublicis Groupe\nElli\nPhilip Morris International\nDr.\n\n...\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Customers\nGet in touch\n* +1 (650) 381-0077\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nanonets/__wBD0LasSQzeEtWg7pV8U0rKPJV0PKiYOQbwsCpHK2G8",
+    "title": "Nanonets - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website nanonets.com\nSocial X Facebook\nEmail ID *****@nanonets.com\nPhone Number +1 **********\nRegistered Address 2261 Market St, #4010, San Francisco, CA 94114, United States\nKey Metrics\nFounded Year\n2017\nLocation\nSan Francisco, United States\nStage\nSeries B\nTotal Funding\n$42M in 4 rounds\nLatest Funding Round\nSeries B, Mar 12, 2024, $*****\nPost Money Valuation\n$***** as on Mar 21, 2017\nInvestors\nAccel & 17 more\nRanked\n120 th among 8488 active competitors\nEmployee Count\n330 as on Sep 30, 2026\nSimilar Companies\nBox & 5704 more\nView Nanonets' full profile"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "New Meet Trail, the company brain for AI agents , from the team behind Nanonets . Explore Trail\nNanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\n\nTurn your business processes into AI agents\n\nNanonets converts policies, procedures, systems, knowledge into AI agents that run your business. business processes.\nBook a demo\nGet started for free $50 free credits, no card required.\n\n...\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Trail: company brain for AI agents\n* Trail-code (open source)\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Free AI Tools\n* Customers\nGet in touch\n* +1 (650) 381-0077\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nLinkedIn X GitHub Hugging Face Y Combinator\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/?r=dpm",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "New Meet Trail, the company brain for AI agents , from the team behind Nanonets . Explore Trail\nNanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\n\nTurn your business processes into AI agents\n\nNanonets converts policies, procedures, systems, knowledge into AI agents that run your business. business processes.\nBook a demo\nGet started for free $50 free credits, no card required."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/nanonets/",
+    "title": "Nanonets — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Companies / Nanonets\nNanonets logo N\nCOMPANY PROFILE\n\nNanonets\n\nExplore full profile ↗\nNanoNets is a platform to help developers build Machine Learning models\nSan Francisco, United States Founded 2017 AI\nValuation $100–250M Last recorded · 2024\nRevenue $10–50M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $10–50M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Nanonets and the history behind them.\n\nAbout Nanonets\n\nNanonets provides an AI-driven intelligent document processing platform that automates data extraction from unstructured documents, transforming them into actionable insights.\nThe company's technology is built on advanced Optical Character Recognition (OCR) and deep learning algorithms, enabling it to handle a wide variety of document types with high accuracy. The platform can be integrated into existing business systems through an API, allowing for seamless automation of document-based workflows.\nNanonets operates on a usage-based pricing model, offering different tiers based on the volume of documents processed and the level of support required. This flexible pricing structure makes the solution accessible to both small businesses and large enterprises across various industries, including finance, healthcare, and logistics.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nFounded 2017\nHeadquarters San Francisco, United States\nEmployees 322\nOpen positions 22\nDealroom signal 90.6 /100\nSector AI, Core AI, Robotic Process Automation, Safetytech Related, Generative AI, genAI Applications, Hard Tech, YC W17\nTechnology Artificial Intelligence, Hardware, Machine Learning, Deep Learning\nBusiness model Manufacturing, SaaS\nClient focus b2b\nLinks Website LinkedIn X\n\nKnowledge graph\n\nFounder mafia, market maps, research and news connected to this company by Dealroom\n\nFunding history\n\n4 recorded events\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n\n...\n\nNanonets website traffic\nLatest recorded traffic for Nanonets is 320K monthly website visits, up 10.3% over the last three months. Nanonets's team grew 14.2% over the past year.\nLatest monthly visits 320K 3-month web change +10.3% 1-year team growth +14.2%\nMonthly website visits Dec 2018–Jul 2026\nExplore monthly traffic history Track growth over time and compare with peers Book a demo →\nSummary metrics are public; monthly history is available with a demo Compare with peers →\n\nOpen positions\n\nOpenings linked to this company in Dealroom\nGTM Analyst Bengaluru, Karnataka, India · CSM & Support · Sep 5, 2026 ↗ AI Sales Engineer Bengaluru, Karnataka, India · Sales · Aug 26, 2026 ↗ Senior Software Engineer Bengaluru, Karnataka, India · Backend Development · Aug 26, 2026 ↗ Forward Deployed Engineer Bangalore Urban, Karnataka, India · Logistics · Aug 17, 2026 ↗ Director of Strategic Partnerships Palo Alto, CA · Human Resources · Aug 11, 2026 ↗ Deep Learning Engineer Bengaluru, Karnataka, India · Data Science & Engineering · Aug 1, 2026 ↗ Enterprise Account Executive San Francisco Bay Area · Sales · Jul 30, 2026 ↗ Product Generalist Bengaluru, Karnataka, India · Marketing & Communication · Jul 10, 2026 ↗\n8 distinct openings shown Explore hiring signals →\n\nSimilar companies\n\nClosest operating peers by Dealroom taxonomy\nCompany identity and context are open; selected comparison metrics preview what is available on the platform.\n* Company | Headquarters | Status | Employees | Total funding | Valuation\n* Indico Data Solutions Enterprise ai solution for unstructured content | Boston, United States | Operational | 76 | $53M | $110M\n\n...\n\nGlobal footprint\n\nWorkforce and web traffic by country\nWorkforce by country\n5 countries with team presence\n🇮🇳 India 64%\n🇺🇸 United States 33.8%\n🇫🇮 Finland 0.7%\n🇹🇷 Turkey 0.7%\n🇵🇱 Poland 0.7%\n5 countries shown\nDownload \"global-footprint\" chart as PNG PNG\n\nSee Nanonets’s full profile on Dealroom\n\nRequest a free trial to see the complete deal history, financials, people graph and growth signals.\nRequest a free trial\nTakes under a minute. Already use Dealroom? Log in .\nFrom the knowledge graph"
+    ]
+   },
+   {
+    "url": "https://inc42.com/company/nanonets/",
+    "title": "Nanonets — Funding, Revenue & Investors (2026) | Inc42",
+    "excerpts": [
+     "Nanonets\nExport\nOverview Funding Key People Latest News\n1. \n3. Enterprise Tech\n5. Horizontal SaaS\n7. Data & Intelligence\n9. Data Intelligence & Management\nNanonets\n\nNanonets - Company Profile & Overview\n\nExport\nPrivate\nPrivate\nSan Francisco, California, United States\n2017\nPrathamesh Juvatkar\nSarthak Jain\nPrathamesh Juvatkar\nSarthak Jain\nSan Francisco, California, United States\n2017\nExport\nFounded in 2017, Nanonets operates in Enterprise Tech industry. Initially focused on automating data entry tasks, the company has evolved to offer advanced AI models for various industries and applica... View more\nFunding stage:\nSeries B\nLast funding:\n11/03/2024\nTotal funding:\n$39.00 Mn+\nInvestors\nElevation Capital\n+16\nEmployee count:\n293\n+0.69%\nLast 90d\n293\n+0.69%\nLast 90d\nWeb traffic:\n327.76K\n327.76K\n-5.28%\nLast 30d\n-5.28%\nLast 30d\nGlassdoor Rating:\n4.20(56)\nOverview Funding Key People Latest News\n\nNanonets: Funding Overview\n\nView Funding Details\n\nNanonets Total Funding Over Time\n\nFunding Rounds\n\n* Announcement Date | Round Type | Investor Names | Funding raised | Funding Stage\n* 11 March 2024 | Series B - Nanonets | Elevation Capital, +2 More | $29.00 Mn | Growth Stage\n\n...\n\n### Who is the founder of Nanonets?\n\nNanonets was founded by Prathamesh Juvatkar, Sarthak Jain in 2017.\n\n...\n\n### What does Nanonets do?\n\nNanonets is an Enterprise Tech startup based out of San Francisco.\n\nDisclaimer\n\nInc42 Datalabs consolidates intelligence from public records, statutory filings, proprietary research, and vetted third‑party datasets. All information is provided as is—please run your own checks before acting on it. Inc42 Datalabs bears no responsibility for decisions or outcomes based on this data.\nQuick Links"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/nanonets",
+    "title": "NanoNets: Automatic Data Extraction | Y Combinator",
+    "excerpts": [
+     "NanoNets\nAutomatic Data Extraction\nWinter 2017\nActive\nDeveloper Tools SaaS B2B AI San Francisco\nCompany\nJobs 7\nNews\nnanonets.com\n\nAutomatic Data Extraction\n\nAI agents break where it matters most: when the details are buried in an invoice, a BoL, or a clinical document. Most agents guess. They hallucinate field values, apply rules inconsistently, and when something goes wrong, you can’t tell why or fix it without redoing the work yourself. Nanonets is built differently. Every extraction is traceable.\n\n...\n\nLatest News\nNanonets gets Accel’s backing to improve AI-based workflow automation | TechCrunch\nMar 12, 2024\nNanonets lands $10 million to expedite document processing with AI | VentureBeat\nFeb 16, 2022\nYC Photos\nCompany photo\nJobs at NanoNets\nView all jobs\nAccount Executive - US\nPalo Alto, CA, US / Remote (Palo Alto, CA, US)\n$100K - $120K\n0.25%\n3+ years\nApply Now ›\nAccount Manager (Customer Success)\nPalo Alto, CA, US / Remote (San Francisco, CA, US)\n$80K - $140K\n3+ years\nApply Now ›\nSales Engineer\nPalo Alto, CA, US\n$90K - $140K\n1+ years\nApply Now ›\nVP of AI\nPalo Alto, CA, US / Remote (Palo Alto, CA, US)\n$240K - $300K\n3+ years\nApply Now ›\nSenior Deep Learning Engineer\nBengaluru, KA, IN / Bengaluru, Karnataka, IN\n₹40 - ₹65 INR\n3+ years\nApply Now ›\nNanoNets\nNanoNets\nFounded: 2017\nBatch: Winter 2017\nTeam Size: 102\nStatus: Active\nLocation: San Francisco\nPrimary Partner: Gustaf Alstromer\n  X (Twitter) logo"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/nanonets",
+    "title": "NanoNets — Company Profile & Funding (2026) | Indexed.vc",
+    "excerpts": [
+     "3. › NanoNets\n\nNanoNets\n\nAutomatic Data Extraction\nSave\nFollow\nNanoNets is an artificial intelligence company in San Francisco, United States, founded in 2017. It has raised $39.0M across 3 rounds, most recently a $29.0M Series B in March 2024.\nArtificial Intelligence Developer Tools SaaS\nYC W17\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 51–200\nFounded 2017\nBusiness Model B2B\nWebsite nanonets.com\nTotal Funding $39.0M\nLast Round $29.0M Series B Mar 2024\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 3 funding rounds and 3 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nNanonets is an AI-driven solution that automates document processing and data extraction workflows. Leveraging advanced Optical Character Recognition (OCR) and deep learning models, Nanonets helps companies automate document-heavy business processes like accounts payable, order processing and insurance underwriting. Nanonets processes unstructured documents such as invoices, receipts, purchase orders, contracts, claims, and forms and converts them into structured output.\nLinkedIn X (Twitter) GitHub\n\nFunding History\n\nData from Indexed.vc · Updated November 11, 2026 · Cite\nSeries B Series B Mar 2024\n$29.0M\nMar 2024"
+    ]
+   }
+  ],
+  "decision_id": "decisions_598a272dc89f1112b3d72fe651be9337"
+ }
+}

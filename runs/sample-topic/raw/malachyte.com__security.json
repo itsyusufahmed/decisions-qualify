@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Malachyte",
+  "website": "https://malachyte.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Malachyte",
+   "website": "https://malachyte.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.488,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9447659375895197
+   }
+  },
+  "usage": {
+   "input_tokens": 4351,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.malachyte.com/data-processing-agreement",
+    "title": "Data Processing Agreement | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\n\nData Processing Agreement\n\nLast Updated: April 2024\nThis Data Processing Agreement and its Annexes (\"DPA\") is incorporated into and forms part of the Terms of Service (the \"Agreement\") between (\"Customer\" \"you,\" or \"your\") and Malachyte, Inc. (\"Malachyte\" \"we,\" \"our,\" or \"us\") (each, a \"Party\" and collectively, the \"Parties\").\nThis DPA reflects the parties' agreement with respect to the Processing of Personal Data by us as a Processor on your behalf. In case of any conflict or inconsistency between this DPA and the Agreement, this DPA will take precedence over other terms in the Agreement to the extent of such conflict or inconsistency. We update these terms from time to time.\n\n...\n\nLIST OF PARTIES\n\nData Controller:\n* Name: The entity identified as the \"Customer\" in the Agreement.\n* Address: Customer address as specified in the applicable Agreement\n* Contact person's name, position and contact details: The contact details associated with Customer's account, or otherwise specified in the Agreement.\nData Processor:\n* Name: Malachyte, Inc\n* Address: Malachyte address as set out in the Agreement\n\n...\n\nANNEX B - TECHNICAL AND ORGANISATIONAL SECURITY MEASURES\n\nInformation Security Program:\nMalachyte maintains a comprehensive security program that (a) ensures that all customer data systems are designed and developed in accordance with industry-standard security practices, (b) minimizes security risk for systems and processes involving customer data, (c) enables secure internal processes for product development, testing, maintenance and reliability through risk assessment and testing.\nAccess Control:\nLogical: All customer data stored on Malachyte infrastructure is stored in isolated multi-tenant architecture with industry-standard security controls implemented across technology layers. Customers may only access or operate on data within their tenant. Malachyte employee access to such environments is strictly controlled via change management processes, secure access methods, least-privilege model of permission grants, monitoring and periodic removal of such access when no longer required. Customers do not have access to the underlying infrastructure powering their tenant.\nPhysical: All customer data processed by Malachyte is stored on cloud infrastructure physically owned by Google Cloud Platform (GCP). These systems have comprehensive logical and physical security controls implemented in accordance with standards such as NIST 800-53, SOC-2 Type-II, ISO-27001, among others. Malachyte has reviewed GCP's controls and security posture as part of vendor risk management.\nAuthentication:\nCustomer access to Malachyte's products are maintained via a uniform password policy implementation whose storage and validation details are maintained within the context of the isolated customer environment.\n\n...\n\nANNEX C - List of Malachyte's Subprocessors\n\n* Name | Nature of Processing | Territory(ies)\n* Google Cloud Platform (Google LLC and its affiliates) | Cloud hosting, storage, networking, and related infrastructure services used to process and store personal data for provision of the services | United States\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/technology",
+    "title": "Technology | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\nThe Intelligence Layer for Modern Commerce\n\nHow Malachyte works\n\nThe Intelligence Layer for Modern Commerce\n\nHow Malachyte works\n\nOur Vector AI turns every click, hover, search, and scroll into a live behavior intelligence model, so every experience adapts in real time.\nContinuous learning ensures that your users get the best possible results for every visit on every surface.\nBook a Demo\nHow It Works\n\n...\n\nThe same way that an LLM suggests the next most likely word, Malachyte's Vector AI suggests the next most likely behavior. Just three steps, repeating in real-time while a shopper is on your site.\n1. 1\n\nCapture\n\nEvery interaction is a signal.\nEvery click, search, hover, scroll, and add-to-cart reaches Malachyte the moment it happens.\n2. 2\n\nUnderstand\n\n...\n\nWhat a shopper, and shoppers like them, have done over time: repeat behaviors, preferences, and product relationships.\nThese combine into a single, continuously updating Vector AI profile, giving Malachyte both speed and context that continues to amplify performance over time.\nIntegration & Data Architecture\n\nFast to Deploy.\n\nBuilt for Privacy.\nMalachyte runs entirely on first-party behavioral data — no third-party cookies, no personal information required. Set-up is fast: visual transformer technology eliminates the need for manual tagging.\n\nPlug-and-Play\n\nDeployment\nDesigned for rapid integration with platforms like Shopify and modern commerce stacks.\nIntegration Timeline\nSet-up Visual transformer technology eliminates need for manual tagging\nDays Initial signal capture & baseline relevance\n2 Weeks Full experience rollout\n4–6 Weeks Measurable performance lift\n\nPrivacy-First\n\nby Design\nNo Third-Party Cookies\nCompliant with GDPR and evolving privacy standards\nNo PII Usage\nWorks with your existing data, no external enrichment\nPlug-and-Play Deployment\nRapid integration with Shopify and other modern commerce stacks\nSOC II – Type 1 certified\nCompounding Intelligence\n\n...\n\nThis creates a compounding learning loop where performance improves automatically, without relying on manual rule updates. The same loop that powers MiQ today becomes the foundation for GiQ's predictive and autonomous capabilities.\n\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved.\n* Terms of Use\n* Privacy Policy\n* Disclosure Policy\n* Data Processing Agreement"
+    ]
+   },
+   {
+    "url": "https://agenccy.ai/catalogue/malachyte",
+    "title": "Malachyte — Marketing & sales AI company profile | AGENCCY",
+    "excerpts": [
+     "description: AI personalization for real-time e-commerce recommendations. Used by Simon and BRUNT Workwear. Integrates with Shopify, modern commerce stacks. United States. title: Malachyte — Marketing & sales AI company profile\n\nCompany profile\n\nMalachyte\n\nAI personalization for real-time e-commerce recommendations.\nmalachyte.com ↗Profile compiled September 202610 source pages read\n* Category\n* Marketing & sales AI\n* Headquarters\n* United States\n* Sells to\n* Mid-market\n* Business model\n* Not stated\n* Deployment\n* Cloud / SaaS\n* Pricing\n* Not published\n* Builds own models\n* Yes\n* Modalities\n* Tabular\n\nWhat Malachyte does\n\nMalachyte provides an AI personalization platform for e-commerce that delivers continuous personalization based on shopper intent and preference. Its Vector AI technology builds a live behavior intelligence model from every click, hover, search, and scroll, adapting the shopping experience in real time. The system captures user interactions, converts them into a constantly updating Vector AI profile of intent and preferences, and uses visual transformer technology to map and rank product catalogs to user preferences. Malachyte's behavior intelligence model combines short-term and long-term signals to provide speed and context, amplifying performance over time. It is designed for rapid, privacy-first deployment, running on first-party behavioral data without third-party cookies or PII, and is SOC II – Type 1 certified. The platform continuously learns and improves with every interaction, sharpening intent reading, product ranking, and recommendation serving without manual rule updates.\n\nKey capabilities\n\n* Vector AI\n* Live behavior intelligence model\n* Continuous learning\n* Real-time adaptation\n* Visual transformer technology\n* Cold start personalization\n\n...\n\nAI approach\n\nMalachyte uses \"Vector AI\" and \"visual transformer technology\" to build live behavior intelligence models for real-time e-commerce personalization. It captures every interaction (click, hover, search, scroll, add-to-cart) to create a constantly updating profile of shopper intent and preferences. This allows for continuous learning, dynamic updates, and multi-surface personalization, leveraging both short-term and long-term signals. The system is designed to improve automatically with every interaction.\nTech named: Vector AI, visual transformer technology, LLM (analogy), behavior intelligence model\n\nIndustries served\n\n* Retail\n* E-commerce\n\nWhat it says sets it apart\n\n* Real-time user vector personalization\n* Building a live profile for every visitor from the first click, without login or history\n* Vector AI represents each shopper as a live, evolving snapshot of behavior and intent\n* Combines short-term and long-term signals for speed and context\n\n...\n\nFunding rounds we track\n\n$10MSeed 2026-08-18 saasrise.com ↗\nBessemer Venture Partners, Gradient Ventures, Harpoon Ventures\nFrom the AI funding tracker — rounds as reported by the linked publications.\nThis profile was compiled from Malachyte 's own public pages in September 2026 and reflects what the company states about itself — not an endorsement or an independent audit of those claims. Facts are extracted with AI and filtered by an automated check that drops any named product, customer or certification missing from the source pages. Full method. Something out of date? Tell us.\nIntegrations\nShopify · modern commerce stacks\nNamed customers\nSimon · BRUNT Workwear · FUN.com · Jordan Craig\nCompliance & certifications\nGDPR · SOC II – Type 1 certified\nMore in Marketing & sales AI\n\n...\n\nAll marketing & sales ai →\n{\"@context\":\"schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"agenccy.ai/catalogue/malachyte/\",\"url\":\"agenccy.ai/catalogue/malachyte/\",\"name\":\"Malachyte — Marketing & sales AI company profile\",\"description\":\"AI personalization for real-time e-commerce recommendations.\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"AI News Today\",\"url\":\"agenccy.ai\"},\"dateModified\":\"2026-09-16 14:42:50.460557+00\",\"about\":{\"@type\":\"Organization\",\"name\":\"Malachyte\",\"url\":\"malachyte.com\",\"description\":\"AI personalization for real-time e-commerce recommendations.\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"United States\"}}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"agenccy.ai/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Catalogue\",\"item\":\"agenccy.ai/catalogue/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Malachyte\"}]}]}"
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/disclosure",
+    "title": "Vulnerability Disclosure Policy - Malachyte",
+    "excerpts": [
+     "Vulnerability Disclosure Policy\n\nLast Updated: August 2025\nWe care about the security of our website, our customers, and their data. If you believe you have found a security vulnerability in our systems, we want to hear from you.\nPlease email security issues to: hello@malachyte.com . Include as much detail as possible including screenshots, URLs, parameters, request-response dumps, etc.\n1. \n\nWHAT WE EXPECT OF YOU:\n\n* Act in good faith to avoid privacy violations, destruction of data, or interruption of our services;\n* Do not access, modify, or delete data that is not your own;\n* Do not publicly disclose the issue before we have had a reasonable time to investigate and fix it;\n* Keep your testing within scope.\n1. \n\nOUT OF SCOPE\n\nThe following are not considered security vulnerabilities and are out of scope for this policy:\n* Spam or social engineering;\n* Denial-of-Service (DoS) attacks;\n* Vulnerabilities in third-party services not controlled by us.\n1. \n\nOUR COMMITMENT\n\nAs long as you stay within scope and adhere to the terms of this policy, we will not take legal action against individuals who discover and report security issues to us in good faith. We will work with you to understand and resolve the issue quickly and will keep you informed of our progress.\n1."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/?source=himalayas.app",
+    "title": "Malachyte — Continuous personalization based on shopper intent and preference",
+    "excerpts": [
+     "Malachyte raises $10M seed round backed by Bessemer Venture Partners Gradient Ventures Harpoon Ventures Read more here\nProduct\nPilot Program\nCompany\nResources\nMalachyte\nMercado Libre\nFUN.com\nBRUNT Workwear\nJordan Craig\nSimon\nCustomer Testimonials\nEmilee Walch VP of Digital Product, BRUNT Workwear BRUNT Workwear “We went from guessing what customers might want to showing them exactly what made sense in the moment — and add-to-cart jumped.”\n\n...\n\nCurious where you land?\n\nSee exactly where your search, recs, and merchandising break down for a shopper who’s never seen your site before.\nGet your Free Audit\nView All Case Studies\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved.\n* Terms of Use\n* Privacy Policy\n* Disclosure Policy\n* Data Processing Agreement"
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/",
+    "title": "Malachyte — Continuous personalization based on shopper intent and preference",
+    "excerpts": [
+     "Malachyte raises $10M seed round backed by Bessemer Venture Partners Gradient Ventures Harpoon Ventures Read more here\nProduct\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nAbstract shape\nAbstract shape\nAbstract shape\n\nProactive personalization before the first click\n\nImprove revenue per visitor with behavior intelligence that continuously adapts to shopper intent. No sign-in, no cookies required.\n\n...\n\nUnlike tools that reset every visit, Malachyte compounds value over time. Each interaction improves understanding across similar shoppers — accelerating ROI month after month.\n1\nMore engagement\nVisitors interact with more relevant experiences\n2\nDeeper understanding\nAdaptive User Profiles learn across users\n3\nBetter recommendations\nAccuracy improves conversion\n4\nCompounding value\nRPV rises while CAC stays flat\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved.\n* Terms of Use"
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/disclosure-policy",
+    "title": "Vulnerability Disclosure Policy | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\n\nVulnerability Disclosure Policy\n\nLast Updated: August 2025\nWe care about the security of our website, our customers, and their data. If you believe you have found a security vulnerability in our systems, we want to hear from you. You must be able to demonstrate meaningful security impact. Informational and theoretical cases such as missing headers without impact will be considered invalid.\nPlease email security issues to: hello@malachyte.com . Include as much detail as possible including screenshots, URLs, parameters, request-response dumps, etc.\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/about",
+    "title": "About Us | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nA New Era of Ecommerce Intelligence\n\nRethinking How Commerce\n\nDecisions Are Made\n\nMalachyte helps retailers align product discovery with business strategy by transforming search, recommendations, and merchandising into a unified intelligence layer for commerce\n\nAbstract shape\nAbstract shape\nAbstract shape\nA New Era of Ecommerce Intelligence\n\n...\n\nIndividualize.\nBook a demo\nMalachyte\nFollow us on\n1460 Broadway, 12th Floor New York, NY 10036\n\nProduct\n\n* Overview\n* Technology\n* Pilot Program\n\nResources\n\n* Blog\n* Case Studies\n\nCompany\n\n* About Us\n* Careers\n* Events\n\nLegal\n\n* Terms of Use\n* Privacy Policy\n* Disclosure Policy\n* Data Processing Agreement\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://docs.malachyte.com/",
+    "title": "Introduction - Malachyte",
+    "excerpts": [
+     "Malachyte docs Malachyte docs\nSearch\n⌘ K\nIntroduction\nGet Started\nWhat is Malachyte\nShopify\nHeadless Click Tracking\nMalachyte Portal\nOverview Portal Basics Brands & Subdomains\nRecommend\nSearch\nPages\nGuides\nPerformance & Analytics\nReference\nGlossary\nGitHub\nMalachyte Docs\n\nIntroduction\n\nWelcome to Malachyte Docs\nThese docs cover everything needed to set up, use, and grow with Malachyte. From onboarding guides to in-depth technical references, these docs are here to help client teams work faster and smarter.\n### Install Malachyte directly in a Shopify store A step-by-step guide to integrate Malachyte and Shopify. ### Integrate Malachyte with a headless system Step-by-step guides to set up Malachyte with a headless storefront. ### Get started with Malachyte Recommend Create custom recommendation carousels throughout the site. ### Get started with Malachyte Search Set up a dynamic search experience that personalizes to shopper inputs and context. ### Get started with Malachyte Pages Control how products are ranked, filtered, and merchandised on collection pages."
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/malachyte",
+    "title": "Malachyte | LinkedIn",
+    "excerpts": [
+     "Malachyte’s cover photo\n\nMalachyte\n\nSoftware Development\n\nNew York, NY 688 followers\n\nMalachyte is the first Ecommerce AI Platform that adapts in real time, responding to consumer behavior instantly\n\nFollow\n* Discover all 16 employees\n* Report this company\n\nAbout us\n\nMalachyte is a transformational personalization solution designed to proactively adapt every online experience to shoppers in real time, leveraging instant and continuous learning to hit the optimal engagement sweet spot, while future-proofing brands for the attention economy. Built by former Spotify and Google experts, Malachyte’s Modular Intelligence Engine is trailblazing the next era of AI tools to help brands identify, understand, and engage their customers with unprecedented precision. Our goal is to make the latest AI technologies accessible to everyone, regardless of industry or organization. We strive to simplify how AI tools are adopted, to empower businesses to easily adapt to market changes and anticipate customer needs. By helping organizations use AI to improve how they handle data and interact with customers, we support them in boosting efficiency and driving growth and innovation. Launch - Fall 2025 Specialties: Personalization, AI Search, Product Discovery, SaaS, Customer Experience, Guided Selling, Product Discovery and Recommendations.\nWebsite malachyte.com\nExternal link for Malachyte\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters New York, NY\nType Privately Held\n\nLocations\n\n* Primary\n42-51 Hunter St\nNew York, NY 11101, US\nGet directions\n\nEmployees at Malachyte\n\n* ### Alexander Khan\n* ### Vicki Boykis\n* ### Elizabeth Reid"
+    ]
+   }
+  ],
+  "decision_id": "decisions_8afafe47a9c0cb0a552ec5e8242086eb"
+ }
+}

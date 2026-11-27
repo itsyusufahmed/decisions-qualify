@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "AmplifAI",
+  "website": "https://amplifai.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "AmplifAI",
+   "website": "https://amplifai.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.586,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9993350728367308
+   }
+  },
+  "usage": {
+   "input_tokens": 2614,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.amplifai.com/trust-security-compliance",
+    "title": "Trust, Security, Compliance | AmplifAI",
+    "excerpts": [
+     "Cloud-first with options for on-premise or private cloud deployments. Run AmplifAI within your own FedRAMP-authorized Azure environment or secure banking infrastructure.\n\nCompliance & Certifications\n\nCertified for the standards that matter\nAmplifAI maintains critical industry certifications, meeting the rigorous standards required by highly regulated industries including healthcare and finance.\n* SOC 2 TYPE 2 AICPA Compliant\n* International Organization for Standardization ISO 27001 Compliant\n* AmplifAI is HIPAA Compliant\n* AmplifAI is PCI Security Standards Council Compliant\n* AmplifAI is GDPR Compliant\n* AmplifAI is ARC-AMPE Compliant\n\nARC-AMPE Risk Assessment\n\n...\n\nSovereign AI Architecture: Where does the conversation data AmplifAI collects go?\n\nAmplifAI is deployed in a secure, client-segregated cloud architecture built on Microsoft Azure infrastructure."
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/solutions/ai-agent-management-software",
+    "title": "AI Agent Management Software | AI Agent Governance & Quality Management | AmplifAI",
+    "excerpts": [
+     "implementation.\n\n...\n\n### Is AmplifAI Secure and Compliant for Enterprise AI Agent Data?\nAmplifAI maintains SOC 2 Type II compliance, encrypts data in transit and at rest, and auto-redacts PII, PHI, and PCI data from all transcripts before storage. Customer data lives in dedicated Microsoft Azure accounts under role-based access controls. For full details on security posture and compliance frameworks, visit our Trust and Compliance page. ### How Does AmplifAI Improve Our AI Agents Beyond Monitoring Them?\n\n...\n\nBuilt on Microsoft Azure and working with AWS and GCP, it can be deployed inside your cloud infrastructure, with data region-locked to specific geographic locations.\nSOC 2 Type 2, AICPA"
+    ]
+   },
+   {
+    "url": "https://email.amplifai.com/hubfs/2026%20Assets/Solution%20Guides%20-%202026/AmplifAI%20Solution%20Guide%20-%20Platform%20Overview.pdf",
+    "title": "AmplifAI Solution Guide — Platform Overview",
+    "excerpts": [
+     "0 3 · T H E H A N D O F F M E A S U R E D\nThe handoff between AI agents and live\nteams is scored on preserved context,\ncustomer repetition and transfer friction,\nwith transfer rates tracked by contact type,\nreason and outcome.\n0 4 · F I X E S R O U T E D T O O W N E R S\nFindings route to the remediation each\nworkforce needs: coaching for people, and\n\n...\n\nThe two-page AI Governance and Controls Brief answers twelve common review questions.\nA M P L I FA I P L AT F O R M OV E R V I E W B AC K TO C O N T E N T S 1 0 / 1 1\nAccuracy.\n\n...\n\npermissions, and logged evaluations, recommendations, user actions and configuration\nchanges.\nCertifications. SOC 2 Type II, ISO 27001 and PCI DSS, with compliance programs for\nHIPAA, GDPR and CCPA.\n1 1 S E C T I O N 0 9 · R E S U LT S A N D N E X T S T E P S\n\nPublished results, and where to start.\n\nResults from individual published AmplifAI customer stories, names withheld."
+    ]
+   },
+   {
+    "url": "https://debttechindex.com/vendors/amplifai",
+    "title": "AmplifAI: 1 sourced record | DebtTechIndex",
+    "excerpts": [
+     "Claim this page\nA\nVendor\n\nAmplifAI\n\nAmplifAI has 1 published product record on DebtTechIndex, in QA and conversation analytics . Every fact below is taken from the company's own pages unless its source line names another site. Listing is free and the company can claim this page.\nCompany source: amplifai.com\nAt a glance\nRecords 1\nCategories 1\nRecorded confidence high\nOpen amplifai.com Claim this page\n\nAmplifAI: price, owner, compliance\n\n...\n\nCompliance it states 1 of the 4 compliance questions this shelf asks is answered on its own pages: Names a security audit or certification it holds: SOC 2 Type II, PCI DSS, ISO 27001 or HIPAA: \"AmplifAI is SOC 2 Type II certified, ISO 27001 certified, and fully self-compliant with HIPAA, PCI DSS, and GDPR.\" Source: amplifai.com · Read: November 4, 2026"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/solutions/call-center-data-integration",
+    "title": "Call Center Data Integration | AI-Ready Infrastructure for QA, CX & Coaching | AmplifAI",
+    "excerpts": [
+     "### What industries does AmplifAI support?\nAmplifAI powers contact centers running frontline customer-facing teams and AI agents in any industry. AmplifAI configures automated QA/QM, coaching, performance management, and CX intelligence to match each organization's data environment, compliance requirements, and business objectives during implementation.\n\n...\n\n### Is AmplifAI data integration secure and compliant?\nAmplifAI maintains SOC 2 Type II compliance, encrypts data in transit and at rest, stores data in dedicated Microsoft Azure accounts with role-based access controls, and auto-redacts sensitive data from transcripts. For full details, visit the Trust and Compliance page.\n\nWhy AmplifAI for Data Integration\n\n...\n\nSOC 2 Type 2, AICPA\nISO 27001 compliant\nHIPAA compliant\nPCI compliant\nGDPR compliant\nARC-AMPE compliant\n\nAutomatic PII redaction"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/solutions/call-center-quality-assurance-software",
+    "title": "Call Center Quality Assurance Software | Auto QA and Quality Management | AmplifAI",
+    "excerpts": [
+     "AmplifAI ingests interaction data from any source in your existing tech stack, scoring each channel on the scorecard variant built for it. ### What Industries Does AmplifAI Support?\nAmplifAI powers contact centers across every industry with frontline customer-facing teams and AI agents.\n\n...\n\n### Is AmplifAI Quality Assurance Compliant for Regulated Industries?\nAmplifAI maintains SOC 2 Type II compliance, encrypts data in transit and at rest, and auto-redacts PII, PHI, and PCI data from transcripts before storage. For full details on security posture, certifications, and compliance frameworks, visit the Trust and Compliance page.\n\n...\n\nBuilt on Microsoft Azure and working with AWS and GCP, it can be deployed inside your cloud infrastructure, with data region-locked to specific geographic locations.\nSOC 2 Type 2, AICPA\nISO 27001 compliant\nHIPAA compliant\nPCI compliant\nGDPR compliant\nARC-AMPE compliant\n\nAutomatic PII redaction"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/",
+    "title": "Contact Center AI Platform | CX Management, Performance Management, QA and Coaching | AmplifAI",
+    "excerpts": [
+     "Read the announcement\nCCW Excellence Awards 2026 Winner, Automation Solution of the Year\n\nTrust, Security, and Compliance\n\n...\n\nAmplifAI runs on internally hosted LLMs, so your data never touches public APIs and is never used to train models for other customers.\n\n...\n\nBuilt on Microsoft Azure and working with AWS and GCP, it can be deployed inside your cloud infrastructure, with data region-locked to specific geographic locations.\nSOC 2 Type 2, AICPA\nISO 27001 compliant\nHIPAA compliant\nPCI compliant\nGDPR compliant\nARC-AMPE compliant\n\nAutomatic PII redaction\n\nSSNs, credit card numbers, birth dates, and health information are redacted automatically before AI processing."
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/industries/bpos-and-outsourcing",
+    "title": "Contact Center AI for BPOs and Outsourcers | AmplifAI",
+    "excerpts": [
+     "Frequently Asked Questions\n\nHow Does AmplifAI Pricing Work for BPOs?\n\nAmplifAI offers BPO-specific pricing that reflects the margin realities of outsourced contact centers.\n\n...\n\nEnterprise clients receive standardized reporting and outcome visibility through QBR-ready dashboards without direct management access to individual agent evaluations or coaching sessions.\n\n...\n\n### Is AmplifAI Secure and Compliant for BPO Environments?\nAmplifAI maintains SOC 2 Type II compliance, encrypts data in transit and at rest, and supports role-based access controls across your entire organization. AmplifAI supports data residency configurations and ensures client data never crosses program boundaries. For full details on security posture, certifications, and compliance frameworks, visit our Trust and Compliance page. ### How Long Does AmplifAI Implementation Take for BPOs?"
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/amplfiai-solutions-inc-amplifai-bot",
+    "title": "Application Information for AmplifAI BOT by Amplfiai Solutions Inc - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "<Publisher Attestation: The information on this page is based on a self-assessment report provided by the app developer on the security, compliance, and data handling practices followed by this app. Microsoft makes no guarantees regarding the accuracy of the information.> Last updated by the developer on: May 2, 2024\n\n...\n\n* App name | AmplifAI BOT\n* ID | WA200006914\n* Office 365 clients supported | Microsoft Teams\n* Partner company name | Amplfiai Solutions Inc\n* Company's website | https://www.amplifai.com\n\n...\n\n* Does the app comply with Service Organization Controls (SOC 1)? | Yes\n* Most recent SOC1 certification date | 2023-11-30\n* Does the app comply with Service Organization Controls (SOC 2)? | Yes\n* Which SOC 2 certification did you achieve? | type2\n* Most recent SOC2 certification date | 2023-11-30\n* Does the app comply with Service Organization Controls (SOC 3)? | Yes"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/solutions/call-center-performance-management-software",
+    "title": "Call Center Performance Management Software | AmplifAI",
+    "excerpts": [
+     "saved by a top 5 US financial services company with AI coaching, in one pilot\napp.amplifai.com/team-leader-dashboard SL\n\n...\n\nAmplifAI replaces separate point solutions for performance analytics, quality management, coaching, gamification, and speech analytics with one system running on a unified data foundation across QA, WFM, CRM, and CCaaS.\n\n...\n\n### Is AmplifAI secure and compliant for performance and customer data?\nYes, AmplifAI maintains SOC 2 Type II compliance, encrypts data in transit and at rest, and enforces role-based access controls across performance, quality, and coaching data. AmplifAI handles PII and access to the standards regulated industries like healthcare and financial services require. For full details, visit the AmplifAI Trust and Compliance page."
+    ]
+   }
+  ],
+  "decision_id": "decisions_7c62b64f343a3d9c2815b6a2dbc90e92"
+ }
+}

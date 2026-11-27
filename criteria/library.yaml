@@ -1,0 +1,467 @@
+# Criteria library. Generic GTM qualification criteria, each rendered into one Decisions question.
+#
+# kind: predicate    -> true / false / unknown descriptions. Renders as choice (gate), noul (trigger), score (soft).
+#       categorical  -> options (key: description); unknown is added to gates if missing. ordered: true allows soft use.
+#       scale        -> ordered levels, lowest first. Soft by default; gate/trigger with min_level.
+# Placeholders filled from the ICP: {today} (run date, always available), {since}, {industry}, {tool}, {country}.
+# after_date: "{since}" asks the API to prefer sources published on or after that date; such questions go in their
+#       own request because the setting applies to the whole call. An ICP can switch it off (use_after_date: false).
+# evidence: the kind of page that answers it. layout: topic sends one request per evidence tag, so questions that
+#       read the same pages (both hiring questions, say) share one retrieval and the rest do not compete with them.
+# tested: how the wording behaved on the 120-company sample (see the README). Criteria without a truth table carry
+#       only what the run showed about abstention and refusals.
+
+criteria:
+
+  # ---- firmographics -------------------------------------------------------------------------------------------
+
+  hq_country:
+    kind: categorical
+    evidence: firmographics
+    question: >-
+      In which country is the company's headquarters, as the company itself states it on its website
+      (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first.
+    options:
+      united_states: Headquarters in the United States.
+      canada: Headquarters in Canada.
+      united_kingdom: Headquarters in the United Kingdom.
+      germany: Headquarters in Germany.
+      france: Headquarters in France.
+      netherlands: Headquarters in the Netherlands.
+      israel: Headquarters in Israel.
+      india: Headquarters in India.
+      australia: Headquarters in Australia.
+      singapore: Headquarters in Singapore.
+      other: Headquarters in a country not listed above.
+      unknown: The evidence does not establish the headquarters country.
+    tested: >-
+      120-company sample, as a gate: 99% of asserted answers right (113/114), 96% asserted at the 0.8 floor, 0 wrong of 108 at 0.9; library probe, 20 companies as a gate: 1 of 20 unknown at the floor, no refusals
+
+  employee_band:
+    kind: categorical
+    evidence: firmographics
+    ordered: true
+    question: >-
+      How many employees does the company have today, by the employee count shown on its LinkedIn company page,
+      or by the company's own statement if there is none? Count employees, not followers or customers.
+    options:
+      "1_50": 1 to 50 employees.
+      "51_200": 51 to 200 employees.
+      "201_1000": 201 to 1,000 employees.
+      "1001_plus": More than 1,000 employees.
+      unknown: The evidence does not establish the employee count.
+    tested: >-
+      120-company sample, as a gate: 97% of asserted answers right (96/99), 83% asserted at the 0.8 floor, 2 wrong of 78 at 0.9; library probe, 20 companies as a gate: 1 of 20 unknown at the floor, no refusals
+
+  company_type:
+    kind: categorical
+    evidence: firmographics
+    question: >-
+      What is the company's ownership status today?
+    options:
+      independent_private: An independent, privately held company (venture-backed or bootstrapped).
+      public: Publicly listed on a stock exchange.
+      subsidiary: Acquired by or operating as a subsidiary or division of another company.
+      nonprofit_or_public_sector: A nonprofit, foundation, university or government body.
+      unknown: The evidence does not establish the ownership status.
+    tested: >-
+      library probe, 20 companies as a gate: 2 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  funding_stage:
+    kind: categorical
+    evidence: funding
+    ordered: true
+    question: >-
+      What is the stage of the company's most recent announced funding round, per a dated announcement, press
+      report or funding-database entry?
+    options:
+      none_or_bootstrapped: No outside funding is on record, or the company describes itself as bootstrapped.
+      pre_seed_or_seed: The most recent round was pre-seed, seed or an angel round.
+      series_a: The most recent round was a Series A.
+      series_b: The most recent round was a Series B.
+      series_c_or_later: The most recent round was Series C or later, growth equity, or private equity.
+      unknown: The evidence does not establish the funding history.
+    tested: >-
+      library probe, 20 companies as a gate: 1 of 20 unknown at the floor, no refusals
+
+  primary_offering:
+    kind: categorical
+    evidence: firmographics
+    question: >-
+      What does the company primarily sell, by its own description of its product or service?
+    options:
+      software: Software delivered as a product or subscription (SaaS, platform, API, app).
+      services: Consulting, agency, outsourcing, staffing or other professional services as the main offering.
+      marketplace: A marketplace or network that matches two sides and earns on transactions.
+      hardware_or_devices: Physical products, devices or equipment, with or without software.
+      other: Something not covered by the options above.
+      unknown: The evidence does not establish what the company sells.
+    tested: >-
+      library probe, 20 companies as a gate: 1 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  raised_since:
+    kind: predicate
+    evidence: funding
+    after_date: "{since}"
+    question: >-
+      Has the company announced a funding round dated on or after {since}, per a dated announcement, press
+      report or funding-database entry? Today is {today}.
+    "true": A dated announcement, press report or funding-database entry shows a round on or after {since}.
+    "false": The most recent round on record is dated before {since}, or the company has no outside funding.
+    unknown: No funding history can be found either way.
+    tested: >-
+      120-company sample, as a trigger: 94% of asserted answers right (98/104), 88% asserted at the 0.8 floor, 6 wrong of 96 at 0.9; library probe, 20 companies as a gate: 2 of 20 unknown at the floor, no refusals
+
+  independent_operating:
+    kind: predicate
+    evidence: firmographics
+    question: >-
+      Is the company an independent, operating business today: not acquired or merged into another company,
+      not shut down, and not dormant?
+    "true": The company operates under its own name with no announced acquisition, merger or shutdown.
+    "false": The company has announced it was acquired, merged, shut down, or its site says it has ceased operating.
+    unknown: The evidence does not establish the company's current status.
+    tested: >-
+      library probe, 20 companies as a gate: 1 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  # ---- hiring (live facts; the answer can change from day to day) ---------------------------------------------
+
+  hiring_sales_now:
+    kind: predicate
+    evidence: careers
+    question: >-
+      Is a posting live today ({today}) on the company's own careers page or job board (Ashby, Greenhouse, Lever,
+      Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development
+      Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales,
+      and Partnerships titles do not count.
+    "true": The company's own careers page or job board lists a live posting with one of those titles.
+    "false": >-
+      The careers page or job board is open and lists roles but none has one of those titles, or it says there
+      are no openings.
+    unknown: No careers page or job board can be found, or it cannot be read.
+    tested: >-
+      120-company sample, as a trigger: 83% of asserted answers right (60/72), 61% asserted at the 0.8 floor, 3 wrong of 41 at 0.9; library probe, 20 companies as a gate: 15 of 20 unknown at the floor, no refusals; live fact; as a noul trigger it returned a confident no on postings a same-day board read found live (see README)
+
+  hiring_ai_ml_now:
+    kind: predicate
+    evidence: careers
+    question: >-
+      Is a posting live today ({today}) on the company's own careers page or job board with AI, ML, Machine Learning,
+      Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer,
+      Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.
+    "true": The company's own careers page or job board lists a live posting with one of those terms in its title.
+    "false": >-
+      The careers page or job board is open and lists roles but none has one of those terms in its title, or it
+      says there are no openings.
+    unknown: No careers page or job board can be found, or it cannot be read.
+    tested: >-
+      120-company sample, as a soft: 89% of asserted answers right (70/79), 69% asserted at the 0.8 floor, 1 wrong of 54 at 0.9; library probe, 20 companies as a gate: 11 of 20 unknown at the floor, no refusals; live fact; as a noul trigger it returned a confident no on postings a same-day board read found live (see README)
+
+  hiring_engineers_now:
+    kind: predicate
+    evidence: careers
+    question: >-
+      Is a posting live today ({today}) on the company's own careers page or job board for a software engineering
+      role (Software Engineer, Backend, Frontend, Full Stack, Platform, Infrastructure, DevOps, SRE)?
+    "true": The company's own careers page or job board lists a live software engineering posting.
+    "false": The careers page or job board is open and lists roles but none is a software engineering role, or it says there are no openings.
+    unknown: No careers page or job board can be found, or it cannot be read.
+    tested: >-
+      library probe, 20 companies as a gate: 11 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  hiring_in_country_now:
+    kind: predicate
+    evidence: careers
+    question: >-
+      Is a posting live today ({today}) on the company's own careers page or job board for a role located in
+      {country} (including remote roles restricted to {country})?
+    "true": The company's own careers page or job board lists a live posting located in {country}.
+    "false": The careers page or job board is open and lists roles but none is located in {country}, or it says there are no openings.
+    unknown: No careers page or job board can be found, or it cannot be read.
+    tested: >-
+      library probe, 20 companies as a gate: 11 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  # ---- security and compliance (what the company states, not what it holds) -----------------------------------
+
+  states_soc2:
+    kind: predicate
+    evidence: security
+    question: >-
+      Does the company state on its website, trust center or security page that it holds a SOC 2 report
+      (Type I or Type II)? "In progress" or "working towards" does not count.
+    "true": A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.
+    "false": The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress.
+    unknown: No security, trust or compliance page can be found.
+    tested: >-
+      120-company sample, as a soft: 95% of asserted answers right (102/107), 91% asserted at the 0.8 floor, 4 wrong of 101 at 0.9; library probe, 20 companies as a gate: 3 of 20 unknown at the floor, no refusals
+
+  states_iso27001:
+    kind: predicate
+    evidence: security
+    question: >-
+      Does the company state on its website, trust center or security page that it is ISO/IEC 27001 certified?
+      "In progress" does not count.
+    "true": A company-controlled page states it holds ISO/IEC 27001 certification.
+    "false": The company's security, trust or compliance pages exist and make no ISO 27001 claim, or say it is in progress.
+    unknown: No security, trust or compliance page can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 4 of 20 unknown at the floor, no refusals
+
+  states_hipaa:
+    kind: predicate
+    evidence: security
+    question: >-
+      Does the company state on its website, trust center or security page that its product is HIPAA compliant
+      or that it signs Business Associate Agreements (BAAs)?
+    "true": A company-controlled page states HIPAA compliance or offers a BAA.
+    "false": The company's security, trust or compliance pages exist and make no HIPAA claim.
+    unknown: No security, trust or compliance page can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 2 of 20 unknown at the floor, no refusals
+
+  has_trust_center:
+    kind: predicate
+    evidence: security
+    question: >-
+      Does the company publish a trust center or a dedicated security page (its own page or a hosted trust portal
+      such as Vanta, Drata, SafeBase or Conveyor)?
+    "true": A trust center or dedicated security page exists and is linked from the company's site.
+    "false": The site has no security or trust page beyond a privacy policy and terms.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 2 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  handles_health_data:
+    kind: predicate
+    evidence: security
+    question: >-
+      Does the company state on its website, trust center or security page that its product stores or processes
+      protected health information (PHI), patient records or other health data?
+    "true": A company-controlled page says the product handles PHI, patient records or health data.
+    "false": The company's security, trust or compliance pages exist and say nothing about health data.
+    unknown: No security, trust or compliance page can be found.
+    tested: >-
+      not yet measured; added 2026-11-27 for the HIPAA-gap run as a ranking signal only, never a gate
+
+  # ---- product and go-to-market surface -------------------------------------------------------------------
+
+  public_pricing:
+    kind: predicate
+    evidence: pricing
+    question: >-
+      Does the company's website have a public page listing plans or tiers, with or without prices?
+      A bare "contact sales" form with no plans is not a pricing page.
+    "true": A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.
+    "false": The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      120-company sample, as a soft: 96% of asserted answers right (85/89), 74% asserted at the 0.8 floor, 1 wrong of 77 at 0.9; library probe, 20 companies as a gate: 4 of 20 unknown at the floor, no refusals
+
+  pricing_transparency:
+    kind: scale
+    evidence: pricing
+    question: >-
+      How much pricing does the company publish on its website?
+    levels:
+      - No pricing or plans page; pricing only by contacting sales.
+      - A plans page lists tiers or editions but shows no prices.
+      - A plans page lists tiers with prices for at least one tier.
+    tested: >-
+      library probe, 20 companies as a soft score: 9 of 20 unknown at the floor, no refusals
+
+  has_free_tier_or_trial:
+    kind: predicate
+    evidence: pricing
+    question: >-
+      Does the company offer a free plan, free tier or free trial of its product, as stated on its website?
+    "true": The site offers a free plan, free tier or free trial (a "start free" or "try free" path).
+    "false": The site offers no free plan or trial; access starts with a paid plan or a sales conversation.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 3 of 20 unknown at the floor, no refusals
+
+  has_enterprise_plan:
+    kind: predicate
+    evidence: pricing
+    question: >-
+      Does the company's website list an Enterprise plan, tier or edition (named as such, or as a custom
+      contact-sales tier alongside self-serve plans)?
+    "true": An Enterprise plan, tier or edition is named on the pricing page or product pages.
+    "false": The pricing or product pages exist and name no enterprise plan or tier.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 8 of 20 unknown at the floor, no refusals
+
+  has_public_api:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company offer a public API for its product, documented on a public developer or docs page?
+    "true": A public API reference or developer documentation for the product exists.
+    "false": The product pages and docs exist and describe no public API, or state the API is private or partner-only.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 3 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  has_public_docs:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company publish product documentation, a help center or a developer portal with several articles,
+      reachable without logging in?
+    "true": A public docs site, help center or developer portal with several articles exists.
+    "false": No docs or help link exists beyond a single FAQ or contact page.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 3 of 20 unknown at the floor, no refusals; one answer for every asserted company in the probe; the sample is homogeneous there, so this is not a test of the no side
+
+  lists_integration_with:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company list a native integration with {tool} on its website (an integrations page, marketplace
+      listing, product page or docs)?
+    "true": A company-controlled page names {tool} as an integration or lists it in an integrations directory.
+    "false": The company's integrations page or docs exist and do not name {tool}.
+    unknown: No integrations page or docs can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 7 of 20 unknown at the floor, no refusals
+
+  sells_to_industry:
+    kind: predicate
+    evidence: customers
+    question: >-
+      Does the company market its product to the {industry} industry, by a dedicated industry or solutions page,
+      named {industry} customers, or an explicit statement that it serves {industry}?
+    "true": The company's site has a {industry} solutions page, names {industry} customers, or states it serves {industry}.
+    "false": The site describes its customers and target industries and {industry} is not among them.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 5 of 20 unknown at the floor, no refusals
+
+  names_customers_publicly:
+    kind: predicate
+    evidence: customers
+    question: >-
+      Does the company name at least two customers on its website (logo wall, case studies, testimonials)?
+      Partners and investors do not count as customers.
+    "true": At least two customer names appear on the company's site as customers.
+    "false": The site has a customers or case-studies section that names fewer than two customers, or none at all.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 7 of 20 unknown at the floor, no refusals
+
+  names_enterprise_customers:
+    kind: predicate
+    evidence: customers
+    question: >-
+      Does the company name at least one large-enterprise customer on its website (a Fortune 500 or Global 2000
+      company, or a company with more than 5,000 employees)?
+    "true": At least one named customer on the site is a large enterprise.
+    "false": The site names customers and none is a large enterprise, or it names no customers.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 7 of 20 unknown at the floor, no refusals
+
+  offers_self_hosted:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company offer a self-hosted, on-premises or private-cloud deployment of its product, as stated
+      on its website or docs?
+    "true": The site or docs offer self-hosted, on-premises, VPC or private-cloud deployment.
+    "false": The site or docs describe the product as cloud-hosted only.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 18 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  has_partner_program:
+    kind: predicate
+    evidence: customers
+    question: >-
+      Does the company run a partner, reseller, agency or affiliate program, as described on its website?
+    "true": The site has a partner, reseller, agency or affiliate program page or sign-up.
+    "false": The site has no partner program page or mention.
+    unknown: The site cannot be read well enough to tell.
+    tested: >-
+      library probe, 20 companies as a gate: 12 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  has_mobile_app:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company offer a mobile app for its product on the Apple App Store or Google Play, linked from its
+      website or listed in the stores?
+    "true": A mobile app for the product exists on the App Store or Google Play.
+    "false": The product is web or desktop only, with no mobile app.
+    unknown: The evidence does not establish whether a mobile app exists.
+    tested: >-
+      library probe, 20 companies as a gate: 19 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  # ---- AI posture ----------------------------------------------------------------------------------------------
+
+  ai_centrality:
+    kind: scale
+    evidence: product
+    question: >-
+      How central is AI to the company's product, by the product pages on its website?
+    levels:
+      - The product pages do not market AI or machine-learning features.
+      - AI or machine-learning features are marketed as part of a broader product.
+      - AI is the core of the product; the company describes itself as an AI company or the product as AI-native.
+    tested: >-
+      library probe, 20 companies as a soft score: 10 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  names_model_provider:
+    kind: predicate
+    evidence: product
+    question: >-
+      Does the company publicly name the AI model or model provider its product uses (in docs, an AI FAQ,
+      a security page, a subprocessor list or a blog post)?
+    "true": A company-controlled page names a specific model or model provider used by the product.
+    "false": The company's product docs, AI FAQ, trust page and subprocessor list exist and name no model provider.
+    unknown: No product docs, AI FAQ, trust page or subprocessor list can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 16 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  # ---- recency and change (dated) -------------------------------------------------------------------------------
+
+  launched_since:
+    kind: predicate
+    evidence: news
+    after_date: "{since}"
+    question: >-
+      Has the company announced a product launch or major feature release dated on or after {since}, per a dated
+      blog post, press release, changelog entry or launch page? Bug fixes and minor UI changes do not count.
+      Today is {today}.
+    "true": A dated announcement on or after {since} presents a new product or major feature.
+    "false": The blog, changelog or press page is readable and its newest launch-type item is dated before {since}.
+    unknown: No blog, changelog, press page or post history can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 0 of 20 unknown at the floor, no refusals; answered yes for 20 of 20 in the probe; the wording is probably too easy to satisfy and is untested against truth
+
+  leadership_change_since:
+    kind: predicate
+    evidence: news
+    after_date: "{since}"
+    question: >-
+      Has a C-level or VP-level executive joined or left the company on or after {since}, per a dated announcement,
+      press report or profile? Today is {today}.
+    "true": A dated announcement, press report or profile shows a C-level or VP joining or leaving on or after {since}.
+    "false": The team page or announcements are readable and show no C-level or VP change on or after {since}.
+    unknown: The team page is absent or too large to check and nothing else can be verified.
+    tested: >-
+      library probe, 20 companies as a gate: 18 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate
+
+  has_engineering_blog:
+    kind: predicate
+    evidence: blog
+    question: >-
+      Does the company publish an engineering or technical blog: at least two posts about how the product is built
+      (architecture, infrastructure, ML, data, incidents, open source), written by engineers? Marketing and product
+      announcement posts do not count.
+    "true": A blog or engineering section has at least two technical posts about how the product is built.
+    "false": The blog exists and shows only product, marketing or hiring posts, a changelog, or a single technical post.
+    unknown: No blog can be found.
+    tested: >-
+      library probe, 20 companies as a gate: 15 of 20 unknown at the floor, no refusals; ABSTAINS ON MOST COMPANIES: use as a trigger or soft criterion, not a gate

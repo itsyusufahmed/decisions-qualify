@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "PolyAI",
+  "website": "https://poly.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "PolyAI",
+   "website": "https://poly.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.55,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.8979681796575912,
+     "canada": 0.001188469145999807,
+     "united_kingdom": 0.06791804428869341,
+     "germany": 0.0005924478882911883,
+     "france": 0.00038303584639099396,
+     "netherlands": 0.00042623674793330587,
+     "israel": 0.00048167532654353265,
+     "india": 0.00043642414932361004,
+     "australia": 0.00044922517853613074,
+     "singapore": 0.00029902952914783327,
+     "other": 0.008468213889199133,
+     "unknown": 0.02138901835235022
+    },
+    "confidence": 0.8886925596264632
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007909304740150982,
+     "51_200": 0.0469920289066794,
+     "201_1000": 0.9171573671585217,
+     "1001_plus": 0.000887500140627442,
+     "unknown": 0.034172173320156485
+    },
+    "confidence": 0.896446708948152
+   }
+  },
+  "usage": {
+   "input_tokens": 5493,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.linkedin.com/company/polyai",
+    "title": "PolyAI | LinkedIn",
+    "excerpts": [
+     "PolyAI’s cover photo\n\nPolyAI\n\nSoftware Development\n\nSan Francisco, California 78,005 followers\n\nThe leading provider of enterprise AI agents for customer service.\n\nSee jobs Follow\n* Discover all 367 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nThe leading provider of enterprise AI agents for customer service. PolyAI resolves millions of customer service inquiries on behalf of the world's most trusted brands, providing engaging and lifelike experiences that feel like talking to a real person.\nWebsite poly.ai\nExternal link for PolyAI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nSpecialties Machine Learning, Conversational AI, Voice experiences, Voice Assistants, Customer experience, Digital Transformation, and Artificial Intelligence\n\nProducts\n\nPolyAI\n\nPolyAI\n\nIntelligent Virtual Assistant (IVA) Software\n\nPolyAI specializes in creating the most lifelike conversational AI voice assistants in the world. With a focus on delivering exceptional customer service, PolyAI serves a wide range of high-call volume industries and is committed to revolutionizing the ways customers interact with brands through advanced, remarkably human voice AI solutions. PolyAI's performance has earned spots in Forbes AI 50, Gartner Cool Vendors and Market Guide for Conversational AI Solutions, as well as a Gold Stevie Award for Contact Center Solutions in 2024.\n\nLocations\n\n* Primary\n4 W 4th Ave\nSan Francisco, California 94402, US\nGet directions\n* 3 Sheldon Square\nLondon, England W2 6HY, GB\nGet directions\n* 1178 Broadway\nNew York, NY 10001, US\nGet directions\n* Bulevar Mihajla Pupina\n6/19\nBelgrade, Central Serbia 11070, RS\nGet directions\n\nEmployees at PolyAI"
+    ]
+   },
+   {
+    "url": "https://poly.ai/about",
+    "title": "About PolyAI: Leadership, Mission, and Company Story",
+    "excerpts": [
+     "You're invited: Come build with the PolyAI team on Wed, Dec 9 at 12pm ET.\nSave your spot\nAbout us\n\nWe believe every conversation matters\n\nPolyAI helps enterprises become the best version of themselves in every customer interaction. We work with them to build, run, govern, and improve dialog agents that handle their most complex customer conversations.\n\nPolyAI started with a simple observation: enterprises shouldn't have to choose between scale and quality in customer service.\n\n...\n\nVP Research\n* 2017\nFounded in\n* 250\nEmployees\n* 6\npatents granted, 3 pending\n* 200+\nAcademic papers, cited 12,000 times\nCustomers and partners\n* UniCredit UniCredit\n* SafeRide Health SafeRide Health\n* Fogo de Chão Fogo de Chão\n* Carter's Carter's\n* Golden Nugget Golden Nugget\n* Simplyhealth Simplyhealth\n* Marriott Marriott\n* Foot Locker Foot Locker\n* Volkswagen Volkswagen\n* Howard Brown Health Howard Brown Health\n* Atos Atos\n\nWe’re building the future of customer experience. Join us.\n\nExplore open roles and help shape AI that’s trusted by the world’s leading brands.\nSee careers\n\nOur offices\n\n* \n\nNew York\n\n1178 Broadway\n* \n\nLondon\n\n3 Sheldon Square\n* \n\nSan Francisco\n\n4 West 4th Avenue\nSan Mateo\n* \n\nBelgrade\n\nPC Ušće\nBulevar Mihajla Pupina 6/19\n* \n\nToronto\n\n240 Richmond St. West\n\nQuestions? We’re here to help."
+    ]
+   },
+   {
+    "url": "https://poly.ai/company",
+    "title": "About - PolyAI",
+    "excerpts": [
+     "Board members\n\nEmily Walsh\n\nBoard Member Lead Investor at Georgian; Board Member at Tractable, Vention, Savana\n\nBruce Armstrong\n\nBoard Member Partner at Khosla Ventures; Board Member at Gitlab, Helium, CEO at PivotLink, KNOVA\n\nEileen Burbidge\n\nBoard Observer Partner at Passion Capital; Product Director at Skype; Board member at Dixons Carphone, Monzo, Tide\n\nKanu Gulati\n\nBoard Observer Investor at Khosla Ventures, Lexion, Waabi, Nomagic & Zendar\n\nSteve Young\n\nAdvisor Serial Entrepreneur; Creator of HTK speech toolkit; Pro-Vice-Chancellor of University of Cambridge\n0\nFounded in\n0\nEmployees\n0\npatents granted, 3 pending\n0 +\nAcademic papers, cited 12,000 times\n\nCustomers and partners\n\nOur offices\n\nNew York\n\n1178 Broadway Fl 2 New York, NY 10001 United States of America\n\nLondon\n\n3 Sheldon Square London W2 6HY United Kingdom\n\nSan Francisco\n\n4 West 4th Avenue San Mateo CA 94402 United States of America\n\nBelgrade\n\nPC Ušće Bulevar Mihajla Pupina 6/19 11070 Belgrade Serbia\n\nWe’re building the future of customer experience. Join us. Explore open roles and help shape AI that’s trusted by the world’s leading brands."
+    ]
+   },
+   {
+    "url": "https://poly.ai/contact",
+    "title": "Contact Us: Sales, Recruitment, Press and Offices | PolyAI",
+    "excerpts": [
+     "You're invited: Come build with the PolyAI team on Wed, Dec 9 at 12pm ET.\nSave your spot\n\nGet in touch\n\nLooking to get in touch with someone at PolyAI? Let us know what you’re looking for and we’ll make sure we get you to the right place.\nLoading form… This form needs JavaScript to show here. You can still fill it in on HubSpot. This form can't load here. You can still fill it in on HubSpot.\nOpen this form on HubSpot\nOpen the form on HubSpot\n* \n\nSales:\n\nsales@poly.ai\n* \n\nRecruitment:\n\ntalent@poly.ai\n* \n\nPress:\n\nmedia@poly.ai\n* \n\nSupport:\n\nBuilding on PolyAI? Ask us on Discord .\n\nOur offices\n\n* \n\nNew York\n\n1178 Broadway\n* \n\nLondon\n\n3 Sheldon Square\n* \n\nSan Francisco\n\n4 West 4th Avenue\nSan Mateo\n* \n\nBelgrade\n\nPC Ušće\nBulevar Mihajla Pupina 6/19\n* \n\nToronto\n\n240 Richmond St. West\n\nStart the conversation."
+    ]
+   },
+   {
+    "url": "https://www.spark-intel.co.uk/companies/polyai/",
+    "title": "PolyAI: who owns it, who runs it and what the accounts show | Spark Intel",
+    "excerpts": [
+     "7. PolyAI\nAccounts to January 2026 · Group accounts · Filed June 2026\n\nPolyAI: who owns it, who runs it and what the accounts show\n\nPolyAI Limited has no person with significant control recorded on the Companies House register. In the year to January 2026 it reported turnover of £18m.\nJames Sproule\nPublished 28 September 2026 · Updated 16 November 2026\nSource: Companies House filings, PolyAI Limited (11048129). Read the accounts to January 2026 (PDF, Companies House)\n£18m\nTurnover, up 50.8%\n-£43m\nPre-tax profit\n252\nEmployees\nCompare PolyAI\nBattle · 12 rivals The battle of the UK AI companies PolyAI is 10th of 12 on turnover, 11th on profit margin →\nKey facts\n* In the year to January 2026, PolyAI had turnover of £18m, up 50.8% on the year before.\n* It made a pre-tax loss of £43m, losing £239.38 of every £100 of sales.\n* It employed an average of 252 people, with staff costs of £34m.\n* These figures are from PolyAI Limited's group accounts for the year to January 2026, filed at Companies House on 7 June 2026.\nAt a glance\nRegistered name POLYAI LIMITED\nCompany number 11048129\nStatus Active\nIncorporated 6 November 2017\nRegistered office area West London\nIndustry code on the register 62012: Computer programming, consultancy and related activities\nAccounts Group accounts, covering the companies it owns\nAccounts type Full group accounts\nLatest accounts Year to January 2026, filed 7 June 2026\nSource Read the accounts to January 2026 (PDF, Companies House)\n\nWhat does PolyAI do?\n\n...\n\nWho runs PolyAI?\n\nThe Companies House register lists 7 current officers for PolyAI Limited.\nAll 7 current officers\n* Officer | Appointed\n* Nikola Mrksic | 6 November 2017\n* Tsung-Hsien Wen | 8 January 2018\n* Emily Walsh | 9 June 2022\n* Bruce Armstrong | 9 June 2022\n* Mr. Ian William Osborne | 22 April 2024\n* Francesca Porter | 27 January 2025\n* Tara Stokes | 12 October 2025\nEvery current officer, with appointment dates, is on the Companies House register .\n\nWhat did PolyAI file?\n\nPolyAI Limited reported turnover of £18m in the year to January 2026. That was up 50.8% on £12m the year before.\nIt reported 252 employees. The year before it reported 159.\nIt filed a pre-tax loss of £43m for the year, against a pre-tax loss of £20m the year before.\nStaff costs came to £34m. That is an average of £133,000 a head. It ended the year with £51m at the bank and net assets of £47m.\nJan 2026 £187.03 £152.35 £239.38 loss\nJan 2025 £190.47 £81.29 £171.76 loss\nWhere each £100 of turnover goes: payroll (staff costs), other costs and pre-tax profit. A loss is the part of the costs beyond £100, marked with a red bracket; where it ends in an arrow the costs run past £200. Hover over a segment for its figure.\n* Measure | Jan 2026 | Jan 2025\n* Turnover | £18m | £12m\n* Pre-tax profit | -£43m (filed) | -£20m (filed)\n* Employees | 252 | 159\n* Staff costs | £34m | £23m\n* Average staff cost per head | £133,000 | £142,000\n* Bank and cash | £51m | £36m\n* Net assets | £47m | £34m\n* Interest received | £1.1m | \n* Directors' pay | £0.6m | \nRead the accounts to January 2026 (PDF, Companies House) · every accounts filing\nWhat do these figures mean? Turnover vs profit · Profit per £100 · Cash vs profit · Net assets · Group accounts\n\n...\n\nThe battle of the UK AI companies → Who owns PolyAI?\nPolyAI Limited has no person with significant control recorded at Companies House. How much does PolyAI make?\nPolyAI Limited reported turnover of £18m in the year to January 2026. It filed a pre-tax loss of £43m. How many people work at PolyAI?\nPolyAI Limited reported 252 employees in the year to January 2026. Who runs PolyAI?\nThe Companies House register lists 7 current officers for PolyAI Limited. The full list, with appointment dates, is on the Companies House register.\nHow to read this page"
+    ]
+   },
+   {
+    "url": "http://fundraisingfox.com/companies/polyai-3",
+    "title": "PolyAI — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "Fundraising Fox Full portfolio data\nSign up\nSign up\n / Companies Search funds, people, docs ⌘K\nSign in\nHome Investor DB Saved investors Your network Fox Link\nTeam API keys Settings\n1. Home\n2. / Companies\n3. / PolyAI\nPO\n\nPolyAI Entrepreneur First '17\n\nNew York, US · Founded 2017 · 371 employees on LinkedIn · 21 known investors\n\nFind your way into PolyAI\n\nSign up to see every warm intro you have to PolyAI\n* Paths you didn't know you had : your email and LinkedIn already hold routes to the PolyAI team. We find them for you\n* 2nd- and 3rd-degree connections : the friend-of-a-friend routes that take hours to manually find through your inbox or LinkedIn\n\n...\n\nGeography\n\nHeadquartered in London (3 Sheldon Square), with offices in New York, San Mateo/San Francisco, Toronto and Belgrade, Serbia. Deployments span more than 25 countries and 45 languages; live languages cited include English, French, German, Spanish, Polish, Portuguese, Swedish and Croatian. US client revenue was reported to have nearly tripled in 2025.\n\nHistory\n\nFounded in 2017 and headquartered in London, PolyAI grew from a Cambridge research team into an enterprise voice AI vendor powering millions of customer conversations. It raised capital across multiple rounds, with Georgian participating in three consecutive rounds; a May 2024 round valued the company at $500 million. In 2025 it announced executive appointments and a Canadian technology hub, opened its Agentic Dialog Platform to all builders, and in December 2025 closed an $86 million Series D at a $750 million valuation, bringing total funding above $200 million.\n\n...\n\nWhat does PolyAI do? PolyAI is a London-founded enterprise platform for building and running lifelike voice and chat AI dialog agents.\nWho founded PolyAI? PolyAI was founded by Nikola Mrkšić, Shawn Wen, Eddy Su, Tsung-Hsien Wen, Pei-Hao Su in 2017.\nWho are PolyAI's investors? PolyAI's investors include Khosla Ventures, Passion Capital, Georgian, Air Street Capital, Alumni Ventures, Amadeus Capital Partners, Entrepreneur First, NVIDIA and 10 more.\nHow much funding has PolyAI raised? PolyAI has disclosed $86M raised across 1 of its 5 known rounds.\nWhere is PolyAI headquartered? PolyAI is headquartered in New York, US.\nWebsite & social PolyAI website preview poly.ai ↗\n/polyai @polyaivoice\nCompany facts\nFounded 2017\nHQ New York, US\nStatus active\nDisclosed funding\n$86M\nacross 1 of5 known rounds\nData from public sources and the companies' own websites. Methodology · Request a correction\n© 2026Fundraising Fox. Free, open investor data."
+    ]
+   },
+   {
+    "url": "https://aworkado.co/companies/polyai",
+    "title": "PolyAI: company profile, remote and hybrid jobs · Aworkado",
+    "excerpts": [
+     "Aworkado\nJobs\nCompanies Locations Advice\nPolyAI\n\nPolyAI\n\nThe leader in frontier dialog AI for the enterprise.\nShare company\nOverview Jobs\n\nAbout PolyAI\n\nWe build frontier dialog AI for the world’s top enterprises. They trust our Agentic Dialog platform and proprietary models to build, run, govern, and improve dialog agents at scale. Proven on more than a billion conversations, our agents are built for complexity, open at every layer, and sovereign by design. We serve hundreds of enterprises across 75 languages and 25 countries, including Metro Bank, Marriott, PG&E, and UniCredit.\n1. Aworkado\n3. Companies\n5. PolyAI\nPolyAI PolyAI\nThe leader in frontier dialog AI for the enterprise.\n\nCompany size\n\n201-500 employees\n\nIndustry\n\nArtificial Intelligence\n\nHeadquarters\n\nSan Francisco, California\n\nSocial media\n\nVisit poly.ai"
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/poly-3",
+    "title": "Poly — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "1. Home\n2. / Companies\n3. / Poly\nPO\n\nPoly Entrepreneur First '17\n\nNew York, US · Founded 2017 · 371 employees on LinkedIn · 17 known investors\n\nFind your way into Poly\n\n725 people in our graph share verified history with the Poly team — schools, employers, funds. One of them is your warm intro.\nAS Adam Shuaib unlocked knows Shawn Wen · together at University of Cambridge (overlapped)\nEN ×5 knows the team · via Entrepreneur First\nUN ×4 knows the team · via University of Cambridge\nAP knows the team · via Apple\nNA knows the team · via National Taiwan University\nPolyAI builds an agentic dialog platform that enables enterprises to deploy voice AI agents for handling complex customer service conversations at scale. The platform combines machine learning with enterprise-grade controls for contact centers and customer-facing operations across multiple languages.\nAlso known as Poly AI · poly.ai\nAI & Machine Learning Enterprise Software SaaS\n\n...\n\nTraction\n\nAs of December 2025: 100+ enterprise customers, 2,000+ live deployments, 45 languages, 25+ countries; agents doing the work of 1,000+ full-time employees at multiple enterprises and roughly $1 billion in annual value created across the customer base by the company's estimate. Forrester's Total Economic Impact study reports 391% ROI and average savings of $10.3 million.\n\n...\n\nGeography\n\nHeadquartered in London (3 Sheldon Square), with offices in New York, San Mateo/San Francisco, Toronto and Belgrade, Serbia. Deployments span more than 25 countries and 45 languages; live languages cited include English, French, German, Spanish, Polish, Portuguese, Swedish and Croatian. US client revenue was reported to have nearly tripled in 2025.\n\nHistory\n\nFounded in 2017 and headquartered in London, PolyAI grew from a Cambridge research team into an enterprise voice AI vendor powering millions of customer conversations. It raised capital across multiple rounds, with Georgian participating in three consecutive rounds; a May 2024 round valued the company at $500 million. In 2025 it announced executive appointments and a Canadian technology hub, opened its Agentic Dialog Platform to all builders, and in December 2025 closed an $86 million Series D at a $750 million valuation, bringing total funding above $200 million.\n\n...\n\nWhat does Poly do? PolyAI is a London-founded enterprise platform for building and running lifelike voice and chat AI dialog agents.\nWho founded Poly? Poly was founded by Nikola Mrkšić, Shawn Wen, Eddy Su, Tsung-Hsien Wen, Pei-Hao Su in 2017.\nWho are Poly's investors? Poly's investors include Khosla Ventures, Georgian, Passion Capital, Air Street Capital, Amadeus Capital Partners, Entrepreneur First, Point72 Ventures, PROOF and 5 more.\nHow much funding has Poly raised? Poly has disclosed $86M raised across 1 of its 5 known rounds.\nWhere is Poly headquartered? Poly is headquartered in New York, US.\nWebsite & social Poly website preview poly.ai ↗\nin /polyai 𝕏 @polyaivoice\nCompany facts\nFounded 2017\nHQ New York, US\nStatus active\nDisclosed funding\n$86M\nacross 1 of5 known rounds\nData from public sources and the companies' own websites. Methodology · Request a correction\n© 2026Fundraising Fox. Free, open investor data.\nAbout Methodology Statistics Glossary Privacy All lists Perks"
+    ]
+   },
+   {
+    "url": "https://poly.ai/blog/introducing-the-new-look-polyai",
+    "title": "The New Look PolyAI: Our Story Since Founding in 2017",
+    "excerpts": [
+     "* Nikola Mrkšić\nCo-founder & CEO, PolyAI\n* 18 Oct 2023\n* 2 min\nIntroducing the new look PolyAI\nShare\n* \n* \n* \nWe founded PolyAI in 2017 as a means of applying the latest conversational AI research to customer service. We had big ambitions, but we could not have anticipated the progress we’ve made in just 6 short years.\nA lot has changed since 2017. A global pandemic shook the world and flipped the way we think of customer service on its head. An economic crisis forced companies to redress how they think about customer relationships. Advances in social media and digital advertising have leveled the playing field for consumer-facing companies, empowering customers to have higher standards regarding the support they receive from companies.\nToday, PolyAI has 150 employees with offices in London and New York."
+    ]
+   },
+   {
+    "url": "https://poly.ai/en/blog/PolyAI-makes-four-senior-hires",
+    "title": "PolyAI grows its global footprint with senior hires and a new Toronto hub",
+    "excerpts": [
+     "PolyAI grows its global footprint with senior hires and a new Toronto hub\n\nFour senior hires across engineering, marketing, partnerships, and vertical expansion. A new tech hub in Toronto. And where we're going next.\nNikola Mrkšić Co-founder & CEO, PolyAI\nMay 12, 2026\n4 min\nShare\n  \nMost company hiring posts go like this: we're scaling, here are some new leaders, you may not recognize half the names, please feel some FOMO. This isn't that.\nToday we're announcing four senior hires and a new technology hub in Toronto. They're real people who've done real things at Cohere, Spotify, Google, and Shopify — some of the most consequential AI and platform companies of the last decade. But the bench is also a tell. PolyAI is entering a different stage, and the team we're announcing is the team we'll need.\nA short note on how we got here, what's happening in this market, and why this group, in that order.\n\nHow we got here\n\n...\n\nPolyAI in Toronto\n\nThe Toronto hub is our first dedicated presence in Canada. By the end of Q2, we'll have around twenty people in place focused on agent design, deployment engineering, and North American business development.\nToronto is one of the world's great AI talent hubs, and our North American customers are scaling fast. Being on the ground means we can move with them — and recruit the engineers who will define the next phase of our platform.\nShawn Wen, Co-Founder and CTO, PolyAI"
+    ]
+   }
+  ],
+  "decision_id": "decisions_08ed06a29c7fbbcd20792f528440a3cc"
+ }
+}

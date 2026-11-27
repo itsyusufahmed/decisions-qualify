@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Upstage",
+  "website": "https://upstage.ai",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Upstage",
+   "website": "https://upstage.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.946,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9996207087302865
+   }
+  },
+  "usage": {
+   "input_tokens": 2685,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.upstage.ai/pricing/studio",
+    "title": "Upstage Studio Pricing | Free, Small, Large, Enterprise",
+    "excerpts": [
+     "Custom pricing\nPricing based on your requirements\nCustom SLA and role management\nCustom connectors and screen development\nDedicated support\nContact sales\nAll prices exclude 10% VAT.\n\n...\n\nTell us how you plan to use Studio, and we’ll help you find the right plan. You can also compare all plans side by side.\nFind the right plan → Compare plans\n\nWhich plan is right for you?\n\nChoose the option that best describes how you work to see our recommendation.\n01 I want to try Studio first Start free. No payment details required. See recommended plan → 02 I automate recurring tasks For individuals and small teams See recommended plan → 03 We run high-volume workflows Audit logs and priority processing See recommended plan → 04 We need a plan tailored to our organization Custom usage, roles, integrations, and support See recommended plan →\n\n...\n\nFor other mid-term cancellations, contact us and we will advise based on remaining usage.\nQ.\nI was already using Studio. What changes?\nSubscription plans apply from September 21, 2026."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/blog/en/introducing-commitment-tiers",
+    "title": "Introducing Commitment Tiers: Flexible, predictable, and built for growth",
+    "excerpts": [
+     "* Enterprise | Custom | Negotiated | Negotiated | Tailored plans available through our sales team\nMonthly commitment indicates the starting range for each tier. Bonus credits are calculated as a percentage of the prepaid amount.\n\n...\n\nOur new pricing options make it easier to understand your costs, plan ahead, and save more as you grow.\n* Explore updated pricing\n* Activate your commitment tier in Upstage Console\n\n...\n\n* Scale | From $5,000/month | +20% | +40% | Large or high-volume workloads\n* Enterprise | Custom | Negotiated | Negotiated | Tailored plans available through our sales team\n\n...\n\nWhat’s changing (and what’s not)\n\n* Commitment tiers are fully optional. Your pay-as-you-go plan remains unchanged.\n* Existing accounts (created before November 4, 2025) will retain Legacy rate limits until January 6, 2026. New accounts will follow Commitment-based tiers.\nFor detailed questions about commitments, credits, or rate limits, please visit the FAQ section in the Upstage console for the latest information."
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/studio",
+    "title": "Upstage Studio | No-Code AI Workflows and AI Coworkers",
+    "excerpts": [
+     "Workflow features are the same on every plan. Parse · Classify · Extract · Instruct, workflow runs, scheduled tasks, and triggers are available on every plan, Free included. What a plan mainly decides is how much you can process .\n* Plan | Price | Included usage | Overage\n* Free | $0 | Daily usage allowance | Not available, wait for the next refill\n* Small | $20 per seat / month | 2,600 pages per seat / month | Credit overage, off by default\n* Large | $200 per seat / month | 30,000 pages per seat / month | Credit overage, off by default\n* Enterprise | Custom | Custom | Custom\nYou can check each plan's price and included usage on the Billing page (plan management) in your organization settings. Paid plans are billed by the number of billed seats (members), and only an organization admin can change or cancel the plan.\n* Shared across your organization."
+    ]
+   },
+   {
+    "url": "https://upstage.ai/pricing",
+    "title": "Pricing | Upstage AI",
+    "excerpts": [
+     "$0.15 / 1M tokens\n #### Embed Embedding model for accurate semantic search and retrieval. $0.10 / 1M tokens\n #### Document Parse Converts complex documents into structured, LLM-ready formats. $0.01 / Pages\n #### Document OCR Extracts text from any document. $0.0015 / Pages\n #### Information Extract Extracts structured key fields from any document. $0.04 / Pages\nEnhanced\n[#### Prebuilt receipt Automatically captures merchant, line items, and totals from receipts.\n\n...\n\nCommitment tiers\n\nPrepaid plans that reward you based on your commitment. Get bonus credits, higher rate limits, and faster support at higher tiers — pay once and use credits as you need.\n\n...\n\n* Existing accounts (created before November 4, 2025) will retain Legacy rate limits until January 6, 2026. New accounts will follow Commitment-based tiers.\nEnterprise\n\nCustom pricing"
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/resources/changelog",
+    "title": "Changelog | Upstage Console Updates and New Features",
+    "excerpts": [
+     "* Please upgrade to the solar-mini4 alias\n\nOctober 20, 2026\n\nSolar Pro 4 pricing change\n\nSolar LLM\nPricing\n* Starting October 20, 2026 (UTC), the promotional discount on solar-pro4 changes from 70% to 50%, so token prices increase.\n* Check current pricing on the API pricing page.\n\nOctober 8, 2026\n\n...\n\n* Direct Console API calls such as Document Parse and Information Extract are unaffected and stay on pay-as-you-go billing.\n* See Accounts and pricing for what draws down the quota, and the Studio pricing page for plan pricing.\n\nSeptember 11, 2026\n\nSolar Pro 4 pricing change\n\nSolar LLM\nPricing\n* The promotional discount for solar-pro4 changes from 90% to 70% off on September 11, 2026 (UTC), so the rates you pay increase.\n\n...\n\n* Studio pricing moved to organization-level subscription plans (Free, Small, Large, and Enterprise).\n* The 10 free runs per agent are replaced by a usage quota shared across your organization."
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/models/solar-pro-4",
+    "title": "Solar Pro 4 | Upstage Model Specs, Pricing & Versions",
+    "excerpts": [
+     "Terms of Use Privacy Policy Service level agreement\nCopy Markdown\nModels\nSolar Pro 4\nUpstage's flagship model, specialized for agentic use\nCompare\nContributor version at 70% off the list price\n\n...\n\nGo to Model access · Learn more about contributor mode\nIntelligence Higher\nSpeed Fast\nPrice $0.15/1M tokens Input Token\nPrice $0.60/1M tokens Output Token\nPrice $0.03/1M tokens Cached Token\nSolar Pro 4 is Upstage's flagship model, specialized for agentic use. It is particularly strong at document-based work, coding, and business-related tasks, and substantially improves agent performance compared to Solar Pro 3. It supports a 512K context length with full English, Korean, and Japanese coverage.\n512K context length\nUndisclosed parameters\nFeb, 2026 training data cut-off\n\n...\n\nsolar-pro-4-260806-contributor\nAlias: solar-pro-4-contributor\nContributor Released on 2026-11-23\nPrice per 1M tokens:Input $0.09 · Output $0.36 · Cached $0.018 Training data cut-off: Feb, 2026 The contributor mode version of Solar Pro 4."
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/deployment-options",
+    "title": "Deployment Options | Upstage on AWS, Azure, and Snowflake",
+    "excerpts": [
+     "Terms of Use Privacy Policy Service level agreement\nDeployment Options\n\nDeployment Options\n\nCopy Markdown\nDeploy Upstage AI capabilities in your preferred environment. Choose from managed marketplace offerings or on-premises deployment to meet your security, compliance, and infrastructure requirements.\n\nCloud Marketplace Options\n\nAWS marketplace\nBedrock\nJumpstart\nDeploy Upstage models on AWS via Marketplace with ready-to-use packages.\nView on AWS marketplace\nAzure marketplace\nDeploy Upstage models on Azure using enterprise-ready templates.\nView on Azure marketplace\nSnowflake marketplace\nDeploy Upstage models on Snowflake using native app integration.\nView on Snowflake marketplace\nOn-premises\nInstall models in your own secure/private cloud.\nContact us\n\nDeployment availability by model"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/",
+    "title": "Upstage AI - Building intelligence for the future of work",
+    "excerpts": [
+     "Automate the document work across quality, supply chain, and compliance, with AI built for manufacturing.\nLearn more\n\nTrusted by leading companies worldwide\n\n...\n\nThis initiative plays a pivotal role in automating and streamlining the extraction of data from legacy PDF documents – unlocking insights that support broader Verra and market-level analysis.\nRead the full story\nJoe Dell’Orfano\nCTO, Verra\n\nUpstage AI Space helps our brokers find answers buried in 10s of 150-page documents—instantly.\n\n...\n\nContact us\n\nRun in Console\n\nTest and deploy via REST API with zero setup\n\nLaunch via AWS Marketplace\n\nUse our prebuilt integrations for secure, scalable deployment\n\nDeploy on-prem\n\n...\n\nTel (대표번호): 070-8098-3023 | Email (이메일): contact@upstage.ai | Hosting Provider (호스팅제공자): Amazon Web Services"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/pricing?category=Event",
+    "title": "Pricing | Upstage AI",
+    "excerpts": [
+     "‍ $0.004 / Pages\n #### Information Extract Extracts structured key fields from any document. Standard $0.04 / Pages Enhanced $0.06 / Pages\nAll prices shown are exclusive of 10% VAT.\n\n...\n\nRun your agent and preview results in real time.\n\nAPI-ready from day one\n\nEvery agent gets its own API endpoint — ready to integrate.\n\nCommitment tiers\n\nPrepaid plans that reward you based on your commitment. Get bonus credits, higher rate limits, and faster support at higher tiers — pay once and use credits as you need.\nGet Started with API\nMonthly\nYearly\nSave 20% with yearly billing\n\n...\n\nHow does Upstage Studio pricing work?\nEach agent is billed based on the steps it runs. Parse is the base step included in every agent, billed per page. Extract is billed per page on top of Parse. Classify is currently free (Beta). Instruct is currently free (Beta) — pricing will be announced separately. When multiple steps run together, Parse is only charged once per page."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/pricing/marketplace",
+    "title": "Pricing Marketplace",
+    "excerpts": [
+     "No Setup Required\n\nSkip complex configurations with our ready-to-deploy marketplace solutions\n\nProduct Availability\n\nCheck which Upstage models are available across AWS, Azure, and GCP. Availability may vary by marketplace and instance type.\nContact us\nMarketplace\n\nProduct availability\n\nUpstage products you can deploy today on AWS, Azure, and Snowflake. Coverage varies by instance type and region.\nProduct\nAWS\nAzure\nSnowflake\nProduct\nAWS Azure Snowflake\nLLM\nSolar Pro 4\n–\nNot offered\n\n...\n\nAvailable\n–\nNot offered\n–\nNot offered\nPII Masker\nComing soon\n–\nNot offered\n–\nNot offered\nStudio\nUpstage Studio\nAvailable\nAvailable\n–\nNot offered\n* Pricing is shown on each marketplace listing. Billing units differ across marketplaces (tokens, pages, host-hours), so unit prices are not directly comparable. For Upstage Console rates, see API pricing .\n\nStill weighing your options?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f2b4de463e6dcd05830ede3d5fd38b74"
+ }
+}

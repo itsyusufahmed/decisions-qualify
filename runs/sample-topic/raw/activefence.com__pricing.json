@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Alice (Formerly ActiveFence)",
+  "website": "https://activefence.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Alice (Formerly ActiveFence)",
+   "website": "https://activefence.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.705,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.505971862996365
+   }
+  },
+  "usage": {
+   "input_tokens": 2474,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://activefence.com/platform",
+    "title": "Alice | Secure, Safe, & Trustworthy AI",
+    "excerpts": [
+     "\"Alice has been a great partner to work with & I look forward to delivering next editions of Nova models to delight customers, while raising the bar on safety.\"\nRahul Gupta\n\n...\n\nAdaptive, Customizable\n\nPolicy Alignment\nKeep your policies front and center, tuning coverage to your regulatory needs and risk tolerance - across every modality, so each interaction stays trusted and aligned.\n\n...\n\nRabbit Hole adapts in real time, foreseeing emerging threats, surfacing unseen risks, and feeding guardrails, enabling Alice to test, harden, and protect systems of every kind: from UGC to GenAI and soon enough, humanoid robots.\n\n...\n\nAlice runs on Rabbit Hole, built on billions of toxic data samples and expert analysis, Rabbit Hole adapts in real time to surface risks and protect every system, from UGC to GenAI to humanoid robots.\n\n...\n\n### Curiouser Soundbites: The AI Risk Debt Your Enterprise Is Already Carrying blog May 26, 2026 , May 26, 2026 - 5 min read May 26, 2026 Chances are your enterprise AI is moving a lot faster than your visibility into it and Alison Cossette has a lot to say about that."
+    ]
+   },
+   {
+    "url": "https://activefence.com/solutions",
+    "title": "AI Governance & Safety Platform for Enterprise | Alice",
+    "excerpts": [
+     "ActiveFence is now Alice\nx\nW onderSuite\n\nYour customers are talking to your AI.\n\nAre you sure it's safe?\nWonderSuite is the AI security platform for teams launching customer-facing AI in regulated industries. Test your security and safety posture before launch. Protect your AI experience in production. Catch what changes over time.\nDownload Platform Overview Get a Demo\n\nThe security layer your AI needs before it ever reaches your users.\n\n...\n\nWonderBuild stress-tests your AI against thousands of adversarial inputs for jailbreaks, prompt injections, data extraction attempts, & more, and surfaces what needs to be fixed before you ever launch.\n\n...\n\nWonderFence deploys continuously evolving runtime guardrails tuned to your application and policies, intercepting harmful, non-compliant, or off-brand responses the moment they occur, with no meaningful impact to latency."
+    ]
+   },
+   {
+    "url": "http://activefence.com/",
+    "title": "Alice | Secure, Safe, & Trustworthy AI",
+    "excerpts": [
+     "\"Alice has been a great partner to work with & I look forward to delivering next editions of Nova models to delight customers, while raising the bar on safety.\"\nRahul Gupta\nSenior Manager, Responsible AI | Amazon AGI\n\"Alice is the only vendor I've seen that does this type of extremely high quality safety work based in a deep understanding of threat actors across violation types.\"\n\n...\n\n‍ Rabbit Hole\nAlice is powered by Rabbit Hole , built on billions of toxic, manipulative, and abusive data samples and cross-cultural expert analysis. Rabbit Hole adapts in real time, foreseeing emerging threats, surfacing unseen risks, and feeding guardrails, enabling Alice to test, harden, and protect systems of every kind: from UGC to GenAI and soon enough, humanoid robots.\nIt’s what enables us to protect half the world’s online users from harm, and why leading technology companies and frontier model labs rely on Alice at scale."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-uoadearbcqdye?sr=0-1&ref_=beagle&applicationId=AWSMPContessa",
+    "title": "AWS Marketplace: Real-Time Guardrails",
+    "excerpts": [
+     "Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\n12-month contract (1)\n\nInfo\n* Dimension | Description | Cost/12 months\n* Annual Commitment | Please contact ActiveFence for actual pricing | $500,000.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing uses a contract model billed on an annual commitment measured in units. You buy a quantity of units for a one-year term, and pricing depends on the number of units you commit to. There is a single pricing dimension, so you do not choose between tiers or plans here. The unit rate is not published, so you contact the vendor to get pricing for the quantity your deployment needs."
+    ]
+   },
+   {
+    "url": "https://docs.activefence.com/terms.pdf",
+    "title": "Terms and Conditions 2024 - ActiveFence.docx",
+    "excerpts": [
+     "Terms and Conditions\nThese Terms and Conditions (\" Terms and Conditions \") are a legally binding agreement between ActiveFence Ltd. (doing business as “Alice”) or any of its affiliates (the “ Company ”) and you, the person or entity that will be accessing or using Company’s online platforms and solutions (referenced below as \" Customer \") as this term is defined in the applicable order form, with respect to the use of the Company's online platform available to Customer by Company (the \" Solution \"). Company and Customer may also be referred to individually as a “ Party ” and collectively as the “ Parties ”.\nBy using the Company's Solution, Customer accepts these Terms and Conditions.\n\n...\n\ndefined in the applicable order form), a limited, non-exclusive, non-sublicensable, non-transferable right to use the Solution solely for Customer’s internal business purposes (“ Subscription ”).The"
+    ]
+   },
+   {
+    "url": "https://docs.activefence.com/",
+    "title": "Alice Documentation",
+    "excerpts": [
+     "Alice Alice Docs\nSDKs\n* WonderFence SDK\n* Parlant Integration SDK\nAlice.io Contact support\n\nWelcome to Alice's Documentation\n\nWhat are you looking for?\nWonderSuite User Guide Alice's comprehensive AI safety platform designed to help organizations secure, evaluate, and protect their AI systems throughout the entire lifecycle. Content Moderation User Guide Trust and Safety (T&S) professionals who will set up and manage end-to-end T&S operations from detection to action – using the Alice T&S platform. Integrations WonderFence plugs into the frameworks, runtimes and gateways your AI applications already use. API Documentation This guide provides comprehensive documentation for Alice's API offerings.\nBrowse all documentation\n\nMost Popular\n\n* Integrations\n* Adding a new application\n* WonderBuild assessment policies\n* WonderFence getting started\n\nEssentials"
+    ]
+   },
+   {
+    "url": "https://docs.activefence.com/api",
+    "title": "Alice API Documentation | Alice Documentation",
+    "excerpts": [
+     "* API Documentation\n* Introduction\n* WonderSuite\n* Content Moderation\n* Authentication\n* Home\n* Introduction\nOn this page\nVersion: 3.0.0\n\nAlice API Documentation\n\nAbout This Guide ​\n\nThis guide provides comprehensive documentation for Alice's API offerings:\nWonderSuite - Our GenAI protection suite:\n* WonderBuild : Red teaming and security assessment tools for AI applications\n\n...\n\nBoth sections below describe how to obtain and use each one.\n\nAPI Key ​\n\nGenerating an API Key – How To ​\n\nTo generate an API key –\n1. Click the Account Settings button.\n2. Select INTEGRATIONS and then select API Keys . A list of the Alice API keys that have already been defined is displayed.\n3. Click the Add Key button. The following displays –\n4. In the Key Name field, enter any free-text name to identify the key.\n5."
+    ]
+   },
+   {
+    "url": "https://activefence.com/docs",
+    "title": "Alice | Secure, Safe, & Trustworthy AI",
+    "excerpts": [
+     "Senior Manager, Responsible AI | Amazon AGI\n\"Alice is the only vendor I've seen that does this type of extremely high quality safety work based in a deep understanding of threat actors across violation types.\"\n\n...\n\nRabbit Hole adapts in real time, foreseeing emerging threats, surfacing unseen risks, and feeding guardrails, enabling Alice to test, harden, and protect systems of every kind: from UGC to GenAI and soon enough, humanoid robots.\nIt’s what enables us to protect half the world’s online users from harm, and why leading technology companies and frontier model labs rely on Alice at scale.\nAlice runs on Rabbit Hole, built on billions of toxic data samples and expert analysis, Rabbit Hole adapts in real time to surface risks and protect every system, from UGC to GenAI to humanoid robots. It’s why leading technology companies and frontier model labs rely on Alice at scale.\nNavigate GenAI Wonderland Learn More >"
+    ]
+   },
+   {
+    "url": "https://alice.io/blog/alice-raises-140m",
+    "title": "Alice Raises $140M for AI Trust, Safety, and Security",
+    "excerpts": [
+     "Alice Labs Trust & Safety\nBook a demo\nAlice Labs Trust & Safety\nBook a demo\nBack\nBLOG\n\nAlice Raises $140M to Make Sure AI Does Exactly What It's Supposed to Do\n\n...\n\nTL;DR\n\nAlice, an AI trust, safety, and security company, has raised $140 million led by Apax Digital, bringing its total funding to $280 million. The company works with 8 of the 10 top AI labs, protects over 3 billion people online, and is nearing $100 million in annual recurring revenue.\n\n...\n\nAlice, an AI trust, safety, and security company, today announced a $140 million funding round led by the Apax Digital Funds, with participation from Samsung, SentinelOne, Maj Invest, MoreTech and Phoenix\n\n...\n\nAlice, formerly ActiveFence, is a trust, safety, and security company built for the AI era. Founded in 2018 and headquartered in New York and Tel Aviv, the company is home to one of the world's"
+    ]
+   },
+   {
+    "url": "https://www.spotsaas.com/product/activefence/pricing",
+    "title": "ActiveFence Pricing: Detailed Cost & Plans & Alternatives",
+    "excerpts": [
+     "Pricing read from ActiveFence's official website as of Oct 2026. List prices change and published plans rarely match what a team of your size actually pays, so treat these figures as a reference rather than a quote.\nSource: ActiveFence official website\n\nIs ActiveFence free?\n\nYes, ActiveFence is free to start on its free plan. Pro is $2,000/month if you outgrow it.\n<Spotsaas advisor>\n\n...\n\nWe're here to help with all the questions and answers in one place.\nDoes ActiveFence offer a free trial?\nActiveFence offers a free plan (Freemium) with core features at no cost. You can upgrade to a paid plan anytime to unlock advanced features and higher limits.\nWhat pricing models does ActiveFence offer?\nActiveFence offers Freemium, Subscription pricing.\n\n...\n\nActiveFence?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"According to ActiveFence's official website, the starting price is $2,000/Month."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e92e50f227b4e3c9c985a68faaaaa30b"
+ }
+}

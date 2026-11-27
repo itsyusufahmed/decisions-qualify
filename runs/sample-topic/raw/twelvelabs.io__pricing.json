@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "TwelveLabs",
+  "website": "https://twelvelabs.io",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "TwelveLabs",
+   "website": "https://twelvelabs.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.469,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9995308392742588
+   }
+  },
+  "usage": {
+   "input_tokens": 2766,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.twelvelabs.io/list-price",
+    "title": "TwelveLabs Pricing: API Plans and Costs",
+    "excerpts": [
+     "Start free, pay as you go, or scale with enterprise contracts for video indexing, search, embed, and analyze APIs. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\n\nList pricing\n\nPay-as-you-go rates for usage beyond your plan's included allowances. Overage is available only on the Pro plan.\n\nManaged Intelligence\n\nUsage, Billed on, Rate, Managed Intelligence\nFile size of stored ready Assets\n$0.065/GB/month\n\nManaged Intelligence\n\nUsage\nManaged Intelligence\nBilled on\nFile size of stored ready Assets\nRate\n$0.065/GB/month\n\nWorkloads\n\nWorkload, Model / Agent, Rate, Jockey Responses, Jockey Agent, $2/1M tokens, Analyze Input, Pegasus 1.6\nVideo: $1.75/hour; Image: $3/1M tokens\n\nWorkloads\n\nJockey Responses, Jockey Agent, $2/1M tokens, Analyze Input, Pegasus 1.6\nVideo: $1.75/hour; Image: $3/1M tokens\nIndex Search (POST /search)"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/pricing",
+    "title": "TwelveLabs Pricing: API Plans and Costs",
+    "excerpts": [
+     "Start free, pay as you go, or scale with enterprise contracts for video indexing, search, embed, and analyze APIs. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\nPRICING\n\nStart free. Choose a plan as you grow.\n\nEvery plan includes storage, media processing, and access to TwelveLabs APIs.  Choose based on your media volume and monthly usage\nMonthly\nAnnual\n(-17%)\n\nFree\n\nExplore and test our APIs\n\n$0\n\n/month\nStart for Free\nManaged Intelligence\n3 GB\nCumulative storage\nWorkload\nBasic\nRenews monthly\nRate Limit\nBasic\nShared environment\n**Usage capped at plan limits **\n\nPlus\n\nRecommended\n\n...\n\nSSO/SAML included\nPRICING CALCULATOR\n\nEstimate your monthly cost\n\nEnter your asset size and expected Workload to see an itemized estimate in seconds\nPricing Calculator\n\nEvery plan includes\n\n...\n\nEach plan includes storage for Assets through Managed Intelligence and a monthly allowance for Workloads. These allowances are separate: using less storage does not increase your Workload allowance."
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/pricing?sa=X",
+    "title": "TwelveLabs Pricing: API Plans and Costs",
+    "excerpts": [
+     "Start free, pay as you go, or scale with enterprise contracts for video indexing, search, embed, and analyze APIs. published: \"Nov 10, 2026, 6:31 AM UTC\"\n\n[Platform]\nPricing\n[Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\nPRICING\n\nStart free. Choose a plan as you grow.\n\nEvery plan includes storage, media processing, and access to TwelveLabs APIs.  Choose based on your media volume and monthly usage\nMonthly\nAnnual\n(-17%)\n\nFree\n\nExplore and test our APIs\n\n$0\n\n/month\nStart for Free\nManaged Intelligence\n3 GB\nCumulative storage\nWorkload\nBasic\nRenews monthly\nRate Limit\nBasic\nShared environment\n**Usage capped at plan limits **\n\nPlus\n\nRecommended\n\n...\n\n**Usage capped at plan limits **\n\nPro\n\nScale with growing usage\n\n...\n\nEach plan includes storage for Assets through Managed Intelligence and a monthly allowance for Workloads. These allowances are separate: using less storage does not increase your Workload allowance."
+    ]
+   },
+   {
+    "url": "http://www.twelvelabs.io/product/product-overview",
+    "title": "Video AI Platform: Search, Analyze & Embed - TwelveLabs",
+    "excerpts": [
+     "Choose a plan as you grow.\n\nEvery plan includes storage, media processing, and access to TwelveLabs APIs. Choose based on your media volume and monthly usage.\nMonthly, Annual (-17%), Free, Explore and test our APIs\n\n$0\n\n/mo\nStart for Free\nManaged Intelligence, 3 GB, Workload Allowance, Basic, Rate Limit, Basic, Environment, Shared, Overage, SSO/SAML, Plus, Recommended\nBuild with more storage and usage\n\n$29\n\n/mo\nChoose Plus\nManaged Intelligence, 50 GB, Workload Allowance, Medium, Rate Limit, High, Environment, Shared, Overage, SSO/SAML, Pro\nScaling with flexible usage\n\n$99\n\n/mo\nChoose Pro\nManaged Intelligence, 200 GB, Workload Allowance, High, Rate Limit, High, Environment, Shared, Overage, Optional, SSO/SAML, Enterprise\nOrganizations with custom needs\n\nCustom\n\nContact Sales"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/product/product-overview?refer=similarlabs_ai-writing_video-intelligence-platform",
+    "title": "Video AI Platform: Search, Analyze & Embed - TwelveLabs",
+    "excerpts": [
+     "Build semantic search, summaries, recommendations, and more at scale. published: \"Nov 3, 2026, 11:59 PM UTC\"\n\n[Platform]\nPricing\n[Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\n\n...\n\nManaged Intelligence, 200 GB, Workload Allowance, High, Rate Limit, High, Environment, Shared, Overage, Optional, SSO/SAML, Enterprise\nOrganizations with custom needs\n\nCustom\n\nContact Sales"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/pricing-calculator",
+    "title": "TwelveLabs Pricing Calculator: Estimate API Costs",
+    "excerpts": [
+     "title: \"TwelveLabs Pricing: API Plans and Costs\" description: Compare TwelveLabs pricing plans. Start free, pay as you go, or scale with enterprise contracts for video indexing, search, embed, and analyze APIs. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\nPricing CALCULATOR\n\nEstimate your TwelveLabs costs\n\nChoose the use case most relevant to you\n\nLabel video for physical AI\nLabel 5,000 hours of new video a month. Each batch runs once, then delete assets.Segment5,000hrs of videokept 3 daysPut an AI agent on your library**\nAsk Jockey anything about your media. Your library stays stored so it’s always ready.Jockey ResponseJockey Search20GB assetskept all monthBuild a recommendation engine**\nEmbed 200 hours of new video a month."
+    ]
+   },
+   {
+    "url": "https://docs.twelvelabs.io/docs/get-started/plans-and-billing/plans-allowances-and-overage",
+    "title": "Plans, allowances, and overage",
+    "excerpts": [
+     "This page describes the new billing. For legacy billing, see Manage your plan. For the dates, see Migrate to the new billing.\nThe new billing charges for the storage of your assets and for the Workloads that you run on them. It has four plans: Free, Plus, Pro, and Enterprise. Each plan includes an allowance for both. This page explains the allowances, how the platform measures usage, and how overage works.\nFor the price and the allowances of each plan, see the Pricing page.\n\nKey concepts\n\nThis section explains the key concepts and terminology used on this page:\n* Asset: Your uploaded content.\n\n...\n\nFor overage rates, see the Overage Pricing page.\n* Plan | Overage\n* Free | Not available\n* Plus | Not available\n* Pro | Available. Off by default.\n* Enterprise | Available. On by default.\nTo turn overage on or off on the Pro plan:"
+    ]
+   },
+   {
+    "url": "https://docs.twelvelabs.io/agents/get-started/plans-and-billing/migrate-to-new-billing",
+    "title": "Migrate to the new billing | TwelveLabs",
+    "excerpts": [
+     "The following table shows what changes when your plan moves to the new billing. For the price and the allowances of each plan, see the Pricing page.\n* Topic | Legacy billing | New billing\n* Plans | The Free or Developer plan bills your API usage. A Jockey subscription (Free, Plus, or Pro) is separate. | One plan: Free, Plus, Pro, or Enterprise.\n* Allowances | N/A | Each plan includes a Managed Intelligence allowance and a monthly Workload allowance.\n* Free plan limits | Four limits apply. See Free plan limits.\n\n...\n\nTo move to a paid plan, select the Choose Plus button or the Choose Pro button on the Pricing page by January 3, 2027. Your plan moves to the new billing when you choose. If you do not choose, your plan moves to Free on January 4, 2027. Until your plan moves, you pay normal usage charges. Overage is available on the Pro plan and the Enterprise plan."
+    ]
+   },
+   {
+    "url": "https://docs.twelvelabs.io/docs/get-started/plans-and-billing",
+    "title": "Plans and billing | TwelveLabs",
+    "excerpts": [
+     "For clean Markdown of any page, append .md to the page URL. For a complete documentation index, see https://docs.twelvelabs.io/llms.txt.\n\nPlans and billing\n\nLearn how TwelveLabs plans, billing, and rate limits work, and manage your plan.\nThis section explains how TwelveLabs bills your usage and how to manage your plan.\nTwelveLabs is moving plans to the new billing in phases. Legacy billing applies to your plan until it moves.\n\nMigrate to the new billing\n\nSee when your plan moves to the new billing, what you can do before it moves, and how to enable storage accounting for pre-migration assets.\n\nPlans, allowances, and overage\n\nLearn about plans, allowances, overage, and how the platform measures your usage in the new billing.\n\nPre-migration assets\n\nLearn how assets that you uploaded before your plan moved count toward your allowance, and how to enable storage accounting for them.\n\nManage your plan\n\nUpgrade or downgrade your plan in legacy billing. See your usage and turn overage on or off in the new billing.\n\nRate limits"
+    ]
+   },
+   {
+    "url": "https://app.twelvelabs.io/pricing",
+    "title": "Pricing | Twelve Labs",
+    "excerpts": [
+     "Only pay for what you use.\nEstimate your costs\nPricing calculator\n\nFree\n\nFor testing and building\nGet started\n\nDeveloper\n\nFor launching and growing\nUpgrade plan Upgrade\n\nEnterprise\n\nFor scaling and enterprise-level service\nContact sales Contact sales\n\nMarengo (Search)\n\nIndexing by option (One-time)\nCustom\nVisual\nFree\nVisual\n$0.033 / min*\nAudio\nFree\nAudio\n$0.0083 / min*\nOptional (Marengo2.6 only)\nText in video\nFree\nText in video\n$0.067 / min*\nLogo\nFree\nLogo\n$0.10 / min*\nInfrastructure (Monthly)\nStored vector embeddings\nFree\nStored vector embeddings\n$0.0015 / min*\n\n...\n\nHow do I upgrade to the Developer plan? Do I have to use up 600 free minutes before switching to the Developer plan?\n\n...\n\nYou can upgrade to a Developer plan anytime by registering a credit card and selecting a Developer plan in the Dashboard interface. Twelve Labs does not automatically upgrade your plan to a Developer plan based on your usage.\nCan I finetune models?\nYes."
+    ]
+   }
+  ],
+  "decision_id": "decisions_09b9701d564bbdf6b77ffd9e9506f712"
+ }
+}

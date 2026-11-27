@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Mimica",
+  "website": "https://mimica.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Mimica",
+   "website": "https://mimica.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 8.727583369764512e-05,
+     "canada": 1.128491090771865e-05,
+     "united_kingdom": 0.9997525770334326,
+     "germany": 1.2830900341120511e-05,
+     "france": 1.028178696218727e-05,
+     "netherlands": 1.1651152106015765e-05,
+     "israel": 3.290505941619037e-05,
+     "india": 1.0038974780542986e-05,
+     "australia": 1.0465855887396667e-05,
+     "singapore": 5.218905956779441e-06,
+     "other": 1.8704741556983095e-05,
+     "unknown": 3.676484495516133e-05
+    },
+    "confidence": 0.9997300840364719
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0011918901714035562,
+     "51_200": 0.04000644795256649,
+     "201_1000": 0.7966531775087018,
+     "1001_plus": 0.0007505026318337775,
+     "unknown": 0.16139798173549447
+    },
+    "confidence": 0.7458164718858773
+   }
+  },
+  "usage": {
+   "input_tokens": 3196,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/mimica-automation",
+    "title": "Mimica | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nMimica’s cover photo\n\nMimica\n\nSoftware Development\n\nLondon, England 11,805 followers\n\nUnderstand work. Automate what matters.\n\nSee jobs Follow\n* View all 319 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nMimica transforms how enterprises understand, improve, and automate work. By capturing real activity across the desktop, Mimica turns clicks and keystrokes into detailed process maps that reveal inefficiencies and identify the best opportunities for automation.\n\n...\n\nMimica bridges the gap between process intelligence and agentic automation, helping enterprises operate more efficiently and automate at scale. Learn more at mimica.ai.\nWebsite https://mimica.ai\nExternal link for Mimica\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters London, England\nType Privately Held\nFounded 2018"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/mimica",
+    "title": "Mimica Automation company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Save\nAI-powered task mining creating process improvement roadmaps.\nHQ location\nLondon, United Kingdom\nWebsite\nmimica.ai\nLaunch date\nJan 2018\nEmployees\n201-500people\nEnterprise value\n$103—155m\nCompany register number\n11153050\nJobs\nView job openings\nhttps://twitter.com/mimicaai https://www.linkedin.com/company/mimica-automation/\nSomething missing? Suggest an update\n* B2B\n* saas\n\n...\n\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Mar 2018 | * Entrepreneurs First | N/A | Seed\n* Sep 2018 | * Episode 1 Ventures | N/A | Seed\n* Sep 2019 | N/A | £350k | Grant\n\n...\n\nThe company was co-founded in London in 2018 by CEO Tuhin Chakraborty and CTO Raphael Holca-Lamarre. The founders met through the Entrepreneur First accelerator program.\n\n...\n\nThe company's core technology observes employee actions at the desktop level, analyzing clicks and keystrokes to automatically generate detailed process maps."
+    ]
+   },
+   {
+    "url": "https://aworkado.co/companies/mimica-automation",
+    "title": "Mimica: company profile, remote and hybrid jobs · Aworkado",
+    "excerpts": [
+     "Aworkado\nJobs\nCompanies Locations Advice\nMimica\n\nMimica\n\nTransforming enterprise efficiency, one process at a time\nShare company\nOverview Jobs\n\nAbout Mimica\n\nMimica transforms how enterprises understand, improve, and automate work. By capturing real activity across the desktop, Mimica turns clicks and keystrokes into detailed process maps that reveal inefficiencies and identify the best opportunities for automation.\n\n...\n\nMimica\nMimica Mimica\nTransforming enterprise efficiency, one process at a time\n\nCompany size\n\n201-500 employees\n\nFounded in\n\n2018\n\nIndustry\n\nSoftware Development\n\nHeadquarters\n\nLondon, England\n\nSocial media\n\nVisit mimica.ai\n\n11 jobs at Mimica\n\n...\n\nUnited States Senior/Lead Python Engineer\nSenior\nFull Time\nRemote\nMimica\nMimica Posted November 22, 2026\nUK\nCanada\n+ 4 more Lead/Staff Product Manager (Ai Automation) | Remote\nSenior\nFull Time\nRemote"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/mimicaautomation",
+    "title": "Mimica | LinkedIn",
+    "excerpts": [
+     "Transforming enterprise efficiency, one process at a time\n\nSee jobs Follow\n* View all 236 employees\n* Report this company\n\nAbout us\n\n...\n\nHere’s how we do it: Mimica’s AI-powered task mining observes employee actions across the desktop and categorizes them into detailed process maps.\n\n...\n\nGet started at Mimica.ai\nWebsite https://mimica.ai\nExternal link for Mimica\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London, England\nType Privately Held\nFounded 2018\nSpecialties Machine Learning, Artificial Intelligence, RPA, Process Mapping, Process Discovery, Enterprise Software Solutions, Enterprise AI, Process Excellence, Task Mining, Process Intelligence, Workforce Productivity, Automation, Process Optimization, Process Improvement, and Digital Transformation\n\n...\n\nSo you can prioritize only the most time-saving and efficiency-gaining tasks — then continuously monitor the impact of your improvements.\n\nLocations\n\n* Primary\n20 Saint Thomas Street\nLondon, England SE1 9RS, GB\nGet directions\n* New York City, US\nGet directions\n\nEmployees at Mimica\n\n* ### Greg Johnson"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/mimica",
+    "title": "Mimica Funding: $32.2M Raised, Investors & History (2026 ...",
+    "excerpts": [
+     "Mimica is an artificial intelligence company in London, United Kingdom, founded in 2018. It has raised $32.2M across 3 rounds, most recently a $26.2M Series B in September 2025.\nCapture, Map & Automate Your Processes with AI\nFollow\nSave\nShare Report data issue\nArtificial Intelligence SaaS\nHeadquarters London, England\nEmployees 201–500\nFounded 2018\nBusiness Model B2B\nWebsite mimica.ai\nTotal Funding $32.2M\nLast Round $26.2M Series B Sep 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nMimica was founded in 2018 on the idea of handing monotonous tasks over to AI, freeing people to focus on their most engaging, valuable work.\n\n...\n\nIn 2022 it launched Miner, an AI-powered task mining product delivering intelligence on ROI, automatability, and ease of automation.\nSummary\nIt lists 201–500 employees. It has raised $32.2M in total across 3 rounds, most recently a $26.2M Series B round in Sep 2025."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/mimica.ai",
+    "title": "Mimica (mimica.ai): turns employee desktop activity | Present of AI",
+    "excerpts": [
+     "description: Mimica turns employee desktop activity into process maps and AI agents that execute the work, per the company. Based in the United Kingdom.\n\n...\n\n← All spotlights Is this your company? Claim this page Part of Mimica? Add the badge to your siteLast updated 17 Nov 2026Company Spotlight, public sources\n<Mimica icon>\n\nMimica\n\nMimica turns employee desktop activity into process maps and AI agents that execute the work, per the company.\n\nWhat does Mimica do?\n\n...\n\n* ·Its customers include ClearBank, Philips, McKesson, Cantor Fitzgerald, Goodyear, and The City of Amarillo.\nCompany\nKey facts\n* Company\n* Mimica (London, United Kingdom)\n* Founders\n\n...\n\nLatest news\nVerified, last 12 months\n* Date | Headline and source\n* 16 Sept 26 | Mimica Automation Number of Employees 2026 | Employee Count & Headcount DataRevelio Labs"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/mimica/__TmQyit3jC0PbJeYCiB8C2iKFTPt-NO4WW_cmtsbMj-s",
+    "title": "Mimica - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "Last updated: August 26, 2026\nClaim Profile Suggest Edits\n* Linkedin\n\n...\n\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Documents\n* MIMICA AUTOMATION LIMITED CIN: 11153050 , United Kingdom, Active | Jan 18, 2018 | - | 11 (As on Dec 31, 2024) | Buy Now\n\n...\n\nMimica has 292 employees as of Jul 26. Here is Mimica's employee count trend over the years:\nEmployee count trend for Mimica\nlock Uncover Mimica's growth story! Sign up today!\n\n...\n\nWhen was Mimica founded?\nMimica was founded in 2018 and raised its 1st funding round within a year of its incorporation."
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/11153050",
+    "title": "MIMICA AUTOMATION LIMITED overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search for a company or officer\nSearch Advanced company search Link opens in new window\n\nMIMICA AUTOMATION LIMITED\n\nCompany number 11153050\nFollow this company File for this company\n* Company Overview for MIMICA AUTOMATION LIMITED (11153050)\n* Filing history for MIMICA AUTOMATION LIMITED (11153050)\n* People for MIMICA AUTOMATION LIMITED (11153050)\n\n...\n\nRegistered office address 9th Floor 107 Cheapside, London, United Kingdom, EC2V 6DN\nCompany status Active\nCompany type Private limited Company\nIncorporated on 16 January 2018\n\nAccounts\n\nNext accounts made up to 31 December 2026 due by 30 September 2027\nLast accounts made up to 31 December 2025\n\nConfirmation statement\n\nNext statement date 2 April 2027 due by 16 April 2027\nLast statement dated 2 April 2026\n\nNature of business (SIC)\n\n* 62012 - Business and domestic software development"
+    ]
+   },
+   {
+    "url": "https://mimica.ai/about-us",
+    "title": "About Us",
+    "excerpts": [
+     "ABOUT\n\nTransforming how enterprises measure efficiency\n\nMimica helps the world’s largest enterprises meet ambitious transformation goals through unprecedented workflow visibility. Our AI automatically translates the clicks and keystrokes that make up a team’s work into comprehensive process maps, delivering an actionable roadmap for process improvement and automation.\nOUR MISSION\nEmpower enterprises, teams, and individuals to reclaim their most precious resource — time\nOur vision is a world where business processes run seamlessly. We’re making it a reality, having saved enterprises over 1 million hours of productivity – and counting.\n\nOur investors & advisors\n\nOur journey\n\n2018\n\n...\n\nMimica Automation Ltd  20 St Thomas Street  London, SE1 9RS\nCopyright Mimica Automation Ltd 2026. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/mimica",
+    "title": "Mimica - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "It was founded in 2018 and is based in London, United Kingdom.\n\nHeadquarters Location\n\n20 Saint Thomas Street\nLondon, England, SE1 9RS,\nUnited Kingdom\n+1 (347) 793-5528\nLoading...\nLoading...\n\nExpert Collections containing Mimica\n\n...\n\nThe investment will accelerate Mimica’s mission to be the bridge between how work is done in enterprises today and how it can be done with agentic AI, giving organisations the process knowledge they need to train and operate AI agents reliably, compliantly and at scale. There’s a growing gap between what enterprise AI tools promise and what companies are currently able to achieve, with 95% of generative AI pilots failing, and more than 40% of agentic AI projects forecast to be abandoned by 2027.\n\n...\n\nLearn more by requesting a demo\n\nMimica Frequently Asked Questions (FAQ)\n\n* When was Mimica founded?\nMimica was founded in 2018.\n* Where is Mimica's headquarters?\nMimica's headquarters is located at 20 Saint Thomas Street, London.\n* What is Mimica's latest funding round?\nMimica's latest funding round is Series B.\n* How much did Mimica raise?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0e665ed95194dae9050cc3d20eb951b5"
+ }
+}

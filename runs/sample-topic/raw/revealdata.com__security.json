@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Reveal",
+  "website": "https://revealdata.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Reveal",
+   "website": "https://revealdata.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.51,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9967400195785239
+   }
+  },
+  "usage": {
+   "input_tokens": 2223,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://security.revealdata.com/",
+    "title": "Reveal Data Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Reveal Data Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nGet access\n​\nControl K\n​\n\nOverview\n\nWelcome to Reveal Data's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* CSA STAR Certification\n* CSA STAR Level 1\n* Cyber Essentials\n* EU-US DPF\n* GDPR\n* ISO/IEC 27001\n* ISO/IEC 27001 SoA\n* SOC 2 Type 2\n\nReveal Data is reviewed and trusted by\n\n...\n\nISO 27001:2022 certificate for Reveal now available!\n\nCompliance\nReveal is proud to announce the completion of the ISO 27001 audit for 2025! The following products are now ISO 27001 Certified:\nReveal Enterprise\nLogikcull\nOnna\nZyLAB\nReveal Hold Classic\nIPRO\nThe certificate can be found in the Compliance section of the Trust Center.\nBuilt on SafeBase by Drata Logo"
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/why-reveal",
+    "title": "Why Reveal - Reveal Data",
+    "excerpts": [
+     "Company\nMore about Reveal\nSince 2008, we’ve empowered organizations to navigate complex legal challenges and make better data-driven decisions with precision and speed.\n\n...\n\nLeading AI in eDiscovery and investigations since 2008.\n\nFlexible Solutions\n\nSuitable for customers and matters of every type and size, our offerings include Reveal and Logikcull, available as SaaS, customer-managed cloud, on-premise, hybrid, and mobile solutions.\n\nSecurity and Compliance\n\nWe remain committed to the confidentiality and integrity of your data with ISO 27001 and SOC 2 Type 2 certifications.\n\nWe are all in on AI\n\nWith Reveal AI, translate and transcribe content across languages, and even change the interface language."
+    ]
+   },
+   {
+    "url": "https://myemail-api.constantcontact.com/-Reveal--Reveal-is-now-SOC-2-compliant.html?aid=P6XpD92RD0I&soid=1130896368366",
+    "title": "|Reveal| Reveal is now SOC 2 compliant",
+    "excerpts": [
+     "SHARE:\nJoin Our Email List\n* Click the translate button above this message or click here for translation instructions\n* \n* \n* \n \n* Internal Only May 16, 2024\n* # Reveal is now SOC 2 compliant\n*  | \nWe’re excited to announce that Reveal has been awarded the SOC 2 certification. SOC 2 compliance means that Reveal has been audited and shown to be maintaining the information security standard developed by the American Institute of Certified Public Accountants (AICPA).\nOur SOC 2 report demonstrates a commitment to security and builds trust that an independent auditor has evaluated Reveal based on the security and confidentiality criteria set forth by AICPA.\nWhile SOC 2 is not a legal requirement, many larger businesses and organizations only consider vendors who have a valid SOC 2 report. With this announcement our sales teams can confidently address questions about Reveal security.\n* # Customers asking for our SOC 2 Report"
+    ]
+   },
+   {
+    "url": "https://security.revealdata.com/?tcuUid=992873d6-fc5a-48c9-a725-a7ca961a674a",
+    "title": "Reveal Data Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Reveal Data Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nGet access\n​\nControl K\n​\n\nOverview\n\nWelcome to Reveal Data's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* CSA STAR Certification\n* CSA STAR Level 1\n* EU-US DPF\n* GDPR\n* ISO/IEC 27001\n* ISO/IEC 27001 SoA\n* SOC 2 Type 2\n\nReveal Data is reviewed and trusted by\n\n*  American Electric Power\n\n...\n\nSubscribe\n\nISO 27001:2022 certificate for Reveal now available!\n\nCopy link\nCompliance\nReveal is proud to announce the completion of the ISO 27001 audit for 2025! The following products are now ISO 27001 Certified:\nReveal Enterprise\nLogikcull\nOnna\nZyLAB\nReveal Hold Classic\nIPRO"
+    ]
+   },
+   {
+    "url": "https://revealdata.com/privacy-policy",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "Support and Documentation Get support for your Reveal product 24/7/365. Trust Center Learn about our security. Request access to security documentation.\nNo Upcoming Events? Stay in the Loop!\n\n...\n\nSince 2008, we’ve empowered organizations to navigate complex legal challenges and make better data-driven decisions with precision and speed.\n\n...\n\nThe data we collect automatically\nOur web server logs collect the domain names and network information of visitors to our Websites automatically (such as IP address or device identifier).\n\n...\n\nIf you have any questions regarding our privacy policy or our use of personal data, please contact us at privacy@revealdata.com .\nReveal Data Corporation Data Privacy and Security 145 S. Wells St. Suite 600 Chicago IL 60606 USA\nModified 12 December 2025\nIndustries\nCorporations Law Firms Legal Service Providers Government Education\nResources"
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/resources/reveal-security",
+    "title": "Reveal Security - Reveal Data",
+    "excerpts": [
+     "Reveal offers tailored solutions across a wide range of industries.\nCorporations Gain control, reduce risks, and resolve disputes faster.\n\n...\n\nSupport and Documentation Get support for your Reveal product 24/7/365. Trust Center Learn about our security. Request access to security documentation.\n\n...\n\nCompany\nMore about Reveal\nSince 2008, we’ve empowered organizations to navigate complex legal challenges and make better data-driven decisions with precision and speed.\n\n...\n\nReveal Security\n\nLearn how Reveal protects customer data with end-to-end encryption, compliance certifications, secure infrastructure, and advanced threat monitoring across its eDiscovery platform.\n‍\n\nRelated articles\n\nView all\nRelated Content ### AI-Assisted Document Review: Security & Data Privacy\nRelated Content ### 2026 eDiscovery Buyers Report: AI and Deployment Trends"
+    ]
+   },
+   {
+    "url": "https://revealdata.com/compliance",
+    "title": "Reveal Data Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "## ## Reveal Data is reviewed and trusted by\nAmerican Electric Power-company-logo American Electric Power"
+    ]
+   },
+   {
+    "url": "https://security.revealdata.com/?itemName=reports&source=click",
+    "title": "Reveal Data Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "## Documents\nAll Public Private\nGet access Bulk download\nCOMPLIANCE CSA STAR Certification\nCOMPLIANCE CSA STAR Level 1\nCOMPLIANCE ISO/IEC 27001\nCOMPLIANCE ISO/IEC 27001 SoA\nCOMPLIANCE SOC 2 Type 2"
+    ]
+   },
+   {
+    "url": "https://www.revealdata.com/about-us?industry=Government",
+    "title": "About Reveal - revealdata.com",
+    "excerpts": [
+     "Company\nMore about Reveal\nSince 2008, we’ve empowered organizations to navigate complex legal challenges and make better data-driven decisions with precision and speed.\n\n...\n\nWith industry-leading artificial intelligence capabilities and visual analytics , our platform covers all phases of the EDRM from information governance through presentation. Our technology is used by organizations of all types, sizes, and levels of sophistication to uncover more useful information faster and get to actionable insights sooner.\n\nOur mission\n\nOur mission is to provide a seamless end-to-end technology solution powered by industry-leading AI that enables organizations to accelerate workflows and reduce eDiscovery costs.\n\nOur AI pledge\n\nReveal pledges to follow the responsible use of data when developing AI models — employing trustworthy practices, knowledgeable practitioners, and secure methodologies."
+    ]
+   },
+   {
+    "url": "http://revealdata.com/ai-pledge",
+    "title": "AI Pledge",
+    "excerpts": [
+     "News\naji is now available - See a live demostration On-Demand\nWatch On-Demand\n\nAI Pledge\n\nReveal pledges to follow the responsible use of data when developing AI models — employing trustworthy practices, knowledgeable practitioners, and secure methodologies.\n\nTrustworthy\n\nWe never use client data for AI Models without their explicit permission.\n\nKnowledgeable\n\nWe build AI Models using knowledgeable and trained professionals.\n\nSecure\n\nWe tailor security measures to match the privacy needs of data contributors.\n\nAI Pledge Committee\n\nMeet the Reveal AI Pledge Committee. This committee is responsible for developing the AI Pledge, promoting its adoption, and advocating for the responsible use of data when developing AI models.\nBio\n\nIrina Matveeva\n\nChief of Data Science & AI\nBio\n\nJay Leib\n\nChief Strategy & Innovation Officer\nBio\n\nCat Casey\n\nChief Growth Officer\nBio\n\nGeorge Socha\n\nSVP of Brand Awareness"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b0fee8a9e0f25f78a93bfae9c0663492"
+ }
+}

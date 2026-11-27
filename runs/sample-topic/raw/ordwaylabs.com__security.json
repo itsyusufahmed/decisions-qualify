@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Ordway",
+  "website": "https://ordwaylabs.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Ordway",
+   "website": "https://ordwaylabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.489,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9966473339442387
+   }
+  },
+  "usage": {
+   "input_tokens": 2374,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://ordwaylabs.com/contact-us/ordway-soc-2-request/",
+    "title": "Ordway SOC Report Request",
+    "excerpts": [
+     "\nRequest SOC 1 or 2 Report\n\nDirectly from our Security and Compliance Team\n\nOrdway SOC 1 Type 2 and SOC 2 Type 2 Reports\n\nOrdway obtains both SOC 1 Type 2 and SOC 2 Type 2 independent assurance reports annually from an external auditor. A copy of these reports can be provided upon request to Ordway customers and business partners. Submit the form below to obtain a copy of the latest versions.\n\n...\n\nThe SOC 1 Type 2 is an independent assurance report, performed under the AICPA’s SSAE standards, that evaluates controls relevant to customers’ financial reporting.\n\n...\n\nAbout Ordway’s SOC 2 Type 2 Report\n\nAs Ordway’s applications house sensitive data and support critical business operations for our customers, we obtain a SOC 2 Type 2 report once per year."
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/blog/ordway-completes-first-soc-2-audit/",
+    "title": "Ordway Completes First SOC 2 Audit",
+    "excerpts": [
+     "\"2026-09-23T07:01:39+00:00\" author: \"Sameer Gulati\" categories:\n* \"Blog\"\n\nOrdway Completes First SOC 2 Audit\n\nWe are thrilled to announce Ordway has successfully completed an audit established by the American Institute of Certified Public Accountants (AICPA) to certify its SOC 2 compliance.\n\n...\n\nOrdway’s SOC 2 audit verifies that an independent accounting firm reviewed and tested the company’s internal controls and confirmed that they meet the AICPA’s rigorous requirements for security, availability, and processing integrity. In this case, we worked closely with Aprio, LLP, a nationally recognized, CPA-led business advisory firm to conduct the audit. We’re proud to say that Ordway achieved this accreditation!"
+    ]
+   },
+   {
+    "url": "https://www.prweb.com/releases/ordway-achieves-soc-2-compliance-demonstrating-commitment-to-security-827720970.html",
+    "title": "Ordway Achieves SOC 2 Compliance Demonstrating Commitment to Security",
+    "excerpts": [
+     "Ordway's SOC 2 report provides evidence of its ability to deliver enterprise-quality software to its clients by demonstrating the necessary internal controls and processes.\n\nNews provided by\n\nOrdway\nAug 26, 2020, 10:00 ET\n\nShare this article\n\n    \nShare to X\nShare this article\n* * * *\nShare to X\nOrdway platform achieves SOC 2\nWASHINGTON , Aug. 26, 2020 /PRNewswire-PRWeb/ -- Ordway, the next-generation billing and revenue automation platform for scaling companies, today announced that it has completed its SOC 2 audit. This attestation provides evidence that Ordway has a strong commitment to"
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/products/revenue-recognition-software-asc-606-ifrs-15/",
+    "title": "Revenue Recognition Software for SaaS | ASC 606 & IFRS 15 | Ordway",
+    "excerpts": [
+     "Publish journal entries from Ordway’s revenue sub ledger to multiple general ledgers and accounting applications.\n* \n\nMulti-jurisdiction:\n\n...\n\nGenerate journal entries that adhere to both US GAAP (ASC 606) and international (IFRS 15) standards for revenue recognition.\ninfographic characters placing pins on a global map with financial charts\nAICPA SOC logo\n\nSOC 2 Certification\n\nAn independent accounting firm has reviewed and tested Ordway’s internal controls to confirm that they meet the AICPA’s rigorous requirements for security, availability, and processing integrity.\n\n...\n\nOrdway can supply the journal entries for revenue-related accounts to a general ledger for consolidation and presentation on the income statement, balance sheet, cash flow statement, and others."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/ordway",
+    "title": "Ordway - Billing and Revenue Automation | LinkedIn",
+    "excerpts": [
+     "Software Development\n\nWashington, District of Columbia 4,321 followers\n\nThe finance platform for innovative business models\n\nFollow\n* View all 62 employees\n* Report this company\n\nAbout us\n\nOrdway is a high-growth SaaS company based in Washington DC. We offer a suite of financial software applications that provide subscription billing, accounts receivable, revenue recognition and business KPI reporting. Ordway works with many of the world's most innovative companies to help them implement innovative pricing strategies and contract structures.\nWebsite https://ordwaylabs.com\nExternal link for Ordway - Billing and Revenue Automation\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Washington, District of Columbia\nType Privately Held\nFounded 2018\nSpecialties billing, invoicing, SaaS, payments and collections, finance, revenue recognition, saas metrics, ARR reporting, and accounts receivable"
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/company/overview/",
+    "title": "Meet Ordway - The finance platform for innovative business ...",
+    "excerpts": [
+     "url: \"https://ordwaylabs.com/company/overview/\" type: \"Page\" publisher: \"Ordway\" language: \"en-US\" published: \"2022-02-10T18:51:21+00:00\" updated: \"2025-11-21T13:29:50+00:00\"\n\nOverview\n\nMeet Ordway\n\nThe finance platform for innovative business models\n\nThe Ordway Vision\n\nThe first billing system with code written in future tense\nOrdway wasn’t designed for how business was done in the past, but for how it is done today and how it will be done in the future.\n\n...\n\nAutomate payment collection, aging reports, dunning and customer communications.\n\nCollect payments » Dunning automation »\n\nRevenue recognition\n\nTrack deferred revenue & standalone selling prices under ASC 606 & IFRS 15.\n\nASC 606 & IFRS 15 » Revenue Subledger »\n\nInvestor metrics"
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/ai-llm/",
+    "title": "Ordway | AI & LLM Machine-Readable Context for Quote-to-Cash Automation",
+    "excerpts": [
+     "Ordway supports both sales-led and product-led customer acquisition. Companies can embed checkout and subscription-management experiences in websites, applications, app stores, or customer portals.\n\n...\n\nFinance teams describe an automation in plain language and Ordway configures it, without engineering involvement or professional services.\nSupported workflow types:\n\n...\n\nBuyers should validate current functionality, general-availability status, and audit controls directly with each vendor.\n\n7. Billing and Monetization for AI Companies\n\n...\n\n* Cloud-based, multi-tenant SaaS application\n* SOC 1 and SOC 2 audited by an independent accounting firm against AICPA trust-services criteria for security, availability, and processing integrity\n* SOC report available on request via the SOC 2 request form\n* Published privacy policy and 24/7 service availability commitments, excluding scheduled maintenance"
+    ]
+   },
+   {
+    "url": "https://support.ordwaylabs.com/hc/en-us/articles/55298116928788-Ordway-November-2026-Release-Notes",
+    "title": "Ordway November 2026 - Release Notes – Ordway Support Portal",
+    "excerpts": [
+     "Ordway Support Portal Help Center home page\nSign in\n1. Ordway Support Portal\n2. Release Notes\n3. Latest Release\nArticles in this section\n* Ordway November 2026 - Release Notes\n\n...\n\n* Ordway Analytics now allows users to edit public dashboards , making it easier to maintain shared dashboards.\nThe Report List and Dashboard pages also load faster, helping users access their reports and dashboards more efficiently.\n\nBilling\n\nBilling enhancements provide greater flexibility when handling usage after invoicing and make it easier to find eligible invoices when applying payments and credits.\n\n...\n\n* Ordway now supports automatic Realized FX Gain/Loss adjustments for Credits applied to invoices or Debit Memos when their exchange rates differ."
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/press-releases/",
+    "title": "Press Releases Archives - Ordway",
+    "excerpts": [
+     "Category\n\nPress Releases\n\nOrdway’s AI Cash Application Agent Now Matches Checks from Lockbox Deposits Press Releases\n\nOrdway’s AI Cash Application Agent Now Matches Checks from Lockbox Deposits\n\nAn enhanced version of its cash application agent that now includes invoice-to-payment matching for bulk lockbox deposits. For each invoice, the agent updates the customer's balance and creates the appropriate accounting entries in the company's…\nOrdway Labs\nOrdway Labs November 17, 2026\nOrdway Secures $20M in Growth Capital to Accelerate AI Roadmap Press Releases\n\nOrdway Secures $20M in Growth Capital to Accelerate AI Roadmap\n\nThe company has secured access to $20M in additional equity and debt funding to accelerate investments in AI product development and company growth.\nOrdway Labs\nOrdway Labs August 5, 2026"
+    ]
+   },
+   {
+    "url": "https://support.ordwaylabs.com/hc/en-us/articles/51890572986900-September-2026-Ordway-Platform-Release-Notes",
+    "title": "September 2026 Ordway Platform Release Notes – Ordway Support Portal",
+    "excerpts": [
+     "Dashboards are now enabled for all companies by default. The Dashboard option is no longer controlled by a toggle in Company Settings , ensuring that dashboards are available consistently across new and existing companies.\n\nMore Complete Renewal Reporting ENHANCEMENT\n\n* The Renewal report now includes cancelled versions of subscriptions alongside renewed and expired versions.\nThis gives you a complete view of subscription changes and ensures cancelled subscription versions are reflected in renewal reporting.\nKey Benefits\n\n...\n\n* Set up order inheritance: Create an Invoice custom field with the Inherited field type and select Order as the source object.\n\n...\n\nUse filters such as customer, product, and transaction type, along with the applicable date range, to run journal entries for the business units or transactions that are ready for processing."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8cd5bf2b5adcac517fe4ed52e653b09a"
+ }
+}

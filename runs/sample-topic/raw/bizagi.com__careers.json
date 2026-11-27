@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Bizagi",
+  "website": "https://bizagi.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bizagi",
+   "website": "https://bizagi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.637,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.023485600558948622
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.5553172484397059
+   }
+  },
+  "usage": {
+   "input_tokens": 3089,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bizagi.wd3.myworkdayjobs.com/Bizagi_Career_Site",
+    "title": "Search for Jobs - Myworkdayjobs.com",
+    "excerpts": [
+     "careers home\nSign In\nBizagi Homepage Search for Jobs Introduce Yourself\nSearch\nFilters\nLocation\nTime Type\nJob Category\nMore\nSearch for Jobs page is loaded\n9 JOBS FOUND\nJump to selected job details\n* \n\nLegal Counsel\n\nlocations Bogota\nposted on Posted 6 Days Ago\n* JR766\n* \n\nGovernance, Risk & Compliance Specialist\n\nlocations Bogota\nposted on Posted 6 Days Ago\n* JR746\n* \n\nIntern / Sena\n\nlocations Bogota\nposted on Posted 7 Days Ago\n* JR757\n* \n\nAccounting Assistant\n\nlocations Bogota\nposted on Posted 8 Days Ago\n* JR748\n* \n\nProduct Marketing Manager, Expansion & Growth\n\nlocations Wooburn Green\nposted on Posted 27 Days Ago\n* JR747\n* \n\nAccounting Assistant\n\nlocations Bogota\nposted on Posted 30+ Days Ago\n* JR737\n* \n\nLegal Counsel\n\nlocations United States (Remote)\nposted on Posted 30+ Days Ago\n* JR733\n* \n\nAI‑First Full Stack Developer (.NET / Angular / Azure)\n\nlocations Bogota\nposted on Posted 30+ Days Ago"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/about/careers",
+    "title": "Careers at Bizagi",
+    "excerpts": [
+     "Bizagi is a software company that helps organizations boost business efficiency and modernize operations.\n\n...\n\nThroughout the year, we organize various activities, including:\n'Join and Connect' meetings led by company VPs\nHealth Week\nSummer and end-of-year socials\n\nInside perspectives\n\nWendy\n\nSupport\n\n\"With many years of software development experience, joining Bizagi was a great opportunity for me to utilize my skills to help clients further the positive impact of their enterprise projects.\"\n\n...\n\nWorking at Bizagi is a constant learning journey; about technology, about industries, and about processes, which ultimately enables me to learn about people.\"\n\nAlex\n\nSales\n\n...\n\nconsider there is gender equality in the workplace at Bizagi\n99%\nunderstand how their work and the work of their team impacts the rest of the organization\n\nWant to join us?\n\nSearch opportunities"
+    ]
+   },
+   {
+    "url": "https://builtin.com/job/business-development-representative-bdr/8826498",
+    "title": "Business Development Representative - BDR - Bizagi | Built In",
+    "excerpts": [
+     "Bizagi Jobs\nBusiness Development Representative - BDR\n ## Bizagi\n\nBusiness Development Representative - BDR\n\nSorry, this job was removed at 02:07 p.m. (UTC) on Friday, Jun 05, 2026\nBe an Early Applicant\n4 Locations\nIn-Office or Remote\nSoftware • Automation\nThe Role\nBizagi is at the forefront of the rapidly growing enterprise automation and AI market.\n\n...\n\nAI is everywhere, but without a solid foundation, it can’t deliver ROI. Bizagi bridges that gap—connecting AI to end-to-end processes and measurable outcomes to ensure real results.\nCompanies use Bizagi to automate processes, build low-code apps, and integrate systems. Now, they’re adding our AI Agents, Workers, and Assistant in just weeks.\n\n...\n\nThis is an exciting opportunity for high-energy, driven individuals who are excited to build pipelines, engage enterprise prospects, and grow a career in technology sales."
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/bizagi-latam-s-a-s",
+    "title": "Bizagi Latam S.A.S. careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Bizagi Latam S.A.S.\n\nJobs at Bizagi Latam S.A.S.\n\nBizagi provides a cloud-native business orchestration and process automation platform. Its products combine low-code application development, workflow automation, artificial intelligence, governance, and system integration for enterprise customers across sectors such as banking, insurance, healthca…\n\n...\n\nCompany size 201–500 employees\nStage Private Equity\nOpen roles 4\nGet Bizagi Latam S.A.S. job alerts\nAll 4 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Legal Counsel Bogotá, Colombia Full-time · On-site — 2 weeks ago\n2. Product Marketing Manager, Expansion & Growth United Kingdom Full-time · On-site — 1 month ago\n3. Accounting Assistant Bogotá, Colombia Full-time · On-site — 1 month ago\n4. Governance, Risk & Compliance Specialist Bogotá, Colombia Full-time · On-site — 2 months ago"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/bizagi",
+    "title": "Bizagi | LinkedIn",
+    "excerpts": [
+     "AI Ignite packages take organizations live with AI Agents or AI Assistants in approximately seven weeks.\n\n...\n\nJoin our next virtual Bizagi Pulse session on Wednesday, November 18th to see Bizagi AI Advisor in action and learn how it works. 👉 https://okt.to/mWPB2X 📊 Opportunities ranked by data: Bizagi AI Advisor looks at the last 30 days of production telemetry and gives every task an opportunity score from 0 to 100.\n\n...\n\n* ### Globant IT Services and IT Consulting San Francisco, CA\n* ### Bancolombia Banking Medellín, Antioquia\n* ### Nintex Software Development Bellevue, Washington\nShow more similar pages Show fewer similar pages\n\nBrowse jobs\n\n* ### Bizagi jobs 29 open jobs\n* ### Analyst jobs 694,057 open jobs\n* ### Financial Analyst jobs 102,246 open jobs\n* ### Consultant jobs 760,907 open jobs\n* ### Support Engineer jobs 294,729 open jobs\n* ### Engineer jobs 555,845 open jobs"
+    ]
+   },
+   {
+    "url": "https://www1.infotech.com/software-reviews/categories/business-process-management/compare/bizagi-vs-cmw-platform",
+    "title": "Bizagi vs CMW Platform 2026 | Business Process Management",
+    "excerpts": [
+     "A BPM system helps to design, model, formalize, document, automate and make business process execution more efficiently. It allows companies to manage entire business process life cycles, model scenarios and discover opportunities.\n\nCommon Features\n\nCollaboration | Mobile | Form and Report Building | Process Simulation and Execution | Process Monitoring and Optimization | Deployment | Process Modelling and Design | BPM Workflow and Approvals | Knowledge and Document Management | Business Rules Management | Process Management | Process Catalogue | Process Orchestration | Task Mining\nDate compared on: November 24, 2026\nLearn More Read Less\nBizagi logo\nBizagi\nBizagi\n8.3\nComposite Score\nProduct Scorecard\n15+ pages\n41 reviews\nCMW Platform logo\nCMW Platform\nCMW Lab\n8.9\nComposite Score\nProduct Scorecard\n15+ pages\n135 reviews\nCompare Bizagi , CMW Platform\n\nHow To Use This Head-to-Head Comparison\n\nSoftwareReviews captures the most compelling, useful, and detailed end user information on software satisfaction to help evaluate, compare, and ultimately select the best solution for your business."
+    ]
+   },
+   {
+    "url": "https://www1.infotech.com/software-reviews/categories/business-process-management/compare/bizagi-vs-airtable",
+    "title": "Bizagi vs Airtable 2026 | Business Process Management",
+    "excerpts": [
+     "It allows companies to manage entire business process life cycles, model scenarios and discover opportunities.\n\nCommon Features\n\nCollaboration | Mobile | Form and Report Building | Process Simulation and Execution | Process Monitoring and Optimization | Deployment | Process Modelling and Design | BPM Workflow and Approvals | Knowledge and Document Management | Business Rules Management | Process Management | Process Catalogue | Process Orchestration | Task Mining\nDate compared on: November 24, 2026\nLearn More Read Less\nBizagi logo\nBizagi\nBizagi\n8.3\nComposite Score\nProduct Scorecard\n15+ pages\n41 reviews\nAirtable logo\nAirtable\nAirtable\n8.8\nComposite Score\nProduct Scorecard\n15+ pages\n132 reviews\nCompare Bizagi , Airtable\n\nHow To Use This Head-to-Head Comparison\n\nSoftwareReviews captures the most compelling, useful, and detailed end user information on software satisfaction to help evaluate, compare, and ultimately select the best solution for your business."
+    ]
+   },
+   {
+    "url": "https://www1.infotech.com/software-reviews/categories/business-process-management/compare/bizagi-vs-sap-business-workflow",
+    "title": "Bizagi vs SAP Business Workflow 2026 | Business Process Management",
+    "excerpts": [
+     "A BPM system helps to design, model, formalize, document, automate and make business process execution more efficiently. It allows companies to manage entire business process life cycles, model scenarios and discover opportunities.\n\nCommon Features\n\nCollaboration | Mobile | Form and Report Building | Process Simulation and Execution | Process Monitoring and Optimization | Deployment | Process Modelling and Design | BPM Workflow and Approvals | Knowledge and Document Management | Business Rules Management | Process Management | Process Catalogue | Process Orchestration | Task Mining\nDate compared on: November 24, 2026\nLearn More Read Less\nBizagi logo\nBizagi\nBizagi\n8.3\nComposite Score\nProduct Scorecard\n15+ pages\n41 reviews\nSAP Business Workflow logo\nSAP Business Workflow\nSAP\n8.2\nComposite Score\nProduct Scorecard\n15+ pages\n105 reviews\nCompare Bizagi , SAP Business Workflow\n\nHow To Use This Head-to-Head Comparison\n\nSoftwareReviews captures the most compelling, useful, and detailed end user information on software satisfaction to help evaluate, compare, and ultimately select the best solution for your business."
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://www1.infotech.com/software-reviews/categories/business-process-management/compare/bizagi-vs-pega-platform",
+    "title": "Bizagi vs Pega Platform 2026 | Business Process Management",
+    "excerpts": [
+     "This content is currently locked.\nYour current Infotech subscription does not include access to this content. Contact your account representative to gain access to Premium SoftwareReviews.\n\n...\n\nA BPM system helps to design, model, formalize, document, automate and make business process execution more efficiently. It allows companies to manage entire business process life cycles, model scenarios and discover opportunities.\n\nCommon Features\n\n...\n\nKnowledge and Document Management | Business Rules Management | Process Management | Process Catalogue | Process Orchestration | Task Mining\nDate compared on: November 24, 2026\nLearn More Read Less\nBizagi logo\nBizagi\nBizagi\n8.3\nComposite Score\nProduct Scorecard\n15+ pages\n41 reviews\nPega Platform logo\nPega Platform\nPega (Pegasystems Inc)\n8.4\nComposite Score\nProduct Scorecard\n15+ pages\n48 reviews\nCompare Bizagi , Pega Platform\n\nHow To Use This Head-to-Head Comparison\n\nSoftwareReviews captures the most compelling, useful, and detailed end user information on software satisfaction to help evaluate, compare, and ultimately select the best solution for your business."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b8b7dc86a6aae0adf00bede04e918371"
+ }
+}

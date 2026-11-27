@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Auterion",
+  "website": "https://auterion.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Auterion",
+   "website": "https://auterion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.548,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9950164255493741,
+     "canada": 7.004968035264306e-05,
+     "united_kingdom": 5.630668636198235e-05,
+     "germany": 0.002280378566442647,
+     "france": 1.97899598326911e-05,
+     "netherlands": 1.9921364580633208e-05,
+     "israel": 3.077942903080916e-05,
+     "india": 1.7828663547091025e-05,
+     "australia": 1.9825615034303103e-05,
+     "singapore": 1.7681208359266837e-05,
+     "other": 0.0022343023284219035,
+     "unknown": 0.00021671094866188673
+    },
+    "confidence": 0.99456337332659
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0014735705803717509,
+     "51_200": 0.19353158438327908,
+     "201_1000": 0.7434327557821894,
+     "1001_plus": 0.0015622419774722356,
+     "unknown": 0.059999847276687564
+    },
+    "confidence": 0.6792909447277368
+   }
+  },
+  "usage": {
+   "input_tokens": 5553,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/auterion",
+    "title": "Auterion | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nAuterion’s cover photo\n\nAuterion\n\nSoftware Development\n\nArlington, Virginia 43,573 followers\n\nSwarms, not drones.\n\nSee jobs Follow\n* View all 211 employees\n* Report this company\n\nAbout us\n\nAuterion is a cutting-edge operating system for autonomous computing that empowers a diverse range of autonomous robots to perform high-risk to mundane tasks, deliver goods, and aid in life-saving missions. Our industry-leading software drives the adoption of robotic fleets and is recognized by the U.S. government as the future standard for its drone program. Join the Auterion movement and experience the power of next-generation computing.\nWebsite auterion.com\nExternal link for Auterion\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Arlington, Virginia\nType Privately Held\nFounded 2017\n\nLocations\n\n* Primary\n4250 Fairfax Dr\nArlington, Virginia 22203, US\nGet directions\n* Edenstrasse 20\nZurich, 8045, CH\nGet directions\n* Centa-Hafenbrädl-Straße 61\nMünchen, Bavaria 81249, DE\nGet directions\n\nEmployees at Auterion\n\n* ### Toby Coppel\n* ### Matt Rhodes-Kropf\n* ### Kiran Hebbar\n* ### Simon Levene\nSee all employees\n\nUpdates\n\n* \nAuterion\n43,573 followers\n1d\n* Report this post\n50,000+ Shrike drones delivered to Ukraine. Now we're scaling production in Germany. Today, Auterion and SkyFall announced a joint venture to mass produce combat-proven drone technology for Ukraine while building Germany's own defense capacity.\n289 4 Comments\nLike Comment Share\n* \nAuterion\n43,573 followers\n3w Edited\n* Report this post\nA new autonomy capability shouldn’t require a separate integration for every drone manufacturer. Auterion builds the common operating system that changes that. Our integration with SE3 Labs makes its visual navigation software available across fleets from different manufacturers, helping drones navigate without reliable GPS. Existing fleets gain new capabilities through software updates, not a new procurement.\n166 4 Comments\nLike Comment Share\n* \nAuterion\n43,573 followers\n3w\n* Report this post\nSingle drone or swarm. Talon takes on both. On the test range with the Bundeswehr.\n…more\n171 2 Comments\nLike Comment Share\n* \nAuterion\n43,573 followers\n4w\n* Report this post\nOffense. Defense. Vehicles from any manufacturer. Nemyx VLS: one launch system built for every mission.\n…more\n61 1 Comment\nLike Comment Share\n* \nAuterion\n43,573 followers\n1mo\n\n...\n\nProject Q\n4,464 followers\n1mo\n𝗧𝘄𝗼 𝗼𝗽𝗲𝗻 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲𝘀, 𝗼𝗻𝗲 𝗰𝗼𝗻𝗻𝗲𝗰𝘁𝗼𝗿 Auterion and Project Q have completed the first milestone of their partnership under a Memorandum of Understanding (MoU) signed in August 2026. AuterionOS and Auterion Mission Control (AMC) are now connected to 𝗛𝗬𝗗𝗥𝗜𝗦, our open integration and orchestration layer. In practice, that means track data flows into Auterion’s mission environment, and operational information from Auterion-powered unmanned systems flows back to HYDRIS. Both directions, and neither of us had to redesign our own system. We both build on open foundations. Auterion has deep roots in the PX4 open-source autopilot ecosystem, HYDRIS is built around Apache 2.0-licensed open code.\n\n...\n\nAs our CEO Leonard Wessendorff puts it: “We share the belief that the future of defence is not a single vertically integrated stack, but an open ecosystem where customers can combine the best capabilities for their mission. Connecting HYDRIS and Auterion is a great example of exactly that.” Full press release: lnkd.in/dXFD5VgM\n+\n21 2 Comments\nLike Comment Share\n* \nAuterion\n43,573 followers\n1mo"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/27232616",
+    "title": "Auterion | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nAuterion’s cover photo\n\nAuterion\n\nSoftware Development\n\nArlington, Virginia 43,135 followers\n\nSwarms, not drones.\n\nSee jobs Follow\n* View all 205 employees\n* Report this company\n\nAbout us\n\nAuterion is a cutting-edge operating system for autonomous computing that empowers a diverse range of autonomous robots to perform high-risk to mundane tasks, deliver goods, and aid in life-saving missions. Our industry-leading software drives the adoption of robotic fleets and is recognized by the U.S. government as the future standard for its drone program. Join the Auterion movement and experience the power of next-generation computing.\nWebsite auterion.com\nExternal link for Auterion\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Arlington, Virginia\nType Privately Held\nFounded 2017\n\nLocations\n\n* Primary\n4250 Fairfax Dr\nArlington, Virginia 22203, US\nGet directions\n* Edenstrasse 20\nZurich, 8045, CH\nGet directions\n* Centa-Hafenbrädl-Straße 61\nMünchen, Bavaria 81249, DE\nGet directions\n\nEmployees at Auterion\n\n* ### Toby Coppel\n* ### Matt Rhodes-Kropf\n* ### Kiran Hebbar\n* ### Simon Levene\nSee all employees\n\nUpdates\n\n* \nAuterion\n43,135 followers\n6d Edited\n* Report this post\nA new autonomy capability shouldn’t require a separate integration for every drone manufacturer. Auterion builds the common operating system that changes that. Our integration with SE3 Labs makes its visual navigation software available across fleets from different manufacturers, helping drones navigate without reliable GPS. Existing fleets gain new capabilities through software updates, not a new procurement.\n140 3 Comments\nLike Comment Share\n* \nAuterion\n43,135 followers\n1w\n* Report this post\nSingle drone or swarm. Talon takes on both. On the test range with the Bundeswehr.\n…more\n153 1 Comment\nLike Comment Share\n* \nAuterion\n43,135 followers\n1w\n* Report this post\nOffense. Defense. Vehicles from any manufacturer. Nemyx VLS: one launch system built for every mission.\n…more\n59 1 Comment\nLike Comment Share\n* \nAuterion\n43,135 followers\n2w\n\n...\n\nOur integration with Project Q is the latest example: HYDRIS and Auterion Mission Control now exchange operational data, including sensor detections, drone positions, and tasking commands.\nProject Q\n4,271 followers\n2w\n𝗧𝘄𝗼 𝗼𝗽𝗲𝗻 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲𝘀, 𝗼𝗻𝗲 𝗰𝗼𝗻𝗻𝗲𝗰𝘁𝗼𝗿 Auterion and Project Q have completed the first milestone of their partnership under a Memorandum of Understanding (MoU) signed in August 2026."
+    ]
+   },
+   {
+    "url": "https://auterion.com/company/contact-us/",
+    "title": "Contact us | Auterion",
+    "excerpts": [
+     "Contacts\n\nGet in touch with our team\n\nFor any questions regarding our software platform, partners, or to request a demo, please do not hesitate to contact us\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/company",
+    "title": "Company | Auterion",
+    "excerpts": [
+     "Accelerating global adoption of autonomous robotics\n\nAbout Auterion\nAuterion is creating the connected operating system to enable the next significant evolution in computing\nSee all Open positions\n\nWe are shifting to network-centric operations for autonomous systems. We are creating Autonomous Computing\n\nWe’ve been leaders in an open source movement for more than a decade.\n\nAuterion’s cutting-edge operating system for autonomous computing empowers a diverse range of autonomous robots to perform high-risk to mundane tasks, deliver goods, and aid in life-saving missions.\nOur industry-leading software drives the adoption of robotic fleets and is recognized by the U.S. government as the future standard for its drone program.\n\nJoin the Auterion movement and experience the power of next-generation computing.\n\nQuick facts\n\n...\n\nTotal contributions made to PX4\n\nDevelopers using PX4\n\nEmployees around the world\n\nDrones using PX4\n\nThe standard mandated by the US Gov\n\nOffices around the world\n\nStandards & Ethics\n\nWe believe in open source, common standards, and strong ethics\nRead our Code of Ethics\n&\n\nAuterion works in areas that benefit society\n\n&\n\nAuterion will not withhold technology from democratic institutions\n\nLeadership Team\n\nLorenz Meier\n\nCo-Founder & CEO\n\nMarkus Achtelik\n\nCTO\n\nMarkus Kolland\n\nGM EU Defense\n\nJames East\n\nGM UK Defense\n\nLinda Breu\n\nChief of Staff\n\nInvestors\n\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/",
+    "title": "Auterion | The leading platform for autonomous systems",
+    "excerpts": [
+     "One launch system. Drones from any vendor.\n\nNemyx VLS\nA modular launcher for high-volume commercial drones, strike drones and interceptors from multiple manufacturers. One point of launch for an evolving fleet.\nDiscover Nemyx VLS Get in touch with our team\nLong Range One Way Attack\n\nScalable Deep Strike Capability\n\nAuterion’s Long Range One Way Attack capability delivers precision effects at distances of up to 1,000 miles and combines combat-tested hardware with Auterion’s open, software-defined autonomy stack to deliver resilient, scalable strike capability.\nDiscover Long Range\n\nNemyx: Coordinated swarms at scale\n\nSwarm autonomy. Built on AuterionOS. Scalable, mission-focused.\nLearn more about Auterion Nemyx Get in touch with our team\nSkynode X\n\nAutonomy. Integrated.\n\nReady to deploy.\nSkynode X is the fastest path from airframe to autonomous operations with the Auterion platform. One tightly integrated compute and autopilot system for mission planning, real-time video, fleet operations, and continuous flight analytics. Built for teams that need reliable autonomy — not another stack to assemble. Deploy smarter workflows, stream data live, and close the loop with cloud-based insights and predictive maintenance.\nStart flying autonomous\nExplore AI Node for Skynode X\nAuterionOS\n\nThe operating system for autonomous robots.\n\nAuterionOS runs onboard and connects your entire fleet. Vendor-independent by design, built on open standards, and ready for continuous deployment in the field.\nDiscover AuterionOS\nAuterion Suite\n\nFrom flight data to operational intelligence.\n\nVisualize data transferred automatically to the cloud and process information captured during a mission in real time, including flight logs. Benefit from a holistic and scalable fleet management.\nDiscover Suite\nAuterion Mission Control\n\n...\n\nUse cases\n\nMapping\n\nThe connected platform for powerful mapping.\n\nInspection\n\nScale critical infrastructure inspection\n\nUser types\n\nGovernment Services\n\nTrusted and flexible automated systems for NDAA-compliant government use\n\nDrone Manufacturer\n\nFuture-proof production by choosing the leading operating system\nContact us\n\nRequest a demo, quote or any other question about the Auterion platform\n\nSales\n\nGet pricing and product information.\nContact Sales\nDefense Innovation Unit\n\nNominated by the US Government as the standard for its future drone program\n\nRead the announcement\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/auterion-moves-corporate-headquarters-to-arlington-virginia",
+    "title": "Auterion Moves Corporate Headquarters to Arlington, Virginia | Auterion",
+    "excerpts": [
+     "Press-release\n\nAuterion Moves Corporate Headquarters to Arlington, Virginia\n\nMay 15, 2024\nMove prioritizes the increased demand for autonomous systems from commercial enterprises and federal agencies\nArlington, Virginia — May 16, 2024 — Auterion, the company building the software-defined future and computing platform for drones and autonomous systems, announced today the completion of the relocation of its corporate headquarters from Moorpark, California to Arlington, Virginia. With the Department of Defense investing heavily in autonomous systems, the strategic move brings Auterion closer to its public sector and private industry customers and positions the company to provide enhanced support to drone manufacturers.\nThe strategic decision to move to Arlington reflects Auterion's commitment to serving its established enterprise and government and defense customers and the importance of building and strengthening those relationships. With the DoD investing billions in unmanned systems, Auterion recognizes the increasing demand and the critical role these systems play in national security.\n\n...\n\npositions Auterion at the epicenter of defense innovation and policy, further strengthening its partnerships and impact in shaping the evolution of the industry.\nThis relocation marks a pivotal moment for Auterion as it aligns with market demand signals and prepares for future growth opportunities.\nAbout AUTERION auterion.com/ Auterion is a cutting-edge operating system for autonomous drones (air, land and sea) that empowers a diverse range of autonomous robots to perform high-risk to mundane tasks, deliver goods, and aid in life-saving missions. Our industry-leading software drives the adoption of robotic fleets for a variety of commercial and public sector industries.\nMEDIA CONTACTS ** ** Joyce Bosc, jbosc@boscobel.com +1-301-717-9529\nCarrie Lake, carrie@boscobel.com +1-703-624-7300\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion AG | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/company/contact",
+    "title": "Contact us – Auterion",
+    "excerpts": [
+     "a\nProduct\n\nNemyx\n\nCoordinated Swarms at Scale\n\nLong Range\n\nScalable Deep Strike\n\nAuterionOS\n\nOperating System For Robotics\n\nSkynode X\n\nAll-in-one solution to power a fleet\n\nSkynode S\n\nSmall, Powerful and Cost Effective\nPartners\nNews\nCompany\nAbout Auterion\nCareers\nPress\nCode of Ethics\nContacts\nLegal\nCareers\na\nM\nProducts\n\nAuterionOS\n\nOperating system for robotics\n\n...\n\nEndless possibilities\nEcosystem\nEcosystem Overview\nFor Drone Manufacturers\nSolutions\nCustomers\nResources\nCompany\nAbout Auterion\nCareers\nPress\nCode of Ethics\nContacts\nLegal\nGet in touch\n\nContacts\n\nGet in touch with our team\n\nFor any questions regarding our software platform, partners, or to request a demo, please do not hesitate to contact us\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion LLC | All rights reserved."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/auterion/__EmGsHmXMLRYFBqJAjHctazCr0Flor99Iqc-Xm3jIGOk",
+    "title": "Auterion - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website auterion.com\nSocial X Facebook\nEmail ID *****@auterion.com\nKey Metrics\nFounded Year\n2017\nLocation\nZurich, Switzerland\nStage\nSeries B\nTotal Funding\n$140M in 2 rounds\nLatest Funding Round\nSeries B, Sep 17, 2025, $130M\nInvestors\nBessemer Venture Partners & 8 more\nRanked\n1 st among 90 active competitors\nEmployee Count\n197 as on Aug 31, 2026\nSimilar Companies\nFlytBase & 87 more\nView Auterion's full profile\nPDF Illustration Image\nSign up to download Auterion's company profile\nSign Up for Free"
+    ]
+   },
+   {
+    "url": "https://settervc.com/company/auterion",
+    "title": "Auterion | SetterVC",
+    "excerpts": [
+     "Auterion\n\nArlington, Virginia, United States Defense Technology Private\nAuterion is a Swiss-American defense software company providing AuterionOS, a vendor-independent operating system for autonomous unmanned systems including drones, ground robots, and maritime vehicles. The platform, built on the open-source PX4 autopilot software created by founder Dr. Lorenz Meier, enables coordinated autonomous swarms and operates across air, land, and sea domains. Auterion's technology is deployed by the U.S. Department of Defense and partner democracies, with significant combat deployments including the delivery of tens of thousands of AI-enabled strike kits to Ukrainian forces.\nWebsite LinkedIn\n\nOverview\n\nSuggest an edit\nCompany data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nFounded\n2017\nEmployees\n156–175\nTotal Funding\n$140M\n4 rounds\nLatest Valuation\n$0.6B\nSep 23, 2025\n\nSecondary Signals (Note: SetterVC does not verify the accuracy of these)\n\n2 signals\nStrategic Recent 2025-11-20\nRheinmetall bought a direct, undisclosed-size minority stake in Auterion; CEO says significant but not a blocking minority and not a takeover.\n\n...\n\nSuggest an edit\nFunding data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nRounds in grey italics are unconfirmed.\nTotal raised $140M across 4 rounds\nLast updated 11-19-2026\n* Date | Round | Amount Raised | Valuation | Lead Investors\n* Feb 27, 2026 | Series C (reported) | $200M | $1.2B | Not disclosed\n* Sep 23, 2025 | Series B Bloomberg | $130M | $0.6B | Bessemer Venture Partners\n* Dec 1, 2022 | Series A | Not disclosed | — | Lakestar\nShow all 4 rounds\n\nLeadership\n\n* Lorenz Meier\nCEO and Co-Founder\nLinkedIn\n\n...\n\n* FAQ\nBuy Auterion Shares\nSign Up to Buy\nSell Auterion Shares\nSign Up to Sell\nData last updated 11-19-2026\nIs this profile accurate?\nHelp us keep Auterion's data right. Corrections are checked against a source.\nYes No, fix it\nQuick Facts\nSector Defense Technology\nFounded 2017\nHQ Arlington, Virginia, United States\nEmployees 156–175\nValuation $0.6B\nLast Round Feb 27, 2026\nTotal Funding $140M\nExit Signals private\nWebsite Link\nData collected with AI, which can make mistakes. Please double-check this information. Browse Companies Privacy Policy Business Continuity Plan Terms And Conditions\nMember of FINRA - SIPC - brokercheck.finra.org\n© 2026 SetterVC. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://auterion.com/?source=himalayas.app",
+    "title": "Auterion – Unifying a workforce of autonomous robots",
+    "excerpts": [
+     "Auterion Ecosystem\n\nAuterion unifies a workforce of autonomous robots for the largest selection of applications and use cases. Enable your fleet with the Auterion platform and benefit from the network effects of an ecosystem of integrated solutions.\nAuterion Skynode X\nAuterion Skynode S\nView available drones and robots\n\nAuterion Ecosystem\n\nAuterion unifies a workforce of autonomous robots for the largest selection of applications and use cases. Enable your fleet with the Auterion platform and benefit from the network effects of an ecosystem of integrated solutions.\nAuterion Skynode X\nView available drones and robots\nMenu\nBy User Type\nby Use Case\nby Industry\n\n...\n\nJan 19, 2026\nFLORIDA / ARLINGTON, VA (13 January 2026) – Auterion, the leading swarm prime, today announced a decisive breakthrough in modern warfare, successfully executing a live-fire combat drone swarm strike at a U.S. military range in Florida. The operation was observed by...\nAuterion Performs World’s First Multi-Manufacturer Swarm Strike Demonstration\n\nAuterion Performs World’s First Multi-Manufacturer Swarm Strike Demonstration\n\n...\n\nContact Us\n\nRequest a demo, quote or any other question about the Auterion platform\n\nSales\n\nGet pricing and product information.\nContact Sales\n\nNominated by the US Government as\n\nthe standard for its future drone program\nRead the announcement\n\n\nUS HQ\n\n4250 Fairfax Dr, Suite 350, Arlington, VA 22203\n\n\nEurope HQ\n\nCenta-Hafenbrädl-Straße 61, 81249 Munich, Germany\n© 2026 Auterion LLC | All rights reserved."
+    ]
+   }
+  ],
+  "decision_id": "decisions_52de94197b975551b3c5cab23199d144"
+ }
+}

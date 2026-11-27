@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Marquee",
+  "website": "https://themarquee.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Marquee",
+   "website": "https://themarquee.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.571,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.026372953927305907
+   }
+  },
+  "usage": {
+   "input_tokens": 2462,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.themarquee.ai/about",
+    "title": "About Marquee │ The Decision Layer for Sport",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nThe AI-native decision layer for sport.\n\nFootball experts should be doing football work. Marquee gives you 70% of your time back, so you can spend it on what only you can do: the footballing decision.\n\nAbout Us\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club's sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics.\nMarquee was built inside the game, not around it. From day one, practitioners in recruitment departments across the Premier League, Serie A, the Eredivisie and MLS shaped what the platform does and how it does it."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news",
+    "title": "News and Updates │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nMarquee in the news\n\n* Product ## Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ## Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ## Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\n* Product ## Built secured from day one. Now SOC 2 Type II verified. September 13, 2026 Read More\n* Partnership ## Marquee becomes the official intelligence layer of Club Atlético Lanús September 2, 2026 Read More\n* Press ## Marquee Raises $6.5 Million to Scale AI Decision Layer Across Global Sports July 30, 2026 Read More"
+    ]
+   },
+   {
+    "url": "https://www.themarquee.ai/faq",
+    "title": "FAQ │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nFAQ\n\nThe questions clubs ask.\n\nDo we have to replace our existing data providers?\n\nNo. Marquee sits on top of the stack you already trust: your event data, tracking, video, scouting providers, and internal reports. You keep what works. You just stop paying the tax of having it scattered across twelve tools.\nMarquee also works without any of it. The platform reads event, physical, off-the-ball and financial data on its own, so a club that connects nothing still gets scored shortlists, 360 reports and market alerts from day one.\n\n...\n\nIt costs over $2.5M a year in engineering and specialist hires to build what Marquee already runs, plus a year or two before the first answer arrives, and permanent maintenance after that."
+    ]
+   },
+   {
+    "url": "http://www.themarquee.ai/",
+    "title": "Marquee",
+    "excerpts": [
+     "Marquee.ai Logo\n\nAnalyze the Player,\n\nNot the Spreadsheet.\nYour data has the answers. Just ask it. Marquee connects all your sources and filters them through your club's DNA to give you a 360° view of any player with contextualized insights. Freeing you to focus on what you do best: identifying the right talent.\nMarquee.ai\n|\nRequest Early Access\nTrusted by Visionaries in:\nPremier League MLS Eredivisie Israeli League Latvia\n\"What impressed me about Marquee is their ability to bridge cutting-edge AI with the real-world needs of Sports organizations. This is the kind of technology that can genuinely change how clubs make decisions.\"\nJavier Sobrino\nFC Barcelona\n— Javier Sobrino, Former Chief Strategy & Innovation, FC Barcelona\n\"Marquee feels like 'Cursor' for our recruitment department. It sits on top of data, video, and scouting notes and turns them into clear, actionable decisions."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/marquee-raises-6-5-million-seed",
+    "title": "Marquee Raises $6.5M to Scale AI Decision Layer in Sports",
+    "excerpts": [
+     "Today, Marquee is live with more than 20 professional clubs and federations across multiple countries, including Tier 1 clubs in the Premier League and Serie A, as well as Major League Soccer organizations. While the company first launched in football (soccer), it is already developing its basketball platform in collaboration with teams from the National Basketball Association and EuroLeague as it prepares for broader multi-sport expansion.\n“Marquee stood out because they are applying AI to one of the most complex, data-rich environments in professional sports, helping organizations turn disconnected information into intelligence shaped around their specific needs,” said Steven Berelowitz, Partner at Welltech Ventures.\n\n...\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/gradient-sports-partnership",
+    "title": "Marquee and Gradient Sports sign multi-year data deal",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nBack\nGradient Sports × Marquee partnership\nShare\n* \n* \nPartnership\n\nMarquee and Gradient Sports sign a multi-year agreement\n\nJuly 9, 2026\nMarquee and Gradient Sports have signed a multi-year agreement bringing Gradient’s tracking-derived data into the Marquee platform.\nThe datasets connect physical output, positional behaviour and tactical context: how fast and how far players move, the runs they make away from the ball that stretch defences and create passing options, and the underlying positional coordinates behind it all. Inside Marquee, insights derived from that context power every scout report, opposition analysis and tactical breakdown users generate.\n“Gradient’s physical and movement data is exceptional, and it makes the insights we deliver even stronger,” said Dean Bracha, Co-Founder and CEO of Marquee."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/build-or-buy",
+    "title": "Build or buy? Inside a football operating system. - Marquee",
+    "excerpts": [
+     "Tools such as Claude and ChatGPT now write code and help maintain software, and companies in every industry are asking whether the systems they license could be built in-house within months. For a software company, that can be a sound bet. Building systems is what it does.\nFootball clubs are asking the same question. From inside a club, the answer looks very different.\n\n...\n\nClubs do have something no outside vendor starts with: the clearest understanding of what they need. Marquee was built on that understanding, through a feedback loop with leading practitioners and clubs in world football from day one.\n\n...\n\nMarquee’s data-agnostic foundation absorbs these changes across the product. Our multi-tenant architecture keeps each club’s data and sporting DNA separate on a shared engineering foundation, and Kubernetes-managed deployments preserve every club’s configuration as models and software change.\n\n...\n\nWe’ll show you how Marquee approaches the work, so the build-or-buy conversation starts with something concrete.\nGet in touch\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/product",
+    "title": "Product: AI Scouting and Tactical Analysis │ Marquee",
+    "excerpts": [
+     "How it works\nEvery player is graded honestly against the difficulty of his own league, so a standout in a smaller market is not discounted by reputation. Your club is part of the sum: the style you play, the archetype you want in each position, the squad you have, the markets you scout, and what you can afford. Two clubs running the same search get different lists, and every name comes back with the reason it is there.\nPlayer 360\n\nOne player, one report, every angle a decision needs.\n\nPerformance, physical output, playing style, squad context and deal context in one assessment, written in scouting language rather than statistics.\nHow it works\nSeparate models answer separate questions: how good he is once his team and league are accounted for, how that quality would carry into yours, whether he already plays the football you play, and what his profile adds to the group you have."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/apex-capital-investment",
+    "title": "APEX Capital joins Marquee’s pre-seed round",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nBack\nAPEX Capital × Marquee\nShare\n* \n* \nPress\n\nAPEX Capital joins Marquee’s pre-seed round\n\nMay 5, 2026\nAPEX Capital has invested in Marquee through its Elite Performance Fund, closing the company’s pre-seed round at $2.5M.\nAPEX is built around a community of more than 100 entrepreneurial athletes, including Marcelo, Giorgio Chiellini, Christian Eriksen, Raphaël Varane, Lando Norris and Maro Itoje, with Red Bull Ventures as a cornerstone investor. Its network spans football clubs, federations, leagues and governing bodies, which makes it a strategic partner for Marquee beyond the capital: an investor whose backers live the game at the highest level and sit close to the decision-makers Marquee serves.\n“Sports has a data problem. Not a shortage, the opposite."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/themarquee",
+    "title": "Marquee | LinkedIn",
+    "excerpts": [
+     "Powered proprietary AI and ML models, co-developed with some of the world's most respected recruitment departments. Every insight traces back to a source you can inspect. No black boxes. Learn more at themarquee.ai.\nWebsite http://www.themarquee.ai\nExternal link for Marquee\nIndustry Spectator Sports\nCompany size 11-50 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\nE 51st St\nNew York, NY 10022, US\nGet directions\n* 3 Arik Einstein\nHerzliya, Tel-Aviv District 46, IL\nGet directions\n\nEmployees at Marquee\n\n* ### Roy Geva Glasberg\n\n...\n\n25+ clubs across 16 leagues, from the Premier League and La Liga to MLS and Romania, use Marquee's pre-match, post-match and set-piece reports to win points on the pitch, however tight the schedule.\n\n...\n\nWe’re hiring a Senior AI Scientist. Our models are already in the hands of top professional clubs, shaping who they sign, how they plan their squads and how they prepare for every match."
+    ]
+   }
+  ],
+  "decision_id": "decisions_feb5a81de23930f862f82411ead7961f"
+ }
+}

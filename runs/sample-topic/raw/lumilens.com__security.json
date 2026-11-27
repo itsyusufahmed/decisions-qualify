@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lumilens",
+  "website": "https://lumilens.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lumilens",
+   "website": "https://lumilens.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.563,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.07377768944933534
+   }
+  },
+  "usage": {
+   "input_tokens": 4594,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://lumilens.com/",
+    "title": "Home Main",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nConnectivity Platform for AI\n\nLumilens provides next-gen photonic interconnects for massively scaling out – and scaling up – AI compute infrastructure.\nLearn More\n\nSelected by top-tier customers & investors\n\nPress release\n\nLumilens emerges with $900M+ in Funding\n\nNow shipping optical interconnect products into production hyperscaler AI data centers under a multi-billion-dollar customer agreement.\nRead more\nBlog\n\nNetworks Are Now the AI Bottleneck\n\nThe focus in building out AI infra has long been on scaling GPUs. The bottleneck has now shifted to the network..\nRead more\nVideo\n\nWhy We Founded Lumilens\n\nStarting with a clean sheet of paper to address the challenges of AI cluster sizes..\nWatch\nMedia article\n\nStartup Raises $700M\n\nLumilens, which makes optical gear to speed up data flowing between AI servers, is valued at $5.5 billion in new funding.\nRead more\nVideo\n\n...\n\nModel sizes & inference volume exploding\nNeed for larger GPU clusters\nScale-out & scale-up pressure\nPhysical limits exceeded\nElectrical + thermal limits exceeded\nWebsite Preview\n\nThis creates pressure on scale-out architectures today, and how to design scale-up architectures moving forward\n\nLumilens = the next-gen of photonic interconnects\n\nWe are rapidly changing how the world’s largest AI providers can use photonics to massively scale their AI infrastructure. Lumilens brings unique innovation and capabilities, including:\nIn-house developed silicon photonics & ICs\nUnique silicon photonics, light sources, optical interposers, mixed-signal ICs – designed for superior yield and reliability.\nSingle platform & software architecture\nThe LumiCore TM Platform powers pluggables, NPO, and CPO – each feeding the data pipeline and feedback loop.\nOwnership of manufacturing test, process and robotics\nLumilens owns its process recipes, automation, test equipment design, and MES — resulting in very high-volume manufacturing and quality.\n\nWhy Lumilens is different\n\nLumiCore ™ platform\n\nLumiCore is a fully integrated silicon platform -- photonics, mixed-signal ICs, electrical-optical interposers, and optical systems – that enables faster development, tighter integration for high-volume manufacturing, and better supply chain control\n\nTech that’s designed for HVM\n\nLumilens leverages unique silicon photonics, high power light sources, electrical-optical interposers – all designed for high-volume production, yield, reliability and superior margins. Multiple patents pending.\n\nSystem-level knowledge\n\nIn addition to broad component-level expertise, Lumilens brings deep systems-level experience that provides strong value in developing customized scale-up architectures\n\nSmooth transition from NPO to CPO\n\nLumilens provides hyperscalers with the ability to drive early adoption of scale-up using NPO and smoothly transition to full CPO over time, leveraging the common LumiCore silicon platform\n\n...\n\nHarish Devanagondi\nVP Engineering, Silicon\nI’ve been at many innovative networking companies, from the early days of LANs, the Internet boom, and the start of cloud computing.  The role of photonics in scaling AI is as big, or bigger than, any of these.  And Lumilens will be at the heart of that.\nMark Weiner\nCMO\n\nCompany News\n\nJanuary 2026 Launch press release AI workloads differ from conventional cloud applications. Instead of relying on independent compute nodes, AI training clusters must act as a single, tightly coupled supercomputer. This requires:AI workloads differ from conventional cloud applications.\n\n...\n\nInstead of relying on independent compute nodes, AI training clusters must act as a single, tightly coupled supercomputer. This requires:AI workloads differ from conventional cloud applications. Instead of relying on independent compute nodes, AI training clusters must act as a single, tightly coupled supercomputer. This requires:\nJoin Lumilens\nWe’re not here to chase ‘AI hype’. We’re here to solve big, complex problems and innovate solutions that make a big difference.\nJoin Lumilens\nPhotonic Interconnects Next-Gen Manufacturing About Us Join Us Blog\n© 2026 Lumilens. All rights reserved.\nPrivacy Policy Terms of Use"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/privacy",
+    "title": "Lumilens Privacy Policy",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Insights\nJoin Us Blog\n\nLumilens Privacy Policy\n\nLast Updated and Effective Date: October 24, 2025\nLumilens Inc. (“Lumilens,” “we,” “us,” or “our”) is committed to respecting the privacy and confidentiality of personal information. Please read this Privacy Policy (“Privacy Policy”) carefully. It describes how Lumilens collects, uses, discloses, and otherwise processes personal information gathered through our Website and other Media.\nBy visiting, accessing, or using our Website (defined below), you acknowledge and agree that you have received and reviewed this Privacy Policy. From time to time, we may update this Privacy Policy as described in the Changes to this Policy section below.\nPlease also review the applicable Website Terms of Use (“Terms”) which also applies to the use of our Website.\n\n...\n\nContinued use of the Website by you, or, if you are a Customer, any of your Authorized Users, after the applicable effective date of the revised Privacy Policy signifies to us that you acknowledge and agree to be bound by the revised Privacy Policy.\n\n15. CONTACT US\n\nIf you have questions about this Privacy Policy or our privacy practices, please contact us at:\nLumilens Inc.\n2570 N. First St.\nSuite 300\nSan Jose, CA 95131\n‍ privacy@lumilens.com\nPhotonic Interconnects Next-Gen Manufacturing About Us Join Us Blog\n© 2026 Lumilens. All rights reserved.\nPrivacy Policy Terms of Use"
+    ]
+   },
+   {
+    "url": "https://startup.genisisiq.com/lumilens-839908/",
+    "title": "Lumilens — Startup Diligence",
+    "excerpts": [
+     "Coverage and disclosure\n\n...\n\nLumilens is a San Jose-based private optical networking startup founded in early 2024 to address AI-cluster connectivity bottlenecks. The company markets the LumiCore platform across pluggable optics, near-packaged optics, and co-packaged optics, aiming to improve bandwidth density and reduce copper-related constraints inside large GPU clusters. Public evidence supports unusually strong early external validation for a young hardware company: a $700M+ Series C at a $5.51B valuation, more than $900M total capital raised, repeat-founder leadership from Ankur Singla, supplier-side corroboration from POET, and claims of production shipping into a large unnamed hyperscaler. The biggest remaining unknowns are economics, diversification, and private-round downside protection.\nWebsite lumilens.com\nFounders Ankur Singla, Ted Schmidt, Samuel Liu\nFounding location San Jose, California, USA\nHeadquarters San Jose, California, USA\nProduct Optical interconnect hardware for AI data centers, spanning 800G/1.6T+ pluggable transceivers, near-packaged optics, co-packaged optics, and the supporting silicon photonics, mixed-signal ICs, interposers, software, and manufacturing stack marketed under the LumiCore platform.\nCustomers Large hyperscalers and advanced AI infrastructure operators building production GPU clusters, with future expansion toward GPU and cluster architecture teams evaluating native-optics designs.\nBusiness model B2B hardware supply model selling optical interconnect components and systems into high-volume AI cluster deployments; public pricing, margin, and contract economics are undisclosed.\n\n...\n\n* 2026 scale-out qualification | First product qualified and shipping claimed | Completed / company-claimed | Strongest maturity signal in chapter | Funding news / Yahoo\n* 2026 pluggable ramp | 800G and 1.6T pluggable emphasis | Active | Near-term product bridge while native optics matures | Photonic interconnects / Yahoo\n* 2026-2027 NPO / CPO expansion | Scale-up roadmap beyond copper limits | In progress | Higher upside but higher integration risk | Photonic interconnects\n\n...\n\n* Control / certification / quality metric | Status | Scope | Gap\n* Privacy policy / legal baseline | Publicly available | Corporate website baseline | Not a substitute for product-security diligence\n* Reliability metrics (MTBF / failure rate) | Not publicly disclosed | Product qualification / field performance | Need detailed reliability package\n* Manufacturing certifications | Not publicly disclosed | Factory and process control | Need ISO/TL9000 or equivalent evidence\n* Security / trust center artifacts | Not publicly disclosed | Customer security review process | Need procurement-ready trust materials\n* Standards awareness (UEC / UALink ecosystem) | Indirect public evidence | Interoperability context for future cluster fabrics | Need explicit Lumilens memberships or compliance mapping\nThe trust story today is mostly architectural and procedural. Hard compliance artifacts remain sparse in the public record.\n[ CE032 , CE033 , CE031 , CE038 ]\nChapter 06\n\n...\n\n* CR028 | No public source in this run disclosed ISO, TL9000, or similar manufacturing / quality certifications for Lumilens. | Low | \n* CR029 | No public trust center, security architecture dossier, or compliance mapping surfaced in reviewed sources. | Low | \n* CR030 | Singla’s prior company exits help mitigate some execution risk by improving buyer and investor confidence. | Medium | SR028 , SR029\n\n...\n\n* CV045 | The public-evidence verdict is that Lumilens may deserve serious attention, but not blind underwriting at $5.51 billion. | Medium | SV002 , SV008 , SV009\n* ID | Publisher | Title | Quote\n* SO001 | Lumilens | Lumilens home page | \n* SO002 | Lumilens | Lumilens emerges with $900M+ in Funding | \n* SO003 | Lumilens | Photonic Interconnects | \n* SO004 | Yahoo Finance / Reuters | Optical networking firm Lumilens valued at $5.5 billion in latest funding round |\n\n...\n\n* SV025 | TechTimes | Valar Atomics raises $1B after powering Nvidia AI chip | \n* SV026 | NVIDIA | NVIDIA home page | \n* SV027 | Federal Register | International Traffic in Arms Regulations amendments | \n* SV028 | SEC | SEC filing be-20251231 | \n* SV029 | SEC | SEC filing smr-20251231 | \n* SV030 | SEC | SEC filing oklo-20251231 | \nStartup Diligence AI-generated diligence reports.\n© 2026 Yingting Huang"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/company",
+    "title": "Company",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nAbout Us\n\nOur mission:\n\nRapidly innovate in photonics and connectivity to enable the massive scaling of AI infrastructure.\n\nOur story\n\nAt Lumilens, our team has spent decades designing the optical and silicon platforms that defined how data moved across the cloud and the Internet. But as AI workloads have exploded, electrical and legacy optical interconnects have reached their limits.\nSo, we set out to build a new, photonics-based foundation for AI infrastructure and data centers.  For both scale out and scale up architectures.\nBut designing next-gen AI connectivity is not enough – you have to build it...smart. Lumilens has invested in cutting-edge, custom robotics and AI-optimized production processes.\n\nOur leadership team\n\nThe Lumilens leadership team brings deep experience in both photonics engineering and system-level infrastructure design from Cisco, Juniper, Meta, Lumentum and Coherent.\n\nVisionary investors\n\nLumilens is backed by leading venture capital investors.\n\nCompany News\n\nJanuary 2026 Launch press release AI workloads differ from conventional cloud applications. Instead of relying on independent compute nodes, AI training clusters must act as a single, tightly coupled supercomputer. This requires:AI workloads differ from conventional cloud applications."
+    ]
+   },
+   {
+    "url": "https://lumilens.com/news-insights/lumilens-emerges-with-900m-in-funding",
+    "title": "Lumilens emerges with $900M+ in Funding",
+    "excerpts": [
+     "Lumilens Emerges from Stealth with More Than $900 Million in Funding to Break AI’s Connectivity Constraint\n\n* Founded to solve the AI connectivity constraints confronting the world's largest hyperscalers\n* Now shipping into production data centers under a multi-billion-dollar customer agreement\n* Developing optical interconnect technology designed to connect thousands of GPUs as a single AI system\n* Raised more than $700 million in its latest financing, bringing total funding to over $900 million at a valuation of $5.51 billion\n‍\nSAN JOSE, Calif. — August 6, 2026 — Lumilens , the connectivity platform for AI infrastructure, today emerged from stealth, having been founded to solve the growing networking bottlenecks limiting AI scale. In just two years after its founding, the company is commercially shipping its first product into production AI data centers under a multi-billion-dollar customer agreement, and announced more than $700 million in new funding co-led by Atreides Management , Bain Capital Ventures , Meritech , Seligman Ventures and Spark Capital , with participation from Addition , AICONIC VENTURES , Alkeon , Harbourvest , J.P. Morgan Private Capital , Mayfield , MVP Ventures , Qualcomm Ventures , Peak XV, Redpoint Ventures , Seifdune and other top-tier investors. The financing values the company at $5.51 billion and brings its total capital raised to over $900 million.\n\n...\n\nAbout Lumilens\n\nLumilens is the connectivity platform for AI infrastructure, delivering scale-up and scale-out optical interconnect solutions designed for the performance, power, and bandwidth demands of next-generation AI workloads. The company designs, develops, and manufactures near-package optics (NPO), co-packaged optics (CPO), and pluggable optical transceivers for hyperscaler AI data centers. Built on Lumilens' own silicon photonics, mixed-signal ICs, electrical-optical interposers, and optical systems, the LumiCore platform enables tighter integration, higher bandwidth density, lower power consumption, and greater flexibility across AI network architectures."
+    ]
+   },
+   {
+    "url": "https://www.exaforce.com/customers/lumilens-secures-global-photonics-innovation-with-exaforce",
+    "title": "Lumilens secures global photonics innovation with Exaforce",
+    "excerpts": [
+     "Lumilens secures global photonics innovation with Exaforce\n\nAI-powered MDR and full platform access give Lumilens round-the-clock coverage across cloud, code, and identity, protecting silicon photonics IP without a dedicated in-house SOC.\n* 6 Minutes blended MTTI for P0 and P1 findings\n* 2 Threat Findings escalated out of 190, verified by humans\n* 10 + Days of Engineering hours saved every 30 days\n\nChallenges\n\n...\n\nJay Robinson, Talent Senior Director at Lumilens\nWith Exaforce, Lumilens turned a fragmented set of cloud and identity signals into a single 24/7 SOC, freeing engineering time, closing IP risk, and giving the team confidence to scale photonics innovation as fast as the AI infrastructure market demands.\nCompany\nLumilens\nWebsite\nVisit\nIndustry\nAI Infrastructure\nSegment\nPhotonic Interconnects\n* \n* \n* \n* \nSee the agentic SOC in action Book a session with an Exaforce product expert, run against scenarios that look like your environment.\n\n...\n\nDetection, triage, investigation, hunting, and response covered by five Exabots running on a unified, real-time view of your environment. Operate the platform yourself, or have Exaforce run it for you.\nRequest Demo\n* SOC 2 Type 2 Compliant\n* SOC 2 Type 1 Compliant\n* ISO 27001 Certified\n* PCI DSS Compliant\n* HIPAA Compliant\n* GDPR Compliant\n* USDP Compliant\n* HITRUST Certified\n© 2026 Exaforce Inc. All Rights Reserved."
+    ]
+   },
+   {
+    "url": "https://exaforce.com/case-studies/lumilens-secures-global-photonics-innovation-with-exaforce",
+    "title": "Exaforce Case Study | Lumilens",
+    "excerpts": [
+     "AI-powered MDR and full platform access give Lumilens round-the-clock coverage across cloud, code, and identity, protecting silicon photonics IP without a dedicated in-house SOC.\nRequest demo Talk to MDR experts\nLumilens secures global photonics innovation with Exaforce\n6\nMinutes blended MTTI for P0 and P1 findings\n2\nThreat Findings escalated out of 190, verified by humans\n10+\nDays of Engineering hours saved every 30 days\n\nChallenges"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/102735195",
+    "title": "Lumilens | LinkedIn",
+    "excerpts": [
+     "Lumilens\n\nComputer Networking Products\n\nSan Jose, California 18,023 followers\n\nThe Connectivity Platform for AI\n\nSee jobs Follow\n* View all 184 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nLumilens is the connectivity platform for AI infrastructure, delivering scale-up and scale-out optical interconnect solutions designed for the performance, power, and bandwidth demands of next-generation AI workloads. The company designs, develops, and manufactures near-package optics (NPO), co-packaged optics (CPO), and pluggable optical transceivers for hyperscaler AI data centers. Lumilens is backed by Addition, Atreides Management, Bain Capital Ventures, Mayfield, Meritech, Redpoint Ventures, Seligman Ventures, Spark Capital, and other leading venture capital and private investors."
+    ]
+   },
+   {
+    "url": "https://lumilens.com/news-insights",
+    "title": "News & Insights",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nNews & Blogs\n\nBlog\n\nOur Plan to CPO: Crawl, Walk, Run\n\nThe path to CPO requires a clear strategy to ensure manufacturability at AI hyperscale.  We call ours “Crawl, Walk, Run”…\nRead more\nMedia article\n\nOptical startups to watch as AI pushes optics\n\nA wave of optical startups is rethinking how telecom and AI networks move massive amounts of data.\nRead more\nPress release\n\n...\n\nWhy We Founded Lumilens\n\nStarting with a clean sheet of paper to address the challenges of AI cluster sizes..\nWatch\nMedia article\n\nStartup Raises $700M\n\nLumilens, which makes optical gear to speed up data flowing between AI servers, is valued at $5.5 billion in new funding.\nRead more\nVideo\n\nNYSE Wired – AI Factories, Data Centers of the Future\n\nJohn Furrier of theCUBE and Ankur Singla discuss the challenges of scaling AI factories and very large data centers\nWatch\nMedia article"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/news-insights/networks-are-now-the-ai-bottleneck",
+    "title": "Networks Are Now the AI Bottleneck",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nNetworks Are Now the AI Bottleneck (aka Why We Started Lumilens)\n\nCopper has hit a hard wall inside the rack, and optical transceivers are already in short supply. The next phase of AI depends on scale-up networks that couple thousands of GPUs into a single machine — and the lowest-risk way to build them is near-package optics (NPO) first, co-packaged optics (CPO) next, manufactured at a volume the optics industry has never delivered. Here's why we built Lumilens™ to be first down that path, and how we put a product into production AI data centers just two years after founding."
+    ]
+   }
+  ],
+  "decision_id": "decisions_dfb6a87cec394ff48c78e365c5007256"
+ }
+}

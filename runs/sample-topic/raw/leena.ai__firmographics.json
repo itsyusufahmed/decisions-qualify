@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Leena AI",
+  "website": "https://leena.ai",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Leena AI",
+   "website": "https://leena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.787,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9689086194225989,
+     "canada": 0.0012630991408228928,
+     "united_kingdom": 0.0077813164441007995,
+     "germany": 0.000524420511181302,
+     "france": 0.00040054515668312316,
+     "netherlands": 0.0004577646650704377,
+     "israel": 0.0009464583689434991,
+     "india": 0.007517925686972006,
+     "australia": 0.0004365720022452513,
+     "singapore": 0.00040024159002074766,
+     "other": 0.001989653082055857,
+     "unknown": 0.009373383929305298
+    },
+    "confidence": 0.9660821302791988
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0003945224211255549,
+     "51_200": 0.003497584153835942,
+     "201_1000": 0.9704825928622748,
+     "1001_plus": 0.0005495064861190865,
+     "unknown": 0.02507579407664464
+    },
+    "confidence": 0.9631032410778434
+   }
+  },
+  "usage": {
+   "input_tokens": 5729,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/13370785",
+    "title": "Leena AI | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nLeena AI’s cover photo\n\nLeena AI\n\nSoftware Development\n\nSan Francisco, California 175,497 followers\n\nAccelerate your Agentic AI journey with AI Colleagues for the back-office —proactive, collaborative, and outcome-driven.\n\nSee jobs Follow\n* Discover all 327 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nLeena AI empowers employees using “AI Colleagues” to get answers and take action across IT, HR, Finance, Procurement and beyond through a single intelligent interface. Our customers boost productivity and reduce the volume of manually handled requests by 70%. Rapid deployment through integrations with 200+ enterprise systems, such as ServiceNow, SAP, Workday, UKG, Atlassian, and Salesforce, and a large number of customizable agentic workflows out of the box. Employees interact via voice, Slack, Teams, text, and other means. Leena AI is the world’s largest independent employee‑facing Agentic AI Colleague, serving hundreds of enterprises worldwide such as Nestlé, Coca-Cola, Assurant, MongoDB, CHRISTUS Health, Sony, and Etihad Airways. Recognized by Gartner as a Leader in Agentic AI. Founded in 2018, Leena AI supports 100+ languages globally, and millions of employees use the work assistant daily. For more information, visit leena.ai.\nWebsite leena.ai/\nExternal link for Leena AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\nSpecialties Artificial intelligence, Knowledge Management, Enterprise Search, Agentic Architecture, Autonomous Agent, Co-pilot, Enterprise Generative AI Solutions, Virtual Assistants, Service Delivery, Onboarding, ITSM, Chatbots, and AI Colleagues\n\nProducts\n\n...\n\n* Autonomous Agent, Intelligent Virtual Assistant (IVA) Software\n\nAutonomous Agent\n\nIntelligent Virtual Assistant (IVA) Software\n\n* Employee Onboarding , Onboarding Software\n\nEmployee Onboarding\n\nOnboarding Software\n\n* Enterprise Knowledge Management, Knowledge Management Software\n\nEnterprise Knowledge Management\n\nKnowledge Management Software\n\n* Helpdesk Insights, Help Desk Software\n\nHelpdesk Insights\n\nHelp Desk Software\n\n* ### Leena AI\nNo more next content\n\nEmployees at Leena AI\n\n* ### Ryan Snyder\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 327 employees at Leena AI\n\nSign in\n\n...\n\nLocations\n\n* Primary\nLeena AI, 355 Bryant Street, San Francisco, CA 94107, USA\nSan Francisco, California 94107, US\nGet directions\n* 1013 Centre Rd\nWilmington, Delaware 19805, US\nGet directions\n* Welldone Techpark, 2nd Floor, Badshahpur Sohna Rd Hwy, Sector 48, Gurugram\nGurgaon, Haryana 122001, IN\nGet directions\n\nUpdates\n\n* \nLeena AI\n175,497 followers\n13h"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/leena-ai",
+    "title": "Leena AI | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nLeena AI’s cover photo\n\nLeena AI\n\nSoftware Development\n\nSan Francisco, California 177,938 followers\n\nAccelerate your Agentic AI journey with AI Colleagues for the back-office —proactive, collaborative, and outcome-driven.\n\nSee jobs Follow\n* View all 336 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nLeena AI empowers employees using “AI Colleagues” to get answers and take action across IT, HR, Finance, Procurement and beyond through a single intelligent interface. Our customers boost productivity and reduce the volume of manually handled requests by 70%. Rapid deployment through integrations with 200+ enterprise systems, such as ServiceNow, SAP, Workday, UKG, Atlassian, and Salesforce, and a large number of customizable agentic workflows out of the box. Employees interact via voice, Slack, Teams, text, and other means.\n\n...\n\nProducts\n\n...\n\n* Autonomous Agent, Intelligent Virtual Assistant (IVA) Software\n\nAutonomous Agent\n\nIntelligent Virtual Assistant (IVA) Software\n\n* Employee Onboarding , Onboarding Software\n\nEmployee Onboarding\n\nOnboarding Software\n\n* Enterprise Knowledge Management, Knowledge Management Software\n\nEnterprise Knowledge Management\n\nKnowledge Management Software\n\n* Helpdesk Insights, Help Desk Software\n\nHelpdesk Insights\n\nHelp Desk Software\n\n* ### Leena AI\nNo more next content\n\nEmployees at Leena AI\n\n* ### Ryan Snyder\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 336 employees at Leena AI\n\nSign in\n\n...\n\nLocations\n\n* Primary\nLeena AI, 355 Bryant Street, San Francisco, CA 94107, USA\nSan Francisco, California 94107, US\nGet directions\n* 1013 Centre Rd\nWilmington, Delaware 19805, US\nGet directions\n* Welldone Techpark, 2nd Floor, Badshahpur Sohna Rd Hwy, Sector 48, Gurugram\nGurgaon, Haryana 122001, IN\nGet directions\n\nUpdates\n\n* \nLeena AI\n177,938 followers\n1d"
+    ]
+   },
+   {
+    "url": "https://leena.ai/?fromPage=%2Fabout-us",
+    "title": "Agentic AI for the Enterprise Back Office | Leena AI",
+    "excerpts": [
+     "NEW\nGartner's latest MQ live, Leena AI is a leader again\nLeena AI\nProducts\nArchitecture\nWhy Leena AI\nResources\nCompany\nRequest a demo Free trial\nPRE-BUILT. PRE-TRAINED. pre-integrated.\n\nEnterprise AI,\n\nlive in 45 days\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nRequest a demo\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\n\nPowering 20M+ employees\n\nacross 500+ enterprises.\nINDUSTRY FMCG\nINTEGRATIONS 15+\nEMPLOYEES 65K+\nINDUSTRY Insurance\nINTEGRATIONS 12+\nEMPLOYEES 14K+\nINDUSTRY FMCG\nINTEGRATIONS 20+\nEMPLOYEES 275K+\nINDUSTRY Technology\nINTEGRATIONS 8+\nEMPLOYEES 5K+\nINDUSTRY Aviation\nINTEGRATIONS 14+\nEMPLOYEES 20K+\nINDUSTRY Technology\nINTEGRATIONS 12+\nEMPLOYEES 8K+\nINDUSTRY Healthcare\nINTEGRATIONS 10+\nEMPLOYEES 45K+\nINDUSTRY Food Services\nINTEGRATIONS 16+\nEMPLOYEES 500K+\n\n...\n\nBook a personalised demo\nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nSubscribe to the Leena AI newsletter: the AI Edge Digest, monthly intel on enterprise Agentic AI.\n132 West, 31st Street, Suite #1006, New York 10001\n   \n© Leena AI. All rights reserved 2026\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/l-e-e-n-a",
+    "title": "Leena AI | LinkedIn",
+    "excerpts": [
+     "* Games\nSign in Join now\nLeena AI’s cover photo\n\nLeena AI\n\nSoftware Development\n\nSan Francisco, California 136,035 followers\n\nAgentic AI for enterprise that reduces IT, HR and Finance tickets. 70% self service guaranteed.\n\nSee jobs Follow\n* View all 265 employees\n* Report this company\n\nAbout us\n\nLeena AI empowers employees using “AI Colleagues” to get answers and take action across IT, HR, and Finance through a single intelligent interface. Our customers boost productivity and reduce the volume of manually handled requests by 70%+. Rapid deployment through integrations with a large number of enterprise systems, such as ServiceNow, SAP, Workday, UKG, Atlassian, and Salesforce, and a large number of customizable agentic workflows out of the box. Employees interact via voice, Slack, Teams, text, and other means. Leena AI is the world’s largest independent employee‑facing agentic AI assistant, serving hundreds of enterprises worldwide. Recognized by Gartner as a Leader in Agentic AI. Leena AI seamlessly integrates with 1000+ applications, including SAP, Salesforce, ServiceNow, ADP, Oracle, Workday, and Microsoft Office 365. The company’s solutions have been successfully deployed across more than 90 countries, serving over 500 customers, including leading enterprises such as Nestlé, Coca-Cola, Assurant, MongoDB, CHRISTUS Health, Sony, and Etihad Airways. Founded in 2018, Leena AI supports 100+ languages globally, and millions of employees use the work assistant daily. For more information, visit leena.ai.\nWebsite leena.ai/\nExternal link for Leena AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\nSpecialties Artificial intelligence, Knowledge Management, Enterprise Search, Agentic Architecture, Autonomous Agent, Co-pilot, Enterprise Generative AI Solutions, Virtual Assistants, Service Delivery, Onboarding, ITSM, Chatbots, and AI Colleagues\n\nProducts\n\nNo more previous content\n* Autonomous Agent, Intelligent Virtual Assistant (IVA) Software\n\nAutonomous Agent\n\nIntelligent Virtual Assistant (IVA) Software\n\n* Employee Onboarding , Onboarding Software\n\nEmployee Onboarding\n\nOnboarding Software\n\n* Enterprise Knowledge Management, Knowledge Management Software\n\nEnterprise Knowledge Management\n\nKnowledge Management Software\n\n* Helpdesk Insights, Help Desk Software\n\nHelpdesk Insights\n\nHelp Desk Software\n\n* ### Leena AI\nNo more next content\n\nLocations\n\n* Primary\nLeena AI, 355 Bryant Street, San Francisco, CA 94107, USA\nSan Francisco, California 94107, US\nGet directions\n* 1013 Centre Rd\nWilmington, Delaware 19805, US\nGet directions\n* Welldone Techpark, 2nd Floor, Badshahpur Sohna Rd Hwy, Sector 48, Gurugram\nGurgaon, Haryana 122001, IN\nGet directions\n\nEmployees at Leena AI\n\n* ### Ryan Snyder\n* ### Tanwir Ashraf\n* ### Sol Kennedy #### Founder @ BestInterest | Ex-Google | YC Alum | Angel Investor (Seed to IPO) | Multi-Exit Founder 🚀 BestInterest: the moderated co-parenting app…\n* ### Mark Terbeek #### Partner at Greycroft\nSee all employees\n\nUpdates\n\n* \nLeena AI\n136,035 followers\n3h"
+    ]
+   },
+   {
+    "url": "https://leena.ai/?s=Globe+Telecom",
+    "title": "Agentic AI for the Enterprise Back Office | Leena AI",
+    "excerpts": [
+     "Leena AI\nProducts\nArchitecture\nWhy Leena AI\nResources\nCompany\nRequest a demo\nPRE-BUILT. PRE-TRAINED. pre-integrated.\n\nEnterprise AI,\n\nlive in 45 days\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nRequest a demo Watch product tour\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\n\nPowering 20M+ employees\n\nacross 500+ enterprises.\nINDUSTRY FMCG\nINTEGRATIONS 15+\nEMPLOYEES 65K+\nINDUSTRY Insurance\nINTEGRATIONS 12+\nEMPLOYEES 14K+\nINDUSTRY FMCG\nINTEGRATIONS 20+\nEMPLOYEES 275K+\nINDUSTRY Retail\nINTEGRATIONS 7+\nEMPLOYEES 330K+\nINDUSTRY Technology\nINTEGRATIONS 8+\nEMPLOYEES 5K+\nINDUSTRY Aviation\nINTEGRATIONS 14+\nEMPLOYEES 20K+\nINDUSTRY Technology\nINTEGRATIONS 12+\nEMPLOYEES 8K+\nINDUSTRY Healthcare\nINTEGRATIONS 10+\nEMPLOYEES 45K+\n\n...\n\nBook a personalised demo\nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nSubscribe to the Leena AI newsletter: the AI Edge Digest, monthly intel on enterprise Agentic AI.\n132 West, 31st Street, Suite #1006, New York 10001\n   \n© Leena AI. All rights reserved 2026\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/leena-ai/__c6zJHr8NoGI5UHrO1lNSWr6_EkD2A1lVORrODpE3cRU",
+    "title": "Leena AI - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "19805\nKey Metrics\nFounded Year\n2015\nLocation\nNew York City, United States\nStage\nSeries B\nTotal Funding\n$40.1M in 5 rounds\nLatest Funding Round\nSeries B, Oct 20, 2026, $*****\nPost Money Valuation\n$***** as on Jun 30, 2018\nInvestors\nY Combinator & 17 more\nRanked\n9 th among 1997 active competitors\nEmployee Count\n327 as on Oct 31, 2026\nInvestment & Acquisitions\nVadR\nSimilar Companies\nOtter.ai & 2375 more\nView Leena AI's full profile\n\nLegal entities associated with Leena AI"
+    ]
+   },
+   {
+    "url": "https://leena.ai/about-us",
+    "title": "Leena AI: AI Colleagues for Enterprise back-office Automation",
+    "excerpts": [
+     "back offices\nWe embed Agentic AI as a strategic edge to boost efficiency, improve employee experience, and free talent for higher-value work.\nTrusted by the industry leading brands\nAbout Leena AI Leena AI is a pioneer in Agentic AI Colleagues for enterprises - voice-enabled, personified AI coworkers prebuilt for IT, HR, Finance, and Procurement. They automate complex workflows across existing systems like Workday, ServiceNow, and SAP.\nThrough the AI Colleague Studio, companies can customize or build new AI Colleagues fast, achieving ROI at scale. Founded in 2018, Leena AI is trusted by Fortune 500 leaders worldwide.\nMEET THE TEAM\n\nOur founders\n\nLinkedIn\nAdit Jain Co-Founder & CEO\nLinkedIn\nMayank Goyal Co-Founder & Chief Scientist\nLinkedIn\nAnand Prajapati Co-Founder & CTO\nMEET THE TEAM\n\nOur leaders\n\nLinkedIn\nTony Nigro Chief Revenue Officer\nLinkedIn\nSayan Haldar Chief Strategy Officer\nLinkedIn\nCurt Anderson Chief Finance Officer\nLinkedIn\nRyan Snyder SVP of Global Customer Success\nLinkedIn\nMayank Kapoor SVP Engineering\nLinkedIn\nDan Bagley VP Solutions Engineering\nLinkedIn\nMatt Wolf SVP Partnerships\nINVESTORS\n\nOur investors and advisors\n\nLinkedIn\nJim Moffatt Former Vice Chairman & Global CEO, Deloitte Consulting\nLinkedIn\nAlan Patricof Chairman, Greycroft\nLinkedIn\nAdam Miller Founder, Cornerstone OnDemand\n\nOur partners - a sample\n\nWhere we work\n\nNew York, NY\nNew York, NY 132 West, 31st Street, Suite #1006, NY 10001\nSan Francisco, CA\nSan Francisco, CA 355 Bryant Street, Suite 403 San Francisco, CA 94107\nGurugram, HR\nGurugram, HR Welldone Techpark, Sector 48, Gurugram, HR 122018\nBengaluru, KA\nBengaluru, KA Parangi Palaya, HSR Layout, Bengaluru, KA 560102\nGet in touch\n\nTransforming businesses,\n\none customer at a time\n“Our ticket resolution process expedited after implementing AskArwa. The turnaround time for closing HR, IT, and finance tickets has reduced, improving the employee experience.”\nMakeen Khan Chief Information Officer\n“We chose Leena AI because of their willingness to work with us on complex use cases across our information systems.\n\n...\n\nReady to accelerate your Agentic AI journey?\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001\n   \nDifferentiators Why Leena AI\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare"
+    ]
+   },
+   {
+    "url": "https://leena.ai/about-us?blog=c",
+    "title": "Leena AI: AI Colleagues for Enterprise back-office Automation",
+    "excerpts": [
+     "Playbook How CHRISTUS Health drove AI adoption across 51,000 employees Download now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nHow CHRISTUS Health drove AI adoption across 51,000 employees Download now\n\nBuilding a world without\n\nback offices\nWe embed Agentic AI as a strategic edge to boost efficiency, improve employee experience, and free talent for higher-value work.\nTrusted by the industry leading brands\nAbout Leena AI Leena AI is a pioneer in Agentic AI Colleagues for enterprises - voice-enabled, personified AI coworkers prebuilt for IT, HR, Finance, and Procurement. They automate complex workflows across existing systems like Workday, ServiceNow, and SAP.\nThrough the AI Colleague Studio, companies can customize or build new AI Colleagues fast, achieving ROI at scale. Founded in 2018, Leena AI is trusted by Fortune 500 leaders worldwide.\nMEET THE TEAM\n\n...\n\nReady to accelerate your Agentic AI journey?\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nProducts\n* Universal HR Assistant\n* Universal IT Assistant\n* Universal Finance Assistant\n* Leena AI Forge\nPricing\n* Leena AI Pricing\n* TCO Calculator\nDifferentiators Why Leena AI"
+    ]
+   },
+   {
+    "url": "https://www.leena.ai/privacy-policy",
+    "title": "Privacy Policy| Leena AI",
+    "excerpts": [
+     "2. Who are we We are headquartered at 1013 Centre Road, Suite 403-B, Wilmington, New Castle, Delaware, U.S. 19805 & have a regional office on 2nd floor, Welldone Tech Park, Sector 48, Gurugram, Haryana, India 122001. Leena AI brings artificial intelligence to our clients/platform users and helps them achieve greater service efficiency. The chatbot systems supported by our platform analyze inbound messages and provide users with accurate responses. This reduces the average handling time by up to 80% and automates repetitive and recurring questions right after integration.\n\n...\n\nYou can reach us using the contact details given in the section “Who we are” if you: • Want to know more about the privacy of your information • Want to make any kind of claim or request with regard to your personal data • Want to say that we are wrong in any privacy issue • Want to share your thoughts on how we could make our privacy practices better • For any query, feel free to contact our Data Protection Officer at [dpo@leena.ai](mailto: dpo@leena.ai) • For the UK, our designated representative is Ametros Group Ltd, located at Lakeside Offices, Thorn Business Park, Rotherwas Industrial Estate, Hereford, Herefordshire, England HR2 6JT. • For the EU, our representative is Ametros Ltd, situated at Unit 3d North Point House, North Point Business Park, New Mallow Road, Cork, Ireland.\nLast updated date: 05th June 2025\nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001"
+    ]
+   },
+   {
+    "url": "https://www.leena.ai/contact-us",
+    "title": "Contact us | Leena AI",
+    "excerpts": [
+     "Leena AI\nProducts\nArchitecture\nWhy Leena AI\nResources\nCompany\nRequest a demo\n\nWe’d love to hear from you\n\nWhether you have a question about our products, features, pricing, live demo, or anything else, we are here to help.\nHave a question? support@leena.ai\nLet's collaborate Partnership opportunities\nFollow our journey\n   \n\nWhere we work\n\nNew York, NY\nNew York, NY 132 West, 31st Street, Suite #1006, NY 10001\nSan Francisco, CA\nSan Francisco, CA 355 Bryant Street, Suite 403 San Francisco, CA 94107\nGurugram, HR\nGurugram, HR Welldone Techpark, Sector 48, Gurugram, HR 122018\nBengaluru, KA\nBengaluru, KA Parangi Palaya, HSR Layout, Bengaluru, KA 560102\n\nReady to accelerate your Agentic AI journey?\n\nBook a personalised demo\nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nlogo\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nSubscribe to the Leena AI newsletter: the AI Edge Digest, monthly intel on enterprise Agentic AI.\n132 West, 31st Street, Suite #1006, New York 10001\n   \n© Leena AI. All rights reserved 2026\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   }
+  ],
+  "decision_id": "decisions_62766358a3b8cb15523224b245abd6d4"
+ }
+}

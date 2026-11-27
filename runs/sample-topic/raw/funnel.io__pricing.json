@@ -1,0 +1,89 @@
+{
+ "company": {
+  "name": "Funnel",
+  "website": "https://funnel.io",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Funnel",
+   "website": "https://funnel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.448,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997999771853252
+   }
+  },
+  "usage": {
+   "input_tokens": 1562,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://funnel.io/pricing",
+    "title": "Plans & prices for marketers, analysts or agencies | Funnel",
+    "excerpts": [
+     "Choose the right foundation\n\nfor your marketing data We have a plan for companies of all sorts and sizes, from tech startup to global media agency.\n✦ NEW Start a 14-day free trial\ntrusted by\n\n...\n\nCompare plans\n\nStarter Business Enterprise\nStarter Business Enterprise\n*  | Starter | Business | Enterprise\n*  | Starter | Business | Enterprise\n*  | Starter | Business | Enterprise\n* Data Hub\n\n...\n\n| 117 | 579 | 590\n* Users People in your company with access credentials to your Funnel subscription | Unlimited | Unlimited | Unlimited\n\n...\n\n* Multiple conversion events\n* Fully customized attribution models and variables\nCustom pricing\nAdvanced Measurement pricing is based on your ad spend and setup.\nYour estimated monthly price:\nCustom\nTalk to an expert\n\nFrequently asked questions\n\nWhat are flexpoints?\nFunnel pricing has two parts: your plan and your flexpoints . Your plan determines which features are available."
+    ]
+   },
+   {
+    "url": "https://funnel.io/pricing?sa=X&ved=2ahUKEwjg4_Oi15yRAxWxSTABHdNZImoQwgUoAHoECA0QDQ",
+    "title": "Plans & prices for marketers, analysts or agencies | Funnel",
+    "excerpts": [
+     "Funnel plans and pricing We have a plan for companies of all sorts and sizes, from tech startup to global media agency.\n\nTake a look at our different plans or try the Price Estimator .\n\nStarter\n\n...\n\nYour use case\n\nYour connectors\nYour reporting/export solution(s)\nBased on your selection, we recommend\n\nStarter plan with 400 flexpoints\n\n$120\nper month,\nbilled monthly\nThis is a price estimation. Your price may vary based on your use case. Please book a demo for a detailed quote.\n\n...\n\nFunnel pricing has two components: your plan and your flexpoint capacity. Your plan determines which functionality is available to you. Flexpoints measure the capacity of your Funnel subscription. ​ You start your subscription at a certain amount of flexpoints. Need more flexpoints? You can add more to any plan, either via our sales team or inside the platform."
+    ]
+   },
+   {
+    "url": "https://funnel.io/pricing-agencies",
+    "title": "Funnel plans for agencies",
+    "excerpts": [
+     "Choose the right foundation\n\nfor your marketing data We have a plan for companies of all sorts and sizes, from tech startup to global media agency.\n✦ NEW Start a 14-day free trial\ntrusted by\n\n...\n\nStart free trial Connect your own marketing data and get numbers that hold up when you check.\n\nCompare plans\n\nAgency Standard Agency Advanced\nAgency Standard Agency Advanced\n*  | Agency Standard | Agency Advanced\n\n...\n\n* Multi-entity usage Funnel defines multi-entity usage as using one Funnel subscription as a large company across multiple regions, brands and/or teams |  | Request quote\n\n...\n\nFunnel pricing has two components: your plan and your flexpoint capacity. Your plan determines which functionality is available to you. Flexpoints measure the capacity of your Funnel subscription. ​ You start your subscription at a certain amount of flexpoints. Need more flexpoints?"
+    ]
+   },
+   {
+    "url": "https://funnel.io/pricing?google_ads_device=c&google_ads_network=g",
+    "title": "Plans & prices for marketers, analysts or agencies | Funnel",
+    "excerpts": [
+     "Funnel plans and pricing We have a plan for companies of all sorts and sizes, from tech startup to global media agency.\n\n✦ NEW Start a 14-day free trial No card required\nBrands Agencies\n\nStarter\n\nConnect, store and prepare your marketing data. Ask Funnel AI for instant answers and build reporting your team can trust.\nStarts from $300 / month, billed annually\nBook a demo\nData Hub\nChoose from:\n* 117 connectors\n* 13 destinations\nIncludes:\n* Data storage: load pre-synced data into your applications\n* Semantics: apply your business logic\n* Context: budgets, targets and business goals\n\n...\n\n* icon-no-card-dark-green No credit card needed\nStart free trial When the trial ends, our team helps you choose the right plan.\n\nCompare plans\n\nStarter Business Enterprise\nStarter Business Enterprise\n\n...\n\nWhat are flexpoints?\nFunnel pricing has two parts: your plan and your flexpoints . Your plan determines which features are available."
+    ]
+   },
+   {
+    "url": "https://funnel.io/",
+    "title": "Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "Learn more Build data products Repeatable data products, built on a dependable foundation. Learn more\n\n600+ connectors available\n\n500,000+ active data sources\n\n$80 billion annual ad spend processed\n\n26% average increase in ROAS\n\nPRODUCTS ## Trust the data. Then act on it. One connected way to manage your data, measure impact and make better decisions.\nCentralize marketing data 2 ### Funnel Data Hub Every source, prepared and contextualized, so the numbers are the same everywhere they land.\n\n...\n\nMarketing Intelligence Summit 2026 ### **Your marketing always needed dependable data.\n\n** Now your AI does too.\n\n...\n\nGather all your marketing data in one place with Funnel’s unmatched\n\nconnector library, synced and ready to use. And if we don’t have a connector you need, we’ll build it for you."
+    ]
+   },
+   {
+    "url": "https://funnel.io/product-overview",
+    "title": "Funnel Platform Overview | The Marketing Data Foundation",
+    "excerpts": [
+     "img_orbit\n\nOne robust foundation for all your marketing data Funnel gives companies a governed foundation for all their marketing data. Funnel's Data Hub collects and prepares your data for any use case. Funnel Measure turns that data into insights you can act on. G2 badges, Spring 2026\n\nGet a demo\n\nMarketing intelligence, powered by agentic AI Funnel is the first AI-native platform that automates your data aggregation, measurement, and reporting.\n\n...\n\nFunnel provides the governed marketing data layer that modern companies have been missing. It sits between your fragmented sources and your business decisions, providing a pre-built base and semantic layer that ensures all teams operate on the same truth.\nfunnel DATA HUB ## A single source of truth for your marketing data Collect, store, and model all your marketing data in one governed layer."
+    ]
+   }
+  ],
+  "decision_id": "decisions_41f0d79781ff1b6bcf7b90cdd435352c"
+ }
+}

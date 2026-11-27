@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Sona",
+  "website": "https://getsona.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sona",
+   "website": "https://getsona.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.58,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.6484615702749245
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.6580660871272296
+   }
+  },
+  "usage": {
+   "input_tokens": 5517,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.getsona.com/careers",
+    "title": "Careers | Sona",
+    "excerpts": [
+     "Careers at Sona\n\nWe're future-proofing frontline operators with AI\n\nTeam Sona is made up of passionate people with deep sector expertise eager to bring consumer-grade AI to all deskless professionals.\nSee open positions\nteam-group-full-D7I7eXG-\nOur mission\n\nSolve the unique challenges of frontline work with truly intelligent AI\n\n80% of the global workforce doesn't work at a desk, yet the tools that serve them are running on outdated technology. Sona changes that with an end-to-end platform unifying Scheduling, HR, Payroll and Engagement — replacing legacy systems and weaving intelligent AI throughout.\n0 m+\nShifts created\n$ 0 m+\nfrom world-class investors\n0 +\nTeam size\n0 +\nCountries represented\nOur investors\n\nBacked by the world's leading AI and SaaS investors\n\nInvestor logo\nInvestor logo\nInvestor logo\nInvestor logo\nInvestor logo\nInvestor logo\nInvestor logo\nInvestor logo\nOur values\n\nWhat drives us every day\n\n01\n\nAI Everywhere\n\nWe are AI-first in how we think and work. Every team member actively explores how AI can transform what we do, not just speed it up.\n02\n\nRelentless\n\n...\n\nPortugal 2025 Meet-up run\nevening-dinner\nPortugal 2024 Meet-up dinner\nretreat-talk\nSpain 2025 Meet-up presentation\noffice-group\nFinance and People Team meet-up\noffice-lunch\nFriday Team Lunch\nlake-run\nSlovenia 2024 Meet-up run\ngarden-meeting\nItaly 2023 Meet-up session\noutdoor-bar\nPortugal 2024 meet-up drinks\nswag-day\nsona swag\nrooftop-group\n2022 Italy Meet-up\nbaking-class\n2022 team bake-off competition\npoolside-dinner\nPortugal 2024 team dinner\noffice-work-discussion\nteam workshop\nOpen Positions\n\nJoin the team\n\n### Senior Machine Learning Engineer Product & Engineering Remote - UK/Europe £95K – £110K • Offers Equity ### Senior Software Engineer (Elixir) Product & Engineering Remote - UK/Europe £85K – £105K • Offers Equity ### Revenue Operations Specialist GTM Hybrid - New York $100K – $120K • Offers Equity ### Business Development Representative GTM Hybrid - London £35K – £47K • Offers Equity • Offers\n\n...\n\nOffers Commission • 100% Target Bonus (uncapped) ### Account Executive GTM Hybrid - London £80K – £120K • Offers Equity • Offers Commission • 100% Target Bonus (uncapped) ### Sales Director GTM Hybrid - London £120K – £150K • Offers Equity • Offers Bonus ### Senior People Partner G&A Hybrid - London £80K – £95K • Offers Equity ### Senior Payroll Specialist Customer Hybrid - London £45K – £55K • Offers Equity ### Senior Talent Partner (GTM) G&A Hybrid - London £75K – £85K • Offers Equity\nSona\nAI workforce management that gives your managers superpowers. Built for enterprise complexity.\n Funded by the European Union\nBook a demo\n\nProduct\n\n* Raffy AI Assistant\n* Forecasting\n* Scheduling\n* HR\n* Payroll\n* Reporting\n* Integrations\n\nSolutions\n\n* Hospitality\n* Hotels\n* Care\n* Retail\n* Logistics\n\nResources\n\n* Customer Stories\n* Blog\n* Publications\n* Events\n\nCompany\n\n* About Us\n* Careers\n* Pricing\n© Sona. All rights reserved.\nPrivacy Policy Sub-processors Cookie Policy"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/sona",
+    "title": "Is Sona hiring? 9 open roles, 11% remote - landed.jobs",
+    "excerpts": [
+     "3. Sona\nSona\nAI native\n\nSona careers\n\nOfficial careers page: jobs.ashbyhq.com/sona ↗\nSona is hiring: 14 open roles as of November 21, 2026, none listed as remote, 33% of them senior level. Posted pay runs $74k–$170k. The roles ask most for go, enterprise deals and Salesforce.\n14 open roles · updated 21 Nov 2026\nSales & business development 6 open\nBDR Manager London Founding Account Executive (Italian Speaker) London Enterprise Account Executive San Francisco\nCustomer success & support 3 open\nFounding Implementation Manager (Italian Speaking) London Customer Success Manager London Payroll Implementation Manager London\nFinance & accounting 1 open\nPayroll Specialist London\nProgram & project management 1 open\nProject Manager London\nSee all 14 roles\nSales & business development 6 Customer success & support 3 Finance & accounting 1 Program & project management 1 Marketing & growth 1\n\n...\n\n* Founding US Talent Partner San Francisco Let landed apply\n10 free applications · no card\nOpen roles 14\nRemote 0%\nHeadcount 237\nFounded 2021\nUpdated 21 Nov 2026 Pay $74k–$170k\nSona is an AI-native workforce management platform for frontline organisations. It provides an end-to-end platform covering Scheduling, HR, Payroll, and Communications.\nNewest roles · 14 open\nSee all\nSales & business development 6 Customer success & support 3 Finance & accounting 1 Program & project management 1 Marketing & growth 1\n\n...\n\nOpen roles at Sona\n\nChecked on Sona’s careers page Nov 21, 2026\nSona Founding Implementation Manager (Italian Speaking) Sona London Founding Implementation Manager (Italian Speaking) London $108k–$128k 2d ago Sona Head of Revenue Operations Sona San Francisco Head of Revenue Operations San Francisco $220k–$250k 2w ago Sona BDR Manager Sona London BDR Manager London $101k–$115k 2w ago Sona Customer Success Manager"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/sona/",
+    "title": "Sona Careers: 15 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Sona\nCompany\nS\n\nJobs at Sona\n\nSona has 15 open roles right now. Most are in Sales & Business Development, Finance & Trading and Operations. Every role here is read from Sona’s own careers page and was checked on Nov 22.\nFollow Sona Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Sona publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby). Every job below opens its posting there; you apply on that site.\nOpen roles 15\nRemote 0\nState the pay 93%\nOpen 90 days or more 27%\nThis week · steady +1 / −3\n✓ States the pay 93% of its open roles state it What the marks mean\nJobs 15 Tech stack Locations Similar companies Closed 3\n\n...\n\nQuestions about jobs at Sona\n\nHow many jobs at Sona are open right now? There are 15 open jobs at Sona on Jobs Every Hour as of Nov 22, 2026. 1 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Sona hiring right now? Yes: 15 open jobs on its own careers page as of Nov 22, 2026; 1 were added in the last seven days and 3 closed. We re-read the page every hour.\nIs it hard to get hired at Sona? Levels named in the titles: Lead and above 3, Senior 1. 0 of the 15 open roles are junior roles or internships.\nWhere are Sona's jobs located? United Kingdom (10), Europe (10), London (10), United States (5), San Francisco Bay Area (4), California (4); 0 of its open roles are remote.\nWhere is the official Sona careers page? Sona publishes its jobs on jobs.ashbyhq.com, through the hiring system Ashby. The 15 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Sona is real? Check that the role is on jobs.ashbyhq.com, where Sona publishes its openings, and apply only there. A recruiter who writes from an unrelated address, moves the talk to a messenger at once or asks for money or documents before a contract is a warning sign; the job offer safety page lists the checks.\nAre there remote jobs at Sona? None of the 15 open jobs at Sona are listed as remote at the moment. Remote roles appear here as soon as employers post them.\nWhat do jobs at Sona pay in pounds? 10 of the open postings state a yearly range in pounds: the median midpoint is £70,000, and the middle half advertise £50,000 to £87,500. These are advertised ranges as each employer wrote them, not verified pay.\nHow do I apply for jobs at Sona? Open a job and press “Apply on company site”. You go straight to the employer's own careers page and apply there.\n\n...\n\n3. The list of jobs itself, shown on your page\n<div data-hrn-jobs=\"company:sona\" data-limit=\"6\"><a href=\"jobseveryhour.com/companies/sona/\">Jobs at Sona on Jobs Every Hour</a></div>\n<script src=\"jobseveryhour.com/widget.js\" async></script>\nMore widgets and badges\nAsk an AI about Jobs Every Hour: ChatGPT · Claude · Perplexity · Google AI · Grok\n© 2026 Jobs Every Hour. Listings come from companies' official careers pages. You always apply on the employer's own site."
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9544191/bdr-manager-sona",
+    "title": "BDR Manager at Sona, £75,000–85,000 a year | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Sona › BDR Manager\n\nBDR Manager\n\nSona · London, England · On-site · Full-time · Mid level, 2–5 years · Listed 1 week ago\nApply now\n\nAbout this role\n\nAbout the Role\n\nWe're hiring a frontline Business Development Manager to lead our upmarket BDR team as Sona scales across Europe and North America. This is a hands-on player-coach role: you'll be in the call blocks, in the data, and in the room coaching reps in real time, setting the standard for what great outbound looks like.\nYou'll own the day-to-day running of the team: the operating rhythm, the coaching, the pipeline reviews, and the playbook that turns a promising function into a genuine growth engine. You'll work closely with Sales, Marketing and Product to point pipeline generation at the right opportunities, and embed AI into how BDRs work.\nThis isn't a role for someone who needs an established machine to step into. You'll be building and shaping as you go, and creating the pathways that help BDRs grow into their next roles.\n\nResponsibilities\n\n- Lead, coach and develop a team of BDRs prospecting upmarket, through regular 1:1s, live call coaching, pipeline reviews and development plans - Lead from the front: prospect alongside the team and model the call quality, messaging and standard you expect - Build and run the team's operating rhythm: targets, KPIs, dashboards, cadences and reporting - Own and evolve the BDR playbook, including upmarket outbound motions, multi-threading and account-based prospecting - Hire, onboard and ramp new BDRs, and manage performance - Build clear progression pathways for BDRs into their next roles - Embed AI into the BDR workflow to sharpen targeting, outreach and team productivity - Partner with Account Executives, Marketing and Product to align pipeline generation with business priorities\n\nRequirements\n\n...\n\nCompensation\n\n£75K – £85K • Offers Equity\nSalary £75,000–£85,000 Sales pay in London\nLocation London, England, United Kingdom\nWork model On-site\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Nov 6, 2026\n\nGet alerts for jobs like this\n\n* Sales full-time job alerts\n* Full-time job alerts at startups\n* Full-time job alerts at AI and machine learning companies\n\n...\n\nSona\n\nsona.ai · Series B · 51–200 employees\n* AI & Machine Learning\n* SaaS & Enterprise Software\n* Travel & Hospitality\nSona provides an AI-powered workforce management platform for frontline organizations. Its software combines forecasting, scheduling, time and attendance, HR, payroll, reporting, and an AI assistant to help hospitality, care, retail, and logistics operators improve workforce decisions and reduce labor costs.\nAll 10 roles at Sona"
+    ]
+   },
+   {
+    "url": "https://brogetajob.com/companies/sona",
+    "title": "Sona jobs: 15 open roles (nov 2026) | brogetajob",
+    "excerpts": [
+     "sona jobs\n\nSona has 15 open roles listed on brogetajob across 3 locations. 1 went up in the last 7 days — a fresh wave of postings.\nmost openings are in sales, account executive and customer success.\nopen roles 15\nnew this week 1\nremote 0%\nlocations 3\n\nlatest openings at sona\n\nsearch all 15\nS\n\nFounding Implementation Manager (Italian Speaking)\n\nSona · London\non-site 5d ago\nS\n\nSales Director\n\n...\n\nSona · London\non-site 22d ago\nS\n\nBusiness Development Representative\n\nSona · London\non-site 3mo ago\nS\n\nProject Manager\n\nSona · London\non-site 3mo ago\nS\n\nBDR Manager\n\nSona · London\non-site 17d ago\nS\n\nSenior Payroll Specialist\n\nSona · London\non-site 4mo ago\nS\n\nPayroll Specialist\n\nSona · London\non-site 2mo ago\nS\n\nVP of Marketing\n\nSona · New York\non-site 1mo ago\nS\n\nAccount Executive\n\nSona · London\non-site 7mo ago\n\nsona is hiring for\n\n* sales 6\n* account executive 3\n* customer success 3\n* finance & accounting 3\n* sales development rep 2\n* marketing 1\n* project & program manager 1\n* recruiter 1\n\nwhere the roles are\n\n* London 10\n* San Francisco 4\n* New York 1\nnumbers from brogetajob's job index, refreshednov 23, 2026. brogetajob isn't affiliated with sona; every apply button goes to their own site.\nbro, get a job .\nthe job board for people who just want to apply. search 300,000+ open roles, save the good ones — and if you're hiring, post a job in minutes.\n\njobs by category\n\n* software engineering\n* product management\n* design\n* data & analytics\n* sales\n* marketing\n\njobs by location\n\n* remote\n* san francisco\n* new york\n* london\n* seattle\n* austin\n\nexplore\n\n* all jobs\n* posted today"
+    ]
+   },
+   {
+    "url": "https://careers.sona.com/",
+    "title": "Jobs at Sona",
+    "excerpts": [
+     "Sona logo # Sona\n\nSubscribe to updates\n\nEnter an email address to receive updates whenever we post new job openings.\nEmail address\nSubscribe Cancel\n\nConfirm your email\n\nCheck your inbox for an email containing a link to activate your subscription.\nDismiss\n\nYou're now subscribed\n\nWe'll let you know whenever we post a new opening on our job board.\nDismiss\n\nSales & Marketing\n\n* ### Sales Development Representative + Full-time + San Francisco, CA + Remote friendly almost 3 Y View job\n\nContent & Copywriting\n\n* ### Content Marketing Specialist + Full-time + San Francisco, CA + Remote friendly almost 3 Y View job\n* ### Content Operations Lead + Full-time + San Francisco, CA + Remote friendly over 1 Y View job\nSubscribe to updates\nPowered by Polymer\nPolymer is the leading hiring platform and applicant tracking system for growing businesses."
+    ]
+   },
+   {
+    "url": "https://meterwork.com/job/sales-director_at_sona-getsonacom_xOepK",
+    "title": "Sales Director at Sona (getsona.com)",
+    "excerpts": [
+     "Sales Director\n\nSona (getsona.com)\n\n255 Employees Software Development Employee apps Employee empowerment Workforce management\nSan Francisco, CA\nPosted 5 days ago\n$350,000 - $420,000/year\nJobs at Sona (getsona.com) typically stay open for 80 days\nApply Now\nAbout Sona\nFrontline work keeps the world running. Restaurants, hospitals, schools, nurseries, airlines, stores, emergency services. Together they employ 80% of the global workforce, over 3 billion people, and they're among the hardest businesses anywhere to run. By-the-minute scheduling, HR and payroll make them far more operationally complex than the average office, yet just 1% of venture funding has ever gone to software built for them.\nRising costs, wage increases, labour shortages and tighter regulation have made fixing that urgent. Sona is the AI-native workforce management platform for frontline organisations, with agents that match staffing to real demand and take the admin load off managers. That's a $500bn+ market the software industry has mostly walked past.\nWe've raised over $100M from N47, Felicis, Gradient and Northzone, signed more than 100 enterprise customers across the UK and US, and opened offices in London, New York, San Francisco, Austin and Lisbon. More on working at Sona here.\nAbout the Role\nWe're hiring a Sales Director to lead our US sales team in San Francisco as we scale our US operations significantly.\n\n...\n\n* Own pipeline coverage, forecast accuracy and CRM data quality, and report on them to the VP Sales\n* Work with Enablement to shorten ramp time for new reps and scale the team as US operations grow\n* Identify new market opportunities and use cases across US accounts\n* Bring customer feedback from live deals to Product and Marketing\nRequirements\n* You have at least 2 years of experience leading a sales team, with a record of coaching reps to hit and beat quota"
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/sona",
+    "title": "Sona jobs — 15 open roles",
+    "excerpts": [
+     "Home / Companies / Sona\nEmployer\n\nJobs at Sona\n\nSales and business development 15 open roles board last read November 22, 2026\n* \n\nFounding Implementation Manager (Italian Speaking)\n\njobs.ashbyhq.com London $104,000–$123,500 3 days ago\n* \n\nHead of Revenue Operations\n\njobs.ashbyhq.com San Francisco $220,000–$250,000 12 days ago\n* \n\nBDR Manager\n\njobs.ashbyhq.com London $97,500–$110,500 15 days ago\n* \n\nCustomer Success Manager\n\njobs.ashbyhq.com London $71,500–$97,500 20 days ago\n*\n\n...\n\njobs.ashbyhq.com London $91,000–$143,000 7 months ago\n\nSearch every one of these at once\n\nDescribe the job you want in one sentence. We read these boards live, rank every match against what you wrote, and you keep the good ones on a board you track.\nTry a search\njob-boards .io\nOpenings are pulled from public company job-board APIs. Companies · FAQ · Privacy · Terms"
+    ]
+   },
+   {
+    "url": "https://jobmeerkat.com/company/a72ba602-a242-4c47-ad55-7bd7155109ae/",
+    "title": "Sona — 14 remote roles, 35K GBP–120K GBP | Jobmeerkat",
+    "excerpts": [
+     "Companies Blog Newsletter\nSona logo\n\nSona\n\nsona.ai\nSona is an AI workforce management platform for frontline organisations, covering scheduling, time and attendance, HR, and payroll.\n14\nOpen roles\n9\nWith public salary\n35K GBP–120K GBP\nRange / year · median 65K GBP\n6\nPosted in last 30 days\n\nOpen positions\n\nFilter by category\nAll · 13 Customer Success · 4 Operations · 3 Sales · 3 Business Development · 2 Marketing · 0 People/HR · 1\nSalary\nAll · 14 Public · 13\nWorkplace\nAll · 13 Remote · 0 Hybrid · 12 On-site · 1\nLast 7 days\n* Sona logo\nFounding Implementation Manager (Italian Speaking) at Sona\nCustomer success hybrid - London, Italy\n80K–95KGBP / year\nfullTime published on 2026-11-19\nLast 30 days\n* Sona logo\nHead of Revenue Operations at Sona\nOperations hybrid - San Francisco\n220K–250KUSD / year\nfullTime published on 2026-11-09\n* Sona logo\nBDR Manager at Sona\nBusiness development hybrid - London\n75K–85KGBP / year\nfullTime published on 2026-11-06\n\n...\n\n* Sona logo\nSenior Payroll Specialist at Sona\nOperations hybrid - London\n45K–55KGBP / year\nfullTime published on 2026-07-10\n\nAlert me when Sona posts\n\nHandpicked remote roles with public salaries. Filter for this company after you confirm.\nSend me alerts\nBy subscribing you agree to our Privacy Policy . Confirmation required.\nBlog | Newsletter | Terms | Privacy\nMade with love by @fonsirs"
+    ]
+   },
+   {
+    "url": "https://nextplay.so/jobs/f018559d-9447-4779-b1fd-a83c2b540bb9",
+    "title": "Enterprise Account Executive at sona | Next Play",
+    "excerpts": [
+     "No opportunities available\n\nThere are currently no job opportunities available. Please check back later.\n\nEnterprise Account Executive\n\nsona\n\nEnterprise Account Executive\n\nsona\nSF Other Full-time $150K-$170K/yr Seed\nAbout the role\nAbout Sona Frontline work keeps the world running. Restaurants, hospitals, schools, nurseries, airlines, stores, emergency services. Together they employ 80% of the global workforce, over 3 billion people, and they're among the hardest businesses anywhere to run."
+    ]
+   }
+  ],
+  "decision_id": "decisions_30ce4876f5cdda8b0e5b1353fda29019"
+ }
+}

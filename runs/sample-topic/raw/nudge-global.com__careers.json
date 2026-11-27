@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "nudge",
+  "website": "https://nudge-global.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "nudge",
+   "website": "https://nudge-global.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.614,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.23017048220448758
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.015395323505555626
+   }
+  },
+  "usage": {
+   "input_tokens": 5396,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://careers.nudge-global.com/jobs",
+    "title": "\n      Jobs list - nudge\n    ",
+    "excerpts": [
+     "nudge career site nudge career site\nCareer menu\n* Jobs\nEmployee Log in as employee Candidate Log in to Connect Homepage nudge-global.com\n\nJoin the Team\n\nView Our Open Positions\n\nSearch\nJob filters\nTeams All Client Success Community Engagement Content Finance Global freelance InfoSec Marketing People Product Professional Services Sales Tech Teams\nRoles All Account Executive - Mid Market Account Executive- US Associate Account Executive Associate Consultant Automation Engineer CCO CFO Client Success Manager CMO Consultant Content Operations Assistant Content Operations Executive Credit Control CTO Delivery Lead Delivery Manager Director of Client Success Director of Professional Services Engineering Manager Financial Coach Global Account Executive Global Client Success Director Global Content Operations Manager Global Writer Graphic Designer Head of Commercial Finance Head of Product Management Head of Sales - EMEA Head of Training & Community Engagement Junior Product Owner Junior Software Engineer Junior System Administrator Marketing Executive Marketing Manager Marketing Manager - FTC Marketing Manager - US other Client Success roles other Content roles other Finance roles other freelance roles other Infosec roles other Marketing roles other People roles other Product roles other Professional Services roles other Sales roles Other tech roles People Advisor People Director Personal Finance Writer Product Designer Product Manager Product Operations Product Owner QA Engineer Regional Content Manager Regional Content Manager (APAC) Regional Content Manager (North America/LATAM) Regional Content Manager (UK/EMEA) SDR Senior Account Executive Senior Client Success Manager Senior Consultant Senior Data Engineer Senior Information Security Manager Senior Marketing Manager Senior Platform Support Engineer Senior Product Designer Senior Software Engineer Senior Writer Software Engineer (Mid-level) Solutions Architect Sub Editor Subeditor Talent Partner Technical Lead Technical Operations Manager Training & Community Engagement Specialist VP - US Sales VP of Product Roles\n\n...\n\n3 jobs\n\n* Personal Finance Writer – Russia (Russian, Free... Global freelance · Multiple locations · Fully Remote\n* Strategic Account Executive Client Success · US · Fully Remote\n* Senior Software Engineer Tech · London · Hybrid\nWe are proud to be an Equal Opportunities Employer and we encourage applications from all people regardless of race, religion, gender, age, disability status or sexual orientation\n* Jobs\n* Data & privacy\n* Manage cookies\nX LinkedIn Instagram\nnudge-global.com/\nEmployee login\nCandidate Connect login\n\nAlready working at nudge?\n\nLet’s recruit together and find your next colleague.\n@nudge-global.com\nLog in\nApplicant tracking system by Teamtailor"
+    ]
+   },
+   {
+    "url": "https://careers.nudge-global.com/departments/sales",
+    "title": "\n      Sales - nudge\n    ",
+    "excerpts": [
+     "nudge career site nudge career site\nCareer menu\n* Jobs\nEmployee Log in as employee Candidate Log in to Connect Homepage nudge-global.com\n\nSDR promotion paths. Start from anywhere.\n\n* \nMy journey from SDR to Account Executive has been a transformative experience, fuelling my passion for sales and leadership. The mentorship I received, alongside a collaborative culture, empowered me to exceed my targets. My tenure as a SDR is a testament to how investing in people can elevate not just careers, but entire teams.\nLuke\nSDR promoted to Account Executive after 20 months\n\nMeet the team including our Sales led Founders\n\nJeremy Beament Director Angus Cheetham Account Executive Luke Woods Account Executive Will Pearce SDR Ben Sutton Associate Account Executive Chris Wakely CRO Edward Woods SDR Tim Perkins Co-Founder & CEO\nMore people\n\nFuture SDR openings (Full Training Provided)\n\nNo matching jobs\n\nConnect with us to stay up-to-date on new openings.\nAll jobs\n* Jobs\n* Data & privacy\n* Manage cookies\nX LinkedIn Instagram\nnudge-global.com/\nEmployee login\nCandidate Connect login\n\nAlready working at nudge?\n\nLet’s recruit together and find your next colleague.\n@nudge-global.com\nLog in\nCareer site by Teamtailor"
+    ]
+   },
+   {
+    "url": "https://careers.nudge-global.com/jobs/8275334-strategic-account-executive",
+    "title": "\n      Strategic Account Executive - nudge\n    ",
+    "excerpts": [
+     "* Jobs\nEmployee Log in as employee Candidate Log in to Connect Homepage nudge-global.com\nClient Success · US · Fully Remote\n\nStrategic Account Executive\n\nApply here\nJob Title: Strategic Account Executive Location: Remote, USA ** Reports to:** Director of Client Success ** **\nAbout us\nAt nudge, we believe every employee should have the clarity, confidence, and capability to make great financial and benefit decisions, whenever it matters most."
+    ]
+   },
+   {
+    "url": "https://careers.nudge-global.com/jobs/6762494-sales-development-representative-sdr",
+    "title": "\n      Sales Development Representative (SDR) - nudge\n    ",
+    "excerpts": [
+     "nudge career site\nCareer menu\n* Jobs\nEmployee Log in as employee Candidate Log in to Connect Homepage nudge-global.com\n\nSales Development Representative (SDR)\n\nThis position is no longer active\n\nEither the position was filled, or the ad has expired.\n* Jobs\n* Data & privacy\n* Manage cookies\nX LinkedIn Instagram\nnudge-global.com/\nEmployee login\nCandidate Connect login"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written. Teams hiring immediately for a new quarter usually say so in the title, and part-time or commission-only roles carry their terms, so those words work in the search box. The page covers the United States, Canada, the United Kingdom and Europe, and Australia by default, with sales jobs from every other country a location search away; type a city or country to narrow it. Remote and field roles are both marked on the card. Reps know the first applications get read; the AI agent that applies for you sends yours within minutes of the posting, after you approve it.\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\n...\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n* SmartRecruiters 8 of 196\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found."
+    ]
+   },
+   {
+    "url": "https://tools.yukai.uk/hiring/company/nudge.com",
+    "title": "Nudge jobs: 24 open roles, hiring by role and location (2026-11-18)",
+    "excerpts": [
+     "TidyTools Hiring Index · data as of 2026-11-18 · updated daily\nHiring Index › Companies › Nudge\n\nNudge is hiring: 24 open roles\n\nAs of 2026-11-18, Nudge has 24 open roles on its career site, mostly engineering & manufacturing (7), healthcare (4) and hr & recruiting (3), in United States (24).\n* Website | nudge.com\n* Applicant tracking system | Ashby ( careers page ): 24 roles\n* Open roles | 24\n* New this week | 0\n* Roles with a salary range | 0 (0%)\n* Newest posting date | 2026-10-22\n* In our index since | 2026-10-02\n\nOpen roles by role family\n\nEngineering & manufacturing 7\nHealthcare 4\nHR & recruiting 3\nOther 3\nData science & AI 2\nSoftware engineering 2\nDevOps, SRE & cloud 1\nFinance & accounting 1\nQA & testing 1\n\nOpen roles by country\n\nUnited States 24\n\nTop locations\n\n...\n\nOpen roles by posting month\n\nMonth of the posting date the ATS gives, for roles still open on 2026-11-18.\n2026-10 1\n2026-09 1\n2026-08 2\n2026-07 1\n2026-03 6\n2026-02 1\n\nNudge in hiring lists\n\n* Engineers and manufacturing staff in United States 7\n* Healthcare professionals in United States 4\n* HR and recruiting staff in United States 3\n* Data scientists and AI engineers in United States 2\n\n...\n\nEvery role with title, location, posting date and apply link, straight from the career site: Career Site Jobs Actor on Apify or the Career Site Jobs API on RapidAPI (free plan). Companies like Nudge across the whole index: Job Search API .\nExport the jobs →\n\nFAQ\n\nIs Nudge hiring? Yes. As of 2026-11-18, Nudge has 24 open roles on its career site. What roles is Nudge hiring for? Mostly engineering & manufacturing (7), healthcare (4) and hr & recruiting (3). Common titles: Clinical Research Operations Manager, Development Test Engineer and Electrical Engineer. Where is Nudge hiring? Most open roles are in United States (24). Which applicant tracking system does Nudge use? Ashby (the public job board we read daily)."
+    ]
+   },
+   {
+    "url": "https://findatechjob.dev/companies/nudge",
+    "title": "Nudge Jobs | findatechjob",
+    "excerpts": [
+     ".* findatechjob\nExplore\nAll companies\nNudge\n\nNudge\n\nnudge.com\nNudge is currently hiring for 3 positions using technologies including Python. They have opportunities in United States.\n3\nOpen roles\n1\nLocations\nTech stack Python\n\nOpen roles 3\n\nQuality Systems Engineer San Francisco, California, United States 292d ago Software Engineer San Francisco, California, United States Python 427d ago Machine Learning Engineer San Francisco, California, United States Python 441d ago\n.*\nfindatechjob\nTech jobs straight from company career pages. No recruiters, no middlemen, no spam.\nCountries\nUnited States United Kingdom Germany Canada\nLanguages\nPython TypeScript Go Rust\nCompany\nAbout\n© 2026 findatechjob · Logos provided by Logo.dev"
+    ]
+   },
+   {
+    "url": "https://www.trabal.io/jobs/titles/sdr-bdr",
+    "title": "SDR & BDR jobs in Europe: 290 open, 28% in English",
+    "excerpts": [
+     "SDR & BDR jobs in Europe\n\n290 open SDR & BDRroles across Europe right now, at 136companies, collected straight from their own career pages.54were posted in the last 7 days.\nUpdated 24 November 2026 · checked every day · How we count\n\nHiring right now\n\n290 open roles\n54 new this week\n136 companies\nS Salesforce · 25 Perk (TravelPerk) logo Perk (TravelPerk) · 13 Zendesk logo Zendesk · 9 Checkout.com logo Checkout.com · 6 Fivetran logo Fivetran · 6 Aircall logo Aircall · 6 Greenly logo Greenly · 5 SoSafe logo SoSafe · 5 + 128 more\n\n...\n\nWhat an SDR or BDR does\n\nSales and business development representatives (SDRs and BDRs) open the sales process: they research companies, reach out by email, phone and LinkedIn, and book first meetings for account executives. It's the most common way into tech sales, and many SDRs move up to account executive within one or two years.\nWe count a role here when its job title says it is one (including the usual variants, abbreviations and local-language titles), so the list matches what companies actually call the job. It sits in our sales area, next to other sales, business development and partnerships roles.\n\n...\n\nWhich companies are hiring for SDR & BDR roles in Europe?\n\nRight now: Salesforce (25), Perk (TravelPerk) (13), Zendesk (9), Checkout.com (6) and Fivetran (6), and 131 more companies. Every role comes straight from the company's own career page, checked every day.\n\nWhere are most SDR & BDR jobs in Europe?\n\nDublin (52), London (48), Barcelona (42), Paris (33) and Berlin (30)."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\n...\n\nPages with enough open roles to compare\nSoftware Engineer jobs at Rippling 82 Account Executive jobs at Rippling 26 Engineering Manager jobs at Rippling 19 Account Manager jobs at Rippling 15 Marketing Manager jobs at Rippling 6 Project Manager jobs at Rippling 6 Accountant jobs at Rippling 6 Customer Support jobs at Rippling 5\nSee how you match to open Sales Development Representative roles at Rippling — free, no spam.\nJoin Dreamwork — free →\nHiring data on this page comes from dreamwork 's index of public job postings.\nUpdated November 23, 2026"
+    ]
+   },
+   {
+    "url": "https://techsalesjobs.org/jobs/remote/sdr-bdr",
+    "title": "Remote SDR / BDR Jobs (97 open) | TechSalesJobs.org",
+    "excerpts": [
+     "3. SDR / BDR\n4. Remote SDR / BDR Jobs\n\nRemote SDR / BDR Jobs (97 open)\n\nLast updated 2026-11-23\nBest value\n3 months of fresh tech sales jobs for $49\n30-day money-back guarantee\nStraight from company career pages. Full refund within 30 days if it's not for you.\nJoin for $49 / 3 months Cancel anytime.\n97 open tech-sales jobs at 72 companies. 21 new in the last 7 days. Top hiring companies: Atlassian (5), EvenUp (5), Alcumus (4), Codekeeper (4), Acumatica (2). 100% mention remote work. Posted ranges: median $60,000–$80,000 across 48 listings.\nThese remote listings use the existing United States applicant-eligibility rule; unqualified remote listings use the site's US default.\n\nFreshest open jobs\n\n...\n\n* Page 1 of 2\n* Next page\n\nPosted salary ranges\n\nBased on 48 salary ranges posted in job listings on TechSalesJobs.org between 2026-10-25 and 2026-11-22\n* Percentile | Posted minimum | Posted maximum\n* 25th | $54,000 | $60,000\n* 50th | $60,000 | $80,000\n* 75th | $83,500 | $117,500\nThese are amounts advertised in listings, not verified earnings or outside salary estimates.\n\n...\n\nSDR / BDR Jobs in New York, NY (43)\nSDR / BDR Jobs in San Francisco, CA (24)\nSDR / BDR Jobs in Chicago, IL (22)\nSDR / BDR Jobs in Boston, MA (19)\nSDR / BDR Jobs in Atlanta, GA (17)\nSDR / BDR Jobs in Austin, TX (13)\nSDR / BDR Jobs in Denver, CO (12)\nSDR / BDR Jobs in Lehi, UT (10)\nSDR / BDR Jobs (865)\nSDR / BDR Salaries (236)\nRemote SDR / BDR Salaries (48)\nCompanies Hiring SDR / BDR This Week (102)\nCompanies Hiring Tech Sales Reps This Week (3453)\nSales jobs at Atlassian (101)\nSales jobs at EvenUp (66)\nSales jobs at Alcumus (9)\nSales jobs at Codekeeper (6)\nSales jobs at EverCommerce (14)\n\nQuestions about these listings\n\nHow many remote sdr / bdr jobs are listed?\n\n97 active, non-expired tech-sales listings are in this slice of our latest daily snapshot.\n\nWhich companies are hiring?\n\nAtlassian: 5 open listings; EvenUp: 5 open listings; Alcumus: 4 open listings; Codekeeper: 4 open listings; Acumatica: 2 open listings.\n\nHow many listings mention remote work?\n\n97 of 97 listings (100%) mention remote work.\n\nWhat salary data is available?\n\n48 parsed annual USD ranges were posted between 2026-10-25 and 2026-11-22. The median posted minimum is $60,000 and the median posted maximum is $80,000."
+    ]
+   }
+  ],
+  "decision_id": "decisions_35aa13ae163d652af4c7f99dd65bc71f"
+ }
+}

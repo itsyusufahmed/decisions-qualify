@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SiMa.ai",
+  "website": "https://sima.ai",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiMa.ai",
+   "website": "https://sima.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.463,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6493408782844214
+   }
+  },
+  "usage": {
+   "input_tokens": 2662,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://devkit.sima.ai/products/developer-kit-on-site-accelerate",
+    "title": "Developer Kit On-site Accelerate | SiMa.ai",
+    "excerpts": [
+     "*Online purchasing in Europe & US only. To buy outside these regions, please fill out the form here.\nmenu\n\nSiMa.ai\n\naccount cart 0 menu\nLogin\nClose\n\nDeveloper Kit On-site Accelerate\n\n$1,750.00 | /\nExplore Model Browser\nQuantity\nOn-Site Accelerate delivers a customized face-to face session with a SiMa.ai technical expert on the Developer Kit Bring-up and training on the Palette software to compile, build and deploy Python and GStreamer based pipelines on the Developer Board Incorporate your whole team to get up to speed quickly and be able to ask questions real-time as you walk through the development process.\n* Email\n* LinkedIn\n* Twitter\n* YouTube\nCopyright © 2026 SiMa.ai. \n"
+    ]
+   },
+   {
+    "url": "https://sima.ai/contact/",
+    "title": "Contact Us - SiMa",
+    "excerpts": [
+     "How can we help?\n\nFill out the form and our team will get back to you as soon as possible.\nOr you can reach us at:\nSiMa Technologies Inc. Headquarters 333 W. San Carlos St. Suite 1100 San Jose, CA 95110\nFirst Name *\nLast Name *\nEmail *\nCompany *\nIndustry * Select Industry Aerospace and Defense Industrial/Manufacturing Logistics MedTech Smart Retail Automotive Transportation Security Smart Cities Robotics and Industry 4.0 Drones Healthcare Other\nCountry * Select Country United States United Kingdom Canada India Germany France Australia Japan China Brazil Other\n\n...\n\nSiMa Technologies, Inc. 333 W. San Carlos St. Suite 1100  San Jose, CA 95110\n\n...\n\nSales: sales.india@sima.ai Support: support.india@sima.ai Phone: 080-49905577\n\nKorea\n\nS-06, 4F, Haesung Building 504 Teheran-ro, Gangnam-gu Seoul, Korea\n\nJapan"
+    ]
+   },
+   {
+    "url": "https://sima.ai/press-release/sima-ai-next-gen-platform-for-physical-ai-in-production",
+    "title": "SiMa.ai Next-Gen Platform for Physical AI in Production - SiMa AI",
+    "excerpts": [
+     "* Developer Center\n* Model Browser\n* Contact Us\n* Buy\nResource Hub\n\nSiMa.ai Next-Gen Platform for Physical AI in Production\n\nAugust 12, 2025\nPress Release\nShare on:\n\n...\n\n* LLiMa ™, a software framework built to deploy high-performance LLM and GenAI models on Modalix , seamlessly, for Physical AI applications.\n\nModalix\n\n...\n\nIts flexible, Arm-based architecture with a native GenAI stack enables real-time perception, decision-making, and natural language interaction.\n\n...\n\nThe Modalix ™ SoM and DevKit are available now , with commercial-grade 1K units pricing starting at $349 for the 8GB SoM and $599 for the 32GB SoM. The Devkit is priced at $1,499.\n\nAbout SiMa.ai\n\nSiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency, and ease of use to Physical AI applications."
+    ]
+   },
+   {
+    "url": "https://sima.ai/",
+    "title": "Home – SiMa.ai: Scaling Physical AI",
+    "excerpts": [
+     "SiMa.ai Builds on Its Industry-First Agentic Palette Software Suite Press release Palette 3.0 Webinar Registration\nSiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n\n...\n\n* Buy\nAsk Palette Software Suite to build any Physical AI app\nBuild Physical AI in days/hours, not months\n\nScaling\n\nPhysical AI.\n\n...\n\nAccelerate application development and deployment.\n\nHardware and software that accelerates physical AI application development and deployment.\nhardware ### Modalix MLSoC Purpose-built Machine Learning System on Chip for physical AI applications. 50 TOPS. <10W. Multiple form factors available. Software ### Palette Agentic environment that simplifies applications development from months to days/hours. Palette Neat editor\nNew · Palette 3.0 software release\n\nComplex reasoning.\n\nUnder 10W."
+    ]
+   },
+   {
+    "url": "https://sima.ai/robotic",
+    "title": "Robotics - SiMa AI",
+    "excerpts": [
+     "SiMa.ai enables a new class of intelligent robots — from autonomous mobile platforms to humanoid systems — with real-time on-device AI inference under 10W.\nGet Started Today\n\n...\n\nVision AI running fully on-device — enabling cobots that adapt to dynamic environments without cloud round-trips\nOutdoor and Field Robotics\n\nOutdoor and Field Robotics\n\nOutdoor and Field Robotics\n\nWe Enable\n* Wire-free navigation in unstructured outdoor environments\n\n...\n\nConversational HMI\n\nConversational HMI\n\nConversational HMI\n\nWe Enable\n* On-device LLM inference for operator guidance and Q&A\n* Voice and text interfaces without cloud connectivity\n\n...\n\n* Inventory counting and anomaly detection without cloud\nWhy SiMa.ai\nScalable edge AI across heterogeneous robot fleets — single software stack, consistent performance per platform\n\n...\n\nReal-world robotics AI capabilities powered by on-device inference.\nAutonomous Mobile Robots GR00T for Humanoid Robots Conversational HMI with Gemma 3\nVoice / Text Prompt\n\nAutonomous Mobile Robots (AMR)\n\nHow It Works"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260928291227/en/SiMa.ai-Reaches-$1.45B-Valuation-with-$500-Million-in-Total-Funding-to-Scale-Physical-AI-in-Humanoids-Automotive-and-Drones",
+    "title": "SiMa.ai Reaches $1.45B Valuation with $500 Million in Total Funding to Scale Physical AI in Humanoids, Automotive, and Drones",
+    "excerpts": [
+     "Explore ways to use Business Wire features for your next news release Explore examples and press release best practices!\nFor Journalists\n-\n\nSiMa.ai Reaches $1.45B Valuation with $500 Million in Total Funding to Scale Physical AI in Humanoids, Automotive, and Drones\n\nShare\nFidelity Management & Research Company and Amplify co-led the oversubscribed $150 million round with AllianceBernstein, Baron Capital, J.P. Morgan , and the State of Michigan as new investors\nSAN JOSE, Calif.--( BUSINESS WIRE )-- SiMa.ai , a leader in Physical AI, today announced $150 million in Series C financing, bringing the total capital raised to $500 million and valuing the company at $1.45 billion. The round was co-led by Fidelity Management & Research Company and Amplify, with participation from Alter Venture Partners, Dell Technologies Capital, Maverick Capital, +ND Capital, Point72, and StepStone Group. AllianceBernstein, Baron Capital, J.P. Morgan, and the State of Michigan also joined the round as new investors."
+    ]
+   },
+   {
+    "url": "https://sima.ai/smart-vision/",
+    "title": "Smart Vision - SiMa AI",
+    "excerpts": [
+     "* Newsroom\n* Blogs\n* Events\n* Partners\n* Resources\nResources\n* Developer Center\n* Model Browser\n* Contact Us\n* Buy\nSiMa.ai in Smart Vision\n\nReal-time Intelligence.\n\nZero Cloud Latency.\nFrom pixels to real actionable insights. SiMa.ai transforms video feeds into multimodal, decisionmaking intelligence capabilities.\nGet Started Today\nPartner Highlight\nWobot AI\n\n...\n\n* Real-time loss prevention and suspicious activity detection\nWhy SiMa.ai\nLow-latency edge inference enables real-time store decisions without cloud round-trips.\nIntelligent Video Security\n\nIntelligent Video Security\n\nIntelligent Video Security\n\nWe Enable\n\n...\n\nIntelligent Video Systems\n\nHow It Works\nSiMa.ai analyzes up to 80 concurrent video streams on-device, detecting people, objects, and events in real time without cloud round-trips.\n\n...\n\nProcess 16 to 80 channels of video concurrently on a single MLSoC without thermal throttling.\n\nRunning State-of-the-Art VLMs\n\nSupport the latest Vision Language Models (VLMs) out of the box."
+    ]
+   },
+   {
+    "url": "https://devkit.sima.ai/",
+    "title": "SiMa.ai | SiMa.ai DevKit",
+    "excerpts": [
+     "menu\n\nSiMa.ai\n\naccount cart 0 menu\nLogin\nClose\n\nHigh Performance Physical AI DevKits.\n\nUltra-low-power (<10W) silicon, a carrier board with rich I/O, and pre-installed Palette™ software — everything you need to build and deploy physical AI quickly.\nBuy DevKit (US & Europe) Request DevKit (Other Regions)\nSiMa.ai DevKit\nMLSoC 50 TOPS\nPerf / Watt Industry leading\nModels CNNs to LMMs\nPower Less than 10W\n\nBuild and deploy your applications seamlessly with industry leading performance per watt\n\nThe SiMa.ai DevKit leverages the purpose-built MLSoC and Palette Software™ that includes our agentic development environment, Palette Neat. Compile and execute complex, multimodal AI with minimal effort and out-of-the-box high performance. Learn more at our Developer Center .\nSiMa.ai Palette Neat\nExplorer\n▾ Compile Models"
+    ]
+   },
+   {
+    "url": "https://docs.sim.ai/introduction",
+    "title": "Introduction (/introduction)",
+    "excerpts": [
+     "Introduction (/introduction)\n\nBuild, deploy, and manage AI agents in a shared workspace.\n<Sim Chat summarizing shipped and planned work beside the release tracker table.>\n\nStart building [#choose-how-to-build]\n\nStart with Chat\nDescribe a task and build with Sim.\nUse the workflow builder\nConnect blocks, test each step, and deploy.\nBuild with the API\nCreate resources and run workflows from your application.\nYou can start in Chat and refine the same workflow in the builder. On self-hosted deployments, Chat depends on the deployment's configuration and can be disabled.\nFollow Getting started to build and run your first workflow.\n\nYour workspace [#workspace-resources]\n\n...\n\n* Quick reference: Look up builder actions.\n* Pricing: Compare Sim Cloud plans.\n* Comparisons: Sim vs Microsoft Copilot Studio, n8n, Zapier, Make, Dust, and other AI agent platforms."
+    ]
+   },
+   {
+    "url": "https://sima.ai/our-story/",
+    "title": "Our Story - SiMa AI",
+    "excerpts": [
+     "Scaling Physical AI across robotics, drones, automotive, and beyond.\n“We believe Physical AI will define the next decade of computing.”\nKrishna Rangasayee — CEO and Founder, SiMa.ai\nCompany One Pager\nSiMa.ai — The Future of Physical AI\nWe started SiMa.ai with a conviction: that the next era of AI wouldn't be won in the cloud, but at the edge — in the machines that see, move, and act in the physical world. That belief has driven every decision we've made since 2018.\nToday, from our headquarters in San Jose to offices across eight countries, a team of silicon architects, ML researchers, and systems engineers is turning that conviction into the platform physical AI is built on.\nOur Journey\n\nFrom Thesis to Industry Leader\n\nGovernance\n\nBoard of Directors\n\nMoshe Gavrielov\n\nMoshe Gavrielov\n\nChairman\nKrishna Rangasayee\n\nKrishna Rangasayee\n\nFOUNDER & CEO, SiMa.ai\nHarry Kroeger"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6f3c4dfa596d94e5a765d9b2f8958dcc"
+ }
+}

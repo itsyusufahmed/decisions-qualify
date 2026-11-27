@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Spacelift",
+  "website": "https://spacelift.io",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Spacelift",
+   "website": "https://spacelift.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.494,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9997656636225353
+   }
+  },
+  "usage": {
+   "input_tokens": 2335,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.spacelift.io/product/security",
+    "title": "Security - Spacelift Documentation",
+    "excerpts": [
+     "At Spacelift, your security while using our service is our first and foremost priority. Here's what we're doing to maintain your trust by keeping Spacelift secure by design .\nYou can access security reports, compliance information, and controls details in our Trust Center .\n\nCertifications »\n\nSpacelift is SOC2 Type II Certified .\nCertification performed by an independent external auditor, who confirms the effectiveness of internal controls in terms of Spacelift Security: Confidentiality, Integrity, Availability, and Privacy of customer data.\n\nSecurity audits »\n\nSpacelift performs regular security audits using:\n* Automated security tooling.\n* Internal audits by the Spacelift security team.\n\n...\n\nYou can learn more about our MFA feature here .\n\nSingle Sign-On (SSO) »"
+    ]
+   },
+   {
+    "url": "https://trust.spacelift.io/faq",
+    "title": "Trust Center - Spacelift",
+    "excerpts": [
+     "Spacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration, and governance.\n\n...\n\nWe highly advise our customers to keep the least privilege principle. If you are interested in taking this approach, our security team can provide more details.\nhttps://trust.spacelift.io/faq?s=cuay2hegkszf6pa6czeigo\nAre you ISO 270001 certified?\nIn terms of ISO 27001, we are using it for internal purposes for risk management, however we are not certified as we decided to maintain product-related certification SOC 2 Type II. You can find the latest report in the resources section.\nhttps://trust.spacelift.io/faq?s=knnx6gqc66g3xauej9qz2\nWhat encryption do you use?\nIn our product we use at least TLS 1.2 for encryption in transit and AES-256 for encryption at rest. For private workers, there is also an option to BOYK."
+    ]
+   },
+   {
+    "url": "http://trust.spacelift.io/",
+    "title": "Trust Center - Spacelift",
+    "excerpts": [
+     "fa-link alpaca-fa-regular Privacy Policy\nOverview Resources Controls Subprocessors FAQ Updates\n\nCompliance\n\nSOC 2\nAWS Foundational Technical Review\nGDPR\n\nResources\n\nView all\nCertificate of Insurance fa-lock alpaca-fa-regular\nSOC 2 Type II Report fa-lock alpaca-fa-regular\nSaaS AWS Architecture Diagram fa-lock alpaca-fa-regular\n\n...\n\nSpacelift Pentest Report 2025.pdf fa-lock alpaca-fa-regular\nPCI-DSS SAQ-A 2025.pdf fa-lock alpaca-fa-regular\nBridge Letter 26.pdf fa-lock alpaca-fa-regular\n\nControls\n\nUpdated 10 minutes ago\nView all\n\n...\n\ndelivered by Salesforce Inc., Salesforce Tower, located at 415 Mission Street, San Francisco, California, USA\n\nUpdates\n\nView all\nGeneral\n\nWelcome!\n\nPublished April 6, 2025\nShould you have any questions concerning our Trust Center page, do not hesitate to reach out!"
+    ]
+   },
+   {
+    "url": "https://docs.spacelift.io/legal/terms",
+    "title": "Terms and Conditions - Spacelift Documentation",
+    "excerpts": [
+     "REPRESENTATIONS AND WARRANTIES\n* 9. INDEMNIFICATION\n* 10. LIABILITY\n* 11. PROVISIONS RELATING TO CONSUMERS\n* 12. FINAL PROVISIONS\n\nTerms and Conditions »\n\nLast updated: October 28, 2026\nThese Terms and Conditions ( “Terms” , “T&C” ) are between the entity you represent, or, if you do not indicate an entity in connection with the Services, you individually ( “Customer” , “you” or “your” ), and Spacelift, Inc. with its principal office at 541 Jefferson Ave. Suite 100, Redwood City CA 94063, United States of America (“Spacelift”, “the Company” “we”, “us”, or “our”).\n\n...\n\n4.4. Access and Security . You will employ all physical, administrative, and technical controls, screening, security procedures, and other\n\n...\n\n4.5. Security . We maintain industry-standard security and privacy certification, such as a SOC 2 Type II certification."
+    ]
+   },
+   {
+    "url": "https://docs.spacelift.io/legal/dpa",
+    "title": "Data Processing Agreement - Spacelift Documentation",
+    "excerpts": [
+     "1.10. “ Subprocessor ” means any authorized third party that Processes Personal Data to assist Spacelift in fulfilling its obligations under the Services Agreement and this DPA.\n1.11. “ Trust Center ” means Spacelift’s website at trust.spacelift.io providing insight into Spacelift’s information security posture, listing Subprocessors and Security Measures (as defined in Clause 4.2.);\n1.12. “ Customer Personal Data ” means Personal Data that Spacelift Processes on behalf of Customer in providing the Services, including Personal Data that Customer or its users route into the Spacelift Platform, whether from Third-Party Services or otherwise, and Personal Data contained in Event History;\n\n...\n\nauditor appointed by Customer, including completion of audit questionnaires, provision of security policies and summaries of assessments of compliance with any industry standards (such as SOC II report), and /or penetration testing. Spacelift assures Customer that (a) any information provided in response to such requests is accurate to the best of Spacelift’s knowledge and (b) the individual"
+    ]
+   },
+   {
+    "url": "https://spacelift.io/security",
+    "title": "Security Overview | Spacelift",
+    "excerpts": [
+     "Meet Spacelift at AWS re:Invent 2026\nVisit us at booth #1390 ➡️\n\nSecurity\n\nWe prioritize security in everything we do - from our product architecture to the powerful governance and compliance features we offer.\n\nAccess our Trust Center\n\nBuilt-in features to help you build secure infrastructure and prove it.\n\n* \n\nPolicies\n\n...\n\nYou get complete control over how your data is stored, processed, and accessed.\n\nCompliance\n\nSOC2 Type II certification performed by an independent external auditor confirms the effectiveness of internal controls in terms of Spacelift security, availability, processing integrity, confidentiality, and privacy of customer data.\nSpacelift is the first infrastructure-as-code (IaC) orchestration platform to receive FedRAMP authorization , delivering flexible, policy-driven automation to federal agencies and contractors seeking secure and compliant infrastructure workflows."
+    ]
+   },
+   {
+    "url": "https://docs.spacelift.io/self-hosted/latest/product/security",
+    "title": "Security - Spacelift Documentation",
+    "excerpts": [
+     "* OAuth redirect allowlist\n* Environment variables\n* Access private version control systems\n* Policies\n* Responsible disclosure\n* I found a vulnerability\n* What we promise\n\nSecurity »\n\nAt Spacelift, your security while using our service is our first and foremost priority. Here's what we're doing to maintain your trust by keeping Spacelift secure by design .\nYou can access security reports, compliance information, and controls details in our Trust Center .\n\nCertifications »\n\nSpacelift is SOC2 Type II Certified .\nCertification performed by an independent external auditor, who confirms the effectiveness of internal controls in terms of Spacelift Security: Confidentiality, Integrity, Availability, and Privacy of customer data.\n\nSecurity audits »\n\nSpacelift performs regular security audits using:\n* Automated security tooling."
+    ]
+   },
+   {
+    "url": "https://spacelift.io/blog/security-and-flexibility",
+    "title": "Ultimate Security, Ultimate Flexibility - Spacelift",
+    "excerpts": [
+     "Here’s how:\n\nWe’re now FedRAMP certified\n\nWe’re proud to be the first and only Infrastructure-as-Code (IaC) orchestration platform to achieve FedRAMP certification. This means federal agencies and their partners can now use Spacelift’s policy-driven automation with the confidence that comes from meeting one of the strictest cloud security standards in the world.\nGovernment developers and DevSecOps teams now get the same secure, scalable, and lightning-fast infrastructure automation enjoyed by the world’s top tech companies, without compromising compliance, control, or agility.\n\nEnterprise Deployment Options: Built for every environment\n\nSecurity and control shouldn’t limit innovation.\n\n...\n\n* Ultimate security: now FedRAMP certified, policy-driven, and air-gapped capable\n* Ultimate flexibility: SaaS, self-hosted, or on-premises, on your terms"
+    ]
+   },
+   {
+    "url": "https://spacelift.io/blog/soc-2-compliance",
+    "title": "SOC 2 Compliance Guide: Audit, Checklist & Requirements",
+    "excerpts": [
+     "Key differences between SOC 1, SOC 2, and SOC 3\n\nWhat does SOC 2 stand for?\n\nSOC 2 stands for System and Organization Controls 2 .\n\n...\n\nWhat are the key differences between SOC 2 Type I and Type II?\n\nUnderstanding the differences between Type I and Type II reports is crucial for both service organizations and their customers.\nType I is faster to complete but less rigorous, whereas Type II demonstrates consistent operational adherence over time, making it the more comprehensive and widely requested report.\nsoc 2 i vs ii\n\n...\n\nFrom a vendor assessment perspective, Type I reports are useful for understanding what controls exist but provide limited assurance about their consistent operation. They are typically a starting point rather than sufficient evidence for ongoing vendor relationships.\n\nSOC 2 Type II\n\nType II reports examine the design and operating effectiveness of controls over a specified period (a minimum of three months, typically six to twelve months)."
+    ]
+   },
+   {
+    "url": "https://docs.spacelift.io/self-hosted/v6.0.0/product/security",
+    "title": "Security - Spacelift Documentation",
+    "excerpts": [
+     "Customer secrets are extra encrypted at rest to keep them safe from all attackers, internal or external.\n\nSecurity features »\n\nSingle Sign-On (SSO) »"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f2d2e92e07ec15cc83b64244842787af"
+ }
+}

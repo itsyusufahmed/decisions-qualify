@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Advocate Technologies",
+  "website": "https://advocate.app",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Advocate Technologies",
+   "website": "https://advocate.app",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.499,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996008272290167
+   }
+  },
+  "usage": {
+   "input_tokens": 2321,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.advocate.app/security",
+    "title": "Security at Advocate | ISO 27001:2022 and SOC 2 Type II",
+    "excerpts": [
+     "The controls they test are grouped into five areas and published, with their current status, in the Trust Center.\n* Certified\n\nISO/IEC 27001:2022\n\nOur information security management system is certified against the 2022 revision of ISO/IEC 27001 by an accredited external auditor. The certificate and audit report are available on request.\nRequest certificate\n* Report available\n\nSOC 2 Type II\n\nAn independent auditor examined the design and operating effectiveness of our controls against the AICPA Trust Services Criteria for Security across an observation period, not at a single point in time.\nRequest report\n* Maintained\n\nCyber insurance\n\n...\n\n+\nYes. Request them through our Trust Center . Approved requesters can download the SOC 2 Type II report, the ISO/IEC 27001:2022 certificate and audit report, and our cyber insurance policy summary."
+    ]
+   },
+   {
+    "url": "https://trust.advocate.app/",
+    "title": "Trust Center - Advocate",
+    "excerpts": [
+     "Advocate logo Opens in new tab\n|\nAdvocate's Trust Center\nRequest access\n\nAdvocate Technologies\n\n...\n\nCompliance\n\nSOC 2 Type II\nISO 27001:2022\n\nResources\n\nView all\n\nCompliance\n\nSOC 2 Type II Report (2026)\nISO 27001:2022 Certificate\nISO 27001:2022 Report (2026)\n\nMiscellaneous\n\nTech and Cyber Insurance Policy\n\nControls\n\nUpdated 4 minutes ago\nView all\n### Infrastructure security\n* Encryption key access restricted\n* Unique account authentication enforced\n* Production application access restricted\nView 15 more Infrastructure security controls\n### Organizational security\n* Production inventory maintained\n\n...\n\n* Data transmission encrypted\n* Vulnerability and system monitoring procedures established\nView 2 more Product security controls\n### Internal security procedures"
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/legal/dpa",
+    "title": "Data Protection Addendum | Advocate",
+    "excerpts": [
+     "Trust Center\n\nData Protection Addendum\n\nWorld-class security standards. Explore our privacy measures, commitments, and data processing framework, ensuring transparency and security.\n\n...\n\nState Privacy Laws”); and the Gramm-Leach-Bliley Act and related regulations (“GLBA”). Each party is responsible only for the Applicable Law applicable to it.\n2. “Agreement” means the Master Services Agreement (or any similar agreement) between the parties.\n3.\n\n...\n\nSchedule 1 to the DPA\nInformation Security Addendum\nService Provider has established and agrees to maintain a written information security program (the “Information Security Program”) designed to comply with this Information Security Addendum and Applicable Law.\n\n...\n\nService Provider regularly tests and monitors the effectiveness of its Information Security Program, including through security audits, and will evaluate its Information Security Program and information"
+    ]
+   },
+   {
+    "url": "https://trust.tryadvocate.com/",
+    "title": "Trust Center - Advocate",
+    "excerpts": [
+     "Advocate logo\n|\nAdvocate's Trust Center\nRequest access\n\nAdvocate Technologies\n\n$1.3 Trillion in commercial real estate assets, from multi-family to office, rely on Advocate’s intelligent risk management tools.\n\n...\n\nsecurity@tryadvocate.com\nPrivacy Policy\nOverview Resources Controls Subprocessors FAQ\n\nCompliance\n\nSOC 2 Type II\nISO 27001:2022\n\nResources\n\nView all\n\nCompliance\n\nSOC 2 Type II\nISO 27001:2022 Certificate\nISO 27001:2022 Report\n\nMiscellaneous\n\nTech and Cyber Insurance Policy\n\nControls\n\nUpdated less than a minute ago\nView all\n### Infrastructure security\n* Unique production database authentication enforced\n* Encryption key access restricted\n* Unique account authentication enforced\nView 17 more Infrastructure security controls"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/advocate/",
+    "title": "Advocate Trust Center Profile: SOC 2 and 16 Subprocessors",
+    "excerpts": [
+     "Synergetic Solutions\n* Home\n* Resources\n* Articles\n* Contact\nTrust Center Directory / Advocate\n\nAdvocate\n\nAdvocate publicly advertises 2 compliance frameworks through a trust center hosted by Vanta.\n\n...\n\nThis profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n\n...\n\nCheck your own with the scorecard .\n\nPublished controls\n\nControls Advocate chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n74\nControls published\n74\nMarked passing by the platform"
+    ]
+   },
+   {
+    "url": "https://help.advocate.app/en/articles/16192471-understanding-the-compliance-tab",
+    "title": "Understanding the Compliance Tab | Advocate Help Center",
+    "excerpts": [
+     "This article provides an overview of the Compliance Tab in the Advocate Platform, including the key elements that help track a Case's progress toward compliance.\nAugust 13, 2026\nTable of contents\nThe Compliance Tab helps users understand the progress of a Case toward compliance. The tab is comprised of a few key elements that help paint a full picture of the Case's compliance:\n1. Compliance Score\n2. Requirement Breakdown\n3. Policy Compliance Breakdown\n\n...\n\n* Note: When a policy expires, it is automatically excluded from the compliance calculation. Its score clears in the Policies tab, and the Compliance tab resets until a new term or policy is created.\n\n2. Requirement Breakdown\n\nThe requirement breakdown lists the overall coverages required for each policy based on the risk profile selected for the Case."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/about",
+    "title": "About Advocate — Commercial Insurance Intelligence",
+    "excerpts": [
+     "About Advocate\n\nTransparency for commercial insurance.\n\nCommercial insurance moves trillions of dollars, but professionals are still asked to make decisions without seeing price, coverage, or risk clearly. We're building the standards, AI agents, and market data that change that.\nThe Advocate team\nOur mission\n\nOur mission is transparency.\n\nCommercial insurance is one of the largest and most consequential markets in the economy, yet the people working inside it are forced to make decisions in the dark. Pricing is opaque. Coverage is buried inside documents written for lawyers. Benchmarks, when they exist, are private. Advocate's mission is to bring real transparency to this market — and to put it in the hands of the professionals who run it.\n\n...\n\nWe build the evals, models, and standards that turn complex policy documents into something measurable, comparable, and benchmarkable across the industry. Our standards are open; our work is meant to lift the floor for everyone in the market, not just our customers."
+    ]
+   },
+   {
+    "url": "https://tryadvocate.com/trust-center/data-protection-addendum",
+    "title": "World-class Security Standards - DPA | Advocate Technologies",
+    "excerpts": [
+     "State Privacy Laws”); and the Gramm-Leach-Bliley Act and related regulations (“GLBA”). Each party is responsible only for the Applicable Law applicable to it.\n2. “Agreement” means the Master Services Agreement (or any similar agreement) between the parties.\n3.\n\n...\n\nService Provider will not retain, use, or disclose the Personal Data outside of the direct business relationship between Customer and Service Provider;\n3.\n\n...\n\n5. Security\n\n1. Service Provider will assist Customer in Customer’s compliance with the security obligations under Applicable Law, as relevant to Service Provider’s role in Processing\n\n...\n\nextent Applicable Law requires storage of the Personal Data, within 30 days, except as otherwise agreed by the parties.\n\n11. Schedule 1 to the DPA\n\n1. Ownership of the Advocate Platform ."
+    ]
+   },
+   {
+    "url": "https://help.tryadvocate.com/en/articles/3226880",
+    "title": "Advocate Platform Overview ",
+    "excerpts": [
+     "Welcome to Advocate Technologies—your trusted partner in insurance compliance and automation. Our platform is purpose-built for lending institutions, combining powerful software solutions with seamless workflows to simplify and strengthen your insurance compliance processes.\n\nWhat We Do\n\nAdvocate Technologies delivers a comprehensive suite of services that automate insurance compliance reviews and streamline how lending institutions manage risk.\n\n...\n\nIt eliminates the need for manual Excel-based reviews and the heavy dependency on in-house insurance experts. With ACE, you get fast, accurate, and scalable compliance checks—reducing operational strain and minimizing risk.\n\nHow ACE Works\n\nACE dynamically assesses a loan’s risk exposure based on a range of variables:\n* Product Type\n* Compliance Program\n* Asset Type\n* Number of Properties"
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/legal/privacy",
+    "title": "Privacy Policy | Advocate",
+    "excerpts": [
+     "Trust Center\n\nPrivacy Policy\n\nWorld-class security standards. Explore our privacy measures, commitments, and data processing framework, ensuring transparency and security.\nPrivacy Policy Terms & Conditions Data Protection Addendum\n* 1. Information We Collect\n* 2. Use of Information\n* 3. Disclosure of Information\n* 4. Your Rights and Choices\n* 5.\n\n...\n\nYou may provide the following types of personal information to us:\n* Contact details, such as name, email address, phone number, employer, job title and address\n\n...\n\nother online property (for example, the URL of the third-party website from which you came, the pages on our website that you visit, and the links you click on in a website).\n\n...\n\n, and business information vendors, as well as from publicly available sources such as LinkedIn and company websites.\n\n2. Use of Information\n\nWe use your personal information to:"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1f013fc36394c688416cfed1ad8f3ef5"
+ }
+}

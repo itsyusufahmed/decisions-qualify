@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sauce Labs",
+  "website": "https://saucelabs.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sauce Labs",
+   "website": "https://saucelabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.531,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9996234518605412
+   }
+  },
+  "usage": {
+   "input_tokens": 4799,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://saucelabs.com/pricing?_f=uuaa",
+    "title": "Pricing | Sauce Labs",
+    "excerpts": [
+     "Pricing Plans\n\nAI-Driven Platform for Quality\n\nAnnually Monthly\nLive Testing mirror logo\n\nLive Testing\n\nManual cross-browser & mobile app testing on 1000s of desktop browsers, real mobile devices, emulators & simulators\n$ 39\nPer month, billed annually or $49 month to month\n1 Parallel Test\n​\nGet started\nIncludes:\nUnlimited users\nUnlimited testing minutes\nVirtual cloud logo\n\nVirtual Device Cloud\n\nAutomated + Manual cross-browser & mobile app testing on 1000s of desktop browser/OS combos, mobile emulators & simulators. *Access to Sauce AI Test Authoring Agent and Sauce AI Insights Agent is available with Enterprise Level offerings.*\n$ 149\nPer month, billed annually or $199 month to month\n1 Parallel Test\n​\nGet started\nIncludes:\nUnlimited users\nUnlimited testing minutes\nReal device logo\n\nReal Device Cloud\n\nAutomated + Manual mobile cross-browser & app testing of 1000s of real mobile devices. *Access to Sauce AI Test Authoring Agent and Sauce AI Insights Agent is available with Enterprise Level offerings.*\n$ 199\nPer month, billed annually or $249 month to month\n1 Parallel Test\n​\nGet started\nIncludes:\nUnlimited users\nUnlimited testing minutes\n\nEnterprise Level\n\nReliable & premium support for enterprise\n\ntick\nSauce AI Test Authoring Agent\ntick\nSauce AI Insights Agent\ntick\nSingle sign-on (SSO)\ntick\nUnified analytics and insights\ntick\nUnlimited automated testing minutes\ntick\nPrivate device cloud\ntick\nSauce IPSec Proxy\ntick\nTeam management\ntick\nPremium support options\ntick\nTechnical workshops\ntick\nProfessional services\ntick\nEnterprise-grade security\ntick\nVisual Testing\nSolutions for enterprise\n+1 (855) 677-0011\nRequest a demo Contact us\n\nCompare features\n\nLive Testing mirror logo\n\nLive Testing\n\ntick\nUnlimited live testing minutes\ntick\nSecure local tunneling\ntick\nUnified analytics and insights\ntick\nSecure, single use VMs\ntick\nInstant access to 1000s of desktop browser/OS combos and mobile emulators & simulators\ntick\nDebugging tools\ntick\nVideos & screenshots of tests\ntick\nREST API Access\nGreen Real device cloud icon\n\nVirtual Cloud\n\ntick\nUnlimited live testing minutes\ntick\nUnlimited automated testing minutes\ntick\nUnified analytics and insights\ntick\nInstant access to 1000s of desktop browser/OS combos and mobile emulators & simulators\ntick\nSecure, single use devices\ntick\nDebugging tools\ntick\nVideos & screenshots of tests\ntick\nSecure local tunneling\ntick\nVisual testing - 500 monthly snapshots included\ntick\nREST API Access\ntick\n1 to 24 concurrent sessions for parallel testing (based on plan selection above)\nReal device logo\n\nReal Device Cloud\n\ntick\nUnlimited live testing minutes\ntick\nUnlimited automated testing minutes\ntick\nUnified analytics and insights\ntick\nInstant access to 1000s of real devices\ntick\nSecure, single use devices\ntick\nDebugging tools\ntick\nVideos & screenshots of tests\ntick\nSecure local tunneling\ntick\nVisual testing - 500 monthly snapshots included\ntick\nREST API Access\ntick\n1 to 24 concurrent sessions for parallel testing (based on plan selection above)\n\nPricing Details\n\n### Invoicing Information chevron\n\nAll credit card plans are charged at purchase and a corresponding invoice is available within an hour in the primary account holder’s profile. Monthly credit card plans are automatically billed monthly and can be canceled at any time without penalty. Annual credit card plans are offered at a discount and charged up front the annual amount. Enterprise plans are invoiced annually in advance net 30 days.\nFor other forms of accepted payments, please reach out to sales@saucelabs.com .\n\n### Virtual Device Cloud Plans chevron\n\nAll virtual platform plans include our complete desktop OS / browser combinations as well as access to our mobile emulators and simulators. All VMs are spun up instantaneously and used only once for your tests, offering the highest level of security. All accounts also include debugging tools, video test playback and screenshots. Sauce Labs integrates with any language, framework and CI system. For information on Enterprise Plans, please contact sales.\n\n### Real Device Cloud Plans chevron\n\nAll Real Device Cloud plans include access to thousands of real Android and iOS devices as well as usage of the open source automation tools Appium, Espresso and XCUITest. The issue report will help you keep track of any issues identified including screenshots, logs, and video capabilities. For information on Enterprise Plans, please contact sales.\n\n### Upgrading/Downgrading Subscriptions chevron\n\nYou may change your subscription plan at any time. If you decide to upgrade your plan, it will take effect immediately, and you will be refunded the remaining prorated amount of the old plan and charged the prorated amount of the new plan. If you downgrade your plan, it will take effect on the next billing cycle.\n\nMore testing plans\n\nAnnual Monthly\nmobile icon\n\nSauce Mobile App Distribution\n\nScalable and Secure App Distribution\nerror-reporting icon\n\nSauce Error Reporting\n\nError monitoring and reporting with Backtrace\nvisual-ui icon\n\nSauce Visual\n\nAutomated UI and visual testing\n\nSauce Mobile App Distribution\n\n$ 249\nPer month, billing annually\n(+ taxes and fees)\nScalable App Distribution and Beta Testing\nSimplified App Storage and Management\nBuy Now Try for Free\nIncludes\ntick\n20 Unique Apps, 100 Beta Testers\ntick\n60 Days Data Retention\ntick\nEnterprise/Ad-hoc iOS Certificates\ntick\nFastlane Integration\nSee all features arrow icon\n\nOpen source projects"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/pricing?ck_subscriber_id=887764158",
+    "title": "Pricing Plans - Sauce Labs",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI\nX\n\nAI-Driven Platform for Quality\n\nPricing Plans\nMonthly\nAnnually\n\nLive Testing\n\n$39\nPer month, billed annually or $49 month to month\nParallel tests\n-\n1\n+\nNeed more? Contact sales\nManual cross-browser and mobile app testing on 1000s of desktop browsers, real mobile devices, emulators and simulators\nIncludes:\nUnlimited users\nUnlimited live testing minutes\nFeatures:\nSecure local tunneling\nUnified analytics and insights\nSecure, single use VMs\nInstant access to 1000s of desktop browser/OS combos and mobile emulators & simulators\nDebugging tools\nVideos & screenshots of tests\nREST API Access\nBuy now Try for free\n\nVirtual Device Cloud\n\n$149\nPer month, billed annually or $199 month to month\nParallel tests\n-\n1\n+\nNeed more? Contact sales\nAutomated + Manual cross-browser and mobile app testing on 1000s of desktop browser/OS combos, mobile emulators and simulators.\n*Access to Sauce AI Test Authoring Agent and Sauce AI Insights Agent is available with Enterprise Level offerings.\nIncludes:\nUnlimited users\nUnlimited live testing minutes\nUnlimited automated testing minutes\nFeatures:\nUnified analytics and insights\nInstant access to 1000s of desktop browser/OS combos and mobile emulators & simulators\nSecure, single use devices\nDebugging tools\nVideos & screenshots of tests\nSecure local tunneling\nVisual testing - 500 monthly snapshots included\nREST API Access\n1 to 5 concurrent sessions for parallel testing (based on plan selection above)\nBuy now Try for free\n\nReal Device Cloud\n\n$199\nPer month, billed annually or $249 month to month\nParallel tests\n-\n1\n+\nNeed more? Contact sales\nAutomated + Manual mobile cross-browser and app testing of 1000s of real mobile devices.\n*Access to Sauce AI Test Authoring Agent and Sauce AI Insights Agent is available with Enterprise Level offerings.\nIncludes:\nUnlimited users\nUnlimited live testing minutes\nUnlimited automated testing minutes\nFeatures:\nUnified analytics and insights\nInstant access to 1000s of real devices\nSecure, single use devices\nDebugging tools\nVideos & screenshots of tests\nSecure local tunneling\nVisual testing - 500 monthly snapshots included\nREST API Access\n1 to 5 concurrent sessions for parallel testing (based on plan selection above)\nBuy now Try for free\n\nEnterprise Level\n\nReliable & premium support for enterprise\nRequest a demo Contact us\nSauce AI Test Authoring Agent\nSauce AI Insights Agent\nSingle sign-on (SSO)\nUnified analytics and insights\nUnlimited automated testing minutes\nPrivate device cloud\nSauce IPSec Proxy\nTeam management\nPremium support options\nTechnical workshops\nProfessional services\nEnterprise-grade security\nVisual Testing\nSolutions for enterprise\n+1 (855) 677-0011\nMore testing plans\nSauce Mobile App Distribution\nScalable and Secure App Distribution\n$249 Per month, billing annually or $299 billed monthly (+ taxes and fees)\nIncludes\n20 Unique Apps, 100 Beta Testers\n60 Days Data Retention\nEnterprise/Ad-hoc iOS Certificates\nFastlane Integration\nContact sales\nSauce Error Reporting\nMonitor and capture every critical event Customizable analysis and prioritization"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/pricing",
+    "title": "Pricing | Sauce Labs",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI FOR FREE\nX\n\nPlans & Pricing\n\nAURA: the AI-Unified Release Assurance platform\nWhat are you testing\nWeb\nMobile App\nWeb & Mobile App\nBilling\nMonthly\nAnnual\nSave up to 25% with annual billing\nEvery plan includes\nUnlimited users\nUnlimited testing minutes\nDebugging tools & device logs\nVideos & screenshots of tests\nSecure local tunneling\nSecure, single-use sessions\nUnified analytics & insights\nREST API access\n\nLive Testing\n\non\nVirtual & Real Devices\n$39\nper month, billed annually\n$49 month-to-month\nParallel tests\n−\n5\n+\nMin 1 · max 5\nNeed more? Contact sales\nWhat you can test\nLive testing\nAutomated testing\nVirtual devices\nReal devices\nCross-browser testing\nMobile app testing\nCI/CD & custom frameworks\nAdd ons\nSauce AI\nIncluded\nDetails\nSauce Visual\nIncluded\nDetails\nSee all features ↓\nBuy now Try for free\n\nLive Testing\n\non\nVirtual & Real Devices\n$39\nper month, billed annually\n$49 month-to-month\nParallel tests\n−\n5\n+\nMin 1 · max 5\nNeed more? Contact sales\nWhat you can test\nLive testing\nAutomated testing\nVirtual devices\nReal devices\nCross-browser testing\nMobile app testing\nCI/CD & custom frameworks\nAdd ons\nSauce AI\nIncluded\nDetails\nSauce Visual\nIncluded\nDetails\nSee all features ↓\nBuy now Try for free\n\nLive Testing\n\n...\n\nEnterprise & high volume\n\nEverything in self-serve, plus the scale, security, and partnership enterprise teams need.\nRequest a demo Contact sales\nScale & infrastructure\nAny number of parallel tests\nUnlimited testing minutes\nPrivate device cloud\nThousands of VMs & real devices\nUS & EU data centers\nSecurity & compliance\nSOC 2, ISO 27001 and more\nSSO: Okta, AD, OneLogin, Ping\nSauce IPSec Proxy\nSingle-use VMs, cleaned devices\nSauce AI\nAI Test Authoring Agent\nAI Insights Agent\nAI for Error Reporting\nAI Failure Analysis\nSupport & partnership\nPremium support options\nDedicated CSM + monthly QBRs\nWorkshops & professional services\nTeam & concurrency management\nError Reporting & App Distribution\nEnterprise plans are built around your team's needs.\nSauce Visual\nAutomated UI & visual regression testing.\nIncluded: 500 snapshots / mo. Upgrade: 10,000 / mo for $79.\nContact sales →\nSauce Mobile App Distribution\nScalable, secure app storage, distribution & beta testing.\nAvailable as a standalone product. Contact sales for pricing.\nContact sales →\nSauce Error Reporting\nError monitoring & reporting. Capture and analyze every critical event.\nAvailable as a standalone product. Included with Enterprise.\nContact sales →\n\nSecurity & compliance\n\nIndependently audited. Reports available in our Trust Center\nAICPA SOC 2 report\nSOC 2 Type II\nISO/IEC 27001:2022 certified information security management system, certified by MSECB\nISO 27001\nISO/IEC 27701:2019 certified privacy information management system, certified by MSECB\nISO 27701\nISO 42001 certified artificial intelligence management system, certified by NQA and UKAS accredited\nISO 42001\nCSA STAR Level One self-assessment\nCSA STAR L1"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/contact-us",
+    "title": "Contact Sauce Labs",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI\nX\nGet in touch\n\nHow can we help?\n\nHave a question? Want more information on our products? Let us know and we'll be in touch soon!\n** GENERAL INQUIRIES ** inquiries@saucelabs.com **\nCONTACT SALES ** sales@saucelabs.com **\nCONTACT SUPPORT ** support.saucelabs.com **\nPRESS INQUIRIES ** pr@saucelabs.com\n\nContact Us\n\nBusiness Email\nFirst name\nLast name\nCompany\nPhone number\nCountry\nState\nUse Case\nComments\nPlease check this box if you’d like to receive information about Sauce Labs products, services, and future events. For more information please refer to the Sauce Labs Privacy Policy . You may withdraw your consent at any time.\nLET'S TALK\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form."
+    ]
+   },
+   {
+    "url": "https://getpulsesignal.com/pricing/saucelabs",
+    "title": "Sauce Labs Pricing 2026: Plans, Cost & Free Tier | PulseSignal",
+    "excerpts": [
+     "PulseSignal\nSample report Pricing Methodology FAQ\nRun my teardown\nHome / CI/CD & Testing / Sauce Labs\nPricing · CI/CD & Testing\n\nSauce Labs pricing (2026)\n\nSauce Labs starts at $39 per month (billed annually), the price shown for 1 parallel test selected. Read from saucelabs.com on November 16, 2026.\nSource saucelabs.com/pricing · Verified 2026-11-16\nRead from the vendor's public page; plans structured by AI and checked against the page text. How we read pages\nStarts at $39 /month billed annually · for 1 parallel test selected\nPlans 4\nFree plan Not confirmed\nFree trial Yes on the Live Testing, Virtual Device Cloud and Real Device Cloud plans\nPricing model Flat-rate\nCost\n\nHow much does Sauce Labs cost?\n\nSauce Labs offers 4 pricing plans.\nSauce Labs uses flat-rate pricing, offers a free trial on the Live Testing, Virtual Device Cloud and Real Device Cloud plans, custom pricing is offered on request, primarily targets Enterprise teams and developers. Annual billing saves up to 25% compared to monthly. Annual billing is discounted.\nPlans\n\nSauce Labs plans and prices\n\nPrices read on November 16, 2026 from Sauce Labs's public pricing page; rechecked weekly.\nPlan\nPrice\nPeriod\nFeatures\nTrial\nLive Testing $39 billed annually · $49/mo monthly for 1 parallel test selected month Manual cross-browser and mobile app testing on desktop browsers, real mobile devices, emulators and simulators, Unlimited live testing minutes +6 more Try for free"
+    ]
+   },
+   {
+    "url": "http://thetoolregister.com/ai-software-testing-tools/sauce-labs",
+    "title": "Sauce Labs pricing 2026: paid from $49/mo",
+    "excerpts": [
+     "Paid plans start at $39 /mo billed yearly or $49/mo billed monthly\nFree plan Not stated\nFree trial Free trial offered on Live Testing, Virtual Device Cloud and Real Device Cloud; length not…\nEnterprise Enterprise Level adds Sauce AI Test Authoring Agent, Sauce AI Insights Agent, SSO, private device cloud, IPSec proxy, premium support; request a demo or contact us \"Sauce AI Test Authoring Agent\"\nRead from saucelabs.com/pricing on Nov 17, 2026. Price changed? Tell us See the line each price came from\nSauce Labs's published plans don't give a cost at 5 seats, so it isn't on the ranked list. 5 tools on the AI software testing tools list have a cost at 5 seats, from $95.\nCompare all 21 AI software testing tools\n\nIn your favor\n\n* Unlimited parallel tests on Live Testing. A flat price with no cap on parallel tests.\n* Free trial. Free trial offered on Live Testing, Virtual Device Cloud and Real Device Cloud; length not stated\n\nHow you buy and get started"
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/pricing/sauce-labs",
+    "title": "Sauce Labs Pricing 2026: Plans, Costs and Limits",
+    "excerpts": [
+     "⇄ search legion\nCategories Reviews Comparisons Price tracker News How we review\nHome / Software testing tools / Sauce Labs pricing\nPrice check · Nov 6, 2026\nSauce Labs\n\nSauce Labs pricing\n\nLive Testing starts at $39/month annually, but automated device plans cost more and several products have no published price.\nEdited by Jared Mousseau · Updated Nov 6, 2026\nReview Pricing\n6.0 /10 Value score\nWe may earn a commission if you buy through links on this page. It never changes a score or a ranking. How we make money\nShort answer\nPaid plans start at $39/mo .\nSauce Labs starts at $39 per month with annual billing for Live Testing; month-to-month costs $49. That entry plan covers manual browser and mobile testing, not the automated virtual- or real-device plans, which start at $149 and $199 per month annually ($199 and $249 monthly). Annual plans are charged upfront, while monthly plans renew automatically."
+    ]
+   },
+   {
+    "url": "https://www.usagepricing.com/blueprint/sauce-labs",
+    "title": "Sauce Labs pricing | UsagePricing",
+    "excerpts": [
+     "* Guides Research\nAsk Abhilash Join Newsletter\nBlueprint / Sauce Labs\n\nSauce Labs pricing\n\nCaptured November 12, 2026 from saucelabs.com . Updated November 2026.\nSauce Labs paid plans start at $39 a month, billed annually.\n* Plan or item | Price | Per | Billing\n* Live Testing | $39 | a month | billed annually\n* Live Testing | $49 | a month | billed monthly\n* Virtual Device Cloud | $149 | a month | billed annually\n* Virtual Device Cloud | $199 | a month | billed monthly\n* Real Device Cloud | $249 | a month | billed monthly\n* Sauce Mobile App Distribution | $299 | a month | billed monthly"
+    ]
+   },
+   {
+    "url": "http://saucelabs.com/request-demo",
+    "title": "Request a Sauce Labs Demo",
+    "excerpts": [
+     "We can walk you through a custom demo, answer pricing questions, or help you determine the right solution for your team. With more than 8 billion+ tests run annually on our platform, discover why over 300,000 happy users trust Sauce Labs.\nWith Sauce Labs, you'll get:\n* Unmatched support for business critical needs\n* Ability to scale through the most reliable platform\n* Access the widest selection of real devices, virtual emulators and simulators, and browsers/OS support\nBook Your Demo Here\n*\nBusiness Email:\n*\nCompany:\n*\nInterest: Select... Sauce AI Agents Scalable Test Automation Mobile Application Testing Replace DIY (In-house) Testing Mobile App Distribution Test Analytics & Insights Crash & Error Reporting Emulator/Simulator Testing Visual Testing\n*\nComments\n*\nPlease check this box if you’d like to receive information about Sauce Labs products, services, and future events."
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/",
+    "title": "Sauce Labs: Cross Browser, Mobile & AI Test Automation",
+    "excerpts": [
+     "AURA is the only closed-loop agentic AI platform for enterprise test automation and release assurance. It writes, runs, analyzes and heals your tests. 90% fewer production incidents. 47% faster releases. Built by the company behind Selenium and Appium.\nSAUCE LABS: THE UNIFIED TEST AUTOMATION PLATFORM ENTERPRISES TRUST\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\ndivider line divider-line\nPixelated Blocks Pixelated Blocks\nAURA: the AI-Unified Release Assurance platform\nWatch Video"
+    ]
+   }
+  ],
+  "decision_id": "decisions_3825ed963563fe01d90f46a9da9cfbcf"
+ }
+}

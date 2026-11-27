@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Luciq",
+  "website": "https://instabug.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luciq",
+   "website": "https://instabug.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.45,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9842561152820138,
+     "canada": 0.0005701108012480491,
+     "united_kingdom": 0.0002425702443157409,
+     "germany": 0.00012278385966177631,
+     "france": 0.00014354209888808175,
+     "netherlands": 0.00014922664743230178,
+     "israel": 0.004889914414007148,
+     "india": 0.00028024568362567607,
+     "australia": 0.00010901481464746007,
+     "singapore": 0.00010801157437600747,
+     "other": 0.0076107259935174814,
+     "unknown": 0.0015177385862665607
+    },
+    "confidence": 0.9828248530349242
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0015588107841966888,
+     "51_200": 0.18847506698969738,
+     "201_1000": 0.6855893949682353,
+     "1001_plus": 0.0015487235489026578,
+     "unknown": 0.12282800370896782
+    },
+    "confidence": 0.6069867437102942
+   }
+  },
+  "usage": {
+   "input_tokens": 2905,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.ycombinator.com/companies/instabug",
+    "title": "Luciq (formerly Instabug): Agentic Observability Platform for Mobile | Y Combinator",
+    "excerpts": [
+     "Luciq (formerly Instabug)\nAgentic Observability Platform for Mobile\nWinter 2016\nActive\nDeveloper Tools SaaS B2B San Francisco\nCompany\nJobs 0\nNews\nhttps://luciq.ai\n\nAgentic Observability Platform for Mobile\n\nLuciq is the Agentic Observability Platform for Mobile. Our intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters.\nActive Founders\nMoataz Soliman\nMoataz Soliman\nTwitter account \nFounder/CEO\nCo-founder and CTO at Instabug (YC W16). Raised $50M+ from Accel and Insight Partners.\nMoataz Soliman\nMoataz Soliman\n\n...\n\nCofounder/President at Luciq (formerly Instabug)\nLatest News\nWith a fresh $46M, Instabug aims to do more than fix your app’s bugs – TechCrunch\nMay 17, 2022"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/luciq",
+    "title": "Luciq (formerly Instabug): Agentic Observability Platform for Mobile | Y Combinator",
+    "excerpts": [
+     "Luciq (formerly Instabug)\nAgentic Observability Platform for Mobile\nWinter 2016\nActive\nDeveloper Tools SaaS B2B\nCompany\nJobs 0\nNews\nhttps://luciq.ai\n\nAgentic Observability Platform for Mobile\n\nLuciq is the Agentic Observability Platform for Mobile. Our intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters.\nActive Founders\nMoataz Soliman\nMoataz Soliman\nFounder/CEO\nCo-founder and CTO at Instabug (YC W16). Raised $50M+ from Accel and Insight Partners.\nMoataz Soliman\nMoataz Soliman\nFounder/CEO\nCo-founder and CTO at Instabug (YC W16). Raised $50M+ from Accel and Insight Partners.\nOmar Gabr\nOmar Gabr\nFounder/President"
+    ]
+   },
+   {
+    "url": "https://www.luciq.ai/faq",
+    "title": "Luciq FAQ | Agentic Mobile Observability for Enterprise ...",
+    "excerpts": [
+     "Luciq (formerly Instabug) is the agentic mobile observability platform. One lightweight SDK captures every mobile session at the device edge, structures it into agent-ready context, and ranks what to fix or build next, for your team and for the AI agents you already use.\nIs Luciq the same company as Instabug?\nYes. Instabug became Luciq in 2025, as the platform grew from bug and crash reporting into agentic mobile observability. Same company, same team, now built for mobile teams working with AI agents.\n\n...\n\nOr run Luciq's own agents instead.\nHow does Luciq reduce engineering overhead?\nCompanion groups duplicate reports, attaches root cause and repro steps, and ranks the queue by the outcome you choose.\n\n...\n\nInstabug became Luciq in 2025, as the platform grew from bug and crash reporting into agentic mobile observability. Same company, same team, now built for mobile teams working with AI agents.\""
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/luciq",
+    "title": "Luciq (formerly Instabug) — Funding, Investors & Team",
+    "excerpts": [
+     "A company that works on in-app feedback and bug reporting for mobile apps\n61 Seedtable Score\n0\n0votes\nFollow\nSave to list\nMore\nFunding Stage Series B View latest round\nTotal Funding\n52.8M USD\nView funding history\nEst. Revenue $33M – $75M ↗ How we estimate this Employees 250 ↗ Founded 2014 ↗ View source\n* Signals 2\n* Locations 2\n* Funding Rounds 5\n* Timeline 7\n\n...\n\nTop-decile Seedtable Score movers over ~30 days. See the score history ↓\n* Actively hiring 1mo ago\nLuciq has 1 open role\nOpen roles 1 live posting\nLive open roles on the company's ATS board. See the roles ↓\n\nLocations (2)\n\nFull location record All physical sites\n* San Francisco, United States Headquarters\n* Egypt\n\nTimeline, Key Events and Funding Rounds (5)\n\n* Stage | Key Investors | Amount | Date\n* Other | — | — | 1 Nov 2017\n* Series A | Accel Partners Lead | 5.0M USD | 4 May 2020\n* News coverage (3)\n* menabytes.com · 4 May 2020"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/instabug",
+    "title": "Luciq | LinkedIn",
+    "excerpts": [
+     "Luciq’s cover photo\n\nLuciq\n\nSoftware Development\n\nSan Francisco, CA 108,841 followers\n\nSee jobs Follow\n* View all 228 employees\n* Report this company\n\nAbout us\n\nLuciq is the Agentic Observability Platform for Mobile. Our intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters.\nWebsite http://luciq.ai\nExternal link for Luciq\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, CA\nType Privately Held\nSpecialties Mobile Performance Platform and Mobile Observability\n\nProducts\n\nLuciq\n\nLuciq\n\nIssue Tracking Software\n\nWhat is Luciq? Luciq is the Agentic Observability Platform for Mobile, empowering teams to fix nothing and build what matters."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/luciq",
+    "title": "Luciq | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nLuciq’s cover photo\n\nLuciq\n\nSoftware Development\n\nSan Francisco, CA 111,855 followers\n\nSee jobs Follow\n* View all 194 employees\n\n...\n\nOur intelligent AI agents detect, prioritize, and resolve issues across the app lifecycle, empowering teams to ship faster, deliver frustration-free sessions, and focus on building what matters.\nWebsite http://luciq.ai\nExternal link for Luciq\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, CA\nType Privately Held\nSpecialties Mobile Performance Platform and Mobile Observability\n\nProducts\n\nLuciq\n\nLuciq\n\nIssue Tracking Software\n\nWhat is Luciq? Luciq is the Agentic Observability Platform for Mobile, empowering teams to fix nothing and build what matters.\n\n...\n\nLuciq isn’t just observability; it’s a new era of intelligent systems, built for the future of mobile.\n\nEmployees at Luciq\n\n* ### Jim Douglas\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n*"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/instabug",
+    "title": "Luciq - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Also Known As Instabug Operating Status Active Company Type For-profit Founders Moataz Soliman , Omar Gabr\nAbout the Company\n\n...\n\nWith intelligent AI agents acting on behalf of developers, Luciq optimizes stability, performance, and workflows across the entire mobile lifecycle so teams can fix nothing and build what matters. The company was founded in 2014 and headquartered in California, United States.\nRead More\nContact Email support@luciq.ai Predictions & Insights\n\nGrowth Prediction\n\nSpot growth potential.\n\n...\n\n9,925 Number of Organizations  • $3.2T Total Funding Amount  • 50,923 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is Luciq 's headquarters? Luciq is located in San Francisco , California , United States . Who invested in Luciq ? Luciq has 15 investors including Accel and Endeavor Catalyst . When was the last funding round for Luciq ?"
+    ]
+   },
+   {
+    "url": "https://instabug.com/ai/",
+    "title": "Luciq Platform | Agentic AI Mobile Observability",
+    "excerpts": [
+     "Powered by intelligent agents that detect, diagnose, and resolve issues, before users feel them, so your team can ship confidently and your app just works.\nBook a demo See how it works\n\n...\n\nIntelligence Analyze & Prioritize\nTurn noise into actionable clarity\nPrevention Govern & Protect\nRelease with confidence: Safe rollouts & rollbacks\nResolution Remediate & Fix\nFixes on autopilot withcontext, clarity& automation\n\nMobile teams need more than dashboards.\n\nTraditional dashboards stop at surface-level metrics. Luciq goes further, embedding directly in your app to capture real-time signals from every user session, turning raw data into automated actions that resolve issues, protect revenue, and elevate mobile experiences.\n\n...\n\nObservability Detect every signal that affects user experience, from crashes, UI glitches, and broken functionality to user feedback and session replay, capturing the full context of mobile apps."
+    ]
+   },
+   {
+    "url": "https://instabug.com/product/",
+    "title": "Luciq Platform | Agentic AI Mobile Observability",
+    "excerpts": [
+     "Powered by intelligent agents that detect, diagnose, and resolve issues, before users feel them, so your team can ship confidently and your app just works.\nBook a demo See how it works\n\n...\n\nFixes on autopilot withcontext, clarity& automation\n\nThe Future of Mobile Development\n\nis Agentic with Luciq\nStop fighting fires and start building. Luciq combines mobile-first observability with agentic AI to capture every crash and visual bug, automating the path from discovery to resolution for a flawless mobile experience.\n\nMobile teams need more than dashboards.\n\nTraditional dashboards stop at surface-level metrics. Luciq goes further, embedding directly in your app to capture real-time signals from every user session, turning raw data into automated actions that resolve issues, protect revenue, and elevate mobile experiences.\nBook a demo See how it works\nPlatform\n\nAgentic observability built exclusively for mobile."
+    ]
+   },
+   {
+    "url": "https://www.luciq.ai/blog/instabug-becomes-luciq",
+    "title": "Luciq Becomes Luciq.ai, Pioneers New Category: Agentic Mobile Observability | Luciq",
+    "excerpts": [
+     "SAN FRANCISCO – Sept. 24, 2025 – Luciq , the leading AI-powered mobile observability platform driving mobile growth, today announced its transformation to Luciq.ai as it launches a new category: Agentic Mobile Observability. Pronounced “LOO-sik,” rhyming with classic , the rebrand reflects the company's evolution from passive monitoring into an AI-native platform where intelligent agents proactively detect, diagnose, and resolve issues, freeing mobile teams to focus on delivering the seamless mobile experiences users demand.\n\n...\n\nThis is a fundamental shift in how mobile teams approach app quality and business impact.” said Jim Douglas, Luciq.ai CEO .\nThe new name reflects clarity in complexity. Inspired by lucidity and infused with “IQ,” Luciq embodies intelligence by design: smart systems, proactive insights, and continuous learning at the core of its brand promise."
+    ]
+   }
+  ],
+  "decision_id": "decisions_2ca4fe73df61f9070e12202934e299bf"
+ }
+}

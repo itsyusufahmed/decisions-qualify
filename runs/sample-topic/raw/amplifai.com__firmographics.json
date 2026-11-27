@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "AmplifAI",
+  "website": "https://amplifai.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "AmplifAI",
+   "website": "https://amplifai.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.485,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9973900199417431,
+     "canada": 0.000202830033221712,
+     "united_kingdom": 9.687587295630373e-05,
+     "germany": 8.808963639810972e-05,
+     "france": 7.79840192343605e-05,
+     "netherlands": 9.87396727914344e-05,
+     "israel": 0.0002501546754613838,
+     "india": 0.00017336790803134102,
+     "australia": 4.4693369268995855e-05,
+     "singapore": 6.475919609733628e-05,
+     "other": 0.00061591444229472,
+     "unknown": 0.0008965712325016778
+    },
+    "confidence": 0.9971527490273562
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.001094296405811115,
+     "51_200": 0.8928377344389784,
+     "201_1000": 0.0011902549234247587,
+     "1001_plus": 0.0004110066113336893,
+     "unknown": 0.10446670762045217
+    },
+    "confidence": 0.8660471680487231
+   }
+  },
+  "usage": {
+   "input_tokens": 2840,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.amplifai.com/about",
+    "title": "About Us | AmplifAI Leadership, Board, Investors and Offices",
+    "excerpts": [
+     "Powering High-Performing Human Teams and AI Agents\n\nDriving the Future of Customer Experience\nOur story Platform overview\n✕\n\nInvestors\n\nAmplifAI is backed by industry leaders.\n* CVS Health Ventures\n* Greycroft\n* LiveOak Ventures\n* Dallas Venture Capital\n\nAbout AmplifAI\n\nAmplifAI is the #1 AI-enabled platform for performance and CX management built specifically for contact centers.\nAmplifAI unifies data from all your structured and unstructured sources including voice, chat, email, social, chatbots, IVR/IVA, CRM, QA, WFM, conversational intelligence, and internal systems into a single view of performance.\nAmplifAI delivers role-specific insights and AI-recommended next best actions to frontline associates, team leaders, quality and CX teams, and senior leaders.\n\n...\n\nCome say hello!\nAmplifAI operates across three key locations around the world.\nAmplifAI offices in Miami, Plano and Hyderabad on a world map\n* Plano"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/18124115",
+    "title": "AmplifAI | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nAmplifAI’s cover photo\n\nAmplifAI\n\nSoftware Development\n\nPlano, Texas 18,384 followers\n\nAI-Driven People Enablement for Employee-Centric Enterprises.\n\nFollow\n* View all 168 employees\n* Report this company\n\nAbout us\n\nWe're AmplifAI, and we've created the AI-Driven People Enablement Platform for employee-centric workforces. AmplifAI transforms employee data into actions modeled after an enterprise’s best-performing people - helping hybrid teams maximize business outcomes, boost productivity and improve engagement.\n\n...\n\nWebsite https://www.amplifai.com\nExternal link for AmplifAI\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Plano, Texas\nType Privately Held"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/229527-28",
+    "title": "AmplifAI 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2016\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 170\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $33.7M\n\n* Investors\n\n* 7\n\nAmplifAI General Information\n\nDescription\n\nOperator of an AI-driven performance enablement platform intended to monitor and identify practices and micro-learnings to drive performance. The company's platform utilizes artificial intelligence to identify and automatically distribute performance-specific micro-learnings to employees and to direct managers with personalized coaching blueprints for each"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/amplifai-inc",
+    "title": "AmplifAI | LinkedIn",
+    "excerpts": [
+     "\nAmplifAI\n\nSoftware Development\n\nPlano, Texas 17,858 followers\n\nAI-Driven People Enablement for Employee-Centric Enterprises.\n\nFollow\n* Discover all 156 employees\n* Report this company\n\nAbout us\n\nWe're AmplifAI, and we've created the AI-Driven People Enablement Platform for employee-centric workforces. AmplifAI transforms employee data into actions modeled after an enterprise’s best-performing people - helping hybrid teams maximize business outcomes, boost productivity and improve engagement. As more companies explore the new generation of hybrid work, innovative leaders and organizations are relying on AmplifAI to enable people, improve performance and make work more fun - wherever work is happening!\nWebsite https://www.amplifai.com\nExternal link for AmplifAI\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Plano, Texas\nType Privately Held\nFounded 2020"
+    ]
+   },
+   {
+    "url": "https://vcinfo.io/companies/amplifai.com",
+    "title": "AmplifAI: investors and backers | VCinfo",
+    "excerpts": [
+     "Companies / AmplifAI\n\nAmplifAI\n\nPlano, Texas, United States\nAmplifAI provides a contact center AI platform for customer experience management, performance management, quality assurance, and coaching.\nAI & Machine Learning Enterprise Software\nAmplifAI, based in Plano, Texas, United States, has 6 investors on file, among them Breyer Capital, Capital Factory and CVS Health Ventures. Its latest round on record is Series B, 23 Sept 2025. Its site was last checked 13 Nov 2026: site answers.\namplifai.com     \nThe homepage of AmplifAI\n\nFunding\n\n1 round on record\nLatest round Series B 23 Sept 2025\nSince that round 1 year 2 months no later round on record\nInvestors in its rounds 3 2 with a VCinfo profile\n\n...\n\nLatest round Series B, 23 Sept 2025 Investors on file 6 Founded 2015 Employees 51-200 Headquarters Plano, Texas, United States Address 500 N Central Expy #500, Plano, TX, 75074, United States Open roles 1 Site online since 2011 Site Answers Last checked 13 Nov 2026"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/amplifai",
+    "title": "AmplifAI — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nAI-Driven people enablement platform for employee-centric workforces\nPlano, United States Founded 2014 AI\n\nAbout AmplifAI\n\n...\n\nBy integrating with existing systems, AmplifAI offers actionable insights and next-best actions tailored to each employee, thereby improving overall performance and job satisfaction. The business model is subscription-based, generating revenue through recurring fees for access to its platform and premium features.\n\n...\n\nStatus Operational\nEmployees 158\nOpen positions None listed\nDealroom signal 54.6 /100\nIndustry Enterprise Software\nSector Core AI, Hard Tech, AI Applications, DT and LS\nTechnology Artificial Intelligence, Deep Tech, Machine Learning\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $100–250M Last recorded · 2025"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/contact",
+    "title": "Contact Us | AmplifAI",
+    "excerpts": [
+     "AmplifAI is recognized in Gartner® research on evaluating AI-driven customer interactions Recognized in Gartner® research\nGet the report\n\nContact AmplifAI\n\nQuestions, support, partnerships or press: tell us what you need and the right team will get back to you.\nReach us directly\nAmplifAI HQ 500 N Central Expy #500 Plano, TX, 75074 Map · info@amplifai.com\nRecognition\n* CCW Excellence Awards 2026 Winner, Automation Solution of the Year\n* CMP Research Prism: Leading Automated QA/QM provider, 2026\n* Core Performing Customer Analytics provider in the CMP Research Prism, 2026\n\nHow can we help?\n\nLoading form…"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/amplifai",
+    "title": "AmplifAI — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "The Contact Center AI Platform | CX and Performance Management | QA and Coaching\nSave\nFollow\nAmplifAI is an artificial intelligence company in Plano, United States, founded in 2018. It has raised $50.1M across 3 rounds, most recently a $33.7M Series B in September 2025.\nArtificial Intelligence SaaS\nShare Claim or update this profile Report data issue\nHeadquarters Plano, Texas\nEmployees 51–200\nFounded 2018\nBusiness Model B2B\nWebsite amplifai.com\nTotal Funding $50.1M\nLast Round $33.7M Series B Sep 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity.\n\n...\n\nAbout\n\nAmplifAI is an AI-powered performance management platform built specifically for contact centers, founded in 2014 by Sean Minter and headquartered in Plano, Texas. The platform unifies structured and unstructured data from voice, chat, CRM, QA, and workforce management systems into a single performance layer, then delivers role-specific insights and AI-recommended next-best actions to frontline agents, team leaders, and senior executives."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/amplifai",
+    "title": "AmplifAI - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "AmplifAI serves sectors including retail, financial services, healthcare, and BPOs, offering benchmarks and compliance solutions specific to those industries. It was founded in 2016 and is based in Plano, Texas.\n\nHeadquarters Location\n\n500 North Central Expressway Suite 500\nPlano, Texas, 75074,\nUnited States\n214-755-8123\nLoading...\nLoading...\n\nExpert Collections containing AmplifAI\n\nExpert Collections are analyst-curated lists that highlight the companies you need to know in the most important technology spaces.\n\n...\n\nAmplifAI Frequently Asked Questions (FAQ)\n\n* When was AmplifAI founded?\nAmplifAI was founded in 2016.\n* Where is AmplifAI's headquarters?\n\n...\n\nThe company offers a suite of products that facilitate personalized customer interactions, workforce engagement management, and cloud-based contact center operations."
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/blog/amplifai-3-0-ai-agents-human-teams-workforce-orchestration-platform",
+    "title": "AmplifAI 3.0 Unites AI Agents and Human Teams on One Platform | AmplifAI",
+    "excerpts": [
+     "AmplifAI's performance enablement manages AI agent teams and live teams side by side, each on the scorecard built for its work.\n\nAmplifAI 3.0 Results Show Up in the Numbers Large Teams Report\n\n...\n\nAmplifAI 3.0 also arrives with independent recognition for its parts, including Leading in the CMP Research Prism for Automated\n\n...\n\nHow AmplifAI Manages AI Agent Performance and Governance\n\nAmplifAI AI agent management product video\n\nAbout AmplifAI\n\nAmplifAI is the AI-native workforce orchestration platform for performance and CX management. AmplifAI unifies data, Quality Intelligence, Customer Analytics, coaching, performance management, and gamification for AI agents and people. Founded in 2018, AmplifAI is headquartered in Plano, Texas.\n\nContacts\n\nRobert Cowlishaw, rcowlishaw@amplifai.com"
+    ]
+   }
+  ],
+  "decision_id": "decisions_715112432c4726e7ace44010bc4c0e4a"
+ }
+}

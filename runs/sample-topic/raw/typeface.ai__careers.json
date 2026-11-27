@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Typeface",
+  "website": "https://typeface.ai",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Typeface",
+   "website": "https://typeface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.604,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.48213670298568456
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.7205808784470654
+   }
+  },
+  "usage": {
+   "input_tokens": 3097,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/typeface",
+    "title": "Typeface careers: 17 open roles, 29% remote, pay from $165k",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Typeface\nTypeface\nAI native\n\nTypeface careers\n\nOfficial careers page: job-boards.greenhouse.io/typeface ↗\nTypeface is hiring: 17 open roles as of November 24, 2026, 29% remote, 53% of them senior level. Posted pay runs $165k–$240k. The roles ask most for AWS, Azure and Python.\n17 open roles · updated 24 Nov 2026\nProduct management 4 open\nStaff Product Manager Palo Alto Senior Product Manager Palo Alto Staff Product Manager-Design and Intelligence Palo Alto\nSoftware engineering 3 open\nStaff Software Engineer Bellevue Senior Software Engineer Bellevue Staff Platform/Backend Engineer Palo Alto\nSales & business development 3 open\n\n...\n\nOpen roles at Typeface\n\nChecked on Typeface’s careers page Nov 24, 2026\nTypeface Staff Product Security Engineer Typeface Palo Alto, CA Staff Product Security Engineer Palo Alto, CA $210k–$240k 5w"
+    ]
+   },
+   {
+    "url": "https://hirq.ai/companies/typeface",
+    "title": "Typeface Jobs: 17 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. AI & Machine Learning\n4. Typeface\nT\nAI & Machine Learning\n\nTypeface jobs\n\n17 open roles on Typeface's own careers site, read daily by HirQ.\nSlowing Hires via Greenhouse Careers site\n50 Fair\nSlowing\nClearly fewer new roles than in the previous 30 days.\nHiring Score 50/100\nOverview Hiring trend Score Jobs FAQ Similar\nOpen roles\n17\n\n...\n\nQuestions about Typeface\n\nHow many jobs does Typeface have open?\n\n+\nTypeface has 17 open roles as of Nov 23, 2026, mostly in product management, cybersecurity and sales. 0 were posted in the last 7 days. ### Where is Typeface hiring?\n+\nMost US roles are in California and Washington. 12% of open roles are listed as remote. ### Does Typeface post salaries?\n+\n\n...\n\nAbout this data\n* Read from Typeface's Greenhouse job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 19 roles seen in total.\n* Counts updated Nov 23, 2026."
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/careers",
+    "title": "Careers",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\nCAREERS\n\nTake your career to the next level at Typeface\n\nSee open roles\nWe help the world’s biggest brands move from brief to fully personalized campaigns — in days, not months.\nFounded by Abhay Parasnis and backed by Microsoft, GV, Salesforce, Lightspeed, Madrona and Menlo, we’re building category-defining technology with real impact.\nWhy Typeface\n\nWhy you’ll love working here\n\n* See your work live inside Fortune 100 marketing campaigns\n* Join a world-class team with deep experience in enterprise AI, design, and go-to-market at scale\n* Recognized for our innovation by TIME , Fast Company , Adweek , LinkedIn , Gartner and more\n* Small team. Big ambition. Huge opportunity to grow.\nCareers Page_Why Typeface.png\nOPEN ROLES"
+    ]
+   },
+   {
+    "url": "https://trypipeline.ai/companies/typeface",
+    "title": "https://trypipeline.ai/companies/typeface",
+    "excerpts": [
+     "Pipeline\nBrowse Jobs\nSign in Sign up\n1. Home\n2. Companies\n3. Typeface\nTypeface logo\n\nJobs at Typeface\n\n17open roles\nVisit company website\n\nCustomer Success\n\n* Engagement Manager Remote Remote\n* Solutions Architect Remote Remote\n\nDesign\n\n* Staff Product Designer Palo Alto, CA\n\nEngineering\n\n* Senior ML Engineer Palo Alto, CA\n* Staff Software Engineer Bellevue, WA\n* Senior Software Engineer Bellevue, WA\n* Staff Platform/Backend Engineer Palo Alto, CA\n\nIT/Security\n\n* Staff Product Security Engineer Palo Alto, CA\n* Staff Detection & Response Engineer Palo Alto, CA\n* Staff Cloud Security Engineer Palo Alto, CA\n\nProduct\n\n* Senior Product Manager-Ads Palo Alto, CA\n* Staff Product Manager Palo Alto, CA\n* Senior Product Manager Palo Alto, CA\n* Staff Product Manager-Design and Intelligence Palo Alto, CA\n\nSales\n\n* Enterprise Account Executive West\n* Enterprise Account Executive London"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/typeface/",
+    "title": "Typeface Careers: 17 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Typeface\nCompany\nT\n\nJobs at Typeface\n\nTypeface has 17 open roles right now, 2 of them remote. Most are in Engineering, Product and Sales & Business Development. Every role here is read from Typeface’s own careers page and was checked on Nov 22.\nFollow Typeface Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Typeface publishes these jobs on job-boards.greenhouse.io (its hiring system, Greenhouse). Every job below opens its posting there; you apply on that site.\nOpen roles 17\nRemote 2\n\n...\n\nYes: 17 open jobs on its own careers page as of Nov 22, 2026; 0 were added in the last seven days and 1 closed. We re-read the page every hour.\nIs it hard to get hired at Typeface? The postings that state experience ask for 8 years at the median. Levels named in the titles: Lead and above 8, Senior 4. 0 of the 17 open roles are junior roles or internships."
+    ]
+   },
+   {
+    "url": "https://interviewos.ai/companies/typeface",
+    "title": "Typeface careers: 17 open jobs, pay & H-1B data",
+    "excerpts": [
+     "T\n\nTypeface\n\n17 open jobs\n17 open jobs See all Companies\nSearch for other companies Search\nGeneral information Hiring activity Open jobs Pay Visa sponsorship Similar companies Common questions Notes & sources\n\n...\n\nView these weekly figures as a table\n* Week beginning | New listings\n* October 5, 2026 | 1\n* October 12, 2026 | 1\n* October 19, 2026 | 4\n* October 26, 2026 | 0\n* November 2, 2026 | 0\n* November 9, 2026 | 0\n* November 16, 2026 | 0\n* November 23, 2026 (in progress) | 0\n\nOpen jobs\n\n17 open · updated today\nStaff Product Security Engineer IT/Security · Palo Alto, CA 34 days ago Staff Detection & Response Engineer IT/Security · Palo Alto, CA 34 days ago Staff Cloud Security Engineer IT/Security · Palo Alto, CA 34 days ago Engagement Manager Customer Success · Remote 48 days ago Senior ML Engineer\n\n...\n\nDeduplicated live listings observed daily on Typeface's own hiring system; last check November 23, 2026. Stale and syndicated posts on aggregator sites are not counted.\n4. 4. Posted pay."
+    ]
+   },
+   {
+    "url": "https://firmhistory.com/company/typeface/?range=36m",
+    "title": "Typeface: technology history, hiring, team and filings",
+    "excerpts": [
+     "Typeface has 17 open jobs on its Greenhouse board, 12 of them in the US and 7 in engineering.\n* Open jobs 17\n* In the US 12\n* Engineering 7\n* Technologies now 0\n* Switches 0\n* People named 0\n\n...\n\njobs posted that month jobs open at the month’s last read before we first read the board: only jobs still open then Every month, in numbers\n* Month | Posted | Closed | Open\n* November 2026 | 0 | 1 | 17\n\n...\n\n* January 2025 | 1 | 0 | —\nPosted counts each job once, in the month its board dates it, from the day we first saw it; closed, the jobs that left the board that month; open, the jobs on it at the month’s last read. We first read its board on October 21, 2026: before then, a month counts only the jobs still open that day.\n\nFilings and owner\n\nLegal entity in the GLEIF register: TYPEFACE INC.\n\n...\n\nMost of them share with it: Greenhouse, software engineers , sales staff , Remote.\n* Dropzone AI ≈ 320 people · 10 open jobs 72% alike Both: security engineers, designers, machine learning engineers and researchers"
+    ]
+   },
+   {
+    "url": "https://aihiringindex.com/companies/typeface",
+    "title": "Typeface jobs: 17 open roles (November 2026)",
+    "excerpts": [
+     "Typeface logo\n\nTypeface jobs\n\n17 open roles at Typeface.\nEngineering 6 Go-to-market 5 Product & Design 5 Infrastructure 1\nWatch Typeface. An email on any day Typeface posts new roles, with the roles and their posted ranges, plus the Monday index. Free; stop any time.\nSubscribe\n\nTypeface salaries\n\n16 of 17 open roles at Typeface list a base-salary range. The median posted range is $190k to $230k ; the highest posted range is $290k for Enterprise Account Executive .\n\n...\n\n* Oct 31 | 0\n* Nov 7 | 0\n* Nov 14 | 0\n* Nov 21 | 0\n0 new roles, last 7 days\n0 leadership seats open\n0% research roles\n– closed, last 7 days\n– median days to fill\n– net change, last 7 days\nas of Nov 21, 07:10 UTC\nThe full Typeface scorecard, closed roles with days open, time to fill and the same for every other company: AI Hiring Index Pro , US$149/month."
+    ]
+   },
+   {
+    "url": "https://devopsprojectshq.com/senior-ml-engineer-at-typeface/",
+    "title": "Senior ML Engineer at Typeface - Palo Alto, CA",
+    "excerpts": [
+     "T\nVerified employer source · posted 2026-11-22\n\nSenior ML Engineer\n\nTypeface · Palo Alto, CA · Full-time\nCompensation $188,000 - $200,000\nLocation Palo Alto, CA\nEmployment Full-time\nRole type Engineering\nPosted Nov 22, 2026\nAWS Platform Azure GCP Cloud Python ML AI SLO C++\n\n📋 Job Overview\n\n...\n\nFounded by Abhay Parasnis and backed by Microsoft, GV, Salesforce, Lightspeed, Madrona and Menlo, we’re building category-defining technology at the intersection of creativity and AI with real impact. Join us to help shape the future of enterprise marketing.\nWhat You’ll Do As a Senior Machine Learning Engineer, you will be responsible for building machine learning models/systems and innovative web applications that deliver the power of Generative AI to our customers. You will work closely with designers, product managers and other engineers driving the technical designs and implementations."
+    ]
+   },
+   {
+    "url": "https://notify.careers/postings/dc77b191-5d47-4fe4-ade9-90513e9527e6",
+    "title": "Notify - Enterprise Account Executive",
+    "excerpts": [
+     "Join us to help shape the future of enterprise marketing.\nWe are seeking a high-energy, results-driven Enterprise Account Executive to join our sales team. This role will be responsible for owning and managing the full sales cycle for enterprise accounts, driving sales cycles from prospecting to closing, and ensuring ongoing success and expansion within those accounts. The ideal candidate will have a strong track record of selling AI/MarTech solutions.\n\n...\n\n* Own and manage the full sales cycle for enterprise, high-value accounts within the MarTech/AI space, from initial outreach to contract negotiation and closing.\n\n...\n\n* Work closely with a cross functional team to develop a use case/value roadmap across workstreams and milestones"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9d75a32f05fbdd28642dda13a99164f9"
+ }
+}

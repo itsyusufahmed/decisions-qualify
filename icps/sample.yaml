@@ -1,0 +1,31 @@
+# Sample ICP: a list filter for an outbound seller of B2B software.
+# Headquartered in the United States, more than 50 employees, and at least one buying trigger: a seller role
+# open today, or a funding round announced on or after the cutoff. Three soft criteria add a score; they never route.
+# The seven criteria here are the ones the sample truth table covers (sample/truth.csv).
+#
+# layout: topic sends one request per evidence tag (firmographics, careers, funding, security, pricing): five
+# requests per company. See the README for what the layouts measured.
+
+name: sample-us-midmarket-seller
+description: US headquarters, more than 50 employees, and a live seller posting or a funding round since the cutoff.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+
+params:
+  since: "2025-05-10"     # the truth table's funding cutoff: 18 months before its read date (2026-11-10)
+
+gates:
+  - criterion: hq_country
+    accept: [united_states]
+  - criterion: employee_band
+    accept: ["51_200", "201_1000", "1001_plus"]
+
+triggers:
+  - criterion: hiring_sales_now
+  - criterion: raised_since
+
+soft:
+  - criterion: states_soc2
+  - criterion: public_pricing
+  - criterion: hiring_ai_ml_now

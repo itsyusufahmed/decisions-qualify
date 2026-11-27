@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Design Arena",
+  "website": "https://designarena.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Design Arena",
+   "website": "https://designarena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.61,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9633021410019159
+   }
+  },
+  "usage": {
+   "input_tokens": 2544,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.designarena.ai/security",
+    "title": "Security | DesignArena",
+    "excerpts": [
+     "Authentication & Access Control\n\n* Access management policies addressing user provisioning based on the least privilege principle, enabling only authorised personnel to have access to systems and data.\n* Role-based access controls allowing access to Data only on a need-to-know basis.\n* Use of multi-factor authentication (MFA) for access to systems containing Data.\n\n...\n\n* Security configurations are reviewed annually with findings tracked to resolution.\n\nData Encryption\n\n...\n\n* Database connections require encrypted channels — plaintext connections are rejected.\n\nBusiness Continuity\n\n* Regular backups of Data with encryption.\n\n...\n\n* Infrastructure hosted on leading cloud providers with SOC 2 and ISO 27001 certifications.\n* Production services run in isolated environments with network-level access controls."
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/design-arena",
+    "title": "Design Arena: World's largest crowdsourced benchmark for AI-generated design | Y Combinator",
+    "excerpts": [
+     "Design Arena\nWorld's largest crowdsourced benchmark for AI-generated design\nSummer 2025\nActive\nDesign Crowdsourcing AI San Francisco\nCompany\nJobs 0\nNews\nhttps://www.designarena.ai/\n\nWorld's largest crowdsourced benchmark for AI-generated design\n\nActive Founders\nGrace Li\nGrace Li\nFounder/CEO\nCS & Neuroscience @ Harvard\nGrace Li\nGrace Li\nFounder/CEO\nCS & Neuroscience @ Harvard\nLatest News\nDesignArena creators raise $7.9 million to bring taste to AI models | TechCrunch\nAug 03, 2026\nCompany Launches\nDesign Arena - #1 Benchmark for AI Design\nSee original launch post\n📣 TLDR\nDesign Arena is the first crowdsourced benchmark for AI-generated design.\nWe evaluate how models perform on real-world design tasks - frontend, audio, image, video and more - with live, organic users."
+    ]
+   },
+   {
+    "url": "https://docs.designarena.ai/introduction",
+    "title": "Design Arena: Introduction",
+    "excerpts": [
+     "Programmatic access to the Design Arena leaderboard data\n\nDesign Arena API\n\nDesign Arena is a crowdsourced benchmarking platform for generative AI. We run continuous ELO-based tournaments where users vote on outputs from different models across various categories.\nThis API gives you direct, real-time access to our leaderboard data.\n\nThe Data\n\nWe track three distinct arenas:\n* Arena | Description\n* Models | Foundation models (LLMs) competing on generation tasks—website, image, video, etc.\n* Builders | AI-powered developer tools and IDEs\n* Agents | Autonomous agents building complete web applications\n\nGetting Access\n\nAPI access requires an API key. To get one:\n1. Apply\nFill out the application at designarena.ai/developers/apply\n2.\n\n...\n\nReceive Your Key\nOnce approved, you'll receive your API key via email\n\nLicense & Attribution\n\nData from the Design Arena API is free to use for personal and commercial projects.\n[!WARNING]"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/108230027",
+    "title": "Intelligence (Design Arena) | LinkedIn",
+    "excerpts": [
+     "* Report this company\n\nAbout us\n\nDesign Arena is building the largest benchmark for AI-generated visuals, with 6,000,000 users and counting. We bridge the gap between AI capabilities and real-world design quality by using live user feedback to drive measurable improvements in aesthetics, usability, and creativity.\nWebsite https://www.designarena.ai\nExternal link for Intelligence (Design Arena)\nIndustry Software Development\nCompany size 2-10 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\nSan Francisco, California 94133, US\nGet directions\n\nEmployees at Intelligence (Design Arena)\n\n...\n\nBut across more than 7,000 prompts, Max's pages break more often at every code length, including prompts where it wrote less code than Xhigh. How much that costs Max depends on the task."
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/design-arena-ai/",
+    "title": "Design Arena | LinkedIn",
+    "excerpts": [
+     "Largest crowdsourced benchmark for AI-generated visuals. Built by Arcada Labs.\n\nFollow\n* Discover all 7 employees\n* Report this company\n\nAbout us\n\nDesign Arena is building the largest benchmark for AI-generated visuals, with 1,400,000 users and counting. We bridge the gap between AI capabilities and real-world design quality by using live user feedback to drive measurable improvements in aesthetics, usability, and creativity.\nWebsite https://www.designarena.ai\nExternal link for Design Arena\nIndustry Software Development\nCompany size 2-10 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\nSan Francisco, California 94133, US\nGet directions\n\nEmployees at Design Arena\n\n* ### Kamryn Ohly\n* ### Hileamlak M. Yitayew\n* ### Grace Li\n* ### Jonathan May\nSee all employees"
+    ]
+   },
+   {
+    "url": "https://sacra.com/c/design-arena/",
+    "title": "Design Arena revenue & analysis | Sacra",
+    "excerpts": [
+     "Design Arena logo\nDesign Arena\nFollow\nSave\nCrowdsourced benchmark platform that compares AI models by presenting their design outputs side-by-side for human voting\n#ai #ai-models\nRevenue\n\n$60.00M\n\n2026\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nGrace Li\nWebsite\ndesignarena.ai\nMilestones\nFOUNDING YEAR\n2025\nListed In\n#ai #ai-models\nDesign Arena\nOverview Metrics\nHighlight\nUnhighlight\n\nRevenue\n\nSacra estimates that Design Arena hit $60M in annualized revenue in July 2026.\n\n...\n\nThe company launched its first product in July 2025 with eight models and around 3,000 users, began enterprise outreach in September 2025, and closed its first major lab deal shortly thereafter.\n\n...\n\nThe platform had approximately 5.3 million users in August 2026, but the vast majority of revenue comes from B2B customers, with consumer usage generating data rather than revenue."
+    ]
+   },
+   {
+    "url": "https://x.com/DesignArena/status/2065834332133171571",
+    "title": "DesignArena on X: \"Our first set of evaluations are now live, with more to follow.\n\nView our Agentic Evaluations now at https://t.co/UJtXf64TjN\" / X",
+    "excerpts": [
+     "Post\n\nLog in Sign up\n\nPost\n\nLog in Sign up\n\nDesignArena on X: \"Our first set of evaluations are now live, with more to follow.\n\nView our Agentic Evaluations now at https://t.co/UJtXf64TjN\"\n\nConversation\n\n* \n@DesignArena\nDesignArena Intelligence @DesignArena\nJun 13\nIntroducing Real-World Agentic Evaluations on Design Arena! Our new series of evaluations measuring end-to-end agentic model performance. Using real-world sessions and apps created by our 4M+ users, we analyzed agent traces to capture how models behave during deployment and in subsequent user interactions.\n\n...\n\nThe traces pointed to two different signals: User Signals: app downloads, real-world reach (total views), returning users, and daily usage Model Signals: LLM judge scores full-stack app quality across 8 criteria and bash recovery rate (model efficiency when recovering from shell command failures) See a deeper exploration of our user signals in the thread below."
+    ]
+   },
+   {
+    "url": "https://docs.designarena.ai/api-reference/overview",
+    "title": "API Overview - Design Arena",
+    "excerpts": [
+     "Documentation Index\n\nFetch the complete documentation index at: https://docs.designarena.ai/llms.txt Use this file to discover all available pages before exploring further.\n\nAPI Overview\n\nAuthentication, endpoints, and rate limits\n\nAPI Overview\n\nBase URL\n\nAll requests use the following base URL:\nhttps://www.designarena.ai/api/v1\n\nAuthentication\n\nAll API requests require authentication using a Bearer token.\ncurl -H \"Authorization: Bearer sk_live_your_api_key_here\" \\\n  https://www.designarena.ai/api/v1/leaderboard/models/website\n\n...\n\nUse GET /arenas to retrieve this list programmatically. The API returns display names (e.g. Website, Models Arena) in responses, but the leaderboard endpoint accepts both display names and internal slugs as path parameters.\n* Arena | Display Name | Categories (slug → display name)\n* models | Models Arena | codecategories → Code Categories, website → Website, gamedev → Game Dev, 3d → 3D Design,"
+    ]
+   },
+   {
+    "url": "http://www.designarena.ai/methodology/agentic-harness",
+    "title": "http://www.designarena.ai/methodology/agentic-harness",
+    "excerpts": [
+     "Every agentic evaluation runs a model inside a sandboxed harness where it builds a real, working project by calling tools. This page covers how that tool loop works and which tools each arena exposes.\n\n...\n\nFor our agentic evaluations, each model works inside a harness: a sandboxed environment with a project workspace, a shell, and a set of tools. It gets a real user prompt and builds the project itself, writing and running the code.\nEvery action the model takes is a tool call: editing files, running shell commands, searching the web, deploying. That means we can record and replay exactly what it did.\n* • Every model in an arena starts from the same project template and the same core tools, so they compete on equal footing.\n* • Two models build from the same prompt, real people vote on the results, and each model earns an Elo rating from those votes.\n02\n\nHow Tools Work"
+    ]
+   },
+   {
+    "url": "https://sacra.com/c/design-arena/reports/",
+    "title": "Design Arena Reports | Sacra",
+    "excerpts": [
+     "Design Arena logo\nDesign Arena\nFollow\nSave\nCrowdsourced benchmark platform that compares AI models by presenting their design outputs side-by-side for human voting\n#ai #ai-models\nRevenue\n\n$60.00M\n\n2026\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nGrace Li\nWebsite\ndesignarena.ai\nMilestones\nFOUNDING YEAR\n2025\nListed In\n#ai #ai-models\nDesign Arena\nOverview Metrics Reports\n\nReports\n\nResearch and interviews about Design Arena.\nAll Tagged Mentioned\nDrop files to attach\nUpload files or images\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nGrace Li\nWebsite\ndesignarena.ai\nMilestones\nFOUNDING YEAR\n2025\nListed In\n#ai #ai-models\nEmbed Document PDF\nEmbed code is missing!\nEmbed options\nHeight\nWidth\nBy embedding Sacra content on your site, you are agreeing to Sacra Terms of Service\nCopy"
+    ]
+   }
+  ],
+  "decision_id": "decisions_c1ed8cb830323c4d89ea82d1a8c66eda"
+ }
+}

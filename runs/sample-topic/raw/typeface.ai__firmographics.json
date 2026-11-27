@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Typeface",
+  "website": "https://typeface.ai",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Typeface",
+   "website": "https://typeface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.714,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9949840498110509,
+     "canada": 0.0004465196041201483,
+     "united_kingdom": 0.00024011973939176373,
+     "germany": 7.883147861152318e-05,
+     "france": 7.066852864207838e-05,
+     "netherlands": 6.290993139241593e-05,
+     "israel": 0.00042162165144705494,
+     "india": 0.0004061576904299761,
+     "australia": 7.797769791810764e-05,
+     "singapore": 8.966182320152899e-05,
+     "other": 0.0005171263117777914,
+     "unknown": 0.002604355732016764
+    },
+    "confidence": 0.9945280543393283
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0008956241183176983,
+     "51_200": 0.09222240415361622,
+     "201_1000": 0.8777615880708651,
+     "1001_plus": 0.0010192616853055946,
+     "unknown": 0.0281011219718953
+    },
+    "confidence": 0.8472019850885815
+   }
+  },
+  "usage": {
+   "input_tokens": 5075,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/89976183",
+    "title": "Typeface | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nTypeface’s cover photo\n\nTypeface\n\nSoftware Development\n\nPalo Alto, CA 65,437 followers\n\nThe Orchestration Engine for the world's leading enterprises.\n\nSee jobs Follow\n* View all 304 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nTypeface is the Orchestration Engine for the world's leading enterprises, closing the gap between what a marketing team knows and what it can act on. Arc Graph makes brand intelligence actionable, Arc Fabric turns this intelligence into agents that understand a team's unique marketing workflows, and Arc Loop feeds real campaign performance back into what gets created next, so every campaign starts smarter than the last.\nWebsite typeface.ai\nExternal link for Typeface\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Palo Alto, CA\nType Privately Held\nFounded 2022\nSpecialties Marketing AI, Agentic AI, Generative AI, Enterprise AI, Multimodal AI, AI for Marketing, and Campaign Orchestration\n\nProducts\n\nNo more previous content\n* ### Arc Agents\n* ### Arc Graph\nNo more next content\n\nLocations\n\n* Primary\n260 California Avenue\nSuite 300\nPalo Alto, CA 94306, US\nGet directions\n* Seattle, WA, US\nGet directions\n* Hyderabad, IN\nGet directions\n* London, GB\nGet directions\n\nEmployees at Typeface\n\n* ### Jamie Garverick\n* ### Johne B.\n* ### Adolfo Chou\n* ### Vishal Sood\nSee all employees\n\nUpdates\n\n* \nTypeface reposted this\nTypeface\n65,437 followers\n19h Edited\n* Report this post\nAs a kid Vishal Sood took apart electronics to see how they worked, then put them back together. He also mixed colored inks with his chemistry set and sold them to his classmates. Decades later, he's still taking hard problems apart — now as Typeface 's President of R&D."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/typefaceai",
+    "title": "Typeface | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nTypeface’s cover photo\n\nTypeface\n\nSoftware Development\n\nPalo Alto, CA 65,469 followers\n\nThe Orchestration Engine for the world's leading enterprises.\n\nSee jobs Follow\n* View all 304 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nTypeface is the Orchestration Engine for the world's leading enterprises, closing the gap between what a marketing team knows and what it can act on. Arc Graph makes brand intelligence actionable, Arc Fabric turns this intelligence into agents that understand a team's unique marketing workflows, and Arc Loop feeds real campaign performance back into what gets created next, so every campaign starts smarter than the last.\nWebsite typeface.ai\nExternal link for Typeface\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Palo Alto, CA\nType Privately Held\nFounded 2022\nSpecialties Marketing AI, Agentic AI, Generative AI, Enterprise AI, Multimodal AI, AI for Marketing, and Campaign Orchestration\n\nProducts\n\nNo more previous content\n* ### Arc Agents\n* ### Arc Graph\nNo more next content\n\nLocations\n\n* Primary\n260 California Avenue\nSuite 300\nPalo Alto, CA 94306, US\nGet directions\n* Seattle, WA, US\nGet directions\n* Hyderabad, IN\nGet directions\n* London, GB\nGet directions\n\nEmployees at Typeface\n\n* ### Jamie Garverick\n* ### Johne B.\n* ### Adolfo Chou\n* ### Vishal Sood\nSee all employees\n\nUpdates\n\n* \nTypeface\n65,469 followers\n1d\n* Report this post\nYour campaign results tell you what worked. But how much of that learning actually makes it into your next campaign? Too often, performance data sits in one place while teams start the next brief from scratch. Arc Loop closes that gap."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/typeface-ai",
+    "title": "Typeface | LinkedIn",
+    "excerpts": [
+     "Typeface’s cover photo\n\nTypeface\n\nSoftware Development\n\nPalo Alto, CA 64,222 followers\n\nA marketing orchestration engine built for real enterprise workflows.\n\nSee jobs Follow\n* View all 281 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nTypeface is the marketing orchestration engine that unifies Marketing, Creative, and IT teams to power the entire content lifecycle. By moving beyond one-off generation to enterprise-grade orchestration, Typeface provides a single pane of glass to conduct people, agents, and systems across every channel—all grounded in rich enterprise context and brand standards.\n\n...\n\nArc Spaces: A collaborative, visual workspace where teams and agents plan, build, and run campaigns together. Trusted by Fortune 500 companies and global brands like ASICS and Johnson Controls, Typeface enables organizations to operationalize AI inside real marketing workflows. This turns brand standards, approvals, and performance signals into coordinated systems that improve over time. Typeface turns AI experimentation into repeatable, business-critical workflows. Anything imagined. Everything on-brand. Scaled with Typeface.\nWebsite typeface.ai\nExternal link for Typeface\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Palo Alto, CA\nType Privately Held\nFounded 2022\nSpecialties Marketing AI, Agentic AI, Generative AI, Enterprise AI, Multimodal AI, AI for Marketing, and Campaign Orchestration\n\nProducts\n\nNo more previous content\n* ### Arc Agents\n* Arc Forge, Marketing Automation Software\n\nArc Forge\n\nMarketing Automation Software\n\n* ### Arc Graph\n* Arc Spaces, Content Marketing Software\n\nArc Spaces\n\nContent Marketing Software\n\nNo more next content\n\nLocations\n\n* Primary\n260 California Avenue\nSuite 300\nPalo Alto, CA 94306, US\nGet directions\n* Seattle, WA, US\nGet directions\n* Hyderabad, IN\nGet directions\n* Sydney, NSW, AU\nGet directions\n* London, GB\nGet directions\nShow more locations Show fewer locations\n\nEmployees at Typeface\n\n* ### Jamie Garverick 6K followers\n* ### Johne B. Typeface • 3K followers\n* ### Adolfo Chou Typeface • 2K followers\n* ### Vishal Sood Typeface • 6K followers\nSee all employees\n\nUpdates\n\n* \nTypeface\n64,222 followers\n1d\n* Report this post\nWith 82% of marketers now leveraging AI for campaigns, the competitive advantage is no longer just having the technology—it’s how you orchestrate it as a natural extension of your brand. The goal is simple: how do we stay creative while meeting the massive demand for content?"
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/typeface",
+    "title": "Typeface Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "Typeface Headquarters & Office Locations | GraphIQ\n\nTypeface headquarters is in Palo Alto, California, United States. Office locations, competitors and company facts from the GraphIQ.ai identity graph. Updated November 2026.\n* Entity ID: graphiq.ai/dossier/typeface#organization\n* Legal name: Typeface Inc.\n* Sector (inferred): Business Services\n* Headquarters: 260 California Ave Ste 300, Palo Alto California 94306, United States\n* Website: typeface.ai/\n* Founded: 2022\n* Employees: 275\n* Also listed at: linkedin.com/company/typefaceai\n* Last updated: 2026-11-24\nHeadquarters260 California Ave Ste 300, Palo Alto, California 94306, United StatesOpen in Google Maps ↗\nLegal name\nTypeface Inc.\nIndustry\nContent Management Systems\nFounded\n2022\nPhone\n+1 ••• ••• ••••Unlock with GraphIQ.ai →Register with your business email · 2-week free trial\nWebsite\ntypeface.ai ↗\nLinkedIn\nLinkedIn profile for Typeface ↗\n\nTypeface office locations\n\n5 total · 2+ countries\n* City | State / region | Country | Type\n* Palo Alto | California | United States | Headquarters\n* Palo Alto | Aguascalientes | Mexico | Office\n* New York City | New York | United States | Office\n* San Francisco | California | United States | Office\nSee all 5 locations →\nParent company\nNo parent company recorded in GraphIQ.ai.\nCompetitors\nTypeface competes with 1 organizations in the GraphIQ.ai identity graph.\n* Kimball International\nUpdated November 2026 from public filings, company websites and news · Methodology\nOpen in GraphIQ.ai →\n\n...\n\nAbout Typeface\n\nTypeface is headquartered in Palo Alto, California, United States. Founded in 2022, the company has 5 recorded locations across 2+ countries and employs approximately 275 people worldwide.\n\nWhere is Typeface's main office?\n\nTypeface's main headquarters office is located at 260 California Ave Ste 300, Palo Alto, California 94306, United States. This is the company's primary corporate address.\n\nTypeface regional offices\n\nBeyond its headquarters in Palo Alto, Typeface has recorded locations in United States and Mexico.\n\nTypeface contact information\n\nGraphIQ.ai holds a headquarters phone number for Typeface (+1, United States). It is shown only to registered GraphIQ.ai users. Official website: typeface.ai.Unlock with GraphIQ.ai →Register with your business email · 2-week free trial\n\n...\n\nTypeface: frequently asked questions\n\nWhere is Typeface headquarters?\n\n260 California Ave Ste 300, Palo Alto, California 94306, United States.\n\nWhat is Typeface's phone number?\n\nGraphIQ.ai has a headquarters phone number for Typeface (+1, United States). It is shown to registered GraphIQ.ai users.Unlock with GraphIQ.ai →Register with your business email · 2-week free trial\n\nWhen was Typeface founded?\n\nHow many employees does Typeface have?\n\nAbout 275, as of November 2026 (GraphIQ.ai estimate).\n\nHow many offices does Typeface have?\n\n5 locations across 2+ countries, including Palo Alto, New York City, San Francisco.\n\n...\n\nWhere does this Typeface data come from?\n\nPublic filings, company websites and news, resolved to one entity and continuously updated.\n\nVerification and data lineage\n\n* Canonical page: graphiq.ai/dossier/typeface\n* Markdown source: graphiq.ai/dossier/typeface.md"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/typeface/__9jDBm6q1mJzBb-dsOYViFE4NRwFTNrCwreA895blLoM",
+    "title": "Typeface - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website typeface.ai/\nSocial X\nEmail ID *****@typeface.ai\nKey Metrics\nFounded Year\n2022\nLocation\nSan Francisco, United States\nStage\nSeries B\nTotal Funding\n$206M in 2 rounds\nLatest Funding Round\nSeries B, Jun 29, 2023, $141M\nPost Money Valuation\n$600M as on Jun 01, 2026\nInvestors\nSalesforce Ventures & 6 more\nRanked\n13 th among 3247 active competitors\nEmployee Count\n304 as on Sep 30, 2026\nInvestment & Acquisitions\nNarrato & 2 more\nSimilar Companies\nTezign & 2370 more\nView Typeface's full profile"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/520808-59",
+    "title": "Typeface 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Service Providers\n* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nTypeface Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2022\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 186\nEmployees\n\n* Latest Deal Type\n\n* Early Stage VC\n\n* Investors\n\n* 10\n\nTypeface General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/company/index.html",
+    "title": "About Typeface",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\nAbout Us\n\nEmpowering everyone to express their unique imagination\n\nEveryone has a story to tell, and no story is the same. We help companies tell their unique stories faster and easier than ever before, using content to create powerful connections with their audiences. By empowering everyone to craft radically personalized content at speed, everyone can express their creative vision in a genuine, relatable, and impactful way.\nOur Story\n\nWe are pioneers at the intersection of Generative AI and enterprise\n\n...\n\nBacked by Top-Tier Investors\n\nCAREERS\n\nCome help us revolutionize the way people create\n\nOur founding team has a proven track record of developing revolutionary, long-lasting AI, SaaS, and media technologies. We're looking for passionate individuals who are committed to exploring new frontiers in AI and are eager to innovate in this exciting space. With offices in Palo Alto, USA; Bellevue, USA; and Hyderabad, India, we’re building a global team. If you're driven to push the limits of what's possible, we'd love to have you join us.\nSee open positions\n\nContact us\n\nExploring how Typeface can benefit your business? Get in touch. For press and speaking inquiries, contact us at press@typeface.ai . For all other inquiries, reach us at info@typeface.ai .\nContact sales\n\nFooter\n\nTypeface logo\nThe agentic AI marketing platform for enterprises that orchestrates campaigns from idea to impact.\nTwitter LinkedIn Instagram\n\nProduct\n\n* Brand Hub\n* Arc Agents\n* Spaces\n\nUse cases\n\n* Multi-channel campaigns\n* Retail & consumer goods\n* SEO & web\n* Email marketing\n* Ad campaigns\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/typeface",
+    "title": "Typeface - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nTypeface company logo\n\nTypeface\n\nAnalyst Briefing Submitted\ntypeface.ai\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n* Customers\n\nFounded Year\n\n2022\n\nStage\n\nUnattributed VC | Alive\n\nTotal Raised\n\n$205M\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-26 points in the past 30 days\n\nAbout Typeface\n\nTypeface focuses on coordinating marketing, creative, and information technology (IT) teams within the content lifecycle. It provides a platform integrating brand guidelines, supports multi-channel campaigns, and includes artificial intelligence (AI) tools for marketing tasks, all within a shared workspace. It primarily serves large organizations to support AI in marketing workflows. Typeface was formerly known as Cortex6. It was founded in 2022 and is based in Palo Alto, California.\n\nHeadquarters Location\n\n260 California Avenue Suite 300\nPalo Alto, California, 94306,\nUnited States\n650-384-6565\nLoading...\n\nESPs containing Typeface\n\nThe ESP matrix leverages data and analyst insight to identify and rank leading companies in a given technology landscape.\nMarketing AI agents\nEnterprise Tech / Sales & Customer Service\nThe marketing AI agents market provides AI-powered assistants that help marketing employees with day-to-day tasks. These tools can follow natural language instructions given by a human worker.\n\n...\n\nTypeface Frequently Asked Questions (FAQ)\n\n* When was Typeface founded?\nTypeface was founded in 2022.\n* Where is Typeface's headquarters?\nTypeface's headquarters is located at 260 California Avenue, Palo Alto.\n* What is Typeface's latest funding round?\nTypeface's latest funding round is Unattributed VC.\n* How much did Typeface raise?\nTypeface raised a total of $205M.\n* Who are the investors of Typeface?\nInvestors of Typeface include Vinyl Capital, GV, M12, Menlo Ventures, Lightspeed and 13 more."
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/terms-of-service",
+    "title": "Typeface Terms of Service",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\n\nTypeface Terms of Service\n\nLast Modified: January 23, 2026\nWelcome to the website and online services, including the Mobile Applications, software, and documentation available thereon, (collectively, our “ Service ”) of Typeface Inc. (“ we ”, “ our ” or “ us ”). This page explains the terms and conditions by which you may use our Service (these “ Terms ”).\n\n...\n\n3. Cancellation Procedure . To cancel your subscription to the Subscription Services, you must notify us at least three (3) days before the start of the next Subscription Term using the appropriate functionalities of our Service or by contacting us at info@typeface.ai . You will continue to have access to the Subscription Services through the end of your billing period.\n\n...\n\n6. A statement, made under penalty of perjury, that the above information is accurate, and that you are the copyright owner or are authorized to act on behalf of the owner.\nThe above information must be submitted to our DMCA Agent using the following contact information:\nTypeface Inc.\nAddress: 260 California Ave STE 300, Palo Alto, CA 94306\nEmail: copyright@typeface.ai\nUNDER FEDERAL LAW, IF YOU KNOWINGLY MISREPRESENT THAT ONLINE MATERIAL IS INFRINGING, YOU MAY BE SUBJECT TO CRIMINAL PROSECUTION FOR PERJURY AND CIVIL PENALTIES, INCLUDING MONETARY DAMAGES, COURT COSTS, AND ATTORNEYS’ FEES.\nPlease note that the preceding requirements do not constitute legal advice.\n\n...\n\nNo waiver of any term of these Terms will be deemed a further or continuing waiver of such term or any other term, and our failure to assert any right or provision under these Terms will not constitute a waiver of such right or provision.\n18.6 Contact.\nIf you have any questions about these Terms, please contact us at info@typeface.ai .\n\nFooter\n\nTypeface logo\nThe Orchestration Engine for the world's leading enterprises.\nLinkedIn Twitter Youtube\n\nProduct\n\n* Arc Graph\n* Arc Fabric\n* Arc Agents\n* Arc Loop\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/typeface",
+    "title": "Typeface — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Typeface\n\nTypeface\n\nTypeface is an artificial intelligence company in San Francisco, United States, founded in 2022. It has raised $265.0M across 3 rounds, most recently a $100.0M Series C in October 2025.\nAgentic AI for enterprise marketing teams\nFollow\nSave\nShare Report data issue\nArtificial Intelligence Creator Economy\nHeadquarters San Francisco, California\nEmployees 201–500\nFounded 2022\nBusiness Model SaaS\nWebsite typeface.ai\nTotal Funding $265.0M\nLast Round $100.0M Series C Oct 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nIndexed holds 3 funding rounds and 6 investors for this company. The full record is free with an account or through the API .\n\nAbout\n\nTypeface is a marketing orchestration platform that combines brand intelligence, AI agents, and enterprise systems in a governed environment. It helps enterprise marketing teams create personalized, on-brand campaigns while integrating with systems including Salesforce, Microsoft, and Google. The company positions its platform around coordinating creative work and marketing operations so teams can produce content at enterprise scale without losing brand control.\nSummary\nIt lists 201–500 employees. It has raised $265.0M in total across 3 rounds, most recently a $100.0M Series C round in Oct 2025. Investors include Lightspeed Venture Partners, GV and Salesforce Ventures.\nLinkedIn X (Twitter)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6ecab1cc5fc0f97b5cb04ac852344850"
+ }
+}

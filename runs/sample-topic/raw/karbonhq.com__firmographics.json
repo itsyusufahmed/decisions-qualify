@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Karbon",
+  "website": "https://karbonhq.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Karbon",
+   "website": "https://karbonhq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.672,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9896334743086045,
+     "canada": 0.00024349633808342207,
+     "united_kingdom": 0.00016150060211158514,
+     "germany": 6.366123822385006e-05,
+     "france": 4.8901667242338386e-05,
+     "netherlands": 8.232478056873434e-05,
+     "israel": 0.00014895232996199823,
+     "india": 8.444246519815352e-05,
+     "australia": 0.004592025215613906,
+     "singapore": 7.613979089971432e-05,
+     "other": 0.001127452179943284,
+     "unknown": 0.0037376290835485267
+    },
+    "confidence": 0.988691062882114
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0008809417898225914,
+     "51_200": 0.02955953940423879,
+     "201_1000": 0.941412312242461,
+     "1001_plus": 0.0010151217358781608,
+     "unknown": 0.02713208482759926
+    },
+    "confidence": 0.9267653903030761
+   }
+  },
+  "usage": {
+   "input_tokens": 5211,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/karbonhq",
+    "title": "Karbon | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nKarbon’s cover photo\n\nKarbon\n\nSoftware Development\n\nSan Francisco, California 76,055 followers\n\nPractice Management for scaling accounting firms. Your teams, clients, workflow, documents, planning, reporting + more.\n\nSee jobs Follow\n* View all 462 employees\n* Report this company\n\nAbout us\n\nKarbon is the collaborative practice management platform for accounting firms. It brings your team, clients, systems, and data together in one place, significantly improving visibility, efficiency, and connectivity no matter where your people are located.\nWebsite karbonhq.com\nExternal link for Karbon\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2014\nSpecialties Accountants, Growth, Software as a service, Workflow management, Practice management, Scale, Processes, Accounting firms, Task management, Client management, Relationship management, Teams, Visibility, and Efficiency\n\nProducts\n\nKarbon Practice Management\n\nKarbon Practice Management\n\nAccounting Practice Management Software\n\nKarbon is the #1-ranked accounting practice management platform helping firms of all sizes operate smoothly and efficiently. By bringing your team, clients, systems, and data together in one place, you can significantly improve visibility, efficiency, and connectivity across your entire firm. Run your practice smoothly, stay organized and on track, prioritize your clients, and grow your business, without the added challenges of juggling various tools.\n\nLocations\n\n* Primary\nSan Francisco, California 94104, US\nGet directions\n\nEmployees at Karbon\n\n* ### David Yuan David Yuan is an Influencer\n* ### Ian Vacin\n* ### Daniel Gertrudes\n* ### Jamie Gilpin\nSee all employees\n\nUpdates\n\n* \nKarbon\n76,055 followers\n13h\n* Report this post\nIn the latest G2 Fall 2026 Quarterly Report, Karbon received 16 badges across the Workflow Management category."
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/contact-us",
+    "title": "Contact Karbon | Karbon",
+    "excerpts": [
+     "Contact Karbon\n\nOur support and sales teams are available to answer any questions you have. If you're an existing customer, in-app support is also available in the help and feedback section of Karbon.\n\nContact Support\n\nTo speak to the support team, use the following phone numbers\n* US: [+1 415 592 6352](tel:+1 415 592 6352)\n* AU: [+61 27 908 7702](tel:+61 27 908 7702)\n* UK: [+44 20 4600 6764](tel:+44 20 4600 6764)\nPhone support is available 24 hours, 7 days a week.\n\nContact Sales\n\n...\n\nOther Enquiries\n\nPress\npress@karbonhq.com\nPartnerships\npartnerships@karbonhq.com\nLegal & Billing\nbilling@karbonhq.com\nPrivate Equity\npe-inquiries@karbonhq.com\nSales\nsales@karbonhq.com\n548 Market St #45902 San Francisco, California 94104-5401 US\nKarbon on LinkedIn @karbonhq on Facebook @karbonhq on Instagram @karbonhq on YouTube\nLanguage English (US) English (GB) Français (Canada)\nGet it on Google Play Download in the Apple App Store 4.8 stars on G2.com\nWhy Karbon Automation & Efficiency Collaboration & Connectivity Visibility & Control How Karbon Compares Karbon vs Canopy Karbon vs Jetpack Workflow Karbon vs TaxDome Karbon vs FYI Docs Features Client Management Centralized Knowledge Business Analytics Workflow Automation Project Management Email Management Team Collaboration Calendar Integration Client Portal Karbon AI Reporting & Analysis Latest Feature Updates"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/karbon/__beyS1rXZR3BpSILvc-HAz7kQTjFmN8tn4eI99a-kwjs",
+    "title": "Karbon - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website karbonhq.com\nSocial X\nEmail ID *****@karbonhq.com\nKey Metrics\nFounded Year\n2014\nLocation\nSydney, Australia\nStage\nSeries B\nTotal Funding\n$99.8M in 9 rounds\nLatest Funding Round\nSeries B, Sep 18, 2023, $*****\nInvestors\nDFJ & 7 more\nRanked\n1 st among 22 active competitors\nEmployee Count\n457 as on Sep 30, 2026\nInvestment & Acquisitions\nAider\nSimilar Companies\nVisma & 350 more\nView Karbon's full profile\n\nLegal entities associated with Karbon\n\nKarbon is associated with 1 legal entity given below:\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Reports"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/about/",
+    "title": "Enabling Accounting Firms Through Technology & Innovation | Karbon",
+    "excerpts": [
+     "About Karbon the Company\n\nEnabling Accounting Firms Through Technology & Innovation\n\nAt Karbon, we’re inspired by the impact accounting firms have, and we’re driven by a desire to see them succeed. We give them the platform, we give them the support and knowledge, and we champion them.\nMeet the leadership team Explore careers at Karbon\n\nThe Global Leader in Cloud Practice Management Software\n\nWe provide an award-winning, highly collaborative cloud platform that streamlines work and communication, enabling the average accounting firm using Karbon to save 19.9 hours per week, per employee.\nWe have customers in 40 countries and have grown into a globally distributed team with our people based throughout the US, Australia, New Zealand, Canada and the United Kingdom.\nWe are well-funded, ranked #1 on G2, have a fantastic team culture, are growing rapidly, and making a global impact.\nG2 award badge\nFortune Best Small Workplaces award badge\n40K+ accounting professionals using Karbon daily\n7.95M jobs completed by customers in 2025\n40 countries with Karbon customers\n\nKarbon is proud to call the global accounting industry home."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/karbon",
+    "title": "Karbon - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nKarbon company logo\n\nKarbon\n\nUnclaimed\nkarbonhq.com\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n\nFounded Year\n\n2014\n\nStage\n\nSeries B - II | Alive\n\nTotal Raised\n\n$101.5M\n\nLast Raised\n\n$10.5M | 3 yrs ago\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-50 points in the past 30 days\n\nAbout Karbon\n\nKarbon is a practice management platform designed for accounting firms, focusing on visibility, efficiency, and connectivity within the firm. The company offers tools for workflow automation, project management, email management, team collaboration, and client management. Karbon primarily serves the accounting industry, providing solutions for various firm sizes. It was founded in 2014 and is based in San Francisco, California.\n\nHeadquarters Location\n\n548 Market Street Suite 45902\nSan Francisco, California, 94104,\nUnited States\n844-611-1800\nLoading...\nLoading...\n\nResearch containing Karbon\n\nGet data-driven expert analysis from the CB Insights Intelligence Unit.\nCB Insights Intelligence Analysts have mentioned Karbon in 1 CB Insights research brief , most recently on Aug 21, 2026.\nArticle Thumbnail\nAug 21, 2026\nCEO Interview: Record\nView all research\n\n...\n\nKarbon Frequently Asked Questions (FAQ)\n\n* When was Karbon founded?\nKarbon was founded in 2014.\n* Where is Karbon's headquarters?\nKarbon's headquarters is located at 548 Market Street, San Francisco.\n* What is Karbon's latest funding round?\nKarbon's latest funding round is Series B - II.\n* How much did Karbon raise?\nKarbon raised a total of $101.5M."
+    ]
+   },
+   {
+    "url": "https://www.greatplacetowork.com/certified-company/7055869",
+    "title": "Working at Karbon | Great Place To Work®",
+    "excerpts": [
+     "* Certified Companies\nSHARE:\nKarbon\n\nKarbon\n\nUpdated April 2026.\n97%\nEmployees say this is a great place to work\nSHARE:\n\nCompany Overview\n\nAbout The Company\n\nKarbon is the global leader in AI-powered practice management software for accounting firms. We provide an award-winning cloud platform that helps tens of thousands of accounting professionals work more efficiently and collaboratively every day. With customers in 40 countries, we have grown into a globally distributed team across the US, Australia, New Zealand, Canada, the United Kingdom, and the Philippines. We are well-funded, ranked #1 on G2, growing rapidly, and have a people-first culture that is recognized with Great Place To Work® certification and on Fortune magazine's Best Small Workplaces™ List.\nCOMPANY SIZE\n128 U.S.-based Employees (Medium)\nIndustry\nInformation Technology\n\nHQ Location\n\nChicago , IL , US\nCONNECT\n \n\nInterested in a career at Karbon, or just want to know more?\n\nTo discover what sets Karbon apart and explore relevant career opportunities, take a look at their website.\nVisit Their Website\n\nEmployee Demographics\n\nTenure\n\nCompany Culture at Karbon"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/karbon",
+    "title": "Karbon — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Karbon\n\nKarbon\n\nKarbon is a productivity company in San Francisco, United States, founded in 2015. It has raised $86.5M across 3 rounds, most recently a $10.5M Venture Round in September 2023.\nThe Global Leader in Cloud Practice Management Software\nFollow\nSave\nShare Claim or update this profile Report data issue\nProductivity SaaS Workflow Automation\nHeadquarters San Francisco, California\nEmployees 201–500\nFounded 2015\nBusiness Model B2B\nWebsite karbonhq.com\nTotal Funding $86.5M\nLast Round $10.5M Venture Round Sep 2023\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nIndexed holds 3 funding rounds and 2 investors for this company. The full record is free with an account or through the API .\n\nAbout\n\nKarbon provides an award-winning cloud practice management platform that streamlines work and communication for accounting firms. The company says the average firm using Karbon saves about 19.9 hours per week per employee, and that customers in 34 countries include tens of thousands of accounting professionals. Built around collaboration and connected to a growing app ecosystem, Karbon helps firms manage jobs, email, and client work in one system. Its stated vision is to be the vital operating system for accounting firms worldwide.\nSummary\nIt lists 201–500 employees. It has raised $86.5M in total across 3 rounds, most recently a $10.5M Venture Round in Sep 2023. Investors include Tidemark Capital and Five Elms Capital.\nLinkedIn X (Twitter)\n\n...\n\n2 technologies & apps tracked\nEvery product and vendor across these categories, with where each signal came from.\nCloud/Infrastructure ×1 Product & Customer Success ×1\nCreate a free account with 25 free credits every month, no card needed, to unlock the full tech & app stack, funding history, and valuations.\nCreate Free Account\n\nFunding History\n\nData from Indexed.vc · Updated August 24, 2026 · Cite\nVenture Round Series B II Sep 2023\n$10.5M\nSep 2023\nSeries B $\n1 investor 2022\nVenture Round $\n1 investor 2021\n\nSign up to see all 3 events\n\nFunding: Venture Round. Amounts, valuations, and investors where available.\nCreate Free Account\n\nInvestors"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/karbonhq",
+    "title": "Karbon - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Resources Advanced Search\nStart Free Trial Talk With Sales Pricing Log In\nLog In Karbon Growth Score 32 CB Rank 8488 Heat Score 33\nSave Actions\nKarbon is a workstream collaboration platform for growing teams and enterprises to combine emails, discussions, tasks, and workflows.\nFounded obfuscated\nobfuscation Private Venture - Series Unknown San Francisco , California , United States 251-500 karbonhq.com  \nAccounting Document Management Information Technology Payments Productivity Tools Project Management SaaS Task Management\nKarbon\nSection: Overview Actions\nOverview\nKarbon\nTotal Funding obfuscated\nobfuscation\nGrowth Score 32 Heat Score 33 Unlock best-in-class private company insights with Crunchbase Pro\n\n...\n\nGrowth Score - The measure of growth based on company activity, operational metrics, and investments\nGrowth Trend - The change in the growth score over the given time period\nHeat Score - The measure of the market interest, media activity, and Crunchbase profile activity\nHeat Trend - The change in the heat score over the given time period\nLearn More >\n3M 1Y 2Y 5Y 10Y\nSee more interactive data and historical milestones on desktop for the best experience ## About Karbon\nCB Rank 8488\nKarbon is a workstream collaboration platform for growing teams and enterprises to combine emails, discussions, tasks, and workflows.\nFounded obfuscated\nobfuscation Private Venture - Series Unknown San Francisco , California , United States 251-500 karbonhq.com  \nAccounting Document Management Information Technology Payments Productivity Tools Project Management SaaS Task Management ## Funding Rounds\nVenture - Series Unknown obfuscated\nOBF in obfuscated\nobfuscation\nSeries B obfuscated\nOBF in obfuscated\nobfuscation\nDebt Financing obfuscated\nOBF in obfuscated\nobfuscation\nView all 9 rounds ## Key People\n* Photo of Mary Delaney\nMary Delaney: CEO\nPast Role: Broadbean, Chief Executive Officer\n* Photo of John Freeman\nJohn Freeman: Co-founder and CTO ## Details\nLegal Name Karbon, Inc. Also Known As PracticeIQ, Balanced Labs Operating Status Active Company Type For-profit Founders Brendan Roberts , Ian Vacin , John Freeman , Stuart McLeod\nAbout the Company\nKarbon, a global leader in AI-powered practice management software for accounting firms, provides an award-winning, collaborative cloud platform focused on accelerating firms’ top and bottom line growth. Karbon drives unprecedented value for its customers evidenced by its #1 ranking on G2 and customer-reported savings of 19.9 hours per week per employee. Founded in 2014, Karbon has customers in 40 countries with employees across US, Australia, New Zealand, Canada and the United Kingdom. Karbon is well-funded and backed by Tidemark and Five Elms.\nRead More\nPhone Number (844) 611-1800 Contact Email press@karbonhq.com Hub Tags Pledge 1% Predictions & Insights\n\n...\n\n* Search 7M+ private companies\nTry Pro Free People\nView Profiles & Contacts\nHeadcount 251-500 Employee Profiles 23 Board Members and Advisors 1 Contacts 138 ## Employee Profiles\n* Photo of Mary Delaney\nMary Delaney CEO\n* Photo of John Freeman\nJohn Freeman Co-founder and CTO\n* Photo of Ian Vacin\nIan Vacin Chief Customer Officer and Co-founder\n* Photo of Sara Goepel\nSara Goepel Chief Product Officer\nView All ## Board Members and Advisors\n* Photo of Ian Vacin\nIan Vacin Board Member Jan 2021\nView All News\n\nNews and Press\n\n...\n\nSub-Organizations\n\nNumber of Sub-Orgs 1\nWhich industries do these Sub-Organization operate in? Show\nAider International Ltd Logo\nAider International Ltd Subsidiary Frequently Asked Questions\nWhere is Karbon 's headquarters? Karbon is located in San Francisco , California , United States . Who invested in Karbon ? Karbon has 8 investors including Five Elms Capital and Tidemark . When was the last funding round for Karbon ? Karbon closed its last funding round on obfuscated\nobfuscation from a Venture - Series Unknown round. Who are Karbon 's competitors? Alternatives and possible competitors to Karbon may include Navan , Fieldguide , and Rillet . How much funding has Karbon raised to date? Karbon has raised obfuscated\nobfuscation .\nWho We Are"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/karbon_1",
+    "title": "Karbon company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Karbon\n\nSave\nCloud practice management software for accounting firms.\nHQ location\nSan Francisco, United States\nWebsite\nkarbonhq.com\nLaunch date\nJun 2014\nEmployees\n201-500people\nEnterprise value\n$264—396m\nJobs\nView job openings\nRecent deals\n* Aider International\ntwitter.com/karbonhq facebook.com/karbonhq linkedin.com/company/karbonhq/ apps.apple.com/app/id1445496943 play.google.com/store/apps/details?id=com.karbonhq.mobile.app\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* enterprise software\n* accounting\n* productivity tools\n* project management\nOverview Similar companies Investments (1) People\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Oct 2014 | * Stuart McLeod\n\n...\n\n* R&D budget | 0000 | 0000 | 0000 | 0000\nSource: Dealroom estimates\nSign in to unlock notes & more\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about Karbon\nMade with AI Edit\nKarbon provides cloud-based practice management software for accounting firms, combining workflow management with team and client communication. Its tools cover task scheduling, shared email, client portals, document management, time tracking, billing and payments. It serves small accounting firms through to large practices, selling per-user monthly and annual subscriptions alongside custom-priced enterprise plans.\nKeywords: accounting practice management, accounting firms, cloud software, software as a service, workflow automation, task management, email management, team collaboration, client management, client portals, document management, time tracking, budget reporting, billing, payment processing, capacity planning, engagement letters, recurring billing, client reminders, subscription software\nKey People\nThis is a premium feature\nUnlock Premium access to view key people\nBook a Demo\nHeadcount\nThis is a premium feature\nUnlock Premium access to view detailed headcount data, with breakdowns by department and location.\nBook a Demo\nTraffic\nThis is a premium feature\nUnlock Premium access to view detailed information about web visits and app downloads.\nBook a Demo\n\nTech stack\n\nTech stack Learn more about the technologies and tools that this company uses.\nBook a Demo\nInvestments by Karbon\nEdit\nAider International\nAider International\nACQUISITIONby KarbonSep 2025\n\nDealroom Ask AI"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/karbon",
+    "title": "Karbon | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nKarbon logo\n\nKarbon\n\n306 people · 35 jobs\nFollow\nKarbon provides a truly collaborative platform for accounting firms to manage workflows, communicate with teams and deliver exceptional client work.\nIndustries\nSoftware\nHeadquarters\nSausalito, United States\nEmployees\n51-200\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nHiring!\nMary Delaney\nChief Executive Officer 219\nMary Delaney\nCollapse\nIan Vacin\nFounder & Chief Partnerships Officer 2\nJohn Freeman\nCTO & Co-Founder 0\nSara Goepel\nChief Product Officer 22\nJourdan Pym\nVP, People & Places 2\nElizabeth Blass\nChief Customer Officer 68\nBrett Miller\nChief Financial Officer 5\nJoe Carufe\nFractional Executive 0\nMR\nMarlil Razo\nChief Of Staff 0\nBetsy Heflin\nVP Of Sales 42\nJourdan P.\n\n...\n\nTeams\n\nSales Operations\n\n43people ·0jobs\nKW\n39 ### Software Development\n32people ·0jobs\n28 ### Customer Success\n18people ·0jobs\n14 ### Customer Success Team\n15people ·0jobs\nGD\n11 ### Product Management\n15people ·0jobs\nRP\n11 ### Business Development\n11people ·0jobs\nRF\nNO\n7\nExpand (49)\n\nOffices\n\n* San Francisco\n7 people · 0 jobs\nMV\nDY\n3\n* HQ\n0 people · 0 jobs\nCompany\nAbout Contact Blog\nBusiness\nSolutions Trust Pricing\nDirectory\nCompanies People\nFeatures\nEmployer Branding Professional Networking Job Discovery\nSocial"
+    ]
+   }
+  ],
+  "decision_id": "decisions_8ea386495d05a9ffa0a2a20c7046f86a"
+ }
+}

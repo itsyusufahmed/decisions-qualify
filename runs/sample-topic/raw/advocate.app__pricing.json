@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Advocate Technologies",
+  "website": "https://advocate.app",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Advocate Technologies",
+   "website": "https://advocate.app",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.578,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9998207269084974
+   }
+  },
+  "usage": {
+   "input_tokens": 2393,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.advocate.app/pricing",
+    "title": "Insurance Software Pricing and Free Trial | Advocate",
+    "excerpts": [
+     "Pricing\n\nPlans and pricing\n\nSign up today for a free 14 day Premium trial .\nFree\n$0\nFree forever\nSelect plan\nChoose Free if you:\n* • want better coverage reviews than ChatGPT or Claude\n\n...\n\n* • need custom coverage assessments maintained by our experts\n* • want to outsource coverage reviews and compliance ops\n* • need enterprise onboarding, API, support, and workflows\nKey features\n\n...\n\nCompare all features\n\nEvery capability across the five plans, side by side.\n* Plans | Most popular Free $0 Annual commitment Select plan | Most popular Starter $49 /seat/mo Annual commitment Select plan | Most popular Professional $375 /seat/mo Annual commitment Select plan | Most popular Premium $995 /seat/mo Annual commitment Select plan | Most popular Enterprise Custom Annual commitment Book demo\n\n...\n\nStarter is available monthly at $75 or annually at $49 per seat per month. Professional and Premium are billed as an annual commitment, and the free plan has no billing at all. What is in Enterprise?"
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/legal/terms",
+    "title": "Terms & Conditions | Advocate",
+    "excerpts": [
+     "“Order Form ” means an ordering document for the Services, including an online registration page. The Order Form is incorporated into and made part of the Agreement.\n1.11. “ Permitted User ” means an employee, consultant or advisor of a Customer who Customer authorizes to access and use the Services.\n\n...\n\nAdvocate may offer one or more plans, including subscription-based plans and usage-based (pay-as-you-go) plans each with different available features, functionalities or pricing structures (each, a “ Plan ”). The fees for each Plan are currently as set forth on our website at https://www.advocate.app/pricing. Advocate reserves the right to change our available Plans, or the fees for a Plan, at any time provided that any such changes to a subscription-based Plan will only apply on a go-forward basis to any renewal of your subscription. For a subscription-based Plan, we will charge your credit card as of the date you enroll in the Plan for the monthly amount associated with the Plan. Any use of the Services in excess of the usage limits set forth in a Plan will be billed in arrears."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/about",
+    "title": "About Advocate — Commercial Insurance Intelligence",
+    "excerpts": [
+     "About Advocate\n\nTransparency for commercial insurance.\n\nCommercial insurance moves trillions of dollars, but professionals are still asked to make decisions without seeing price, coverage, or risk clearly. We're building the standards, AI agents, and market data that change that.\nThe Advocate team\nOur mission\n\nOur mission is transparency.\n\nCommercial insurance is one of the largest and most consequential markets in the economy, yet the people working inside it are forced to make decisions in the dark. Pricing is opaque. Coverage is buried inside documents written for lawyers. Benchmarks, when they exist, are private. Advocate's mission is to bring real transparency to this market — and to put it in the hands of the professionals who run it.\nWe're defining what it means to organize an insurance policy as data. We build the evals, models, and standards that turn complex policy documents into something measurable, comparable, and benchmarkable across the industry."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/blog/advocate-raises-18-million-commercial-insurance-benchmarks",
+    "title": "Advocate raises $18 million to bring pricing and coverage benchmarks to commercial insurance | Advocate",
+    "excerpts": [
+     "* Dealroom placed the round in roughly the 99th percentile of all US seed rounds on record.\nNew York, NY, August 4, 2026: Advocate Technologies announced its public launch after operating in stealth since 2020, alongside $18 million in seed funding from Vestigo Ventures, Brewer Lane, MetaProp, and select family offices.\n$18M Seed round\n$7.3B Premium in the dataset\n70,000+ Policies organized\n$1.3T CRE assets tracked\nBacked by Vestigo Ventures, Brewer Lane Ventures and MetaProp\n\nEvery major market has a price except this one\n\nEvery stock, bond, and derivative traded in global markets has a discoverable price. Commercial insurance does not.\nA single commercial policy can run past 200 pages, with limits, exclusions, endorsements, and carrier ratings that make a surface level premium comparison misleading."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/advocate-technologies-emerges-from-stealth-with-commercial-insurance-industrys-first-standardized-pricing-and-coverage-benchmarks-302841706.html",
+    "title": "Advocate Technologies Emerges From Stealth with Commercial Insurance Industry's First Standardized Pricing and Coverage Benchmarks",
+    "excerpts": [
+     "Advocate Technologies\nAug 04, 2026, 09:03 ET\n\nShare this article\n\n     \nShare this article\n* * * * *\nData Network Draws on $7.3 Billion in Real-World Premiums Across 70,000 Policies to Bring Price and Coverage Transparency to a Trillion Dollar Market\nNEW YORK , Aug. 4, 2026 /PRNewswire/ -- Advocate Technologies , the commercial insurance benchmarking platform, today announced its public launch after operating in stealth since 2020. The company has raised $18 million in seed funding from Vestigo Ventures, Brewer Lane, MetaProp, and select family offices, and is introducing the industry's first"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/advocate",
+    "title": "Advocate — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nCommercial insurance data analysis and benchmarking platform.\nNew York City, United States Founded 2020\n\nAbout Advocate\n\nAdvocate Technologies is an insurance intelligence platform for commercial real estate lenders and brokers. The company replaces manual insurance review and compliance processes with software paired with an expert services team, automating coverage reviews, gap detection, borrower insurance compliance validation, and real-time pricing benchmarks. Advocate aggregates insurance data into a terminal-like interface, enabling lenders to identify at-risk renewals, build data-driven proposals, and manage portfolio-level compliance across agency loan programs including Freddie Mac, Fannie Mae, HUD, and SBA. Founded in 2020 and headquartered in New York, the company serves commercial real estate lenders, banks, and brokers across the United States."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/contact",
+    "title": "Contact Advocate: Sales, Support and Partnerships",
+    "excerpts": [
+     "Contact\n\nWe’re here to help.\n\nConnect with our sales and support teams for demos, onboarding assistance, or product inquiries. We typically reply within one business day.\nTrusted by leading commercial insurance teams\nKeyBank\nGreystone\nMerchants Bank\nArbor\nHUB\nDwight Capital\nTruist\nPGIM\nPK AirFinance\n\nSend us a message\n\nFull name *\nWork email *\nOrganization\nWhat can we help with? *\nHow can we help? * 0/4000\nSend message\nAdvocate — commercial insurance market terminal\nFollow us on\n* LinkedIn\n* X\n* Instagram\n* YouTube\n* Spotify\n* Apple Podcasts\n© 2026 Advocate. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/solutions/outsourcing",
+    "title": "Insurance Outsourcing for Brokers and Servicers | Advocate",
+    "excerpts": [
+     "Outsourcing\n\nOutsource insurance operations without losing control.\n\nExperienced insurance professionals plus the platform. Insurance operations outsourcing with the data layer built in.\nStart free trial Book demo\nWhat you can outsource\n\nHand over the process, keep the visibility.\n\nWhole processes, or the overflow your team cannot absorb.\n* \n\nCOI review and tracking\n\nCertificates checked, chased, and kept current at portfolio scale.\n* \n\nPolicy servicing and renewals\n\nRecurring servicing and renewal processing handled end to end.\n*\n\n...\n\nExceptions and issue resolution\n\nCommunication and judgment calls managed by named professionals.\n* \n\nSpecialized programs\n\nComplex or specialized insurance programs supported with technical expertise.\nTechnology plus judgment\n\nHire our insurance consultants for risk decisions."
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/",
+    "title": "Insurance Software & Market Terminal for Brokers | Advocate",
+    "excerpts": [
+     "* 02 Policy gaps\n* 03 Case compliance\n* 04 Pricing comps\n* 05 At-risk renewals\nPeril heatmap\nPeril heatmap Policy gaps Case compliance Pricing comps At-risk renewals\nPeril heatmap Policy gaps Case compliance Pricing comps At-risk renewals\nCarrier appetite & pricing\n\nThe data network powering benchmarks\n\nAccess real-time carrier appetite and pricing data built on a growing commercial insurance data network that benchmarks transactions and coverage.\n71,117 Policies organized\n615 Coverage profiles\n21 Industries\n5,633 Carriers\n$7.3B Premium + $0.000M today\nComparable analysis\nAdvocate comparable analysis explorer\nCoverage gap analysis\n\nGap analysis for any complex risk\n\n...\n\nClients expect more than a coverage summary.\n* Premium by policy, benchmarked to market pricing\n* Proposal editor with the document outline open\n* Coverage benchmarked to a published market standard"
+    ]
+   },
+   {
+    "url": "https://www.advocate.app/for/loan-servicers",
+    "title": "Software for Commercial Loan Servicers | Advocate",
+    "excerpts": [
+     "For commercial loan servicers\n\nBorrower insurance compliance,\n\non autopilot\nReview borrower policies against complex lender requirements autonomously. Audit-ready at scale, bring efficiency to your servicing organization.\nStart free trial Book demo\n97% Automation accuracy rate\n7,633 Policies processed · Last 30 days\n16 hrs Saved per week per person\nEvidence of insurance review\n\nEvery evidence document,\n\nreviewed in minutes.\nPolicies, binders, and certificates extracted and read against lender requirements on arrival.\nPolicy Organizer\n* 1 Drop your policy documents, certificates, and supporting files\n* 2 Select a risk profile from coverage library\n* 3 Advocate’s agent extracts and analyzes everything for you\n* 4 Receive your loan gap analysis in minutes\nDrop your policy documents, certificates, and supporting files\nBorrower insurance compliance\n\nEvery loan graded.\n\nEvery exception flagged."
+    ]
+   }
+  ],
+  "decision_id": "decisions_7dcb66ea7c0016f318590232f6b8c34e"
+ }
+}

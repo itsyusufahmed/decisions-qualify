@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Ethos",
+  "website": "https://askethos.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Ethos",
+   "website": "https://askethos.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6947049219062768
+   }
+  },
+  "usage": {
+   "input_tokens": 4948,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://evals.askethos.com/pricing",
+    "title": "Pricing · Ethos Evals",
+    "excerpts": [
+     "Evals\nBenchmarks MCP Pricing Log in\nRequest invite\nPricing\n\nSimple pricing. No subscription.\n\nPay for what each eval uses, and see an estimate before it runs.\n$0\nPlatform fee\nNo seats, no minimum\n+\n30%\non top of model token cost\nThe model under test and LLM grading\n+\nCompute\nsandboxes for agentic benchmarks\nCharged per task, for what it uses\nRequest an invite → Running at lab scale? Talk to us →\n\nQuestions\n\nCan I set a max spend on evals?\nYes. Set a max spend when you launch an eval. As soon as its charges reach that amount, the eval stops, including any tasks still running. What happens if I run out of credits and my eval is running?\nThe eval pauses: no new tasks start, and tasks already running finish and are charged, so your balance can dip slightly below zero. We email your organisation’s owners and admins. Once you add enough credit to cover its next tasks, the eval carries on where it left off. If it stays paused for more than 24 hours it stops, and you can resume it from the unfinished tasks once you have enough credit. Turn on auto top-up in Billing to avoid pauses. Can I use my own OpenRouter key?\nYes. Add it in Settings and OpenRouter bills you directly for the model under test, with our 30% margin charged as usual through credits.\n© 2026 Ethos. All rights reserved.\nBenchmarks Pricing MCP server llms.txt Privacy Policy Terms of Use Contact"
+    ]
+   },
+   {
+    "url": "https://askethos.com/",
+    "title": "Ethos",
+    "excerpts": [
+     "We make you irreplaceable.\n\nCompanies are looking for experts with your background. Get matched to paid consulting, advisory calls, and research projects.\nGet matched to opportunities\nETHOS · Member\nVerified Ethos Expert\nVerified Ethos Expert\n“I've worked with AskEthos over the last few months and they have been great — excellent quality of work and great team.”\n\n...\n\nCompanies pay top dollar for insights from practitioners like you. Ethos connects you to opportunities that match your background.\nConsulting\n\nGet matched to paid consulting projects\n\nCompanies need expert opinions on market trends, technology decisions, and competitive strategy. Get matched based on your actual experience, not just keywords.\n“I had no idea companies would pay $500/hr for my perspective on cloud infrastructure.”\nExplore consulting\nEthos\nNew Opportunity Match\n\n...\n\nTake 30-60 minute calls with research firms, investors, and companies exploring your domain. Set your own rate and availability.\n“I do 2-3 calls a week. It's become a meaningful second income stream.”\nSee advisory opportunities\nEthos\n\nThis Week\n\nAdvisory Calls\n$1,450 earned\nMon\n10:00am\nFinTech Due Diligence\nMeridian Partners · 30 min\n$400\nWed\n2:00pm\nAI Product Strategy\nVertex Ventures · 45 min\n$600\nNew\nFri\n11:00am\nMarketplace Dynamics\nAnchor Capital · 30 min\n$450 Accept\n3 calls this week Set your availability →\nResearch\n\n...\n\nCloud Infrastructure · Distributed Systems\n94\nExpert Score\n↑ 12\n12\nCompleted\nengagements\n4.9\nRating\n★\nRecent Activity\nInbound request from Series B AI startup\n2h ago\nPayment received: $800 advisory call\n1d ago\nProfile viewed by Sequoia Capital\n2d ago\nEarned this quarter\n$8,400\n\nYour next opportunity is waiting\n\nJoin thousands of experts earning from their knowledge.\nGet matched to opportunities\nEthos is always free to use.\n© 2026 Ethos. All rights reserved.\nHome Privacy Policy Terms of Use Expert Terms Cookie preferences\nFind people Find opportunities\nEthos - Human intelligence, on-demand"
+    ]
+   },
+   {
+    "url": "https://www.askethos.com/experts",
+    "title": "Ethos | One Profile, Infinite Opportunities.",
+    "excerpts": [
+     "About\nPricing\nFor Experts\nLogo\nBook a demo\nGet Started\nSPOTLIGHT Why General Catalyst Invested in Ethos\nSPOTLIGHT Ethos raises from General Catalyst\n\nOne Profile. Infinite Opportunities.\n\nThe world needs your expertise. Let them come to you.\nApp Visual\n\nExpert Calls\n\nShare industry insights on 30-60 minute calls to help leading investment firms and corporate clients make critical business decisions.\n\nExpert Calls\n\nShare industry insights on 30-60 minute calls to help leading investment firms and corporate clients make critical business decisions.\n\nMarket Research\n\nShare regular insights through surveys and AI voice calls to help companies develop new products and enter new markets.\n\nMarket Research\n\nShare regular insights through surveys and AI voice calls to help companies develop new products and enter new markets.\n\nAI Training\n\nTrain the next generation of frontier AI models to produce top quality work in your area of expertise.\n\nAI Training\n\nTrain the next generation of frontier AI models to produce top quality work in your area of expertise.\n\nFull-Time Roles\n\nDiscreetly match to exclusive job opportunities through our selective network of executive recruiters.\n\nFull-Time Roles\n\nDiscreetly match to exclusive job opportunities through our selective network of executive recruiters.\n\nAll it takes is one conversation.\n\nCreate your intelligent profile.\n\n...\n\nFeature 3\n\n+$12,688\n\nFeature 3\n\n+$12,688\n\nScale up your side income.\n\nEarn hundreds of dollars an hour with paid consultations for large corporate clients and AI training opportunities with frontier AI labs, all in your spare time.\n\nNo more scheduling. Take calls at your own time.\n\nNever bother with scheduling again. Hop on a call with our AI voice agent whenever convenient for you, directly from your email, web browser or WhatsApp.\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nLogo\nFeature 1\n\nNo more forms. Ethos remembers your expertise.\n\nEverytime you tell Ethos about an area of expertise, Ethos remembers. You won't have to fill in endless screening forms ever again.\n\nLoved by clients and experts alike.\n\nWe've built the first AI experts actually want to talk to.\n* \"The AI felt so natural… the conversation felt genuine and not scripted...\"\nMarco Tavares\n* \"I guess the future has truly arrived.\"\nNina Vasseur\nNina Vasseur\n* \"Incredibly convenient and easy to use. I would definitely like to participate again.\"\nAbigail Gedrich\nAbigail Gedrich\n* “I didn’t realize how much I needed this product until I started using it. It’s so well-made and easy to use, and it saves me so much time and effort.”\nJames Rowan\nJames Rowan"
+    ]
+   },
+   {
+    "url": "https://www.aiworkexpert.com/blog/is-ethos-legit",
+    "title": "Ethos Review 2026: Is Ethos Legit? Pay & Risks · AI Work Expert",
+    "excerpts": [
+     "15. Common questions\nShort answer: yes, Ethos looks legitimate. It is a London expert network run by Ethos Artificial Intelligence Limited, backed by a $22.75 million Series A led by a16z, and it pays professionals for AI-training projects and paid expert calls. Nothing we found points to a scam.\nThis Ethos review also covers the catches: there is no public rate card, joining does not mean you will get work, and payment terms are set project by project. It suits experienced professionals (roughly four or more years in a field) who want occasional, well-paid side work, not a steady income.\nWhether it is worth your time depends on your seniority, your field and how patient you are with silence after onboarding. Our Ethos platform page keeps the core details in one place; below, every fact links to where we found it, and dollar figures carry an INR conversion at ₹94.1997 per USD (RBI reference rate, 13 Nov 2026).\n\nQuick facts\n\n* Item | What we found\n* Pay as published | No rate card. Ethos-posted AI-training listings we opened state $70–$100/hr (₹6,594 to ₹9,420), up to 20 hours a week. Checked 15 Nov 2026\n* How pay works | Rate or total fee agreed in writing before each project (Expert Terms, 14 Aug 2026)\n* Payout schedule and method | Agreed per project: a cycle such as weekly or monthly, or at completion; paid via a processor Ethos names. Invoices due within 3 days of finishing (Expert Terms)\n* Difficulty | Medium to join, hard to get matched (our view): AI voice interview, ID and selfie check, then selection by AI tools plus human review\n* India access | Some listings are tagged India and fully remote; Ethos decides which countries it pays to and publishes no list (Expert Terms)\n* Referral | No referral programme in the Expert Terms; no published cash bonus found\n* Stage and funding | Founded 2024; $22.75M (about ₹214 crore) Series A led by a16z, May 2026; 8 staff at the time (TechCrunch)\n* Worker sentiment | Trustpilot 4.5 out of 5 from 520 reviews, checked 15 Nov 2026\n\n...\n\n* Last verified | 15 Nov 2026\n\nWhat Ethos is and who runs it\n\n...\n\nHow to join Ethos\n\n* Start on the official site. Go to askethos.com (it redirects to agent.askethos.com) or apply through an Ethos listing. Many people also get an invite on LinkedIn; check that any link lands on askethos.com.\n* Do the AI voice interview. You talk through your experience with a voice agent that works through a set of curated questions. This replaces the usual CV form and builds your profile.\n* Verify your identity. The Expert Terms say Ethos may ask for a government photo ID and a live selfie, with a facial check, and may screen you against sanctions and watchlists.\n\n...\n\nThe terms are governed by English law, disputes go to binding arbitration under London Court of International Arbitration rules, and class actions are waived. That is costly for an individual abroad, so keep written records of every agreed rate and invoice.\nYour data is the price of entry. The voice interview, ID, selfie and public profiles all feed Ethos's matching.\n\n...\n\nScam safety: how to spot fake Ethos offers\n\n...\n\n* Never pay to work. The Expert Terms list no fee payable by experts. A request for a training, activation or equipment fee is not Ethos.\n* Verify ID only inside the platform. Do any ID and selfie check only inside the askethos.com sign-up flow, never by email attachment or WhatsApp.\n\n...\n\nCommon questions\n\nIs Ethos a scam?\n\nWe found no evidence of one. Ethos names its UK operating company, publishes expert terms, lists no fee for experts in its terms and raised a $22.75 million Series A led by a16z. Complaints focus on thin work and slow support, and some reviewers report delayed payments.\n\nHow much does Ethos pay per hour?\n\nEthos publishes no rate card. Its own AI-training listings stated $70–$100 an hour (₹6,594 to ₹9,420) when we checked on 15 November 2026, for 5 to 20 hours a week. Your rate is confirmed in writing before each project.\n\nWhen and how does Ethos pay?\n\nIt depends on the project. The Expert Terms say payment usually follows an agreed cycle, such as weekly or monthly, or comes at completion, through a processor Ethos names. Submit invoices within three days of finishing.\n\nCan I work for Ethos from India?\n\n...\n\nIs the Ethos on ethos.com the same company?\n\nNo. Ethos.com is a US company that sells life insurance online. The expert network lives at askethos.com, and its operator is Ethos Artificial Intelligence Limited in London.\n\nDoes Ethos have a referral programme?\n\nIts Expert Terms do not mention one, and we found no published cash referral bonus as of 15 November 2026. Be wary of anyone promising referral payouts for Ethos sign-ups.\nAI Work Expert is an independent publisher. We do not hire anyone or pay anyone, and nothing here is financial or legal advice. Pay figures are what each Ethos listing states; company figures are what each source states as of 15 November 2026. INR at ₹94.1997 per USD (RBI reference rate, 13 Nov 2026). Platforms change terms often."
+    ]
+   },
+   {
+    "url": "https://app.askethos.com/",
+    "title": "Ethos - Human intelligence, on-demand",
+    "excerpts": [
+     "Companies are looking for experts with your background. Get matched to paid consulting, advisory calls, and research projects.\nGet matched to opportunities\nETHOS · Member\nVerified Ethos Expert\nVerified Ethos Expert\n“I've worked with AskEthos over the last few months and they have been great — excellent quality of work and great team.”\nFeatured Opportunity\nExpert Consultant\n$275/hr · weekly\nFeatured Opportunity\nAdvisory Call\n$300/hr · 60 min\nInbound Request\nProject Lead\n$300/hr · 4-week project\n\nYour expertise has value beyond your day job\n\nCompanies pay top dollar for insights from practitioners like you. Ethos connects you to opportunities that match your background.\nConsulting\n\n...\n\nTake 30-60 minute calls with research firms, investors, and companies exploring your domain. Set your own rate and availability.\n“I do 2-3 calls a week. It's become a meaningful second income stream.”\nSee advisory opportunities\nEthos\n\nThis Week\n\nAdvisory Calls\n$1,450 earned\nMon\n10:00am\nFinTech Due Diligence\nMeridian Partners · 30 min\n$400\nWed\n2:00pm\nAI Product Strategy\nVertex Ventures · 45 min\n$600\nNew\nFri\n11:00am\nMarketplace Dynamics\nAnchor Capital · 30 min\n$450 Accept\n3 calls this week Set your availability →\nResearch\n\n...\n\nCloud Infrastructure · Distributed Systems\n94\nExpert Score\n↑ 12\n12\nCompleted\nengagements\n4.9\nRating\n★\nRecent Activity\nInbound request from Series B AI startup\n2h ago\nPayment received: $800 advisory call\n1d ago\nProfile viewed by Sequoia Capital\n2d ago\nEarned this quarter\n$8,400\n\nYour next opportunity is waiting\n\nJoin thousands of experts earning from their knowledge.\nGet matched to opportunities\nEthos is always free to use.\n© 2026 Ethos. All rights reserved.\nHome Privacy Policy Terms of Use Expert Terms Cookie preferences\nFind people Find opportunities\nEthos - Human intelligence, on-demand"
+    ]
+   },
+   {
+    "url": "https://www.recruiting.askethos.com/",
+    "title": "Ethos Recruiting | Expert-Led Talent Network",
+    "excerpts": [
+     "title: \"Ethos Recruiting | Expert-Led Talent Network\" description: Access exceptional candidates through Ethos, the expert-led recruiting network for full-time, part-time, and specialist hiring. published: \"Aug 25, 2026, 11:31 AM UTC\"\n\nEthos raises $23m led by a16z and crosses 200,000 members · Learn more ->\nWe just raised $23M led by a16z\n\nRecruit from the world’s fastest growing expert network\n\nGet applications from over 220,000 pre-screened professionals - or have them refer top talent they can vouch for.Post your roles\nCOMPANIES HIRING WITH ETHOS\nElm Labs, Kendal.ai, Built for growing teams, AD, AI Engineer · Ethos\nNew application from Andrey!\n557\ncandidates hired since January 2026\n\nEthos matches expertise with opportunity.\n\n...\n\nHow it works\n\n01\nPost your open roles in 30 seconds\nJust paste your LinkedIn company page, or your career website page - we'll do the rest.\n02\nGet applications and referrals\nDirect applications and vouched referrals land in one place.\n03\nPay only when you hire\nNo subscription. 100% refund if the candidate does not stay.\n\nPost your roles in 2 minutes.\n\nFree posting with no upfront risk. Pay only when you hire.Post your roles\nethos Recruiting\nProduct\nFor recruiters\nFor experts\nFor companies\nCompany\nAbout Ethos\nMembers\nHow it works\nPost your roles\n© ethos 2026\nPlatform Terms\nPrivacy policy\nYour privacy choices"
+    ]
+   },
+   {
+    "url": "https://agent.askethos.com/",
+    "title": "Ethos",
+    "excerpts": [
+     "Cloud Infrastructure · Distributed Systems\n94\nExpert Score\n↑ 12\n12\nCompleted\nengagements\n4.9\nRating\n★\nRecent Activity\nInbound request from Series B AI startup\n2h ago\nPayment received: $800 advisory call\n1d ago\nProfile viewed by Sequoia Capital\n2d ago\nEarned this quarter\n$8,400\n\nYour next opportunity is waiting\n\nJoin thousands of experts earning from their knowledge.\nGet matched to opportunities\nEthos is always free to use.\n© 2026 Ethos. All rights reserved.\nHome Privacy Policy Terms of Use Expert Terms Cookie preferences\nFind people Find opportunities\nEthos - Human intelligence, on-demand"
+    ]
+   },
+   {
+    "url": "https://www.askethos.com/press",
+    "title": "Ethos - Human intelligence, on-demand",
+    "excerpts": [
+     "TechCorp · Remote · 2-week engagement\n94% match\nRate\n$500 /hr\nDuration\n2 weeks\nEst. Total\n$8,000\nAccept Opportunity\nAdvisory\n\nJoin advisory calls on your schedule\n\nTake 30-60 minute calls with research firms, investors, and companies exploring your domain. Set your own rate and availability.\n“I do 2-3 calls a week. It's become a meaningful second income stream.”\nSee advisory opportunities\nEthos\n\nThis Week\n\nAdvisory Calls\n$1,450 earned\nMon\n10:00am\nFinTech Due Diligence\nMeridian Partners · 30 min\n$400\nWed\n2:00pm\nAI Product Strategy\nVertex Ventures · 45 min\n$600\nNew\nFri\n11:00am\nMarketplace Dynamics\nAnchor Capital · 30 min\n$450 Accept\n3 calls this week Set your availability →\nResearch"
+    ]
+   },
+   {
+    "url": "https://www.askethos.com/blog/press",
+    "title": "Ethos - Reach people, not leads",
+    "excerpts": [
+     "ethos\nBook a demo Try Ethos\n\nExperts are lost in the noise.\n\nYou have years of hard-won knowledge. Ethos surfaces your expertise to the companies that need it most.\nBacked by General Catalyst\n\nExpert\n\nConsulting\nFind me an ML engineer with healthcare experience\n\nAdvisory\n\nCalls\nI need a senior developer experienced with distributed systems\n\nResearch\n\n...\n\nSarah Chen\n\nStaff ML Engineer at Stripe\nClaim your expert profile\nethos\nMember since Mar 2026\nEthos\nJoin thousands of experts earning from their knowledge\n\nYour expertise has value beyond your day job\n\nCompanies pay top dollar for insights from practitioners like you. Ethos connects you to opportunities that match your background.\nConsulting\n\nGet matched to paid consulting projects\n\nCompanies need expert opinions on market trends, technology decisions, and competitive strategy. Get matched based on your actual experience, not just keywords.\n“I had no idea companies would pay $500/hr for my perspective on cloud infrastructure.”\nExplore consulting\nEthos\nWho should I talk to at Shopify about enterprise pricing tools?\nKaz Nejatian\nKaz Nejatian\nVP, Product & COO at Shopify\nOversees commerce platform\nGlen Coates\nGlen Coates\nVP, Product at Shopify\nLeads merchant tools\nHarley Finkelstein\nHarley Finkelstein\nPresident at Shopify\nEnterprise partnerships\nAdvisory"
+    ]
+   },
+   {
+    "url": "https://askethos.com/compliance",
+    "title": "Ethos - Human intelligence, on-demand",
+    "excerpts": [
+     "With your permission, we use analytics and performance cookies to improve your experience by helping us understand how the site is used, remember your preferences, and support our marketing. You can read more about cookies and how we process your data in our privacy policy .\nReject Accept\nethos\nFeatured opportunities Try Ethos\n\nWe make you irreplaceable.\n\nCompanies are looking for experts with your background. Get matched to paid consulting, advisory calls, and research projects.\nGet matched to opportunities\nETHOS · Member\nRhoades Willoughby\nRhoades Willoughby\nVerified Ethos Expert\n“I've worked with AskEthos over the last few months and they have been great — excellent quality of work and great team.”\nFeatured Opportunity Medical Expert ($110/hr up to $2.2k per week)\nFeatured Opportunity Legal Expert ($225/hr up to $4.5k/week)\nFeatured Opportunity Expert Opportunity - Senior Office / Administrative Services Manager ($75/hr, up to $1.5k/week)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_461bd1e05a3894b0c3e73e09eea5d15b"
+ }
+}

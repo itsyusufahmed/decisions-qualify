@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Obsidian",
+  "website": "https://obsidiansecurity.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Obsidian",
+   "website": "https://obsidiansecurity.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.491,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9937901121065523
+   }
+  },
+  "usage": {
+   "input_tokens": 2870,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://obsidiansecurity.com/blog/obsidian-security-and-privacy-compliance-journey",
+    "title": "Obsidian’s Security and Privacy Compliance Journey",
+    "excerpts": [
+     "In 2019, Obsidian first completed our SOC 2 Type 2 assessment and received the first of many flawless reports. Just last month, we followed this up with ISO 27001 and ISO 27701 certifications for security and privacy along with our Microsoft Supplier Security and Privacy Assurance (SSPA) assessment.\n\n...\n\n‍\n\nSOC 2\n\nSOC 2 for Service Organizations is the collective set of criteria developed by the American Institute of CPAs which defines security standards for Service Organizations. These standards cover best practices in security, availability, processing integrity, and confidentiality which are known collectively as trust services criteria. In addition, SOC 2 is broken down into two types of reports: Type 1 and Type 2.\nThe Type 1 report describes the service that is offered and defines the sets of controls that map to the trust services criteria."
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/news/obsidian-security-achieves-iso-iec-42001-2023-certification-for-ai-governance",
+    "title": "Obsidian Security Achieves ISO/IEC 42001:2023 Certification for AI Governance",
+    "excerpts": [
+     "❮ Back to news and press\nPress Releases\n\nObsidian Security Achieves ISO/IEC 42001:2023 Certification for AI Governance\n\nNew Certification Reflects Company’s Commitment to Responsible AI Development\nPublished:\nFebruary 24, 2026\n2 min read\nPALO ALTO, CA – February 24, 2026 – Obsidian Security, leader in SaaS security, today announced that the company has achieved ISO/IEC 42001:2023 certification, the world’s first international standard for an Artificial Intelligence Management System (AIMS).\nAI governance requires sophisticated platforms that can provide real-time visibility, automated compliance monitoring, and continuous risk assessment across complex AI ecosystems.\n\n...\n\nrisk management throughout the AI software development lifecycle (AI SDLC).ISO 42001 validates that the company meets the requirements to establish, implement, maintain, and continually improve an AIMS designed to support the safe and trustworthy development of AI systems.\nThe certification was conducted by A-LIGN, an ISO/IEC 42001 certification body accredited by the ANSI National Accreditation Board (ANAB). Together with ISO/IEC 27001, ISO/IEC 27701, and SOC 2 Type 2reports, this certification demonstrates Obsidian Security’s comprehensive approach to AI governance,"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/obsidiansecurity",
+    "title": "Obsidian Trust Center Profile - Synergetic Solutions",
+    "excerpts": [
+     "Synergetic Solutions\n* Home\n* Resources\n* Articles\n* Contact\nTrust Center Directory / Obsidian\n\nObsidian\n\nObsidian maintains a public trust center hosted by SafeBase.\nCybersecurity\n0\n\n...\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\nA public trust center was confirmed for this organization, but no framework claims were visible on it as of November 3, 2026. Visit the trust center directly for current claims.\n\nPublic security hygiene\n\nFour public signals on obsidiansecurity.com, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n\n...\n\nA published list is the organization's own selection; it is not a statement of coverage.\n5\nControls published\n\nCompliance timeline\n\n1. May 2023\nTrust center first observed in public web archives\n2."
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/enterprise-readiness",
+    "title": "Enterprise Readiness & SaaS Security | Obsidian Security",
+    "excerpts": [
+     "Shield graphic representing Obsidian SaaS Security Posture Management (SSPM) solution\n\nTrusted by Leading Companies\n\nEnterprise readiness matters\n\nSecurity leaders need proof, not promises.\nObsidian delivers enterprise-grade SaaS and AI security with verified controls, measurable compliance, and the operational resilience global organizations demand.\n\n12-Month Historical Availability:\n\n...\n\nSupports key compliance frameworks in-product, backed by SOC 2 Type 2, ISO 27001, ISO 27701, and IRAP attestations or certifications. ISO 42001 coming soon.\n\nProactive security posture\n\nWe conduct independent audits annually, including infrastructure and application penetration testing and periodic red team exercises across web apps, browser extensions, internal networks, cloud infrastructure, and corporate environments. All findings are prioritized and remediated promptly to ensure resilience.\n\nSeamless operations integration"
+    ]
+   },
+   {
+    "url": "https://trust.obsidiansecurity.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "title": "Obsidian Security Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Welcome to Obsidian Security's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* IRAP\n* ISO/IEC 27001\n* ISO/IEC 27701\n* SOC 2\n* ISO/IEC 42001:2023\n\nObsidian Security is reviewed and trusted by\n\n*  Databricks\n*  Snowflake\n*  Pure Storage\n*  BigCommerce\n*  Norma Cyber\n\nDocuments\n\nGet access\n\nFeatured Documents\n\nCOMPLIANCE ISO/IEC 42001:2023\nCOMPLIANCE ISO/IEC 27001\nCOMPLIANCE ISO/IEC 27701\nCOMPLIANCE SOC 2\nView all documents\n\nPolicies\n\n* Integrated Management System (IMS) Policy\n\nLegal\n\n* Subscriber Data Access Locations\n\n...\n\n* View more\n\nReports\n\n* SOC 2 Report\n* Pentest Report\n* Security Whitepaper\n\nAI\n\nWe take the usage of AI seriously in our organization and work to ensure security and reliability of the AI."
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260224123697/en/Obsidian-Security-Achieves-ISOIEC-420012023-Certification-for-AI-Governance",
+    "title": "Obsidian Security Achieves ISO/IEC 42001:2023 Certification for AI Governance",
+    "excerpts": [
+     "thumbnail\nPALO ALTO, Calif.--( BUSINESS WIRE )-- Obsidian Security , leader in SaaS security, today announced that the company has achieved ISO/IEC 42001:2023 certification, the world’s first international standard for an Artificial Intelligence Management System (AIMS).\n\n...\n\nISO 42001 validates that the company meets the requirements to establish, implement, maintain, and continually improve an AIMS designed to support the safe and trustworthy development of AI systems.\nThe certification was conducted by A-LIGN , an ISO/IEC 42001 certification body accredited by the ANSI National Accreditation Board (ANAB). Together with ISO/IEC 27001, ISO/IEC 27701, and SOC 2 Type 2 reports, this certification demonstrates Obsidian Security’s comprehensive approach to AI governance, information security, and privacy, providing customers with independently validated assurance across security, privacy, and responsible AI practices. The certification scope covers the Obsidian SaaS Security Platform service."
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/news/context-aware-runtime-decision-engine",
+    "title": "Obsidian Security Announces Industry’s First Context-Aware Runtime Decision Engine to Enforce AI Agent Actions, Across Coding Tools, Gateways and Third-Party Applications",
+    "excerpts": [
+     "❮ Back to news and press\nPress Releases\n\nObsidian Security Announces Industry’s First Context-Aware Runtime Decision Engine to Enforce AI Agent Actions, Across Coding Tools, Gateways and Third-Party Applications\n\nSecurity teams can set agent policies once and enforce them across every application, so enterprises can scale AI without losing control\nPublished:\nNovember 10, 2026\n8 min read\nPalo Alto, CA – November 10, 2026 – Obsidian Security , the industry leader in third-party application and AI security, today announced its Runtime Policy Decision Engine , giving security teams centralized control over AI agent actions before they run. Building on Obsidian’s extensive AI agent discovery and governance coverage, the engine uses context about who is behind an agent, its access and the third-party applications involved to allow or block actions, or require human approval where supported.\n\n...\n\n“AI agents have changed the economics of security. An agent can hold valid credentials, use an approved tool and still take an action that costs the business millions,” says Hasan Imam, CEO of Obsidian Security."
+    ]
+   },
+   {
+    "url": "https://obsidiansecurity.com/trust",
+    "title": "Enterprise Readiness & SaaS Security | Obsidian Security",
+    "excerpts": [
+     "Enterprise-ready security you can trust\n\nTrusted by the world’s largest network of Fortune 1000 and Global 2000 organizations to secure mission-critical SaaS.\nShield graphic representing Obsidian SaaS Security Posture Management (SSPM) solution\n\nTrusted by Leading Companies\n\nEnterprise readiness matters\n\nSecurity leaders need proof, not promises.\nObsidian delivers enterprise-grade SaaS and AI security with verified controls, measurable compliance, and the operational resilience global organizations demand.\n\n12-Month Historical Availability:\n\n99.99%\n\nmore info\nView system status\n\nResources\n\nLegal\n\nThe terms, policies, and agreements that define how we work with you.\nLearn more\n\nCompliance\n\n...\n\nISO 42001 coming soon.\n\nProactive security posture\n\nWe conduct independent audits annually, including infrastructure and application penetration"
+    ]
+   },
+   {
+    "url": "https://www.a-lign.com/resources/case-study-obsidian-security",
+    "title": "Obsidian Security scales compliance program with A-LIGN & Drata",
+    "excerpts": [
+     "The company reached a point of inflection where they needed to scale their compliance program and meet the growing demands of their enterprise customers. With their sights set on obtaining a SOC 2 report, Obsidian looked for an audit partner to help them meet their compliance goals.\n\n...\n\nWhen the team deliberated on working with a large firm, they were concerned about receiving a low-quality, rubber-stamp audit report that didn’t effectively showcase their dedication to security.\n\nWe have a very strong security DNA at the company. We decided very early on that it was critical to establish a robust security and governance program.\n\n...\n\nObsidian has implemented a robust third-party risk management program, which involves thorough scrutiny of attestation reports from various companies, so their team has ample knowledge on what makes a trusted high-quality, robust audit report."
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/obsidiansecurity/",
+    "title": "Obsidiansecurity trust center | SOC 2 report | trustlists",
+    "excerpts": [
+     "Obsidiansecurity\n\nSafeBase\nObsidiansecurity's trust center is at trust.obsidiansecurity.com, hosted on SafeBase.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\ntrust.obsidiansecurity.com Trust Center obsidiansecurity.com Website\n\nSecurity and compliance\n\nAssurance and certifications\n\nSOC 2 ISO 27001 ISO 27701 ISO 42001\n\nFrequently Asked Questions\n\nDoes Obsidiansecurity have SOC 2?\nThe trustlists record for Obsidiansecurity includes SOC 2, ISO 27001, ISO 27701, and ISO 42001.\n\n...\n\nObsidiansecurity publishes a trust center on SafeBase at trust.obsidiansecurity.com. The listing includes SOC 2, ISO 27001, ISO 27701, and ISO 42001. How do I get Obsidiansecurity's SOC 2 report?\nRequest the SOC 2 report through Obsidiansecurity's trust center at trust.obsidiansecurity.com. trustlists links there and does not host the report."
+    ]
+   }
+  ],
+  "decision_id": "decisions_9df8b987297c427bba9238a1ea216ea1"
+ }
+}

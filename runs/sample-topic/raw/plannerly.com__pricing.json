@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Plannerly - The BIM Management Platform",
+  "website": "https://plannerly.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Plannerly - The BIM Management Platform",
+   "website": "https://plannerly.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.565,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997433885033474
+   }
+  },
+  "usage": {
+   "input_tokens": 2855,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://plannerly.com/pricing",
+    "title": "Plannerly Pricing: Free, Pro per Project and Company",
+    "excerpts": [
+     "Ask about the Company plan\nPrices in US dollars. You'll see the price for your country in the app.\n\nCompare plans\n\n*  | Free $0 forever | Pro From $249 a month | Company Quoted for you\n* Projects and people |  |  | \n* Projects Archive a finished project to make room | 5 | 5 included, then per project | Agreed with you\n* Editors | The account owner | Unlimited | Unlimited\n\n...\n\n* Project files | 100 MB | 50 GB | Agreed with you\n* Docs |  |  | \n* Plans, BEPs and contracts | Included | Included | Included\n\n...\n\nFree and Pro both include five. Finished with one? Archiving a project you have finished makes room for a new one. On Pro you can also add more: each project beyond five is $49 a month for a one-module bundle, and the more modules in your bundle, the more each extra project covers."
+    ]
+   },
+   {
+    "url": "https://plannerly.com/faq",
+    "title": "Plannerly FAQ: Pricing, Regions, Security and Training",
+    "excerpts": [
+     "FAQ\n\nPlannerly questions, answered\n\nShort answers to the questions people ask us most: what Plannerly does, what it costs, where your data lives and how the free training works.\n\n...\n\nThe free ISO 19650 courses take you from the basics up, and Plannerly's templates follow the standard, so you learn it as you use it.\nPricing and plans\n\nWhat it costs\n\nIs Plannerly free?\nYes, to start. Free covers your first five projects, with no expiry date and no card, and everyone you invite joins free. See pricing for what Free includes. How much is Pro?\nPro is priced per project for the modules you choose, with editors and viewers unlimited, paid monthly or yearly. The current prices are on the pricing page , in your currency. Can I try Pro before I pay?\n\n...\n\nNo card, no automatic charge, and everything you made is yours to keep when it ends. What is the Company plan?\nCompany is for organisations that need their own region, single sign-on, custom roles and buying by quote, purchase order and invoice."
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/51-how-much-does-plannerly-cost",
+    "title": "Plannerly Pricing Overview | Plannerly Help Articles",
+    "excerpts": [
+     "* I can't create another project, or an upload fails\n* The trial is not offered\n* Common questions\n* Related\nTL;DR - Plannerly is not priced on people. On Pro , your whole team and every company you work with can edit and view, with no cap. Company adds as many projects as your business needs, custom roles and your choice of data region. See your plan under Account Settings , then Subscription . For current prices, see plannerly.com/pricing .\nPlay video: Pro and Company: everyone on every project\n\n...\n\nPlannerly plans slide for Pro: unlimited editors and viewers, five projects included and pricing based on projects Pro is priced on projects, not on people. Plannerly plans slide comparing Pro with Company, which adds custom roles, a choice of data region, single sign-on and API Company adds custom roles, your choice of data region and more."
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/73-plannerly-pricing-options-how-to-request-a-quotation-for-plannerly",
+    "title": "Plannerly Pricing Plans, Training and ISO 19650 Programs",
+    "excerpts": [
+     "Here’s how you can find the right plan, get trained for free, and receive the support you need to succeed.\nContents\n* Programs for Universities, Consultants and Trainers\n\n...\n\nPlannerly has three plans, so you can start small and grow:\n* Free - Great for getting started. Explore Docs, Scope and Verify on five projects, with 100 MB of project files.\n\n...\n\nCompany is quoted to your scope and the way your organization works, and it follows your quote, purchase order and invoice workflow.\nAlready on one of Plannerly's earlier paid plans? You keep your plan and everything it includes.\nSee current pricing and compare the plans at: plannerly.com/pricing\n\nPrograms for Universities, Consultants and Trainers\n\nAlongside the plans, we run two programs:\n* Universities - With Free for Education , a professor or course leader sets up free Plannerly access for the whole class, with a professor guide and an editable ISO 19650 student assignment."
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/53-what-is-plannerly",
+    "title": "Plannerly BIM Platform Overview and Key Features | Plannerly Help",
+    "excerpts": [
+     "Help Center General BIM + ISO 19650 Getting Started\n\nWhat is Plannerly?\n\nPlannerly is a powerful cloud-based Building Information Modeling (BIM) management platform designed to help architecture, engineering, and construction (AEC) professionals plan, manage, and verify BIM projects with greater efficiency and clarity.\nContents\n* Overview\n* Key Features\n* 1.\n\n...\n\nOverview\n\nPlannerly combines BIM standards, workflows, and deliverables into a single collaborative platform. It supports the creation and management of BIM Execution Plans (BEPs) and aligns teams with leading industry frameworks such as ISO 19650.\n\n...\n\nAdvanced BIM Workflows\n\nPerfect your information management workflows and implementation skills.\n★★★★★ 4.87 (1,153 ratings) 1h 3m\nStart Level 2\n* Level 3 · Free certificate\n\nISO 19650 Expert"
+    ]
+   },
+   {
+    "url": "http://plannerly.com/product",
+    "title": "What Is Plannerly? BIM and ISO 19650 Management Platform",
+    "excerpts": [
+     "### Connect your CDE Bring files and model versions in from Autodesk, Procore, SharePoint and more, so delivery is tracked where the work lives.\n\n...\n\nHow much does Plannerly cost?\nYou can start free: the Free plan covers your first five projects. Pro adds the paid features in the modules you choose, priced per project, with editors and viewers unlimited, and you can try it free for 14 days - model checking included. Company adds custom roles, single sign-on and your data in the region you choose. See the prices . Do the people I invite have to pay?\nNo. Everyone you invite joins free. On the Free plan they can view your project; on Pro and Company, editors and viewers are unlimited, so every task team can work on its own lines at no cost to them.\n\n...\n\n* Your branding on everything you export\n* AI and model processing included\n* The 14-day Pro trial includes model checking, no card\nCompare every plan\nPrices in US dollars."
+    ]
+   },
+   {
+    "url": "https://help.plannerly.com/en/article/54-is-there-a-free-trial-for-students",
+    "title": "Is there a free trial for students? | Plannerly Help",
+    "excerpts": [
+     "Best for: Class projects where you want structured workflows and model checking.\n\n2. Pro free for 14 days - on your own account\n\nIf your professor has not registered the course yet and you still want paid features, such as uploading your own models, start a 14-day Pro trial from your own Free account. No card is needed, and nothing is charged automatically.\n* Ideal for thesis work, independent practice, or final projects\n* Quick access without waiting for university approval\nTry a paid feature and we'll offer you the trial. To keep Pro afterwards, see the pricing page , or ask Emma and the team through Support in the profile menu.\n\n3. Free - great for getting started\n\n...\n\n* Free for Education | Class projects and structured workflows | Free | Example models, plus models connected from Autodesk Forma"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/wp-content/uploads/2022/09/2-Plannerly-Pricing-EUR.pdf",
+    "title": "Plan Pricing - € EUR",
+    "excerpts": [
+     "Secure Payment\n\nSecure Data\n\nIT Compliance\n\nPrivacy Protection\n\nBIM processes, templates, descriptions, trainings, standards, management tools - all in one place, clearly structured and easy going!\n\n...\n\nThank you Plannerly!\n\nChris E - BIM Manager\n\nCONSULTANT OR SMALL BUSINESS?\n\nhello@plannerly.com\n\nContact us to learn about your special plan!\n\nEssentials Standard Premium Enterprise\n\n1 Project\n\nLevel 1 €18\n\nup to 3 Projects\n\nLevel 2 €47\n\nStarts at 10 Projects\n\nup to 10 Projects\n\nLevel 3 €137\n\n€27\n\n€63\n\n€179\n\n€54\n\n€128\n\n€378\n\n€647/m\n\n/m\n\n/m\n\n/m\n\n/m\n\n/m\n\n/m\n\n/m\n\n/m\n\n/m\n\nEssentials Standard Premium Enterprise\n\n1 Project\n\nLevel 1 €27/m\n\nStarts at 10 Projects\n\nup to 3 Projects\n\nLevel 2 €63/m\n\nup to 10 Projects\n\nLevel 3 €178/m\n\n€37/m\n\n€93 /m\n\n€239 /m\n\n€67 /m\n\n€153/m\n\n€479 /m\n\n€873/m\n\n€7,764/y\n\n€216/y\n\n€564/y\n\n€1,644/y\n\n€324/y\n\n€756/y\n\n€2,148/y\n\n€648/y\n\n€1,536/y\n\n€4,536/y\n\nPlan Pricing - € EUR\n\nPaid Yearly:\n\nPaid Monthly:"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/solutions/",
+    "title": "The BIM Management Platform - Plannerly",
+    "excerpts": [
+     "Smarter Project Management\n\nfor Owners\nISO 19650-aligned AI that automates 80% of project admin with visual project databases, automated tracking, model checking, and an integrated CDE .\nAlways a free plan. Upgrade anytime.\nWatch Demo Free BIM Courses Prefer a live demo?\n\nTrusted by 100,000+ teams in 100+ countries\n\nSwipe to see more →\nScroll\n\nBuilt for BIM Managers.\n\n...\n\nMore Use Cases + Testimonials ►\nSee Pricing\nFree BIM & ISO 19650 Training + Certification\nStart with basics, advance your skills, and become an ISO 19650 expert!\nFree training\n\nLevel 1: BIM Management Basics\n\nEnhance your BIM Management awareness and boost your career potential. \n4.95 (1,434)\n1h 9m\nGet certified free\nShare this course Open ↗\nFree training\n\nLevel 2: Advanced BIM Workflows\n\n...\n\nMaster ISO 19650 compliance requirements and earn a coveted individual certification. \n4.95 (865)\n2h 30m\nGet certified free\nShare this course Open ↗\nFree training\n\nISO 19650 for Companies"
+    ]
+   },
+   {
+    "url": "https://plannerly.com/plan",
+    "title": "BIM Execution Plan (BEP) Software and Templates | Plannerly",
+    "excerpts": [
+     "Nobody should write a BEP from a blank page, or from last year's Word file. Drag in ISO 19650 templates for the BEP, EIR, OIR, AIR and more, your company's own standards, or sections from previous BIM projects.\n\n...\n\nYou can start free and write your BEP on the Free plan. Pro is priced per project, adds unlimited editors so every task team writes its own sections, and includes SmartFields, Word export and unlimited e-signatures.\n\n...\n\n* Unlimited editors and viewers\n* 50 GB of project files\n* Your branding on everything you export\n* Each project beyond five: $49 a month\n* Every task team writes its own sections, at no cost to them\n* SmartFields and Word export for every BEP\n* Unlimited e-signatures\n* Try every Pro feature free for 14 days, no card\nStart free\nPrices in US dollars. You'll see the price for your country in the app.\nYour next job ## Next: write the BEP with your teams, step by step The BEP guide walks through the whole job: start from the template, give every"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d5ade1dbd776f5c5a6250c3bbecbd293"
+ }
+}

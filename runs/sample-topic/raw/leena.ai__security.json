@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Leena AI",
+  "website": "https://leena.ai",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Leena AI",
+   "website": "https://leena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.557,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9992287776789802
+   }
+  },
+  "usage": {
+   "input_tokens": 5813,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.leena.ai/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "title": "Leena AI Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "Leena AI Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nWelcome to Leena AI's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to our security documentation.\n\nCompliance\n\n* HIPAA\n* ISO/IEC 27001\n* ISO/IEC 27017:2015\n* ISO/IEC 27018:2019\n* ISO/IEC 27701\n* SOC 2\n* VCDPA\n* LGPD\n* CCPA\n* SOC 1\n\nLeena AI is reviewed and trusted by\n\n*  The Coca-Cola Company\n*  Assurant\n*  CHRISTUS Health\n*  Nestlé\n*  MongoDB\n*  Baylor Scott & White Health\n*  Ellucian\n*  Compass Group\n*  Estee Lauder\n*  Avaya\n*  Houston Methodist\n*  Etihad Airways\n*  Oak Ridge Lab\n*  Fm\n*  AB InBev\n*  Aboitiz\n*  DXB\n*  Kerzner International\n*  Scopely\n*  Valleywater\n*  Pernod Ricard\n*  Abbott\n*  H&M\n*  Beacon Mobility\n*  قناة الجزيرة\n*  Icertis\n*  Viacom 18\n*  WNS\n*  Swiggy\n*  Cipla\n*  Godrej\n\nDocuments\n\nGet access\nREPORTS HIPAA Report\nREPORTS Pentest Report\nREPORTS SOC 2 Report\nREPORTS Vulnerability Assessment Report\nCOMPLIANCE HIPAA\nCOMPLIANCE ISO/IEC 27001\nCOMPLIANCE ISO/IEC 27017:2015\nCOMPLIANCE ISO/IEC 27018:2019\nCOMPLIANCE ISO/IEC 27701\nCOMPLIANCE SOC 1\nCOMPLIANCE SOC 2\n\nRisk Profile\n\n* Data Access Level Restricted\n* Impact Level Moderate\n* Recovery Time Objective 6 hours\n* View more\n\nProduct Security\n\n* Audit Logging\n* Vulnerability Disclosure Program\n* Data Security\n* View more\n\nReports\n\n* HIPAA Report\n* Pentest Report\n* SOC 2 Report\n* View more\n\nData Security\n\n* Access Monitoring\n* Data Backups\n* Data Erasure\n* View more\n\nApp Security\n\n* Bot Detection\n* Code Analysis\n* Credential Management\n* View more\n\nLegal\n\n* EU Data Act & Global Data Protection Statement\n* Subprocessors + Gupshup + Mailgun + SendGrid + Twilio + Amazon\n* Customer Audit Rights\n* View more\n\nData Privacy\n\n* Cookies\n* Data Breach Notifications\n* Data Into System\n* View more\n\nAccess Control\n\n* Data Access\n* Logging\n* Password Security\n\nInfrastructure\n\n* Status Monitoring\n* Amazon Web Services\n* Anti-DDoS\n* View more\n\nEndpoint Security\n\n* Disk Encryption\n* Endpoint Detection & Response\n* Mobile Device Management\n\nNetwork Security\n\n* Data Loss Prevention\n* Firewall\n* IDS/IPS\n* View more\n\nCorporate Security\n\n* Asset Management Practices\n* Email Protection\n* Employee Training\n* View more\n\nPolicies\n\nWe do not externally share policy documentation. Please reference our SOC 2 Type 2 report for more detail surrounding the policies and procedures that we have in place.\n\nSecurity Grades\n\n* SecurityScorecard Leena AI Security Scorecard A grade\n* CryptCheck Leena AI A+\n* ImmuniWeb Leena AI A\n* View more\nKnowledge Base (FAQ)\n* How does Leena AI comply with Article 28 of the EU Data Act?\n* Who is responsible for establishing a lawful basis if data is transferred outside the European Economic Area (EEA)?\n* What processes or steps do you follow to delete the data and other information, and what is the duration for the same?\nView more\nIf you need help using this Trust Center, please contact us.\nContact support\nIf you think you may have discovered a vulnerability, please send us a note.\nReport issue\nBuilt on SafeBase by Drata Logo\nBook a personalised demo"
+    ]
+   },
+   {
+    "url": "https://leena.ai/platform/enterprise-agentic-ai-trust-security",
+    "title": "Trust & Security at Leena AI | Enterprise Agentic AI",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nTrust & Security\n\nAI that acts needs more\n\nthan good intentions.\nA bad answer is awkward. A bad action moves money, leaks data, and breaks regulation. Leena AI was built for that risk from day one — with the certifications, deployment options, and audit evidence to prove it.\nBook a demo\nWhat it is\n\n...\n\nThe highest trust and security standards\n\nVisit Trust Center\nBreakdown\n\nInside the Agentic AI architecture\n\nTouchpoints Orchestrator AI Colleagues Studios Permissions & Access Controls Integrations Observability & Governance Trust & Security\n\nTouchpoints\n\nYour people work in Teams, Slack, email, voice, browsers, portals. AI Colleagues show up there. Not somewhere else.\n8+ channels. Zero context switching.\nSame agent, same memory, every surface\nTalks back. Reaches out. Doesn't wait to be asked.\nLearn more\n\n...\n\nTrust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\nAES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\nShared, single-tenant, or private VPC across 14+ regions\nSSO, MFA, and RBAC for staff and customer admins\nLearn more\n\nPick your next stop\n\nHand-picked next reads — short on filler, long on what matters.\n\n...\n\nFrequently asked questions\n\nHow does Leena AI prevent unauthorized AI actions?\n\nEvery action an AI Colleague takes is checked against your defined policies before it runs. Out-of-policy actions are blocked. Grey areas route to a human approver. High-risk actions — financial transactions, access provisioning, record updates — require explicit authorization regardless of context.\n\nWhat security certifications does Leena AI hold?\n\nSOC 1, SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018, ISO 27701, HIPAA, GDPR, CCPA, LGPD, VCDPA and CSA STAR. Full evidence is available in the Trust Center.\n\nIs Leena AI HIPAA compliant?\n\nYes. The platform is built to handle PHI and PII by default, with BAAs available for covered entities and business associates. Healthcare customers run on the same architecture you'll deploy.\n\n...\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/agentic-ai-architecture",
+    "title": "The enterprise Agentic AI architecture that actually ships.",
+    "excerpts": [
+     "Enterprise Agentic AI architecture,\n\nin one picture.\nOpen full size\nLeena AI Agentic AI architecture: Touchpoints feed the Orchestrator, which calls Level 3 AI Colleagues built on AOPs, Tools, Workbench and Context Graph + Memory. Permissions and access controls sit between AI Colleagues and 200+ Integrations. Forge builds, tests and monitors Colleagues; Observability and governance covers guardrails, analytics, eval suite and knowledge health; everything runs on SOC 2, ISO, HIPAA and GDPR certified infrastructure.\n\n...\n\n* Eval Suite catches regressions. Quality trends up, not sideways.\nLearn more\n\nTrust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\n* AES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\n* Shared, single-tenant or private VPC across 14+ regions\n* SSO, MFA and RBAC for staff and customer admins\nLearn more\n\nPick your next stop\n\n...\n\nHow does Leena AI ensure data security and compliance?\nLeena AI is trusted by 500+ enterprises globally and holds HIPAA, SOC 2, ISO/IEC 27001, 27701, 27017, 27018 and GDPR certifications. Data is encrypted with AES-256-GCM at rest and TLS 1.2+ in transit, with AWS KMS-managed keys, encrypted backups, SSO via SAML 2.0/OAuth, MFA and role-based access controls.\n\n...\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/platform/orchestrator",
+    "title": "Leena AI Orchestrator | Enterprise Agentic AI Engine",
+    "excerpts": [
+     "Trust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\nAES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\nShared, single-tenant, or private VPC across 14+ regions\nSSO, MFA, and RBAC for staff and customer admins\nLearn more\n\nPick your next stop\n\nHand-picked next reads — short on filler, long on what matters.\n\n...\n\nHow are long-running approvals handled?\n\nStatefully. The Orchestrator pauses, waits for the approver, and resumes with full context — whether that's minutes, hours, or days later. The plan doesn't restart.\n\nIs the Orchestrator secure and compliant?\n\nYes. SOC 2 Type II, HIPAA, GDPR, and ISO 27001, 27017, 27018, and 27701. Trusted by\n\nHow are workflows defined?\n\n...\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001\n   \nDifferentiators Why Leena AI\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/platform/permissions-and-access-controls",
+    "title": "Permissions & Access Controls for Agentic AI | Leena AI",
+    "excerpts": [
+     "Tenant isolation by design\n\nPublic cloud, single-tenant, or private VPC. 14+ deployment regions. Pick the model that fits your risk profile and data residency requirements.\n\nEncrypted, certified, evidenced\n\nAES-256-GCM at rest. TLS 1.2+ in transit. SOC 2 Type II, ISO 27001, ISO 27017, ISO 27018, ISO 27701, HIPAA, GDPR. Pentest reports and compliance artifacts in the Trust Center .\nWhy it matters\n\nRead-only chat leaks an answer. An autonomous worker moves money.\n\n...\n\nTrust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\nAES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\nShared, single-tenant, or private VPC across 14+ regions\nSSO, MFA, and RBAC for staff and customer admins\nLearn more\n\nPick your next stop\n\nHand-picked next reads — short on filler, long on what matters.\n\n...\n\nLeena AI Documentation\n\nYour reference for configuring, deploying, and managing AI Colleagues at scale.\nLearn more\n\nFrequently asked questions\n\nHow does Leena AI handle permissions for AI Colleagues?\n\nLeena AI inherits your existing access model from 200+ source systems — Active Directory, Workday, SAP, ServiceNow, Salesforce, and the rest. Permissions are pulled live, not copied into a second table. If a person can't access something, neither can their AI Colleague.\n\n...\n\nObservability shows you what the agent did. Access controls decide what it's allowed to do. One reports. The other prevents. You need both — but only access controls stop a bad action before it happens.\n\nAre Leena AI's AI Colleagues safe for handling PII and PHI?\n\nYes. The platform was built for restricted data from day one — not retrofitted. SOC 2 Type II, ISO 27001/27017/27018/27701, HIPAA, and GDPR. AES-256-GCM encryption at rest, TLS 1.2+ in transit. Pentest reports and compliance artifacts are available in the Trust Center.\n\n...\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001\n   \nDifferentiators Why Leena AI\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/platform/ai-observability-and-governance",
+    "title": "AI Observability & Governance for Enterprise AI | Leena AI",
+    "excerpts": [
+     "Responsible AI layer, built into every AI Colleague. See every step, govern every action. Dashboards for execs, ops, and risk.\nFull trace: what the agent did, why, what it read\nGuardrails at every layer - enforced before execution\nEval Suite catches regressions. Quality trends up, not sideways\nLearn more\n\nTrust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\nAES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\nShared, single-tenant, or private VPC across 14+ regions\nSSO, MFA, and RBAC for staff and customer admins\nLearn more\n\n...\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001\n   \nDifferentiators Why Leena AI\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/",
+    "title": "Leena AI: Agentic AI Platform with Pre-Built AI Colleagues",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPre-built. Pre-trained. Pre-integrated.\n\nEnterprise AI Colleagues,\n\nlive in 45 days.\nAgentic AI platform with pre-built AI Colleagues — digital teammates that run HR, IT, and Finance end to end.\nBook a demo Start free trial\nOutlook ADP ServiceNow Oracle Workday Atlassian BambooHR UKG Microsoft Jira Dynamics 365 Outlook ADP ServiceNow Oracle Workday Atlassian BambooHR UKG Microsoft Jira Dynamics 365   IT AI Colleagues Finance AI Colleagues HR AI Colleagues Forge Build your own AOP Agents in hours 45-day Go-live 200+ Integrations MCP / A2A Built in\n45 days To go-live\n70%+ Tickets auto-resolved\n4–10× Measured ROI\n500+ Global enterprises\n\n...\n\nIn your language. No app, no Wi-Fi, no smartphone. 8 more channels, 93 languages. Leena AI Phone call · 0:42 · Spanish English Español Français Deutsch हिन्दी 日本語 العربية Português +85 more ¿Cuál es el estado de mi pedido? Security ### Built for restricted data. SOC 2 Type II, ISO 27001, HIPAA, GDPR. AES-256, 14+ regions, VPC or on-prem. AICPA SOC AICPA SOC 2 ISO 27001 ISO 27701 ISO 27017 ISO 27018 HIPAA GDPR Interoperability ### Speaks A2A and MCP, natively. Any agent can hand work to a Colleague and get the result back. A2A MCP Agents Tools\n\n...\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/agentic-ai-architecture-v2",
+    "title": "Agentic AI Architecture - Leena AI",
+    "excerpts": [
+     "* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/platform/touchpoints",
+    "title": "Touchpoints: The Widest Channel Reach in Enterprise AI",
+    "excerpts": [
+     "Responsible AI layer, built into every AI Colleague. See every step, govern every action. Dashboards for execs, ops, and risk.\nFull trace: what the agent did, why, what it read\nGuardrails at every layer - enforced before execution\nEval Suite catches regressions. Quality trends up, not sideways\nLearn more\n\nTrust and Security\n\nAgentic AI security built into the architecture, not bolted on. SOC 2, ISO 27001, HIPAA, AES-256-GCM.\nAES-256 at rest, TLS 1.2+ in transit, AWS KMS-managed keys\nShared, single-tenant, or private VPC across 14+ regions\nSSO, MFA, and RBAC for staff and customer admins\nLearn more\n\n...\n\nIs Leena AI HIPAA compliant?\n\nYes. Leena AI meets HIPAA requirements, alongside SOC 2 Type II and ISO 27001.\n\nReady to accelerate your Agentic AI journey?\n\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001\n   \nDifferentiators Why Leena AI\n\n...\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© 2026 Leena AI. All rights reserved.\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/ai-colleagues-platform",
+    "title": "AI Colleagues Platform - Leena AI",
+    "excerpts": [
+     "Is it secure enough for regulated data?\n\nYes. Built for Restricted data (PII/PHI). HIPAA, SOC 2 Type II, ISO/IEC 27001, 27701, 27017, 27018. AES-256-GCM at rest, TLS 1.2+ in transit, AWS KMS-managed keys. Shared public cloud, isolated single-tenant cloud, or private VPC across 14+ regions. Centralized logging on S3 and CloudTrail, SIEM-ready, with tamper-evident audit trails.\n\nDemo to deploy shouldn't take a year.\n\nWhat we tell every CXO who's tried Agentic AI and gotten burned.\nBook a personalised demo\nLeena AI\nAgentic AI platform with pre-built AI Colleagues for the back-office.\n132 West, 31st Street, Suite #1006, New York 10001\n   \nProducts\n\n...\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© Leena AI. All rights reserved 2026\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   }
+  ],
+  "decision_id": "decisions_7bc415b942a64034ec253edb6d371963"
+ }
+}

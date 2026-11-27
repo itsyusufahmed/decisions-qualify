@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "WellnessLiving",
+  "website": "https://wellnessliving.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WellnessLiving",
+   "website": "https://wellnessliving.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.473,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9994747386901284
+   }
+  },
+  "usage": {
+   "input_tokens": 2580,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://help.wellnessliving.com/en/articles/13753936-manage-your-add-ons-and-subscriptions",
+    "title": "Manage your add-ons and subscriptions | WellnessLiving Help Center",
+    "excerpts": [
+     "Presence subscription plans and fees\n\n* Plan | Fee | Description\n* Premium | $199 per month per location | The Premium plan provides you with everything included in the Basic plan, plus a blog, Google Analytics, enhanced SEO, and an SEO audit.\n* Enterprise | To obtain a price quote for the Enterprise plan, please contact WelllnessLiving Support .\n\n...\n\nCAASI is available as an add-on to your WellnessLiving subscription and can be activated or deactivated at any time.\nCAASI is available in two subscription tiers:\n*  | Chat Agent | Phone Agent\n* Price | $99 per location/month | $299 per location/month\n* Answer client questions | ✓ | ✓\n* Lead capture | ✓ | ✓\n* Check account balance | ✓ | ✓\n* Website URL training data | ✓ | ✓\n\n...\n\nUnder Choose your plan , select the plan that fits your expected monthly message volume, then click Get started under that plan. For details on available plans, see the pricing tables below. ​\n4."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/pricing",
+    "title": "Pricing - WellnessLiving",
+    "excerpts": [
+     "With just the click of a button, you will have all of the information you need at your fingertips and in a visually-organized form.\nProduct & Inventory Tracking\n\n...\n\nSell membership with auto-pay billing for individuals or shared accounts, and offer member-only perks.\nClient Management\nIncluded in MindBody Starter Plan\n\n...\n\nIncluded in MindBody Ultimate Plan\nSet campaigns to automatically reach out to clients based on criteria you create.\n2-way Text Notifications and Reminders\nIncluded in Mindbody Ultimate Plan\n\n...\n\nGet quick answers on the features and plans designed to bring in more clients, cut admin work, and boost revenue.\n\nCan I change plans at any time?\n\nYou bet!\n\n...\n\nIt is an AI front desk and wellness concierge that greets callers and visitors, answers questions about your services, captures contact details, and guides clients toward booking."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/home/price.html",
+    "title": "Pricing - WellnessLiving",
+    "excerpts": [
+     "With just the click of a button, you will have all of the information you need at your fingertips and in a visually-organized form.\nProduct & Inventory Tracking\n\n...\n\nMindbody (Ultimate Plan)\n$ 499 /mo\nSave up to $600 per month*\nlogo\nWellnessLiving (Starter Plan)\n$ 69 /mo\nMonthly Savings :\n$ 430\nYearly Savings :\n$ 5,160\n*Where a direct comparison plan is not available, the cost of the closest comparable plan is shown.\n\n...\n\nGet quick answers on the features and plans designed to bring in more clients, cut admin work, and boost revenue.\n\nCan I change plans at any time?\n\nYou bet!\n\n...\n\nOur BusinessPro and Enterprise plans have the option of invoicing. Contact us for details.\n\nDo you offer a discount to veterans?\n\nAbsolutely.\n\n...\n\nCAASI stands for Customer-Assisting Artificial Sales Intelligence. It is an AI front desk and wellness concierge that greets callers and visitors, answers questions about your services, captures contact details, and guides clients toward booking."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/pricing?sa=X",
+    "title": "Pricing - WellnessLiving",
+    "excerpts": [
+     "Number of Clients Unlimited Unlimited Unlimited Unlimited Add unlimited clients to your business without restrictions.\nAutomated Client Groups\nSegment your clients based on various criteria to customize communication and services for each group.\n\n...\n\nWith just the click of a button, you will have all of the information you need at your fingertips and in a visually-organized form.\nProduct & Inventory Tracking\n\n...\n\nOur fully customizable schedule widget makes it super easy for your clients to book classes from your website or Facebook page.\nAppointment Widget\n\n...\n\nHow will you bill me?\n\nWe offer both monthly and annual billing. You can pay by credit card online. Our BusinessPro and Enterprise plans have the option of invoicing. Contact us for details.\n\n...\n\nIt is an AI front desk and wellness concierge that greets callers and visitors, answers questions about your services, captures contact details, and guides clients toward booking."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/wellness/software",
+    "title": "Health and Wellness Software - WellnessLiving",
+    "excerpts": [
+     "Explore advanced reporting\nWL2.0-Reporting_2x1-1\n\nEmpower Your Staff On The Go\n\nKeep your team connected and in control with WellnessLiving’s Elevate™ Staff App. Manage schedules, check in clients, process payments, and more––all from your mobile device. Your team stays connected and in control, anytime and anywhere.\nDiscover the Elevate™ Staff App\nWL2_0_Staff_App_3x (1)\nOUR PRICING\nPricing Made Simple\nWe offer affordable, straightforward payment plans for businesses of all sizes.\nFeatures\nIn-Depth Comparison\nStarter\n$69 / mo\nGet a demo\nBusiness\n$199 $39 / mo\nSave 80% for 2 Months*\nGet a demo\nMost Popular\nBusinessPro\n$349 $69 / mo\nSave 80% for 2 Months*\nGet a demo\nEnterprise\nCall Us\nGet a demo\nKey Features\n\n...\n\nOut-of-the-box email notification templates ensure clients stay informed about important services and account updates.\nEmail, Text, and Push Marketing Campaigns\nCreate and schedule marketing email, text, and in-app push notifications.\nFind your plan\nPOWER YOUR POTENTIAL\nSimplify Management."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/cloud-enterprise/software",
+    "title": "Enterprise Cloud Management Software - WellnessLiving",
+    "excerpts": [
+     "CAASI (Customer-Assisting Artificial Sales Intelligence) answers your phone and chats with visitors on your website, web app, and Achieve™ Client App — driving bookings, capturing leads, and giving your team hours back every week.\n\n...\n\nBookings, payments, client management, and marketing all live in WellnessLiving. Capture leads, run AI-powered automations, and measure results without leaving the platform. No third-party tools, no double data entry, no disconnected reporting.\nExplore Marketing Suite\nmarketing-suite-2.0-tour page features\n\nStreamline Staff Management\n\nCoordinate schedules, working hours, and pay rates across multiple locations. Control access with role-based permissions, manage payroll seamlessly, and keep staff informed with automated notifications and a built-in task manager."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/fitness/software",
+    "title": "Automated Fitness Management Software for Any Studio | WellnessLiving",
+    "excerpts": [
+     "Fitness Studio Management Software\n\nRun your fitness studio without breaking a sweat. Simplify and streamline operations with top-tier tools for class scheduling, client engagement, and retention.\n\n...\n\nA screenshot of the WellnessLiving Elevate Staff App on a mobile device, used by Pilates studio staff to manage bookings, check-ins, and payments on the go.\nOUR PRICING\nHow Much Does Fitness Management Software Cost?\nLess than you might think. We offer affordable, straightforward payment plans for businesses of all sizes\nFeatures\nIn-Depth Comparison\nStarter\n$69 / mo\n\n...\n\nHow much does an AI receptionist for a fitness center cost?\n\nThe cost depends on the provider and available features. Some AI receptionists charge monthly subscriptions, while others use usage-based pricing. WellnessLiving's AI receptionist, CAASI, is designed specifically for fitness businesses and helps answer client questions, recommend services, and encourage online bookings."
+    ]
+   },
+   {
+    "url": "https://www.wellnessliving.com/features/enterprise-cloud",
+    "title": "Enterprise Cloud Management Software - WellnessLiving",
+    "excerpts": [
+     "Staff can access and update profiles, view bookings, track progress, and share recommendations – ensuring each location delivers a consistent experience to your members.\nWL2.0-Travelers-Mode_2x\nWL2.0-Custom-API-Integrations_2x\n\nCustom API Integrations\n\nGet your platforms talking to each other\nOur proprietary integrations allow you to seamlessly connect WellnessLiving with your existing systems, enabling tailored solutions that support your business’s growth and operational efficiency.\n\n...\n\nOUR PRICING\nPricing Made Simple\nWe offer affordable, straightforward payment plans for businesses of all sizes.\nFeatures\nIn-Depth Comparison\nStarter\n$69 / mo\nGet a demo\nBusiness\n$199 $39 / mo\nSave 80% for 2 Months*\nGet a demo\nMost Popular\nBusinessPro\n$349 $69 / mo\nSave 80% for 2 Months*\nGet a demo\nEnterprise\nCall Us\nGet a demo\nKey Features\nExplorer ™ Business Listing\n\n...\n\nCan I manage memberships and payments through the platform?\n\nYes, WellnessLiving simplifies membership and payment management for franchises and multi-location businesses."
+    ]
+   },
+   {
+    "url": "http://wellnessliving.com/terms-of-use",
+    "title": "Terms of Use - WellnessLiving",
+    "excerpts": [
+     "If we do this, we will post the changes to these Business Terms and Conditions on this page and will indicate at the top of this page the date these terms were last revised.\n\n...\n\nBilling & Pricing\n\nPricing for the subscribed Software Services (“Subscription Fees”) are set forth on our website at https://www.wellnessliving.com/pricing/ (or such other URL as specified by WellnessLiving), and may be updated by WellnessLiving from time to time, or as otherwise stated in the Software Licensing Agreement. You agree to pay WellnessLiving the Subscription Fees and any other applicable fees stated in your Software Licensing Agreement.\n\n...\n\n12.3 Direct Mail\n\nBy opting in to use WellnessLiving’s Direct Mail feature, you will be subject to the service fees charged per printed postcard sent."
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20241006/https://www.wellnessliving.com/pricing",
+    "title": "Our Pricing Options for Any Type of Business - WellnessLiving",
+    "excerpts": [
+     "Choose a Plan That's Right for Your Business\n\nFeatures\nIn-Depth Comparison\nStarter\n$99 / mo\nGet a demo\nBusiness\n$199 $39 / mo\nSave 80% for 2 months*\nGet a demo\nBest value\nBusinessPro\n$349 $69 / mo\n\n...\n\nWhen clients sign up for your business, WellnessLiving can automatically sync your client's email to your MailChimp or Constant Contact email list.\nDirect Mail Postcards Pay Per Use Pay Per Use Pay Per Use Pay Per Use\n\n...\n\nWith just the click of a button, you will have all of the information you need at your fingertips and in a visually-organized form.\nProduct & Inventory Tracking\n\n...\n\nOur fully customizable schedule widget makes it super easy for your clients to book classes from your website or Facebook page.\nAppointment Widget\n\n...\n\nWe offer both monthly and annual billing. You can pay by credit card online. Our BusinessPro and Enterprise plans have the option of invoicing. Contact us for details.\n\nTestimonials"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4a7c53f2203479a485c1913df6bc7243"
+ }
+}

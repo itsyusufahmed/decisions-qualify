@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Paddle",
+  "website": "https://paddle.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Paddle",
+   "website": "https://paddle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.571,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 0.00012196207991339915,
+     "canada": 2.5872045282418175e-05,
+     "united_kingdom": 0.999535575712666,
+     "germany": 4.091091453089307e-05,
+     "france": 1.887652063315194e-05,
+     "netherlands": 3.5809745706754466e-05,
+     "israel": 6.857930545716508e-05,
+     "india": 1.223902729030448e-05,
+     "australia": 1.8098600922129763e-05,
+     "singapore": 9.369907684576298e-06,
+     "other": 3.7996236937900107e-05,
+     "unknown": 7.47099029751804e-05
+    },
+    "confidence": 0.9994933553229084
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007789657235603241,
+     "51_200": 0.019876995100930193,
+     "201_1000": 0.9591037661300683,
+     "1001_plus": 0.0007782339596372374,
+     "unknown": 0.019462039085803864
+    },
+    "confidence": 0.9488797076625854
+   }
+  },
+  "usage": {
+   "input_tokens": 7097,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/paddle",
+    "title": "Paddle | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nPaddle’s cover photo\n\nPaddle\n\nSoftware Development\n\nLondon, England 69,743 followers\n\nWe’re the Merchant of Record platform that helps digital product companies sell globally and grow without complexity.\n\nSee jobs Follow\n* View all 444 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nPaddle helps digital product companies operate and grow, automatically. As the complete Merchant of Record, Paddle takes on the legal and operational complexity of global selling across payments, tax and regulatory compliance, fraud prevention, billing management, and buyer support, through a single unified platform. Beyond enabling businesses to sell globally, Paddle continuously improves how revenue performs across the entire monetization journey. By combining intelligent technology with deep operational expertise, Paddle helps companies optimize pricing, checkout, subscriptions, renewals, and retention to increase revenue, reduce cost, and manage risk as they scale. More than 10,000 digital product companies, including Codeway, Fortinet, GeoGuessr, HubX, MacPaw, n8n, and Runna, use Paddle to grow globally without carrying global complexity. Backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North, Paddle is building the system behind the next generation of global digital businesses. You obsess. We handle the rest.\nWebsite paddle.com\nExternal link for Paddle\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters London, England\nType Privately Held\nSpecialties E-Commerce, Application Licensing, SDKs, Payments, Developer Tools, Software, In-app Purchases, Customer Service, Analytics, Checkout, SaaS, and Tax Compliance\n\nProducts\n\nPaddle\n\nPaddle\n\nSubscription Management Software\n\nFrom checkout to global sales tax compliance, companies around the world use Paddle to simplify their payment stack. As a merchant of record, we take away the pain of payments fragmentation in a unique way: - Build and maintain relationships with payment providers - Take on liability for charging and remiting sales taxes, globally - Take on liability for all fraud that takes place on our platform - Reconcile your revenue data across billing and payment methods - Handle all billing-related support queries for you - Reduce churn by recovering failed payments paddle.com/pricing\n\nEmployees at Paddle\n\n* ### Laurel Bowden\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 444 employees at Paddle\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n50 York Way\nLondon, England N1 9AB, GB\nGet directions\n\nUpdates\n\n* Paddle reposted this\nRobbie McCartney\n1d Edited\n* Report this post\nGreat to spend last week at Business of Apps with the Paddle team. I had the chance to speak on stage about App2Web and how app businesses can build another growth channel beyond the App Store which was fun. Me and Nathan Hudson 🚀 also had a great time running a workshop on Web2App, breaking down some live web funnels from the audience."
+    ]
+   },
+   {
+    "url": "https://www.paddle.com/legal/",
+    "title": "Paddle Master Services Agreement | Paddle",
+    "excerpts": [
+     "\nPaddle Master Services Agreement\n\nPaddle.com Market Ltd.\n\nJudd House 18-29 Mora Street London EC1V 8BT United Kingdom\n\nPaddle Payments Ltd.\n\nThe Academy 42 Pearse Street Dublin, D02 YX88 Ireland\n\nPaddle. com Inc.\n\n3811 Ditmars Blvd #1071 Astoria New York, 11105-1803 USA\nLast updated: 8 October 2025\n\nAcceptance of Terms"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/paddle/__8MXiRvlcZyrTHTirJwCMcc5_5-PHOmEETZExlNNL-sM",
+    "title": "Paddle - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "Social X Facebook\nEmail ID *****@paddle.com\nRegistered Address Greenville, South Carolina\nKey Metrics\nFounded Year\n2012\nLocation\nLondon, United Kingdom\nStage\nSeries D\nTotal Funding\n$292M in 7 rounds\nLatest Funding Round\nConventional Debt, Jul 17, 2025, $25M\nPost Money Valuation\n$1.4B as on May 10, 2022\nInvestors\nKKR & 26 more\nRanked\n7 th among 171 active competitors\nAnnual Revenue\n£50M - £100M as on Dec 31, 2024\nEmployee Count\n430 as on Sep 30, 2026\nInvestment & Acquisitions\nProfitWell\nSimilar Companies\nGoCardless & 185 more\nView Paddle's full profile"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/paddle",
+    "title": "Paddle — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Paddle\n\nPaddle\n\nPut your billing operations on autopilot\nSave\nFollow\nPaddle is a developer tools company in London, United Kingdom, founded in 2012. It has raised $308.7M across 5 rounds, most recently a $200.0M Series D in May 2022.\nDeveloper Tools Fintech SaaS\nShare Claim or update this profile Report data issue\nHeadquarters London, England\nEmployees 201–500\nFounded 2012\nBusiness Model B2B\nWebsite paddle.com\nTotal Funding $308.7M\nLast Round $200.0M Series D May 2022\nRounds 5\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 5 funding rounds and 7 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout"
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/paddle",
+    "title": "Paddle — Funding, Investors & Team | Seedtable",
+    "excerpts": [
+     "Seedtable\nSearch… ⌘K Companies Investors Rankings\n🌐 Set market\nSign In\nPaddle logo\n\nPaddle\n\nVerified by Seedtable Editors\n#20 London Payments of 212 #87 startup in London of 3,290 #104 startup in United Kingdom of 5,678 #11 in Payment of 202\n🇬🇧 London , United Kingdom Payments · Fintech · SaaS & Cloud · Cloud Infrastructure    83views · 60d Updated 31 Aug 2026\nMerchant-of-record platform for software and app businesses, trading as Paddle.com Market Limited. It takes on the seller-of-record role so customers do not have to: localized checkout, subscription and recurring billing, payments, B2B invoicing, revenue and subscription analytics, churn recovery, fraud protection and automatic global sales-tax and VAT compliance, including in-app purchases for mobile apps.\n76 Seedtable Score\n0\n0votes\nFollow\nSave to list\nMore\nFunding Stage Series D View latest round\nEquity Raised\n291.7M USD\n+ 25.0M USD debt\nView funding history\nRevenue 85.5M USD ↗ FY2024 View source Employees 415 ↗ Founded 2012 ↗ View source\n* Signals 4\n* Funding Rounds 7\n* Investors 10\n* Legal Structure\n* Management 4\n\n...\n\nIndustries (5)\n\nPayment Software as a service (SaaS) Cloud computing Financial technology Subscription\n\nDetails\n\nLast Funding Date 17 Jul 2025\nLast Funding Amount 25.0M USD\nStatus active\nData Source Seedtable Editors\nLegal Name Paddle.com Market Limited\nRegistered office 🇬🇧 30 Old Bailey, London, EC4M 7AU, United Kingdom — see it on the London startup map Source: Companies House Every location we hold for Paddle\nCompany Email Sign in to view\nCompany Phone Sign in to view\n\nRanking over time"
+    ]
+   },
+   {
+    "url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/rJxecQ2yFtO4XH2FkImC3n2fkFFN94wNiPlyhbR53z8/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3K4KWBH72%2F20261122%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261122T192713Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIEi4kp%2Baz%2F4SVSLc15Q8Sk5Bhq35mOPCKZnnKWjjcoKBAiEAxICASRKtUQX0qzjX8cBEyK3x2UVaIdiXfOyIyT%2Bgbq0qgQQIYBAFGgw0NDkyMjkwMzI4MjIiDPPZbiCZ%2BDrUmlG3CyreAzDKqH4dBGQ8tDy8wLwYYwf%2FZf6B3SDJl0xDZmM9WuwyI2jpabPRKYe55ybjFtfDJwWd4YT%2FkXpv4kNN0fy23DGYclds4wRW0bA4XmDMCKZT%2F3%2BRSz0Pa5eowwEXS2GBkrYkAoztwNQpUrkE6wc5YBghOSX3s2cLey9FzoGc5Ml8h18c6nVhNFxVjYIYiTpo35cG1013%2FxZWh%2Ba671NIZd8RVmo4p70NGX4FdEGJoLqNs3kDWIx02i4ZExTEAGuIoRVS5FBJmOdsRUbyWre%2BBBgwYewkUnxGyj2690%2FJ%2FBIRN8f1rCH4YsCwFCYp7pv2YCfdRVjCzwmV7Mjpc04CdPGe7%2FHOCRnz%2Bk1nOeAorbZXzqKRryhpE%2FNpK9z2G%2FOOrFI65VAQ%2BpUtypuzadYnqMlt8EXeWcYNMUUcPxlz7FC9xJ7431Y5kP%2Bat1CEjII3KZzchKSdzK%2F0wMZHaUH4TEGT76pvItYAfVtRRAewLDUKarhzb0ukRB7BBg%2FYadMYxd824mBOjeXjXVIuO9dt686Nltv1C%2BmyKl1I%2Ba2mzp8O%2F0264vbjVExlH30iMlwEnW35KX8WG1coHM5fllMCRLiOLGD1ztqR4uzIVePllNw348Px5Ov8IZ96HBhpTRwwmYmM2AY6pQHyXJqqqPNo8aJD9LarUxVF7ziN7bXxKuS45xagvL1%2FAuqqCD%2FE80EnSX7MOBsJMJrsSStvLWeD%2B53sc3FtJlQ8Ryx3jHgN0yBtyRZE0vIQOR3%2BW4tfqiLMdwSwU68nhxSeln30HINTuL9FGZDk5pHTY4Sl7ccp3PJ4TXN1op7Sd2NT3s%2FwWX2JqTouXaIssxWIKjYoKGv3mx1WiWICW8%2FtlhKESjA%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=83ae719fc10620c0e8ee2957782742f47d3829f1e02547e8a7e9721a7695715b",
+    "title": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/rJxecQ2yFtO4XH2FkImC3n2fkFFN94wNiPlyhbR53z8/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3K4KWBH72%2F20261122%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261122T192713Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIEi4kp%2Baz%2F4SVSLc15Q8Sk5Bhq35mOPCKZnnKWjjcoKBAiEAxICASRKtUQX0qzjX8cBEyK3x2UVaIdiXfOyIyT%2Bgbq0qgQQIYBAFGgw0NDkyMjkwMzI4MjIiDPPZbiCZ%2BDrUmlG3CyreAzDKqH4dBGQ8tDy8wLwYYwf%2FZf6B3SDJl0xDZmM9WuwyI2jpabPRKYe55ybjFtfDJwWd4YT%2FkXpv4kNN0fy23DGYclds4wRW0bA4XmDMCKZT%2F3%2BRSz0Pa5eowwEXS2GBkrYkAoztwNQpUrkE6wc5YBghOSX3s2cLey9FzoGc5Ml8h18c6nVhNFxVjYIYiTpo35cG1013%2FxZWh%2Ba671NIZd8RVmo4p70NGX4FdEGJoLqNs3kDWIx02i4ZExTEAGuIoRVS5FBJmOdsRUbyWre%2BBBgwYewkUnxGyj2690%2FJ%2FBIRN8f1rCH4YsCwFCYp7pv2YCfdRVjCzwmV7Mjpc04CdPGe7%2FHOCRnz%2Bk1nOeAorbZXzqKRryhpE%2FNpK9z2G%2FOOrFI65VAQ%2BpUtypuzadYnqMlt8EXeWcYNMUUcPxlz7FC9xJ7431Y5kP%2Bat1CEjII3KZzchKSdzK%2F0wMZHaUH4TEGT76pvItYAfVtRRAewLDUKarhzb0ukRB7BBg%2FYadMYxd824mBOjeXjXVIuO9dt686Nltv1C%2BmyKl1I%2Ba2mzp8O%2F0264vbjVExlH30iMlwEnW35KX8WG1coHM5fllMCRLiOLGD1ztqR4uzIVePllNw348Px5Ov8IZ96HBhpTRwwmYmM2AY6pQHyXJqqqPNo8aJD9LarUxVF7ziN7bXxKuS45xagvL1%2FAuqqCD%2FE80EnSX7MOBsJMJrsSStvLWeD%2B53sc3FtJlQ8Ryx3jHgN0yBtyRZE0vIQOR3%2BW4tfqiLMdwSwU68nhxSeln30HINTuL9FGZDk5pHTY4Sl7ccp3PJ4TXN1op7Sd2NT3s%2FwWX2JqTouXaIssxWIKjYoKGv3mx1WiWICW8%2FtlhKESjA%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=83ae719fc10620c0e8ee2957782742f47d3829f1e02547e8a7e9721a7695715b",
+    "excerpts": [
+     "Docusign Envelope ID: 43D440F5-60AA-885B-82F 0-B55CAB86295E\nPaddle.com Market Limited\nAnnual Report and Financial Statements\nFor the year ended 31 December 2025\nCompany Registration No. 08172165 (England and Wales)\nvu ul\n28. 1 10/2026 #256 COMPANIES HOUSE\nDocusign Envelope ID: 43D440F 5-60AA-885B-82F 0-B55CAB86295E\nPaddle.com Market Limited\nCompany Information\nDirectors S C Chandler L C Bowden K A Griswold P Devine J Fitzgerald S H Galit\nCompany number 08172165\nRegistered office 30 Old Bailey London United Kingdom EC4M 7AU\nAuditor Moore Kingston Smith LLP 6th Floor 9 Appold Street London EC2A 2AP\nre\nDocusign Envelope ID: 43D440F5-60AA-885B-82F 0-B55CAB86295E\nPaddle.com Market Limited\nContents o Page Strategic report . . 1-4 Directors’ report 5-7 Directors’ responsibilities statement 8 Independent auditor's report 9-12 Group statement of comprehensive income .\n\n...\n\nThe following items are material developments, activities or transactions for the Company during the financial year:\nReview of Business, Operations, Financial Results and Key Performance Indicators\nPaddle's mission is to help digital product companies operate and grow automatically. The Company provides a platform for SaaS, app, and Al businesses, enabling them to sell globally. As the complete Merchant of Record (‘MoR’), Paddle takes on the legal and operational complexity of payments, tax and compliance across multiple markets through a single unified platform, helping these businesses increase revenue, reduce costs and manage risks. Paddle serves more than 10,000 digital product companies globally, freeing them to focus their resources on product innovation, customer acquisition and growth.\nThe Company operates as MoR, acting as the authorised reseller of its customers’ software and digital products.\n\n...\n\n* 2024 £ £ 11,942,137 2,565,579 (228,422) 79,377 14,358,671 (375,863) 46,442 3,985,500 760,526 4,416,605 18,473 18,473 18,793,749 68,753,089 801,683 ~ 88,348,521\n18\nDocusign Envelope ID: 43D440F5-60AA-885B-82F 0-B55CAB86295E\nPaddle.com Market Limited\nNotes to the Financial Statements For the year ended 31 December 2025\n1.1\nAccounting policies\nCompany information\nPaddle.com Market Limited (“the Company”) is a private Company limited by shares domiciled and incorporated in England and Wales. The registered office is 30 Old Bailey, London, EC4M 7AU.\nThe group consists of Paddle.com Market Limited and all of its subsidiaries.\nAccounting convention\nThese financial statements have been prepared in accordance with FRS 102 “The Financial Reporting Standard applicable in the UK and Republic of Ireland” (\"FRS 102”) and the requirements of the Companies Act 2006.\nThe Company is a qualifying entity for the purposes of FRS 102, being a member of a group where the parent of that group prepares publicly available consolidated financial statements, including this Company, which are intended to give a true and fair view of the assets, liabilities, financial position and profit or loss of the group.\n\n...\n\n- (12,283) (14,273) (26,556) 598,555 273,254 §32,234 1,404,043 99,297 4,185 292,561 396,043 461,847 1,671 259,879 723,397\n35\nDocusign Envelope ID: 430440F5-60AA-885B-82F 0-B55CAB86295E\nPaddle.com Market Limited\nNotes to the Financial Statements (Continued) For the year ended 31 December 2025\n13 Fixed asset investments\nInvestments in subsidiaries\nGroup 2025\nNotes £\n14 -\nMovements in non-current investments\nCompany\nCost or valuation At 1 January 2025 Purchase of shares\nAt 31 December 2025\nCarrying amount At 31 December 2025\nAt 31 December 2024\n14 Subsidiaries\nDetails of the Company's subsidiaries at 31 December 2025 are as follows:\nName of undertaking\nPaddle Payments Limited\nPaddle.com Inc\n2000K LLC\nPaddle.com Canada Ltd\nRegistered office"
+    ]
+   },
+   {
+    "url": "http://www.paddle.com/about/vendor-information",
+    "title": "Vendor Information | Paddle",
+    "excerpts": [
+     "Vendor Information\n\nAll Paddle group level audited accounts are available for free on companies house for download here.\n\nTransactions originating in the USA\n\nPaddle.com Inc.\n* Company Name: Paddle.com Inc.\n* Billing Address: 3811 Ditmars Blvd., #1071, Astoria, NY 11105\n* Customer Service Email: procurement@paddle.com\n* Contact Person and Title: Christopher Adlam, Treasury Manager\n* Incorporation Details: Delaware, 14 August 2019\n* DUNS number: 11801 9 203\n* Type of Business Structure: C corporation, wholly-owned subsidiary of Paddle.com Market Limited\n* List of directors: gov.uk/government/organisations/companies-house\n* Exempt from backup withholding: No\n\nTransactions originating outside of the USA\n\nPaddle.com Market Ltd.\n* Company Name: Paddle.com Market Ltd.\n* Order Address: 30 Old Bailey, London, EC4M 7AU, United Kingdom\n* Customer Service Email: procurement@paddle.com\n* Contact Person and Title: Christopher Adlam, Treasury Manager\n* VAT ID: GB 150848114\n* Commercial Register Number: 08172165\n* DUNS number: 218531210\n* Type of Business Structure: Private limited company\n* Date Established: 8 August 2012\n* List of directors: gov.uk/government/organisations/companies-house\n* Banking Details (Wire):\nJPMorgan Chase 25 Bank Street\nLondon\nE14 5JP\nUnited Kingdom"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/paddle",
+    "title": "Paddle - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nPaddle company logo\n\nPaddle\n\nAnalyst Briefing Submitted\npaddle.com\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n* Customers\n\nFounded Year\n\n2012\n\nStage\n\nDebt - II | Alive\n\nTotal Raised\n\n$410.76M\n\nValuation\n\n$0000 View\n\nLast Raised\n\n$25M | 1 yr ago\n\nRevenue\n\n$0000 View\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-74 points in the past 30 days\n\nAbout Paddle\n\nPaddle operates as a company that provides payment solutions for Software as a Service (SaaS) and digital products within the financial technology sector. Its offerings include merchant of record services, subscription billing management, and sales tax compliance, focusing on the payment process for businesses. Paddle serves the SaaS, digital product, and gaming industries. It was founded in 2012 and is based in London, United Kingdom.\n\nHeadquarters Location\n\n18-29 Mora Street Judd House\nLondon, England, EC1V 8BT,\nUnited Kingdom\n+44 8081781535\nLoading...\n\nPaddle's Product Videos\n\nfile\nPaddle CaseStudy resume.io\n\nPaddle's Products & Differentiators\n\nPaddle Billing\nPaddle Billing is an all-in-one payments infrastructure platform. Increasing payments complexity and rising costs continues to cripple SaaS companies, from integrating numerous point solutions to monetize their products, even if only selling within a single country. Paddle's rich capabilities accelerates the deployment of new pricing and products, implementing new currencies, optimising checkouts, and entering new markets instantly, instead of weeks or months at a time.\n\n...\n\nAug 4, 2026\nPaddle: The Fintech Unicorn Scaling the Global SaaS Economy\nJun 29, 2026\nLemonSqueezy Alternative for Indian SaaS Accepting Global Payments: Complete Guide for Your AI SaaS Business (2026)\nApr 22, 2026\nBest Payment Infrastructure for AI-Powered Platforms 2026\nApr 22, 2026\nBest Payment Infrastructure for AI-Powered Platforms 2026\nLearn more by requesting a demo\n\nPaddle Frequently Asked Questions (FAQ)\n\n* When was Paddle founded?\nPaddle was founded in 2012.\n* Where is Paddle's headquarters?\nPaddle's headquarters is located at 18-29 Mora Street, London.\n* What is Paddle's latest funding round?\nPaddle's latest funding round is Debt - II.\n* How much did Paddle raise?\nPaddle raised a total of $410.76M.\n* Who are the investors of Paddle?\nInvestors of Paddle include CIBC Innovation Banking, Kindred Capital, Notion Capital, FTV Capital, 83North and 15 more."
+    ]
+   },
+   {
+    "url": "https://companyview.io/company/paddle",
+    "title": "Paddle - Company Profile | CompanyView",
+    "excerpts": [
+     "Paddle\n\nClaim\nPaddle is a London-based merchant-of-record platform that sells, bills, and remits sales tax on behalf of digital product and SaaS companies across more than 300 markets, combining checkout, subscription billing, fraud protection, and ProfitWell subscription analytics under one platform.\n   \n\nFocus Areas\n\n100%\nSubscription Management 100%\n\nCompany Details\n\nHeadquarters\nLondon, England, United Kingdom\nYear Founded\n2012\nEmployees\n280\nWebsite paddle.com\nSource: paddle.com\n\nAbout This Company\n\nIntroduction\n\nPaddle is a payments and subscription-billing platform that acts as the merchant of record for digital product and SaaS companies. Instead of stitching together a payment processor, tax engine, subscription tool, and dunning service, a Paddle customer routes its transactions through Paddle.com Market Limited, which appears on the buyer’s statement, handles the card acquiring, calculates and remits sales tax in the buyer’s jurisdiction, and forwards the net proceeds to the seller. The London-based company describes itself as “the Merchant of Record that empowers digital product companies to operate and grow, automatically,” and positions its platform as a single back-office for software businesses that sell across more than 300 markets. Through the 2022 ProfitWell acquisition it also bundles subscription metrics, retention analytics, and dunning into the same platform, giving founders and finance teams a unified view of revenue, churn, and tax exposure.\n\nHistory & background\n\nPaddle was founded in 2012 in London by Christian Owens and Harrison Rose, with Owens taking the chief-executive role and Rose serving as co-founder in customer-facing leadership positions over the company’s first decade. The legal entity, Paddle.com Market Limited, was incorporated at Companies House on 8 August 2012 under company number 08172165 and remains registered at Judd House, 18-29 Mora Street, London EC1V 8BT. The company spent its early years building a checkout and licensing layer aimed at independent software vendors and gradually expanded into subscription billing, tax compliance, and fraud protection. In May 2022 Paddle raised a $200M Series D round that valued the company at $1.4B, taking total funding raised to $293M and earning it unicorn status in the United Kingdom.\n\nMission & vision\n\n...\n\nMarket presence & achievements\n\nPaddle has grown from a UK startup into a privately held company with around 280 employees per its own About page (LinkedIn places it in the 201-500 employee band), with offices in London and New York. The May 2022 Series D round of $200M valued the company at $1.4B and made it one of the UK’s most recent software unicorns; the same month it announced the $200M acquisition of Boston-based ProfitWell, then in use by more than 30,000 businesses. Total disclosed funding stands at $293M from investors including KKR, FTV Capital, and BGF. Customers Paddle has cited publicly include Fortinet, Framer, Iconosquare, Renderforest, Matomo, MacPaw, and a portfolio of ProfitWell-era SaaS brands that became Paddle customers through the acquisition. Beyond the 2022 fundraise and acquisition, no further 2023-2026 funding round, IPO, or major M&A event has been publicly disclosed."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/paddle",
+    "title": "Paddle | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nPaddle logo\n\nPaddle\n\n341 people · 12 jobs\nFollow\nPaddle offers SaaS companies a completely different approach to their payments infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payments fragmentation... Read more\nIndustries\nFinance, Internet\nHeadquarters\nLondon, United Kingdom\nEmployees\n51-200\nLinks"
+    ]
+   }
+  ],
+  "decision_id": "decisions_873967ccf3bdba2c727338d9b7ca5331"
+ }
+}

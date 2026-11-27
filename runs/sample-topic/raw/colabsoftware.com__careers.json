@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "CoLab",
+  "website": "https://colabsoftware.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CoLab",
+   "website": "https://colabsoftware.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.584,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.1354861169093574
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.36847670764367063
+   }
+  },
+  "usage": {
+   "input_tokens": 3013,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.colabsoftware.com/careers",
+    "title": "Careers - CoLab",
+    "excerpts": [
+     "Partner with CoLab on your Engineering AI Strategy\nFor teams assessing how to deploy AI across global product development organizations\nlearn more about AI transformation\nProduct\nProduct Overview\nSee how CoLab captures expert knowledge via virtual design reviews, then activates that expertise with AI agents.\nLearn more about the CoLab product\nCustomers Careers\nLogin get a demo\nget a demo\n\nAt CoLab, we’re helping engineering teams bring life‑changing products to market years sooner.\n\nSee open roles\n\nWe believe that engineering is one of the most important jobs in the world.\n\nEngineering and design teams are building medical devices that will\n\n...\n\nTeam\nmeet the leadership team\n\nHow to get hired at CoLab\n\nThese are the values and qualities we look for in candidates:\n\nKindness and respect come first"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/colab-software/",
+    "title": "CoLab Software Careers: 27 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / CoLab Software\nCompany\nC\n\nJobs at CoLab Software\n\nCoLab Software has 27 open roles right now, 25 of them remote. Most are in Engineering, Data & Research and Sales & Business Development. Every role here is read from CoLab Software’s own careers page and was checked on Nov 22.\nFollow CoLab Software Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: CoLab Software publishes these jobs on job-boards.greenhouse.io (its hiring system, Greenhouse). Every job below opens its posting there; you apply on that site.\nOpen roles 27\nRemote 25\nState the pay 0%\nOpen 90 days or more 7%\nThis week · steady +5 / −7\n\n...\n\nThe list is rebuilt every hour from the employers' own careers pages.\nIs CoLab Software hiring right now? Yes: 27 open jobs on its own careers page as of Nov 22, 2026; 5 were added in the last seven days and 7 closed."
+    ]
+   },
+   {
+    "url": "http://tools.yukai.uk/hiring/company/colabsoftware.com",
+    "title": "CoLab Software jobs: 27 open roles, hiring by role and location",
+    "excerpts": [
+     "TidyTools Hiring Index · data as of 2026-11-22 · updated daily\nHiring Index › Companies › CoLab Software\n\nCoLab Software is hiring: 27 open roles\n\nAs of 2026-11-22, CoLab Software has 27 open roles on its career site, mostly engineering & manufacturing (6), sales & business development (6) and consulting & strategy (4), in United States (22), Canada (1) and Switzerland (1). 25 roles are remote. 5 are new this week.\n* Website | colabsoftware.com\n* Applicant tracking system | Greenhouse ( careers page ): 27 roles\n* Open roles | 27 (25 remote)\n* New this week | 5\n* Roles with a salary range | 0 (0%)\n* Newest posting date | 2026-11-19\n* In our index since | 2026-10-02\n\nOpen roles by role family\n\n...\n\n* Salespeople in United States 3\n* Data scientists and AI engineers in United States 1\n* DevOps and cloud engineers in United States 1\n* Engineers and manufacturing staff in Switzerland 1"
+    ]
+   },
+   {
+    "url": "https://trypipeline.ai/companies/colabsoftware",
+    "title": "CoLab Software Jobs | Pipeline",
+    "excerpts": [
+     "Pipeline\nBrowse Jobs\nSign in Sign up\n1. Home\n2. Companies\n3. CoLab Software\nCoLab Software logo\n\nJobs at CoLab Software\n\n27open roles\nVisit company website\n\nDevelopment\n\n* Senior Full Stack Software Developer -FedRAMP US, Remote Remote\n* Software Forward Deployed Engineer Remote, US Remote\n* Senior 3D & AI Systems Software Developer North America, Remote Remote\n\nMarketing\n\n* Senior Director, Brand Marketing North America, Remote Remote\n\nPeople\n\n* Senior Director, Talent Acquisition Canada and US Remote Remote\n* Senior Recruiter North America, Remote Remote\n* Executive Recruiter, GTM & Leadership North America, Remote Remote\n\nProduct\n\n* Mechanical Engineer North America, Remote Remote\n* Product Manager - Build Forge North America, Remote Remote\n\nRevenue Operations\n\n* Manager, Revenue Operations Systems Canada, Remote Remote\n\nSales\n\n* Industry Strategy Lead, PLM North America, Remote Remote"
+    ]
+   },
+   {
+    "url": "https://startup.jobs/company/colab-software",
+    "title": "CoLab Software Jobs (November 2026)",
+    "excerpts": [
+     "CoLab Software ·\nU.S.\nRemote\n· 2026-11-23 18:13:44 UTC New\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nCoLab Software\nSenior Full Stack Software Developer -FedRAMP\nCoLab Software ·\nU.S.\nRemote\n· 2026-11-19 13:20:33 UTC\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nCoLab Software\nIndustry Strategy Lead, PLM\nCoLab Software ·\nNorth America,\nRemote\n· 2026-11-17 15:20:11 UTC\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nCoLab Software\nIndustry Strategy Lead, Systems\nCoLab Software ·\nNorth America,\nRemote\n· 2026-11-17 15:17:05 UTC\nSave job Job status\nSaved Applied Interviewing Offer Hired Archived Remove\nApply\nCoLab Software\nVP, Enterprise Sales\nCoLab Software ·\nCanada\nRemote\n· 2026-11-17 13:17:42 UTC\nSave job Job status"
+    ]
+   },
+   {
+    "url": "https://www.thejobsmap.com/company/colab",
+    "title": "CoLab Jobs & Careers (38 Open Roles) | TheJobsMap",
+    "excerpts": [
+     "TheJobsMap\nCompanies Salaries Collections Jobs by city Interview prep\nLog in Sign up\nCompanies / Computer / CoLab\nC CoLab logo\n\nCoLab jobs and careers\n\nSt. John's, NL, Canada\nAs of November 24, 2026, CoLab has 38 open roles in 2 cities.\ncolab.is LinkedIn @colab_software\nSee 38 open roles\nHiring in 2 cities\n38 Open roles\n15 Posted in the last 7 days\n\n...\n\n* Content Marketing & Copywriting Intern Woodland Hills, CA 3 days ago\n* SEO Content Writer 3 weeks ago\n* Sales Representative - Merchant Solutions 3 weeks ago\n* Sales Development Manager 4 weeks ago\n\n...\n\nCoLab has 38 open roles listed as of November 24, 2026.\nWhere is CoLab hiring? CoLab is hiring in 2 cities. The most open roles are in Woodland Hills (7) and Los Angeles (1).\nHow much does CoLab pay?\n\n...\n\nPick a role on CoLab's TheJobsMap page and select Apply. Every listing links to the original posting on CoLab's own careers site, so you apply directly with the employer.\nHiring at CoLab?"
+    ]
+   },
+   {
+    "url": "https://dracon.uk/jobs/c/colabsoftware",
+    "title": "CoLab Software remote jobs (3 open) | Dracon Jobs",
+    "excerpts": [
+     "All remote roles\nCS\nHiring remotely\n\nCoLab Software remote jobs\n\nOpen now 3 open\nListed 26 listed\nSource CoLab Software's own greenhouse board\n23 more listings were not confirmed alive in the 7 days before the 2026-11-16 refresh. They are still listed, and each row shows when it was last seen.\nSee all roles on CoLab Software's careers page ↗\n\nHiring in\n\n* Canada 4 roles\n* United States 3 roles\n* Switzerland 1 role\n\nDepartments\n\n* Sales 8 roles\n* Customer Success 3 roles\n* People 3 roles\n* Development 2 roles\n* Marketing 2 roles\n* Product 2 roles\n\nRole mix\n\n* Sales 10 roles\n* Customer 3 roles\n* Engineering 3 roles\n* People 3 roles\n* Marketing 2 roles\n* Product 2 roles\n7.7% of roles state pay\n\nRoles at CoLab Software\n\n* Sales Mechanical Forward Deployed Engineer - Switzerland Switzerland · AI-verified · last seen alive 2026-11-11"
+    ]
+   },
+   {
+    "url": "https://findcryptojobs.com/jobs/vp-enterprise-sales-colab-software-fbe706c6ba.html",
+    "title": "VP, Enterprise Sales at Colab Software — FindCryptoJobs",
+    "excerpts": [
+     "VP, Enterprise Sales\n\nColab Software · Canada or US, Remote · Sales & BD\nPosted 2026-11-17\nApply for this role →\nShare: X / Twitter · LinkedIn\nAbout CoLab\nAt CoLab, we help mechanical engineering teams bring life-changing products to market years sooner.\nWe build AI for engineers designing cars, medical devices, and jet engines.\n\n...\n\nYou will own enterprise new-logo and expansion revenue and build the repeatable system that lets the team scale.\nLead and coach enterprise teams. Run a weekly coaching cadence, review deals in depth, and sit in on key calls to raise how reps run complex, multi-threaded cycles.\nRecruit, develop, and retain top talent.\n\n...\n\nSet quotas and territories, drive pipeline coverage, and deliver an accurate forecast to the SVP of Sales.\nInspect and refine the sales process."
+    ]
+   },
+   {
+    "url": "https://findcryptojobs.com/companies/colab-software.html",
+    "title": "Colab Software Jobs — 27 Open Roles | FindCryptoJobs",
+    "excerpts": [
+     "Colab Software Jobs\n\nColab Software has 27 open roles tracked here across Canada and US Remote, Canada or US, Remote, Canada, Remote, pulled directly from their careers page and updated daily.\n\n27 open roles right now\n\n* Role | Location | Salary | Posted\n* Product Manager - Build Forge Colab Software · North America, Remote | North America, Remote | — | 2026-11-20\n* Senior 3D & AI Systems Software Developer Colab Software · North America, Remote | North America, Remote | — | 2026-11-20\n* Senior Full Stack Software Developer -FedRAMP Colab Software · US, Remote | US, Remote | — | 2026-11-19\n* VP, Enterprise Sales Colab Software · Canada or US, Remote | Canada or US, Remote | — | 2026-11-17"
+    ]
+   },
+   {
+    "url": "https://scoutify.com/companies/colab/jobs/3644026/",
+    "title": "Sales Development Representative (SDR) – Base Salary + Commission at COLAB (US)",
+    "excerpts": [
+     "Skip to job details\nScoutify\nFind jobs Companies Sign in\nCompanies COLAB Sales Development Representative (SDR) – Base Salary + Commission\nCOLAB Media/Entertainment\n\nSales Development Representative (SDR) – Base Salary + Commission\n\nUnited States In person Full-time\nCOLAB · Sales Development Representative (SDR) – Base Salary + Commission\nApply on employer site Apply to similar roles, free\nTailor your resume for this job Free\nLocation United States In person\nEmployment Full-time\nPosted Nov 24, 2026\nExplore related roles\nJob description Related roles 6 \nOverview Key Responsibilities Requirements\nLocation: United States\nWork Mode: Remote\nCompensation: Base Salary + Commission\nExperience: 2–4+ Years\nWe are seeking an experienced Sales Development Representative to identify, engage, and qualify potential clients for our digital marketing services."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f30e44ad042e9ba276937dbdecc243b2"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Axure Software Solutions",
+  "website": "https://axure.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Axure Software Solutions",
+   "website": "https://axure.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.592,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9946223000885194
+   }
+  },
+  "usage": {
+   "input_tokens": 4168,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.axure.com/security",
+    "title": "Axure Security - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\n\nAxure Security\n\nBuilding security in\n\nWe implement security practices and tools to protect your information and data, starting from the system architecture through to how we operate. We understand that security needs and best practices change over time, and we aim to continue improving as these needs change.\nWe will work with you, our customer, to find the right security measures for your requirements. Below, we explain our structural and procedural security systems.\n\nNetwork\n\nDatacenter security\nWe use Amazon Web Services (AWS) to host Axure Cloud and other cloud products. AWS datacenters meet security regulations and standards with industry-leading physical and environmental controls. Our applications benefit from a datacenter and network architecture built to meet the requirements of the most security-sensitive organizations. AWS meets numerous compliance standards and regulations including CSA, ISO, PCI, SOC, FedRAMP, and more.\nServer security\nWe are committed to maintaining the security of our servers. Maintaining a secure server requires constant attention and effort. On a routine basis, we evaluate the services and information accessible on our servers and their security requirements.\nWe adhere to the following NIST standards for server security: nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-123.pdf\nEncrypted transmission\nBy default, transmissions from the browser or Axure RP are sent to our servers using the HTTPS protocol. Our servers support Transport Layer Security (TLS) encryption to protect against unauthorized disclosure or modification.\nEncryption of authentication and session data\nUser credentials are required to publish to Axure Cloud or interact with the Axure License Portal. We store authentication and session data on our servers using AES-256 encryption so that your account credentials are protected.\nPCI compliant\nPCI compliance certifies that the requirements for protecting cardholder data are met.\n\n...\n\nProduct Security\n\nSecurity is a key part of our product mindset. While we aim to provide high quality products to you in a timely manner, we take the time to consider security at every step. Our products include Axure RP, Axure Cloud, and the Axure License Portal, and our goal is to build systems and put processes in place that support each product according to its needs.\n\n...\n\nWhen there are changes that impact authentication or other security-related features, we take care to verify that information is not exposed inappropriately and that each user can only access their own data.\nDesktop security\nWhen you work in Axure RP, your data is saved to a file location that you designate. It is only transferred from your machine when you actively choose to store or publish it to a shared drive or the cloud. Axure RP can be used entirely offline.\nWeb services\nAccounts on Axure Cloud and other Axure web properties transmit and store their data securely. By default, Axure Cloud prototypes are transmitted by HTTPS. Project settings provide additional security options that can be applied when needed.\nSelf-hosting\nAxure for Enterprise combines Axure RP Enterprise edition with the self-hosted Axure Cloud On-Premises server for an on-premises prototyping and sharing platform.\n\n...\n\nOperational security practices\n\nSOC 2 Type II Certification data\nThrough the SOC 2 Type II certification, Axure outlines the operational requirements that support the achievement of the principal service commitments, relevant laws and regulations, and other system requirements. Information security policies define an organization-wide approach to how systems and data are protected. These include policies around how the service is designed and developed, how the system is operated, how the internal business systems and networks are managed, and how employees are hired, trained, and managed.\nISO 27001 Certification\nISO 27001 certification underscores our commitment to the highest standards of information security. This internationally recognized standard provides a framework for an Information Security Management System (ISMS), ensuring the protection of sensitive company and customer information through systematic and rigorous controls. Achieving ISO 27001 certification required a thorough assessment of Axure’s information security management system, including risk assessment and management, security controls, internal audits, and continual improvement. Learn more\nAccess to customer data\nAccess to customer data is tightly controlled for security.\n\n...\n\nBusiness continuity and disaster recovery\nWe maintain a business continuity and disaster recovery plan to minimize the impact of disruptions to our operations on our customers. We aim to continue providing our products and services, provide product support, and perform essential functions without disruption.\nSecurity team\nOur security team meets regularly to reinforce security policy and provides training to the development staff. The security team is responsible for managing and implementing ongoing security improvements.\n\n...\n\nShared responsibility\n\nWe care about security and continue to work on improving our products, systems, and processes. However, the security of data and information is a shared responsibility between Axure and our customers. We are responsible for the security of our products, systems, and operations. Our customers manage their own information, accounts, credentials, computers, servers, and may have additional compliance requirements. The overall security of our customers’ implementation of our products relies upon both Axure and our customers."
+    ]
+   },
+   {
+    "url": "https://www.axure.com/axure-cloud/business",
+    "title": "Axure Cloud for Business and On-Premises - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\nAxure Cloud for Business\n\nPrivate, secure, and compliant\n\nUse Axure Cloud on your custom domain with enterprise SSO, deployed in the cloud or on your infrastructure\nCustom domain or on-premises\nAxure Cloud for Business can be hosted on a custom domain on Axure servers or at your on-premises location. Add an extra layer of security and keep your teammates in the right workspace.\nCustom branded domain\nOn-premises deployment option\nEnhanced security and control\nIdentity management\nCloud for Business gives you all of the publishing and collaboration features of Axure Cloud plus control of the accounts and permissions within your organization. Take advantage of single sign-on (SSO) and the Axure Cloud apps for Mac, PC, iOS, and Android.\nSingle Sign-On (SSO) integration\nSAML authentication support\nCentralized user management\nSOC 2 Type II and ISO 27001\nAxure implements security practices and tools to protect your information and data, starting from the system architecture through to how we operate. Axure Cloud for Business is SOC 2 Type II and ISO 27001 certified.\nSOC 2 Type II certification\nISO 27001 compliance\nEnterprise-grade security practices\nInvite-only workspaces\nCreate private workspaces to control access to sensitive projects. Limit prototype share links to workspace members only.\nCreate private workspaces for confidential projects\nRestricted access control\nSecure sharing with workspace members only\n\nFrequently asked questions\n\n...\n\nCustom domain (domain.axure.cloud)\nSOC 2 Type II certified\nSingle sign-on (SAML)\nAdvanced user management\nTry Cloud for Business\nAxure Cloud On-Premises\nDeploy on your own servers. Work with Axure RP on-premises with full control over your infrastructure.\nBehind your firewall\nFull control, on your servers\nSSO, LDAP, and Active Directory\nAdvanced user management\nContact us\nNote: Whiteboards and documents are not supported on Axure Cloud On-Premises.\nFacebook Instagram X LinkedIn YouTube\n© 2002-2026 Axure Software Solutions, Inc. All rights reserved. Axure, Axure RP and the stylized X logo are trademarks of Axure Software Solutions, Inc."
+    ]
+   },
+   {
+    "url": "https://www.axure.com/enterprise",
+    "title": "Axure for Enterprise UX - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\n\nLearn how Axure enables\n\nenterprise UX\nWe understand enterprise needs are different. You have tougher security requirements, larger teams using various tools, and more stakeholders signing off throughout a project. Axure offers one of the most robust UX prototyping platforms on the market, and we’ve built it to fit the needs of your enterprise.\nGet started\nTrusted, powerful prototyping\nFor over 20 years, enterprise teams have relied on Axure RP to quickly create rich, functional UX prototypes to truly explore ideas and test the user experience before any code is written. Axure RP 11 is the most powerful and flexible prototyping tool on the market used by over 90% of the Fortune 100 companies.\n\n...\n\nBuilt-in security\n\nAxure implements security practices and tools to protect your information and data, starting from the system architecture through to how we operate. We strive to deliver products and services that are worthy of your trust and will continue to improve our systems and practices as security needs evolve. Axure Cloud for Business is SOC 2 Type II and ISO 27001 certified.\nAxure allows us to test everything, even the most complex use cases. Our prototypes look and act like the real thing.\nJULIE Managing Director, User Experience Lab\n\nGet started with Axure\n\nStart prototyping with Axure and deliver the right solution.\nGet in touch\nFacebook Instagram X LinkedIn YouTube\n© 2002-2026 Axure Software Solutions, Inc. All rights reserved. Axure, Axure RP and the stylized X logo are trademarks of Axure Software Solutions, Inc."
+    ]
+   },
+   {
+    "url": "https://www.axure.com/axure-cloud",
+    "title": "Axure Cloud - Axure",
+    "excerpts": [
+     "Organize product thinking in a logical hierarchy\nAssign items and easily see who is working on what\nManage statuses from to do to done\nHost with enterprise security\nHost Axure Cloud on a custom domain with enterprise-grade security, or on your own servers. Perfect for organizations that need additional control and governance.\nCustom domain hosting or on-premises hosting\nAdvanced user management and single sign-on (SSO)\nSOC 2 Type II certified and ISO 27001 compliant\nLearn more\nAxure RP Icon\n\nDownload Axure RP 11\n\nDownload the free 30-day fully functional trial of Axure RP to start building prototypes. Publish them to Axure Cloud to easily share them with your team.\nDownload now\n\nAxure RP\n\n* Axure RP\n* Team Edition"
+    ]
+   },
+   {
+    "url": "https://www.axure.com/blog/security-soc2-type2",
+    "title": "Axure Software Successfully Achieves SOC 2 Type II Certification - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\nBlog\nSep 24, 2020\nAxure Cloud What's New\n\nAxure Software Successfully Achieves SOC 2 Type II Certification\n\nSan Diego, CA--September 24, 2020-- Axure Software , creators of a leading UX platform that empowers companies to bridge the gaps between design, development, business, and customers, today announced that it successfully completed the SOC 2 Type II Certification for its Axure Cloud for Business product. This certification demonstrates Axure's commitment to providing the high level of security and compliance its enterprise customers need.\nAxure's cornerstone product, Axure RP, is the most powerful and flexible way for UX designers, business analysts, and product managers to plan, prototype, and hand-off to developers. Combined with Axure Cloud, Axure's UX platform empowers teams to truly explore and innovate through sharing, feedback, and collaboration. This combination of UX tools and enterprise security standards can be difficult to identify.\nSOC 2 Type II establishes a baseline for security and compliance that Axure's enterprise customer base can rely on. With several editions of the Axure Cloud product, including a public cloud solution, a privately hosted solution, and an on-premises solution, Axure can meet the security standards of companies across most industries. Today, Axure serves over 90% of the Fortune 500 in industries including healthcare, government, financial services, and education with their UX platform.\n\"Security is a top priority for our enterprise customers,\" said Victor Hsu, President and Co-Founder of Axure. \"Axure is committed to meeting and exceeding their security standards so their UX and product teams can focus on delivering innovative user experiences.\"\n\n...\n\nThese include policies around how the service is designed and developed, how the system is operated, how the internal business systems and networks are managed, and how employees are hired, trained, and managed.\nLearn more about our Enterprise offerings !\nTop 5 UX Articles Rolling into Fall\nKeep Your Team on the Same Page with Axure Cloud's New Workspace Activity Feed\nFacebook Instagram X LinkedIn YouTube\n© 2002-2026 Axure Software Solutions, Inc. All rights reserved. Axure, Axure RP and the stylized X logo are trademarks of Axure Software Solutions, Inc."
+    ]
+   },
+   {
+    "url": "https://www.axure.com/government-customers",
+    "title": "Government - Axure",
+    "excerpts": [
+     "Flow diagrams with auto-flow connectors\nUnlimited combinations of events, conditions, and actions\nWorking forms and conditional logic\nAnnotations and specifications\nApproved by government agencies\nFor over 20 years, government software teams have trusted Axure to deliver critical applications even when sensitive material is involved. Axure RP is built to meet your technology and security needs with certifications like ISO 27001, SOC 2 Type II, and more.\nInstall Axure RP on PC and Mac\nStore files locally\nWork offline\nAxure Cloud is available hosted or on-premises\n\"I always reach for Axure. I’ve been using it for about 5 years, mostly for quick and dirty prototypes and high fidelity simulations."
+    ]
+   },
+   {
+    "url": "https://www.axure.com/blog/iso-27001",
+    "title": "New ISO 27001 Security Certification - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\nBlog\nAug 20, 2024\nAxure Cloud Axure RP What's New\n\nNew ISO 27001 Security Certification\n\nWe are excited to announce that Axure is now ISO 27001 certified. ISO 27001 is an internationally recognized information security management system (ISMS) standard. It sets the framework for managing and protecting sensitive company and customer information. This certification demonstrates Axure's adherence to rigorous security practices and controls, ensuring that our data protection measures meet the highest global standards.\nAchieving ISO 27001 certification required a thorough assessment of Axure's information security management system, including:\n* Risk Assessment and Management: Identifying potential security risks and implementing strategies to manage them\n* Security Controls: Developing and implementing robust security policies and procedures\n* Internal Audits: Conducting regular internal audits to ensure compliance with ISO 27001 standards"
+    ]
+   },
+   {
+    "url": "https://api.slack.com/marketplace/A4QUDGTTK-axure-cloud",
+    "title": "Axure Cloud | Slack Marketplace",
+    "excerpts": [
+     "Disposal procedures are in place to guide personnel in performing sanitization procedures to ensure data and software are unrecoverable.\nData storage policy\nAxure will store customer data in accordance with Axure's Privacy Policy ( axure.com/privacy ) and Security Policy ( axure.com/security ). We use Amazon Web Services (AWS) to host Axure Cloud and other cloud products. AWS datacenters meet security regulations and standards with industry-leading physical and environmental controls. Our applications benefit from a datacenter and network architecture built to meet the requirements of the most security-sensitive organizations. AWS meets numerous compliance standards and regulations including CSA, ISO, PCI, SOC, FedRAMP, and more.\nData center location(s)\nUnited States\nData hosting details\nCloud hosted\nData hosting company\nAWS\nApp/service has sub-processors\nyes\nGuidelines for sub-processors\naxure.com/gdpr#subprocessors\nCertifications & compliance\nSOC attestation\naxure.com/blog/security-soc2-type2\nGDPR commitment\naxure.com/gdpr\nData deletion request procedure\nRequests to delete personal data can be sent to support@axure.com."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/axure-software-successfully-achieves-soc-2-type-ii-certification-301137205.html",
+    "title": "Axure Software Successfully Achieves SOC 2 Type II Certification",
+    "excerpts": [
+     "Share to X\nShare this article\n* * * * *\nShare to X\nSAN DIEGO, Calif. , Sept. 24, 2020 /PRNewswire/ -- Axure Software , creators of a leading UX platform that empowers companies to bridge the gaps between design, development, business, and customers, today announced that it successfully completed the SOC 2 Type II Certification for its Axure Cloud for Business product."
+    ]
+   },
+   {
+    "url": "https://www.qbssoftware.com/vendors/axure-software-solutions/",
+    "title": "Axure Software Solutions Archives - QBS Software",
+    "excerpts": [
+     "Axure Cloud for Business offers flexible managed or on-premises hosting, single sign-on integration, and advanced security certifications. Free stakeholder and developer accounts extend collaboration, while comprehensive customer support ensures smooth onboarding and ongoing productivity. Axure’s commitment to long-term product improvement and workflow evolution helps enterprises advance their digital transformation strategies swiftly and securely.\n\nFeatures\n\nInteractive Prototyping\n\nCreate realistic, functional prototypes that support unlimited interactive possibilities without coding, enabling fast validation and feedback from stakeholders.\n\nTeam Collaboration Tools\n\nEmpower cross-functional teams to collaborate, document, and iterate efficiently, improving project alignment and communication throughout the design process.\n\nFlexible Hosting & Security\n\nChoose between managed or on-premises hosting, with built-in security practices and full control over sensitive information on your servers.\n\nIntegration & Asset Handoff\n\nEasily prototype from Sketch, Adobe XD, and Figma, and embed results in platforms like JIRA and Confluence for seamless workflow and design handoff.\n\nKey Benefits\n\n* Enterprise-grade UX prototyping for complex projects\n* Rapid, no-code creation of interactive prototypes\n* Supports team collaboration and rich documentation\n* Flexible hosting: managed or on-premises options\n* Advanced security certifications including SOC 2 Type II, ISO 27001\n* Free stakeholder and developer accounts for broader participation\n* Single sign-on via SAML 2.0 for secure access\n* Comprehensive customer support throughout the process\n* Used by top global organisations, including Fortune 100 companies\n* Subscription licensing with scalable pricing"
+    ]
+   }
+  ],
+  "decision_id": "decisions_2151c8d5b845347aa936177b05d9d2ac"
+ }
+}

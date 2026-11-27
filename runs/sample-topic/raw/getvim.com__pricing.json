@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vim",
+  "website": "https://getvim.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vim",
+   "website": "https://getvim.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.564,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9939648617201435
+   }
+  },
+  "usage": {
+   "input_tokens": 4168,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://getvim.com/vim-canvas-pricing",
+    "title": "Vim Canvas™ Pricing - Vim",
+    "excerpts": [
+     "Vim » Vim Canvas™ Pricing\n\nVim Canvas™ Pricing\n\nVim makes it easy for you to scale your application costs with our diverse package and pricing options:\nVim Canvas™ Usage-Based Pricing Model Options:\nStarter Access\nDesign and test your application before choosing a plan.\nWho is this right for?\n* Access to developer platform\n* Ability to build application using Vim workflows\n* Design and testing only. Activation and distribution of application requires a package\nExplore Your Pricing\nPatient-Based\nActive Member Pricing (AMP) Billed Based on Per Member Per Month (PMPM)\nWho is this right for?\n* Patient-based pricing model in use or applicable to workflow\n* Application is enabled based on patient in context in the EHR\n* Allows for unlimited clinic-level users\nEx. A mental health referral solution\nExplore Your Pricing\nMost popular\nUser-Based\nPer User Per Month (PUPM)\nWho is this right for?\n* User-based pricing model in use or applicable to application\n* Application is always available and is not specific to patients\n* Based on number of users/year for which the application is enabled\nEx. An efficiency solution such as a medical documentation tool\nExplore Your Pricing\nNeed Custom/Enterprise Pricing?\nContact Vim Strategic Growth\nImplementation/Network Distribution Options to Connect Clinics Faster\nVim’s integration experts can work directly with clinics on your behalf to get your application in front of end users faster and more efficiently using our proven processes. Learn more .\n×\n×\n×\n×\n×"
+    ]
+   },
+   {
+    "url": "https://marketplace.getvim.com/care-collaboration-pricing",
+    "title": "CCA Pricing – Vim Care Collaboration",
+    "excerpts": [
+     "Care Collaboration — Pricing\n\nSimple, Transparent\n\nCCA Pricing\nPay only for the care you deliver. No hidden fees — choose the model that fits how your practice operates.\n🏥 Private Insurance Programs\n🏛️ Medicare Programs\n📋 Insource & Turnkey Services\nProgram Types\n\nPick the Model That Works for You\n\nVim's Care Collaboration App supports multiple program types — each with pricing aligned to your outcomes.\n🤝\n\nPrivate Programs\n\nPayment Eligible / program\nYou may receive payment for care coordination services provided through CCA, subject to the applicable Care Partner's payment terms — surfaced directly in-app.\nPayment terms vary by Care Partner and are made available through CCA.\n📊\n\nMedicare – Insource Model\n\n$10 / Active Patient / month\nManage your own care coordination using Vim's Insource Model. Billed monthly per Active Patient — only patients with at least one CPT code issued in that calendar month.\n\"Active Patient\" = at least 1 CPT code issued via CCA in a given calendar month.\nCPT-Based Billing\n🔀\n\nMedicare – Turnkey Services\n\nPer CPT Code / issued\nPatient care is delivered by a licensed, independent call center partner — staffed by qualified healthcare professionals. Vim is not a healthcare provider and does not provide clinical services. CCA connects you to this service seamlessly within your EHR, so there's no separate system to log into.\n💡 Care is provided by our call center partner's professional staff, independent of Vim. You get full EHR integration — without any additional platform or workflow overhead.\n🗓️\n\nMonthly Billing for All Medicare Programs\n\nAll fees are charged monthly and are due and payable within 30 days of the invoice date.\nTurnkey Services – CPT Fee Schedule\n\nFees per CPT Code\n\n...\n\n* 99457 | RPM management, first 20 minutes of staff time | $35\n* 99458 | RPM management, each additional 20 minutes | $32\n\nReady to get started with\n\nCare Collaboration?\nTalk to our team about which model fits your practice and how to get enrolled quickly.\nSchedule a Demo ↗ Contact Us\nPricing applies per signed Order Form. Fees are subject to change.  | Privacy Policy | getvim.com"
+    ]
+   },
+   {
+    "url": "https://getvim.com/contact-us",
+    "title": "Contact us · Request a demo — Vim",
+    "excerpts": [
+     "Introducing AgentFlow : the Vim platform service where agents, code and your people run the work together.\nVim\nPlatform How we work Use cases\nCompany\nAbout Vim Who we are, and what we stand for. Careers Join the team building the future of healthcare. Newsroom Announcements, press and media kit. Trust Center Security, compliance and data protection. Contact us Talk to our team about your workflow.\nTalk to us Menu\nContact us\n\nGet in touch. Let’s build together.\n\nSee Vim running inside your EHR in 30 minutes. We’ll walk through your workflow, your data, and exactly what’s possible.\n* 30-minute live demo, in your EHR\n* Pricing tailored to your network\n* Implementation in under 60 days\nTrusted by industry leaders\nRequest a demo\n\nTell us a little about you.\n\nFirst name Last name\nWork email\nCompany Job title\nMessage (optional)\nBy submitting, you agree to Vim’s Terms of Service and Privacy Policy .\nRequest a demo\nOther ways to reach us\n\nPick the path that fits your team.\n\n* For providers ### Bring Vim to your practice. See Care Insight, Clinical Data Exchange, and Care Collaboration running inside your EHR. See For Providers\n* For developers ### Build on Vim Console. Ship into 150K+ providers across every major EHR through a single SDK. Open the Console\n* press@getvim.com\nFrequently asked\n\nBefore you hit send.\n\nHow long does a demo take?\nAround 30 minutes — we focus on your actual EHR and use case. No slideware. We show Vim running, walk through a real workflow, and answer your questions live. Which EHRs does Vim support?\nEvery major ambulatory EHR — Athena, eClinicalWorks, NextGen, AdvancedMD, Epic, Cerner, Office Ally, and more. If you don’t see yours, ask us. How long does implementation take?\n\n...\n\nProduction deployments need a partnership conversation.\nVim\nAgentic AI for the healthcare enterprise.\n* HITRUST\n* SOC 2 Type II\n* HIPAA\n\nPlatform\n\n* Connect\n* Vocabulary\n* Data Store\n* AgentFlow\n* Hub\n* Console\n* Developers\n\nWho it's for\n\n* Health systems\n* ACOs and MSOs\n* Payers\n* Health tech companies\n\nCompany\n\n* How we work\n* About\n* Careers\n* Newsroom\n* Contact\n\nTrust\n\n* Trust Center\n* Security\n* Privacy policy\n* Terms\n© 2026 Vim LinkedIn"
+    ]
+   },
+   {
+    "url": "https://knowledgebase.getvim.com/home/vimscribeoverview",
+    "title": "Vim Scribe Overview",
+    "excerpts": [
+     "Disclaimer/Note\n\nPlease note: Vim Scribe works with Windows desktops, laptops, Macs, and Chromebooks only. It is not available for use on iPads or phones.\n\nPricing\n\n$50 / per user / per month.\nOne price, either deployment. Per active provider, with or without Care Insights — same rate. Sponsored by your health plan where eligible.\nVim's Finance team will send an invoice to the contact on file at the end of the free trial to activate the practice's subscription. The practice can cancel their subscription anytime in Vim's admin console. Vim does not offer online bill payment at this time.\n\n...\n\n* Vim Connect Users (For end users in the EHR)\n* Vim Console Admins & Owners (For practice admins managing Console access)\n* Vim Terminology\n* How-to Guides\n* Console Guides\n* Vim Connect Guides\n* Help Center\n* Get Involved\n* Practice Experience Advisory Team (Invitation Only)\n* Champion Program (Vim Console Admins & Owners)\n<Logotype-primary (1)>\ngetvim.com\nCopyright © 2026, Vim"
+    ]
+   },
+   {
+    "url": "https://developerportal.getvim.com/developer-portal/canvas-developer-platform-faqs",
+    "title": "Canvas™ Developer Platform - FAQs",
+    "excerpts": [
+     "Pricing & Billing\n\nHow does pricing work?\n\nWe have two standard tiered models, with additional revenue-share opportunities as an option:\n* Per-User (PUPM): often selected for apps that can be used across the entire patient panel.\n* Per-Member (PMPM): often selected for apps only used with a subset of the patient panel.\n\nWhat determines pricing “tier?”\n\n* Standard Tier: Read-only with a few workflows\n* Premium Tier: Write-back, advanced API use, deeper workflow support\nOnce we have a signed MNDA, we will collaborate with you to define the appropriate pricing model and tier based on your use case and business model.\n\n...\n\n<light>\nCopyright © Vim 2025\nFollow us on Instagram Follow us on Facebook\n{\n  \"@context\" : \"schema.org\",\n  \"@type\" : \"BlogPosting\",\n  \"author\" : {\n    \"@type\" : \"Person\",\n    \"name\" : \"Vim\",\n    \"url\" : \"developerportal.getvim.com/developer-portal/author/vim\"\n  },\n  \"dateModified\" : \"2025-09-12T17:12:04.377Z\",\n  \"datePublished\" : \"2025-09-11T21:11:09.000Z\",\n  \"headline\" : \"Canvas™ Developer Platform - FAQs\",\n  \"mainEntityOfPage\" : {\n    \"@id\" : \"developerportal.getvim.com/developer-portal/canvas-developer-platform-faqs\",\n    \"@type\" : \"WebPage\"\n  },\n  \"publisher\" : {\n    \"@type\" : \"Organization\",\n    \"logo\" : {\n      \"@type\" : \"ImageObject\",\n      \"url\" : \"developerportal.getvim.com/hubfs/light.png\"\n    },\n    \"name\" : \"Vim\"\n  }\n}"
+    ]
+   },
+   {
+    "url": "http://getvim.com/",
+    "title": "Vim: Healthcare Integration Solutions Platform",
+    "excerpts": [
+     "Introducing AgentFlow : where agents, code and your people run the work together.\nVim\nPlatform How we work Use cases\nCompany\nAbout Vim Who we are, and what we stand for. Careers Join the team building the future of healthcare. Newsroom Announcements, press and media kit. Trust Center Security, compliance and data protection. Contact us Talk to our team about your workflow.\nTalk to us Menu\n\nThe AI operating system for healthcare.\n\nVim’s platform and forward deployed engineers put AI agents to work on your real workflows. Live in weeks, inside your EHRs and legacy systems.\nBring us one workflow How we work\nWalter H. Day 1 of 21\n\n...\n\nBring your most important workflow. Your Vim team deploys it, and the next one starts further ahead.\nTalk to us How we work\nVim\nAgentic AI for the healthcare enterprise.\n* HITRUST\n* SOC 2 Type II\n* HIPAA\n\nPlatform\n\n* Connect\n* Vocabulary\n* Data Store\n* AgentFlow\n* Hub\n* Console\n* Developers\n\nWho it's for\n\n* Health systems\n* ACOs and MSOs\n* Payers\n* Health tech companies\n\nCompany\n\n* How we work\n* About\n* Careers\n* Newsroom\n* Contact\n\nTrust\n\n* Trust Center\n* Security\n* Privacy policy\n* Terms\n© 2026 Vim LinkedIn"
+    ]
+   },
+   {
+    "url": "https://getvim.com/partners",
+    "title": "Vim: Healthcare Integration Solutions Platform",
+    "excerpts": [
+     "You take care of the healthcare. We take care of the system.\nOutdated tech and tangled workflows hold care back. Vim is the platform that clears the path for value-based care by connecting physicians, payers and developers in a frictionless, AI-powered ecosystem that delivers real impact, right at the point of care.\nRequest a Demo\n\nBuilt for every healthcare stakeholder\n\nVim connects healthcare’s key players such as providers, payers, EHRs, and developers, through a powerful, in-workflow platform. We deliver the right data, tools, actions and AI-driven apps at the point of care to streamline operations, improve outcomes, and unlock innovation.\n\nProvider Networks\n\nBring the right insights and actions into the clinical moment – no portals, no extra clicks, just care that works.\nLearn More\n\nPayers\n\nEmbed your programs directly into provider workflows to drive real-time alignment, performance, and impact.\nLearn More\n\nEHRs\n\n...\n\nPatrick Carter\nFormer Director of Product Management\nValue-Based Care Healthcare Company\nVim consistently shows up with speed, professionalism, and deep technical expertise. Their ability to quickly resolve issues sets them apart from any vendor we’ve worked with. As a product leader, I know how rare it is to find a solution that’s both flexible and reliable across multiple EHRs. Vim has done it, and they’ve set a new standard for what great support and thoughtful integration should look like.\n\nEnterprise-Grade Security & Compliance\n\nHIPAA\nSOC 2\nHITRUST\n\nWhether you deliver care or power it, Vim brings it all together.\n\nReady to get started?\nRequest a Demo\n×"
+    ]
+   },
+   {
+    "url": "https://www.getvim.com/solutions/",
+    "title": "Solutions - Embedded Healthcare Workflow Platform By Vim",
+    "excerpts": [
+     "* For Your Organization\nFor Your Organization\n* Provider Networks\nExplore Vim for providers.\n* Payers\nExplore Vim for payers.\n* EHRs\nExplore Vim for EHRs.\n* Health Tech Innovators\nExplore Vim for health tech innovators.\nhealthcare shield\nWhether you’re a payer, provider, EHR, or developer, Vim delivers the tools to drive performance.\n* Outcomes Outcomes\n* Company\nCompany\n* About us\nLearn about Vim’s mission, history, and leadership.\n* Careers\nJoin our team!\n* Media\nExplore the latest news about Vim.\n* Contact\nGet in touch with our team of experts.\nvim logomark\nSee how Vim’s story, mission, and team are shaping the future of healthcare.\nContact Us\nOne platform. Three ways to fix what’s broken.\nVim connects data, applications, and AI-enabled tools inside the EHR so action happens at the right moment of care.\nWatch Video Talk to our team\n×"
+    ]
+   },
+   {
+    "url": "https://getvim.com/payers",
+    "title": "Payers - Real-Time Provider Alignment With Vim",
+    "excerpts": [
+     "* For Your Organization\nFor Your Organization\n* Provider Networks\nExplore Vim for providers.\n* Payers\nExplore Vim for payers.\n* EHRs\nExplore Vim for EHRs.\n* Health Tech Innovators\nExplore Vim for health tech innovators.\nhealthcare shield\nWhether you’re a payer, provider, EHR, or developer, Vim delivers the tools to drive performance.\n* Outcomes Outcomes\n* Company\nCompany\n* About us\nLearn about Vim’s mission, history, and leadership.\n* Careers\nJoin our team!\n* Media\nExplore the latest news about Vim.\n* Contact\nGet in touch with our team of experts.\nvim logomark\nSee how Vim’s story, mission, and team are shaping the future of healthcare.\nContact Us\n\nAlign With Providers Where It Actually Matters\n\nVim embeds your data and tools directly into clinical and administrative workflows, enabling real-time collaboration, smarter documentation, and measurable performance, all without provider disruption.\nRequest a demo\nAlign With Providers  Where It Actually Matters\n\nPerformance activation powered by point-of-care workflows.\n\n...\n\nEmbed gap closure and risk adjustment in the visit\nEmbed gap closure and risk adjustment in the visit\nEliminate chart chases with automated clinical data exchange\nEliminate chart chases with automated clinical data exchange\nImprove data quality and reporting with fewer manual steps\nImprove data quality and reporting with fewer manual steps\nDrive real-time provider behavior without added friction\nDrive real-time provider behavior without added friction\n\nMake every visit count.\n\nAddress Insights\nData Exchange\nDocumentation Support\nDeliver relevant and actionable insights directly within EHR workflows, enabling users to take immediate action while streamlining compliance, improving performance, and optimizing patient outcomes at the point of care.\n\n...\n\nEnhance documentation accuracy and reduce provider friction by delivering context-aware tools that surface relevant information and enable seamless write-back into the EHR, all within the natural flow of the clinical encounter.\nThe infrastructure powering next-gen, payer-provider collaboration.\nMulti-payer, EHR agnostic network\nMulti-payer, EHR agnostic network\nHITRUST, SOC 2, and HIPAA certified\nHITRUST, SOC 2, and HIPAA certified\n150K\nActive providers\nReal-time alignment. Zero workflow disruption.\nDiagram\nWant to move the needle on performance? Start at the point of care.\nGet in touch."
+    ]
+   },
+   {
+    "url": "https://getvim.com/acos/",
+    "title": "ACOs - Vim",
+    "excerpts": [
+     "Vim » ACOs\n\nEmpower providers at the point of care across EHRs\n\nVim’s value-based care (VBC) platform integrates across EHRs with deep workflow connectivity to power the VBC operations of the nation’s leading ACOs.\nRequest A Demo\n\nEmpowering 10,000+ provider organizations to deliver focused patient care with seamless access to data, applications, and insights in one place.\n\nAs a full-risk-bearing entity, I have to get a tool out to the doctors that is easy to use and helps them accurately code their patients, so we get the funding to care for the conditions our patients have. From a professional standpoint, it has allowed my team, which includes coders and coder educators, to identify – in real-time – when we need to help our providers.\nMichelle Leslie\nSVP of Population Health, MaxHealth\nWith Vim Connect, our Privia Care Partners’ providers will gain a valuable resource that works within their existing EHR to surface gaps in care while reducing administrative burden and driving improved performance in value-based care operations across diverse practice environments.\n\n...\n\n4. Real-time Assistance & Updates\nIn-app dedicated support and seamless updates (new apps, new data) ensure that providers always have access to the latest functionality without disruptions.\nReady to discover the power of connected VBC workflows?\nRequest A Demo\nApproved by the most diligent and respected security and compliance bodies in the industry\n* \nVim © 2025\n×"
+    ]
+   }
+  ],
+  "decision_id": "decisions_69174f4074af2d1fe2140cbe838fbb4b"
+ }
+}

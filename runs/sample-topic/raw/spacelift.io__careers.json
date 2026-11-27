@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Spacelift",
+  "website": "https://spacelift.io",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Spacelift",
+   "website": "https://spacelift.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.655,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.9580368997001477
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.02493134988195665
+   }
+  },
+  "usage": {
+   "input_tokens": 4762,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://careers.spacelift.io/jobs/8625239-enterprise-account-executive-remote-us-texas",
+    "title": "\n      Enterprise Account Executive (remote US, Texas) - Spacelift\n    ",
+    "excerpts": [
+     "* Departments\nEmployee Log in as employee Candidate Log in to Connect Homepage spacelift.io\nShare page\nFacebook X LinkedIn Mail\nSales · Remote United States · Fully Remote\n\nEnterprise Account Executive (remote US, Texas)\n\nApply for this job\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration and governance. Spacelift integrates with all your infrastructure tooling (e.g. Terraform, OpenTofu, CloudFormation, Pulumi, Ansible) to provide a single integrated workflow so you can deliver secure, cost-effective, and resilient infrastructure, fast.\n\n...\n\nReporting to our RVP of Sales, we are looking for a tenacious and ambitious Enterprise Account Executive with experience selling developer tools to support the fast-growing demand for our product in the US market. We expect you to use your prospecting, sales, negotiation, and leadership skills to effectively sell Spacelift’s offerings to enterprises of various sizes.\nYou will have a proven track record of success in a product-led growth model and experience building and closing a pipeline. You will partner with Sales Development Representatives in your region to identify prospects and build customer relationships.\nWhat will you do\n* Exceeding your number. Winning new logos.\n* Developing and executing a comprehensive regional plan.\n\n...\n\n* Working with partners to extend reach & drive adoption.\n* Managing the entire sales process from prospect to close.\n* Understanding the product offering and competitive issues to develop proposals.\n* Travelling to customer sites to identify/develop sales opportunities when required.\n* Experience in working with Salesforce and other sales-oriented tracking tools.\nAbout you\n\n...\n\n* Ability to maintain a high level of productivity, manage multiple competing priorities, and work effectively under the pressure of time constraints in a fast-paced, complex, collaborative, and team-oriented environment\n* Be based in the Texas Area\nRecruitment Process\n* 30 minutes with Nuria Requena , Talent Acquisition Manager\n* 45 minutes introductory video call with RVP Sales\n* Final Interview with John Henry, SVP Sales\n** Why Spacelift?**\n\n...\n\n* We embrace SPARK & WONDER\nMore here: spacelift.io/careers\nJoin Us! At Spacelift, you won’t just be working on a technical product - you’ll be part of a team shaping the future of DevOps. Apply to contribute to a platform loved by its users and take your career to the next level!\nDepartment Sales Location Remote United States Remote status Fully Remote Employment type Full-time\nContact Nuria Requena Talent Acquisition Manager – People\n\nColleagues\n\nAvidan Attia RVP Sales East Coast\n\nAbout Spacelift\n\nFounded in 2020\nCo-workers 130+\nTurnover $82.3M in funding\nApply for this job\nSales · Remote United States · Fully Remote\n\nEnterprise Account Executive (remote US, Texas)"
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs/8516220-partner-account-manager-remote-us-east-coast?gh_src=Five+Elms+Capital+job+board",
+    "title": "\n      Partner Account Manager (remote, US East Coast) - Spacelift\n    ",
+    "excerpts": [
+     "* Departments\nEmployee Log in as employee Candidate Log in to Connect Homepage spacelift.io\nShare page\nFacebook X LinkedIn Mail\nRemote United States · Fully Remote\n\nPartner Account Manager (remote, US East Coast)\n\nApply for this job\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration and governance. Spacelift integrates with all your infrastructure tooling (e.g.\n\n...\n\nSpacelift was founded in 2020 by long-time DevOps practitioner Marcin Wyszynski and successful entrepreneur Pawel Hytry and has raised $82.3M in funding over four rounds from top venture capital firms, including Insight Partners, Blossom Capital, Hoxton Ventures, Inovo Venture partners and Five Elms Capital.\nSpacelift is building the infrastructure platform that engineering teams actually want to use. We're growing fast, and the partner channel is a core part of how we scale. We're looking for someone to own it. ** **\nThe role\nYou'll build Spacelift's reseller partner program from the ground up, starting with two high-priority partners: Ahead and Presidio.\n\n...\n\n* Build the reporting and tracking infrastructure to measure partner-sourced pipeline, revenue, and engagement\n* Identify and prioritise the next wave of reseller partners as the program matures\nWhat we're looking for\n* 3 or more years in partner management, channel sales, or alliances at a B2B software company\n* Direct experience working with Ahead, Presidio, or similar national solution providers\n\n...\n\n* We embrace SPARK & WONDER\nMore here: spacelift.io/careers\nJoin Us! At Spacelift, you won’t just be working on a technical product - you’ll be part of a team shaping the future of DevOps. Apply to contribute to a platform loved by its users and take your career to the next level!\nLocation Remote United States Remote status Fully Remote Employment type Full-time\nContact Nuria Requena Talent Acquisition Manager – People\n\nColleagues\n\nAustin Mueller Cloud Alliance Lead Megan Polhemus Head of Partnerships Tyler Rockefeller Partner Account Manager\n\nJob Openings\n\n* Head of GTM Enablement (remote East Coast) Remote United States · Fully Remote\nMore jobs\n\nAbout Spacelift\n\nFounded in 2020\nCo-workers 130+\nTurnover $82.3M in funding\nApply for this job\nRemote United States · Fully Remote"
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs.rss",
+    "title": "Spacelift",
+    "excerpts": [
+     "Spacelift\n\nJob Openings\n\nEnterprise Account Executive (remote US, Texas)\n\nPublished: Tue, 27 Oct 2026 15:11:19 +0100  ·  Link: careers.spacelift.io/jobs/8625239-enterprise-account-executive-remote-us-texas\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration and governance. Spacelift integrates with all your infrastructure tooling (e.g."
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs/8107364-rvp-sales-remote-west-coast",
+    "title": "\n      RVP Sales (Remote West Coast) - Spacelift\n    ",
+    "excerpts": [
+     "* Departments\nEmployee Log in as employee Candidate Log in to Connect Homepage spacelift.io\nShare page\nFacebook X LinkedIn Mail\nRemote United States · Fully Remote\n\nRVP Sales (Remote West Coast)\n\nApply for this job\nSpacelift is the infrastructure orchestration platform built for the modern software era, managing the full lifecycle for both traditional IaC and AI-accelerated infrastructure. It integrates with Terraform, OpenTofu, CloudFormation, Pulumi, and Ansible in a single governed workflow so you deliver secure, compliant infrastructure at scale. Developer self-service, Golden Paths with guardrails, an OPA policy engine, and drift detection accelerate developer velocity while maintaining control. Spacelift Intelligence adds AI-powered provisioning and diagnostics across traditional and AI-driven workflows.\nSpacelift was founded in 2020 by long-time DevOps practitioner Marcin Wyszynski and successful entrepreneur Pawel Hytry and has raised $82.3M in funding over four rounds from top venture capital firms, including Insight Partners, Blossom Capital, Hoxton Ventures, Inovo Venture partners and Five Elms Capital.\nWhy This Role This is an opportunity to help shape the next chapter of Spacelift’s growth. You’ll join a company with strong product-market fit, a world-class customer base, and a significant market opportunity. You’ll have the autonomy to build a high-performing West region, develop exceptional sales talent, influence our go-to-market strategy, and make a meaningful impact on the company’s trajectory.\nAbout the Role We are looking for an experienced RVP to lead our West Coast Sales organisation.\n\n...\n\nThey have successfully led enterprise Account Executives, built disciplined sales execution around MEDDPICC, created strong outbound sales cultures, and know how to leverage channel partners to accelerate pipeline and close business. This leader will report directly to the SVP of Global Sales and will play a critical role in scaling our go-to-market organisation.\nWhat You’ll Do\n* Lead, coach, and develop a team of Enterprise Account Executives across the West Coast.\n\n...\n\n* Drive disciplined execution of the MEDDPICC sales methodology across every stage of the sales cycle.\n* Conduct regular pipeline, forecast, and deal reviews to improve forecast accuracy and win rates.\n* Partner closely with SDRs to establish a repeatable outbound pipeline generation motion.\n* Work alongside Marketing, Sales Engineering, Customer Success, and Product to deliver an exceptional customer experience.\n\n...\n\n* We embrace SPARK & WONDER\nMore here: spacelift.io/careers\nJoin Us! At Spacelift, you won’t just be working on a technical product - you’ll be part of a team shaping the future of DevOps. Apply to contribute to a platform loved by its users and take your career to the next level!\nLocation Remote United States Remote status Fully Remote Employment type Full-time\nContact Nuria Requena Talent Acquisition Manager – People\n\nColleagues\n\nJohn Henry Archer SVP of Sales & Channel\n\nJob Openings\n\n* Head of GTM Enablement (remote East Coast) Remote United States · Fully Remote\n* VP Post- Sales Remote United States · Fully Remote\n* Director of Federal Sales (Remote Washington DC) Remote United States · Fully Remote\nMore jobs\n\nAbout Spacelift\n\nFounded in 2020\nCo-workers 130+\nTurnover $82.3M in funding\nApply for this job\nRemote United States · Fully Remote\n\nRVP Sales (Remote West Coast)\n\nLoading application form\nClose modal\n\nCareer site"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/spacelift/",
+    "title": "Spacelift Careers: 8 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Spacelift\nCompany\nS\n\nJobs at Spacelift\n\nSpacelift has 8 open roles right now, 8 of them remote. Most are in Sales & Business Development, Engineering and HR & Recruiting. Every role here is read from Spacelift’s own careers page and was checked on Nov 22.\nFollow Spacelift Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Spacelift publishes these jobs on careers.spacelift.io . Every job below opens its posting there; you apply on that site.\nOpen roles 8\nRemote 8\nThis week · steady +0 / −0\nJobs 8 Tech stack Locations Similar companies\n\n...\n\nQuestions about jobs at Spacelift\n\nHow many jobs at Spacelift are open right now? There are 8 open jobs at Spacelift on Jobs Every Hour as of Nov 22, 2026. The list is rebuilt every hour from the employers' own careers pages.\nIs Spacelift hiring right now? Yes: 8 open jobs on its own careers page as of Nov 22, 2026; 0 were added in the last seven days and 0 closed. We re-read the page every hour.\nWhere are Spacelift's jobs located? Europe (5), Poland (5), Warsaw (5), United States (3), San Francisco Bay Area (3); 8 of its open roles are remote.\nWhere is the official Spacelift careers page? Spacelift publishes its jobs on careers.spacelift.io. The 8 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Spacelift is real? Check that the role is on careers.spacelift.io, where Spacelift publishes its openings, and apply only there."
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs/8516220-partner-account-manager-remote-us-east-coast",
+    "title": "\n      Partner Account Manager (remote, US East Coast) - Spacelift\n    ",
+    "excerpts": [
+     "* Departments\nEmployee Log in as employee Candidate Log in to Connect Homepage spacelift.io\nShare page\nFacebook X LinkedIn Mail\nRemote United States · Fully Remote\n\nPartner Account Manager (remote, US East Coast)\n\nApply for this job\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration and governance. Spacelift integrates with all your infrastructure tooling (e.g. Terraform, OpenTofu, CloudFormation, Pulumi, Ansible) to provide a single integrated workflow so you can deliver secure, cost-effective, and resilient infrastructure, fast.\n\n...\n\nSpacelift is building the infrastructure platform that engineering teams actually want to use. We're growing fast, and the partner channel is a core part of how we scale. We're looking for someone to own it. ** **\nThe role\nYou'll build Spacelift's reseller partner program from the ground up, starting with two high-priority partners: Ahead and Presidio. This isn't a \"manage the existing program\" job. You'll define how we work with resellers, what good looks like, and how we grow through them.\nWhat you'll do\n\n...\n\n* We embrace SPARK & WONDER\nMore here: spacelift.io/careers\nJoin Us! At Spacelift, you won’t just be working on a technical product - you’ll be part of a team shaping the future of DevOps. Apply to contribute to a platform loved by its users and take your career to the next level!\nLocation Remote United States Remote status Fully Remote Employment type Full-time\nContact Nuria Requena Talent Acquisition Manager – People\n\nColleagues\n\nAustin Mueller Cloud Alliance Lead Megan Polhemus Head of Partnerships Tyler Rockefeller Partner Account Manager\n\nJob Openings\n\n* Enterprise Account Executive (remote US, Texas) Sales · Remote United States · Fully Remote\n* Field Marketing Manager, Senior Manager (remote... Marketing · Remote United States · Fully Remote\nMore jobs\n\nAbout Spacelift\n\nFounded in 2020\nCo-workers 130+\nTurnover $82.3M in funding\nApply for this job\nRemote United States · Fully Remote\n\nPartner Account Manager (remote, US East Coast)"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/partner-account-manager-spacelift-2182033",
+    "title": "Partner Account Manager at SpaceLift · TalentApply",
+    "excerpts": [
+     "All jobs\nS\n\nPartner Account Manager\n\nSpaceLift\nRemote US East Coast\nRemote\nApply on TalentApply\n\nAbout this role\n\nSpacelift\n\nRemote United States\nFully Remote\nPartner Account Manager (remote, US East Coast)\nApply for this job\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration and governance. Spacelift integrates with all your infrastructure tooling (e.g. Terraform, OpenTofu, CloudFormation, Pulumi, Ansible) to provide a single integrated workflow so you can deliver secure, cost-effective, and resilient infrastructure, fast.\nBy automating deployment and configuration, providing developer self-service, golden paths with guardrails, and an OPA policy engine, Spacelift empowers businesses to accelerate developer velocity while maintaining control and governance over their infrastructure. Spacelift offers unrivalled support, no-nonsense pricing, and a range of deployment models to fit your specific needs.\n\n...\n\nWhat you'll do\n\n* \n* Design and launch Spacelift's partner reseller program, including deal registration, incentive structures, enablement resources, and co-sell motions\n* \n* Own the Ahead and Presidio relationships end-to-end, from initial onboarding through first revenue and beyond\n* \n* Enable partner sales teams to position and sell Spacelift confidently, building training materials, battlecards, and demo resources they'll actually use\n* \n* Work closely with Spacelift's direct sales team to align on pipeline, territory, and rules of engagement\n* \n* Build the reporting and tracking infrastructure to measure partner-sourced pipeline, revenue, and engagement\n* \n* Identify and prioritise the next wave of reseller partners as the program matures"
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/people",
+    "title": "\n      People - Spacelift\n    ",
+    "excerpts": [
+     "Avidan Attia RVP Sales East Coast Brian Schmidt Enterprise Account Executive Chad Goldfarb Enterprise Account Executive Chris Barber Senior Account Executive Connor Shay Enterprise Account Executive Daxter Gulje RVP Sales West Coast Edwin (EJ) Ballesteros Enterprise Account Executive Jeff Outzen Enterprise Account Executive John Henry Archer SVP of Sales & Channel Joshua Robinson Enterprise Account Executive Matthew Siebecker GTM Chief of Staff Meg Kaup Account Executive Oscar Agbonifo Account Executive Renato Hodzic Strategic Account Executive TJ Juneau Commercial Account Executive Tobi Ojo Enterprise Account Executive Tom Apa Strategic Account Executive Trevor Kearns Commercial Account Executive\n\nSales Development\n\nAlbert Petrilli Sales Development Representative Alexander Rosario Sales Development Representative Brian Shea Sales Development Representative Casey O'Leary SDR Manager George Kallas Sales Development Representative Gregory Dovas Sales Development Representative Henryk Polankiewicz Sales Development Representative Jared Sables SDR John Massaad Sales Development Representative Paul McGoldrick Sales Development Representative Robert St. Clair Sales Development Representative Sean Cornell SDR Shawn Hickey SDR Tapiwa Tsikayi Sales Development Representative Zosia Szulc Sales Development Representative\n\nSecurity"
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs/7779309-product-operations-manager-remote-european-union",
+    "title": "\n      Product Operations Manager (remote European Union) - Spacelift\n    ",
+    "excerpts": [
+     "* Departments\nEmployee Log in as employee Candidate Log in to Connect Homepage spacelift.io\nShare page\nFacebook X LinkedIn Mail\nProduct · Remote Europe · Fully Remote\n\nProduct Operations Manager (remote European Union)\n\nApply for this job\nSpacelift is the infrastructure orchestration platform built for the modern software era, managing the full lifecycle for both traditional IaC and AI-accelerated infrastructure. It integrates with Terraform, OpenTofu, CloudFormation, Pulumi, and Ansible in a single governed workflow so you deliver secure, compliant infrastructure at scale. Developer self-service, Golden Paths with guardrails, an OPA policy engine, and drift detection accelerate developer velocity while maintaining control. Spacelift Intelligence adds AI-powered provisioning and diagnostics across traditional and AI-driven workflows."
+    ]
+   },
+   {
+    "url": "https://careers.spacelift.io/jobs/7764743-director-of-federal-sales-remote-washington-dc",
+    "title": "\n      Director of Federal Sales (Remote Washington DC) - Spacelift\n    ",
+    "excerpts": [
+     "Director of Federal Sales (Remote Washington DC)\n\nThis position is no longer active\n\nEither the position was filled, or the ad has expired.\nContact Nuria Requena Talent Acquisition Manager – People\n\nColleagues\n\nJohn Henry Archer SVP of Sales & Channel\n\nJob Openings\n\n* Enterprise Account Executive (remote US, Texas) Sales · Remote United States · Fully Remote\n* Field Marketing Manager, Senior Manager (remote... Marketing · Remote United States · Fully Remote\n* Partner Account Manager (remote, US East Coast) Remote United States · Fully Remote\nMore jobs\n\nAbout Spacelift\n\nFounded in 2020\nCo-workers 130+\nTurnover $82.3M in funding\n\nCareer site\n\n* Start\n* Jobs\n* People\n* Departments\n* Data & privacy\n* Manage cookies\n\nDepartments\n\n* Customer Success\n* Engineering\n* People\n* Sales\n* Marketing\n* Product\n* All departments\nspacelift.io/\nX LinkedIn\nEmployee login\nCandidate Connect login"
+    ]
+   }
+  ],
+  "decision_id": "decisions_eaafaf6e87ef93e6392d539dbf7ccddc"
+ }
+}

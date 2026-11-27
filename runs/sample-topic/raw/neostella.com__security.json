@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Neostella",
+  "website": "https://neostella.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Neostella",
+   "website": "https://neostella.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.525,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9990671164903748
+   }
+  },
+  "usage": {
+   "input_tokens": 2318,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://neostella.com/news/soc-2",
+    "title": "neostella receives SOC 2 certification. - Neostella",
+    "excerpts": [
+     "view the calendar\n\nLogin\nRequest a demo\n\nneostella receives SOC 2 certification.\n\nby\nNeostella\nApr 15, 2025\nNeostella has officially achieved SOC 2 Type II certification—demonstrating our ongoing commitment to data security, operational excellence, and earning client trust through industry-leading standards.\nWe are proud to announce that Neostella has successfully completed our System and Organization Controls (SOC) 2 Type II audit, reinforcing our commitment to the highest standards in data security, privacy, and operational integrity.\n\nan industry standard in information security\n\nSOC 2 is one of the most widely recognized and respected benchmarks for information security, developed by the American Institute of CPAs (AICPA).\n\n...\n\nTo complete our audit, we partnered with Johanson Group , a trusted firm that reviewed our internal controls across a range of critical areas—including policies and procedures, data security,"
+    ]
+   },
+   {
+    "url": "https://trust.neostella.com/",
+    "title": "Trust Center - Neostella",
+    "excerpts": [
+     "At Neostella, security is not just a priority, It's the foundation of everything we do. As a security focus organization, we adhere to the highest standards of data protection and operation integrity, ensuring that your information is safeguard at every step.\nKey Pillars of Our Security Approach:\n\n...\n\nOverview Resources Controls Subprocessors FAQ\n\nCompliance\n\nSOC 2 Type II\nHIPAA\nGDPR\nUS Data Privacy\n\nResources\n\nView all\nHow Neostella Stores and Protects Your Data\nNeostella Platform Diagrams\nSOC 2 Type II Report (2026)\n\nControls\n\nUpdated 21 minutes ago\nView all\n### Infrastructure security\n* Database replication utilized\n* Production data backups conducted\n* Unique production database authentication enforced\nView 94 more Infrastructure security controls\n### Organizational security\n* Asset disposal procedures utilized\n* Production inventory maintained\n* Portable media encrypted"
+    ]
+   },
+   {
+    "url": "https://trust.neostella.com/controls",
+    "title": "Trust Center - Neostella",
+    "excerpts": [
+     "Overview Resources Controls Subprocessors FAQ\n\nControls\n\nUpdated 14 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n* Database replication utilized The company's databases are replicated to a secondary data center in real-time. Alerts are configured to notify administrators if replication fails. | \n* Production data backups conducted The company performs periodic backups for production data.\n\n...\n\n* Control self-assessments conducted The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively. Corrective actions are taken based on relevant findings.\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://trust.neostella.com/faq",
+    "title": "Trust Center - Neostella",
+    "excerpts": [
+     "Copy link for FAQ: How do you ensure customer data privacy?\n\nAll FAQs\nWhat is SOC2 compliance, and why it is important?\nSOC 2, or **System and Organization Controls 2**, is a widely recognized framework developed by the American Institute of Certified Public Accountants (AICPA) for managing customer data based on five “trust service criteria”: **security, availability, processing integrity, confidentiality, and privacy**. SOC 2 compliance means that an organization has implemented rigorous internal controls and processes to protect customer information in a way that meets strict industry standards.\n\n...\n\nAt Neostella, SOC 2 isn’t just a checkbox—it’s a cornerstone of how we approach data security and reliability.\n\n...\n\nHow often do you undergo SOC 2 audits?\nWe conduct annual SOC 2 audits with an independent third-party auditor to ensure ongoing compliance and address any evolving security requirements."
+    ]
+   },
+   {
+    "url": "https://www.neostella.com/neodeluxe/security",
+    "title": "Security - Legal Tech Solutions - neostella.com",
+    "excerpts": [
+     "Security and Privacy\n\nat Neostella\nSecurity is a key part of Neostella—from our internal operations to the products we build, our goal is to help provide services that our customers can rely on to keep information safe.\n\nGovernance\n\nNeostella’s Security and Privacy teams establish policies and controls, monitor compliance with those controls, and prove our security and compliance to third-party auditors.\nOur policies are based on the following foundational principles:\n1. Access should be limited to only those with a legitimate business need and granted based on the principle of least privilege.\n2. Security controls should be implemented and layered according to the principle of defense-in-depth.\n3. Security controls should be applied consistently across all areas of the enterprise.\n4. The implementation of controls should be iterative, continuously maturing across the dimensions of improved effectiveness, increased auditability, and decreased friction."
+    ]
+   },
+   {
+    "url": "https://neostella.com/legal-docs/data-processing-addendum",
+    "title": "Data Processing Addendum - Neostella",
+    "excerpts": [
+     "Neostella will reasonably cooperate with Customer to address any loss, destruction, or alteration of Personal Information caused by Neostella.\n7.\n\n...\n\nNeostella will remain fully responsible for the acts and omissions of its subcontractors.\n5. Security and Safeguards . Neostella has implemented and will maintain technical and organizational measures designed to protect the integrity, confidentiality, and availability of Customer’s Personal Information. Neostella’s Trust Center provides transparency into its security practices, which include safeguards such as secure\n\n...\n\n7. Audit Rights . Customer may request documentation or certifications (e.g., SOC 2, ISO 27001) annually to demonstrate Neostella’s compliance with this DPA and Applicable Privacy Laws.\n\n...\n\nNeostella may provide executive summaries of such reports or redact portions of such reports to protect sensitive business information, trade secrets, or information unrelated to Customer’s data."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/neostella/",
+    "title": "Neostella Trust Center Profile: SOC 2 and 9 Subprocessors",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* HIPAA\nPublic claim of compliance with US health-data privacy and security rules. HIPAA has no certification; compliance is self-attested.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n\n...\n\nControls Neostella chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n\n...\n\nCompliance timeline\n\n1. April 2025\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory\n\nSubprocessors\n\nNeostella discloses 9 third-party subprocessors on its trust center.\nCloud infrastructure on the list:\n* Amazon Web Services"
+    ]
+   },
+   {
+    "url": "https://trust.neostella.com/subprocessors",
+    "title": "Trust Center - Neostella",
+    "excerpts": [
+     "At Neostella, security is not just a priority, It's the foundation of everything we do. As a security focus organization, we adhere to the highest standards of data protection and operation integrity, ensuring that your information is safeguard at every step.\nKey Pillars of Our Security Approach:\n* Proactive Risk Management: We continuously monitor and assess potential vulnerabilities to stay ahead of emerging threats.\n* Robust Access Controls: Only authorized personnel have access to sensitive data, ensuring confidentiality and integrity.\n\n...\n\nOverview Resources Controls Subprocessors FAQ\n\nSubprocessors\n\n* Amazon Web Services • Cloud provider United States Cloud Infrastructure"
+    ]
+   },
+   {
+    "url": "https://neostella.com/news/neostella-expands-with-faster-migration-and-24-5-support",
+    "title": "neostella expands with faster migration and 24/5 support. - Neostella",
+    "excerpts": [
+     "Neostella’s purpose-built migration and mapping tool makes the process more visible and less manual, allowing teams to see how data is being mapped before and during the transition. In one recent migration, Neostella completed the data move in just a few hours, a process the company estimates could have taken an entire weekend or longer using a traditional approach.\nEvery migration is also supported by an experienced team from kickoff through go-live, helping firms get to the value of their new technology faster without making the move itself another major operational burden.\n\n...\n\nThat same customer-first approach continues once a firm is live. Neostella has expanded its customer support model to provide 24-hour-a-day, five-day-a-week support across email, chat and phone.\n\n...\n\n* neostella receives SOC 2 certification.\nARTICLE\n\nneostella receives SOC 2 certification.\n\nApril 15, 2025\n* neostella launches go-to-market headquarters in chicago."
+    ]
+   },
+   {
+    "url": "https://neostella.com/privacy",
+    "title": "Privacy - Neostella",
+    "excerpts": [
+     "* the legal productivity puzzle: why data matters more than ever.\nARTICLE\n\nthe legal productivity puzzle: why data matters more than ever.\n\nSeptember 18, 2025\n* Pricing\n* Company\n\nabout us\n\nMeet the vision, values, and team behind us.\nGet to know us\n\ncompany\n\n* About us\n\n...\n\ndata security.\n\nWe use commercially reasonable technical and organizational measures to help secure Personal Information against loss, misuse, and alteration appropriate to the type of Personal Information processed.\n\n...\n\nThe Site may link to, or be linked to, websites not controlled by us. We are not responsible for third parties’ privacy policies or practices. This Policy does not apply to any third-party websites or to any data that you provide to third parties. You should read the privacy policy for each website that you visit."
+    ]
+   }
+  ],
+  "decision_id": "decisions_af8f3b51ec93bf2b059cdd2cd2dc62ef"
+ }
+}

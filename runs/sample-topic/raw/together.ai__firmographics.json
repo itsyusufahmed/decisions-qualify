@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Together AI",
+  "website": "https://together.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Together AI",
+   "website": "https://together.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.575,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9966703024687975,
+     "canada": 0.0004300774683205755,
+     "united_kingdom": 0.00019170050209000358,
+     "germany": 0.00010367644665714468,
+     "france": 7.594323293968977e-05,
+     "netherlands": 0.00011173812277660081,
+     "israel": 0.0007346868985613424,
+     "india": 9.34952814290557e-05,
+     "australia": 7.442054089672123e-05,
+     "singapore": 0.00012303161806629772,
+     "other": 0.00046809607586212267,
+     "unknown": 0.0009228313436032799
+    },
+    "confidence": 0.9963676026932337
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0044579667441834794,
+     "51_200": 0.03285451716304851,
+     "201_1000": 0.8892272205718245,
+     "1001_plus": 0.0009596795595044155,
+     "unknown": 0.07250061596143915
+    },
+    "confidence": 0.8615340257147804
+   }
+  },
+  "usage": {
+   "input_tokens": 3024,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/89816302",
+    "title": "Together AI | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 106,758 followers\n\nAccelerate inference, model shaping, and pre-training on a research-optimized platform.\n\nSee jobs Follow\n* Discover all 445 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nTogether AI is the AI Native Cloud, purpose-built for AI engineers and researchers with a full suite of tooling across inference, model shaping, and pre-training.\n\n...\n\nSalesforce, Zoom, and Zomato, Together AI powers the next generation of AI-native applications.\nWebsite https://together.ai\nExternal link for Together AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2022\nSpecialties Artificial Intelligence, Cloud Computing, LLM, Open Source, and Decentralized Computing\n\nLocations\n\n* Primary\n251 Rhode Island St\nSuite 205\nSan Francisco, California 94103, US"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/togethercomputer",
+    "title": "Together AI | LinkedIn",
+    "excerpts": [
+     "Accelerate inference, model shaping, and pre-training on a research-optimized platform.\n\nSee jobs Follow\n* View all 463 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\n...\n\nTrusted by leading AI natives like Cursor, Decagon, Eleven Labs, AI21, Hedra, and Cartesia, as well as SaaS innovators such as Salesforce, Zoom, and Zomato, Together AI powers the next generation of AI-native applications.\nWebsite https://together.ai\nExternal link for Together AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2022\nSpecialties Artificial Intelligence, Cloud Computing, LLM, Open Source, and Decentralized Computing\n\nEmployees at Together AI\n\n* ### Vipul Ved Prakash\n*\n\n...\n\n251 Rhode Island St\nSuite 205\nSan Francisco, California 94103, US\nGet directions\n\nUpdates\n\n* Together AI reposted this\nDeepLearning.AI\n1,373,116 followers\n56m\n* Report this post"
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/together-ai",
+    "title": "Report: Together AI Business Breakdown, Valuation, & Founding Story | Contrary Research",
+    "excerpts": [
+     "Together AI offers a full-stack product suite that empowers the open-source community so customers don’t have to spin up their infrastructure.\nAI Inference & Serving Cloud & Neocloud Compute\n  \nFounded 2022\nHQ San Francisco, CA\nFunding $228.5\nStage Series A\nEmployees 132\nUpdated Oct 20, 2026\nCareers at Together AI\nMenu\n* Memo 19 min\n* Transcripts 1\n* Resources 5\n* Memo 19 min\n\n...\n\nThe platform provides a user interface to run inference jobs for ML models on its scalable infrastructure. Behind the scenes, the jobs run on a Together Inference Engine, which is multiple times faster than other inference services . An inference engine is responsible for making the predictions based on the data it’s been given.\nTogether AI provides users with over 50 open-source models through its serverless endpoints , which automatically scale based on traffic."
+    ]
+   },
+   {
+    "url": "https://www.forbes.com/companies/together-ai",
+    "title": "Together AI | Company Overview & News",
+    "excerpts": [
+     "PROFILE\n\nTogether AI\n\nSan Francisco, California\nFrom the Editor\n\nLast Updated Apr 16, 2026, 6:30am EDT\n\nSan Francisco-based Together AI provides cloud computing services and software to AI developers and enterprises to train, fine-tune and run AI models. The company, which counts businesses including Zoom and Salesforce as its customers, is also a staunch advocate for open-source AI technology and hosts hundreds of open-source models for video, image and text generation. Since its founding in 2022, it's become one of the largest resources for data that’s freely available to train large"
+    ]
+   },
+   {
+    "url": "https://companyview.io/company/together-ai",
+    "title": "Together AI - Company Profile | CompanyView",
+    "excerpts": [
+     "Focus Areas\n\n100%\nAI Model Marketplace 100%\n\nCompany Details\n\nHeadquarters\nSan Francisco, California, America\nYear Founded\n2022\nWebsite www.together.ai\nSource: together.ai\n\nAbout This Company\n\nIntroduction\n\nTogether AI describes itself as “the AI Native Cloud” — a full-stack platform built so that developers and enterprises can run, fine-tune, and train open-source and frontier generative-AI models without operating their own GPU stack.\n\n...\n\nThe company pairs this platform with an active systems-research lab, so the same techniques its scientists publish (such as FlashAttention) are folded back into the production stack.\n\n...\n\nTogether AI was founded in 2022 and is headquartered at 251 Rhode Island St, Suite 205, San Francisco, California 94103, United States. Its founding team is unusually research-heavy: Vipul Ved Prakash serves as Founder and CEO, Ce Zhang as Founder and CTO, Tri Dao (author of FlashAttention) as Founder and Chief Scientist, alongside"
+    ]
+   },
+   {
+    "url": "https://enrichlayer.com/company/togethercomputer",
+    "title": "Together AI: Employees, Funding & HQ | Enrich Layer",
+    "excerpts": [
+     "description: Together AI has 277 employees, is headquartered in San Francisco, CA, US and was founded in 2022. Data by Enrich Layer.\n\n...\n\nFounded in 2022, Together AI is headquartered in San Francisco,\n\n...\n\nTogether AI is privately held and has about 277 employees. Its most recent funding was an $800 million Series C in July 2026.4\n\n...\n\nAs of 2026-10-29, Together AI has 277 employees, based on the Enrich Layer count of person profiles that list Together AI as their current employer. Its listed company size band is 201 to 500.\nWhere is Together AI headquartered?\nAs of 2026-10-29, Together AI is headquartered in San Francisco, CA, US.\nWhen was Together AI founded?\nTogether AI was founded in 2022."
+    ]
+   },
+   {
+    "url": "http://craft.co/together-ai",
+    "title": "Together AI Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Together AI\n\nTogether AI\n\nTotal Funding\n$20 M\n\nTogether AI Summary\n\nCompany Summary\n\nOverview Together AI is a company that develops decentralized cloud services for generative AI model training and deployment. It offers a cloud platform for fine-tuning and running AI models, graphics processing unit (GPU) clusters, a set of open-source foundation models and datasets RedPajama, etc. The company provides products for AI developers and researchers.\nType Private\nStatus Active\nFounded 2022\nHQ San Francisco, CA, US | view all locations\nWebsite https://together.ai/\n\n...\n\n* Chris Ré\n\nChris Ré, Founder\n\n* Percy Liang\n\nPercy Liang, Founder\n\n* Justin Foutts\n* Jamie De Guerre\n* and 4 others\n\nLocations View all\n\n1 location detected\n\n* \n\nSan Francisco, CA HQ\n\nUnited States"
+    ]
+   },
+   {
+    "url": "https://sacra.com/c/together-ai",
+    "title": "Together AI revenue, valuation & funding | Sacra",
+    "excerpts": [
+     "API and compute layer for developers to train and deploy open-source AI models\n#ai #cloud-gpus\nRevenue\n\n$1.00B\n\n2026\nValuation\n\n$3.30B\n\n2026\nFunding\n\n$533.50M\n\n2026\nGrowth Rate (y/y)\n\n375.4%\n\n2025\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nVipul Ved Prakash\nWebsite\ntogether.ai\nMilestones\nFOUNDING YEAR\n2022\nListed In\n#ai #cloud-gpus\nTogether AI\n\n...\n\nthat the company expects to generate $5B in annual business once fully deployed .\n\nValuation & Funding\n\nTogether AI raised $800M in a Series C round led by Aramco Ventures in July 2026, valuing the company at $8.3B—a 2.5x step-up from its $3.3B valuation set just 17 months earlier.\n\n...\n\nTogether AI raised a $305M Series B in February 2025 led by General Catalyst and co-led by Prosperity7, valuing the company at $3.3B—more than 2x its prior $1.25B valuation from March 2024."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/together-ai",
+    "title": "Together AI | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nTogether AI logo\n\nTogether AI\n\n392 people · 18 jobs\nFollow\nTogether AI is a research-driven artificial intelligence company. We contribute leading open-source research, models, and datasets to advance the frontier of AI. Our decentralized cloud services empower developers and researchers at organizations of all sizes to train, fine-tune, and deploy generati... Read more\nIndustries\nAI/ML, Enterprise Software +2\nHeadquarters\nSan Francisco, United States\nEmployees\n11-50\nLinks\n \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nVipul Ved Prakash\nCo-founder & CEO 140\nVipul Ved Prakash\nCollapse\nCe Zhang\nCo-founder, CTO 1\nKai Mak\nChief Revenue Officer 26\nNicolette Lea\nDirector People & Ops 10\nKae Ike Lim\nExecutive Assistant To Co-founder And CEO 0\nKL\nKae Lim\nExecutive Assistant To Co-founder And CEO 0\nNicolette L.\nDirector Of HR & Operations 0\nCharles Srisuwananukorn\nFounding VP Engineering 71"
+    ]
+   },
+   {
+    "url": "http://together.ai/about-us",
+    "title": "About Us | Together AI",
+    "excerpts": [
+     "title: About Us | Together AI image: https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a49f82c60903686b1455a1_og-about-us.jpg\n\n💰 Announcing our Series C. Intelligence should be abundant, not expensive →\n📊 Delivering 31% more TPS than the next-fastest OSS engine for production coding agent workloads →\n🇫🇷 Join us at RAISE 2026 in Paris →\n⚡ On-demand B200s now available on Together GPU Clusters →\n🚀 Now serving MiniMax-M3 for efficient inference →\nAbout us\n\nBuilding the AI Native Cloud\n\n...\n\nWe design a full-stack AI platform powered by cutting edge system research — helping teams ship faster, scale reliably and achieve superior unit economics.\n\nOur values\n\nOpen and responsible development\nEmpower innovation\nEverything works best when we help the open-source community work better together.\nDiscover the magic\nOur wonder, curiosity, and hope drive us to find ways to make everyone’s lives better.\nDo more with less"
+    ]
+   }
+  ],
+  "decision_id": "decisions_89ed657f9a835995cffaba9c0eb85b38"
+ }
+}

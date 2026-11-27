@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Dengage",
+  "website": "https://dengage.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Dengage",
+   "website": "https://dengage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.527,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9955450184526905
+   }
+  },
+  "usage": {
+   "input_tokens": 2437,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://dengage.com/pricing",
+    "title": "Pricing Plans - D·engage",
+    "excerpts": [
+     "D·engage pricing is Mix and Play, built to give you flexibility without long contracts or hidden costs.\nChoose the edition that fits your scale, only pay for what you use, and switch plans whenever your needs evolve.\nBook a demo\npricing hero pricing that fits your business no lock in no surprises\n\n...\n\nPricing Packages Built for Every Stage of Growth\n\nChoose the plan that fits your team today and scale whenever you need. Each package is designed to help you launch faster, automate smarter, and grow with confidence.\n\nCore\n\nHosting your Data on Cloud-only\nBook a Demo\n\nAll pricing Mix & Play - Tailored to you needs\n\n* No Lock in contracts\n* Only pay for what you use\n* No Hidden costs\n* Dedicated Customer Data Platform"
+    ]
+   },
+   {
+    "url": "https://trust.dengage.com/faq",
+    "title": "FAQ - Trust Center - D•engage",
+    "excerpts": [
+     "* Change & Vendor Management\n* Customer Requests\n\nCompany & Services\n\nWhat does Dengage do? Copy link for FAQ: What does Dengage do?\n\nWhat is Dengage’s role in relation to customer personal data?\n\n...\n\nVulnerability & Incident Management\n\nHow does Dengage handle vulnerability management? Copy link for FAQ: How does Dengage handle vulnerability management?\n\nDoes Dengage perform penetration testing?\n\n...\n\nDoes Dengage have an incident response process?\nYes. Dengage maintains an incident response process covering identification, escalation, investigation, containment, remediation, and customer notification where required.\nhttps://trust.dengage.com/faq?s=vbt7k9oaql3tzui5uzm70b\nDoes Dengage have business continuity and disaster recovery plans?\nYes.\n\n...\n\nCustomers can monitor Dengage’s current service status, availability updates, and incident notifications through the Dengage Status Page: https://status.dengage.net"
+    ]
+   },
+   {
+    "url": "http://dengage.com/product/platform",
+    "title": "D·engage Platform - AI-Powered Journey Orchestration & CXDP Solution",
+    "excerpts": [
+     "Compare D·engage\nWondering how we compare to your current platform? Explore head-to-head comparisons and discover why teams are making the switch.\nCompare Us Now\n* Resources\n\n...\n\nConnect instantly with your existing tools, platforms, and data sources. D·engage fits right into your ecosystem without extra setup or data duplication.\n\n...\n\nWeb & App Personalization\n\nAdapt your website and app instantly with dynamic, contextual content and experiences.\nEnhance Web Experiences\nplatform\n\nAds & Retargeting\n\nSync audiences directly to ad platforms for consistent cross-channel activation and smarter retargeting.\nActivate Smarter Retargeting\n\nWhy D·engage\n\n...\n\nAny interruptions can affect our entire sales process. Therefore, the 24/7, high-availability of the platform we use is extremely critical for us.”\nKorhan Kocabıyık, Platforms Development Director\n* 35% reduction in costs"
+    ]
+   },
+   {
+    "url": "https://dengage.com/solutions/product",
+    "title": "Multi-Channel Marketing Automation & CDP Product Overview - D·engage",
+    "excerpts": [
+     "Compare D·engage\nWondering how we compare to your current platform? Explore head-to-head comparisons and discover why teams are making the switch.\nCompare Us Now\n* Resources\n\n...\n\nProduct teams need real time insights, stable data, and the ability to shape user experiences without waiting on lengthy engineering cycles.\n\n...\n\n“ Dengage has enabled us to take on spot decisions with the availability of live customer reporting. From customer segmentation to churning it has become way easier as compared to other alternate available in the market.\nDengage did not only modified the dashboard as per our requirement but also tracking KPIs as to our customized requirement.​ Also Dengage capability of integration with most of the data platform and software made it convenient for us to connect.\n\n...\n\nFrom recommendations to automated upsells, D·engage helps you uncover revenue in every interaction without extra manual effort."
+    ]
+   },
+   {
+    "url": "https://dengage.com/",
+    "title": "Omnichannel Marketing Automation & Customer Experience Data Platform - D·engage",
+    "excerpts": [
+     "Compare D·engage\nWondering how we compare to your current platform? Explore head-to-head comparisons and discover why teams are making the switch.\nCompare Us Now\n* Resources\nSmart, not just clever, meet Zeki AI.\nSmart, not just clever, meet Zeki AI .\nExplore Zeki\n* Company\n* About Us About Us\n* Trust Center Trust Center\n* Work with Us Work with Us\n* Careers Careers\n\n...\n\nD·engage' Composible CDP unifies your sources, cleans your data, and connects it to every marketing channel without duplication or delay.\n* Composible CDP\n* Remote Source Connection\n\n...\n\nhomepage section4 data source connection\n\nRemote Source Connection\n\nAccess live data from your own systems without migration or duplication.\nD·engage connects directly to your data sources, keeping everything in sync and reducing operational load.\n\n...\n\nCombine online, offline, and transactional data into one connected identity.\nSee the full story of every customer across touchpoints and deliver experiences that reflect their true journey."
+    ]
+   },
+   {
+    "url": "https://dengage.com/product/on-premise-on-cloud",
+    "title": "On-Premise & On-Cloud Marketing Automation = D·engage",
+    "excerpts": [
+     "Access and activate data instantly across all marketing channels. Run campaigns that respond to customer behavior as it happens.\n\nSecure by Design\n\nD·engage reads it directly without duplicating sensitive information, ensuring full compliance and privacy.\n\nScalable Integration\n\nWhether you manage a few systems or hundreds, D·engage connects them all with consistent speed and reliability.\n\nContinuous Performance\n\nMarketers can design, test, and deploy strategies directly through an intuitive interface.\n\nOne Platform for Every Environment\n\n...\n\nWhether your setup is local, cloud-native, or hybrid, every channel and dataset stays connected in real time.\nSecure, scalable, and adaptable to your business growth.\n5×\nscalability growth across hybrid deployments\n\n...\n\nD·engage connects directly to your on-premise and cloud environments through remote source technology.\nYour data stays live, accessible, and unified without copies or delays.\nReal-time"
+    ]
+   },
+   {
+    "url": "https://dengage.com/product/zeki-ai/",
+    "title": "Zeki AI - D·engage",
+    "excerpts": [
+     "Zeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency. Explore Now.\n* COMPARE US\n\n...\n\nSegment Shaper\n\nBuild smarter, more dynamic audience segments using AI insights that refine targeting and continuously improve relevance.\ntest capabilities\nYour Data. Finally in Sync.\n\nFrom Data Chaos to Clarity\n\nZeki AI connects directly to your live sources, giving you a single, accurate view of every customer without duplication or delay.\n7.4x\nincrease in revenue\nBook a Demo\n\n...\n\ntest capabilities\n“ Dengage has enabled us to take on spot decisions with the availability of live customer reporting.\n\n...\n\nZeki AI turns complex data and decisions into meaningful actions that save time, drive growth, and create lasting customer connections.\nLearn more\nhttp://zeki%20ai\n\nUnderstand\n\nZeki reads live data and context to understand customer behavior and intent in real time.\nhttp://zeki%20ai\n\nPredict"
+    ]
+   },
+   {
+    "url": "https://dengage.com/product/omnichannel-marketing-automation",
+    "title": "Omnichannel Marketing Automation - D·engage",
+    "excerpts": [
+     "Compare D·engage\nWondering how we compare to your current platform? Explore head-to-head comparisons and discover why teams are making the switch.\nCompare Us Now\n* Resources\n\n...\n\nZeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency. Explore Now.\n* COMPARE US\n\n...\n\nBuilt for marketers who want smarter, faster, and more flexible customer engagement without the complexity.\n\nSecure by Design\n\nplatform\n\nSecure by Design\n\nEnterprise-grade security that keeps customer data safe at every step, across all environments\n\n...\n\nComposable CDP (Flexible by Design)\n\nWith relational tables, remote sourcing, and a composable CDP, marketers get real-time access to live data without duplication or migration.\n\n...\n\nFrom recommendations to automated upsells, D·engage helps you uncover revenue in every interaction without extra manual effort.\nplatform Increase Revenue with Automation\n\nOptimize Campaigns"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/dengage",
+    "title": "Dengage | LinkedIn",
+    "excerpts": [
+     "Website https://dengage.com\nExternal link for Dengage\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London, London\nType Privately Held\nFounded 2018\n\n...\n\nProducts\n\nDengage\n\nDengage\n\nMarketing Automation Software\n\n...\n\nOur composable True CDP activates data where it lives in your cloud or on premise and unifies behavioral, transactional and campaign data into a Star Schema modeled customer data layer for fast analytics and consistent profiles. Every channel is native including email, SMS, WhatsApp, push, in app and on site, all powered by one shared data layer so teams can launch campaigns quickly and scale engagement without limits. Zeki AI predicts customer behavior and recommends next actions. Trusted by 200+ brands in 30+ countries, D·engage delivers freedom, speed and real results."
+    ]
+   },
+   {
+    "url": "https://apps.shopify.com/dengage-public-app",
+    "title": "Dengage - Enable data-driven, multi-channel marketing with Dengage | Shopify App Store",
+    "excerpts": [
+     "Dengage\n\nDengage\n\nPricing Free to install. Additional charges may apply.\nFree to install\nRating 0.0 (0 Reviews)\nDeveloper Dengage\nInstall\n\nFeatured images gallery\n\ndengage-app\n* dengage-app\n\n...\n\nEnable data-driven, multi-channel marketing (SMS, Email, and Webpush) with Dengage\n\nDengage is a Marketing and Messaging Software as a Service (SaaS) provider whose solutions enable brands to automate digital customer engagement to improve customer experience and reduce operating costs. Driven by a team of experts with vast experience in MarTech, the company offers a wide range of products and solutions available both in the Cloud and On-Premises.\nDengage is a Marketing and Messaging Software as a Service (SaaS) provider whose solutions enable brands to automate digital customer engagement to improve customer experience and reduce operating costs.\n\n...\n\nChoose the plan that best fits your business.\nFree\n\nFree to install\n\nDengage charges a recurring subscription fee, the pricing depends on transaction volume & features\nAll charges are billed in USD."
+    ]
+   }
+  ],
+  "decision_id": "decisions_724106741e3463a4a381b97c6ddedc62"
+ }
+}

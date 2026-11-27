@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Formalize",
+  "website": "https://formalize.com",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Formalize",
+   "website": "https://formalize.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.647,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9997109451127241
+   }
+  },
+  "usage": {
+   "input_tokens": 5218,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://formalize.com/en/formalize-raises-30-million",
+    "title": "Formalize Raises €30M to Shape the Future of Compliance Across Europe",
+    "excerpts": [
+     "October 28th, 2025 — Copenhagen, Denmark\n\nFormalize Raises €30M to Continue Shaping the Future of Compliance Across Europe\n\nThe fast-growing company streamlines how thousands of SMEs comply with comprehensive EU regulations and adapt to new rules as they emerge.\n\nFormalize, a rapidly scaling compliance software company, has raised €30 million in a Series B funding round to accelerate its mission of becoming Europe’s leading platform for governance, risk, and compliance. The round was co-led by Acton Capital (DE) and BlackFin Tech (FR), with participation from West Hill Capital and CIBC Innovation Banking. Across Europe, companies are navigating an increasingly complex landscape where regulation and risk go hand in hand. New requirements around data protection, cybersecurity, and reporting — such as GDPR, NIS2, DORA, and ISO 27001 — reflect a shift in how organizations are expected to manage information security and resilience. Formalize addresses this with a single platform that automates compliance workflows, consolidates requirements in one place and helps companies stay ahead of regulatory change.\n“Compliance is no longer optional; it’s essential for doing business. At Formalize, we’re building a future where automation and AI simplify GRC for European SMBs without ever compromising on security or the local expertise that defines us. Our ability to scale and deliver value to thousands of companies places us at the forefront of Europe’s regulatory landscape.”\n\n...\n\nGrowth journey across Europe\n\nSince its inception, and strengthened by its Series A in 2024, Formalize has evolved into a trusted solution for more than 8,000 organizations and over 850 consultancies and law firms. A strong example of this traction is in Spain, where Formalize has been chosen as the national whistleblowing authority, giving millions of employees a secure channel to speak up. “This funding round reflects the strong momentum Formalize has built across Europe and the confidence investors have in our execution. We’ve shown that compliance is mission-critical for businesses of all sizes, and this capital allows us to continue scaling with discipline, strengthening our product and expanding our European footprint” says Formalize CFO, Christian Jessen.\n\nScaling towards European market leadership\n\nThe new funding will enable Formalize to strengthen its position as the go-to compliance operations platform in Europe and scale its presence in key markets such as DACH and France, opening new offices and growing local teams to support customers and partners on the ground.\n\n...\n\nAbout Formalize\n\nAbout Formalize\n\nFounded in 2021, Formalize is a compliance software company helping businesses navigate complex regulatory and risk requirements. From whistleblowing systems to advanced compliance management, its platform automates compliance processes for NIS2, DORA, Whistleblowing, ISO 27001, GDPR and more. Formalize serves over 8,000 customers and has offices in Copenhagen, Aarhus, Madrid and Milan. The company has raised a total of €50M to date and counts more than 160 employees.\n\n...\n\nActon Capital is an international venture capital firm located in Munich and Vancouver. Since 1999, the team has invested in technology-based business models from Europe and North America. With over two decades of experience and a deep understanding of digital transformation, Acton Capital has already supported over 100 startups in building successful businesses.\n\nWant to see Formalize in action?\n\nBook a demo to get an introduction to Formalize\nBook a demo to get an introduction to Formalize\nBook a demo\n\nFormalize in the press\n\nForbes\nTech Crunch\nBørsen\nExpresso\nCorriere della sera\nDownload press kit\nBook a demo"
+    ]
+   },
+   {
+    "url": "https://www.actoncapital.com/news/formalize-raises-eu30m-to-continue-shaping-the-future-of-compliance-across-europe",
+    "title": "Formalize Raises €30M to Continue Shaping the Future of Compliance Across Europe",
+    "excerpts": [
+     "Formalize Raises €30M to Continue Shaping the Future of Compliance Across Europe\n\nby\nActon Capital Press\n|\nOctober 28, 2025\nDenmark\nSaaS\nThe fast-growing company streamlines how thousands of SMEs comply with EU regulations and adapt to new rules as they emerge.\nOctober 28th, 2025 — Copenhagen, Denmark.\nFormalize, a rapidly scaling compliance software company, has raised €30 million in a Series B funding round to accelerate its mission of becoming Europe’s leading platform for governance, risk, and compliance. The round was co-led by Acton Capital (DE) and BlackFin Tech (FR), with participation from West Hill Capital and CIBC Innovation Banking.\nAcross Europe, companies are navigating an increasingly complex landscape where regulation and risk go hand in hand. New requirements around data protection, cybersecurity, and reporting, such as GDPR, NIS2, DORA, and ISO 27001, reflect a shift in how organisations are expected to manage information security and resilience.\n\n...\n\n“This funding round reflects the strong momentum Formalize has built across Europe and the confidence investors have in our execution. We’ve shown that compliance is mission-critical for businesses of all sizes, and this capital allows us to continue scaling with discipline, strengthening our product and expanding our European footprint”--Christian Jessen, Formalize CFO.\nScaling towards European market leadership\nThe new funding will enable Formalize to strengthen its position as the go-to compliance operations platform in Europe and scale its presence in key markets such as DACH and France, opening new offices and growing local teams to support customers and partners on the ground.\n\n...\n\nAbout Formalize\nFounded in 2021, Formalize is a compliance software company helping businesses navigate complex regulatory and risk requirements. Its platform automates compliance processes for NIS2, DORA, ISO27001, GDPR and more. Formalize serves over 8,000 customers and has offices in Copenhagen, Aarhus, Madrid and Milan. The company has raised a total of €50M to date and counts more than 160 employees.\nAbout BlackFin\nBlackFin Capital Partners is an independent private equity and venture capital firm investing in European financial services and technology companies, with over €4.3bn in assets under management as of December 2024."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/510114-61",
+    "title": "Formalize 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 5. Early Stage VC (Series B) | 28-Oct-2025 | $35.1M |  |  | Completed | Generating Revenue\n* 4. Accelerator/Incubator | 01-Jan-2025 |  |  |  | Completed | Generating Revenue\n* 3. Early Stage VC (Series A) | 05-Mar-2024 |  |  |  | Completed | Generating Revenue\n* 2. Seed Round | 30-Sep-2022 | $2.39M | $2.64M |  | Completed | Generating Revenue\n* 1. Seed Round | 25-Jan-2021 | $246K | $246K |  | Completed | Generating Revenue\nTo view Formalize’s complete valuation and funding history, request access »"
+    ]
+   },
+   {
+    "url": "https://innovationbanking.cibc.com/en/news/deal/cibc-innovation-banking-provides-growth-financing-to-compliance-software-company-formalize-in-e30m-series-b-raise",
+    "title": "CIBC Innovation Banking provides growth financing to compliance software company Formalize in €30M Series B raise | CIBC Innovation Banking",
+    "excerpts": [
+     "CIBC Innovation Banking provides growth financing to compliance software company Formalize in €30M Series B raise\n\nOct 28, 2025 Growth Financing Technology and SaaS Copenhagen\nCIBC Innovation Banking has provided a growth financing package to Formalize, the compliance software company, in its €30M Series B funding round. The funding will be used to strengthen its position as a leading compliance operations platform in Europe and scale its presence in key markets such as DACH (Germany, Austria, and Switzerland) and France. It plans to open new offices and expand its local teams to better support these regions.\nFormalize helps SMEs streamline their compliance processes by helping them quickly adapt to new EU rules. It provides a single platform that automates compliance workflows, consolidates requirements and helps companies stay ahead of regulatory change. It raised its Series A in 2024 and is used by more than 8,000 organisations and more than 850 consultancies and law firms.\nJakob Lilholm, CEO and co-founder of Formalize, said: “Compliance is no longer optional; it’s essential for doing business."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/formalize",
+    "title": "Formalize Funding History: $51.6M | Indexed.vc",
+    "excerpts": [
+     "Formalize\n\nCompliance with Confidence\nSave\nFollow\nFormalize is a compliance company in Copenhagen, Denmark, founded in 2021. It has raised $51.6M across 3 rounds, most recently a $32.4M Series B in October 2025.\nCompliance Regtech SaaS\nShare Claim or update this profile Report data issue\nHeadquarters Copenhagen, Capital Region\nEmployees 51–200\nFounded 2021\nBusiness Model B2B\nWebsite formalize.com\nTotal Funding $51.6M\nLast Round $32.4M Series B Oct 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 3 funding rounds and 2 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nFormalize is a European compliance operations platform founded in 2021 that helps organizations manage governance, risk, and compliance (GRC) workflows across frameworks including ISO 27001, NIS2, DORA, and GDPR. Its platform connects risk management, policy lifecycle, third-party audits, incident tracking, and whistleblowing into a unified system, replacing fragmented spreadsheets and point tools. Trusted by over 8,000 companies across 80+ countries, Formalize is headquartered in Copenhagen and Aarhus, Denmark, and partners with leading firms such as Fieldfisher, BDO, and DLA Piper.\nLinkedIn\n\nFunding History\n\nData from Indexed.vc · Updated November 19, 2026 · Cite\nSeries B Series B Oct 2025\n$32.4M\nOct 2025\n\n2 morefunding events\n\n* Series A 2024 1 investor\n* Seed 2022\nFunding: Seed through Series B. Amounts, valuations, and investors where available.\nCreate Free Account\n\nInvestors"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/whistleblower-software/financials",
+    "title": "Formalize Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nFormalize company logo\n\nFormalize\n\nUnclaimed\nformalize.com\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n\nTotal Raised\n\n$56.55M\n\nInvestors Count\n\n7\n\nFunding, Valuation & Revenue\n\n5 Fundings\nFormalize has raised $56.55M over 5 rounds .\nFormalize's latest funding round was a Series B for $34.95M on October 28, 2025 .\n* Date | Round | Amount | Investors | Valuation Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model. | Revenue | Sources\n* 10/28/2025 | Series B | $34.95M | Acton Capital , BlackFin Capital Partners , CIBC Innovation Banking , and West Hill Capital | $XXM | 0 FY undefined | 6\n* 3/5/2024 | Series A | $XXM | Subscribe to see more | $XXM | 0 FY undefined | 10\n* 6/9/2023 | Seed | $XXM | Subscribe to see more | $XXM | 0 FY undefined | 10\n* 10/13/2022 | Seed VC | $XXM | Subscribe to see more | $XXM | 0 FY undefined | 10\n*  | Other Investors |  | Subscribe to see more | $XXM | 0 FY undefined | 10\n* Date | 10/28/2025 | 3/5/2024 | 6/9/2023 | 10/13/2022 | \n* Round | Series B | Series A | Seed | Seed VC | Other Investors\n\n...\n\nFormalize Investors\n\n7 Investors\nFormalize has 7 investors . West Hill Capital invested in Formalize's Series B funding round .\n* First funding | Last Funding | Investor | Rounds | Board Seats | Type | Location\n* 10/13/2022 | 10/28/2025 | West Hill Capital | 3 Seed VC, Series A (2024), Series B (2025) |  | Venture Capital | United Kingdom\n* 00/00/0000 | 00/00/0000 | BlackFin Capital Partners | Subscribe to see more |  | Private Equity | France"
+    ]
+   },
+   {
+    "url": "https://tech.eu/2025/10/28/formalize-raises-eur30m-to-advance-compliance-solutions-across-europe",
+    "title": "Formalize raises €30M to advance compliance solutions across Europe - Tech.eu",
+    "excerpts": [
+     "* Cloover’s billion-dollar round headlines a fintech-heavy month led by Germany\nSoftware development\n\nFormalize raises €30M to advance compliance solutions across Europe\n\nThe company supports thousands of SMEs in efficiently maintaining compliance with EU regulations and responding to regulatory changes.\nTamara Djurickovic 28 October 2025\nShare\nFacebook Twitter Linkedin\nFormalize raises €30M to advance compliance solutions across Europe\nCopenhagen-based Formalize has raised €30 million in a Series B co-led by Acton Capital and Blackfin Tech , with participation from West Hill Capital and CIBC Innovation Banking. The company has raised €50 million to date.\nAcross Europe, organisations face an increasingly complex, interconnected regulatory landscape, with evolving rules reshaping expectations for information security, resilience, and reporting across industries and regions.\nFormalize, addresses this with a single platform that automates compliance workflows, consolidates requirements, and supports companies in managing ongoing regulatory change.\nFounded in 2021, Formalize is a compliance software company whose platform supports NIS2, DORA, ISO 27001, GDPR, SOC 2, and related frameworks. The company began with its Whistleblower Software and has expanded into broader risk, privacy, and data compliance. Today, it serves organisations in over 80 countries and supports more than 12 languages.\nJakob Lilholm , CEO and co-founder of Formalize, said compliance has become a basic requirement for doing business.\nAt Formalize, we’re building a future where automation and AI simplify GRC for European SMBs without ever compromising on security or the local expertise that defines us. Our ability to scale and deliver value to thousands of companies places us at the forefront of Europe’s regulatory landscape,\nLilholm added.\nThe new funding will support expansion across Europe, with plans to increase presence in key markets such as the DACH region and France by opening additional offices and growing local teams to support customers and partners."
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/formalize",
+    "title": "Formalize funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "1. Companies\n2. Formalize\nFormalize logo\nDenmark · Series B\n\nWho invested in Formalize\n\nA Series B startup in Denmark, working in regtech and saas, backed by 7 investors.\nFollow Contact\n   Copy link Link copied\nTop investors\nWest Hill Capital logo Acton Capital logo BlackFin Capital Partners logo Fin Capital logo CIBC logo CIBC Innovation Banking logo +1\nFunding summary Updated 20 Nov 2026\n$51M raised across 2 rounds since 2024, from 3 sources\n$16M Growth $35M Series B\nLatest round Series B, $35M Oct 2025\nLed by Acton Capital and BlackFin Capital Partners\nStep-up i 2.2×\nInvestors 7 (3 led)\nSee who backed them ↓\n\nThe funding story\n\nEach circle is a round, placed by date and sized by amount. The line above is the running total.\n2025\n$16M Growth $35M Series B\nFirst round Growth, $16M Mar 2024\nBiggest round $35M Series B · Oct 2025\nBetween rounds 20 months from the last two\n\nThe rounds\n\n1. Oct 2025\nSeries B $35M 5 new 1 returning\n* Acton Capital logo Acton Capital Lead\n\n...\n\n* Fin Capital logo Fin Capital\n* CIBC logo CIBC\n* CIBC Innovation Banking logo CIBC Innovation Banking\n* West Hill Capital logo West Hill Capital\nReported by Silicon Canals and 1 other\n2. Mar 2024\nGrowth $16M 2 new\n* Blackfin Capital Partners Lead\n* West Hill Capital logo West Hill Capital\nReported by West Hill Capital\n\nPitch the investors who backed them\n\n...\n\nQ Who invested in Formalize?\n\nFormalize's investors include West Hill Capital, Acton Capital, BlackFin Capital Partners, Blackfin Capital Partners and Fin Capital, and 2 more on record. Acton Capital led its latest round.\n\nQ How much has Formalize raised?\n\nFormalize has raised $51M across 2 rounds since 2024.\n\nQ When did Formalize last raise?\n\nFormalize's most recent round was a Series B of $35M in Oct 2025, led by Acton Capital."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/formalize-copenhagen-dk/fundraising",
+    "title": "Formalize",
+    "excerpts": [
+     "UpdatedNov 23, 2026\n<Formalize logo>\n\nFormalize\n\nFormalize, Spain's national whistleblowing authority, provides a compliance operations platform connecting risks, controls, incidents, and policies for compliance professionals.\n* Founded\n* 2021\n* HQ\n* Copenhagen, DK Denmark\nwebsite linkedin\nDisclosed Funding$51.2 million\nLast Deal Details€30 millionSeries B\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date\n* Series B | October 2025 | View Series B details: €30,000,000 | €45,000,000\n* Series A | March 2024 | View Series A details: €15,000,000 | €15,000,000\n{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"@id\":\"aventure.vc/companies/formalize-copenhagen-dk#organization\",\"url\":\"aventure.vc/companies/formalize-copenhagen-dk\",\"name\":\"Formalize\",\"legalName\":\"Formalize ApS\",\"description\":\"Formalize, Spain's national whistleblowing authority, provides a compliance operations platform connecting risks, controls, incidents, and policies for compliance professionals.\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"images-v2.aventure.vc/logos/5ds/5Dsax42eFPJRsftlyhC3P.png\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"images-v2.aventure.vc/logos/5ds/5Dsax42eFPJRsftlyhC3P.png\"},\"sameAs\":[\"formalize.com\",\"linkedin.com/company/formalize-com\"],\"foundingDate\":\"2021\"}\n{\"@context\":\"schema.org\",\"@type\":\"CollectionPage\",\"@id\":\"aventure.vc/companies/formalize-copenhagen-dk/fundraising#webpage\",\"url\":\"aventure.vc/companies/formalize-copenhagen-dk/fundraising\",\"name\":\"Formalize Financing History - aVenture Research\",\"description\":\"Recorded financing events, disclosed amounts, and participants for Formalize.\",\"about\":{\"@type\":\"Organization\",\"@id\":"
+    ]
+   },
+   {
+    "url": "https://funding.tech.eu/companies/formalize-e4fa01a1",
+    "title": "Formalize funding: €45M, 2 rounds, 4 investors · Copenhagen",
+    "excerpts": [
+     "Formalize\n\nA compliance operations platform designed to streamline compliance workflows and automate processes for various frameworks and regulations\nFormalize has raised €45M across 2 funding rounds from 4 investors, most recently a Series B round in Oct 2025. Based in Copenhagen, Denmark; active in Software. Data as of Nov 2026.\nCopenhagen, Denmark formalize.com/en ↗\nSoftware\n← All companies\nTotal raised\n€45M\n€45,000,000\nFunding rounds\n2\nInvestors\n4\ndistinct backers\nActive since\n2024-03\nlatest 2025-10\n\nFunding by year\n\nEUR raised per year\nPNG\nFormalize — funding by year — interactive chart.\nData table\n*  | Formalize — funding by year\n* 2024 | €15M\n* 2025 | €30M\n\nSignals\n\nHigh confidence\nRaise-next likelihood 70\nbase rate 48% for Series B\n* ▲In typical raise window\n* ▲Up-round momentum\n\n...\n\nFunding rounds\n\n2 rounds\n* 2025-10-28 Series B €30M\nActon Capital Partners , BlackFin Tech , CIBC Innovation Banking , West Hill Capital\n* 2024-03-05 Series A €15M\nBlackFin Tech\n* Date | Stage | Amount | Investors | \n* 2025-10-28 | Series B | €30M | Acton Capital Partners , BlackFin Tech , CIBC Innovation Banking , West Hill Capital | View deal →\n* 2024-03-05 | Series A | €15M | BlackFin Tech | View deal →\n\nInvestors\n\n4\nActon Capital Partners BlackFin Tech CIBC Innovation Banking West Hill Capital"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6e0a2324ff71ce88cc59139dfba02af7"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Matillion",
+  "website": "https://matillion.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Matillion",
+   "website": "https://matillion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.562,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9992399695315649
+   }
+  },
+  "usage": {
+   "input_tokens": 2917,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-SOC-2-Type-II-FINAL-Report-073126.pdf",
+    "title": "Matillion SOC 2 Type II FINAL Report - 073126",
+    "excerpts": [
+     " Performing procedures to obtain evidence about whether the description is presented in accordance with the description criteria\n Performing procedures to obtain evidence about whether controls stated in the description were suitably designed to provide reasonable assurance that the service organization achieved its service commitments and system requirements based on the applicable trust services criteria\nMatillion Limited | SOC 2 Type II 6\nFor the Period Ending July 31, 2026\n Testing the operating effectiveness of controls stated in the description to provide reasonable assurance that the service organization achieved its service commitments as system requirements based on the applicable trust services criteria\n\n...\n\nMatillion Limited | SOC 2 Type II 11\nFor the Period Ending July 31, 2026\nb. The controls stated in the description were suitably designed throughout the period August 1, 2025 to July 31, 2026, to provide"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-FINAL-SOC-1-Type-II-083126.pdf",
+    "title": "https://www.matillion.com/uploads/trust-center/Matillion-FINAL-SOC-1-Type-II-083126.pdf",
+    "excerpts": [
+     "Matillion Limited ’s Responsibilities In Section II of this report, the Company provided an assertion about the fair presentation of the description and the suitability of design and operating effectiveness of the controls to achieve the related control objectives stated in the description. The Company is responsible for preparing the description and for the assertion, including the completeness, accuracy, and method of presentation of the description and the assertion; providing the services covered by the description; specifying the control objectives and stating them in the\n\n...\n\nFor the Period Ending August 31, 2026\n10\n\nDESCRIPTION OF RELEVANT CONTROLS PROVIDED BY MATILLION LIMITED\n\nCompany Overview\n\nMatillion is a global company, founded in Manchester.\n\n...\n\nThe Company maintains systems that manage the flow of information and facilitate communication with its customers.\nMatillion Limited | SOC 1 Type II\nFor the Period Ending August 31, 2026\n25"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-SOC-2-Type-2-FINAL-Report-073125.pdf",
+    "title": "Matillion SOC 2 Type 2 FINAL Report - 073125",
+    "excerpts": [
+     "The description does not disclose the actual controls at the subservice organizations.\nMatillion Limited | SOC 2 Type II 5\nFor the Period Ending July 31, 2025\n\n...\n\n Performing procedures to obtain evidence about whether controls stated in the description were suitably designed to provide reasonable assurance that the service organization achieved its service commitments and system requirements based on the applicable trust services criteria\n\n...\n\n How the Company’s system interacts with user entities, subservice organizations, or other parties\n Internal control and its limitations\n\n...\n\n(10) Other aspects of the Company’s control environment, risk assessment process, information and communication systems, and monitoring of controls that are relevant to the services provided and the applicable trust services criteria.\n\n...\n\nFor the Period Ending July 31, 2025\nb. The controls stated in the description were suitably designed throughout the period August 1, 2024 to July 31, 2025, to provide reasonable assurance that"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/trust-center?78bb7693_page=3",
+    "title": "Matillion Trust Center | Security and Compliance Documents",
+    "excerpts": [
+     "Matillion Certifications and Attestations\n\nSOC1 TYPE2 Matillion SOC1 TYPE2 Report 2025-2026 SOC1 Type 2 accreditation demonstrates the commitment from Matillion to create, implement and maintain security policies and practices that address and adhere to AICPA principles.\n\n...\n\nto achieve the control objectives included in the description throughout a specified period. Download the report\nSOC2 TYPE2 Matillion SOC2 TYPE2 Report 2025-2026 Matillion undergoes SOC2 external audit once a year to demonstrate the continuous monitoring of controls designing, implementation and operating effectiveness levels in accordance with the AICPA’s criteria. Download the report\nSOC3 Report Matillion SOC3 Report 2025 - 2026 SOC3 Report demonstrates the commitment from Matillion to Customers that company's security controls are trustworthy."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/trust-center?d6f86836_page=2",
+    "title": "Matillion Trust Center | Security and Compliance Documents",
+    "excerpts": [
+     "SOC1 TYPE2 Matillion SOC1 TYPE2 Report 2025-2026 SOC1 Type 2 accreditation demonstrates the commitment from Matillion to create, implement and maintain security policies and practices that address and adhere to AICPA principles.\n\n...\n\nDownload the report\nSOC2 TYPE2 Matillion SOC2 TYPE2 Report 2025-2026 Matillion undergoes SOC2 external audit once a year to demonstrate the continuous monitoring of controls designing, implementation and operating effectiveness levels in accordance with the AICPA’s criteria. Download the report\nSOC3 Report Matillion SOC3 Report 2025 - 2026 SOC3 Report demonstrates the commitment from Matillion to Customers that company's security controls are trustworthy. Download the report\nISO 27001 : 2022 ISO 27001 : 2022 Certificate Matillion is now ISO 27001 : 2022 compliant. Matillion maintains an Information Security Management System (ISMS) that aligns with the requirements of the ISO/IEC 27001:2022 standard."
+    ]
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6ae0ae554ba99f07e90f35c9/6aec6c54331cb7dd7227481a_Matillion-SOC-2-Type-II-FINAL-Report-073126.pdf",
+    "title": "Matillion SOC 2 Type II FINAL Report - 073126",
+    "excerpts": [
+     "covered by the description; selecting the applicable trust services criteria and stating the related controls in the description; and identifying the risks that threaten the achievement of the service organization’s service commitments and system requirements.\n\n...\n\n Performing procedures to obtain evidence about whether the description is presented in accordance with the description criteria\n Performing procedures to obtain evidence about whether controls stated in the description were suitably designed to provide reasonable assurance that the service organization achieved its service commitments and system requirements based on the applicable trust services criteria\n\n...\n\nMatillion Limited | SOC 2 Type II 11\nFor the Period Ending July 31, 2026\nb. The controls stated in the description were suitably designed throughout the period August 1, 2025 to July 31, 2026, to provide\n\n...\n\nMatillion hosts a Web site to supplement their ability to communicate and exchange information with their customers. Each page targets a specific audience and is designed to address their business needs depending upon the version of the Matillion product they are using."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion_PCI-DSS-v4-0-1-ROC_AOC.pdf",
+    "title": "Data Security Standard",
+    "excerpts": [
+     "Part 1. Contact Information\nPart 1a. Assessed Entity (ROC Section 1.1)\nCompany name: Matillion Ltd\nDBA (doing business as): Matillion Ltd\nCompany mailing address: Two New Bailey, Stanley Street, Salford, Manchester, Lancashire, United Kingdom, M3 5GS\nCompany main website: www.matillion.com\nCompany contact name: Mr. Graeme Park\n\n...\n\nMatillion advises customers to sample only from non-production environments, but does not technically enforce this. Sampled data and conversation state are encrypted at rest and, for conversation state, also at the application layer (double encryption); logs are stored in an encrypted Postgres database within Matillion's AWS account and are protected by SSL in transit.\n\n...\n\nAll rights reserved. Page 11\n\nSection 2 Report on Compliance\n\n( ROC Sections 1.2 and 1.3 )\nDate Assessment began: Note: This is the first date that evidence was gathered, or observations were made.\n2026-07-06\nDate Assessment ended: Note: This is the last date that evidence was gathered, or observations were made.\n2026-08-31"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-SOC-3-Report-073126.pdf",
+    "title": "Matillion SOC 3 Report - 073126",
+    "excerpts": [
+     "Those standards require that we plan and perform our examination to obtain reasonable assurance about whether management's assertion is fairly stated, in all material respects. We believe that the evidence we obtained is sufficient and appropriate to provide a reasonable basis for our opinion.\n\n...\n\nThe description presents Matillion’s controls, the applicable trust services criteria, and the types of complementary subservice organization controls assumed in the design of Matillion’s controls.\n\n...\n\nnot, therefore, include every aspect of the system that each individual user may consider important to his or her own particular needs.\nMatillion Limited | SOC 3 7\nFor the Period Ending July 31, 2026\nb. The controls stated in the description were suitably designed throughout the period August 1, 2025 to July 31, 2026, to provide reasonable assurance that Matillion’s service commitments and system\n\n...\n\nMatillion Limited | SOC 3 8\nFor the Period Ending July 31, 2026\n\nDESCRIPTION OF MATILLION’S PLATFORM SYSTEM\n\nCompany Overview\n\nMatillion is a global company, founded in Manchester."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/security",
+    "title": "Security and Scalability",
+    "excerpts": [
+     "Security\n\nTrusted and\n\nsecure by design\nWe’ve built enterprise-grade security measures into the very foundations of Matillion. Right from the start, our systems, processes and procedures are proactively designed for enhanced security. We’re SOC1 Type II, SOC2 Type II and SOC3 accredited, with ISO 27001 certification.\nTrust Center\n* Group 134\n* Group 133\n* SOC TEAL 1\n* Group 131\n* Group 130\n* PCI 1\n* Ccpa 1\n* Csastar 1\n\nSecure and scalable data movement,\n\ntransformation, orchestration and observability\n\n...\n\nThis accreditation showcases Matillion's dedication to creating, implementing, and maintaining security policies and practices that align with AICPA principles.\n\nSOC 2 Type II\n\nMatillion undergoes annual external audits to monitor the design, implementation, and effectiveness of its controls in accordance with the AICPA’s criteria.\n\nISO 27001"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/ISO-27001-2022-Certificate-Matillion-Limited-1.pdf",
+    "title": "[PDF] ISO-27001-2022 Certificate Matillion Limited",
+    "excerpts": [
+     "This certificate remains the property of the Centre for Assessment and may be withdrawn without notice and is valid based on the above-named organisation ensuring continued commitment to compliance against the harmonised standards as defined and or associated.\n\n...\n\n675 15 th Street, Floor 21, Denver, CO 80202 United States\n\nBS EN ISO/IEC 27001:2022\n\nCentre for Assessment Ltd confirms that this organisation has been audited and the requirements for\n\nregistration have been met for the following scope:\n\nAll assets, staff, and facilities involved in the development and supply – from offices within the United\n\n...\n\nStatement of Applicability: version 1.2 Dated 25 th April 2025\nCertificate Number: 23/1949\nDate of Initial Certification: 25 th September 2022 Date of Issue: 5 th August 2025\nDate of Expiry: 24 th September 2028 Revision: 0\nSigned:\nOn behalf of Centre for Assessment Ltd"
+    ]
+   }
+  ],
+  "decision_id": "decisions_c66552f81dd489f698fafa1670ca4d7d"
+ }
+}

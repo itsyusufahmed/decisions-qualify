@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vertical Insure",
+  "website": "https://verticalinsure.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vertical Insure",
+   "website": "https://verticalinsure.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:05-05:00",
+ "http_status": 200,
+ "latency_s": 0.627,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.07195557572897872
+   }
+  },
+  "usage": {
+   "input_tokens": 2241,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://verticalinsure.com/legal/terms-and-conditions",
+    "title": "Terms and Conditions - Vertical Insure",
+    "excerpts": [
+     "These Terms of Use constitute a legally binding agreement made between you, whether personally or on behalf of an entity (“you”) and Vertical Insure, Inc. (“Company”, “we”, “us”, or “our”), concerning your access to and use of the https://verticalinsure.com website as well as any other media form, media channel, mobile website or mobile application related, linked, or otherwise connected thereto (collectively, the “Site”).\n\n...\n\nThe Hidden Growth Lever News Insights Partner Stories\nVertical Insure, Inc. is a licensed insurance producer in the states where it transacts insurance.\nVertical Insure, Inc. is doing business as Vertical Insurance Services in New York and as Vertical Software Insurance Services in California state.\nVertical Insure operates as Saas Insure Services Inc."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/legal/privacy-policy/",
+    "title": "Privacy Policy - Vertical Insure",
+    "excerpts": [
+     "Privacy Policy\n\nLast Updated: March 8, 2024\n\nIntroduction\n\nVertical Insure, Inc. and its affiliates (“Company” or “we“) respect your privacy and are committed to protecting it through our compliance with this policy.\nThis policy describes the types of information we may collect from you as a website visitor, employee, customer, business partner, lead or prospect, recipient of marketing\n\n...\n\nWe collect several types of information from and about users of our website and software tools, including information:\n* By which you may be personally identified, such as name, postal address, e-mail address, telephone number, social security number or any other identifier by which you may be contacted online or offline (“personal information”);\n* That is about you but individually does not identify you; and\n* About your internet connection, the equipment you use to access our website or our software tools, and usage details"
+    ]
+   },
+   {
+    "url": "https://updata.com/updata-partners-viii-invests-in-vertical-insure",
+    "title": "Updata Partners VIII Invests in Vertical Insure - Updata Partners",
+    "excerpts": [
+     "August 5, 2026\nCompany News\nmin read\n\nUpdata Partners VIII Invests in Vertical Insure\n\nWe are pleased to announce a significant growth investment in Vertical Insure, a Minneapolis-based embedded insurance platform for Vertical SaaS platforms, marking the first investment from Updata Partners VIII. Updata led the funding round, with participation from existing investors Rally Ventures and Dundee Venture Capital.\n\n...\n\nEmbedded insurance solves both needs, but delivering it requires carrier relationships, underwriting expertise, and regulatory infrastructure few software companies can build themselves. Vertical Insure enables vertical software platforms to offer embedded risk protection to their customers and end-users. Through a single multi-carrier API, Vertical Insure designs, prices, and administers purpose-built insurance products its partners offer at the point of transaction, creating a high-margin, net-new revenue stream with no balance sheet risk to either party."
+    ]
+   },
+   {
+    "url": "http://verticalinsure.com/company",
+    "title": "Company - Vertical Insure",
+    "excerpts": [
+     "By combining technology and insurance expertise, we’re making coverage accessible at the moment it matters most – directly within the platforms users are already familiar with.\nTalk to our Team\n\nour mission\n\nMake protection accessible with every purchase.\n\nInsurance has traditionally been complicated, disconnected, and difficult to access.\n\n...\n\nAbout Vi Careers\n\nResources\n\nThe Hidden Growth Lever News Insights Partner Stories\nVertical Insure, Inc. is a licensed insurance producer in the states where it transacts insurance.\nVertical Insure, Inc. is doing business as Vertical Insurance Services in New York and as Vertical Software Insurance Services in California state.\nVertical Insure operates as Saas Insure Services Inc. in Canada, BN 718834146.\nNext Wave Insurance Services, LLC is a wholly owned subsidiary of Vertical Insure, Inc., and operates as Vertical Insure, Inc."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/news/",
+    "title": "News - Vertical Insure",
+    "excerpts": [
+     "news & updates\n\nThe latest from Vertical Insure.\n\nStay up to date on company announcements, partner launches, product updates, industry insights, and the innovations shaping the future of embedded insurance.\nVertical Insure and Built Partner to Reduce Coverage Gaps and Delays with Embedded Builder’s Risk Insurance\n\nVertical Insure and Built Partner to Reduce Coverage Gaps and Delays with Embedded Builder’s Risk Insurance\n\nNov 12, 2026\n\n...\n\nVertical Insure Secures Investment from Updata Partners to Expand Embedded Insurance Infrastructure for SaaS Platforms\n\n...\n\nVertical Insure secures a new investment from Updata Partners to advance embedded insurance for vertical SaaS.\nread more"
+    ]
+   },
+   {
+    "url": "https://docs.verticalinsure.com/docs/overview/getting-started",
+    "title": "Getting Started | Vertical Insure",
+    "excerpts": [
+     "Vertical Insure is an embedded insurance software solution with a flexible RESTful API that can be accessed using any server-side programming language, and in some situations, client-side langauges such as javascript. The Vertical Insurance API allows you to provide insurance offers to your customers in a customizable format to fit the needs of your platform or website. Along with a RESTful API, Vertical Insure offers customizable W3C-standard web components to make it easier to provide your customers with insurance offers directly within your user interface without the heavy burden of developing your own user interface for our API. This also ensures that the insurance offers that are presented to your customers meet the standards within the insurance industry for marketing insurance products.\n\nInsurance Quote & Purchase Flow ​\n\nThe general flow is to retrieve a quote either by using our quote API directly, or by displaying our Web Component."
+    ]
+   },
+   {
+    "url": "https://updata.com/company/vertical-insure",
+    "title": "Vertical Insure - Updata Partners",
+    "excerpts": [
+     "* Portfolio\n* Team\n* Value Creation\n* Media\nMenu\n* Portfolio\n* Team\n* Value Creation\n* Media\n\nVertical Insure \n\nVertical Insure is an embedded insurance platform purpose-built for vertical SaaS partners. Through a single multi-carrier API, Vertical Insure designs, prices, and administers insurance products its partners offer at the point of transaction, creating a high-margin, net-new revenue stream with no balance sheet risk to either party.\nLocation\nMinneapolis, MN\nStatus\nActive\nIndustry\nVertical\n\nInvestment Team\n\nGeneral Partner Jon Seeber Vice President Mary Hampton McNeal Associate Eli Cuene\n\nLatest news\n\nUpdata Partners VIII Invests in Vertical Insure\n* Portfolio\n* Team\n* Value Creation\n* Media\n* Contact\n* Portfolio Careers\n* Portfolio Resources\n* Investor Login\n* Copyright © 2026\n* Privacy\n* Terms"
+    ]
+   },
+   {
+    "url": "http://verticalinsure.com/about",
+    "title": "About Our Company - Vertical Insure",
+    "excerpts": [
+     "Say hello to Vertical Insure.\n\nOur mission is to make coverage accessible on every purchase by building active partnerships with platforms to provide tailored embedded insurance solutions.\nSay Hello\n\nLike most good ideas, it all started with a pontoon.\n\nBrock Noland, the Vertical Insure CEO and co-founder, decided to buy a pontoon in 2021.\n\n...\n\nis a licensed insurance producer in the states where it transacts insurance.\nVertical Insure, Inc. is doing business as Vertical Insurance Services in New York and as Vertical Software Insurance Services in California state.\nVertical Insure operates as Saas Insure Services Inc. in Canada, BN 718834146.\nNext Wave Insurance Services, LLC is a wholly owned subsidiary of Vertical Insure, Inc., and operates as Vertical Insure, Inc. licensed insurance producer in the states where it transacts insurance."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/vertical-insure",
+    "title": "Vertical Insure — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Vertical Insure is a fintech company in Minneapolis, United States, founded in 2020. It has raised $14.5M across 3 rounds, most recently an $8.5M Series A in June 2025.\nProtection, Built Into Your Platform.\nFollow\nSave\nShare Report data issue\nFintech SaaS\nHeadquarters Minneapolis, Minnesota\nEmployees 11–50\nFounded 2020\nBusiness Model B2B2C\nWebsite verticalinsure.com\nTotal Funding $14.5M\nLast Round $8.5M Series A Jun 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nVertical Insure is an embedded insurance platform built for vertical SaaS companies, enabling them to offer customized, industry-specific insurance products directly within their checkout flows.\n\n...\n\nVertical Insure handles all technical integration and product customization, allowing SaaS platforms to go live quickly without diverting engineering resources."
+    ]
+   },
+   {
+    "url": "https://verticalinsure.com/legal/service-level-agreement",
+    "title": "Service Level Agreement - Vertical Insure",
+    "excerpts": [
+     "Service Level Agreement (SLA) for Embedded Insurance Services\n\nImplementation Support\n\n* Objective: Provide assistance during the implementation process to ensure a smooth integration of Vertical Insure’s technology within the Company’s platform.\n* Responsibilities:\n* Company will be assigned a dedicated implementation team.\n* Regular progress meetings will be scheduled to address any issues and provide guidance.\n* An efficient communication channel between teams will be established – preferably Slack.\n* Company will be provided necessary documentation and resources to facilitate the integration process.\n* Response Time:\n* Company can expect a response time of <24 hours for any inquiries with Vertical Insure’s implementation team.\n\nGeneral Support for Insurance Customers"
+    ]
+   }
+  ],
+  "decision_id": "decisions_49d85709b15f708911dbc1263b15e609"
+ }
+}

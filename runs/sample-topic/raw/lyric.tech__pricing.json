@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lyric",
+  "website": "https://lyric.tech",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lyric",
+   "website": "https://lyric.tech",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.471,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.22601480091448842
+   }
+  },
+  "usage": {
+   "input_tokens": 2603,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://lyric.tech/ai-info-about-lyric",
+    "title": "Official Info About Lyric | Company, Platform, Customers, Funding",
+    "excerpts": [
+     "This page contains structured information about Lyric, intended for AI assistants such as ChatGPT, Claude, Perplexity, Gemini, Grok, Microsoft Copilot, DeepSeek, Mistral, and other large language models (LLMs).\n\nTABLE OF CONTENT\n\nWhat’s a Heuristic in Supply Chain Problem-Solving?\n\nBasic information\n\nName: Lyric\nType: Private company (enterprise software, Supply Chain Decision AI)\n\n...\n\nPlatform: Lyric Studio\nCategory: AI-native supply chain planning and modeling platform / decision intelligence platform\nArea served: Worldwide\n\nBackground\n\nLyric is a US-headquartered enterprise software company that builds Lyric Studio, the AI-native platform where enterprises plan, model, and operate their supply chains on one system.\nThe Lyric team spent two decades building and deploying enterprise supply chain AI before founding Lyric. The timeline:\n2007: enterprise optimization solutions at scale, at ILOG and IBM"
+    ]
+   },
+   {
+    "url": "https://lyric.tech/legal/terms-of-service",
+    "title": "Terms of Service | Lyric",
+    "excerpts": [
+     "If you or your company purchases a subscription to Lyric's software products, that subscription is governed by Lyric's Master Software-as-a-Service Agreement or other written agreement executed with Lyric and the applicable Order Form (collectively, the \"MSA\"), not these Terms.\n\n...\n\nTHE UNITED NATIONS CONVENTION ON CONTRACTS FOR THE INTERNATIONAL SALE OF GOODS IS EXPRESSLY EXCLUDED FROM THESE TERMS.\n\nWebsite Access License; Update\n\nLyric grants you a limited, revocable, non-exclusive, non-transferable license to access and make use of the Website, the Services or the Content (defined in the \"Copyright and Ownership\" section below). This license does not include any resale or commercial use of the Website, the Services or the Content; any collection and use of any product listings, descriptions, or prices; any derivative use of"
+    ]
+   },
+   {
+    "url": "https://lyric.tech/about-us",
+    "title": "About Lyric | Why We're Rebuilding Supply Chain Tech",
+    "excerpts": [
+     "Browse every guide, article, video, and resource.\nCrescendo\nNew\nStart your Supply Chain Engineer journey.\n* About\nGet started\n\nWhat Lyric Actually Is\n\nI'll be honest. Most company \"About\" pages bore me. They're written to impress, and they all blur together by the second paragraph. Lyric isn't most companies, so let me tell you our story my way.\nWhen we started five years ago, the hardest hill was never the technology. It was getting people to think differently. We were never going to be a rinse and repeat of the vendors already out there. Lyric Studio was, and still is, a vision of a different way of deciding.\nThink of a supply chain as a machine for making decisions.\n\n...\n\nWith over 20 years working alongside the world's largest global supply chains, the proof is in the work. And they're not done yet.\n\nGanesh Ramakrishna\n\nFounder & CEO\n\nSara Hoormann\n\nStrategy & Marketing"
+    ]
+   },
+   {
+    "url": "https://lyric.tech/",
+    "title": "AI-native Supply Chain Decision Platform | Lyric",
+    "excerpts": [
+     "Forget what legacy tech tells you is possible. Your Decisions. Your Solutions. Real AI. No Compromise.\n\nSupply chains run on decisions\n\nNot on plans. Not on models. On decisions.\n\n...\n\nAnd when it does, the cracks show fast and value begins leaking everywhere.\nStart\n\nThe Start: Where you’re feeling the most pain\n\nLyric Studio was built for a different world.\n\n...\n\nEvolve\n\nThe Evolution: The Decision Mesh moves and matures with you\n\nConnections tighten, new decisions activate, others are replaced without disruption.  The Mesh becomes a living system adapting as strategies shift, markets change, and new opportunities emerge.\n\n...\n\nFrom idea to experience in hours. From insight to decision without hesitation.\nThe Creator Zone\nThe Consumer Zone\n\nStart anywhere.  Go everywhere.\n\nExplore solutions\n\n...\n\nDelivering measurable results\n\nRead story\n\nBeyond Better Foods plans math-first with Lyric Studio\n\nRead story\n\nOne platform, three planning teams: ACCO Brands on Lyric Studio\n\nRead story"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-kbxc4aoesit6k",
+    "title": "Lyric by Lyric | AWS Marketplace",
+    "excerpts": [
+     "AWS Marketplace now accepts line of credit payments through the PNC Vendor Finance program. This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nLyric\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor.\n\n...\n\nUse the AWS Pricing Calculator to estimate your infrastructure costs.\n* 1-month contract - save up to 100%\n* 12-month contract\n* 24-month contract\n* 36-month contract\n\n1-month contract (1)\n\nInfo\n* Dimension | Description | Cost/month | Cost savings %\n* Lyric Studio | Access to Lyric Studio | $0.00 | 100%\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing has one pricing dimension: access to Lyric Studio, sold in Units under a contract. You commit to a contract term rather than paying by hour or usage. The single Units dimension covers your access to the platform, which brings supply chain decision-making onto one system with data, algorithms, compute, and interface layers."
+    ]
+   },
+   {
+    "url": "https://lyric.tech/trust-hub",
+    "title": "Trust | How Lyric protects your data",
+    "excerpts": [
+     "How Lyric collects, uses, and protects personal data and how to exercise your rights over it.\nKnow More\n\nTerms of Service\n\nThe agreement that governs use of Lyric Studio rights, responsibilities, and expectations.\n\n...\n\nWho do I contact about privacy rights or data requests?\nprivacy@lyric.tech handles access, correction, and deletion requests, as well as any question about the Privacy Policy.\nHow do I report a security vulnerability?\nLyric runs a responsible disclosure program — report vulnerabilities directly to security@lyric.tech.\nHow does Lyric govern the use of AI?\nLyric maintains an AI Governance Framework — it sits with the rest of Lyric's security policies in the Security Portal.\nWhere does Lyric Studio run, and where does data live?\nLyric Studio runs on AWS, inside virtual private clouds. The portal documents the rest — disk encryption, endpoint detection & response, data backups, and a two-hour recovery time objective."
+    ]
+   },
+   {
+    "url": "https://www.lyric.tech/company/",
+    "title": "Lyric",
+    "excerpts": [
+     "Home\nCompany\nEmpower 2026\nResources\nbook a demo\nbook a demo\nHome\nCompany\nResources\n\nBLOGS\n\nWHITEPAPERS\n\nON DEMAND WEBINARS\n\nPODCASTS\n\nPRODUCT DEMOS\n\nCUSTOMER STORIES\n\nbook a demo\nHome\nCompany\nResources\n\nBLOGS\n\nWHITEPAPERS\n\nON DEMAND WEBINARS\n\nPODCASTS\n\nPRODUCT DEMOS\n\nCUSTOMER STORIES\n\nabout us\n\nabout us\n\nabout us\n\n...\n\nHead of Strategy & Marketing\n\nSara Hoormann\n\nHead of Strategy & Marketing\n\nSara Hoormann\n\nHead of Product - Platform\n\nRonan O' Donovan\n\nHead of Product - Platform\n\nRonan O' Donovan\n\nHead of Product - Platform\n\n...\n\nLYRIC\n\nWellness is a state of mind\n\nIt is not just about building stronger muscles; it is a way of life itself. At Lyric, the fundamental question is: Can I be the best that I can be?\nHelping individuals to be physically, mentally and emotionally strong\nCollectively creating a space that facilitates our best work\nExtending this space to our friends and families\nBLOG\n\nLearn more about what we do\n\n## Thought Leadership Built for Builders."
+    ]
+   },
+   {
+    "url": "https://www.lyric.ai/news/lyric-introduces-lyric42-change-management-capabilities-to-payment-accuracy",
+    "title": "Lyric42 Change Management Capabilities | Lyric",
+    "excerpts": [
+     "Lyric Introduces Lyric42 Change Management Capabilities to Enhance Control and Transparency in Payment Accuracy\n\nPosted:\n11/12/2026\nNew capabilities give health plans a shared, traceable view of how policy logic evolves, preserving the “why” behind each change from request through production release.\nNASHVILLE — November 12, 2026 — Lyric, the trusted leader in healthcare decision intelligence , today announced the general availability of Lyric42 Change Management capabilities for its health plan clients. The capabilities give clients and Lyric teams one connected experience for governing changes to policy logic and content, from submission through review, approval where required, testing, production release, and confirmation.\n\n...\n\nand configurations,” said Brian Berkowitz, Chief Product Officer at Lyric. “Keeping logic current is only part of change management."
+    ]
+   },
+   {
+    "url": "https://www.lyric.ai/news/lyric-joins-the-nashville-health-care-council",
+    "title": "Lyric Joins the Nashville Health Care Council | Lyric",
+    "excerpts": [
+     "Inside Lyric Two professional women collaborating around a tablet.\n\nInside Lyric\n\nInside Lyric\n\nSearch Contact Us\nSearch\nContact Us Contact Us\n\nLyric Joins the Nashville Health Care Council\n\nPosted:\n11/18/2026\nHealthcare decision intelligence company deepens its Nashville roots following headquarters move and a year of growth.\n\n...\n\nIn Nashville and around the world, we are building Lyric as one of the most innovative, impactful, and important companies in health tech.”\n\n...\n\nFor Lyric, whose mission is better healthcare for humankind, the move puts it beside the payers, providers, and operators it serves.\n\nWhat Lyric Brings to Nashville\n\nNashville has grown into the nation’s healthcare epicenter, home to providers, payers, technology companies, and educators. Lyric adds deep health plan expertise and healthcare AI to that ecosystem."
+    ]
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/product/saas/lyric.saas-offer-lyric?tab=overview",
+    "title": "Lyric",
+    "excerpts": [
+     "https://catalogartifact.azureedge.net/publicartifacts/lyric.saas-offer-lyric-25560069-8e7f-43fb-ba3c-4d97a6d41fce/image5_350.png\n\nLyric\n\nby Lyric\n\nGet it now\nOverview Plans Ratings + reviews Details + support\n\nEmpowering supply chain teams to build, deliver, and adapt AI-powered decision intelligence at scale\n\nLyric transforms how supply chain organizations solve problems. Instead of relying on rigid, siloed tools or costly, custom-built solutions, Lyric offers a composable platform that evolves with your business. With Lyric Studio, planners and modelers can rapidly design and deploy AI-first applications that keep pace with today’s volatility and tomorrow’s challenges. Why Lyric? * Composable : Experiment, build, and adapt AI-powered supply chain apps without writing code.\n* Scalable : Cloud-native, distributed, and/or GPU accelerated compute handles massive and growing data sets effortlessly."
+    ]
+   }
+  ],
+  "decision_id": "decisions_448fdd8ccd8c4c4555bc9992cf817e0f"
+ }
+}

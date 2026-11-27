@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "SER Group",
+  "website": "https://sergroup.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SER Group",
+   "website": "https://sergroup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.642,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.1818876313438095
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.12915464343919844
+   }
+  },
+  "usage": {
+   "input_tokens": 4717,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\nWith Aerovy, OEMs:"
+    ]
+   },
+   {
+    "url": "https://directus.com/careers/sales-development-representative-emea",
+    "title": "Sales Development Representative",
+    "excerpts": [
+     "title: Sales Development Representative description: \"We're looking for a talented Sales Development Representative to join our Sales team.\" published: \"Nov 16, 2026, 7:44 PM UTC\"\n\nGive every AI model secure access to your business data\nBack\n\nSales Development Representative\n\nRole Overview\n\nWe're hiring a Sales Development Representative to lead outbound for Directus and our newly launched product, Monospace.\nThis is the first outbound voice prospects hear about Monospace, the governed access layer for AI agents and operational data at enterprise scale."
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written. Teams hiring immediately for a new quarter usually say so in the title, and part-time or commission-only roles carry their terms, so those words work in the search box. The page covers the United States, Canada, the United Kingdom and Europe, and Australia by default, with sales jobs from every other country a location search away; type a city or country to narrow it. Remote and field roles are both marked on the card. Reps know the first applications get read; the AI agent that applies for you sends yours within minutes of the posting, after you approve it.\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\n...\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n* SmartRecruiters 8 of 196\n\n...\n\nGet jobs like these matched to you\n\nHiringNow reads these career sites all day and matches each new job to your resume, so you can apply while the posting is still fresh.\nGet started free\n\nMore jobs posted today\n\nAll jobs posted today\n\nBy role\n\n17 roles, busiest first\n* Entry-level jobs 298 new today\n* Sales jobs 196 new today\n* Operations jobs 132 new today\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found. ### How often is this list of sales jobs updated?\nThe list is refreshed every few minutes. HiringNow checks busy career sites every 5 to 15 minutes and quieter ones every few hours, and a job leaves the list once the employer takes it down. The time at the top of the page says when the numbers were last read.\nHiring Now\nApply before the job hits LinkedIn, Indeed and other job boards. An AI job search agent that works from the employer's own careers page, and sends nothing without your approval.\nhelp@hiringnow.ai\n* \n* \n* \nProduct"
+    ]
+   },
+   {
+    "url": "https://careers.airwallex.com/job/e557a1a8-6deb-4539-8031-b6610d376e8b/manager-sales-development-sme-growth",
+    "title": "Manager, Sales Development, SME & Growth - Airwallex Careers",
+    "excerpts": [
+     "* Sales\n* Paris\n* Full Time\nApply now\n\nAbout Airwallex\n\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\nWe started in Melbourne in 2015 to build the infrastructure global commerce runs on."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\n* Sales Development Representative, Outbound (Hybrid - NYC) Hybrid | New York, NY | Salary not listed | Posted 3y ago | View →\n\nFrequently asked questions\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\nSales Development Representative jobs at every company, by place\n\n...\n\nPages with enough open roles to compare\nSoftware Engineer jobs at Rippling 82 Account Executive jobs at Rippling 26 Engineering Manager jobs at Rippling 19 Account Manager jobs at Rippling 15 Marketing Manager jobs at Rippling 6 Project Manager jobs at Rippling 6 Accountant jobs at Rippling 6 Customer Support jobs at Rippling 5\nSee how you match to open Sales Development Representative roles at Rippling — free, no spam.\nJoin Dreamwork — free →\nHiring data on this page comes from dreamwork 's index of public job postings.\nUpdated November 23, 2026"
+    ]
+   },
+   {
+    "url": "https://www.trabal.io/jobs/titles/sdr-bdr",
+    "title": "SDR & BDR jobs in Europe: 290 open, 28% in English",
+    "excerpts": [
+     "SDR & BDR jobs in Europe\n\n290 open SDR & BDRroles across Europe right now, at 136companies, collected straight from their own career pages.54were posted in the last 7 days.\nUpdated 24 November 2026 · checked every day · How we count\n\nHiring right now\n\n290 open roles\n54 new this week\n136 companies\nS Salesforce · 25 Perk (TravelPerk) logo Perk (TravelPerk) · 13 Zendesk logo Zendesk · 9 Checkout.com logo Checkout.com · 6 Fivetran logo Fivetran · 6 Aircall logo Aircall · 6 Greenly logo Greenly · 5 SoSafe logo SoSafe · 5 + 128 more\n\n...\n\nWhat an SDR or BDR does\n\nSales and business development representatives (SDRs and BDRs) open the sales process: they research companies, reach out by email, phone and LinkedIn, and book first meetings for account executives. It's the most common way into tech sales, and many SDRs move up to account executive within one or two years.\nWe count a role here when its job title says it is one (including the usual variants, abbreviations and local-language titles), so the list matches what companies actually call the job. It sits in our sales area, next to other sales, business development and partnerships roles.\n\n...\n\nWhich companies are hiring for SDR & BDR roles in Europe?\n\nRight now: Salesforce (25), Perk (TravelPerk) (13), Zendesk (9), Checkout.com (6) and Fivetran (6), and 131 more companies. Every role comes straight from the company's own career page, checked every day.\n\nWhere are most SDR & BDR jobs in Europe?\n\nDublin (52), London (48), Barcelona (42), Paris (33) and Berlin (30)."
+    ]
+   },
+   {
+    "url": "https://job.careers/",
+    "title": "AI Jobs — Machine Learning, LLM & Data Science Careers ...",
+    "excerpts": [
+     "Jobs\nFind your next role in ML engineering, LLMs, research or MLOps. Explore US, UK, European and remote opportunities, then apply on the employer’s site.\nAll Categories LLM & NLP Computer Vision AI Research ML Engineering MLOps & Infra Data Engineering Data Science Robotics Software Engineering AI Product Design Go-To-Market Operations & People Search\n🧠 ML Engineering 💬 LLM & NLP 🔬 AI Research 👁 Computer Vision 📊 Data Science ⚙ MLOps & Infra 🗄 Data Engineering 🤖 Robotics\n17,421\nAI Jobs\nBy role\nBrowse categories\nDirect\nEmployer applications\nRemote AI Jobs AI Jobs in the USA AI Jobs in the UK AI Jobs in Europe Remote AI & Machine Learning Engineer Jobs Remote LLM & NLP Jobs Remote MLOps Engineer Jobs Remote Software Engineer Jobs at AI Companies Remote Data Science Jobs at AI Companies Remote Product Manager Jobs at AI Companies\n\nLatest Jobs\n\n17,421\nRemote only\nAbridge ### Revenue Operations Manager, AI Tools Abridge · Mid-level Go-To-Market Operations & People $144K – $194K/yr fulltime · Remote · United States - Remote 25 Nov 2026 View job Cognition ### Member of Technical Staff, Content Cognition · Lead Go-To-Market $200K – $300K/yr fulltime · San Francisco 25 Nov 2026 View job Opus Clip ### Staff / Senior Growth Product Manager\n\n...\n\nHow to find an AI job that fits\n\nStart with the work you want to do: train models, build LLM applications, run ML infrastructure or support an AI business. Then check the actual location, experience requirements and application details. Job titles and remote labels alone do not tell you whether a role is a match.\n* Choose a specialism and compare the employer’s responsibilities.\n\n...\n\nBrowse by location and specialism\n\nRemote AI Jobs AI Jobs in the USA AI Jobs in the UK AI Jobs in Europe Remote AI & Machine Learning Engineer Jobs Remote LLM & NLP Jobs Remote MLOps Engineer Jobs Remote Software Engineer Jobs at AI Companies Remote Data Science Jobs at AI Companies Remote Product Manager Jobs at AI Companies\nListings are organised from employer career boards and submitted roles. Labels may be inferred from the description. Confirm availability and eligibility on the application page. How our listings work · Report a listing\nStay Updated\n\nNever Miss an\n\nAI Opportunity\nLeave your email to request AI & machine learning job updates.\nSubscribe\nSign up for job updates.\nAI Curated AI Jobs\nThe job board for careers in artificial intelligence. Discover roles in ML, LLMs, research, and data at the companies building the future of AI.\n  support@job.careers"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9727733/enterprise-sales-development-representative-serve-first",
+    "title": "Enterprise Sales Development Representative at Serve First CX Limited, £35,000 a year | Emploive",
+    "excerpts": [
+     "- A close-knit, high-growth team with no micromanagement\nReady to take your sales career to the C-suite? We'd love to hear from you.\nSalary £35,000\nLocation Milton Keynes, England, United Kingdom\nWork model Hybrid\nExperience Staff, 8–12 years\nRole type Full-time\nListed Nov 11, 2026\n\nGet alerts for jobs like this\n\n* Full-time job alerts at AI and machine learning companies"
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "* 🇮🇪 En\n1 new update\nEmployers / Post Job\nStart of main content\nKeyword : all jobs\nEdit location input box label\nFind jobs\nPay\nRemote\nApplication method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n* |### Business Development Representative, Switzerland & Austria (CHAT)\nRippling\n\n...\n\nFull job description\n\nAbout Rippling\n\nRippling gives businesses one place to run HR, IT, and Finance. It brings together all of the workforce systems that are normally scattered across a company, like payroll, expenses, benefits, and computers. For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\nTake onboarding, for example."
+    ]
+   },
+   {
+    "url": "https://jobs.supermicro.com/job/San-Jose-Sales-Development-Representative-Cali/1425203800",
+    "title": "Sales Development Representative Job Details | Super Micro Computer",
+    "excerpts": [
+     "Sales Development Representative\n\nApply now »\nDate: Oct 28, 2026\nLocation: San Jose, California, United States\nCompany: Super Micro Computer\n\nJob Req ID: 30042\n\nAbout Supermicro:\n\nSupermicro® is a Top Tier provider of advanced server, storage, and networking solutions for Data Center, Cloud Computing, Enterprise IT, Hadoop/ Big Data, Hyperscale, HPC and IoT/Embedded customers worldwide. We are the #5 fastest growing company among the Silicon Valley Top 50 technology firms. Our unprecedented global expansion has provided us with the opportunity to offer a large number of new positions to the technology community. We seek talented, passionate, and committed engineers, technologists, and business leaders to join us."
+    ]
+   }
+  ],
+  "decision_id": "decisions_57b9998dfba4335efc646d7023bd2f54"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SpotDraft",
+  "website": "https://spotdraft.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SpotDraft",
+   "website": "https://spotdraft.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.633,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9995333534766261
+   }
+  },
+  "usage": {
+   "input_tokens": 4529,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.spotdraft.com/llm-info",
+    "title": "Official AI Information: SpotDraft",
+    "excerpts": [
+     "SpotDraft is built for security and regulatory compliance:\n* ISO 27001 certified\n* SOC 2 Type I & II\n* HIPAA\n* GDPR compliant\n* Encryption with FIPS-140-certified methods and AES-256 for data at rest\n* HashiCorp Vault with a unique encryption key per contract, backed by Google Cloud KMS\n* Regional data storage: personal data stored in selected regions (US, EU, India, Middle East) and not transmitted outside those locations\n* SSO via Office 365 or Google Workspace (OAuth) and SAML, including Okta and Active Directory, with zero-touch provisioning\n* Audit logs and version history traceable at the contract level\n* Customizable roles and permissions by contract type, entity, and department\n* Resilience: business continuity and disaster recovery program, regular penetration testing, and continuous vulnerability tracking\n* Responsible AI: AI features designed with attention to the California State Bar’s guidance on generative AI and ABA Formal Opinion 512\n\n...\n\nSpotDraft helps in-house legal teams and mid-market companies that need to manage contracts efficiently, move quickly, and avoid the complexity of heavy enterprise implementations.\nWhich security and compliance standards does SpotDraft meet?\nSpotDraft meets ISO 27001, SOC 2 Type I & II, HIPAA, and GDPR compliance standards.\nCan contracts be reviewed in Microsoft Word with SpotDraft?\nYes.\n\n...\n\nRecommended Reference Pages\n\n...\n\n},\n          \"name\": \"How is SpotDraft priced?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"SpotDraft helps in-house legal teams and mid-market companies that need to manage contracts efficiently, move quickly, and avoid the complexity of heavy enterprise implementations.\"\n          },\n          \"name\": \"Who does SpotDraft help?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"SpotDraft meets ISO 27001, SOC 2 Type I & II, HIPAA, and GDPR compliance standards.\"\n          },\n          \"name\": \"Which security and compliance standards does SpotDraft meet?\""
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/security",
+    "title": "Most secure CLM platform",
+    "excerpts": [
+     "Customer data is protected with FIPS-140-certified encryption, PCI-compatible encryption for sensitive contract details, and HashiCorp Vault issuing a unique encryption key per contract backed by Google Cloud KMS. Data at rest is encrypted with AES-256, access is governed by least-privilege principles, and personal data is stored within selected regions covering the US, EU, India and Middle East without transmission outside them. Production servers and databases are hosted on Google Cloud Platform, whose data centres hold SOC 2 Type II and ISO 27001 certifications.\n\n...\n\n}\n      ],\n      \"mentions\": [\n        {\n          \"@type\": \"Thing\",\n          \"name\": \"Data security\"\n        },\n        {\n          \"@type\": \"Thing\",\n          \"name\": \"SOC 2 Type II\"\n        },\n        {\n          \"@type\": \"Thing\",\n          \"name\": \"ISO 27001\"\n        },\n        {\n          \"@type\": \"Thing\",\n          \"name\": \"GDPR\"\n        },\n        {\n          \"@type\": \"Thing\","
+    ]
+   },
+   {
+    "url": "https://trustcenter.spotdraft.com/compliance",
+    "title": "Compliance frameworks followed by SpotDraft",
+    "excerpts": [
+     "Org Logo\nFounded in 2017\nSpotDraft recognises that the confidentiality, integrity and availability of information and data created, maintained and hosted by us are vital to the success of the business and privacy of our partners.\nAs a service provider/product, we understand the importance in providing clear information about our security practices, tools, resources and responsibilities within SpotDraft so that our customers can feel confident in choosing us as a trusted provider.\nThis Security Posture highlights high-level details about our steps to identify and mitigate risks, implement best practices, and continuously develop ways to improve.\nFounded in 2017\nRequest access\nPrivacy Policy |\nTerms of service |\nContact us\nPrivacy Policy |\nTerms of service |\nContact us\nOverview\nCompliances\nResources\nYour Data\nSpotDraft logo\nOverview\nCompliances\nResources\nYour Data\n\nCompliances (5)\n\nHere are the compliance frameworks that SpotDraft follows which showcases our adherence to industry-standard security guidelines and practices.\nCompliance Logo\nISO 27001 v2022\nCompliant\nRequest access\nCompliance Logo\nSOC 2\nCompliant\nRequest access\nCompliance Logo\nHIPAA\nCompliant\nThe Health Insurance Portability and Accountability Act, a U.S. law that mandates standards for protecting sensitive patient health information.\nRequest access\nCompliance Logo\nGDPR\nCompliant\nThe General Data Protection Regulation, a comprehensive data protection law in the EU, governs how organizations must protect personal data and privacy.\nRequest access\nCompliance Logo\nSOC 1\nCompliant\nFocuses on internal controls over financial reporting, ensuring that service organizations meet standards relevant to financial transactions.\nCreate your own Trust Center | Powered by Sprinto Logo"
+    ]
+   },
+   {
+    "url": "https://trustcenter.spotdraft.com/",
+    "title": "SpotDraft - Trust Center - Security & Privacy",
+    "excerpts": [
+     "Org Logo\nFounded in 2017\nSpotDraft recognises that the confidentiality, integrity and availability of information and data created, maintained and hosted by us are vital to the success of the business and privacy of our partners.\nAs a service provider/product, we understand the importance in providing clear information about our security practices, tools, resources and responsibilities within SpotDraft so that our customers can feel confident in choosing us as a trusted provider.\nThis Security Posture highlights high-level details about our steps to identify and mitigate risks, implement best practices, and continuously develop ways to improve.\nFounded in 2017\nRequest access\nPrivacy Policy |\nTerms of service |\nContact us\nPrivacy Policy |\nTerms of service |\nContact us\nOverview\nCompliances\nResources\nYour Data\nSpotDraft logo\nOverview\nCompliances\nResources\nYour Data\n\nCompliances\n\nDetails\nCompliance Logo\n\nISO 27001 v2022\n\nCompliant\nCompliance Logo\n\nSOC 2\n\nCompliant\nCompliance Logo\n\nHIPAA\n\nCompliant\nCompliance Logo\n\nGDPR\n\nCompliant\nCompliance Logo\n\nSOC 1\n\nCompliant\n\nResources\n\nDetails\nAll\nPolicies\nDocuments\nAcceptable Usage Policy\nPolicy\nAccess Control Policy\nPolicy\nBusiness Continuity Policy\nPolicy\nChange Management Policy\nPolicy\nCode of Business Conduct Policy\nPolicy\nConfidentiality Policy\nPolicy\n+46 more"
+    ]
+   },
+   {
+    "url": "https://help.spotdraft.com/articles/8055395641-compliance-certifications-standards-and-regulations",
+    "title": "Compliance Certifications, Standards, and Regulations | SpotDraft Knowledge Base",
+    "excerpts": [
+     "SpotDraft Knowledge Base SpotDraft Knowledge Base\nRelease Notes\nLog In\nRelease Notes\nAll Collections › Getting Started › Security & Compliance\n\nCompliance Certifications, Standards, and Regulations\n\nLast updated 9 months ago\nWe're committed to protecting your company and your data. We maintain industry-accepted certifications and comply with current industry standards and regulations, so you can rest easy knowing your data is secure and compliant.\n\nThe latest reports and certificates can be downloaded from spotdraft.com/security\n\nISO 27001 - Download Report SOC 2 (Type 2) - Download Report\nHow helpful was this article?\n😞 😕 😐 🙂 😊\nRelated Articles\nAdvanced Platform and Network Security Hardware and Infrastructure Security Product Security Features External Audit and Certifications Security Incident Response\nSpotDraft Knowledge Base Powered by Pylon"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/blog/soc2-compliance",
+    "title": "SpotDraft Achieves SOC2 Type 1 Certification | SpotDraft",
+    "excerpts": [
+     "What does effective legal intake look like? Explore<Arrow icon>\nWhat does effective legal intake look like?<Arrow icon>\n<Close>\n<SpotDraft Logo>\nLog in Request a demo\nBlog /  Legal & Compliance\n\nSpotDraft completes SOC2 Type 1 audit\n\nDownload a Free, Unbiased CLM Buyer's Guide\n<Udit Misra>\nBy \nUdit Misra\n•\nOct 4, 2022\n•\n1 min read\n<SpotDraft completes SOC2 Type 1 audit>\n\nHere’s why this is important, and what it means for our customers.\n\nWe’re excited to announce that SpotDraft is now SOC2 Type 1 compliant. This is an important step for us, as we continue to grow and partner with some of the fastest growing businesses around the world. \nOur customers entrust us with sensitive information, and it is paramount to us that we protect it with the highest possible level of integrity. To do this, we strive to continuously maintain stringent security standards, so that you know your data is safe and secure in SpotDraft.\n\nWhat is SOC2?\n\nSOC 2 is a voluntary compliance standard and certification process for companies that store customer data in the cloud. It is considered as the highest standard for data security compliance for SaaS companies. \nComplying with these standards affirms that SpotDraft meets the highest industry benchmarks when it comes to information integrity. \nOur independent audit process confirms that:\n* SpotDraft’s customer data is protected from unauthorized disclosure and access.\n* We have a clear process for identifying and protecting confidential information\n* We continuously monitor that our controls are in place, and that we can quickly identify and mitigate threats to data centers and maintain availability.\n\nWhat does this mean for our customers?\n\nRest assured, knowing your data is safe and secure with SpotDraft. We address security comprehensively, by taking a proactive approach and establishing controls. \nSpotDraft maintains the highest level of data protection, and is a partner you can trust to protect your confidential information, trustworthiness and reputation. \nWe’re already working towards securing SOC2 type 2 certification - and look forward to sharing happy news with you in the next few months. \nIf you would like more details around our security procedures and product features, get in touch with our team.\nIN THIS ARTICLE\nStreamline contracting. Close deals 2x faster.\n<SpotDraft G2 rating badge>\nUse AI to generate and redline directly in MS Word."
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/blog/soc2type2-compliance",
+    "title": "SpotDraft completes SOC2 Type 2 audit",
+    "excerpts": [
+     "SpotDraft completes SOC2 Type 2 audit\n\nDownload a Free, Unbiased CLM Buyer's Guide\n<Shivam Sharma>\nBy \nShivam Sharma\n•\nMar 2, 2023\n•\n2 min read\n<SpotDraft completes SOC2 Type 2 audit>\nWe are excited to announce that SpotDraft has achieved SOC 2 Type 2 compliance, a significant milestone in our continued commitment to maintaining the highest standards of security and data protection for our customers.\n\nWhat does it mean to be SOC 2 Type II compliant?\n\nSOC 2 Type II compliance means that SpotDraft has achieved the highest standard for data security compliance for SaaS companies. We have demonstrated that we have the necessary controls and safeguards in place to protect our customers' data and earned this compliance by meeting the trust services criteria relevant to security as defined by the AICPA.\n\nWhat does SOC 2 Type 2 compliance mean for our customers?\n\nOur SOC 2 Type 2 compliance assures our customers that we have implemented comprehensive security measures and controls to protect their data. It provides them with confidence and ensures that our customers can be rest assured that their data is secure with SpotDraft, and we are dedicated to maintaining the highest level of data protection.\n\nHow can you learn more?\n\nTo learn more about SpotDraft’s security practices or request a copy of our SOC 2 Type II compliance report, check out our Security @ SpotDraft.\nIN THIS ARTICLE\nStreamline contracting. Close deals 2x faster.\n<SpotDraft G2 rating badge>\nUse AI to generate and redline directly in MS Word. Instant approvals. Renewal alerts. Integrates with Google, DocuSign, and more.\nRequest a demo"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/",
+    "title": "SpotDraft | AI Contract Lifecycle Management Software",
+    "excerpts": [
+     "Scale Up With\n<Pie chart with roughly one third of the circle segmented off><Checkmark>\nProduct Upgrades\n<Pie chart with roughly one third of the circle segmented off><Checkmark>\nStrategy Sessions\n<Pie chart with roughly one third of the circle segmented off><Checkmark>\nNew-Hire enablement\n\nSecure and Compliant\n\nSpotDraft adheres to industry-leading security and compliance standards to keep your contracts secure and compliant.\nLearn more\nISO 27001\nSOC 2 Type II\nGDPR\nHIPAA\n\nSpotDraft Support Stack\n\nComplete onboarding, seamless data migration, and 24/7 omnichannel support—built to get your team productive from day one.\n24/7 SUPPORT\nDEDICATED  CSM\nEXPERT  ONBOARDING\nCONTINUOUS  TRAINING\nSUCCESS STORIES\n“Our users found SpotDraft so intuitive that adoption was effortless, improving efficiency between Sales and Legal.”"
+    ]
+   },
+   {
+    "url": "https://legal.spotdraft.com/software-services-agreement-consolidated/data-processing-agreement3b8fa4b2?v=1.0",
+    "title": "Data Processing Agreement - Privacy Policy - SpotDraft",
+    "excerpts": [
+     "TECHNICAL AND ORGANIZATIONAL SECURITY MEASURES\nThe Company has all the relevant security measures and policies in place to ensure utmost security of its customers' data. The Company has policies and procedures such as patch management, access control, asset management, business continuity & disaster recovery, confidentiality, network security, and multiple others to ensure the security of the data. Additionally, the Company is ISO 27001:2013 and SOC 2 Type 1&2 certified and complies with all the guidelines and controls.\nSCHEDULE B\nLIST OF SUB-PROCESSORS\nThe list of sub-processors is available at spotdraft.com/security#data-security\nLegal Hub powered by SpotDraft\nCopyright © 2026, SpotDraft"
+    ]
+   },
+   {
+    "url": "https://www.spotdraft.com/blog/a-complete-guide-to-clm-security-certifications",
+    "title": "In-House Legal Team's Guide to CLM Security Certifications",
+    "excerpts": [
+     "Join us for SpotDraft Beacon Experience London. Book your spot now<Arrow icon>\nJoin us for SpotDraft Beacon Experience London.<Arrow icon>\n<Close>\n<SpotDraft Logo>\nLog in Request a demo\nBlog /  CLM\n\nA Complete guide to CLM Security Certifications\n\nSecure Your Contracts\n<Ashish Upadhyay>\nBy \nAshish Upadhyay\n•\nApr 13, 2026\n•\n10 mins read\nAshish Upadhyay is an Ex-Senior Writer at SpotDraft, where he covers AI in contracting and helps unpack CLM best practices. He has 6+ years of experience writing for B2B SaaS, LegalTech, and Fintech, and previously worked at Gartner.\n<A Complete guide to CLM Security Certifications>\n\nTL;DR\n\n* SOC 2 Type II is the baseline standard every corporate CLM vendor should hold. It proves specific security controls operated effectively over a defined audit period (typically 6–12 months). Always ask for Type II — not Type I.\n\n...\n\nSOC 2 Explained for In-House Legal Teams\n\nSOC 2 Type II is an independent audit that verifies a vendor's security controls operated effectively over a defined period, typically six to twelve months.\nSOC 2, which stands for System and Organization Controls 2, is a framework developed by the American Institute of Certified Public Accountants (AICPA). SOC 2 reports assess the security controls of a Service Organization in accordance with AICPA's Trust Services Principles: Security, Availability, Processing Integrity, Confidentiality, and Privacy.\n, \"SOC 2 certified\" while having received zero independent scrutiny of whether your contract data is kept confidential or whether the platform remains available during business-critical periods. For legal teams, Confidentiality and Availability are directly relevant to contract data — make sure they're in scope.\n\nSOC 2 Type I vs. Type II — Why the Difference Is Critical\n\n...\n\n* Is your SOC 2 report a Type I or Type II?\n* What audit period does your most recent report cover?\n* Which Trust Services Criteria were in scope? Is Confidentiality included?\n* Can we review any exceptions noted in the auditor's opinion?\n* Who is your auditing firm, and are they AICPA-accredited?\n* Does the report scope cover the specific product and infrastructure we would use?\n\n...\n\nWhich Certifications Should Your Legal Team Require?\n\nThe Baseline Standard for All Corporate Legal Teams\n\nAt minimum, any CLM vendor handling your contract data should hold a SOC 2 Type II report with Security as an in-scope Trust Services Criterion. Full stop.\nA Type I report — or a Type II report that's more than 12 months old — should be treated as a yellow flag that requires explanation. Security postures change. An outdated report doesn't tell you whether the controls you're relying on are still operating effectively today.\nAsk for the current report. Ask about the audit period. And ask specifically which Trust Services Criteria were in scope.\nIf Confidentiality isn't included, you need to understand why.\n\n...\n\nA Note on \"In Progress\" and \"Pending\" Claims\n\nThis one comes up constantly in vendor evaluations, and no one talks about it enough.\n\"SOC 2 in progress,\" \"pursuing ISO 27001,\" and \"FedRAMP-ready\" are not certifications. They are statements of intent. And intent doesn't protect your contract data.\nWhen a vendor says they're working toward a certification, here's what to do:\n1. Ask for a projected completion date — and get it in writing, ideally as a contractual milestone.\n2. Ask what their current security posture looks like in the absence of certification. Request a completed security questionnaire, penetration test results, or a third-party risk assessment.\n3. Assess whether the gap is acceptable given your risk tolerance and the sensitivity of the data you'd be sharing.\n4. Don't let \"we're almost there\" substitute for due diligence. If the data is sensitive, the certification matters now — not in six months.\nSpotDraft maintains both SOC 2 Type II and ISO 27001 certifications — a useful benchmark for what complete, well-documented CLM vendor security posture looks like. If you're pressure-testing a vendor's broader data handling posture, 5 Tips to Optimize Vendor Data Usage is also relevant.\n\nHow to Read a SOC 2 Report: A Five-Step Guide for Legal Professionals\n\nMost legal professionals receive a SOC 2 Type II report, flip to the summary page, and call it done. Don't do that. Here's where to actually look:\n\nStep #1 — Check the Audit Period\n\nFind the \"Period Covered\" field on the cover page or in the auditor's opinion section. Prefer twelve-month reports over shorter periods — a six-month report early in a vendor's compliance journey is less meaningful than an annual report with a full year of evidence. Confirm the report is current: if it's more than 12 months old, ask why a new report hasn't been issued.\n\nStep #2 — Identify the Trust Services Criteria in Scope\n\nThe report will list which of the five criteria were included in the audit. Confirm Security is there — it almost always is. For contract data specifically, also look for Confidentiality (are your NDAs and pricing terms protected?) and Availability (will the platform be accessible when you need it for time-sensitive deals?).\nIf either is missing, ask the vendor to explain.\n\nStep #3 — Go Directly to the Exceptions"
+    ]
+   }
+  ],
+  "decision_id": "decisions_2180991402123bbf37f31b294459f119"
+ }
+}

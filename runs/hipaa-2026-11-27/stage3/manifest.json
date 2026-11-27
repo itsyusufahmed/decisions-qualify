@@ -1,0 +1,114 @@
+{
+ "icp": {
+  "name": "hipaa-gap-stage3-growth",
+  "description": "A live SDR, BDR or AE posting, or a funding round announced in the last 18 months.",
+  "floor": 0.8,
+  "params": {
+   "months_back": 18
+  },
+  "state": {},
+  "use_after_date": true,
+  "location": null,
+  "layout": "topic",
+  "soft_predicate_as": "noul",
+  "trigger_as": "noul",
+  "gates": [],
+  "triggers": [
+   {
+    "role": "trigger",
+    "criterion": "hiring_sales_now",
+    "id": "hiring_sales_now",
+    "params": {
+     "months_back": 18,
+     "today": "2026-11-27",
+     "since": "2025-05-27"
+    }
+   },
+   {
+    "role": "trigger",
+    "criterion": "raised_since",
+    "id": "raised_since",
+    "params": {
+     "months_back": 18,
+     "today": "2026-11-27",
+     "since": "2025-05-27"
+    }
+   }
+  ],
+  "soft": [
+   {
+    "role": "soft",
+    "criterion": "hiring_engineers_now",
+    "id": "hiring_engineers_now",
+    "params": {
+     "months_back": 18,
+     "today": "2026-11-27",
+     "since": "2025-05-27"
+    },
+    "weight": 1.0
+   }
+  ]
+ },
+ "icp_file": "icps/hipaa/stage3_growth.yaml",
+ "library_file": "criteria/library.yaml",
+ "companies_file": "stage3_input.csv",
+ "run_date": "2026-11-27",
+ "groups": [
+  {
+   "id": "careers",
+   "advanced_settings": null,
+   "questions": {
+    "hiring_sales_now": {
+     "type": "noul",
+     "instructions": "Is a posting live today (2026-11-27) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+     "criteria": {
+      "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+      "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+     }
+    },
+    "hiring_engineers_now": {
+     "type": "noul",
+     "instructions": "Is a posting live today (2026-11-27) on the company's own careers page or job board for a software engineering role (Software Engineer, Backend, Frontend, Full Stack, Platform, Infrastructure, DevOps, SRE)?",
+     "criteria": {
+      "true": "The company's own careers page or job board lists a live software engineering posting.",
+      "false": "The careers page or job board is open and lists roles but none is a software engineering role, or it says there are no openings."
+     }
+    }
+   },
+   "question_ids": [
+    "hiring_sales_now",
+    "hiring_engineers_now"
+   ]
+  },
+  {
+   "id": "funding_after_2025-05-27",
+   "advanced_settings": {
+    "after_date": "2025-05-27"
+   },
+   "questions": {
+    "raised_since": {
+     "type": "noul",
+     "instructions": "Has the company announced a funding round dated on or after 2025-05-27, per a dated announcement, press report or funding-database entry? Today is 2026-11-27.",
+     "criteria": {
+      "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-27.",
+      "false": "The most recent round on record is dated before 2025-05-27, or the company has no outside funding."
+     }
+    }
+   },
+   "question_ids": [
+    "raised_since"
+   ]
+  }
+ ],
+ "companies": 748,
+ "requests_planned": 1496,
+ "price_per_request_usd": 0.001,
+ "started_at": "2026-11-27T10:22:15-05:00",
+ "workers": 8,
+ "rpm": 540,
+ "finished_at": "2026-11-27T10:25:01-05:00",
+ "wall_clock_s": 166.8,
+ "requests_ok": 1496,
+ "requests_failed_last_pass": 0,
+ "stopped_on_402": false
+}

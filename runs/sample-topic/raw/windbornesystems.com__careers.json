@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "WindBorne Systems",
+  "website": "https://windbornesystems.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WindBorne Systems",
+   "website": "https://windbornesystems.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.563,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.05345377949723156
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.8650480525525477
+   }
+  },
+  "usage": {
+   "input_tokens": 2751,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.windbornesystems.com/careers/machine-learning-research-engineer-applied-research",
+    "title": "Machine Learning Research Engineer, Applied Research",
+    "excerpts": [
+     "Machine Learning Research Engineer, Applied Research\n\napply now\nWindBorne Systems is supercharging weather forecasts with a unique proprietary data source: a global constellation of next-generation smart weather balloons targeting the most critical atmospheric data.\n\n...\n\nWe need someone who can take an underspecified, high-value problem and drive it from first conversation through research prototype and convincing result.\n‍\nBalloon flying over mountains\nSnapshot of the balloon constellation ON MARCH 31, 2026\n\nResponsibilities\n\n* Ambiguous applied research problems — Translate real-world needs from customers, government programs, and internal teams into tractable machine learning questions, experiments, and deliverables.\n* Rapid technical development — Build prototypes, adapt models, analyze unfamiliar datasets, and test ideas quickly.\n\n...\n\nYou will often be the person making sure an open-ended project reaches a useful conclusion.\n* Model and data adaptation — Explore ways to customize WeatherMesh for particular regions, forecast targets, observation sources, or operational constraints."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/careers/machine-learning-infrastructure-engineer",
+    "title": "Machine Learning Infrastructure Engineer",
+    "excerpts": [
+     "Machine Learning Infrastructure Engineer\n\napply now\nWindBorne Systems is supercharging weather forecasts with a unique proprietary data source: a global constellation of next-generation smart weather balloons targeting the most critical atmospheric data.\n\n...\n\nWe need someone to fix that.\n‍\n‍\nBalloon flying over mountains\nSnapshot of the balloon constellation ON MARCH 31, 2026\n\nResponsibilities\n\nWhat you’d own:\n\n* Research to Operations pipelines — Our models serve real-time forecasts to customers with strict latency requirements.\n\n...\n\nYou'd evaluate cost/performance tradeoffs across cloud options as we scale, and also help manage growing on-prem resources for compute and storage.\n* Data pipelines & upstream reliability — Weather data comes from dozens of sources (satellites, government agencies, our own balloon observations) with varying schedules, incomplete documentation and sometimes failing or changing quality."
+    ]
+   },
+   {
+    "url": "https://hirq.ai/companies/windborne-systems",
+    "title": "Windborne Systems Jobs: 5 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "5 open roles on Windborne Systems's own careers site, read daily by HirQ.\nSteady Hires via Ashby Careers site\n49 Weak\nSteady\nSome new roles, at a normal pace for its size.\nHiring Score 49/100\n\n...\n\nRepost rate\n0%\nre-listed at least once\n\nIs Windborne Systems hiring right now?\n\nYes. Windborne Systems has 5 open roles on its own careers site. It posted 0 new roles in the last 30 days. That is 100% fewer than the 30 days before (2). HirQ labels it Steady with a Hiring Score of 49/100.Figures as of Nov 23, 2026.\n\nHiring trend\n\n...\n\nWindborne Systems has 5 open roles as of Nov 23, 2026, mostly in hardware & engineering, project & program management and software engineering. 0 were posted in the last 7 days.\n\n...\n\n3\n* Hawaii\n1\nAbout this data\n* Read from Windborne Systems's Ashby job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 20 roles seen in total.\n* Counts updated Nov 23, 2026."
+    ]
+   },
+   {
+    "url": "https://www.windbornesystems.com/careers/machine-learning-research-engineer-model-evaluation",
+    "title": "Machine Learning Research Engineer, Model Evaluation",
+    "excerpts": [
+     "Machine Learning Research Engineer, Model Evaluation\n\napply now\nWindBorne Systems is supercharging weather forecasts with a proprietary data source: a global constellation of next-generation smart weather balloons targeting critical atmospheric data.\n\n...\n\nWindBorne builds AI weather models that run 24/7, producing global forecasts every 20 minutes. Evaluating these models is much harder than producing a headline accuracy number: performance varies\n\n...\n\nYou will work at the intersection of machine learning and meteorology, combining fast analyses with robust systems that make future research faster and more reliable.\n‍\n\n...\n\n* Evaluation strategy — Work with our Meteorology team to develop a rigorous, meteorologically valid strategy for comparing WeatherMesh with leading AI and physics-based models. Choose the metrics, datasets, baselines, and case studies that provide an honest picture of forecast quality."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/careers/growth-lead",
+    "title": "Growth Lead",
+    "excerpts": [
+     "We're hiring a Growth Lead to own go-to-market execution for our flagship agentic weather product, as we push toward product-market fit and rapid scaling.\n\n...\n\nYou will be on the front lines of customer discovery, peeling back the layers of modern society & global infrastructure to identify hidden hair-on-fire problems and scope opportunities for WindBorne.\nBalloon flying over mountains\nSnapshot of the balloon constellation ON MARCH 31, 2026\n\nResponsibilities\n\n* Drive top-of-funnel growth: cold outreach, design-partner recruiting, and viral experimentation\n* Own customer acquisition and retention – get hands-on with engagement analytics and talk directly to customers to evaluate satisfaction\n\n...\n\nYou've built engagement in an online forum, industry organization, email list, or subreddit and converted this traction into product engagement."
+    ]
+   },
+   {
+    "url": "https://jobs-radar.com/en/company/windborne-systems-10552",
+    "title": "WindBorne Systems Careers — 23 Open Jobs (Aug 2026) · JobsRadar",
+    "excerpts": [
+     "Company\nWindBorne Systems\n\nWindBorne Systems\n\nOpen roles\n5\nlive now\nNew today\n0\nlast 24 hours\nWorldwide remote\n0\nfrom anywhere\nDepartments\n4\nhiring across\n\n🔔 Follow WindBorne Systems\n\n...\n\nData, AI & Analytics Data Scientist Data Analyst Data Engineer ML Engineer AI Engineer MLOps BI Analyst\n\n...\n\nSales & Customer Success Sales Account Executive SDR BDR Account Manager Sales Engineer Solutions Engineer Customer Success Customer Support Technical Support Help Desk\n\n...\n\nYes. WindBorne Systems has 5 open jobs on JobsRadar as of November 22, 2026. What roles is WindBorne Systems hiring for?\n\n...\n\nThis page was last updated on November 22, 2026 at 21:20 UTC.\nJobsRadar Jobs Radar\nReal jobs, straight from the source, updated daily\n   \n\nFind jobs\n\n* Jobs\n* Browse\n* Today\n* Worldwide\n* AI Training"
+    ]
+   },
+   {
+    "url": "https://webflow.windbornesystems.com/careers/software-engineer-machine-learning-systems",
+    "title": "Software Engineer, Machine Learning Systems",
+    "excerpts": [
+     "Software Engineer, Machine Learning Systems\n\napply now\nWindBorne Systems designs, manufactures, and operates Atlas, a global constellation of smart weather balloons.\n\n...\n\nYou’ll help figure out what’s needed, build it, and be responsible for how it works once it’s running.\nPrior machine learning experience is not required! You can come in with no ML background at all and be successful. Where you lack understanding, you’ll dig into model code, ask researchers questions, and use AI tools to get up to speed. Essentially, learn what you need to build and go build it. We care much more about how well you learn and your approach to problem solving than whether you have RAG or LLM fine-tuning on your resume. [Note: We’re not trying to shade ML engineers - we have many great ones on our team. Yes, those skills can be useful in other domains, but they’re not prerequisites for this role."
+    ]
+   },
+   {
+    "url": "https://www.windbornesystems.com/open-roles",
+    "title": "Weather Technology & AI Jobs | WindBorne Systems",
+    "excerpts": [
+     "* Sign in\n* Contact us\n← Careers\n\nCurrent openings\n\nIf you're a great meteorologist or engineer, or just plain talented, WindBorne wants to hire you.\nSearch open roles\n7 jobs\n\nLaunch Contractor - Uruguay →\n\n* Uruguay\nLaunch high-altitude weather balloons in Artigas, Uruguay. This part-time contractor role combines hands-on outdoor work with equipment preparation, safety procedures, and flexible shifts.\n\nLaunch Operator - Alabama →\n\n* Alabama\n\n...\n\nThe role is hands-on and outdoors, with flexible hours — approximately 10–20 hours per week, depending on the company's launch needs — across evenings, weekdays, and weekends.\n\nProduction Manager →\n\n* California\n\n...\n\nIf that seems exciting, this job might be for you.\n\nSensor Data Engineer →\n\n* California"
+    ]
+   },
+   {
+    "url": "https://www.windbornesystems.com/careers/sensor-data-engineer",
+    "title": "Sensor Data Engineer | WindBorne Systems",
+    "excerpts": [
+     "Build sensor-processing pipelines, improve quality control, and investigate data issues.\nPosted October 2, 2026\n\nAt a glance\n\nEmployment type Full time\nSalary $100,000–$200,000 USD\nLocation California\nWork arrangement On-site\nApply now\nA WindBorne balloon flying above trees against a blue sky over New York Our balloon, flying over New York\n01 / 03\n\nAbout this role\n\n...\n\nSensor data can fail silently: a 1 °C temperature bias can creep into the data and impact live weather forecasts without raising any alarm bells. You should care how each of our sensors works and be paranoid about the dozens of ways a measurement can become biased or noisy. You do not need to arrive as an expert in production software systems, but you do need to be willing and able to learn what is needed to manage them."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/careers/software-engineer-machine-learning-systems",
+    "title": "Software Engineer, Machine Learning Systems",
+    "excerpts": [
+     "You’ll help figure out what’s needed, build it, and be responsible for how it works once it’s running.\nPrior machine learning experience is not required! You can come in with no ML background at all and be successful. Where you lack understanding, you’ll dig into model code, ask researchers questions, and use AI tools to get up to speed. Essentially, learn what you need to build and go build it. We care much more about how well you learn and your approach to problem solving than whether you have RAG or LLM fine-tuning on your resume. [Note: We’re not trying to shade ML engineers - we have many great ones on our team. Yes, those skills can be useful in other domains, but they’re not prerequisites for this role.\n\n...\n\nSnapshot of the balloon constellation ON MARCH 31, 2026\n\nResponsibilities\n\nWhat you’ll own\n\n* Keep forecasts running. Build the tooling that runs our weather models and detects failures."
+    ]
+   }
+  ],
+  "decision_id": "decisions_53cf41c7a7dabbbae39b582afb2b069b"
+ }
+}

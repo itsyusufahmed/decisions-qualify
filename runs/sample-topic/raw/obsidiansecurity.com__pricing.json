@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Obsidian",
+  "website": "https://obsidiansecurity.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Obsidian",
+   "website": "https://obsidiansecurity.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.55,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9951819115623501
+   }
+  },
+  "usage": {
+   "input_tokens": 2712,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.obsidiansecurity.com/pricing",
+    "title": "Flexible SaaS Security Pricing | Obsidian",
+    "excerpts": [
+     "Security Pricing for Modular Adoption\n\nStart free. Expand into the modules your team needs, across AI and third-party application security. No bloated bundles.\n\nFree\n\n$0 /m\nFor up to 1K users, reduce data loss risks with complete visibility into your organization.\nGet Started\n\nWhat You Get\n\n* Discover app sprawl, including unsanctioned AI and shadow SaaS\n* Detect spear phishing with no manual tuning\n\nFoundations\n\nGet a Quote\n\nWhat You Get\n\nDiscovery\n\n* Shadow apps, AI, AI agents, integrations, and browser extensions\n* Access violations\n* Shadow AI and AI agents\n* Third-party access, ownership and last activity\n\nGovernance\n\n* Privilege minimization\n* Compliance audit and mapping\n* Agent access optimization\n* Resolve unowned agents\n* Rightsize integration access\n* Compliance audit and mapping\n\nAdvanced\n\nGet a Quote\n\nWhat You Get\n\nDetection\n\n* ATO and session hijack\n* Insider risk\n* Misuse, threat"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-waarjdrss2pmg",
+    "title": "Obsidian SaaS Security Platform | AWS Marketplace",
+    "excerpts": [
+     "Obsidian Security, the pioneer in SaaS Security, provides 360 security for your entire SaaS estate.\n\n...\n\nThis program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nObsidian SaaS Security Platform\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor.\n\n...\n\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 12-month contract\n* 24-month contract\n* 36-month contract\n\n12-month contract (1)\n\nInfo\n* Dimension | Description | Cost/12 months\n* Obsidian SaaS Security Platform | Comprehensive SaaS Security Platform Price Per User | $100.00\n\nVendor refund policy"
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/best/saas-security-posture-management-software/obsidian-security",
+    "title": "Obsidian Security Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "* Editor score\n9.2 / 10\n* Pricing\nFree plan\n* Best for\nTeams wanting full SSPM with a free tier\n* Free plan\nYes\n* Misconfiguration checks\nYes\n* Facts checked\n21 Sep 2026\nObsidian Security screenshot\n\n...\n\nPricing is structured as a freemium model. The Free plan costs $0 per month and supports up to 1,000 users. It includes discovery of app sprawl, unsanctioned AI, and shadow SaaS, along with spear-phishing detection without manual tuning.\n\n...\n\nYour product? Our editors can test Obsidian Security in depth and publish a review, labelled as paid · from $99/mo →\n\nObsidian Security pricing\n\nPlans Free plan Freemium A usable free plan; paid tiers unlock the limits above. Prices checked 21 Sep 2026.\nSee plans on obsidiansecurity.com\nAll 3 Obsidian Security plans and prices →\n\nObsidian Security fact sheet\n\n* Free plan | Yes\n* Paid from | Not verified\n* Connected SaaS apps | Not verified\n* Misconfiguration checks | Yes\n* Permission analysis | Yes\n* Automated remediation | Yes"
+    ]
+   },
+   {
+    "url": "https://reviewgalore.com/reviews/obsidian-security",
+    "title": "Obsidian Security Review 2026: Free Tier and Pricing",
+    "excerpts": [
+     "The paid tiers are aimed at more involved security work. Foundations adds access governance, agent access optimization and ownership mapping; Advanced adds runtime controls, threat detection and incident response. That may suit a small company with meaningful SaaS or AI exposure, but the vendor doesn’t publish paid prices, so it’s hard to budget before talking to sales. We’d start with the free tier if discovery is the main job. If you need governed access or active response, ask for a quote and confirm which capabilities are included.\n\n02 Obsidian Security free plan and trial\n\nThe pricing page lists a Free plan at $0 per month for up to 1,000 users. It includes discovery of app sprawl, unsanctioned AI and shadow SaaS, along with spear-phishing detection that requires no manual tuning. That’s enough to make the free tier relevant even for a small team that wants a first view of its app and AI exposure."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/obsidian-security",
+    "title": "Obsidian Security Review 2026: Pricing, Fit & Limits",
+    "excerpts": [
+     "* Advanced plan lists runtime guardrails\n* Detection includes account takeover and insider risk\n\nWhat doesn't\n\n* Paid plan prices are quote-based\n* Annual billing terms are not published\n\n...\n\nThe most concrete limit is the free plan’s ceiling: it covers organizations with up to 1,000 users. Beyond that, the listed Foundations and Advanced plans have no published prices, so buyers cannot calculate the cost of scaling or compare the tiers on price alone. The pricing page also does not publish annual billing terms.\nThere are questions about how much operational work remains after discovery.\n\n...\n\nThe Free plan is listed at $0 per month for organizations with up to 1,000 users. Foundations and Advanced are quote-based, with no monthly or annual prices published."
+    ]
+   },
+   {
+    "url": "http://obsidiansecurity.com/platform-overview",
+    "title": "The Obsidian Security Platform | End-to-End SaaS Security",
+    "excerpts": [
+     "Your all-in-one SaaS and AI security platform\n\nObsidian turns billions of SaaS signals into actionable intelligence to protect your users, AI agents, data, and connected applications.\nGet a Demo\nShield graphic representing Obsidian SaaS Security Posture Management (SSPM) solution\n\nTrusted by Leading Companies\n\nEngineered for complete defense\n\n+1.5B\n\nDaily Events Processed\n\n+59M\n\nUnique Identities Mapped\n\n+3.4K\n\nMonthly Threats Stopped\n\nComprehensive Visibility\n\nConnect and see every user, app, and AI connection across your SaaS ecosystem in hours\n\nIntelligent Defense\n\n...\n\nYour SaaS and AI security is only as strong as the data behind it.\nObsidian collects and connects it all: SaaS and AI configurations, user activity, real-world threat signals, and browser telemetry.\n\n...\n\nFrequently Asked Questions\n\nWhat is the Obsidian Platform?\n\nThe Obsidian Platform is the leading security solution for SaaS and AI environments."
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/obsidian-security",
+    "title": "Obsidian Security Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "Visit site ↗\nObsidian Security logo Obsidian Security 9.2 Visit site\n\nAt a glance\n\n* Editor score\n9.2 / 10\n* Pricing\nFree plan\n* Best for\nTeams wanting full SSPM with a free tier\n* Free plan\nYes\n* Misconfiguration checks\nYes\n* Facts checked\n21 Sep 2026\nObsidian Security screenshot\n* \n\nWhere it wins\n\n* Free plan supports discovery and spear-phishing detection\n\n...\n\nThe platform is available through web, API, and Chrome extension access, with read-write access capabilities for remediation workflows.\nPricing is structured as a freemium model. The Free plan costs $0 per month and supports up to 1,000 users.\n\n...\n\nPlans Free plan Freemium A usable free plan; paid tiers unlock the limits above. Prices checked 21 Sep 2026.\nSee plans on obsidiansecurity.com\nAll 3 Obsidian Security plans and prices →\n\nObsidian Security fact sheet\n\n* Free plan | Yes\n* Paid from | Not verified"
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/pricing?sa=X&ved=2ahUKEwi_yZqVlKqSAxV9OfsDHeTiGpUQwgUoAnoECDcQDw",
+    "title": "Flexible SaaS Security Pricing | Obsidian",
+    "excerpts": [
+     "Pricing\n\nSaas Security starts with visibility. That’s why Obsidian does too.\n\nFree\n\n$0 /m\nFor up to 1K users, reduce data loss risks with complete visibility into your organization.\nGet Started\n\nWhat You Get\n\n* Discover SaaS sprawl, including unsanctioned AI and shadow SaaS\n* Detect spear phishing with no manual tuning\n\nAdvanced\n\nDrive full SaaS security across your organization with visibility, control, and instant action.\nGet a Quote\n\nWhat You Get\n\n* Discover & Secure: Harden posture and cut spend across all SaaS apps, integrations, and identities.\n* Block High-Risk Access: Protect sensitive data and curb shadow IT by blocking risky SaaS and AI apps.\n* Automate Compliance: Achieve posture-driven compliance to industry benchmarks, effortlessly."
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261110483907/en/Obsidian-Security-Announces-Industrys-First-Context-Aware-Runtime-Decision-Engine-to-Enforce-AI-Agent-Actions-Across-Coding-Tools-Gateways-and-Third-Party-Applications",
+    "title": "Obsidian Security Announces Industry’s First Context-Aware Runtime Decision Engine to Enforce AI Agent Actions, Across Coding Tools, Gateways and Third-Party Applications",
+    "excerpts": [
+     "Explore ways to use Business Wire features for your next news release Explore examples and press release best practices!\nFor Journalists\n-\n\nObsidian Security Announces Industry’s First Context-Aware Runtime Decision Engine to Enforce AI Agent Actions, Across Coding Tools, Gateways and Third-Party Applications\n\nShare\nSecurity teams can set agent policies once and enforce them across every application, so enterprises can scale AI without losing control\nPALO ALTO, Calif.--( BUSINESS WIRE )-- Obsidian Security , the industry leader in third-party application and AI security, today announced its Runtime Policy Decision Engine , giving security teams centralized control over AI agent actions before they run.\n\n...\n\nDevelopers can continue using their preferred coding tools without friction while security teams maintain oversight across multiple vendors and platforms in one Obsidian console.\n\n...\n\nA single policy such as “block Highly Sensitive files for agents acting for anyone outside the Executive team” follows the company's own definition of sensitive wherever it is enforced."
+    ]
+   },
+   {
+    "url": "https://obsidian.md/pricing",
+    "title": "Pricing - Obsidian",
+    "excerpts": [
+     "Free without limits.\n\nNo sign-up required. No strings attached.\nOptional add-on services make it easy to sync and publish your notes.\nYearly Monthly\n\nSync\n\n$4 USD\nPer user, per month, billed annually\nSign up Learn more\n* Sync notes across devices\n* End-to-end encryption\n* Version history\n* Collaborate on shared vaults\n* Priority support\n\nPublish\n\n$8 USD\nPer site, per month, billed annually\nSign up Learn more\n* Publish notes to the web\n* No technical knowledge required\n* Customizable theme\n* Graph and full text search\n* Priority support\n\n100% user-supported.\n\nOptional licenses help support the independent development of Obsidian.\n\nCatalyst\n\n$25 USD\nOne-time payment\nSupport Obsidian Learn more\n* Early access to beta versions\n* Community badges\n\n...\n\nFrequently asked questions about pricing\n\nDo I have to pay for commercial use?\n\nNo. You are not required to pay for a commercial license, however if you are using Obsidian for work in an organization we encourage you to purchase a commercial license to keep Obsidian independent and 100% user-supported."
+    ]
+   }
+  ],
+  "decision_id": "decisions_29e4b9292287163be672bf9b1289801e"
+ }
+}

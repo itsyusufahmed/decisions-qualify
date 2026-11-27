@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Formalize",
+  "website": "https://formalize.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Formalize",
+   "website": "https://formalize.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.542,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.30955260054935513
+   }
+  },
+  "usage": {
+   "input_tokens": 4737,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://formalize.com/en/security",
+    "title": "Uncompromising Security for Compliance | Formalize",
+    "excerpts": [
+     "ISAE 3000 Type 2\n\nIndependent auditor’s ISAE 3000 Type 2 report on information security and data protection measures in relation to the data processor agreement with data controllers.\niso img\n\nISO 27001 servers\n\nData is securely hosted with ISO 27001 certified AWS.\niso img\n\nPenetration test\n\nLast performed August 2025 by TRUESEC\n\nQuestions?\n\nthumb\nPhone: +45 71 99 63 83\nMail: support@formalize.com\nContact us See system status\n\nSecurity\n\nicons Data Storage\n\nPhysical storage\n\nAWS (Amazon Web Services) is responsible for handling the physical security of the infrastructure. AWS is built to not only allow for truly scalable cloud-solutions, but also to meet the highest expectations for security.\nThe data is stored on servers from a facility that is ISO 27001, ISO 27017, ISO 27018, and SOC 1, SOC 2 & SOC 3 , -certified. To get the full overview of the compliance programs, click here\n\nLocation\n\n...\n\nCarried out on 11th of November 2024 by Intertek.\nView document in Trust Center\nicons ISAE 3000 Type 2\nRequest our independent auditor’s ISAE 3000 Type 2 report on information security and data protection measures in relation to the data processor agreement with data controllers. In the external audit you can read more about how the system works as well as organizational and technical security measures we have implemented. The ISAE 3000 Type 2 Audit is done annually and is built around the ISO 27001 standard.\nicon\n\nISAE 3000 Type 2\n\nCarried out on ISAE 3000 Type 2\nView document in Trust Center\nicons Penetration Tests\nWe are annually, externally, penetration tested, proving we follow highly secure development practices and implement Defense in Depth strategies that ensure comprehensive protection for your company's assets.\nicon\n\nPenetration Tests\n\nCarried out on August 2025 by Truesec A/S.\nView document in Trust Center"
+    ]
+   },
+   {
+    "url": "https://app.formalize.com/trust-center/58100b83-1724-40f9-b315-d573970a207d",
+    "title": "Formalize",
+    "excerpts": [
+     "Formalize ApS Internal Compliance's logo\nFormalize ApS Internal Compliance\nTrust Center - Formalize\n\nCompliance & Security\n\nFormalize upholds the highest IT security standards, proven by certifications such as ISAE 3000 Type 2. This certification is regularly conducted by independent third parties to ensure our compliance with rigorous security protocols. We continuously monitor and enhance our security measures to safeguard our clients' data.\nCompliance and security certifications:\n* ISO27001:2022\n* ISAE3000 Type 2\n\nISO27001:2022\n\n30f1859e-0231-42a2-8030-c55d7fb7be92\nTo ensure that we, as an organization, follow the best practices for information security we have implemented the ISO/IEC 27001:2022 management system. The certificate proves that Formalize’s operations adhere to the internationally recognized standards for the management of development, sales, and service of compliance solutions.\n_Issued 11th of November 2024 by Intertek. _ Download the newest certificate: ISO27001:2022 Certificate - Formalize ApS - 2024.pdf\n\nISAE 3000 Type 2\n\nfa45e10a-ef13-44b8-9d89-5ce6525166be\nIndependent auditor’s ISAE 3000 Type 2 report on information security and data protection measures in relation to the data processor agreement with data controllers.\nIssued on June 2026 by Beierholm.\n_ _ Download the certificate: ISAE3000 type 2 06_2026.pdf\n\nENS certification\n\na114162c-6f7e-4109-9a05-07002d7b349c ENS (Spanish National Security System) makes it mandatory for the public sector in Spain and companies supplying technology to public entities to live up to high-security standards. These regulations guarantee the security of the systems, data, and communication to protect individuals. Whistleblower Software by Formalize is certified with the level “Alta”, signifying the highest attainable level.\nCarried out on 11th of July 2025 by BDO.\nDownload the certificate: ES_Certificado de conformidad Formalize vf.pdf\n\nSECURITY PAPER\n\nThe security paper describes the measures that have been implemented in the solution.\nLast updated September 2026.\nDownload the Security Paper: ​ Security paper.pdf ​​​ ​ AI Security paper - Sept 2026.pdf ​​​\n\nPenetration Test\n\nTo spot weaknesses, Formalize often carries out a series of automated and manual tests to check for critical vulnerabilities. To ensure the highest security, we are undertaking regular penetration tests from third-parties.\nCarried out on August 2026 by Truesec.\nFormalize Pentest Executive Summary.pdf"
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/soc2",
+    "title": "SOC2 System - Formalize",
+    "excerpts": [
+     "Align with SOC2 guidelines via our software\n\nSave time with a smart modern system that will help you automate tasks, processes and simplify data subject requests.\nBook a demo Try for free\n4.9/5.0 stars on G2 | 8,000+ companies trust our products\n\nGovernance & Controls\n\nCompliance evidence\n\nRisk and incident management\n\nAutomate compliance and system controls to reduce cyber risk\n\nDocument\n\nTrust Center\n\nThe Trust Center makes it easy for you to document and share all the work you do in relation to compliance and best business practices. Share access to your privacy policies, code of conduct, whistleblowing channel, and much more in your own branded universe.\n* icons Share acess\n* icons Document your compliance\nControls\n\nStreamline governance\n\nTrack and manage implementation of NIS 2, DORA, ISO 27001, and more with ease and efficiency.\n* icons Add your custom frameworks with ease\n* icons Share controls across frameworks\n* icons Connect to existing system documentation\nRisk\n\nRisk and incident management\n\n...\n\nSince 2021, we have been supporting companies of all sizes with reliable, user-friendly and secure compliance software. Our mission is to enable companies to manage their compliance processes in the simplest way possible. Formalize is designed to streamline the management of NIS2, DORA, risk, and audit processes. Additionally, our whistleblowing platform, Whistleblower Software by Formalize, assists companies in managing whistleblowing cases.\nWe are proud to work together with leading law firms, accounting firms and compliance leaders such as Fieldfisher, BDO, DLA Piper, Osborne Clarke to help customers all over the world."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/blog/soc2",
+    "title": "SOC 2 Compliance: Requirements, Type 1 vs Type 2 | Formalize",
+    "excerpts": [
+     "SOC 2 Compliance: Requirements, Reports and Type 1 vs Type 2\n\nSOC 2 is a framework developed by the American Institute of Certified Public Accountants (AICPA) for independent reports on how a service organisation safeguards the systems and data it uses to serve its clients. This guide explains what the SOC 2 requirements are, whether you need a Type 1 or Type 2 report, how long the process takes and how to prepare, particularly if you are already working to the ISO 27001 standard.\n21.10.26\n13'\nTable of contents\nWhat is SOC 2? What does SOC 2 stand for? Who needs to comply with SOC 2? What are the five criteria of the SOC 2 Trust Services?\n\n...\n\nAt Formalize, he transforms complex topics relating to compliance and regulation into clear and practical content for professionals in the fields of compliance, risk and security across Europe.\nKey takeaways:\n* SOC 2 is neither a law nor a certification. An independent firm of chartered accountants (CPAs) reviews a company’s controls and issues a report, which clients usually request during the procurement process.\n* It is based on five trust service criteria. Security is mandatory in all SOC 2 reports; availability, processing integrity, confidentiality and privacy are optional.\n* A Type 1 report assesses whether the controls were suitably designed as at a specific date. A Type 2 report also verifies whether the controls operated effectively during a review period, typically ranging from three to twelve months.\n\n...\n\nWhat is SOC 2?\n\nIn practice, SOC 2 is an audit. An independent firm of chartered accountants reviews the controls your organisation has in place to comply with one or more of the AICPA’s Trust Services Criteria and issues a report which clients and other stakeholders use to assess how effectively you protect your systems and the information entrusted to you.\nSOC 2 is not a fixed checklist. The criteria describe what needs to be achieved, and each organisation designs its own controls to meet them. The AICPA adds ‘focus areas’ to each criterion, but these are considerations, not mandatory controls. The current criteria date from 2017, whilst the focus points were revised in 2022.\nSOC 2 is one of three related types of report. SOC 1 covers controls relevant to financial reporting, and SOC 3 is a more concise, general-purpose version of a SOC 2 report that can be shared publicly. Outside the US, comparable assurance reports are issued under the international standard ISAE 3000, which is why some European service providers submit an ISAE 3000 report instead. Find out how Formalize approaches  SOC 2 .\n\n...\n\nHow Formalize supports SOC 2 preparation\n\nFormalize doesn't replace your auditor. It organizes the work that leads up to the examination:\n* Controls with named owners and evidence attached , so you can show how each control ran throughout the review period.\n* Policies with approvals, versions, and acceptance tracking , supporting the policy-related controls in the security criteria.\n* Risk, incident, and supplier management in the same system as your controls.\n* A Trust Center to share your security documentation with customers.\nIf you also manage ISO 27001 , NIS2, or the GDPR, that work can sit alongside your SOC 2 preparation.\nFormalize itself is ISO 27001 certified and holds an ISAE 3000 Type 2 report, so we go through the same kind of independent assurance as the teams we support."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/risk",
+    "title": "Risk Management System - Formalize",
+    "excerpts": [
+     "Manage your risk assessments\n\nOptimize security processes with a unified risk assessment tool for clear overviews and streamlined task management.\n* Including related policies, tasks, controls, and risk examples\n* Compatible with other frameworks including ISO 27001, NIS 2, DORA and more\n4.9/5.0 stars on G2 | 8.000+ companies trust our products\nBook a demo Try for free\nlogo\nlogo\nlogo\nlogo\nlogo\nlogo\nlogo\nlogo\n\nComprehensive Risk Assessment\n\nTo make it easy for you, Formalize will help you set up your Risk Management System according to your needs.\nManage all your different risks in one comprehensive platform, including monitoring and correct measurement of risks, identification and communication to regulatory entities and 3rd party risk identification and management. With Formalize, you can track all risks related to different frameworks, regulations and use cases.\n\nDORA\n\nEnhance your cybersecurity resilience in the best way possible with Formalize.\nLearn more\n\nISMS\n\nTrack all Information Security Processes and manage related workflows.\nLearn more\n\nNIS 2\n\nStreamline network and information security from risk management to mandatory reporting in one system.\nLearn more\n\nAnd more\n\nBe on top of all different risks in your organization related to ISO 27001, GDPR, SOC 2 and more.\nLearn more\n\nSimpler and more flexible"
+    ]
+   },
+   {
+    "url": "https://app.formalize.com/trust-center/9aae991a-4148-4484-933a-5213812bfb27",
+    "title": "Formalize",
+    "excerpts": [
+     "EasyTranslate A/S's logo\nEnglish\nEasyTranslate A/S\nTrustcenter\n\nb1f0485a-d7c3-4a25-91a6-8c4b44dd4d02\n\n5aee0dfe-fafe-4bc5-8a50-0a527b5b4e1a\nOrganisational Security\nWe have an Information Security Program in place that is communicated throughout the organisation. Our Information Security Program follows the criteria set forth by the ISO27001:2022 Framework, as well as the ISO 42001:2023. Both frameworks are widely known within information security.\n\n...\n\n* Incident Response: We have a process for handling information security events which includes escalation procedures, rapid mitigation and communication.\nContact us ⁠\ne21eb10f-5525-48be-a5ae-440478bf850a If you have any questions, comments or concerns of if you wish to report a potential security issue, please contact security@easytranslate.com .\nFormalize is provided by Formalize ApS."
+    ]
+   },
+   {
+    "url": "https://formalize.com/da/soc2",
+    "title": "SOC2 System - Formalize",
+    "excerpts": [
+     "Governance og kontroller\n\nDokumentation af compliance og politikker\n\nHåndtering af risici og hændelser\n\nAutomatiser compliance og systemstyring for at mindske cyberrisiko.\n\nDokument\n\nTrust Center\n\nTrust Centeret gør det nemt for dig at dokumentere og dele alt det arbejde, du udfører i forhold til compliance og best practices. Del adgang til dine privatlivspolitikker, adfærdskodeks, whistleblowing-kanal og meget mere i dit eget brandede univers."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/blog/soc-2-vs-iso-27001",
+    "title": "SOC 2 vs ISO 27001: Key Differences & How to Choose",
+    "excerpts": [
+     "Find out how a SOC 2 report and an ISO 27001 certificate differ, which one your customers are likely to ask for first, and how to reuse controls and evidence if you need both.\n20.22.26\n12'\nGraphic showing two certification cards labeled “SOC 2 Attestation report” and “ISO 27001 Certificate” on a light blue background.\nTable of contents\nWhat is SOC 2? What is ISO 27001?\n\n...\n\nWhat is SOC 2?\n\nSOC 2 is an examination framework from the  AICPA . An independent CPA firm examines the controls of a service organization, such as a SaaS or cloud provider, and reports on them against the AICPA's  Trust Services Criteria . The criteria cover five categories:\n* Security: in scope for every SOC 2 examination. These are also called the common criteria.\n\n...\n\n* SOC 2 timeline: a Type 1 report reflects a single date. A Type 2 report needs controls operating over the whole review period before the auditor can issue it. The CPA firm Cherry Bekaert describes one to two months for readiness, one to six months for remediation, three to twelve months for a Type 2 review period and about one month until the report is issued.\n\n...\n\nWith two frameworks, the hard part is keeping track: which control serves which requirement, who owns it, and whether the evidence is still current. Compliance software keeps that in one place. In Formalize:\n* Frameworks side by side: the ISO 27001 framework produces a Statement of Applicability, and the official ISO/IEC 27001:2022 text can be added as an add-on through Formalize's collaboration with ISO. SOC 2 is set up as your own framework (there's no ready-made SOC 2 blueprint today), and its controls can be linked to the ISO 27001 controls you already run.\n\n...\n\n* Internal audits: the Audit module runs internal audits, as ISO 27001 requires, with findings tracked to closure.\nFormalize helps you organize and document the work. The SOC 2 report comes from your CPA firm, and the ISO 27001 certificate from your certification body."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/",
+    "title": "Formalize - Compliance System",
+    "excerpts": [
+     "### NIS2 Stay ahead of NIS2 with an end-to-end solution built for critical infrastructure and enterprise security. Formalize partners with you to overcome compliance challenges, tailoring solutions to your needs backed by our team of compliance professionals.\n* Structured Incident Management\n* Guided NIS2 Compliance Setup\n* Complete Risk Visibility & Control\nLearn More Submitting...\n### ISO27001 Achieve and maintain ISO 27001 with ease. Formalize adapts to your ISMS, automating controls, policies and audits. Do as multiple other global organizations and trust us to prove compliance without spreadsheets or silos.\n* Centralized Documentation\n* Manage multiple frameworks easily\n* Risk & Incident Tracking\nLearn More Submitting...\n\n...\n\nYou can invite both internal and external people, such as law firms or consultants. Once you invite users, they will gain authorized access to the system.\nWhat support do we get in the implementation process?\nOur award-winning customer support team is ready to assist you in the process of implementation of Formalize in your organisation. You will be scheduled for an onboarding meeting where we can answer all your questions and help you navigate through the system. However, the platform is user-friendly and easy to use even without our help.\nWhich standards and regulations does Formalize support?\nFormalize supports ISO 27001, NIS 2, DORA, GDPR (including RoPA, Data Subject Requests, TIAs, DPIAs), ISMS, and broader GRC programs.\n\n...\n\nOur software is particularly designed to manage and automate compliance processes for a range of standards, including ISO 27001, NIS 2, DORA, GDPR (RoPA, Data Subject Requests, TIAs, DPIAs, and more), GRC, ISMS, and more. From handling messy documentation and replacing inefficient Excel sheets to managing compliance regarding data, policies, and logging security incidents. Formalize has got you covered.\nRead More Submitting...\nRead Less Submitting..."
+    ]
+   },
+   {
+    "url": "https://support.formalize.com/en/articles/566869-trust-center",
+    "title": "Trust Center | Formalize Help Center",
+    "excerpts": [
+     "Formalize Help Center\nsupport@formalize.com Website\nsupport@formalize.com Website\nSearch for articles...\n1. All Collections\n2. Learn About Formalize\n3. Use Cases & Best Practices\n4. Trust Center\n\nTrust Center\n\nAugust 19, 2026\nTable of contents\n\nOverview\n\nThe Trust Center enables you to share your organization's security and compliance documents in a transparent, accessible manner. By actively using your Trust Center, you strengthen transparency, build customer confidence, and benefit from structured, centralized information management.\n\nCreating your New Trust Center\n\nYou can create one or multiple Trust Centers tailored to different audiences.\n1. Navigate to Trust Center at the bottom of the main sidebar.\n2. Click Options and select Add new .\n3. Enter a name for your new Trust Center and save.\n\nCustomizing Your Content\n\nThis section allows you to build and customize the public-facing view of your Trust Center.\n* Logo and Images: Click Change at the top of the page to upload your company logo or a header image.\n* Text and Attachments: Use the content blocks to add descriptive text and upload relevant compliance documents.\n* Actions: Add interactive elements to your blocks, such as internal references, external links, or downloadable files.\n* Reordering: To reorder your information, click and drag the drag handle (the three horizontal lines) next to any content block to move it up or down the page.\n\nPreviewing and Sharing\n\nBefore distributing your documents, you should review how the page will look to your customers.\nOnce finalized, you can share your Trust Center with external parties by copying and sending the generated URL link , or by downloading and sharing the QR code ."
+    ]
+   }
+  ],
+  "decision_id": "decisions_dc01635eb4291a7e7f944e740f4b114c"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Leena AI",
+  "website": "https://leena.ai",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Leena AI",
+   "website": "https://leena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.98,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.7516460205714168
+   }
+  },
+  "usage": {
+   "input_tokens": 4966,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://leena.ai/pricing",
+    "title": "Leena AI Pricing | Custom Quote in One Business Day",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nTalk to a specialist\n\nLeena AI pricing,\n\nbuilt around your numbers\nAnswer six questions, and we'll price a proposal based on your headcount, use cases, and volumes. About two minutes. No email needed until the last step.\nUniversal Assistant : Flat license, per employee per year. Unlimited use.\nAI Colleagues Platform : Platform fee + usage, billed in tokens you can audit.\nIntegrations : Included. 200+ pre-built connectors, not custom code:\nWorkday ServiceNow SAP +200 more\nMCP & A2A built in.\n01 Industry\n02 Function\n03 Company size\n04 Use cases\n05 Volumes\n06 Summary\n01 Industry 1 of 6\n\nWhich industry are you in?\n\nHealthcare Health systems, hospitals, payers Insurance & Financial Services Banks, insurers, asset managers Manufacturing Plants, supply chain, auto Retail & Consumer Stores, e-commerce, CPG Hospitality & Food Services Hotels, restaurants, catering Technology & Software SaaS, services, telecom Energy & Utilities Power, oil & gas, utilities Other Every other industry\nBack Pick your function\nUniversal Assistant : Flat license, per employee per year. Unlimited use.\nAI Colleagues Platform : Platform fee + usage, billed in tokens you can audit.\nIntegrations : Included. 200+ pre-built connectors, not custom code:\nWorkday ServiceNow SAP +200 more\nMCP & A2A built in.\n3x Leader Gartner EMQ, Agentic AI\n4.6 rating\n4.5 rating\n4.4 rating\n\nFrequently Asked Questions\n\nHow is the Universal Assistant priced?\n\nPer employee, per year, flat. The rate steps down as your headcount grows and reflects your workforce mix. Usage is unlimited and never metered. If your employees love it and use it ten times more than expected, that's our cost, not yours.\n\nHow is the AI Colleagues Platform priced?\n\nAn annual platform fee plus usage, billed in tokens. Usage applies only to the autonomous AI Colleagues you run on the platform, never to the Universal Assistant. If you only buy the Universal Assistant, you will never see a token bill.\n\n...\n\nOne question decides it: who triggers the work? If a person asks, like \"request my time off\" or \"reset my password,\" that's the Universal Assistant, covered by the flat subscription. If it runs on its own, screening every resume, processing every invoice, monitoring a queue 24/7, that's an AI Colleague on the platform. Same skills underneath; the trigger decides the license.\n\nWhat are tokens, and why do you bill in them?\n\nTokens are the unit AI models themselves charge in, the same one Anthropic, OpenAI, and Google publish prices for. Most platforms convert them into proprietary credits you can't audit. We don't. One thing to be clear about: tokens apply only to the AI Colleagues Platform. The Universal Assistant is never metered, so there is no usage charge on top of your subscription. On the platform, every AI Colleague run reports its own token usage, per step, in your dashboard, so you can check our math anytime.\n\nWill usage costs surprise me?\n\n...\n\nWhy don't you publish prices?\n\nBecause no two enterprises buy the same thing. Your price reflects your headcount, your workforce mix, and the use cases you deploy. What we publish is the full structure: what you pay for and what moves the number. Answer the six questions above and you'll have a number built for your organization within one business day.\n\nHow fast can we go live?\n\nIt depends on your use cases, their complexity, and your overall stack. On average, our customers go live in 45 days.\n\nReady to accelerate your Agentic AI journey?"
+    ]
+   },
+   {
+    "url": "https://leena.ai/Pricing-Enterprise-Service-Delivery",
+    "title": "Enterprise Service Delivery Pricing- Leena A",
+    "excerpts": [
+     "Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPricing for Enterprise Service Delivery\nA Gen AI employee assistant that reduces IT, HR, Finance tickets by 70% Leena AI’s enterprise service delivery suite automates business processes, improves employee experience, and frees up your service desk's time.\nReduce repetitive employee tickets\nUnify knowledge across the enterprise\nDeliver accurate enterprise search\nAutomate complex business processes\nGet real time helpdesk insights\nLeena AI offers personalized quotes tailored to your organisation's specific needs, featuring detailed evaluations and flexible pricing options to support your growth journey.\nTrusted by global Fortune 500 enterprises\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001"
+    ]
+   },
+   {
+    "url": "https://leena.ai/Pricing-Enterprise-Knowledge-Management",
+    "title": "Enterprise Knowledge Management Pricing- Leena AI",
+    "excerpts": [
+     "Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPricing for Enterprise Knowledge Management Bring all your enterprise knowledge together to empower employees to self serve and to reduce employee tickets\nUnify knowledge from any knowledge base\nDeliver accurate enterprise search\nIdentify gaps in knowledge\nTurn closed tickets into knowledge\nLeena AI offers personalized quotes tailored to your organisation's specific needs, featuring detailed evaluations and flexible pricing options to support your growth journey.\nTrusted by global Fortune 500 enterprises\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001"
+    ]
+   },
+   {
+    "url": "https://leena.ai/Pricing-HR-Service-Delivery",
+    "title": "HR Service Delivery Pricing- Leena AI",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPricing for HR Service Delivery\nSave 70% time spent on resolving HR tickets and employee queries. Leena AI’s HR service delivery suite automates HR processes, improves employee experience, and frees up your HR team's time.\nReduce repetitive HR tickets.\nUnify knowledge across the enterprise\nAutomate complex HR processes\nGet real time helpdesk insights\nLeena AI offers personalized quotes tailored to your organisation's specific needs, featuring detailed evaluations and flexible pricing options to support your growth journey."
+    ]
+   },
+   {
+    "url": "https://leena.ai/Pricing-IT-Service-Delivery",
+    "title": "IT Service Delivery Pricing- Leena AI",
+    "excerpts": [
+     "Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPricing for IT Service Delivery\nAuto-resolve 70% of IT tickets support tickets, queries and requests Leena AI’s IT service delivery suite automates IT processes, improves employee experience, and frees up your IT team's time.\nReduce repetitive IT tickets\nUnify knowledge across the enterprise\nAutomate complex IT processes\nGet real time helpdesk insights\nLeena AI offers personalized quotes tailored to your organisation's specific needs, featuring detailed evaluations and flexible pricing options to support your growth journey.\nTrusted by global Fortune 500 enterprises\nLeena AI\nAgentic AI platform with pre-built AI Colleagues that run HR, IT, and Finance end to end.\n132 West 31st Street, Suite 1006, New York, NY 10001"
+    ]
+   },
+   {
+    "url": "https://leena.ai/tco-calculator",
+    "title": "TCO Calculator: Cost of Manual HR, IT & Finance Work | Leena AI",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nTalk to a specialist\nTCO Calculator\n\nWhat manual HR, IT and Finance work costs you today\n\n1 Pick processes 2 Adjust volumes and costs 3 Results\n\nPick the processes you run today\n\n...\n\nAre platform and subscription fees included in the savings?\n\nNot by default. The comparison covers manual effort against remaining manual effort plus usage. A Leena AI specialist can give you the annual fee so you can net it off yourself.\n\nIs this a quote?\n\nNo. It is an estimate built on your inputs and benchmark defaults. Pricing is sized per organization and comes from a specialist.\n\nHow is the AI cost per run calculated?\n\nDefaults are examples priced on Anthropic Sonnet 4.6. Real cost depends on your model, current provider pricing and how much context each process needs. Treat it as an order of magnitude and overwrite it after a pilot."
+    ]
+   },
+   {
+    "url": "https://leena.ai/?el_ref=profile_visit",
+    "title": "Agentic AI for the Enterprise Back Office | Leena AI",
+    "excerpts": [
+     "Playbook How CHRISTUS Health drove AI adoption across 51,000 employees Download now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nHow CHRISTUS Health drove AI adoption across 51,000 employees Download now\nPRE-BUILT. PRE-TRAINED. pre-integrated.\n\nEnterprise AI,\n\nlive in 45 days\nAgentic AI platform with pre-built AI Colleagues for the back-office.\nBook a demo Watch product tour\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\n45 days\nto go-live\n70%+\nTICKETS AUTO-RESOLVED\n4–10×\nMEASURED ROI\n500+\nGLOBAL ENTERPRISES\nTIME TO VALUE\n\n...\n\nProducts\n* Universal HR Assistant\n* Universal IT Assistant\n* Universal Finance Assistant\n* Leena AI Forge\nPricing\n* Leena AI Pricing\n* TCO Calculator\nDifferentiators Why Leena AI\n\nDifferentiators\n\n* 45-Day Go-Live\n* Avoid Vendor Lock-In\n* A2A and MCP Built-In\n* 8 Years of Integrations\n\nCompare\n\n* Vs. Microsoft Copilot Studio\n* Vs. Moveworks\n* Vs. Glean\n\nExtend\n\n* Vs. Workday\nResources\nAI Edge Digest, monthly intel on enterprise Agentic AI.\nGDPR SOC 2 Type II SOC 1 HIPAA ISO 27001 ISO 27017 ISO 27018 ISO 27701\n© Leena AI. All rights reserved 2026\nTerms and Conditions Privacy Policy Media Kit\nMenu Item 1 Schedule demo Menu Item 2 Product tour Talk to sales"
+    ]
+   },
+   {
+    "url": "https://leena.ai/",
+    "title": "Leena AI: Agentic AI Platform with Pre-Built AI Colleagues",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nPre-built. Pre-trained. Pre-integrated.\n\nEnterprise AI Colleagues,\n\nlive in 45 days.\nAgentic AI platform with pre-built AI Colleagues — digital teammates that run HR, IT, and Finance end to end.\nBook a demo Start free trial\nOutlook ADP ServiceNow Oracle Workday Atlassian BambooHR UKG Microsoft Jira Dynamics 365 Outlook ADP ServiceNow Oracle Workday Atlassian BambooHR UKG Microsoft Jira Dynamics 365   IT AI Colleagues Finance AI Colleagues HR AI Colleagues Forge Build your own AOP Agents in hours 45-day Go-live 200+ Integrations MCP / A2A Built in\n45 days To go-live\n70%+ Tickets auto-resolved\n4–10× Measured ROI\n500+ Global enterprises\n\n...\n\nMost Agentic AI projects die within 14 months. With Forge you go live in 45 days.\n\nExplore Forge\n01 Describe → Plan 02 Build → Test 03 Monitor → Debug → Fix\n01 / 03\n\nYou describe it. Forge plans it.\n\nA sentence in, or your requirements doc. A plan out. You approve.\nLearn more\nLeena AI Forge Sarah Mitchell HR Operations\nWhen a new hire lands in Workday, set up their accounts, order a laptop and send the day-one schedule.\nLeena AI Forge\nHere’s the plan.\nOne Colleague, two processes, three tools. I need one Workday permission from you, then I’ll build it.\nType a message…\nPlan Ready to build\n1. 1\nAI Colleague Onboarding Colleague\n2. 2\nProcesses Accounts & laptop · Day-one schedule\n3. 3\nTools Workday Okta Calendar\nNeeds from you · 1 Workday permission\nEdit plan Approve\n02 / 03"
+    ]
+   },
+   {
+    "url": "https://leena.ai/product",
+    "title": "AI Colleagues for HR, IT & Finance | Leena AI Products",
+    "excerpts": [
+     "Webinar The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? The AI Is Ready. Your Company Isn’t. What’s the First Thing to Fix? Watch now\nLeena AI\nProducts\nCustomers\nWhy Leena AI\nResources\nPricing\nBook a demo\nAll products\n\nExplore the Leena AI\n\nproduct ecosystem.\nAI Colleagues for HR, IT and Finance that run your processes end to end, plus Leena AI Forge to build your own. All on one platform.\nBook a demo Watch product tour\nReady to deploy 11 AI Colleagues\nHR AI Colleagues Universal HR Assistant Recruitment Ops Onboarding Ops Offboarding Ops\nIT AI Colleagues Universal IT Assistant IT Service Desk SOC Phishing Triage\nFinance AI Colleagues Order to Cash Procure to Pay Financial Reporting & Insights GL Accounting\nBuild your own Leena AI Forge\n\n...\n\nYour process, your AI Colleague. Built in one conversation.\n\nExplore Forge\nLeena AI Forge\nWhen no pre-built AI Colleague fits, describe the process in plain English. Forge plans, builds, tests and runs it on the same platform, with the same guardrails.\n01 · Describe → Plan\n\nYou describe it. Forge plans it.\n\nA sentence in, or your requirements doc. A plan out. You approve.\n02 · Build → Test\n\nForge builds it. You test it.\n\nProcesses, tools and guardrails assembled, then run against real cases before go-live.\n03 · Monitor → Debug → Fix\n\nIt runs. Forge keeps it right.\n\nEvery run traced. When something drifts, Forge finds the cause and proposes the fix.\n\n45 days starts with one call."
+    ]
+   },
+   {
+    "url": "https://software-listing.com/tools/leena-ai",
+    "title": "Leena AI Review & Pricing 2026: HR Conversational AI",
+    "excerpts": [
+     "It sells Universal HR, IT and Finance Assistants that are voice-enabled, run 24×7×365 and are described as fluent in 100+ languages. The vendor says it serves 500+ enterprises and 20M+ employees, offers 200+ pre-built connectors including Workday, ServiceNow and SAP, and reaches go-live in 45 days on average. Coca-Cola Vietnam used it to launch AskMi for HR support. Pricing is a per-employee per-year license or a platform fee plus token usage. Verified against the vendor's own pages on 2026-11-09.\n* Best For | Enterprise HR teams that want an always-on HR helpdesk for onboarding, leave and payroll questions\n* Pricing | Paid\n* Free Plan | No\n+ What works\n* ✓ Separate Universal Assistants cover HR, IT and finance requests\n* ✓ 200+ pre-built connectors, including Workday, ServiceNow and SAP\n* ✓ Vendor lists GDPR, SOC 2 Type II, SOC 1, HIPAA, ISO 27001, ISO 27017, ISO 27018 and ISO 27701\n* ✓ Vendor states an average go-live of 45 days\n* ✓ Named customer example: Coca-Cola Vietnam launched AskMi for 24/7 HR support\n− What doesn't\n* × The Universal Assistant is licensed per employee per year, so cost scales with headcount\n* × The AI Colleagues Platform combines a platform fee with token-based usage billing, so total cost depends on usage\n\nAbout Leena AI\n\nLeena AI is an enterprise AI assistant platform founded in 2018. Its site lists a New York headquarters, with offices in San Francisco, Gurugram and Bengaluru. The product line includes a Universal HR Assistant for onboarding, leave, payroll questions, letters and policies, a Universal IT Assistant called Iris, and a Universal Finance Assistant called Fiona. The assistants are voice-enabled, available 24×7×365 and described as fluent in 100+ languages. Leena AI says it serves 500+ enterprises and 20M+ employees, and that customers go live in 45 days on average. Coca-Cola Vietnam used it to launch AskMi, an automated HR support service. Pricing is a flat per-employee per-year license for the Universal Assistant, or a platform fee plus token-based usage for the AI Colleagues Platform.\n\nKey Features\n\n✓ Universal HR Assistant for onboarding, leave, payroll questions, letters and policies\n✓ Universal IT Assistant (Iris)\n✓ Universal Finance Assistant (Fiona)\n✓ Voice-enabled, available 24×7×365, described as fluent in 100+ languages\n✓ 200+ pre-built connectors, including Workday, ServiceNow and SAP\n✓ MCP and A2A built in\n✓ Average go-live of 45 days, per the vendor\n\nBest For\n\nEnterprise HR teams that want an always-on HR helpdesk for onboarding, leave and payroll questions IT teams that want an assistant to handle internal IT interactions Organisations that need connectors to enterprise systems such as Workday, ServiceNow and SAP\n\nSoutheast Asia Fit\n\n...\n\n* ↗ Leena AI was founded in 2018 and lists offices in New York, San Francisco, Gurugram and Bengaluru. verified 2026-11-09\n* ↗ The homepage describes the HR, IT and Finance assistants, 100+ languages, 200+ integrations, compliance certifications and 500+ enterprises served. verified 2026-11-09\n* ↗ The customers page names Coca-Cola Vietnam's AskMi HR support and reports scale figures of 20M+ employees and 500+ enterprises. verified 2026-11-09\n* ↗ The pricing page describes per-employee per-year licensing, platform fee plus token usage, 200+ connectors and a 45-day average go-live. verified 2026-11-09\n\"Verified\" means read on the vendor's own published pages on the date shown. We do not run hands-on tests, and a statement a vendor confirmed to us directly is labelled as vendor-confirmed. Software-listing.com is independent and may earn affiliate commissions from some links.\n\n...\n\nThe questions operators actually ask.\n\nWhere is Leena AI headquartered?\n\nLeena AI lists a New York headquarters at 132 West, 31st Street, Suite #1006. It also lists offices in San Francisco, Gurugram and Bengaluru.\n\nHow is Leena AI priced?\n\nThe Universal Assistant is a flat license, per employee per year, with unlimited use. The AI Colleagues Platform is a platform fee plus usage billed in tokens.\n\nHow much does Leena AI cost in US dollars?\n\nNot verified yet. The vendor's pricing page describes the pricing structure, but no dollar amount per employee or per platform fee has been confirmed.\n\nDoes Leena AI support Thai, Bahasa, Vietnamese or Tagalog?\n\nNot verified yet. The vendor describes its assistants as fluent in 100+ languages, but which specific Southeast Asian languages are supported, and how well, has not been confirmed.\n\nDoes Leena AI have Southeast Asian customers, an office or local data hosting?\n\nNot verified yet. Coca-Cola Vietnam is a named customer for AskMi HR support. Other Southeast Asian customers, a regional office and a data-hosting region have not been confirmed.\n\nPricing\n\nModel paid\nFree tier ✗ No\n\nAffiliate Program\n\nView Program →\n\nDetails\n\nCategory AI Assistant\nLanguages\nUpdated 2026-11-09\nsoftware-listing .com\nIndependent, sourced profiles of the software that runs Southeast Asia, judged on regional fit. Researched and written with AI; every verified claim carries its source and date.\n© 2026 software-listing.com · Independent · Southeast Asia\nVerified 2026 SEA Operations Layer v1.2"
+    ]
+   }
+  ],
+  "decision_id": "decisions_eb8a981b5306f486322ebbf172b7ed99"
+ }
+}

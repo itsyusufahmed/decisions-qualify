@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Together AI",
+  "website": "https://together.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Together AI",
+   "website": "https://together.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.940134493898407
+   }
+  },
+  "usage": {
+   "input_tokens": 2380,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.together.ai/docs/billing-credits",
+    "title": "Credits - Together AI docs",
+    "excerpts": [
+     "Understand credits and billing basics on Together AI.\n\nWhat are credits used for?\n\nTogether credits are the unit used to measure and charge for usage of Together AI services on your account. Once purchased, credits can be used immediately for:\n* API requests.\n* Dedicated model inference.\n* Fine-tuning jobs.\n* All other Together AI services.\nYou need enough balance to cover the cost of creating a dedicated endpoint or fine-tuning job.\n\nFree trial and access requirements\n\nTogether AI doesn't currently offer free trials. To use the platform, you must purchase at least $15 of credits. Free credits on your balance don't count toward this minimum.\n\n...\n\nGo to your billing settings.\n2. In the Credit balance card, select Add credits.\n3. Enter an amount and confirm. The minimum is $15 for your organization's first purchase and $5 after that."
+    ]
+   },
+   {
+    "url": "https://www.together.ai/pricing?sa=X&ved=2ahUKEwiE1tXdw6eTAxUiF7kGHXSrFJ8QwgUoAXoECBwQEA",
+    "title": "Pricing | Together AI",
+    "excerpts": [
+     "Need help choosing?\nOur team can help you find the best fit for your needs.\nContact us\nPricing\n\nPricing\n\nServerless Inference\n\nMost teams start with serverless inference and move to dedicated endpoints at scale.\n\n...\n\nSomething went wrong while submitting the form.\nPrice per 1M tokens\nBatch API price\n* Model | Input | output |  | GLM-5.1 | $1.40 | $4.40\n* MiniMax M2.7 | $0.30$0.06 (cached) | $1.20 |  |  |\n\n...\n\n* NVIDIA HGX H200 | $4.19 |  | \n* NVIDIA HGX B200 | $7.49 |  | \nReserved\nReserve GPU capacity for a duration above 6 days.\n* Hardware | 1 Week - 1 Month | 2 - 3 Months | 4 - 6 Months | 6+ Months |  | NVIDIA HGX H100 | $2.99 | $2.69 | $2.55 | Contact us\n* NVIDIA HGX H200 | $3.49 | $3.19 | $2.89 | Contact us |  |  |  |  |\n\n...\n\n* Supervised Fine-Tuning | Direct Preference Optimization | Size | LoRA | Full Fine-Tuning | LoRA | Full Fine-Tuning |  | Up to 16B | $0.48 | $0.54 | $1.20 | $1.35"
+    ]
+   },
+   {
+    "url": "http://docs.together.ai/docs/inference/pricing",
+    "title": "Pricing",
+    "excerpts": [
+     "How Together AI bills for inference.\nInference billing works differently depending on your deployment mode:\n* Serverless models bill based on usage, with no minimums and no provisioning cost.\n* Dedicated endpoints bill per-minute, depending on the hardware you reserve.\nFor per-model and per-hardware rates, see together.ai/pricing.\n\nServerless models\n\nYou pay per unit of work, with units determined by model type:\n* Chat, language, embedding, and rerank: Per input and output token.\n* Image generation: Per megapixel of output.\n* Video generation: Per second of output.\n* Speech-to-text and text-to-speech: Per second of audio.\nFind per-model rates in the serverless model catalog.\n\n...\n\nSee Chat models for the supported list.\n\nDedicated endpoints\n\nYou pay per minute for the hardware you reserve, regardless of your model or request volume. Billing starts when the endpoint is running."
+    ]
+   },
+   {
+    "url": "https://www.together.ai/pricing",
+    "title": "Pricing | Together AI",
+    "excerpts": [
+     "Oops! Something went wrong while submitting the form.\nPrice per 1M tokens\nBatch API price\nModel | Input | output\n* GLM-5.3 | $1.40 $0.26 (cached) | $4.40\n\n...\n\n* Compute costs | InputTPM/PTU | CachedTPM/PTU | OutputTPM/PTU | PricePTU/MIN\n* Name | input | cached | output | rate\nSavings compare Together PTU cost against the selected commercial model's published list price ($/1M tokens) on the same traffic profile. Estimates assume continuous 24/7 provisioning (~43,800 min/mo).\n\nDedicated Inference\n\nDeploy models on custom hardware with guaranteed performance and full control.\nSingle-tenant GPU instances with:\n\n...\n\n* NVIDIA HGX H100 | $5.49 | Contact sales\n| NVIDIA HGX H200 | $5.99 | Contact sales |\n| NVIDIA HGX B200 | $9.29 | Contact sales |\n| NVIDIA HGX B300 | $11.49 | Contact sales |\n| NVIDIA GB200 NVL72 | Contact us | Contact sales |\n\n...\n\n* NVIDIA HGX B200 PROMOPromotion valid until 12/14/2026 | $11.00 $9.00\n\nFine-Tuning\n\nTrain open-source models for real production use."
+    ]
+   },
+   {
+    "url": "https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025",
+    "title": "Does Together AI offer a free trial?  | Together AI  Knowledge Base",
+    "excerpts": [
+     "All Collections › Payments & Billing\n\nDoes Together AI offer a free trial?\n\nLast updated 5 months ago\nTogether AI does not currently offer free trials.\nAccess to the Together platform requires a minimum $5 credit purchase . Once you've purchased credits, you can use them across Together AI services.\n\nBilling model\n\nTogether AI uses a prepaid credits model :\n* Purchase credits through your billing settings\n* Your balance decreases in real time as you use API and other services\n* You can set up auto-recharge so credits are purchased automatically when your balance falls below a threshold (requires a credit or debit card as your default payment method)\nThere is no negative balance or postpaid spend limit. You must have sufficient credits to cover usage."
+    ]
+   },
+   {
+    "url": "https://www.together.ai/pricing?section=dedicated",
+    "title": "Pricing | Together AI",
+    "excerpts": [
+     "Oops! Something went wrong while submitting the form.\nPrice per 1M tokens\nBatch API price\nModel | Input | output\n* MiniMax M3.1 Flash | $0.15$0.015 (cached) | $0.60\n\n...\n\nSavings compare Together PTU cost against the selected commercial model's published list price ($/1M tokens) on the same traffic profile. Estimates assume continuous 24/7 provisioning (~43,800 min/mo).\n\nDedicated Inference\n\nDeploy models on custom hardware with guaranteed performance and full control.\nSingle-tenant GPU instances with:\n* Guaranteed performance (no sharing)\n* Support for custom models\n* Autoscaling & traffic spike handling\nHardware All prices per gpu per hour | On-demand Pay as you go | Reserved\n* NVIDIA HGX H100 | $5.49 | Contact sales\n| NVIDIA HGX H200 | Contact us | Contact sales |\n| NVIDIA HGX B200 | $8.99 | Contact sales |"
+    ]
+   },
+   {
+    "url": "https://www.together.ai/pricing?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Pricing | Together AI",
+    "excerpts": [
+     "Estimates assume continuous 24/7 provisioning (~43,800 min/mo).\n\nDedicated Inference\n\nDeploy models on custom hardware with guaranteed performance and full control.\nSingle-tenant GPU instances with:\n\n...\n\n* NVIDIA GB200 NVL72 | —\n| NVIDIA GB300 NVL72 | — |\n| NVIDIA HGX B200 | $8.19 |\n| NVIDIA HGX B300 | $9.99 |\n| NVIDIA HGX H100 | $3.99 |\n| NVIDIA HGX H200 | $5.99 |\nOn-demand hourly rates and reserved capacity\nAll prices are per GPU per hour.\n* Hardware | Preemptible Compute | ON-Demand | Reserved |  |  |\n\n...\n\n* NVIDIA HGX B200 PROMOPromotion valid until 12/14/2026 | $11.00 $9.00\n\nFine-Tuning\n\nTrain open-source models for real production use.\n* LoRA fine-tuning\n* Full fine-tuning\nPer 1M tokens\n* Model | Supervised Fine-Tuning | Direct Preference Optimization | Minimum charge\n* Qwen3.5 0.8B | $0.34 | $0.84 | $4.00"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-3zxbbifggyplc",
+    "title": "Together AI by Together AI | AWS Marketplace",
+    "excerpts": [
+     "For custom pricing & units, reach out to the support team at https://www.together.ai/contact\n\nHighlights\n\n* Run over 200 open-source and custom models available via autoscaling Serverless and Dedicated Instances, with private deployment options for enterprise security.\n\n...\n\nThis program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nTogether AI\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor, and additional usage.\n\n...\n\nUsage-based pricing is in effect for overages or additional usage not covered in the contract. These charges are applied on top of the contract price."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c4820ee4d2a467899603ff4f1f971cc2"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Harmony Healthcare IT",
+  "website": "https://harmonyhit.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Harmony Healthcare IT",
+   "website": "https://harmonyhit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.525,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9968871865985502,
+     "canada": 0.00024384042649613013,
+     "united_kingdom": 0.00013662694045021083,
+     "germany": 7.862416050431375e-05,
+     "france": 7.161050942889992e-05,
+     "netherlands": 8.587669674593562e-05,
+     "israel": 0.00014416980258803505,
+     "india": 0.0001986297566176185,
+     "australia": 8.68036348799526e-05,
+     "singapore": 5.681055544902827e-05,
+     "other": 0.0006289977865552208,
+     "unknown": 0.001380823131734905
+    },
+    "confidence": 0.9966042035620548
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0006912907527205179,
+     "51_200": 0.0487264545580349,
+     "201_1000": 0.8719808159222205,
+     "1001_plus": 0.0006824106095769377,
+     "unknown": 0.07791902815744717
+    },
+    "confidence": 0.8399760199027756
+   }
+  },
+  "usage": {
+   "input_tokens": 5189,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/harmony-healthcare-it",
+    "title": "Harmony Healthcare IT | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nHarmony Healthcare IT’s cover photo\n\nHarmony Healthcare IT\n\nSoftware Development\n\nSouth Bend, Indiana 6,495 followers\n\nTrusted by 550+ healthcare organizations to support successful data extraction, migration, and archiving initiatives.\n\nSee jobs Follow\n* View all 235 employees\n* Report this company\n\nAbout us\n\nEvery technology transition eventually leads to the same question: What's the right strategy for the data? Harmony Healthcare IT helps healthcare organizations answer that question throughout their modernization journey, whether they're migrating to new systems, retiring applications, scaling application rationalization efforts, or managing multiple initiatives simultaneously. With experience spanning 715+ unique software brands, 550 successful customer engagements, and more than two decades in healthcare data management, our repeatable and scalable methodology helps organizations navigate complex data initiatives with greater confidence.\n\n...\n\nWebsite harmonyhit.com/\nExternal link for Harmony Healthcare IT\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters South Bend, Indiana\nType Privately Held\nFounded 2006\nSpecialties Physician Office Technology Solutions, Electronic Health Records, Health IT Services for Medical Organizations, Health Data Archiving, Software Support for Practice Management and EHR, Analytics, Data Extraction, Data Migration, Data Archiving, Data Integration, Data Conversion, and Data Destruction\n\nProducts\n\n...\n\n* ### James Young MCAD, MCSA, PSM\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 235 employees at Harmony Healthcare IT\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n3454 E Douglas Rd\nSuite 300\nSouth Bend, Indiana 46635, US\nGet directions\n\nUpdates\n\n* \nHarmony Healthcare IT\n6,495 followers\n9h\n* Report this post\nAre you capturing the full financial value of your technology investments?  Our own Erik Johnson, FACHDM , VP of Marketing, is featured in a recent Outcomes Rocket article that explores how legacy data archiving and system retirement factor into the larger ROI equation."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/278313",
+    "title": "Harmony Healthcare IT | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nHarmony Healthcare IT’s cover photo\n\nHarmony Healthcare IT\n\nSoftware Development\n\nSouth Bend, Indiana 6,475 followers\n\nTrusted by 550+ healthcare organizations to support successful data extraction, migration, and archiving initiatives.\n\nSee jobs Follow\n* View all 235 employees\n* Report this company\n\nAbout us\n\nEvery technology transition eventually leads to the same question: What's the right strategy for the data? Harmony Healthcare IT helps healthcare organizations answer that question throughout their modernization journey, whether they're migrating to new systems, retiring applications, scaling application rationalization efforts, or managing multiple initiatives simultaneously.\n\n...\n\nWe were also selected by Modern Healthcare as one of the 2019 Best Places to Work in Healthcare, Best Places to Work in Indiana in 2021 and the Great Place to Work.\nWebsite harmonyhit.com/\nExternal link for Harmony Healthcare IT\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters South Bend, Indiana\nType Privately Held\nFounded 2006\nSpecialties Physician Office Technology Solutions, Electronic Health Records, Health IT Services for Medical Organizations, Health Data Archiving, Software Support for Practice Management and EHR, Analytics, Data Extraction, Data Migration, Data Archiving, Data Integration, Data Conversion, and Data Destruction\n\nProducts\n\nNo more previous content\n* HealthData AR Manager, Revenue Cycle Management Software\n\nHealthData AR Manager\n\nRevenue Cycle Management Software\n\n* HealthData Archiver, Electronic Health Records (EHR) Software\n\nHealthData Archiver\n\nElectronic Health Records (EHR) Software\n\n* HealthData Locker, Electronic Health Records (EHR) Software\n\nHealthData Locker\n\nElectronic Health Records (EHR) Software\n\nNo more next content\n\nLocations\n\n* Primary\n3454 E Douglas Rd\nSuite 300\nSouth Bend, Indiana 46635, US\nGet directions\n\nEmployees at Harmony Healthcare IT\n\n* ### James Young MCAD, MCSA, PSM\n* ### Brandon Lusk\n* ### Sharon Cook\n* ### Dan Kompare\nSee all employees\n\nUpdates\n\n* \nHarmony Healthcare IT\n6,475 followers\n11h Edited\n* Report this post\nFinding the right information in a legacy patient record shouldn’t slow you down. Keyword Search helps healthcare teams quickly surface critical information across structured and unstructured data, right within existing workflows.\n…more\n9\nLike Comment Share\n* \nHarmony Healthcare IT\n6,475 followers\n4d"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/",
+    "title": "Healthcare Data Management | Harmony Healthcare IT",
+    "excerpts": [
+     "Subscribe To Our Newsletter\nBest Places to Work in Indiana\nHarmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant\nHITRUST Certified\nProud Partner of the CHIME Foundation\nHealthcare Data Management Software & Services | Harmony Healthcare IT\nThe Healthcare Data Experts\nTrusted by 550+ organizations,\nexperience with 715+ software brands.\n\nLearn More\n\n* Solutions\n* About Us\n* Resources\n* Customer Support\n* Events\n* Contact Us\n\nCompany\n\n* Sales 574.314.9302\n* Info@harmonyhit.com\n* 3454 Douglas Road, South Bend, IN 46635\n* Careers\n* Trust Center\n\nStay Connected\n\n    \nGet updates and news delivered to your inbox.\nSubscribe\nCopyright © 2026 Harmony Healthcare IT | All Rights Reserved. All other trademarks are the property of their respective owners; Harmony Healthcare IT is not affiliated with their respective owners unless otherwise noted.\nPrivacy Policy | Security | Manage Cookie Preferences"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/contact",
+    "title": "Contact Harmony Healthcare IT | Get in Touch Today",
+    "excerpts": [
+     "Harmony Ignite ™ Platform\n\nPurpose built to support AI developers and research organizations with one of the largest de-identified longitudinal healthcare datasets.\nLearn More\n\nData Contributors\n\nContribute data, support innovation, and benefit from new data partnerships, without burdening your teams.\nLearn more\n\nAI Developers\n\nExplore one of the largest longitudinal, de-identified healthcare datasets for AI development and analytics.\nLearn More\n\n...\n\n## Health Data Management: Parkview Health aims to enhance efficiency with archiving solutions Learn More\n* Contact Us\n\nYour Data. Our Priority.\n\nWhether you're retiring legacy systems, planning a migration, or navigating compliance — we're here to help.\n\nComplete the form to connect with our team. We'll align with your goals and respond with the expertise you need to take the next step.\n\nSales 574.314.9302 Support 800.781.1044\ninfo@harmonyhit.com\n3454 Douglas Road South Bend, IN 46635\nBest Places to Work in Indiana\nHarmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant\nHITRUST Certified\nProud Partner of the CHIME Foundation\nHealthcare Data Management Software & Services | Harmony Healthcare IT\nThe Healthcare Data Experts\nTrusted by 550+ organizations,\nexperience with 715+ software brands.\n\nLearn More\n\n* Solutions\n* About Us\n* Resources\n* Customer Support\n* Events\n* Contact Us\n\nCompany\n\n* Sales 574.314.9302\n* Info@harmonyhit.com\n* 3454 Douglas Road, South Bend, IN 46635\n* Careers\n* Trust Center\n\nStay Connected\n\n    \nGet updates and news delivered to your inbox.\nSubscribe\nCopyright © 2026 Harmony Healthcare IT | All Rights Reserved. All other trademarks are the property of their respective owners; Harmony Healthcare IT is not affiliated with their respective owners unless otherwise noted.\nPrivacy Policy | Security | Manage Cookie Preferences"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/about-us",
+    "title": "About Harmony Healthcare IT | Healthcare Data Management Company",
+    "excerpts": [
+     "resources\n\nHealth Data Managment article on Parkview Health partnering with Harmony Healthcare IT\n## Health Data Management: Parkview Health aims to enhance efficiency with archiving solutions Learn More\n* Contact Us\n\nAbout Us\n\nTechnology enables digital transformation. Our expertise ensures it.\n\nAbout Harmony Healthcare IT\n\nEvery technology transition eventually leads to the same question: What’s the right strategy for the data?\nHarmony Healthcare IT helps healthcare organizations answer that question throughout their modernization journey, whether they’re migrating to new systems , retiring applications, scaling application rationalization efforts, or managing multiple initiatives simultaneously.\nWith experience spanning 715+ unique software brands, 550 successful customer engagements, and more than two decades in healthcare data management, our repeatable and scalable methodology helps organizations navigate complex data initiatives with greater confidence.\nThe result?\n\n...\n\nReady to Connect?\n\nContact us today to learn more about our healthcare data management solutions.\nBest Places to Work in Indiana\nHarmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant\nHITRUST Certified\nProud Partner of the CHIME Foundation\nHealthcare Data Management Software & Services | Harmony Healthcare IT\nThe Healthcare Data Experts\nTrusted by 550+ organizations,\nexperience with 715+ software brands.\n\nLearn More\n\n* Solutions\n* About Us\n* Resources\n* Customer Support\n* Events\n* Contact Us\n\nCompany\n\n* Sales 574.314.9302\n* Info@harmonyhit.com\n* 3454 Douglas Road, South Bend, IN 46635\n* Careers\n* Trust Center\n\nStay Connected\n\n    \nGet updates and news delivered to your inbox.\nSubscribe\nCopyright © 2026 Harmony Healthcare IT | All Rights Reserved. All other trademarks are the property of their respective owners; Harmony Healthcare IT is not affiliated with their respective owners unless otherwise noted.\nPrivacy Policy | Security | Manage Cookie Preferences"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/harmony-healthcare-it",
+    "title": "Harmony Healthcare IT Overview, Address & Contact",
+    "excerpts": [
+     "Prospeo\n* Login\n* Get Started\nHero Section Background Hero Section Background\nHarmony Healthcare IT\n\nHarmony Healthcare IT\n\nSoftware Development • Flag of US Granger, Indiana, United States • 201-500 Employees\nView Top Employees At Harmony Healthcare IT\nCompany overview\n* Headquarters | 3454 E Douglas Rd, Suite 300, South Bend, Indiana 46635, US\n* Phone number | +18007811044\n* Website | harmonyhit.com\n* SIC | 737\n* Keywords | Analytics, Data Migration, Data Integration, Data Destruction, Data Conversion, Data Archiving, Electronic Health Records, Data Extraction, Health Data Archiving, Health It Services For Medical Organizations, Physician Office Technology Solutions, Software Support For Practice Management And Ehr\n* Founded | 2006\n* Employees | 201-500\n* Socials | \nKey Contact at Harmony Healthcare IT\nFlag of US\nTom Liddell\nCEO\nMobile @harmonyhit.com\nView Details\nEmails Format About Revenue Employees Insights Funding Tech Stack Trending Companies FAQ\n\n...\n\n* Annual revenue | $25,600,000\n* Revenue per employee | $124,000\n* Estimated valuation ? This valuation is estimated based on industry average for the Software Development industry and current estimated revenues | $82,000,000\n* Total funding | No funding\n\nEmployees by Management Level\n\nTotal employees: 201-500\nSeniority\nEmployees\nEntry\n89\nManager\n34\nSenior\n16\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nHarmony Healthcare IT has 101 employees across 14 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n48\nSales\n14\nInformation Technology\n11\nShow all departments\nSee all employees\n\nFunding Data\n\nExplore Harmony Healthcare IT's funding history, including investment rounds, total capital raised, and key backers.\n* Funding Date | Round | Amount | Link to Article\n* 2019-04-20 | 11 | N/A | \nFunding Insights\n1\nNumber of funding rounds\n\n...\n\nFrequently asked questions\n\nWhat is the address of Harmony Healthcare IT?\nHarmony Healthcare IT is located in Granger, Indiana, US.\nWhat is the phone number of Harmony Healthcare IT?\nYou can reach Harmony Healthcare IT at +18007811044 .\nWhen was Harmony Healthcare IT founded?\nHarmony Healthcare IT was founded in 2006 , making it 20 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Harmony Healthcare IT have?\nHarmony Healthcare IT has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contact at Harmony Healthcare IT\nFlag of US\nTom Liddell\nCEO\nMobile @harmonyhit.com\nView Details\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://michianabusinessnews.com/community/entrepreneurship/qa-brian-liddell-ceo-of-harmony-healthcare-it/28203/",
+    "title": "Q&A: Brian Liddell, CEO of Harmony Healthcare IT",
+    "excerpts": [
+     "* Q&A: Brian Liddell, CEO of Harmony Healthcare IT\nBrian Liddell Brian Liddell is chief executive officer of Harmony Healthcare IT in South Bend.\n\nQ&A: Brian Liddell, CEO of Harmony Healthcare IT\n\nOctober 19, 2026 / By Heather Pfundstein\nCEO Brian Liddell helped start Harmony Healthcare IT in 2006. During those 20 years, the company has helped more than 550 healthcare organizations manage and archive data gathered from customers and systems.\n“A founding partner of Harmony Healthcare IT, I’ve also had the opportunity to help shape the company’s strategy and growth over the past two decades,” Liddell said.\nThe company was formed when healthcare systems began adjusting to advances in technology and mandates for digital healthcare records.\nThe South Bend-based company has grown to 250 employees. Liddell credits the company's success to staff members for their commitment to service. The company has a 99% employee retention rate.\nMany of Harmony's employees call South Bend home. The company is committed to the community. Employees are offered paid time off to volunteer. It specifically supports Christ Child Society of South Bend and the Polar Plunge, among other community initiatives.\n“We have grown as an organization organically within the area and our proud to call South Bend our home,” Liddell said.\nHarmony' Healthcare IT's ‘s workplace culture includes the mission to “serve humbly.”\nHarmony received a key to the City of South Bend on Oct. 6 during a 20th anniversary celebration."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/harmonyhealthcareit/__JUMM9m8d9UwWACmmIhwY5Zn6dMTvsTVAxIDYEqHSJZo",
+    "title": "Harmony Healthcare IT - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website harmonyhit.com/\nSocial X Facebook\nEmail ID *****@harmonyhit.com\nPhone Number +1 **********\nKey Metrics\nFounded Year\n2006\nLocation\nSouth Bend, United States\nStage\nLate Stage\nLatest Funding Round\nPE, Nov 28, 2023, $*****\nInvestors\nNovacap & 1 more\nRanked\n1 st among 20 active competitors\nEmployee Count\n224 as on Apr 30, 2026\nInvestment & Acquisitions\nBlueelm & 1 more\nSimilar Companies\nMediQuant & 32 more\nView Harmony Healthcare IT's full profile\nPDF Illustration Image\nDownload comprehensive company profiles on Tracxn!"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Harmony-Healthcare-IT-34585",
+    "title": "Harmony Healthcare IT - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "Harmony Healthcare IT has been ranked #1 in the 2020 Best in KLAS Software & Services Report as a Category Leader in Data Archiving, and as the top data extraction and migration healthcare IT company according to Black Book™ Market Research in 2019, 2020, 2021, and 2022. We were also selected by Modern Healthcare as one of the 2019 Best Places to Work in Healthcare, Best Places to Work in Indiana in 2021 and the Great Place to Work.\nDownload Harmony Healthcare IT Employee Directory\nGet Harmony Healthcare IT Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 224 Employees Found South Bend, United States Founded 2006 10 Similar Companies\n224 Employees Found\n87% Email Coverage\n$11.6M Est Revenue\n1 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format Employees\n\nHarmony Healthcare IT Email Format\n\nThe widely used Harmony Healthcare IT email format is {first_initial}{last}@harmonyhit.com (e.g. jsmith@harmonyhit.com), which is used 75% of the time.\n* {first_initial}{last} | jsmith@harmonyhit.com | 75%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nHarmony Healthcare IT – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2006 2006\nEmployees\n201-500 employees [View all View all Harmony Healthcare IT employees]()\nHQ\n3454 E Douglas Rd, South Bend, Indiana, 46635, US 3454 E Douglas Rd, South Bend, Indiana, 46635, US\nContact Number\n[800-781-1044](tel:8007811044) [800-781-1044](tel:8007811044)\nWebsite\n[harmonyhit.com](harmonyhit.com/) [harmonyhit.com](harmonyhit.com/)"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Harmony-Healthcare-IT-69358",
+    "title": "Harmony Healthcare IT, the Makers of HealthData Archiver® - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "Harmony Healthcare IT has been ranked #1 in the 2020 Best in KLAS Software & Services Report as a Category Leader in Data Archiving, and as the top data extraction and migration healthcare IT company according to Black Book™ Market Research in 2019, 2020, 2021, and 2022. We were also selected by Modern Healthcare as one of the 2019 Best Places to Work in Healthcare, Best Places to Work in Indiana in 2021 and the Great Place to Work.\nDownload Harmony Healthcare IT, the Makers of HealthData Archiver® Employee Directory\nGet Harmony Healthcare IT, the Makers of HealthData Archiver® Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 224 Employees Found South Bend, United States Founded 2006 10 Similar Companies\n224 Employees Found\n94% Email Coverage\n$11.6M Est Revenue\n1 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format\n\n...\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2006 2006\nEmployees\n201-500 employees [View all View all Harmony Healthcare IT, the Makers of HealthData Archiver® employees]()\nHQ\n3454 E Douglas Rd, South Bend, Indiana, 46635, US 3454 E Douglas Rd, South Bend, Indiana, 46635, US\nContact Number\n[800-781-1044](tel:8007811044) [800-781-1044](tel:8007811044)\nWebsite\n[harmonyhit.com](harmonyhit.com/) [harmonyhit.com](harmonyhit.com/)\nKeywords\nAnalytics Data Migration Data Integration Data Destruction Data Conversion Data Archiving Electronic Health Records Data Extraction Data extraction Data archiving DATA CONVERSION Electronic Health records Analytics‎ Health Data Archiving Health IT Services for Medical Organizations Physician Office Technology Solutions Software Support for Practice Management and EHR DATA Migration DATA destruction Data Intégration"
+    ]
+   }
+  ],
+  "decision_id": "decisions_af742781ff55fa62c26a79e26e718cf1"
+ }
+}

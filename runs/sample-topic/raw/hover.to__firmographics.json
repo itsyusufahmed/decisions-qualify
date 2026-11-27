@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Hover",
+  "website": "https://hover.to",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Hover",
+   "website": "https://hover.to",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.451,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.985377882203518,
+     "canada": 0.0093341486917902,
+     "united_kingdom": 0.0018592377365500641,
+     "germany": 0.00016264502861479751,
+     "france": 0.00014944374701182555,
+     "netherlands": 0.0001395483234568532,
+     "israel": 0.0003752025834715618,
+     "india": 0.00011156000449932539,
+     "australia": 8.612602990864022e-05,
+     "singapore": 8.118589922650531e-05,
+     "other": 0.0011452847566965154,
+     "unknown": 0.0011777349952556454
+    },
+    "confidence": 0.9840485987674742
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.000494207487623217,
+     "51_200": 0.0006809093031378133,
+     "201_1000": 0.9902652912229668,
+     "1001_plus": 0.0003058626505108182,
+     "unknown": 0.008253729335761326
+    },
+    "confidence": 0.9878316140287086
+   }
+  },
+  "usage": {
+   "input_tokens": 2687,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/2546790",
+    "title": "Hover | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 18,382 followers\n\nWe're here to help you design, improve, and protect the places you love.\n\nSee jobs Follow\n* View all 484 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nHover transforms smartphone photos of any property into an accurate, interactive 3D model, giving people the power to unlock the true potential of home.\n\n...\n\nEvery three seconds, a property is captured with Hover. Over 300,000 contractors and home improvement professionals, and over 500,000 homeowners have captured millions of properties and modeled billions of square feet using Hover's technology.\nWebsite https://www.hover.to\nExternal link for Hover\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2011"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/hover-inc-",
+    "title": "Hover | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nHover’s cover photo\n\nHover\n\nSoftware Development\n\nSan Francisco, California 18,358 followers\n\nWe're here to help you design, improve, and protect the places you love.\n\nSee jobs Follow\n* View all 484 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nHover transforms smartphone photos of any property into an accurate, interactive 3D model, giving people the power to unlock the true potential of home."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/hover-1",
+    "title": "Hover — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nProperty measurement and design software for construction professionals\nSan Francisco, United States Founded 2011 Fintech\n\nAbout Hover\n\nHover develops software that converts smartphone photos of homes and buildings into interactive 3D models. Its tools support property measurement, design visualization, cost estimates, material lists and proposals.\nThe software serves construction professionals, insurance experts and homeowners planning and scoping property projects.\n\n...\n\nEmployees 484\nOpen positions 27\nDealroom signal 80.7 /100\nIndustry Fintech, Real Estate\nSub-industry Real Estate Software, Insurance"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/hover/employees",
+    "title": "Hover Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Companies\n3. Hover, Inc.\n5. Employees\n\nHow many employees does Hover have?\n\nHover, Inc. has approximately407 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Hover’s total headcount has declined14.5% from 476 employees in 2023 to 407 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\n...\n\nYes, Hover isactively hiring. Hover had50 active job postings in 2026, a 38.1% increase from 2025— see job openings & hiring trends .\n\nAbout Hover’s Workforce\n\nHover, Inc. is an Information Technology Services company that employs 407 people worldwide as of June 2026. It is the 8th-largest by headcount among its peers . Founded in 2011, the company is headquartered in San Francisco, California .\nHover's workforce has declined 14.5% from 2023 to 2026, down 1.0% year over year in 2026."
+    ]
+   },
+   {
+    "url": "http://hover.to/",
+    "title": "Hover | One Connected Platform for Construction and Renovation Projects",
+    "excerpts": [
+     "Pete Campanile, Peninsula Siding Company San Mateo, CA\n\nHover by the numbers\n\n300K+\nconstruction pros trust Hover.\n22B+\nsquare feet measured and modeled.\n1 min\naverage customer service response time.\n\n...\n\nBy clicking “Accept All Cookies,\" you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.\nCookies Settings Accept Only Strictly Necessary Accept All Cookies\nCompany Logo\n\nPrivacy Preference Center\n\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/hover-domains-and-email",
+    "title": "Hover | LinkedIn",
+    "excerpts": [
+     "Toronto, ON 999 followers\n\nFollow\n* View all 9 employees\n* Report this company\n\nAbout us\n\nHover is the best place to buy and manage domain names. Choose from hundreds of exciting domain extensions. We offer premium and familiar extensions, such as .COM and .NET, as well as unique ones. Ever wanted a .BLOG for your blog? A .CLUB for your club? A .DOG for your dog? You can get them all at Hover! Attach your domain name to any website building service or CMS. We have an easy-to-use interface and unparalleled customer support full of helpful advice, no up-sells, and that stereotypical Canadian kindness.\n\n...\n\nExternal link for Hover\nIndustry Technology, Information and Internet\nCompany size 11-50 employees\nHeadquarters Toronto, ON\nType Public Company\nSpecialties Domain Names, Webmail, Email, Domains, and TLDs\n\nLocations\n\n* Primary\n96 Mowat Ave\nToronto, ON M6K 3M1, CA\nGet directions\n\nEmployees at Hover\n\n* ### Bob Michael\n* ### Hover Home"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/hover_1",
+    "title": "Hover company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nHover\nSave\n\nHover\n\nSave\nProperty measurement and design software for construction professionals.\nHQ location\nSan Francisco, United States\nWebsite\nhover.to\nLaunch date\nMar 2011\nEmployees\n201-500people\nEnterprise value\n$240—360m\nJobs\nView job openings\nhttps://twitter.com/hover3d https://www.facebook.com/hover3d https://www.linkedin.com/company/hover-inc-/ https://apps.apple.com/app/id942568673 https://play.google.com/store/apps/details?id=com.analyticadevelopment.android.hover\n\n...\n\nHover develops software that converts smartphone photos of homes and buildings into interactive 3D models.\n\n...\n\nThe software serves construction professionals, insurance experts and homeowners planning and scoping property projects."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/hover",
+    "title": "Hover — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "One Connected Platform for Construction and Renovation Projects\nSave\nFollow\nHover is a computer vision company in San Francisco, United States, founded in 2011. It has raised $126.1M across 7 rounds, most recently a $60.0M Series D in November 2020.\nComputer Vision Construction Tech SaaS\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 201–500\nFounded 2011\nBusiness Model B2B\nWebsite hover.to\nTotal Funding $126.1M\nLast Round $60.0M Series D Nov 2020\nRounds 7\n\n...\n\nHOVER transforms smartphone photos into interactive, accurate 3D models of homes and buildings for use in construction, insurance, and remodeling. Contractors, insurance adjusters, and homeowners use the platform to generate precise measurements, design visualizations, cost estimates, and project proposals from a single mobile app."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/550887-13",
+    "title": "Hover, Inc 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Hover, Inc Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2019\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 12\nEmployees\n\n* Latest Deal Type\n\n* Grant\n\n* Latest Deal Amount\n\n* $166K\n\n* Investors\n\n* 2\n\nHover, Inc General Information\n\nDescription\n\nDeveloper of airborne computing systems designed to enable artificial intelligence and autonomous flight capabilities for aircraft.\n\n...\n\nPrivately Held (backing)\nFinancing Status\nAccelerator/Incubator Backed\n\nCorporate Office\n\n* UNIT 4, Dales Brewery Gwydir Street\n* Cambridge CB1 2LJ\n* England, United Kingdom\n+44 0817\n\n\n...\n\nHover, Inc FAQs\n\n*"
+    ]
+   },
+   {
+    "url": "https://jobs.menlovc.com/companies/hover?filter=eyJqb2JfZnVuY3Rpb25zIjpbIlByb2R1Y3QiXX0%3D",
+    "title": "HOVER - hover.to - Menlo Ventures Job Board",
+    "excerpts": [
+     "hover.to\nLocations\nSan Francisco, CA, USA · Rochester, NY, USA · New York, NY, USA · United States\nindustry\n3D Technology · Home Renovation · Interior Design · Mobile Apps · PropTech · Software · Software Development\nSize\n201 - 1000 employees\nStage\nOther\nfounded in\n2011\nSocials\nLinkedIn Crunchbase Twitter Facebook\nAbout\nWe are on a mission to create a single source of truth for the physical world. Powered by deep learning and computer vision, Hover transforms smartphone photos of any property into an accurate, interactive 3D model, giving homeowners the power to unlock the true potential of their largest economic asset. With Hover, homeowners and contractors can receive exact measurements, design their home with different products and colors, and purchase materials directly through the app."
+    ]
+   }
+  ],
+  "decision_id": "decisions_dfcb70a2d76de0ba009cd048576ccc07"
+ }
+}

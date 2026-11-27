@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "WindBorne Systems",
+  "website": "https://windbornesystems.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WindBorne Systems",
+   "website": "https://windbornesystems.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.519,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.0895545478465131
+   }
+  },
+  "usage": {
+   "input_tokens": 4496,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://windbornesystems.com/contact?context=mcp&interest=consumer",
+    "title": "Contact | WindBorne Systems",
+    "excerpts": [
+     "* Platform\nOur platform\n\nClosing the atmospheric data gap\n\nProprietary global observations and AI forecasting models work together as one weather system.\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\nTurn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\nBuilding a planetary nervous system\n\nWe fuse unparalleled atmospheric observations with state-of-the-art AI forecasts to create weather certainty.\nSocial\n    \n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\n* Sign in\n* Contact us\nContact Menu\n* Platform\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\nSocial\n    \n* Sign in\n* Contact us\n\nTalk to our team\n\nFull name\nEmail\nOrganization Optional\nHow did you hear about us? Optional Select one (optional) Search engine Colleague or referral Conference or event Article or press Social media Customer or partner Other\nInterested in Select one or more\nObservation data Forecast models Enterprise solutions Consumer products Other\nMessage 0 / 5,000\nLeave this field blank\nSend message\nWe’ll use your details to respond to your inquiry. See our privacy policy .\nPrefer email? contact@windbornesystems.com\n\nOther ways to reach us\n\nFound a WindBorne balloon? Help our operations team bring it home. Report a balloon ↗\nPress & interviews\nView our press kit or contact our team at press@windbornesystems.com .\nCareers Find your place on the WindBorne team. Explore open roles ↗\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://api.windbornesystems.com/getting-started",
+    "title": "Getting started - WindBorne API",
+    "excerpts": [
+     "Getting Started\n\nAPI Keys\n\nBefore you can access WindBorne's weather data, you'll need to obtain API keys.\n1. Create an account and request a free trial API key. For full commercial access, contact data@windbornesystems.com.\n2. Store your API key — you'll use it to authenticate every request.\n3. Make a test call (see below) to confirm everything works.\nFree Trial\nThe free trial gives you access to all Forecast and Insights endpoints for 2 weeks, with a limit of 5 requests per minute and 2,000 total requests. Data endpoints (observations, soundings, and mission metadata) require a paid API key. Once you run out, you can request an extension from your API tokens page.\n\nBearer Token Authentication\n\nWindBorne uses Bearer token authentication. You can authenticate your requests using your API key.\ncurl -H \"Authorization: Bearer $WB_API_KEY\" 'API_ENDPOINT_URL'\n\n# for example\ncurl -H \"Authorization: Bearer $WB_API_KEY\" 'api.windbornesystems.com/debug/v1/auth_status'\n\nCLI and Python Library\n\nWindBorne releases a pip installable library built to interact with Data and Forecasts APIs that comes with a Command Line Interface (CLI) out of the box.\npip3 install windborne\n\nTest API Call"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/",
+    "title": "AI Weather Forecasts & Atmospheric Data | WindBorne Systems",
+    "excerpts": [
+     "* Platform\nOur platform\n\nClosing the atmospheric data gap\n\nProprietary global observations and AI forecasting models work together as one weather system.\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\nTurn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\nBuilding a planetary nervous system\n\nWe fuse unparalleled atmospheric observations with state-of-the-art AI forecasts to create weather certainty.\nSocial\n    \n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\n* Sign in\n* Contact us\nContact Menu\n* Platform\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\nSocial\n    \n* Sign in\n* Contact us\n\nBuilding a planetary nervous system\n\nAtmospheric data is the biggest missing piece to improving modern forecasts. We fuse data from our long-duration balloons with state-of-the-art AI models to produce the most accurate weather forecasts.\nTalk to our team\nBalloon Constellation AI Forecasting Weather Solutions\nThe New York Times Bloomberg The Wall Street Journal Semafor Axios IEEE Spectrum Nature Forbes Fast Company\n\n...\n\nOur end-to-end system\n\n1. \n\n01 Observe\n\nHarness Atlas, our global constellation of long-duration atmospheric balloons. Access critical data around the planet, including over oceans and the world’s most remote places.\nExplore our constellation\n2. \n\n02 Predict\n\nDeploy WeatherMesh, our deep learning forecast model utilizing our proprietary data. Leverage forecasts that surpass the accuracy of other physics and AI-based models.\nExplore our models\n3. \n\n03 Act\n\nMake the weather work for you. Transform forecast data into actionable insights and automations tailored to your needs.\nExplore solutions\nWindBorne balloons collecting observations above an isometric coastal and mountain landscape The same landscape with a temperature forecast, wind patterns, and an approaching storm The same landscape showing storm impacts, power outages, and a ship rerouting around the weather\n\n...\n\nOur unparalleled atmospheric constellation\n\nAtlas is the largest balloon constellation in the world and the foundation of our planetary nervous system. We launch hundreds of autonomous, next-generation weather balloons each month and are scaling Atlas to permanently close atmospheric data gaps from pole to pole.\nAccess WindBorne Live How Atlas works\n\nMake the weather work for you\n\nTalk to our team\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/platform/forecasts",
+    "title": "AI Weather Forecasts: WeatherMesh & MetaMesh | WindBorne Systems",
+    "excerpts": [
+     "* Individuals\n* Enterprise\n* Company\n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\nSocial\n    \n* Sign in\n* Contact us\n\nProprietary data. Hourly refresh. Better forecasts.\n\nWindBorne’s model portfolio includes WeatherMesh-6 Global and WM-6 3km, our next-generation AI models, and MetaMesh, our blended point-forecast model.\nExplore the models Talk to our team\nOur models\n\nAI and blended. One forecast stack.\n\nWeatherMesh is our record-breaking AI model. MetaMesh blends WeatherMesh with public AI and NWP models.\nWM‑6 Global WM‑6 3km MetaMesh\nAI model\n\nWeatherMesh‑6 Global\n\nResolution ~25 km (0.25°)\nCoverage Global\nForecast horizon 360 hours (15 days)\nForecast time step 3-hour\nUpdate frequency Hourly\nOutput type 128-member ensemble\nVariables 163 total: 125 upper-air + 38 surface variables\nBacktest availability April 2025 to present\nAI model\n\n...\n\nEvery forecast product is delivered via REST API and an interactive insights platform. Your automated systems get programmatic access, and your team gets a meteorological-grade interface that shows why a model is producing a given forecast.\n* RESTful JSON API\n* Insights platform\n* Sub-second latency\n* Python SDK\n* Custom variable queries\n* One year of backtest data\nView API documentation\n_ forecast.py\nPython SDK\nfrom  windborne  import  get_point_forecasts\n\n...\n\nIt updates on a rolling basis with hourly time steps out to 15 days, optimized for over 5,349 METAR stations with dynamic global coverage. How do I integrate with my existing systems?\nREST API with JSON and Zarr responses for point and gridded data, plus a Python SDK. Most teams can begin pulling data within a day of onboarding. View API documentation .\n\nMake the weather work for you\n\nTalk to our team\nOur constellation Observations Enterprise solutions Solutions\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/weather-by-windborne",
+    "title": "Weather by WindBorne — Weather planning in ChatGPT | WindBorne Systems",
+    "excerpts": [
+     "Technology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\nSocial\n    \n* Sign in\n* Contact us\n\nWeather by WindBorne\n\nTransform forecasts into personalized apps & advice, with our agent-friendly suite of weather planning tools.\nInstall Plugin Explore the tools ↓\nAvailable for free in ChatGPT\n\nMake your agent a meteorologist\n\nReceive a tailored answer to any weather question, backed by WeatherMesh , our world-leading AI forecasting model.\nPerfect weather Daily forecast Trip planning Activity outlooks Places & routes Forecast uncertainty\n\nFind the hours when the forecast fits your plans\n\n“Find a good window for a picnic in London this weekend: mild temperatures, light wind, no rain, and some sunshine. Show me when the conditions line up.”\nIllustrative sample weather. Ask in ChatGPT for the latest weather.\nStart with a question like this. Make it yours with your place, dates, and ideal conditions.\nAdd to ChatGPT Powered by WeatherMesh\n\nBalloon-powered forecasts with world-leading accuracy\n\nWeatherMesh leverages data from our global constellation of atmospheric balloons , which provide critical observations to the National Weather Service, NOAA, and other meteorological agencies.\nExplore WeatherMesh\n\nPut better weather in the conversation\n\nAdd Weather by WindBorne to ChatGPT for free. Bring your plans, ask a weather question, and keep the conversation going until you find your window.\nAdd to ChatGPT\n\nA little field guide\n\n1. 01\nConnect WindBorne\nOpen Weather by WindBorne in ChatGPT .\n2. 02\nBring your what-if\nA place, a plan, a date—or a little flexibility.\n3. 03\nMake it your kind of day\nAsk follow-ups. Explore your options. Go from there.\n\nConnecting another agent?\n\nAsk us about connecting WindBorne to your preferred agent through MCP.\nAsk about MCP access\n\nWhat should we build next?\n\nJoin our public beta community. Try new capabilities, tell us what’s useful, and shape our roadmap.\nEmail address\nJoin Beta\nBy joining, you agree to be contacted by WindBorne with product updates and opportunities to share feedback. Unsubscribe at any time. Privacy Policy\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/solutions/enterprise",
+    "title": "Enterprise Weather Intelligence | WindBorne Systems",
+    "excerpts": [
+     "Delivery methods\n\nWeather intelligence that fits the way you work. Contact us for a solution tailored to your team.\nAgent workflows API Dashboards\n\nAsk questions. Plan your next move.\n\nA user asks a weather question aloud, and WindBorne’s agent responds with spoken guidance and forecast visuals.\n\nBring forecasts into your own systems\n\nforecast.py Python SDK / example\nfrom  windborne  import  get_point_forecasts\n\n...\n\nAviation\n\nPlan for changing winds and weather to support efficient routes, fuel planning, and reliable operations.\n\nEnergy trading\n\nAnticipate weather-driven shifts in demand and renewable generation to inform your next trading decision.\n\nShipping\n\nChoose safer, more efficient routes around wind, waves, and ocean currents.\n\nWeather shapes your business, too\n\nWeather intelligence for utilities, maritime, agriculture, insurance, and logistics. From operational safety to smarter planning, let’s build around your decisions.\nEarlier decisions for Utilities\nWorking in another industry? Let’s explore how better forecasts could support the decisions you make.\nLet’s get started\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://www.windbornesystems.com/faq",
+    "title": "Weather Balloon & AI Forecasting FAQs | WindBorne Systems",
+    "excerpts": [
+     "Explore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\nBuilding a planetary nervous system\n\nWe fuse unparalleled atmospheric observations with state-of-the-art AI forecasts to create weather certainty.\nSocial\n    \n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\n* Sign in\n* Contact us\nContact Menu\n* Platform\n\nTechnology\n\n...\n\nAnother system, a “state bridge,” is in development to give aviation authorities such as the FAA a single source of telemetry from participating high-altitude platforms, which they can distribute internally.\nIf you’re a WindBorne partner or government agency interested in exploring WindBorne Live, please get in touch to request access .\n\n...\n\nIt updates on a rolling basis with hourly time steps out to 15 days, optimized for over 5,349 METAR stations with dynamic global coverage. How do I integrate with my existing systems?\nREST API with JSON and Zarr responses for point and gridded data, plus a Python SDK. Most teams can begin pulling data within a day of onboarding. No portals or file downloads required. View API documentation .\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/products/forecasts",
+    "title": "AI Weather Forecasts: WeatherMesh & MetaMesh | WindBorne Systems",
+    "excerpts": [
+     "It updates on a rolling basis with hourly time steps out to 15 days, optimized for over 5,349 METAR stations with dynamic global coverage. How do I integrate with my existing systems?\nREST API with JSON and Zarr responses for point and gridded data, plus a Python SDK. Most teams can begin pulling data within a day of onboarding. View API documentation .\n\nMake the weather work for you\n\nTalk to our team\nOur constellation Observations Enterprise solutions Solutions\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/platform/observations",
+    "title": "Global Weather Balloon Data: Atlas | WindBorne Systems",
+    "excerpts": [
+     "* Platform\nOur platform\n\nClosing the atmospheric data gap\n\nProprietary global observations and AI forecasting models work together as one weather system.\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\nTurn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\nBuilding a planetary nervous system\n\nWe fuse unparalleled atmospheric observations with state-of-the-art AI forecasts to create weather certainty.\nSocial\n    \n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\n* Sign in\n* Contact us\nContact Menu\n* Platform\n\nTechnology\n\n* Observations\n* Forecasts\n\nResources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\nWork with us\n\n* Careers\n* Get involved\nSocial\n    \n* Sign in\n* Contact us\nWorld’s largest balloon constellation\n\nAtlas\n\nOur global sensing constellation delivers the critical observations that are closing the atmospheric data gap.\nMultiple WindBorne Global Sounding Balloons ascending through a blue sky\n\nThe atmospheric data gap\n\n85% of the atmosphere remains under-observed for weather forecasting ↗\n\nThe problem and our solution\n\n...\n\nGSBs feature the world’s first balloon-to-buoy capability. After completing atmospheric data collection, GSBs transition into buoys, detaching their envelopes in order to continue operating as ocean buoys and extending coverage across both atmospheric and marine domains.\nIllustration of a balloon deploying a dropsonde into a hurricane above a coastline Illustration of an ocean buoy transmitting observations to balloons overhead\n\nInterested in our data?\n\nTalk to our team\nEnterprise solutions Solutions Forecast models Forecasts\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\ncontact@windbornesystems.com\n© 2026 WindBorne Systems Privacy"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/products/solutions",
+    "title": "AI Weather Solutions | WindBorne",
+    "excerpts": [
+     "WindBorne black logo\nHome\nProducts\nPlatform\nObservations Forecasts Solutions\nIndustries\nEnergy Trading Utilities\nResources\nBlog FAQ Benchmarks API Docs\nCompany\nMission Careers Community Launches\nContact\nSign In\n\nWeather Solutions\n\nPowered by proprietary balloon data and AI forecasts , our industry-tailored solutions empower weather-impacted teams to turn uncertainty into action .\nTalk to our Team\nEnergy Trading ↗ \nTrade with Conviction\nAnticipate demand shifts ahead of other models. Track wind, storms, and heat waves with longer lead times. Compare AI forecasts to global models to spot opportunities earlier.\nUtilities ↗ \nPrepare for Weather Disasters\nReduce restoration times with balloon-powered outage predictions. Predict storm impacts & navigate weather uncertainty with meteorologist-grade clarity.\n\nSee Further, Act Faster\n\nGet the earliest credible insight into upcoming weather impacts with AI-powered forecasts.\n\nDecide With Certainty\n\nUnmatched data accuracy delivers clear signals that matter most to your industry.\n\nAutomate Workflows\n\nSeamlessly connect forecasts to your workflow with weather-driven automations.\nVisibility forecasts\nfor\nInfrastructure\nBuild it with us.\nWe are always looking for opportunities to build new products and pilot our technology in real world scenarios. Talk to our team to discuss partnership opportunities.\nTalk to our Team\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA.\nemail icon linkedin logo twitter logo  youtube logo instagram logo\n© 2026 by WindBorne Systems\nLegal\nContact us\nclose\nFor business and other inquiries, please use the form below. For media inquiries, please contact press@windbornesystems.com .\nFull name\nEmail\nPhone Number\nOrganization\nINTERESTED IN\nObservation Data AI-based Forecasts Weather Intelligence I found a balloon! Other\nHow did you hear about us?\nMessage\nI have read and agreed to the terms of service and privacy policy .\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d3a2d2643b3cbdf6ded79fe4e658b981"
+ }
+}

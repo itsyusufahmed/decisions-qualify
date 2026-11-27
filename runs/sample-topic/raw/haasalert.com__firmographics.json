@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "HAAS Alert",
+  "website": "https://haasalert.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "HAAS Alert",
+   "website": "https://haasalert.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.474,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9966486366545931,
+     "canada": 0.00013401724947241774,
+     "united_kingdom": 0.002113430209572911,
+     "germany": 4.895681137061178e-05,
+     "france": 2.7591387561038276e-05,
+     "netherlands": 3.776829346433674e-05,
+     "israel": 0.00010301553642341345,
+     "india": 3.8086427910490984e-05,
+     "australia": 3.3875981692601115e-05,
+     "singapore": 2.139046187519918e-05,
+     "other": 0.00019723283892906024,
+     "unknown": 0.0005959981471348691
+    },
+    "confidence": 0.9963439672595561
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.028825721016290554,
+     "51_200": 0.9357101583363151,
+     "201_1000": 0.0011945467632514444,
+     "1001_plus": 0.0006676719728121295,
+     "unknown": 0.03360190191133104
+    },
+    "confidence": 0.9196376979203937
+   }
+  },
+  "usage": {
+   "input_tokens": 3096,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/haasalert",
+    "title": "HAAS Alert | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nHAAS Alert’s cover photo\n\nHAAS Alert\n\nSoftware Development\n\nChicago, IL 11,353 followers\n\nWe build lifesaving mobility solutions to make vehicles and roads safer and smarter.\n\nSee jobs Follow\n* View all 57 employees\n* Report this company\n\nAbout us\n\nWe build lifesaving mobility solutions to make vehicles and roads safer and smarter. Our vision is a connected, collision-free world where everyone gets home safely.\n\n...\n\nWebsite http://www.haasalert.com\nExternal link for HAAS Alert\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Chicago, IL\nType Privately Held\nFounded 2016\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nChicago, IL 60661, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/10883525",
+    "title": "HAAS ALERT LTD overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search for a company or officer\nSearch Advanced company search Link opens in new window\n\nHAAS ALERT LTD\n\nCompany number 10883525\nFollow this company File for this company\n* Company Overview for HAAS ALERT LTD (10883525)\n* Filing history for HAAS ALERT LTD (10883525)\n* People for HAAS ALERT LTD (10883525)\n* More for HAAS ALERT LTD (10883525)\nRegistered office address C/O Worldwide Corporate Advisors, 30-34 New Bridge Street, London, England, EC4V 6BJ\nCompany status Active\nCompany type Private limited Company\nIncorporated on 25 July 2017\n\nAccounts\n\nNext accounts made up to 31 July 2026 due by 30 April 2027\nLast accounts made up to 31 July 2025\n\nConfirmation statement\n\nNext statement date 8 July 2027 due by 22 July 2027\nLast statement dated 8 July 2026\n\nNature of business (SIC)\n\n* 29310 - Manufacture of electrical and electronic equipment for motor vehicles and their engines"
+    ]
+   },
+   {
+    "url": "https://haasalert.com/news/haas-alert-and-australian-warning-systems-partner",
+    "title": "HAAS Alert and Australian Warning Systems Partner to Bring Safety Cloud Digital Alerting to Australia and New Zealand  | HAAS Alert",
+    "excerpts": [
+     "Partnership extends Safety Cloud's global reach into APAC, putting real-time digital alerts into the hands of emergency services, road workers, and more across the region\n‍\nCHICAGO, IL / AUSTRALIA — HAAS Alert, the company behind Safety Cloud ® — the world's largest commercially deployed V2X digital alerting platform — today announced a distribution partnership with Australian Warning Systems (AWS), a specialist provider of road safety and warning solutions operating across Australia and New Zealand.\n\n...\n\n\"Safety Cloud was built to protect people — whether they are responding to an emergency in Chicago, maintaining a motorway in the UK, or working roadside in Australia,\" said Gareth Evans, Director of Strategy and Business Development EMEA at HAAS Alert.\n\n...\n\n\"\nThe announcement builds on Safety Cloud's rapid international expansion. Already live with deployments across the United States, Canada, South America, Europe, Australia and"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/haas-alert",
+    "title": "HAAS Alert Funding: $5.0M Raised, Investors & History (2026 ...",
+    "excerpts": [
+     "Follow\nHAAS Alert is an artificial intelligence company in Chicago, United States, founded in 2016. It has raised $8.1M across 5 rounds, most recently a $748K Grant in April 2025.\nArtificial Intelligence Infrastructure\nShare Claim or update this profile Report data issue\nHeadquarters Chicago, Illinois\nEmployees 51–200\nFounded 2016\nBusiness Model B2B\nWebsite haasalert.com\nTotal Funding $8.1M\nLast Round $748K Grant Apr 2025\nRounds 5\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nHAAS Alert provides Safety Cloud, a vehicle-to-everything (V2X) platform delivering real-time digital alerts from emergency vehicles and roadway hazards to connected drivers. The system gives motorists up to 30 seconds of advance warning, reducing collision risk and protecting first responders nationwide.\nLinkedIn\n\nFunding History\n\nData from Indexed.vc · Updated September 2, 2026 · Cite\nGrant SBIR Phase II (DOT) Apr 2025\n$748K\nApr 2025\n\n4 moreevents\n\n* Grant 2024\n* Grant 2022"
+    ]
+   },
+   {
+    "url": "https://haasalert.eu/news/haas-alert-and-australian-warning-systems-partner",
+    "title": "HAAS Alert and Australian Warning Systems Partner to Bring Safety Cloud Digital Alerting to Australia and New Zealand | HAAS Alert",
+    "excerpts": [
+     "HAAS Alert Logo\nNews & press resources Contact\nBOOK A meeting\nBOOK A meeting\n\nHAAS Alert and Australian Warning Systems Partner to Bring Safety Cloud Digital Alerting to Australia and New Zealand\n\nJuly 20, 2026\nSHARE\n   \nPartnership extends Safety Cloud's global reach into APAC, putting real-time digital alerts into the hands of emergency services, road workers, and more across the region\n‍\nCHICAGO, IL / AUSTRALIA — HAAS Alert, the company behind Safety Cloud ® — the world's largest commercially deployed V2X digital alerting platform — today announced a distribution partnership with Australian Warning Systems (AWS), a specialist provider of road safety and warning solutions operating across Australia and New Zealand.\n\n...\n\nplatform, product, and technical support with HAAS Alert providing platform, technical, and product support from its global operations."
+    ]
+   },
+   {
+    "url": "https://jobs.techstars.com/companies/haas-alert",
+    "title": "HAAS Alert | Techstars Job Board",
+    "excerpts": [
+     "hero\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\nHAAS Alert\nHAAS Alert\nhaasalert.com\nLocations\nIllinois Medical District, Chicago, IL, USA · Chicago, IL, USA\nindustry\nAutonomous Vehicles · Big Data · Data Integration · Developer APIs · Mobile · Navigation · Public Safety · SaaS · Smart Cities · Software Development · Transportation\nSize\n51 - 200 employees\nStage\nOther\nfounded in\n2015\nSocials\nLinkedIn Crunchbase Twitter Facebook Instagram\nAbout\nHAAS Alert’s mission is to build lifesaving mobility solutions to make vehicles and roads safer and smarter. Our vision is a connected, collision-free world where everyone gets home safely. HAAS Alert’s Safety Cloud service sends real-time digital alerts to drivers, connected cars, and autonomous vehicles via vehicle dashboards and infotainment systems, navigation applications, and smartphones to aid drivers earlier in making safer, smarter driving decisions.\n\nIs this your company?"
+    ]
+   },
+   {
+    "url": "https://settervc.com/company/haas-alert",
+    "title": "Haas Alert | SetterVC",
+    "excerpts": [
+     "HAAS Alert serves more than 3,200 public safety and transportation agencies, roadway fleets, and municipalities, and is positioned as the largest commercially-deployed connected vehicle network of its kind.\n\n...\n\nCompany data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nFounded\n2015\nEmployees\n51–200\nTotal Funding\n$7.48M\n5 rounds\n\nFunding\n\nSuggest an edit\nFunding data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nTotal raised $7.48M across 5 rounds\nLast updated 09-26-2026\n\n...\n\nHaas Alert Investment FAQ\n\nCollapse all\n\nPublic status and buying access\n\nIs Haas Alert publicly traded? Does Haas Alert have a stock ticker?\n\nNo. Haas Alert is a private company and does not have a public stock ticker or trade on a public stock exchange."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/haas-alert",
+    "title": "HAAS Alert - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "About HAAS Alert\n\nHAAS Alert is a company that provides a digital alerting platform known as Safety Cloud4, which offers real-time notifications to drivers and connected vehicles about the presence of emergency vehicles.\n\n...\n\nHAAS Alert named as Challenger among 15 other companies , including Qualcomm , DENSO , and IBM .\nView all ESPs\nLoading...\n\nResearch containing HAAS Alert\n\n...\n\nCB Insights Intelligence Analysts have mentioned HAAS Alert in 1 CB Insights research brief , most recently on Feb 11, 2026.\nArticle Thumbnail\nFeb 11, 2026\nThe connected vehicle market map: 95+ companies powering the vehicle OS of the future\n\n...\n\nHAAS Alert Frequently Asked Questions (FAQ)\n\n* When was HAAS Alert founded?\nHAAS Alert was founded in 2015.\n* Where is HAAS Alert's headquarters?\nHAAS Alert's headquarters is located at 1010 West 35th Street, Chicago.\n* What is HAAS Alert's latest funding round?\nHAAS Alert's latest funding round is Incubator/Accelerator - III.\n* How much did HAAS Alert raise?\nHAAS Alert raised a total of $6.14M."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/about",
+    "title": "About Us | HAAS Alert",
+    "excerpts": [
+     "HAAS Alert launches Safety Cloud, the first-ever connected safety platform with in-vehicle alerting.\n2018\n\nDigital alerting receives government funding\n\nThe United States Department of Homeland Security awards $1.1 million in development for digital alerting to meet public safety requirements.\n2019\n\nThe Protecting First Responders Act passes\n\nHAAS Alert works with legislators to support S.2700 and S.1389 in the 116th and 177th congressional sessions for the Protecting First Responders Act.\n\n...\n\nMillions of Chrysler, Dodge, Jeep, and Ram vehicles nationwide begin receiving digital alerts directly in-dash.\n2023\n\nSafety Cloud launches in Europe\n\nSafety Cloud expands digital alerting coverage and its car-to-car messaging network across Europe.\n2024\n\nUS DOT releases national deployment plan for V2X"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/haasalert",
+    "title": "HAAS Alert - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Past Role: zinecube, Founder\n* Photo of Jigar Patel\nJigar Patel: CTO ## Details\nLegal Name HAAS, INC. Operating Status Active Company Type For-profit Founders Cory Hohs , Jigar Patel , Noah Levens\nAbout the Company\nHAAS Alert’s mission is to build lifesaving mobility solutions to make vehicles and roads safer and smarter.\n\n...\n\nView Profiles & Contacts\nHeadcount 51-100 Employee Profiles 4 Board Members and Advisors 3 Contacts 48 ## Employee Profiles\n* Photo of Cory Hohs\nCory Hohs CEO and Co-Founder\n* Photo of Jigar Patel\n\n...\n\n9,788 Number of Organizations  • $100.3B Total Funding Amount  • 5,361 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is HAAS Alert 's headquarters? HAAS Alert is located in Chicago , Illinois , United States . Who invested in HAAS Alert ? HAAS Alert has 13 investors including Volition Capital and Third Sphere ."
+    ]
+   }
+  ],
+  "decision_id": "decisions_784273cd7e1455fa727fa63a983421cc"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "ComplyAdvantage",
+  "website": "https://complyadvantage.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "ComplyAdvantage",
+   "website": "https://complyadvantage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.77,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9998369880853456
+   }
+  },
+  "usage": {
+   "input_tokens": 3114,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://complyadvantage.com/pricing",
+    "title": "Pricing",
+    "excerpts": [
+     "We’re building the future of financial crime risk management. Explore open roles and find out how you can make an impact with us.\n* Open positions\nLogin\nGet a demo\n\nPricing\n\nWant to get started? Take a look at the options available.\n\nStarter Plan\n\nCore tools for all businesses looking to monitor up to 2,000 entities\nEssentials\nAgentic\nFrom $99 per month for 100 250 500 750 1,000 1,500 2,000 monitored entities\nFind out more\nShow all features\nWhat's included?\n* Self-service\n* Adverse Media\n* Sanctions & Watchlists\n* PEPs & RCAs\n* Customer Screening\n* Ongoing Monitoring\n* Company Screening\n\nEnterprise\n\nAccess to our entire compliance platform, combining our industry-leading proprietary data, risk intelligence, and agentic AI workflows for real-time screening, transaction monitoring, and payments analysis\nTalk to Sales\nShow all features\nWhat's included?\n* Premium support\n* Unlimited usage\n* Adverse Media"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/starter-plan",
+    "title": "Buy now | Starter Plan Essentials with Agentic - ComplyAdvantage",
+    "excerpts": [
+     "Monitored entities are cumulative. Adding more monitored entities increases your total allowance and charges only for the additional units.\nMonthly billing\n* Monitor searches | Price (monthly)\n\n...\n\n* Up to 2,000 | $383\nAnnual billing\n* Monitor searches | Price (annually)\n* Up to 100 | $99\n* Up to 250 | $164\n* Up to 500 | $199\n* Up to 750 | $234\n* Up to 1,000 | $269\n* Up to 1,500 | $294\n* Up to 2,000 | $319\n\nAgentic Starter Plan pricing\n\nThe Essentials Starter Plan, plus autonomously resolve approximately 85% of routine alerts.\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $179\n* Up to 250 | $296\n* Up to 500 | $359\n* Up to 750 | $422\n* Up to 1,000 | $485\n* Up to 1,500 | $530\n* Up to 2,000 | $575\nAnnual billing\n* Monitor searches | Price (annually)\n* Up to 100 | $149\n* Up to 250 | $246\n* Up to 500 | $299\n* Up to 750 | $351\n* Up to 1,000 | $404\n* Up to 1,500 | $441\n* Up to 2,000 | $479\n\nWhy businesses choose ComplyAdvantage"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/starter-plan-accountants/",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Accountants",
+    "excerpts": [
+     "* Up to 1,000 | $269\n* Up to 1,500 | $294\n* Up to 2,000 | $319\n\nAgentic Starter Plan pricing\n\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $179\n* Up to 250 | $296\n* Up to 500 | $359\n* Up to 750 | $422\n* Up to 1,000 | $485\n* Up to 1,500 | $530\n* Up to 2,000 | $575\nAnnual billing\n* Monitor searches | Price (annually)\n* Up to 100 | $149\n* Up to 250 | $246\n* Up to 500 | $299\n* Up to 750 | $351\n* Up to 1,000 | $404\n* Up to 1,500 | $441\n* Up to 2,000 | $479\nBuy now\n\nWhy businesses choose ComplyAdvantage\n\nComplyAdvantage reviews sourced by G2\n\n...\n\nHow does pricing for our Starter Plan work?\n\nOne-off screens (not monitored) count toward your monthly volume but are not cumulative. Monitored entities are cumulative.\n\n...\n\nNote: For high-volume needs (over 2,000 monitored entities) or more complex use cases, custom pricing will apply. Please contact our team to learn more.\n\nHow does the agent interact with cases?"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/v2/starter-plan-payments-campaign-v2/",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Payments Firms",
+    "excerpts": [
+     "The Starter Plan provides the quick screening and automated monitoring you need to satisfy your regulatory obligations while keeping the deal moving forward without delays.\n\n...\n\nStarting from $99/month with annual billing (saving 20% on the monthly price)."
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/starter-plan-legal",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Lawyers and notaries",
+    "excerpts": [
+     "Starting from $99/month with annual billing (saving 20% on the monthly price). One-off screens (not monitored) count toward your monthly volume but are not cumulative. Monitored entities are cumulative. Adding more monitored entities increases your total allowance and charges only for the additional units.\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $119\n* Up to 250 | $197\n* Up to 500 | $239\n* Up to 750 | $281\n* Up to 1,000 | $323\n* Up to 1,500 | $353\n* Up to 2,000 | $383\nAnnual billing\n* Monitor searches | Price (annually)\n\n...\n\n* Monitor searches | Price (monthly)\n* Up to 100 | $179\n* Up to 250 | $296\n* Up to 500 | $359\n* Up to 750 | $422\n* Up to 1,000 | $485\n* Up to 1,500 | $530\n* Up to 2,000 | $575\nAnnual billing\n* Monitor searches | Price (annually)\n* Up to 100 | $149\n* Up to 250 | $246\n* Up to 500 | $299\n* Up to 750 | $351\n* Up to 1,000 | $404"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/starter-plan-tranche-2",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Tranche 2",
+    "excerpts": [
+     "The ComplyAdvantage Starter Plan includes:\n\nCustomer Screening\n\nStreamline onboarding with advanced AI to swiftly detect and assess risk from individual clients.\n\nCompany Screening\n\nEnhance your risk management by quickly evaluating the risk profiles of company entities.\n\nOngoing Monitoring\n\n...\n\nMonitored entities are cumulative. Adding more monitored entities increases your total allowance and charges only for the additional units.\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $119\n* Up to 250 | $197\n\n...\n\n* Up to 500 | $199\n* Up to 750 | $234\n* Up to 1,000 | $269\n* Up to 1,500 | $294\n* Up to 2,000 | $319\n\nAgentic Starter Plan pricing\n\nMonthly billing\n* Monitor searches | Price (monthly)\n\n...\n\nFrequently asked questions\n\nHow does pricing for our Starter Plan work?\n\nOne-off screens (not monitored) count toward your monthly volume but are not cumulative. Monitored entities are cumulative."
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/v2/starter-plan-forex-brokers-campaign-v2/",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Forex Brokers",
+    "excerpts": [
+     "The Starter Plan provides the quick screening and automated monitoring you need to satisfy your regulatory obligations while keeping the deal moving forward without delays. The ComplyAdvantage Starter Plan includes:\n\nCustomer Screening\n\nStreamline onboarding with advanced AI to swiftly detect and assess risk from individual clients.\n\nCompany Screening\n\n...\n\nAbove that, the Enterprise Plan handles higher volumes and adds optional transaction screening and monitoring.\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $119"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/v2/starter-plan-accountants/",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Accountants",
+    "excerpts": [
+     "Starting from $99/month with annual billing (saving 20% on the monthly price). One-off screens (not monitored) count toward your monthly volume but are not cumulative. Monitored entities are cumulative. Adding more monitored entities increases your total allowance and charges only for the additional units.\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $119\n* Up to 250 | $197\n* Up to 500 | $239\n* Up to 750 | $281\n* Up to 1,000 | $323\n* Up to 1,500 | $353\n* Up to 2,000 | $383\nAnnual billing\n* Monitor searches | Price (annually)\n* Up to 100 | $99\n* Up to 250 | $164\n* Up to 500 | $199\n* Up to 750 | $234\n* Up to 1,000 | $269\n* Up to 1,500 | $294\n* Up to 2,000 | $319\n\nAgentic Starter Plan pricing\n\nMonthly billing\n* Monitor searches | Price (monthly)\n* Up to 100 | $179\n* Up to 250 | $296\n* Up to 500 | $359\n* Up to 750 | $422\n* Up to 1,000 | $485\n* Up to 1,500 | $530\n* Up to 2,000 | $575\nAnnual billing\n* Monitor searches | Price (annually)"
+    ]
+   },
+   {
+    "url": "https://complyadvantage.com/campaign/v2/starter-plan-legal/",
+    "title": "Buy now | Starter Plan Essentials with Agentic for Lawyers and notaries",
+    "excerpts": [
+     "The ComplyAdvantage Starter Plan includes:\n\nCustomer Screening\n\nOnboard individual clients with sub-second response times. Sanctions, PEPs, and adverse media in a single search.\n\nCompany Screening\n\n...\n\n* Monitor searches | Price (annually)\n* Up to 100 | $149\n* Up to 250 | $246\n* Up to 500 | $299\n* Up to 750 | $351\n* Up to 1,000 | $404\n* Up to 1,500 | $441\n* Up to 2,000 | $479\nBuy now"
+    ]
+   },
+   {
+    "url": "https://buy.complyadvantage.com/checkout?flowId=IBOgcUbH",
+    "title": "Checkout - ComplyAdvantage",
+    "excerpts": [
+     "ComplyAdvantage\n\nHow many entities do you need to monitor monthly?\n\n100 Entities monitored*\n\nMonthly Billing\nAnnual Billing\n2 months free with annual billing\n\nStarter Plan (Monthly)\n\n$119.99\n\n/monthly excl. local taxes\nScreen individuals or entities all in one platform.\nAutomate ongoing monitoring.\nReduce false positives by up to 70% with instant alerts.\n\n...\n\nAny additional monitored entities beyond your plan will be charged at 1.5x your contracted per-unit rate in the next billing cycle. Please note that monitoring is cumulative.\n\n...\n\nOverages are calculated and charged every month at your anchor billing date, based on your per-unit rate. You can always upgrade your annual plan to increase allowance.\nWill I receive an invoice?\nYou will receive an invoice after each monthly payment and have access to a dashboard to see previous invoices.\nWhen does billing occur?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_55823f58880f038c81d9ebe9f6a7ab5d"
+ }
+}

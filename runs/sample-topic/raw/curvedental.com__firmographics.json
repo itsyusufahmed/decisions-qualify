@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Curve Dental",
+  "website": "https://curvedental.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Curve Dental",
+   "website": "https://curvedental.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.567,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9929713800437366,
+     "canada": 0.00015353295983737178,
+     "united_kingdom": 0.0057209301588295675,
+     "germany": 6.010763027571506e-05,
+     "france": 2.9174416922878473e-05,
+     "netherlands": 4.1783528498496366e-05,
+     "israel": 6.76108334631289e-05,
+     "india": 3.59554567193978e-05,
+     "australia": 4.4984587754471966e-05,
+     "singapore": 2.933832119927574e-05,
+     "other": 0.00026949818484380125,
+     "unknown": 0.0005757038779194334
+    },
+    "confidence": 0.9923324145931672
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.001455809316055943,
+     "51_200": 0.11974944565297425,
+     "201_1000": 0.8216045125752601,
+     "1001_plus": 0.001555182584008504,
+     "unknown": 0.05563504987170122
+    },
+    "confidence": 0.7770056407190751
+   }
+  },
+  "usage": {
+   "input_tokens": 5417,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/curve-dental-inc.",
+    "title": "Curve Dental | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nCurve Dental’s cover photo\n\nCurve Dental\n\nSoftware Development\n\nAlpharetta, Georgia 8,508 followers\n\nCurve is the #1 cloud-based, all-in-one practice management software for 80,000+ dental professionals in the US & Canada\n\nSee jobs Follow\n* View all 218 employees\n* Report this company\n\nAbout us\n\nCurve Dental is the top-rated cloud-based dental practice management software trusted by more than 80,000 dental professionals across the U.S. and Canada. Our all-in-one platform brings scheduling, charting, billing, imaging, patient engagement, revenue cycle management, analytics, and mobile access together in one intuitive system — giving dental teams everything they need to run a smarter, more efficient practice. Because Curve is 100% cloud-based, practices eliminate servers, manual updates, and IT complexity. Teams can access schedules, charts, treatment plans, and patient information from anywhere, on any device, with the highest standards of data protection and HIPAA compliance. Practices save hours each week with automated workflows, AI-enabled insurance verification, online scheduling, digital forms, integrated payments, and powerful reporting dashboards. Our native dental imaging tools and modern charting experience streamline clinical workflows and help providers deliver exceptional patient care. Built for startups, independent offices, and multi-location groups, Curve scales alongside your practice — offering flexibility, transparency, and tools designed to help you increase efficiency, improve collections, and grow with confidence. If you’re looking for cloud dental software that’s easy to use, secure, and built to help your team do more with less, Curve Dental is here to help. 📞 Schedule a demo: 888-910-HERO 🔗 Learn more: curvedental.com\nWebsite curvedental.com\nExternal link for Curve Dental\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Alpharetta, Georgia\nType Privately Held\nFounded 2004\n\nProducts\n\nNo more previous content\n* Curve Dental, Dental Imagery Software\n\nCurve Dental\n\nDental Imagery Software\n\n* Curve Hero, Dental Imagery Software\n\nCurve Hero\n\nDental Imagery Software\n\nNo more next content\n\nLocations\n\n* Primary\n10745 Westside Way\nAlpharetta, Georgia 30009, US\nGet directions\n* 1712 South East Bay Blvd\nSuite 350\nProvo, UT 84606, US\nGet directions\n* Calgary, Alberta, CA\nGet directions\n* Aberdeen, Scotland, GB\nGet directions\n\nEmployees at Curve Dental\n\n* ### Gary Long\n* ### Jeff Emrick\n* ### Travis Grawey\n* ### Mike Henders\nSee all employees\n\nUpdates\n\n* \nCurve Dental\n8,508 followers\n1d\n* Report this post\n🗽 New York, we're coming for you! Curve Dental is headed to the Greater New York Dental Meeting this month, and we're bringing the team (and some exciting things to show you)!"
+    ]
+   },
+   {
+    "url": "http://curvedental.com/contact",
+    "title": "Curve Dental: Contact Us & Get Started",
+    "excerpts": [
+     "Contact Us\n\nPhone : 888-910-HERO\nEmail : info@curvedental.com\nCorporate Headquarters\nCurve Dental 10745 Westside Way, Ste. 350 Alpharetta, GA 30009 USA\nAdditional Locations: Customer Services: \n1712 South East Bay Blvd, Ste. 350 \nProvo, UT 84606 USA  \nDevelopment: \nCalgary, Alberta CA \nAberdeen, Scotland\n\nContact Form\n\nReady to see how Curve can streamline, strengthen and secure your practice?\n\nSchedule your personalized demo today.\nGet a Demo\nFollow us\n   \nSign up for our newsletter\n\nSubscribe Now\n\n© 2026, CD Newco, LLC\n* Our Services"
+    ]
+   },
+   {
+    "url": "https://curvedental.com/",
+    "title": "Dental Practice Management Software, Cloud & AI | Curve",
+    "excerpts": [
+     "We’re investing $200M to build what’s next for dental practices. | Read more →\nCurve Dental Curve Dental\n888.910.4376 \nFeatures\n* Overview\n* Ambient AI\n* Business Analytics\n* Charting\n* Curve GRO® Patient Engagement\n* Curve Pay\n* ePrescribe\n* File and Letter Management\n* Imaging\n* Insurance Billing\n* Insurance Verification\n* Membership Plans\n* Patient Billing\n\n...\n\n* There are no suggestions because the search field is empty.\nAI-Powered, Cloud-Based Dental Practice Software\n\nYour entire practice, working smarter\n\nCurve Dental is the AI-powered, cloud-based dental practice management platform that connects clinical care, scheduling, insurance, billing, payments, patient engagement and more in one system.\nLess software to manage. Less work to chase. One patient record. One connected way to run your practice.\nBook a Demo Explore the AI guide\nFemale dentist holding a tablet in a modern dental practice.\nStart strong Open on one system instead of assembling five Change with confidence We're with you through every step Build what is next Add locations, not systems\nProven in practice\nScale, satisfaction, and staying power. Cloud-native before it was a category.\n100,000+ active users in U.S. & Canada\n6,000+ practice locations\n4.6/5 across 500+ reviews\n20+ years cloud-based since 2004\nComfort Dental Logo\nDr. Eric J Roman Logo\nEmerson Dental Logo\nFossil Creek Dental Partners LLP Logo\nThe Fractional Match Logo\nMaine Dental Group Logo\nPediatric Dental Centers Logo\nScott Leune Practice Mastery Logo\nTranscend Specialized Dentistry Logo\nWe get what the day actually takes\n\n...\n\nThe one thing you can't integrate: people who pick up the phone.\n\nWhen you need a person, you get a person. Our implementation, data conversion, training and support teams are staffed by Curve employees. Ask CurveAI for quick product guidance, with U.S.-based Curve team members available 24/7 when you need human judgment.\n* Live Support\n* AI Resources\n\n...\n\nand is available by phone, chat, and email.\nCurve Mobile + cloud access\n\n...\n\n* Support\nWho We Serve\n* Independent Practice\n* Multi-Location Practice\n* Dental Startups\nPartners\n* Integration Partners\n* Referral Program\nCurve Dental\nCD Newco, LLC\n10745 Westside Way Alpharetta, GA 30009\nGive us a call\n888-910-4376\nEmail us on\ninfo@curvedental.com\n© 2026, CD Newco, LLC\n* About Curve\n* Careers\n* FAQs\n* Privacy policy\n* Terms and conditions"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/curvedental/__Nj2kM80gIT3sQBO1s_TYQzarI7WWkLHuu8rMoCGAnrQ",
+    "title": "Curve Dental - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website curvedental.com/\nSocial X Facebook\nEmail ID *****@curvedental.com\nKey Metrics\nFounded Year\n2005\nLocation\nOrem, United States\nStage\nSeries A\nLatest Funding Round\nSeries A, Feb 08, 2018, $*****\nInvestors\nventureCapital.org & 1 more\nRanked\n16 th among 538 active competitors\nEmployee Count\n208 as on May 31, 2026\nSimilar Companies\nArchy & 666 more\nView Curve Dental's full profile"
+    ]
+   },
+   {
+    "url": "https://clodura.ai/directory/company/curve-dental",
+    "title": "Curve Dental Overview, Competitors, News, and Employees | Clodura.AI",
+    "excerpts": [
+     "Log In\n<Curve Dental Logo>\n\nCurve Dental\n\nSoftware Development\n\nLast Updated: November 20, 2025\nSign Up to View More \nRevenue\n$15.00M\nTotal Funding\n--\nSize\n51 - 200\nAbout Us\nOrg Charts\nEmployees\nBuyer Intent\nTech Stack\nJobs\nRecent News\n\nAbout Us\n\nCurve Dental is the most widely-used cloud-based practice management solution for the dental industry. More dental professionals choose Curve - the all-in-one solution for patient engagement, imaging, charting, billing, business intelligence and more - because it makes practice management easy. Call 888-910-HERO to schedule a demo and see why over 90,000 dental professionals in the US & Canada choose Curve. Learn more at curvedental.com\nSign Up to View More\n\nContact Information\n\nAlpharetta , Georgia , United States\nmattdorey@curvedental.com\ncurvedental.com \nSign Up to View in Detail \n\nCurve Dental Org Chart\n\n<Logo>\n\nInfrastructure\n\n(Software Development)\n\n51 - 200\n\nSuzanne Henderson\nChief Technology Officer\nView Email\nView Contact\n \nGary Long\nChief Revenue Officer\nView Email\nView Contact\n \nSign Up to View More Org Chart\n\nEmployees\n\nTotal Employees: 133\nTop Contacts: 46\n* C-Level5 | VP - Level4\n* Director9 | Manager28\n* Others22 | \n\nEmployees Working At Curve Dental\n\n<user-icon>\nGary Long\nChief Revenue Officer\n[ ](clodura.ai/app/#/auth/register?utm%5Fsource=curve-dental&utm%5Fmedium=Directory&utm%5Fcampaign=Company%5FDirectory&contact=Gary-Long%5F&DesignationChief Revenue Officer%5F&Curve Dental)\n<user-icon>\nMark Blount\nVice President of Marketing\n[ ](clodura.ai/app/#/auth/register?utm%5Fsource=curve-dental&utm%5Fmedium=Directory&utm%5Fcampaign=Company%5FDirectory&contact=Mark-Blount%5F&DesignationVice President of Marketing%5F&Curve Dental)\n<user-icon>\nTyler McComas\nVice President of Sale\n\n...\n\nCurve Dental is the most widely-used cloud-based practice management solution for the dental industry. More dental professionals choose Curve - the all-in-one solution for patient engagement, imaging, charting, billing, business intelligence and more - because it makes practice management easy. Call 888-910-HERO to schedule a demo and see why over 90,000 dental professionals in the US & Canada choose Curve. Learn more at curvedental.com\n\nWhat is Curve dental's industry? +\n\nCurve dental operates in the Software development industry.\n\nWhat is Curve dental's revenue? +\n\nCurve dental's revenue is $15.00m\n\nWhat is Curve dental's company size? +\n\nCurve dental has 51 - 200 employees.\n\nThe Go-to Sales Technology According to G2\n\n...\n\n{\n            \"@type\": \"Question\",\n            \"name\": \"What is Curve Dental's official website?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"curvedental.com\"\n            }\n          }\n          \n        ]\n      }\n{\n        \"@context\": \"schema.org\",\n        \"@type\": \"Organization\",\n        \"name\": \"Curve Dental\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressLocality\": \"Alpharetta\",\n          \"addressRegion\": \"Georgia\",\n          \"addressCountry\": \"United States\"\n        },\n        \"employees\": ["
+    ]
+   },
+   {
+    "url": "https://rocketreach.co/curve-dental-profile_b5c89224f42e3551",
+    "title": "Curve Dental Information ",
+    "excerpts": [
+     "* Website | curvedental.com\n* Revenue | $13.6 million\n* Employees | 211 ( 167 on RocketReach )\n* Founded | 2004\n* Address | 10745 Westside Way, Alpharetta, Georgia 30009, US\n* Phone | [+1 801-851-5175](tel:+1 801-851-5175 \"Curve Dental's phone\")\n* Technologies | JavaScript , HTML , Twitter +63 more (view full list)\n* Industry | Software, Software Development, Healthcare Software, Cloud Computing, Software Development & Design, Internet Services, Dental, Health Care, Internet, SaaS, Web Development"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/225716-23",
+    "title": "Curve Dental 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Service Providers\n* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nCurve Dental Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2004\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 146\nEmployees\n\n* Latest Deal Type\n\n* Series A\n\n* Investors\n\n* 1\n\nCurve Dental General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/curve-dental",
+    "title": "Curve Dental Overview, Address & Contact",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nCurve Dental\n\nCurve Dental\n\nSoftware Development • Flag of US Alpharetta, Georgia, United States • 101-200 Employees\nView Top Employees At Curve Dental\nCompany overview\n* Headquarters | 10745 Westside Way, Alpharetta, Georgia 30009, US\n* Phone number | +18889104376\n* Website | curvedental.com\n* SIC | 737\n* Founded | 2004\n* Employees | 101-200\n* Socials | \nKey Contacts at Curve Dental\nFlag of US\nLuke Anderson\nHead of Product Management\nMobile @curvedental.com\nView Details\nFlag of US\nSuzanne Henderson\nChief Technology Officer\nMobile @curvedental.com\nView Details\nView All Employees\nEmails Format About Revenue Employees Insights Funding Tech Stack Trending Companies FAQ\n\nCurve Dental Email Formats\n\n...\n\nAbout Curve Dental\n\nCurve Dental is the most widely-used cloud-based practice management solution for the dental industry. More dental professionals choose Curve - the all-in-one solution for patient engagement, imaging, charting, billing, business intelligence and more - because it makes practice management easy. Call 888-910-HERO to schedule a demo and see why over 80,000 dental professionals in the US & Canada choose Curve. Learn more at curvedental.com.\nView contact profiles from Curve Dental\n$\nCurve Dental revenue & valuation\n* Annual revenue | $15,000,000\n* Revenue per employee | $75,000\n* Estimated valuation ? This valuation is estimated based on industry average for the Software Development industry and current estimated revenues | $48,000,000\n* Total funding | No funding\n\nEmployees by Management Level\n\nTotal employees: 101-200\nSeniority\nEmployees\nEntry\n88\nManager\n39\nDirector\n10\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nCurve Dental has 135 employees across 15 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n57\nSales\n35\nEducation & Coaching\n8\nShow all departments\nSee all employees\n\nFunding Data\n\n...\n\nFrequently asked questions\n\nWhat is the address of Curve Dental?\nCurve Dental is located in Alpharetta, Georgia, US.\nWhat is the phone number of Curve Dental?\nYou can reach Curve Dental at +18889104376 .\nWhen was Curve Dental founded?\nCurve Dental was founded in 2004 , making it 22 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Curve Dental have?\nCurve Dental has approximately 101-200 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contacts at Curve Dental\nFlag of US\nLuke Anderson\nHead of Product Management\nMobile @curvedental.com\nView Details\nFlag of US\nSuzanne Henderson\nChief Technology Officer\nMobile @curvedental.com\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Curve-Dental-55302",
+    "title": "Curve Dental - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United Kingdom › Curve Dental\nCurve Dental logo\n\nCurve Dental\n\nCurve Dental is the most widely-used cloud-based practice management solution for the dental industry. More dental professionals choose Curve SuperHero - the all-in-one solution for patient engagement, imaging, charting, billing, business intelligence and more - because it makes practice management easy. Call 888-910-HERO to schedule a demo and see why over 50,000 dental professionals in the US & Canada choose Curve. Learn more at curvedental.com.\nDownload Curve Dental Employee Directory\nGet Curve Dental Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 206 Employees Found Aberdeen, United Kingdom Founded 2004 10 Similar Companies\n206 Employees Found\n86% Email Coverage\n$12.0M Est Revenue\n4 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format\n\nCurve Dental Email Format\n\nThe widely used Curve Dental email format is {first}.{last}@curvedental.com (e.g. john.smith@curvedental.com), which is used 100% of the time.\n* {first}.{last} | john.smith@curvedental.com | 100%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nCurve Dental – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2004 2004\nEmployees\n201-500 employees [View all View all Curve Dental employees]()\nHQ\n10745 Westside Way, Alpharetta, Georgia, 30009, US 10745 Westside Way, Alpharetta, Georgia, 30009, US\nContact Number\n[(888) 910-4376](tel:8889104376) [(888) 910-4376](tel:8889104376)\nWebsite\n[curvedental.com](curvedental.com/) [curvedental.com](curvedental.com/)\n\nFrequently asked questions about Curve Dental\n\nWhat is Curve Dental email format?\nThe widely used Curve Dental email format is {first}.{last} (e.g. john.smith@curvedental.com) with 100% adoption across the company.\nWhat is Curve Dental customer service number?\nTo contact Curve Dental customer service number call here (888) 910-4376. To contact Curve Dental customer service number in your country click here to find .\nWho are the decision makers in Curve Dental?\nThe decision makers in Curve Dental are Dave Cormack, Robin Bowling , Scott Poitevent , etc. Click to Find Curve Dental decision makers emails .\nWhere is Curve Dental headquarters located?\nCurve Dental headquarters is located at 5255 N. Edgewood Dr, Suite 250, Provo, Utah 84604, US.\nWhat is Curve Dental's annual revenue?"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/curve-dental",
+    "title": "Curve Dental - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nCurve Dental company logo\n\nCurve Dental\n\nUnclaimed\ncurvedental.com\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n\nFounded Year\n\n2004\n\nStage\n\nUnattributed VC | Alive\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n+31 points in the past 30 days\n\nAbout Curve Dental\n\nCurve Dental provides cloud-based practice management solutions for the dental industry. The company offers software tools for various aspects of dental practice operations, including patient engagement, imaging, charting, billing, and business intelligence. Curve Dental serves independent dental practices, multi-location dental operations, and dental startups. It was founded in 2004 and is based in Alpharetta, Georgia.\n\nHeadquarters Location\n\n10745 Westside Way\nAlpharetta, Georgia, 84057,\nUnited States\n888-910-4376\nLoading...\nLoading...\n\n...\n\nAbout Curve Dental Curve Dental provides an AI-powered, cloud-native operating platform designed to help dental practices manage and grow their businesses while giving teams more time to focus on patient care. Curve brings together practice management, clinical workflows, revenue cycle capabilities, payments, patient engagement and an expanding ecosystem of connected solutions, with AI and automation increasingly embedded across workflows to reduce administrative burden and make practices easier to run. Curve Dental serves dental professionals and practices across the United States and Canada and is privately held, with operations in Provo, Utah; Alpharetta, Georgia; Calgary, Alberta; and Aberdeen, Scotland. Curve Dental is proud to be named a 2026 USA TODAY Top Workplaces award winner. Visit curvedental.com  or call 1-888-910-HERO for more information.\n\n...\n\n* When was Curve Dental founded?\nCurve Dental was founded in 2004.\n* Where is Curve Dental's headquarters?\nCurve Dental's headquarters is located at 10745 Westside Way, Alpharetta.\n* What is Curve Dental's latest funding round?\nCurve Dental's latest funding round is Unattributed VC.\n* Who are the investors of Curve Dental?\nInvestors of Curve Dental include Battery Ventures and Adventure Capital.\n* Who are Curve Dental's competitors?\nCompetitors of Curve Dental include Overjet and 4 more.\nLoading..."
+    ]
+   }
+  ],
+  "decision_id": "decisions_1321d0c697c8c3b7522fe1fb984e5f47"
+ }
+}

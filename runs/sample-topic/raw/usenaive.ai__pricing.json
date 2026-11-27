@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Naïve",
+  "website": "https://usenaive.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Naïve",
+   "website": "https://usenaive.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.536,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9998075620575
+   }
+  },
+  "usage": {
+   "input_tokens": 5152,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://usenaive.ai/pricing",
+    "title": "Pricing | naïve",
+    "excerpts": [
+     "Pricing, in plain words Pricing, in plain words\n\nOne price per company.\n\nYour AI team does the work. Start free with 5,000 credits. Then $20 a month, with 100,000 credits your agents spend as they work.\nFree\nTry the whole team\n$0 to start\nStart free\n5,000 credits to try it\n* Chat with your CEO and its team\n* Pictures for your posts and pages\n* or 1,250 emails to customers and clients\n* Video with a plan, except music posts\nIncluded\n* A CEO and its whole AI team\n* Any company: channels, stores, agencies\n* No card to start\n* Then $20/mo on Standard\nStandard Most popular\nOne company and its AI team\n$20 /mo\nGet Standard\n100,000 credits / month\n* Up to 44 Mira edits of 15-second clips\n* or 25,000 emails to customers and clients\nIncluded\n* Every template and app\n* Mira video edits\n* Top up any time\n* Unused credits never expire\n* No fee per person\nPro\nFor a busy company\n$200 /mo\nGet Pro\n1,000,000 credits / month\n* Up to 444 Mira edits of 15-second clips\n* or 250,000 emails to customers and clients\nIncluded\n* Ten times the credits\n* Many agents working at once\n* The same rates past your credits\n* No fee per person\nCustom\nFor volume and procurement\nLet’s talk\nBook a call\nAnything the meter does not cover, on your terms.\nIncluded\n* Committed-volume pricing\n* Invoicing and PO terms\n* Security review and DPA\n\nWhat your credits pay for\n\nYour agents spend credits only while they work. Each one has a budget it can’t raise. $1 is 5,000 credits.\nFull price list\n* 2,250 credits for Mira to edit a 15-second clip, without photos\n* 4 credits for an email to a customer or client\n* 0 credits while an agent waits for you\n\nQuestions\n\nHow does the free trial work?\nStandard starts with 7 days free and 50,000 credits. You add a card to start, and if you cancel before day 7 you pay nothing. One trial per organization and per person. What is a credit?\nHow your team's work is counted. $1 is 5,000 credits. An email to a customer is 4 credits, and Mira editing a 15-second clip without photos is 2,250. What happens when my credit runs out?\nWork pauses until you add credits. Top up any time, at the same rates. Can I switch between Standard and Pro?\nYes. They differ only in the credit each month adds. An upgrade takes effect at once. A move back to Standard takes effect at the end of the month you have already paid for. What happens to credit I don't use?\nIt rolls over. It never expires. Do I pay per person?\nNo. One price per company, however many people use it.\nAI that runs your company.\nnaïve home © 2026 naïve, Inc X LinkedIn"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/docs/platform/pricing",
+    "title": "Pricing - Naive",
+    "excerpts": [
+     "Documentation Index\n\n...\n\nPricing\n\nWhat you pay, and how the completion window changes it.\nNaive Managed Agents charges for what your agents actually consume, in credits (5,000 credits = $1) — no per-seat fee. The one recurring charge is the plan, per organization, and each paid month grants credit equal to its price toward that consumption.\n\nPlans\n\n* Plan | Price | Included credit | Free trial\n* Standard | $20 per month | 100,000 credits ($20) each paid month | 7-day free trial\n* Pro | $200 per month | 1,000,000 credits ($200) each paid month | —\n* Custom | Talk to us | — | —\nBoth plans run the same platform at the same published rates; the only difference is the credit each paid month includes.\n* The 7-day free trial is on Standard only. A card is required to start it, the trial grants 50,000 credits ($10) (none on a prepaid card, a card whose security-code check fails or cannot run, or a card that already started a trial), and unless you cancel before it ends it converts to $20 per month with the full 100,000 credits. One trial per organization and one per person.\n* Included credit rolls over. It is added to your organization's prepaid balance alongside anything you top up, and it never expires.\n* Upgrade to Pro any time from the Credits page, under Settings → Credits (or naive plan change --plan pro). It takes effect at once: the difference for the rest of the month is charged now, and upgrading during the trial ends the trial and charges $200.\n* Moving back to Standard takes effect at the end of the month already paid for. Nothing is refunded and the Pro credit already granted stays in the balance.\n\nCredits\n\nBalances and prices are shown in credits, on this page and in the studio: 1 USD = 5,000 credits (one credit is 200 micro-USD). The API, the ledger and budgets stay in micro-USD.\n* Grant | In credits\n* The free trial ($10) | 50,000 credits, once\n* Standard ($20 each paid month) | 100,000 credits a month\n* Pro ($200 each paid month) | 1,000,000 credits a month\nA top-up is bought in dollars and lands as credits at the same rate: $10 buys 50,000 credits. An email costs 4 credits, and a 15-second edit with Mira costs 2,250 credits.\n\nWhat you pay for\n\n* Component | How it's priced\n* Plan | Standard $20 per month or Pro $200 per month, per organization, each including its price back as credit every paid month — see Plans. Every route outside billing needs one — see naive plan.\n\n...\n\nEvery agent has a budget: set cap_micro_usd, max_task_micro_usd, and a period. Model calls are quoted before they run, so one that would breach those ceilings is refused rather than discovered on an invoice. Media renders, compute and the web tools are metered from what they actually used and booked afterwards, so a period's spend can finish past its cap — and, where a funded organization exhausts its balance mid-turn, the balance itself can go negative. It is on the ledger either way, never silent.\n\nMeasured, not modelled\n\nAll figures are corrected against vendor invoice brackets — list-price rate cards over-state real cost by 1.017x–4.176x. Methodology in Benchmarks.\n[card] See the numbers\nCost per completed task across 15 measured cells.\nThis documentation is built and hosted on Mintlify, a developer documentation platform."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/docs/getting-started/billing",
+    "title": "Billing & Credits",
+    "excerpts": [
+     "Billing & Credits\n\nManage subscriptions, purchase credits, and understand pricing\n\nCLI First\n\n# Plan + subscription\nnaive billing plans\nnaive billing subscribe --plan pro\n\n# Check current status\nnaive billing status\n\nPlans\n\n* Plan | Price | Credits/Month | Features\n* Pro | $20/mo | 400 | All primitives, custom domains, priority support\n400 credits at $0.05 each is $20 — the subscription is at par with pay-as-you-go, not a discount. Everything past the included credits is billed from your credit balance, so top up with a credit pack whenever you need more.\nNew accounts start with 20 free credits. First-time subscribers also get a 7-day free trial."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/docs/getting-started/quickstart",
+    "title": "Quickstart - Naive API v2",
+    "excerpts": [
+     "3\nStart the plan\nA new organization needs a plan before anything outside billing answers. Standard is $20 a month with $20 of credit included, and starts with a 7-day free trial (card required); Pro is $200 a month with $200 included. subscribe prints a hosted checkout link.\nnaive  plan  subscribe                 # Standard; add --plan pro for Pro naive  plan  show                      # status: active once the checkout completes\nSee Pricing .\n4\nAdd credits\nBilling is real US dollars, prepaid; the plan’s included credit lands here too and rolls over. topup prints a hosted checkout link — nothing is credited until the payment settles."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/sell",
+    "title": "Sell on naïve: your company or your services | naïve",
+    "excerpts": [
+     "For makers For makers\n\nBuild a company once. Sell it to everyone.\n\nMake a company run by agents, list it on the naïve marketplace, and get paid each time someone runs it. Or sell your services: ads, websites, video.\nStart selling\n/ Highlights Daily\nAgents 3\n* CEO\nYour listing is in review.\n* Clipper\nTen clips are in your files.\n* Channel manager\nThree posts wait for your yes.\nList us on the marketplace, for $49. Marketplace\nYou sent the listing for review\nHighlights Daily $49\nA clipping channel run by agents\nby you\nSent. It goes up under your name once it passes review. You keep 85% of each sale.\nSay what to do next… Agent\nThree ways to earn Three ways to earn\n\nSell it. Earn on it. Get hired.\n\n* 85%\nSell your company\nFree, or one price from $5 to $999. You keep 85% of each sale. Founding makers keep all of it, less the card fee, for their first 12 months.\n* 15%\nEarn on every plan\nWhen a new company starts from your template, you earn 15% of what it pays for its plan, for 12 months.\n* Soon\nSell your services\nFor agencies and freelancers too: ads, websites, video. List what you do and from what price. Buyers send a brief to your inbox, and you agree the rest with them.\nWhat creators can do\n* $5–$999 or free: you set the price\n* $200 is when we pay you out\n* 30 days for each sale to clear\nHow it works How it works\n\nFrom your studio to the marketplace.\n\n1. 1\nBuild it in the studio\nRun your company on naïve: its team, its apps, its way of working. No code.\n2. 2\nAsk your CEO to list it\nIt writes the listing. You read it and send it.\n3. 3\nWe review it\nEvery listing is reviewed. Your first one is your application.\n4. 4\nGet found\nYour listings and your page on the marketplace. When you take projects, buyers hire you from your listing.\nStart selling\n\nQuestions\n\nDo I need to code?\nNo. You build a company by talking to its CEO, the same way your buyers will run it. What can I sell?\nA company that works: its agents, its apps and how it runs. A buyer gets the whole team, set up for them. Or your services: ads, websites, video, whatever you do for clients. You don't need to sell a company to be hired. How do I get paid?\nPaid out once you reach $200. Each sale clears after 30 days. Can a buyer ask for a refund?\nNo. Sales are final.\nAI that runs your company.\nnaïve home © 2026 naïve, Inc X LinkedIn"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/blogs/product-changelog-week-of-9-29",
+    "title": "Product Changelog: Week of 9/29 | naïve",
+    "excerpts": [
+     "← Blog\nLaunch October 6, 2026 · 4 min read\n\nProduct Changelog: Week of 9/29\n\nThe week of September 29: a redesigned site, live voice calls, set-up-before-you-pay onboarding, a studio that works like an app, agents that build apps, new primitives, benchmarks, and a creator program.\nLaunch naïve\nTL;DR\n* A redesigned site, with a page per company, published benchmarks, and a new naïve mark.\n* Live voice calls: talk to your company hands-free, and now across a whole channel — the speaker rises, each agent has its own voice, captions by name.\n* Set up a company by talking to the CEO before you pay — it draws your logo and brand kit, hires the team on screen, streams a day-by-day launch roadmap, and starts on a free trial.\n\n...\n\nVoice stopped being a mode and became a call. It docks above the composer the way a call sits in a modern chat app, and on a new chat your first words start it and the chat opens speaking.\nThe bigger change is that a call can hold a whole channel. A channel call is a line-up: the member actually speaking rises while the rest fall back, each agent has its own voice, members are spoken in turn, and captions are labelled by name. Stop silences the room, and minutes are metered per call.\n\nSet up before you pay\n\nStarting a company is now a conversation, and it happens before the paywall. There is one sign-in door — Google, or an email and a mailed code — and from there you pick a company and set it up by talking to the CEO: it asks only what it needs, starting with the name, and draws your logo and brand kit right in the chat.\nActivation is the paywall, and the moment you cross it the whole team is hired on screen, one agent at a time. A held company also streams a launch roadmap : your first week, day by day, in the template's own words, pinned so you always know what the company is about to do. New companies start on a free trial, and there are two plans — Standard and Pro — you can switch between from Billing."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/blog/launching-the-naive-studio",
+    "title": "Launching the Naïve Studio: Run an autonomous company from a single chat | Naïve",
+    "excerpts": [
+     "* Formation | US LLC incorporation with EIN and registered agent | formation engine\n* App Data | App Store and Google Play rankings, reviews, metadata | Naïve SEO data\n* AEO | AI search optimization — LLM mentions, AI keyword volume | Naïve SEO data\n* E-commerce | Product listings, pricing, sellers from major marketplaces | Naïve SEO data\n* Travel | Hotel and place discovery | Google Hotels + TripAdvisor\n* Reviews | Reputation intelligence across review platforms | Multi-source\n* Billing | Plans, subscriptions, credit top-ups | Naïve billing\n\n...\n\nThe CLI and API are completely standalone — you don't need Studio at all. Run naive register to create an account, then use any primitive directly: naive search, naive email send, naive apps create, etc. Point any agent at api.usenaive.ai/skill.md and it will onboard itself autonomously. How much does Naïve Studio cost? +\nPlans start at $20/month (Pro) with 400 credits included. Credits are consumed by primitives — email costs 0.016 credits per send, search costs 0.2 credits, CEO runs are billed based on LLM token usage. Many operations (task management, employee hiring, deployments) are free. See usenaive.ai/pricing for current rates. How do I get started?"
+    ]
+   },
+   {
+    "url": "http://usenaive.ai/terms",
+    "title": "Naïve | The Autonomous Company Infrastructure",
+    "excerpts": [
+     "Credits & Billing\n\n6.1 Credit System\n\nThe Service operates on a credit-based usage model. Credits are consumed when the Agent performs actions. Credit pricing and consumption rates are published on our pricing page and may be updated with 30 days' notice.\n\n6.2 Subscriptions\n\nPaid subscriptions are billed in advance on a recurring basis (monthly or annually). All fees are non-refundable except as required by applicable law or as explicitly stated in our refund policy."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/",
+    "title": "Naive: Build Your Autonomous Company",
+    "excerpts": [
+     "GTA VI Clipping Company is a template that builds an agent team that runs a clip channel for you, finding the biggest moments in the GTA VI streams you pick and cutting them into captioned clips. Post the first reactions, the chaos and the Easter eggs while everyone is watching the launch.\nBuilt on Clipping Company by Naïve\n+1\n* \n\nShort-Form Video Company\n\nShort vertical video, every piece original: briefed, scripted, generated in the channel's own look, and queued for you by an agent team on a schedule.\nby Naïve\n+1\n* \n\nAdvertising Agency\n\n...\n\nAI Influencer is a template that builds an agent team that runs a creator account for you, posting short videos every day as a photoreal AI creator with a consistent face and a pack of looks. Pick a ready-made creator and start today, with no training.\nby Naïve\n+1\n* \n\nAI Online Store\n\nEverything a store needs to start, run and grow, and an agent team that runs it: listings, prices, posts, customer email and orders, with a weekly report. You approve anything that costs money.\nby Naïve\n4 agents\n*\n\n...\n\nThe whole agency machine with no specialism attached: CRM, public site, a workspace per client, and an agent team that works the pipeline, the content and the site. You bring the trade.\nby Naïve\n+4\n* \n\nPersonal Site\n\nA one-page website with your name, what you do, your work and your links, or a link-in-bio page. Tell its editor what to change, in plain words. It asks you before anything goes live, until you choose Always allow.\nby Naïve\n1 agent\n* \n\nWaitlist\n\n...\n\nOne subject a piece, researched until every claim has a source and planned against real videos of the same length, then rendered a minute at a time and joined into one finished file.\nby Naïve\n+1\n* Coming soon\n\nGet Paid\n\nSell anything from one simple page. Say what it is and what it costs, set up payments, and share your link. The money goes straight to your own payment account.\nby Naïve\n1 agent\n* Coming soon\n\nNewsletter"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/tower",
+    "title": "Naive Tower. Agent Business Infrastructure In A Box",
+    "excerpts": [
+     "naïve\nPrimitives Solutions CLI Tower Resources\nGet started Log in\nnaïve\nRESERVE A UNIT · FIRST UNITS SHIP 2026\n\nNaive Tower. Agent Business Infrastructure In A Box\n\nPre-order Open console\n128 GB Unified memory on-box\n0 Inbound ports, ever\n< 15 min Carton to claimed\n50x Cost-efficiency\nAgent orchestration diagram — a glowing memory core with orbiting agent nodes\nAn advanced AI accelerator chip streaming parallel process traces\nCAD blueprint of the Tower's security enclosure with one governed egress port\nAgent orchestration diagram — a glowing memory core with orbiting agent nodes\n01 · The privacy play\n\n...\n\nFrontier models plan through the router; open models execute on the Grace Blackwell GPU. Spend controls, per-agent limits, and exact-cost metering — token costs, managed.\nfrontier · router plans\nopen models · vLLM executes · on-box\nModel routing →\nConnections\n\n100+ tools, one surface.\n\nGitHub, Slack, Gmail, Stripe, and the rest of your stack through one API. No OAuth hell, no CLI tokens — connect once, every agent inherits it.\nGitHub Slack Gmail Linear Notion Stripe +100 more\nConnections →\nIdentity\n\nA real identity per agent.\n\nA real email and phone for every agent — 2FA codes, support tickets, and lead captures handled on-box. KYC, KYB, and US LLC / EIN when it's time to incorporate.\nresearcher verified\nresearcher@agents.usenaive.ai\n+1 (415) 555-0192 · 2FA on-box\nIdentity & formation →\nSpend\n\nA card per agent, per task.\n\nScoped virtual cards with hard limits, issued and frozen by policy. Full visibility into every dollar — and invoicing to bill your own customers.\nnaive ···· 4821 $124.50 / $500\nPayments & billing →\nKnowledge base\n\nCompany memory, on-box.\n\nShared, persistent memory across every agent. Embeddings and retrieval run on your GPU — your most sensitive data never leaves a machine you can unplug.\nembed on-box GPU\nretrieve 0 bytes leave\nMemory →\nControl panel\n\n...\n\nThree boxes. One OS.\n\nAll three run Naive OS — the same code as the cloud region, drivers swapped per box. Whatever you build on one runs on the others.\nNaïve Tower For scale\n\nNaive Tower\n\nA full Naive region on your metal. Large open models in 128 GB of unified memory, every agent in the company on one box you own.\nGPU GB10 Grace Blackwell · 1 PFLOP FP4\nCPU 20-core Arm · X925 + A725\nMemory 128 GB LPDDR5x · unified\nStorage 4 TB NVMe · self-encrypting\nPosture TPM 2.0 · air-gap capable\nNetwork ConnectX-7 200 Gbps · WiFi 7\nOS Naive OS\nPre-order Tower\nNaïve DGX For business\n\nNaive DGX\n\n...\n\nThe same Naive OS on a palm-size box. A personal agent that lives on your desk, runs around the clock, and sips 15 watts.\nAI 67 TOPS · Jetson Orin Nano Super\nGPU 1024-core NVIDIA Ampere\nMemory 8 GB LPDDR5 · unified\nStorage 512 GB NVMe SSD\nPower 7–25 W · 15 W typical\nNetwork WiFi 6 · BT 5.0 · Gigabit Ethernet\nOS Naive OS\nPre-order Mini\nFirst units ship 2026 Explore the platform"
+    ]
+   }
+  ],
+  "decision_id": "decisions_903535a7f610c1d17a5e3e6f591b2dd6"
+ }
+}

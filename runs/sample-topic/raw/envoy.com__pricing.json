@@ -1,0 +1,89 @@
+{
+ "company": {
+  "name": "Envoy",
+  "website": "https://envoy.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Envoy",
+   "website": "https://envoy.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.41,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9992484999588417
+   }
+  },
+  "usage": {
+   "input_tokens": 1623,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.envoy.com/pricing",
+    "title": "Plans & Pricing - Envoy Visitor Management System | Envoy",
+    "excerpts": [
+     "For workplaces with complex security, safety, and compliance needs.\nContact sales\ncheckmark\nEverything in Premium\ncheckmark\nBlock list and ID scanning\ncheckmark\nGuest Wi-Fi integrations\ncheckmark\n\n...\n\nSet and measure performance against in-office policies\ncheckmark\nSSO, Directory Sync\ncheckmark\nDelegated assistant scheduling\ncheckmark\nScenario planning\nPremium Plus\n\n$ 7\n\nper active user/month\nbilled annually\nFor companies who want to leverage emergency notifications and admin management features.\nContact sales\nBasic\n\nFree\n\nlimited features\nFor small workplaces with basic visitor needs\n\n...\n\nPortfolio and property-level visitor foot traffic analysis\ncheckmark\nQR code check-in at property kiosk\nNot sure which plan is right for you? Contact us.\nBasic\n\nFree\n\nlimited features\n\n...\n\nCollapse feature list\nSee what's included\nCollapse feature list\n\nContact sales\n\nInterested in pricing for the full Envoy platform?"
+    ]
+   },
+   {
+    "url": "https://envoy.com/pricing?sa=X&ved=2ahUKEwjP5brtw5mTAxVXrZUCHZJrGzYQwgUoA3oECBAQEg",
+    "title": "Plans & Pricing - Envoy Visitor Management System | Envoy",
+    "excerpts": [
+     "Choose your plan and product mix – expand anytime with predictable pricing.\nVisitors\nVisitors\nEmergency Notifications\nReservations\nScreens\nDeliveries\n\n...\n\nWhat form of payment do you accept?\nFor online transactions, we currently accept any credit or debit card with Mastercard, Visa, Discover Network, American Express.\n\n...\n\nWe offer invoicing via ACH for accounts that are on the Enterprise plan or have three or more Premium Yearly locations.\"\n\n...\n\n\"@type\": \"Answer\",\n        \"text\": \"We hate hidden fees as much as you do. If you’re on the monthly plan, you’ll be charged once a month on your renewal date. If you’re on the yearly plan, we only charge one fee upfront for the whole year, and your card will not be charged until your renewal date the following year."
+    ]
+   },
+   {
+    "url": "https://envoy.co/",
+    "title": "Envoy | Workplace & visitor solutions platform",
+    "excerpts": [
+     "description: Trusted visitor management, workplace management, and digital signage solutions to help your company run a better and safer workplace. title: Envoy | Workplace & visitor solutions platform image: https://cdn.prod.website-files.com/64820bb890b5d776bb0c9faf/69a76baab2be6dd5facd7c60_Homepage_OG_Envoy-270303.jpg\n\nWhen seconds matter: Emergency notifications that reach everyone 🚨\n[Learn more]\nSearch\n<envoy logo><Envoy Logo White>\nUse cases\nResources\nAbout\nPricing\nSearch\n LoginGet startedGo to dashboard\n<Visitor approval required>\nVisitor management system & check-in software\nStreamline guest registration with Envoy's enterprise-ready, all-in-one visitor management software.\nLearn more\n\nWe protect the places the world relies on most\n\nUnite people, spaces, and communications on one workplace management platform, built for modern security and compliance.\nGet a demo"
+    ]
+   },
+   {
+    "url": "https://envoy.com/pricing?tab=reservations-tab",
+    "title": "Plans & Pricing - Envoy Visitor Management System | Envoy",
+    "excerpts": [
+     "description: Ditch the paper sign-in book and sign-up for a free trial of Envoy visitor management. See our plans and pricing to get started!\n\n...\n\nWhat form of payment do you accept?\nFor online transactions, we currently accept any credit or debit card with Mastercard, Visa, Discover Network, American Express. We offer invoicing via ACH for accounts that are on the Enterprise plan or have three or more Premium Yearly locations.\n\n...\n\n\"name\": \"Plans & Pricing - Envoy\",\n      \"url\": \"/pricing\",\n      \"description\": \"Ditch the paper sign-in book and sign-up for a free trial of Envoy visitor management.\n\n...\n\nStandardize compliant workflows across locations while protecting people and property at every door.\",\n      \"pricingModel\": \"tiered\",\n      \"note\": \"See the top-level plans and featureComparison arrays for full Visitors tier and feature details.\","
+    ]
+   },
+   {
+    "url": "https://envoy.com/pricing?tab=workplace-tab",
+    "title": "Plans & Pricing - Envoy Visitor Management System | Envoy",
+    "excerpts": [
+     "For companies that want desk, room, and parking booking that stays simple, accurate, and efficient.\nGet a quote\nPrice excludes platform fee\nLearn more\nEvery Envoy plan starts with the platform.\n\n...\n\nFor online transactions, we currently accept any credit or debit card with Mastercard, Visa, Discover Network, American Express. We offer invoicing via ACH for accounts that are on the Enterprise plan or have three or more Premium Yearly locations.\n\nGet your quote\n\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"/pricing#webpage\",\n      \"name\": \"Plans & Pricing - Envoy\",\n      \"url\": \"/pricing\",\n      \"description\": \"Ditch the paper sign-in book and sign-up for a free trial of Envoy visitor management. See our plans and pricing to get started!\",\n      \"inLanguage\": \"en\","
+    ]
+   },
+   {
+    "url": "https://envoy.com/pricing?tab=virtual-front-desk-tab",
+    "title": "Plans & Pricing - Envoy Visitor Management System | Envoy",
+    "excerpts": [
+     "<envoy logo><Envoy Logo White>\n\nGrow on one workplace platform\n\nChoose your plan and product mix – expand anytime with predictable pricing.\nVisitors\nVisitors Response Reservations Screens Deliveries\n\n...\n\nFor companies that want desk, room, and parking booking that stays simple, accurate, and efficient.\nGet a quote\nPrice excludes platform fee\nLearn more\nEvery Envoy plan starts with the platform.\n\n...\n\n\"@id\": \"/pricing#webpage\",\n      \"name\": \"Plans & Pricing - Envoy\",\n      \"url\": \"/pricing\",\n      \"description\": \"Ditch the paper sign-in book and sign-up for a free trial of Envoy visitor management.\n\n...\n\nStandardize compliant workflows across locations while protecting people and property at every door.\",\n      \"pricingModel\": \"tiered\",\n\n...\n\nMonitor threat signals across every location, office and remote, then notify across every channel and account for everyone.\",\n      \"pricingModel\": \"single\",\n      \"plans\": [\n        {"
+    ]
+   }
+  ],
+  "decision_id": "decisions_17bbf908b29cde0748c633fa3c517a35"
+ }
+}

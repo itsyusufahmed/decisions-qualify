@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Open Dental Software",
+  "website": "https://opendental.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Open Dental Software",
+   "website": "https://opendental.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9385682072518048
+   }
+  },
+  "usage": {
+   "input_tokens": 2494,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.opendental.com/site/order.html",
+    "title": "Open Dental: Ordering",
+    "excerpts": [
+     "Ordering\n\nReady to order the full version of Open Dental? Call us today! +1 503-363-5432\n\nMore information:\n* Watch our short Discover Open Dental introductory video!\n\n...\n\nMonthly Support Fee (U.S.) $199 per month per location or office (12 month contract)\n* Includes the software, full telephone support, and all software releases as they come out.\n\n...\n\n* Includes access to Web Forms, Patient Portal, emailed eReminders, emailed Automated Thank-You Messages, and emailed General Messages.\n* Covers all computers per location or office for up to 3 dentists. Mobile treatment units are each treated as one physical location for billing purposes.\n* After 12 months, the monthly fee drops to the currently published reduced rate.\n* The initial contract is for 12 months and automatically continues after that on a month-to-month basis.\n\n...\n\nCall now to order Open Dental at 503-363-5432 . For $199 per month (twelve month contract) you get all software releases as they come out plus full telephone support."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/fees.html",
+    "title": "Open Dental Software - Fees for Support and Services",
+    "excerpts": [
+     "Most users remain on the support plan so that they can continue to receive new version updates and telephone support.\nData conversion from other software is not included. See Data Conversion for fees.\n\n...\n\n(India, Kenya, Cambodia, etc.)\n* Open Dental Cloud | United States | Open Dental Cloud fees are in addition to the Open Dental Software License and Support fees shown above. See Open Dental Cloud for pricing. | month to month | Customers may switch to Self-Hosted at any time instead without penalty.\n* Medical Software Integrations and Institutional Users | All | $110/month/FTE provider | N/A | Includes integration and installation.\n\n...\n\nThe new (2026) prices are about 19% and 15% (respectively) less than they were in 2003, adjusted for inflation."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/manual/fees.html",
+    "title": "Open Dental Software - Fees for Support and Services",
+    "excerpts": [
+     "Most users remain on the support plan so that they can continue to receive new version updates and telephone support.\nData conversion from other software is not included. See Data Conversion for fees.\n\n...\n\n* eServices Bundle | $165/month/location | month to month | See eServices Bundle Get the eServices below for one discounted price per month, per location."
+    ]
+   },
+   {
+    "url": "http://opendental.com/order.html",
+    "title": "Open Dental Ordering",
+    "excerpts": [
+     "Monthly Support Fee (U.S.) $179 per month per location or office (12 month contract)\n* Includes the software, full telephone support, and all software releases as they come out.\n\n...\n\n* Covers all computers per location or office for up to 3 dentists. Mobile treatment units are each treated as one physical location for billing purposes.\n* After 12 months, the monthly fee goes down to $129.\n* The initial contract is for 12 months and automatically continues after that on a month-to-month basis. Most users remain on the support plan so that they can continue to receive new versions and telephone support. The software comes with a 90 day money-back guarantee.\n\n...\n\nFor $179 per month (twelve month contract) you get all software releases as they come out plus full telephone support.\n* * * *\n*"
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/contact.html",
+    "title": "Open Dental: Contact Information",
+    "excerpts": [
+     "Contact Us\n\nAll hours are Pacific Time.\nSupport Hours : Monday - Thursday 5:00 AM - 5:25 PM Friday 5:00 AM - 5:00 PM Saturday 7:00 AM - 3:00 PM Sunday 7:00 AM - 11:00 AM\nConversion Hours : Monday - Friday 7:00 AM to 4:00 PM\nFax: (503) 485-5202\nPrimary alternate phone number: (503) 400-7032 Additional alternate phone numbers are available here .\n\nHoliday Hours\n\nThanksgiving (Thursday, November 26, 2026) 8:00 AM - 2:00 PM Limited Support Available\nBlack Friday (Friday, November 27, 2026) 5:00 AM - 5:00 PM Regular Hours\nChristmas Eve (Thursday, December 24, 2026) 5:00 AM - 2:00 PM\nChristmas Day (Friday, December 25, 2026) Closed\nNew Year's Eve (Thursday, December 31, 2026) 5:00 AM - 5:25 PM Regular Hours\n\n...\n\nOpen Dental Software 3275 Marietta St SE Salem, OR 97317\nCustomer calling on phone\nORDER HERE\nCall now to order Open Dental at (503) 363-5432 ."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/apipermissions.html",
+    "title": "Open Dental Software - API Permissions",
+    "excerpts": [
+     "For example, date restrictions do not apply.\n\nPricing\n\nGeneral monthly pricing for API is:\n* Free - Read All (1 request per 5 seconds throttle)\n* $15 - Comm, Documents, InsuranceSimple, Setup, and Queries (1 request per 1 second throttle)\n* $30 - All except Payments, PayPlans, and Special (Special permissions are indicated with * in the Permissions table above)\n* $35 - All except Special\nPricing is per location. Clinics in a shared database are considered locations. API permissions are set for each developer key. Fees are paid by the developer. A key must be assigned and enabled before charges apply, and billing stops automatically if the key is disabled.\n\n...\n\nOpen Dental API pricing may change over time, but we try to keep any price increases below inflation so that the real price continues to drop over time."
+    ]
+   },
+   {
+    "url": "https://opendental.com/site/fees.html?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Open Dental Software - Fees for Support and Services",
+    "excerpts": [
+     "Most users remain on the support plan so that they can continue to receive new version updates and telephone support.\nData conversion from other software is not included. See Data Conversion for fees.\n\n...\n\n* Service Description |  | Fees | Contract | Details\n* Replication Support |  | $100/hour | N/A | See Replication\n* Planned After-Hours Support Appointments\n\n...\n\nThe new (2026) prices are about 19% and 15% (respectively) less than they were in 2003, adjusted for inflation."
+    ]
+   },
+   {
+    "url": "https://frontdeskreview.com/software/dental-software/open-dental",
+    "title": "Open Dental pricing (2026): plans, free tier & compliance ...",
+    "excerpts": [
+     "Open Dental's paid plans start at $149/mo (US — Reduced Rate (after 12-month initial term)) as checked on 2026-11-01, read from Open Dental's own pricing page; 5 plans.\n\n...\n\nCite this price Per The Front Desk Review, the Open Dental price of record was $0 as of 2026-09-02 (not re-verified in over 30 days at the time of citation) — https://www.opendental.com/site/fees.html\n\nOpen Dental plans & pricing\n\n* Plan | Monthly | Annual | Billing | Notes | Source\n* US — Initial Term (per location, up to 3 providers) STALE · 2026-09-02 | $199 | −10% | Flat monthly | Per location, up to 3 providers. Covers software, updates, phone/chat/email support.\n\n...\n\n| opendental.com Copy with date\nLast verified 2026-11-01. STALE marks a plan we have not re-checked at its source in over 30 days. 4 of 5 plans above are marked."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/featuresenterprise.html",
+    "title": "Open Dental: Enterprise Features",
+    "excerpts": [
+     "If you're using a shared database, Clinic features allow you to restrict user access to specific clinics, run reports by clinic, and customize settings as needed.\n\nSetup Options\n\nDepending on how you want to set up and access different locations, there are a variety of options when it comes to your database setup, including:\n* Clinics\n* Open Dental Cloud\n* Replication\n* Central Enterprise Management Tool\n* Middle Tier\n* Self-Hosted Cloud\nClick a link above to jump to that section on the page or see Multiple Locations for detailed information on various setup options.\n\nClinics\n\nThe Clinics feature allows multiple locations to be run from one database while keeping locations separate for reporting.\n\n...\n\nOpen Dental Cloud\n\nOpen Dental Cloud is an available service where Open Dental hosts your database(s) on our servers. This can be used for a single location or multiple."
+    ]
+   },
+   {
+    "url": "https://aidentaltools.com/practice-ops/open-dental-pricing",
+    "title": "Open Dental Pricing 2026: Monthly Cost & Every Fee",
+    "excerpts": [
+     "* A typical 2-provider office that adds the eServices bundle pays about $364 per month in year one and $314 after.\nOpen Dental is the only major dental practice management system that publishes its full price list, so its true monthly cost can be worked out before talking to sales. All prices below come from Open Dental’s fee pages, checked on October 21, 2026. Fees are US prices unless noted.\n\nBase price: software license and support\n\n* Plan | Fee | Contract | Covers\n* US, first 12 months | $199 / location / month | 12 months | All computers at one location, up to 3 providers\n* US, after 12 months | $149 / location / month | Month to month | Same\n* Each provider over 3 | $20 / provider / month | None | Part-time providers can be combined by full-time equivalent\n* 4 to 9 offices | $169 / office / month | None | Drops to $149 after 12 months"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9dda1ed0f7e9c0a713af34099d7adafd"
+ }
+}

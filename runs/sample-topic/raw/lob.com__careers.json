@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Lob",
+  "website": "https://lob.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lob",
+   "website": "https://lob.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.609,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5619544322056768
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.009852019050165348
+   }
+  },
+  "usage": {
+   "input_tokens": 2835,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://theroledesk.com/company/lob",
+    "title": "Lob jobs and hiring activity — The Role Desk",
+    "excerpts": [
+     "L\n\nJobs at Lob\n\n4 open roles listed on Lob's job board.\nlob.com · GitHub\n\nHiring activity\n\nLob is closing more roles than it opens. Measured by The Role Desk, which has checked Lob's job board every day since August 2026.\nOpened in the last 30 days 0 Closed in the last 30 days 3 Typical time a role stays open 33 days (32.1 days across this site) Most common function Operations Remote-friendly 4 of 4 (100%) Advertised over three months 1 of 4 (25%, against 19% across this site)\n* L\nPartner Operations Manager\nUnited States Remote operations median $150k–$213k 1 month ago\n* L\nCorporate Counsel\nUnited States Remote legal & compliance median $188k–$259k 1 month ago\n* L\nBusiness Operations Manager\nUnited States Remote operations median $150k–$213k open 70 days\n* L\nEnterprise Account Executive\nUnited States Remote sales median $132k–$180k open 120 days"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/careers/job",
+    "title": "Job - Lob",
+    "excerpts": [
+     "New: No-Code Design Suite Move from design to mailbox faster\nLob Logo\nProduct\nDropdown Arrow Icon\nBuild Create + personalize your mail\nRoute Optimize efficiency with Postal IQ\nFulfill Speed delivery and track the results\nTake a product tour\nGet a sneak peek of our intuitive platform\nAPI's & Integrations Address Verification No-Code Design Suite Security\nSolutions\nDropdown Arrow Icon\nFinancial Services Healthcare Insurance Retail + Ecommerce\nINDUSTRIES\nUSE CASES\nMarketing\nIn-House Marketing\nAgencies and Consultants\nPlatforms\nOperations\nIn-House Operations\n\n...\n\nRead more\nPricing Logistics for Printers\n* Support\n* Login\n* Get started for free\n* Book a demo\nBook a demo\nApply Now\n\nInterested?\n\nApply for this position\nLocation\nTeam\nJob Type\nFull Time\nApply Now Learn more about Lob ->"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/careers",
+    "title": "Direct Mail Marketing Jobs | Direct Mail Careers – Lob",
+    "excerpts": [
+     "Dropdown Arrow Icon\nFinancial Services Healthcare Insurance Retail + Ecommerce\nINDUSTRIES\nUSE CASES\nMarketing\nIn-House Marketing\nAgencies and Consultants\nPlatforms\nOperations\nIn-House Operations\n\n...\n\nRead more\nPricing Logistics for Printers\n* Support\n* Login\n* Get started for free\n* Book a demo\nBook a demo\n\nSend your career forward\n\nWe’re building the future of direct mail — and we want you to be a part of it. Whether you’re a creative problem-solver, a relationship-builder, or a technical genius, there’s a place for you at Lob.\nSee open roles\nCompany Picture\n\nWhat's a Lobster?\n\nLobsters (yes, that’s what we call ourselves) possess distinctive voices and identities. While no one trait or skill defines us, our shared values lay the foundation for how we work together.\n\nWe champion the customer\n\nWe anchor every decision in the value we create for our customers."
+    ]
+   },
+   {
+    "url": "https://jobquery.io/companies/lob",
+    "title": "Jobs at Lob · JobQuery",
+    "excerpts": [
+     "Jobs at Lob\n\n4 open roles, read from Lob's own Greenhouse board when this page loaded. Nothing here is stored: each role links to its posting, and from there to Lob's own listing to apply.\nIn the directory since 14 August 2026, found through the Y Combinator hiring list (yc-oss).\nSales (1) · Finance (1) · Legal (1) · Operations (1)\n\nSales 1\n\n* Enterprise Account Executive United States · posted 4 months ago\n\nFinance 1\n\n* Business Operations Manager United States · posted 2 months ago\n\nLegal 1\n\n* Corporate Counsel United States · posted about 1 month ago\n\nOperations 1\n\n* Partner Operations Manager United States · posted about 1 month ago\n← All companies · The whole feed"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/careers/job?8279364",
+    "title": "Partner Operations Manager",
+    "excerpts": [
+     "Operations Service Providers\nResources\nDropdown Arrow Icon\nState of Direct Mail\nEbooks + Guides\nCase Studies\nBlog\nDirect Mail Template Gallery\nNewsroom\nAll Resources Help Center\n\n...\n\n* Within 6 months, own the scorecards and weekly operating cadence for your partners, complete full partner invoice audits independently, and ship at least one AI-driven workflow that removes recurring manual work;\n\n...\n\n* Within 6 months, own the scorecards and weekly operating cadence for your partners, complete full partner invoice audits independently, and ship at least one AI-driven workflow that removes recurring manual work;\n\n...\n\nveteran status, disability status, or criminal history in accordance with local, state, and/or federal laws, including the San Francisco’s Fair Chance Ordinance .\nLocation\nUnited States\nTeam\nPartner Operations\nJob Type\nFull Time\nApply Now Learn more about Lob ->\nCompany Logo\n\nCookie Preferences\n\nYour Opt Out preference signal is honored\n* \n\nCookie Preferences\n\n*"
+    ]
+   },
+   {
+    "url": "https://www.shecodes.io/jobs/partner-operations-manager-lob-8792d6",
+    "title": "Partner Operations Manager at Lob | SheCodes",
+    "excerpts": [
+     "Community\n* Reviews\n* Success Stories\n* Graduates\n* Project Showcase\n* Job Board\nAll jobs\nLob\n\nPartner Operations Manager\n\nUnited States On-site\nMid-level Partner Operations\nFull Time\n\nIn short\n\n...\n\nLob was founded in 2013 by technical co-founders with a vision to connect the world one mailbox at a time. Today, we're transforming the way businesses use direct mail and bringing the power of technology to a traditionally manual channel.\n\n...\n\n* Within 6 months, own the scorecards and weekly operating cadence for your partners, complete full partner invoice audits independently, and ship at least one AI-driven workflow that removes recurring manual work;\n\n...\n\nCoordinator Americas, Europe, Middle East, Africa (AMER, EMEA), North America, South America (AMER) · Remote · Mid-level · $85K\n\nInterested in this role?\n\nYou'll apply directly on the company's site.\nApply on company site\n* Posted on October 14, 2026 (about 1 month ago)\n* Apply link checked about 2 hours ago\n* Open until January 18, 2027\n\nKnow someone for this role?"
+    ]
+   },
+   {
+    "url": "https://simplify.jobs/c/Lob",
+    "title": "Jobs and Employment at Lob | Simplify Jobs",
+    "excerpts": [
+     "YC Company\nWork here? Claim your company\n\nAbout Lob\n\nSimplify's Rating\nWhy Lob is rated\nB-\nRated B on Competitive Edge\nRated B on Growth Potential\nRated C on Differentiation\nIndustries\nData & Analytics Consumer Software Enterprise Software\nCompany Size\n201-500\nCompany Stage\nSeries C\n\n...\n\nJun 11, 2026, 15:07 ET Annual Awards Program Recognizes Innovation in the Global Supply Chain Technology and Logistics Industry SAN FRANCISCO, June 11, 2026 /PRNewswire/ - Lob, the direct mail automation and logistics platform that brings the power of digital to direct mail, today announced it has been selected as\n\n...\n\nLOB, Inc introduced its Find Your Trailblazer project in celebration of Title IX and enjoyed all the NCAA Final Four events.\nView all news\n\nRecently Posted Jobs\n\nSign up to get curated job recommendations\n\nLob is Hiring for 4 Jobs on Simplify!\n\nFind jobs on Simplify and start your career today\nDon't see your dream role? Check out thousands of other roles on Simplify. Browse all jobs\n\nAbout Lob"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/about",
+    "title": "Direct Mail Marketing Company | Direct Mail Agency – Lob",
+    "excerpts": [
+     "We created the Postmark Awards to celebrate the best of the best: the truly innovative, impactful, and ROI-driving mail programs propelling this ever-changing industry forward.\nRead more\nPricing Logistics for Printers\n* Support\n* Login\n* Get started for free\n* Book a demo\nBook a demo\n\nA digital-first approach to an analog industry\n\n...\n\nOur nationwide Print Delivery Network produces and delivers high-quality direct mail in days instead of weeks, with the speed, reliability, and capacity to support programs of any size.\n10+\nyears of direct mail inovation\n12K\ncustomers (and counting)\n100%+\ncarbon neutral\n1B+\nmailpieces delivered\n\nTrusted by 12,000+ companies for all things direct mail – from building to routing to fulfillment.\n\n Included Health Company Logo \nPostman 2024 Best API Award"
+    ]
+   },
+   {
+    "url": "https://roles.directory/jobs/business-operations-manager-lob-8164681",
+    "title": "Business Operations Manager at Lob | Roles Directory",
+    "excerpts": [
+     "roles . directory\nTop 100 Browse roles Companies\nBack to results\n\nBusiness Operations Manager\n\nL\nLob\nTeam size 201–500 employees\nLocation United States\nWorkplace Not specified\nEmployment Not specified\nJob function Business Operations\nPosted September 11, 2026\nApply on company site\n\nAbout the role\n\nLob was founded in 2013 by technical co-founders with a vision to connect the world one mailbox at a time.\n\n...\n\nAs we grow to meet the evolving needs of our customers and expand our product offerings, we’re building a team to shape the future of direct mail.\n\nBusiness Operations Manager\n\nAt Lob, you'll own the cross-functional programs that make or break how the company actually runs — the initiatives that span"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/jobs/c6d880d5-d608-4c5c-8d2c-94556959a158",
+    "title": "Partner Operations Manager at Lob, $103k–$113k",
+    "excerpts": [
+     "apply yourself on Greenhouse ↗\n\nQuick answers\n\nWhen was this Partner Operations Manager job posted?\n\nLob posted this Partner Operations Manager role on 14 Oct 2026, 38 days ago. landed read it from Lob’s own careers page, and it was still open on 21 Nov 2026. When the company takes a posting down, this page shows that it closed and lists similar open roles.\n\nWhat does this Partner Operations Manager role pay?\n\nThe posted range is $103k to $113k, in US dollars. The median posted pay across open similar roles that list a range is about $125k. The middle of this range is 14% below that median. Pay figures are as posted on 21 Nov 2026.\n\n...\n\nLob has 3 open roles on its careers page as of 21 Nov 2026, including this one. The Lob page lists every open role, newest first, with pay where it is posted. landed reads each careers page again every day."
+    ]
+   }
+  ],
+  "decision_id": "decisions_6ec2a825195d4efa3c7ffdc75ebef49b"
+ }
+}

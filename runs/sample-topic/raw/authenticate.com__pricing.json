@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Authenticate®",
+  "website": "https://authenticate.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authenticate®",
+   "website": "https://authenticate.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.492,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9134936438540534
+   }
+  },
+  "usage": {
+   "input_tokens": 2318,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://info.authenticate.com/billing",
+    "title": "Pricing FAQs - Knowledge Base - Authenticate",
+    "excerpts": [
+     "See how Authenticate's billing, pricing and subscriptions work!\n\nQ: Is it possible to utilize your free services exclusively?\nA: No, our free services are integrated within our paid offerings and are unavailable as standalone options. Contact Ustoday to schedule a demo and explore which checks work the best for your use case.\nQ: Does Authenticate provide a trial version without any payment? A: No, Authenticate does not offer a trial version without payment. To start using or testing our services, an initial deposit of $100 is required to activate your account. With your first $100 deposit, you will receive $20 in live testing credits."
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/pricing-info?hsLang=en",
+    "title": "Learn More About Our Pricing!",
+    "excerpts": [
+     "Learn More About Our Pricing!\n\nKnow more about our go to market pricing\n\nAuthenticate® offers a flexible pay-as-you-go pricing model that allows you to use services without needing long-term contracts or minimum monthly commitments.\n1. Initial Account Activation:\n* A one-time minimum deposit of $100 is required to activate your account.\n\n...\n\n* There are no additional charges until your balance falls below $50.\n3. Account Replenishment:\n* If your account balance reaches $0 and no payment method is on the portal, your account will automatically be suspended.\n* To continue using the services, you must top up your account.\n4.\n\n...\n\n* Benefit from promotional prepaid utilization credits available at various tiers.\nOur pay-as-you-go pricing model is designed to provide maximum flexibility and convenience."
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/pricing-model",
+    "title": "Learn More About Our Pricing. - Knowledge Base",
+    "excerpts": [
+     "title: Learn More About Our Pricing. description: \"Flexible Pay-As-You-Go Pricing with Authenticate®: Manage expenses without contracts, starting with a $100 deposit.\n\n...\n\nNo Contracts! Pay-as-you-go!\n\nAuthenticate® offers a flexible pay-as-you-go pricing model that allows you to use services without needing long-term contracts or minimum monthly commitments.\n1. Initial Account Activation:\n* A one-time minimum deposit of $100 is required to activate your account.\n* This amount is credited to your account and will be used against your usage.\n2.\n\n...\n\n* Your credit is drawn down based on how much you use our services over a month or a year.\n* There are no additional charges until your balance falls below $50.\n3. Account Replenishment:\n\n...\n\n* Benefit from promotional prepaid utilization credits available at various tiers.\nOur pay-as-you-go pricing model is designed to provide maximum flexibility and convenience."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/service-terms/",
+    "title": "Authenticate Service Terms | Authenticate",
+    "excerpts": [
+     "Version 1.0 · Effective November 11, 2026 · authenticate.com/service-terms · Prior versions\nPart of the Authenticate Customer Agreement between Authenticating.com LLC and its customer (Customer Agreement, Section 1.2).\n\n...\n\nEvery Service is classified as either an Identity Service or a Regulated Service . The classification determines whether Section 4 of the Customer Agreement applies in full.\nThe principle.\n\n...\n\n* Planned Service | Intended classification\n* Mobile driver's license (mDL) and verified digital credential (VDC) verification | Identity\n* AAMVA data verification | Identity\n\n...\n\n2. Fees\n\nServices are available to Customer at the prices published at authenticate.com/pricing at the time of use, or as otherwise agreed in a written order or amendment signed by both Parties. Published prices may change in accordance with Section 3.1 of the Customer Agreement. Pass-through charges under that Section are billed in addition to the published price."
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/pricing",
+    "title": "Pricing Model - Knowledge Base",
+    "excerpts": [
+     "🙋‍♂️ Raise a Support Ticket\nAuthenticate\n* 🙋‍♂️ Raise a Support Ticket\nLooking for answers? Ask us anything.\n* There are no suggestions because the search field is empty.\n1. Knowledge Base\n2. Pricing\n\nPricing\n\nLearn more about our pricing model and invoicing.\n\nPricing Model\n\n* Learn More About Our Pricing!\n* Learn More About Invoicing!\n* Before you begin\n* About Authenticate®\n* Pricing: Pay-as-you-go\n* Solutions by Authenticate®\n* Account Activation\n* How to verify a user?\n* Data Coverage & Compliance\n* Getting started\n* General\n* Medallion™\n* No-Code Solutions\n* API Solutions\n* Products\n* User Insights\n* Identity Verification\n* Criminal and Civil Records\n* Background Checks\n* Sandbox\n* Pricing\n* Pricing Model\n* Integrations\n* Guesty\n* Hostaway\n* Hostfully\n* Lodgify\n* OwnerRez\n* SuiteOp\n* Manage Your PMS Integration\n* FAQs\n* Introduction\n* Verification and Background Checks"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/products/reauthenticate/",
+    "title": "ReAuthenticate™: Effortless Identity Verification with Just a Selfie",
+    "excerpts": [
+     "ReAuthenticate™ &\n\neKYC with just a Selfie\nStreamline onboarding and KYC with ReAuthenticate™, a simple SaaS solution that turns an ordinarily painful process, into a seamless user experience.\n\n...\n\nForget about filling out forms or scanning IDs. With just a selfie, our smart technology verifies your users instantly.\n\n...\n\nReAuthenticate™ can manage surging demand without compromising speed, accuracy, and user experience. Perfect for rapidly growing businesses, ReAuthenticate™ ensures you are always KYC compliant.\n\n...\n\nWhat types of photo documents does ReAuthenticate™ accept?\n\nAccordion Icon\nReAuthenticate™ accepts selfies for authentication. Alternatively, if the selfie doesn’t match, it accepts any Government-Issued Photo IDs.\n\nWhat is the pricing for ReAuthenticate™?\n\nAccordion Icon\nReAuthenticate™ is a free service."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/products/national-criminal-database-search",
+    "title": "Instant Criminal Background Check & Identity Verification | Authenticate",
+    "excerpts": [
+     "authenticate-logo\nProducts chevron-down-icon Solutions chevron-down-icon Resources chevron-down-icon Pricing\nContact Us Get Started\nauthenticate-logo menu-icon\nCriminal • 7-Year Criminal Activity\n\nInstant National Criminal Background Check for User Screening\n\nInstant Background Checks streamline user screening and onboarding. Verify identity in 30 seconds, then get instant national criminal background check results. Get in-depth results covering over 99 % of US incarceration facilities and all counties and courts.\n\n...\n\nHostaway\nDataDog\nCIC\nFideo\n\nAuthenticate Criminal Background Check\n\nGet top-tier verification at unbeatable prices! With Authenticate you can layer up your checks without overspending. It's affordable, secure, and thorough—everything you need in one place!\nPre-screening icon\n\nPre-screening"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/products/criminal-background-checks/",
+    "title": "Authenticate: Comprehensive Criminal Background Checks for Employment, Rentals, and Fraud Prevention",
+    "excerpts": [
+     "Mitigate Risks with Criminal Background Checks\n\nAuthenticate offers instant and more comprehensive background checks for enhanced security. With options for both more comprehensive and instant criminal background checks, Authenticate provides enhanced security while minimizing costs.\nSign Up Schedule a Demo\n\n...\n\nOver 3,200 US Counties and Equivalents\n\nOver 3,200 US Counties and Equivalents\n\n60+ Sanction & Global Watch Lists Checked\n\n60+ Sanction & Global Watch Lists Checked\n\n...\n\nIt cross-references identities with databases such as OFAC, the EU Consolidated List, and the UN Consolidated List, helping organizations make well-informed decisions and reduce risks of non-compliance.\n\n...\n\nSecure your business with Authenticate's comprehensive background checks. Instantly verify identities, prevent fraud, and ensure compliance across all industries with our advanced screening solutions."
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/before-you-begin-info",
+    "title": "What is Authenticate® ?",
+    "excerpts": [
+     "* There are no suggestions because the search field is empty.\n1. Knowledge Base\n2. Before you begin\n3. About Authenticate®\n\nWhat is Authenticate® ?\n\nThe One Stop Shop for all your verification needs!\n\n...\n\nLeveraging advanced technology, our solution can not only authenticate identities, but also conduct optional criminal and other background checks to ensure safety and security as well as regulatory compliance.\n\n...\n\nOur document template library covers over 6,500 passports and other government-issued ID worldwide from more than 200 countries and territories in 38 languages.\n* Screening Verifications: These detailed screenings encompass FEIN, TAX ID, and DUNS verification. With Employment and Education Verification, and DMV-MVR Verification, Authenticate ® is your one-stop shop for all background screening needs with best-in-class pricing."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/",
+    "title": "Identity Authentication & Background Verification API & SDK",
+    "excerpts": [
+     "And what’s behind the name.\n\nAuthenticate is an identity verification platform that confirms a person is real and who they claim to be, then checks the criminal, driving, employment and education records behind the name. One provider instead of two.\nAuthenticate® Get Started\nAn animated verification: a government ID is scanned, its details are checked against identity sources and background records, and the result resolves to a confidence rating of 99 with a low risk assessment.\n\n...\n\nAutomate Background Verifications\n\nInclude national criminal background, sex offender registry, and global watch list checks as well as education, employment and professional license verification.\n\nPricing\n\nPay as you go. You buy credit in advance, starting at $100, and each check is deducted from your balance as you run it. No setup fee, no monthly minimum, no long-term contract.\n\n...\n\nYour estimate\n\n$2 per person, 2 checks. $200 per month.\n$2 per person · 2 checks Clear all\nPeople verified per month people / month\n$200 per month\nWhat you selected"
+    ]
+   }
+  ],
+  "decision_id": "decisions_58dbb7a14bb76aa327d418f5a7ee2edf"
+ }
+}

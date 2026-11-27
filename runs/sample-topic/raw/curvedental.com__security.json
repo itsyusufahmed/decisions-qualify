@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Curve Dental",
+  "website": "https://curvedental.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Curve Dental",
+   "website": "https://curvedental.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.54,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.4854188789723852
+   }
+  },
+  "usage": {
+   "input_tokens": 4264,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.curvedental.com/data-policy",
+    "title": "Secure Your Dental Data - Curve Dental",
+    "excerpts": [
+     "Data Policy\n\nTERMS AND POLICIES: DATA\n\nEnsuring the confidentiality, integrity, and availability of private patient data is of the utmost importance to Curve— as is maintaining the trust of our customers. We closely follow privacy regulations, including HIPAA, which require that electronic private health information be transmitted and stored with the utmost security and care. Our data center maintains Sarbanes Oxley (SOX) compliance and attains the highest certifications such as recurring Statement on Standards for Attestation Engagements No. 16 (SSAE 16): Service Organizations Control 2 (SOC 2) compliance and is also an ISO 27001 certified Information Security Management System (ISMS). ISO 27001/27002 is a widely-adopted global security standard that sets out requirements and best practices for a systematic approach to managing customer information based on periodic risk assessments. We treat your data with great respect to ensure that it is safe and secure at all times.\nYour data is kept physically safe in data centers housed in nondescript facilities, with extensive setback and military grade perimeter controls and access protection. Professional security with video surveillance, state of the art intrusion detection systems, and other electronic means strictly control all physical access. Authorized staff must pass two-factor authentication no fewer than three times to even access these facilities; all visitors and contractors are required to present identification and are signed in and continually escorted by authorized data center security staff. Furthermore, all physical and electronic access to data centers is logged and audited routinely.\n\n...\n\nIn addition, we ensure that all of our software and security is kept up to date with regular patches, maintenance and upgrades as necessary (so you don’t have to!). We protect your data from computer viruses, hackers, or other IT dangers. Should you ever require a copy of your data for whatever reason, you can download it at any time, right through our application. Your data will be exported in a friendly, compatible and readable way that is compatible with common business software such as Microsoft Excel.\nFollow us\n   \nSign up for our newsletter\n\nSubscribe Now\n\n© 2026, CD Newco, LLC\n* About Curve\n* Careers\n* FAQs\n* Privacy policy\n* Terms and conditions"
+    ]
+   },
+   {
+    "url": "https://www.curvedental.com/awards-certifications",
+    "title": "Curve Dental: Award-Winning Dental Software",
+    "excerpts": [
+     "CERTIFICATIONS & AWARDS\n\nOur certifications make us proud. Our awards make us blush.\nCurve Award\n\nWe are constantly thinking about the security and integrity of your data. We focus on protecting your data, so you can concentrate on running your practice.\n\nCheckmark Icon\n\nISO Certified\n\nIf the data center you use to store your patient information is not ISO certified, you’re not as well protected as you may think.\nCurve® is ISO 9001 Certified, which is the world's most recognized Quality Management System (QMS) standard. All Curve quality processes undergo intense scrutiny through internal and third-party audits in order to ensure that these standards are maintained.\nCurve stores and manages all data in a top-tier Amazon Web Services (AWS) Data Center. AWS is an ISO 27001 certified Information Security Management System (ISMS), a leading international standard focused on information security, published by the International Organization for Standardization (ISO), in partnership with the International Electrotechnical Commission (IEC).\n\nWhy That is So Important\n\nSecurity is at the center of Curve's software-as-a-service (SaaS) model.\nWe protect your data via:\n* Our Product\n* The Data Center\n* Our Company and our Processes\nThe certification process measures the performance of best security practices and identifies opportunities to improve those practices. This is important because Curve Hero is a single platform and database that manages all sensitive data—including imaging. Our ISO certifications ensure the integrity and safety of the data.\n\nOur Data Center is also HIPAA Compliant\n\nThe AWS data center provides HIPAA compliant data security. AWS System and Organization Controls (SOC) Reports, which are independent third-party examination reports that demonstrate how AWS achieves key compliance controls and objectives, are available on its website.\n\nCompliance with Canadian Laws including PIPEDA\n\nCurve Dental collects and stores personal information pursuant to the Personal Information Protection and Electronic Documents Act (PIPEDA), and personal health information (PHI) under the various provincial statutes that govern its protection. Dentists, called Custodians or Trustees under those acts, are allowed to use agents, such as Curve Dental and the software products it sells, to assist them when they manage their businesses to provide care.\n\nAwards"
+    ]
+   },
+   {
+    "url": "https://www.curvedental.com/data-management",
+    "title": "Secure Your Dental Practice Data with Curve",
+    "excerpts": [
+     "DATA MANAGEMENT\nWe’re Masters of Data Management\nYour data security is our top priority. That's why we store and back up your information in a Data Center managed by premier vendor Amazon Web Services (AWS). You retain ownership of your data, and we manage it with expertise.\n“We no longer have to back up our system; Curve does it for us! Our information is safe with them!”\nTracey L.\nG2 Customer Review\n\nHow Curve Keeps Your Data Safe and Accessible\n\nAt Curve Dental, we store our cloud applications with Amazon Web Services (AWS), which has top-notch security features built into their data centers. AWS is designed to protect important business applications like Curve with systems that are fully backed up and spread across different locations. Access to the AWS data centers is tightly controlled and monitored around the clock to ensure maximum security.\nLearn more about AWS here .\nCLOUD 1\nHow Curve Manages Your Data\nWhen you enter data into Curve through your web browser, it is automatically secured as it travels over the internet using strong encryption. Once your data reaches Curve's servers, it is stored in an encrypted format, keeping it safe.\nWe regularly back up your data throughout the day, and these backups are stored in a separate location to add an extra layer of security. We also test the reliability of these backups on a regular basis.\nFor added protection, Curve includes features like audit logs and strong password requirements.\nDATA PROTECTION 1\nCurve's Commitment to Quality and Security\nCurve is ISO 9001 Certified , which is the most widely recognized standard for Quality Management Systems (QMS) in the world. This certification shows that we have a framework in place to consistently provide high-quality services.\nAdditionally, Amazon Web Services (AWS), where we host our applications, is ISO 27001 certified.\nThis is an important international standard focused on information security, developed by ISO in collaboration with the International Electrotechnical Commission (IEC).\n“[Curve] is a GREAT system. From a data perspective, fabulous. From a security perspective, fabulous – ditch the daily backups and ransomware scares. If someone steals a computer – they get nothing. If the office burns to the ground - you can call patients from any computer, anywhere and reschedule them at a temporary office. Patient data is safe.”\nColleen\nSoftware Advice Review\nFollow us\n   \nSign up for our newsletter\n\nSubscribe Now\n\n© 2026, CD Newco, LLC\n* About Curve\n* FAQs"
+    ]
+   },
+   {
+    "url": "https://www.curvedental.com/faq",
+    "title": "Curve Dental FAQ - Get Answers to Common Questions",
+    "excerpts": [
+     "You are assured of best-in-class cybersecurity protection, including regular 3rd-party intrusion testing.\nWhat type of data protection does Curve® utilize?\nOpen Close\nContinuous backup to Amazon Tier 1 Web hosting ensures the accuracy, accessibility, and integrity of your data. Annual 3rd-party intrusion detection and security audits are included in your regular fees to ensure your data is secure from the latest cybersecurity threats.\nHow is Curve HIPAA-friendly?\nOpen Close\nWe closely follow privacy regulations, including HIPAA, which require that electronic private health information be transmitted, stored, and backed up with the utmost security and care. Curve stores and manages all data in a top-tier Amazon Web Services (AWS) Data Center. AWS is an ISO 27001-certified Information Security Management System (ISMS), a leading international standard focused on information security, published by the International Organization for Standardization.\nIs Curve suitable for DSOs and Group Practices?\nOpen Close\nYes."
+    ]
+   },
+   {
+    "url": "http://curvedental.com/fast-facts",
+    "title": " Curve Dental: Essential Facts at a Glance",
+    "excerpts": [
+     "Fast Facts ## An Encore of Interesting Facts\n\nmicrophone2\n\nTrivia That’s Anything\n\nBut Trivial\n\nCurve in the Cloud\n\n* Curve has produced cloud-based software since 2004\n* Thanks to continuous automated updates, practices work with the latest software version every time they log in. Alll it takes is a web browser and an Internet connection to access the system. You do not need to configure or install hardware or software.\n\n...\n\n* The company is privately held, with offices in Provo, UT; Atlanta, GA; Calgary, Alberta; and Aberdeen, Scotland\n* Curve is reinvesting $60M into our SuperHero™ solution over the next 3 years to continually enhance the features and services we offer.\n\nDatabase & Security\n\n* Each practice has its own database that is separate from all other client databases. Only you and your employees with an authorized password will have access to your data.\n* Data is saved and stored professionally in a top-tier Amazon Web Services data center. assuring best-in-class cybersecurity protection, including regular 3rd-party intrusion testing.\n\n...\n\nPractice Sizes\n\n* Curve is ideal both for independent and multi-site practices.\n* Independent practices have access to the same computing power as larger practices at an affordable cost\n* Curve SuperHero™ is extremely scalable and offers many benefits to Groups/DSOs, like anytime/anywhere access, centralized administrative operations, role-based security, custom reporting & analytics, function-based and location-based permissions, and cost savings."
+    ]
+   },
+   {
+    "url": "https://curvedental.zendesk.com/hc/en-us/articles/49097243386131-Is-Curve-Pay-Secure",
+    "title": "Is Curve Pay Secure? – Curve Dental",
+    "excerpts": [
+     "Is Curve Pay Secure?\n\nJuly 29, 2026 14:49 Updated\nYes, Curve Pay has been developed with strict security criteria to ensure the safety of patient and clinic information. Curve Pay uses a PCI Service Provider Level 1 system, meaning it achieves the highest standard of payment processing security.\n_Copyright 2026 by CD Newco, LLC, USA Proprietary and Confidential All Rights Reserved.\nDisclaimer: All information presented herein is solely intended to train employees of Curve Dental customers on the use of the software application described in this Community Article and to illustrate how Curve software can be integrated into a typical practice's operations.\n\n...\n\nCD Newco, LLC reserves the right to make changes to any products or services described in this Community Article at any time without notice. CD Newco, LLC shall not be liable for the actions or inactions of the reader in reliance upon the information contained in this document.\nTrademarks: Curve is a registered trademark of CD Newco, LLC. Any other product and company names used herein are the property of their respective owners.\nVersion: This documentation was prepared in conjunction with the latest release of the subject matter of this Community Article, but may be utilized with future releases until such time that more current materials are published.\nComments: Any comments or suggestions regarding the information herein are welcome and should be emailed to the attention of: support@curvedental.com._\nRelated to"
+    ]
+   },
+   {
+    "url": "https://ustechautomations.com/resources/blog/curve-dental-vs-dentrix-ascend-2027",
+    "title": "Curve Dental vs Dentrix Ascend: Which to Pick in 2027",
+    "excerpts": [
+     "* Reporting complaints appear for Dentrix Ascend in a 2026 comparison, and that same comparison quotes a reviewer criticizing Curve's reporting, so test every report with your own data.\n* Ask each vendor how it converts your data and what happens to insurance claims already in progress at cutover.\n\nHow we evaluated these two systems\n\nWe weighted six criteria by what a small practice actually decides on, then scored each product from 1 to 5 against the vendor pages and independent sources we opened on October 25, 2026. Vendor pages are the source for product claims. Independent comparison sites and an integration vendor's scorecard are the source for reviewer experience, reported outages and API access. Each of those carries its own angle: Supergood sells an alternative API layer, so its verdicts on API access are one view rather than a neutral audit. We left out third-party price figures, because the sites that publish them disagree with each other and with the vendors' own pages.\n\n...\n\nOn integrations, Dentrix Ascend's home page lists an \"API Exchange for third-party integrations.\" Supergood reports the docs are gated behind a partner program, that practices cannot get their own keys, and that the enterprise APIs sit \"behind application, security review, and a signed agreement\" ( Supergood ). That is more formal than Curve's route, but it is still not self-serve.\nA 2026 comparison says insurance verification on Dentrix needs a paid add-on. We could not confirm that for Ascend. Its pages say reminders and claims come in the monthly payment, so ask the vendor to state in writing which insurance functions are in the base product.\nAscend's SOC 2 page says \"Ascend uses SOC 2 Type II compliance, encrypted backups, and role-based access controls.\" The page gives no audit date, so ask for the report period and the scope of the audit.\n\nFeature matrix, side by side\n\n* Feature | Curve Dental | Dentrix Ascend\n\n...\n\n* Insurance verification and claims | Insurance Verification and Insurance Billing modules | Eligibility checks and claims in one monthly payment\n* Patient messaging and reminders | Curve GRO Patient Engagement and Recare | Built-in reminders and two-way patient messaging\n* Imaging integration | Bridges to DEXIS, Schick and Planmeca, described as less tight | Native ties to Dexis and Schick, per a comparison of the Dentrix family\n* Security attestation | SOC 2 audit status not published, per a 2026 comparison | SOC 2 Type II claimed; encrypted backups; role-based access\n* Multi-location reporting | Business Analytics and Reporting module | Centralized reporting and multi-location dashboards\n\n...\n\nCurve Dental lists Dentrix, Eaglesoft and Open Dental among its supported source systems on its home page. The Dentrix Ascend pages we opened do not describe a migration path from legacy Dentrix, so ask Henry Schein One directly.\n\nDoes Dentrix Ascend hold SOC 2 certification?\n\nDentrix Ascend says it uses SOC 2 Type II compliance but gives no audit date on its SOC 2 page. A 2026 comparison reports that Curve Dental does not publish its SOC 2 audit status.\n\n...\n\nChoose by the constraint you cannot change. If you need a formal integration route and multi-site reporting, Dentrix Ascend's structure fits better, but test its reports before you commit. If you want one browser-based system with insurance and patient engagement inside it, and you can work around partner-gated integrations, Curve Dental fits. In both cases the price is a quote, so the decision rests on the written terms you get back. To see how US Tech Automations configures this kind of exception flow for a specific system, see how US Tech Automations configures this .\n\nAbout the Author\n\nGarrett Mullins\nGarrett Mullins\nWorkflow Specialist\nHelping businesses leverage automation for operational efficiency."
+    ]
+   },
+   {
+    "url": "https://denture-id.com/product/curve-dental",
+    "title": "Curve Dental Review 2026: 4.5★, Pricing & Features",
+    "excerpts": [
+     "Practice size\n\nSolo ✓ 2–5 operatories ✓ 6–15 operatories 16+ operatories Multi-location DSO\nSpecialties General Deployment Cloud Local server Not required Open API ? Support phone, email, ticket · 24/7/365\n\nCompliance & security\n\n✓ HIPAA Claimed by vendor\n? BAA available Not verified\n? SOC 2 Type II Not verified\n? HITRUST Not verified\n? GDPR Not verified\n? PIPEDA (Canada) Not verified\n“Claimed by vendor” means a public statement we could cite; it is not an audit. Ask for the SOC 2 report or signed BAA before you share patient data.\n\nCompany\n\nVendor Curve Dental Employees 101-250 Customers (vendor claim) 80,000\n\nMarkets\n\nCA\nUK\nEU\nUS\nMENA\nAPAC\nLATAM\nAU\nNZ\nMarkets the vendor actively sells into: United States.\n\nCompare Curve Dental"
+    ]
+   },
+   {
+    "url": "https://curvedental.zendesk.com/hc/en-us/articles/50484147248787-Understanding-HIPAA-Compliance",
+    "title": "Understanding HIPAA Compliance – Curve Dental",
+    "excerpts": [
+     "Understanding HIPAA Compliance\n\nNovember 09, 2026 16:15 Updated\n\nDescription\n\nThis guide demonstrates some key points of awareness and action to assure your practice is always in compliance with HIPAA regulations\n\nCommitment\n\nCurve Dental is dedicated to protecting and securing the data of our dental practice clients with continual education and awareness. We commit to constant, focused efforts to maintain security in the Curve Dental Practice Management System.\n\nNote\n\nThe information in this guide is taken directly from Navigating HIPAA: A Practice Guide for Dental Practices with Simmons Safe. It addresses and defines HIPAA rules, and defines common points of confusion to educate dental practices on compliance for cybersecurity.\n\n...\n\n10. [ ] We have signed Business Associate Agreements (BAAs) with all vendors.\n_Copyright 2026 by CD Newco, LLC, USA Proprietary and Confidential All Rights Reserved.\nDisclaimer: All information presented herein is solely intended to train employees of Curve Dental customers on the use of the software application described in this Community Article and to illustrate how Curve software can be integrated into a typical practice's operations."
+    ]
+   },
+   {
+    "url": "https://curvedental.zendesk.com/hc/en-us/articles/50484839267731-Curve-and-HIPAA-Compliance-Standards",
+    "title": "Curve and HIPAA Compliance Standards – Curve Dental",
+    "excerpts": [
+     "* Information about Curve Releases\nSee more\n\nCurve and HIPAA Compliance Standards\n\nOctober 08, 2026 18:57 Updated\n\nDescription\n\nThis quick guide provides a link to HIPAA compliance information on Curve's website.\n\nSteps\n\n1. Information regarding Curve's compliance with HIPAA regulation can be found here .\n_Copyright 2026 by CD Newco, LLC, USA Proprietary and Confidential All Rights Reserved.\nDisclaimer: All information presented herein is solely intended to train employees of Curve Dental customers on the use of the software application described in this Community Article and to illustrate how Curve software can be integrated into a typical practice's operations."
+    ]
+   }
+  ],
+  "decision_id": "decisions_9954f361cff75a1421d329ea992e6c70"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "WindBorne Systems",
+  "website": "https://windbornesystems.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WindBorne Systems",
+   "website": "https://windbornesystems.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.572,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9972618423913185,
+     "canada": 0.0003798614749897149,
+     "united_kingdom": 0.0001480393613830331,
+     "germany": 0.00010848287077497598,
+     "france": 8.507332901068553e-05,
+     "netherlands": 0.00011213450535020886,
+     "israel": 0.0005699770073680337,
+     "india": 5.140861128131493e-05,
+     "australia": 6.005262301317261e-05,
+     "singapore": 5.327681499967068e-05,
+     "other": 0.00037585008142614214,
+     "unknown": 0.0007940009290845655
+    },
+    "confidence": 0.9970129189723475
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0014252909040537286,
+     "51_200": 0.9454985208775897,
+     "201_1000": 0.004366583958132447,
+     "1001_plus": 0.0003340753475484069,
+     "unknown": 0.048375528912675665
+    },
+    "confidence": 0.9318731510969871
+   }
+  },
+  "usage": {
+   "input_tokens": 2976,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/19132352",
+    "title": "WindBorne Systems | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nWindBorne Systems’ cover photo\n\nWindBorne Systems\n\nAviation & Aerospace\n\nRedwood City, California 9,640 followers\n\nBuilding a planetary nervous system\n\nSee jobs Follow\n* View all 103 employees\n* Report this company\n\nAbout us\n\nCreating weather certainty. WindBorne fuses unparalleled data from our constellation of smart, long-duration sensing balloons with state-of-the-art AI forecasts.\nWebsite https://windbornesystems.com\nExternal link for WindBorne Systems\nIndustry Aviation & Aerospace\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2019\n\nLocations\n\n* Primary\n1600 Bridge Pkwy\nRedwood City, California 94065, US\nGet directions\n\nEmployees at WindBorne Systems\n\n* ### Mike Smith\n* ### Shik Sundar\n* ### Todd Hutchinson\n* ### Nikhil Basu Trivedi"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/windborne",
+    "title": "WindBorne Systems | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nWindBorne Systems’ cover photo\n\nWindBorne Systems\n\nAviation & Aerospace\n\nRedwood City, California 9,675 followers\n\nBuilding a planetary nervous system\n\nSee jobs Follow\n* View all 95 employees\n* Report this company\n\nAbout us\n\nCreating weather certainty. WindBorne fuses unparalleled data from our constellation of smart, long-duration sensing balloons with state-of-the-art AI forecasts.\nWebsite https://windbornesystems.com\nExternal link for WindBorne Systems\nIndustry Aviation & Aerospace\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2019\n\nEmployees at WindBorne Systems\n\n...\n\nView 95 employees at WindBorne Systems\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/windborne-systems",
+    "title": "WindBorne Systems — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "COMPANY PROFILE\n\nWindBorne Systems\n\nRequest full access →\nWeather & earth observation data from balloon networks\nRedwood City, United States Founded 2015 Energy\n\nAbout WindBorne Systems\n\n...\n\nThey make money by providing their clients with access to this data, which is collected from various altitudes and locations around the globe. The company is continually launching more balloons to expand their data collection capabilities.\nIn summary, WindBorne Systems is a cost-effective and efficient provider of atmospheric data, serving a wide range of clients who require such information for their operations.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 94\nOpen positions 31\nDealroom signal 89.7 /100\n\n...\n\nBusiness model Manufacturing\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $100–250M Last recorded · 2026\nHeadcount 100–500 Current team size"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/",
+    "title": "AI Weather Forecasts & Atmospheric Data | WindBorne Systems",
+    "excerpts": [
+     "Resources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\nTurn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\n...\n\nWindBorne designs, builds, and operates the only technology that captures atmospheric profiles everywhere. Each balloon controls its altitude and flies autonomously for weeks.\n\n...\n\nWindBorne is proud of the breadth of our partnerships, which span from United States and international governments, to the private sector, to world-renowned philanthropic organizations.\n\n...\n\n* Federal contract · 2026 $48.7M Contract ceiling for commercial atmospheric observations through 2033, supporting Air Force forecasting and mission planning."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/careers",
+    "title": "Careers | WindBorne Systems",
+    "excerpts": [
+     "Resources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\n...\n\n* Sign in\n* Contact us\nThe WindBorne team preparing a weather balloon beside a launch rig on a rocky beach\n\nHelp us build weather’s next frontier\n\nView open roles\n\nWhy WindBorne?\n\n...\n\nJohn Dean, Founder & CEO\n\nJohn Dean\n\nFounder & CEO\nDr. Andrey Sushko, Founder & CTO\n\nDr. Andrey Sushko\n\nFounder & CTO\nKai Marshland, Founder & CPO\n\nKai Marshland\n\nFounder & CPO\n\n...\n\nOur full-time employee benefits include a 401(k), health, dental, and vision insurance, unlimited PTO, stock options, and office food and beverages.\n\nThe atmosphere won’t wait. Neither should you.\n\nSee current openings\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA."
+    ]
+   },
+   {
+    "url": "http://brex.com/resources/customer/windborne-systems",
+    "title": "How WindBorne Systems scales a global weather balloon network on Brex",
+    "excerpts": [
+     "Windborne hero\n\nHow WindBorne Systems is scaling a global weather balloon network on Brex Numeral\n\nTable of contents\nTable of contents\n* About WindBorne Systems\n* Challenges\n* Solution\n* Impact\nIndustry Weather Intelligence\nCompany size 75 employees\nBrex products used Corporate cards , Bill payments , Vendor management , Business banking\nCTA\n\nGrow your cash with Brex.\n\nGet started for free\n\nAbout WindBorne Systems\n\nClosing the weather data gap, one balloon at a time\n\nWindBorne Systems builds and deploys stratospheric weather balloons that stay aloft for 12 to 15 days, collecting atmospheric data over oceans and other regions that traditional ground stations can never reach. Founded in 2019 by four Stanford alumni, the Redwood City-based company now tracks approximately 335\n\n...\n\nNamed one of Time's Best Inventions of 2025, WindBorne sells its high-frequency data to governments, hedge funds, and energy traders who rely on forecasts that update every 20 minutes.\n\nChallenges"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/314957-53",
+    "title": "WindBorne Systems 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Data Transparency\n\nWindBorne Systems Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2019\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 96\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $37M\n\n* Investors\n\n* 16\n\nWindBorne Systems General Information\n\nDescription\n\nDeveloper of a weather forecasting platform designed to help humanity adapt to climate change.\n\n...\n\nweather researchers, and weather-sensitive organizations to access detailed atmospheric data and make more informed operational decisions.\n\nContact Information\n\nWebsite\n\nwww.windbornesystems.com\nOwnership"
+    ]
+   },
+   {
+    "url": "https://www.bizjournals.com/sanfrancisco/news/2026/11/05/windborne-systems-funding-contract-hq.html",
+    "title": "Balloon maker WindBorne talks Redwood City HQ and Air Force deal - San Francisco Business Times",
+    "excerpts": [
+     "San Francisco Business Times\nSelect a City\nSan Francisco Business Times\nSan Francisco Structures 2026 See inside the city's commercial real estate scene\n* Latest News\n* Lists and Public Records\n\n...\n\n* Technology\n\nWeather balloon maker WindBorne soars with Redwood City HQ and $49 million Air Force deal\n\n81A7667 25 10 24 Windborne JulioDuffooPhotography expand\nWindBorne Systems manufactures smart weather balloons in Redwood City WindBorne Systems\nJosh Marcus\nBy Josh Marcus – Staff Reporter, San Francisco Business Times\nNov 5, 2026\nUpdated Nov 5, 2026 6:24am PST\nPreview this article 1 min\nThe new digs are an eightfold increase in size over its previous Bay Area location.\n\nRelated Articles\n\n* \n\nDrone maker moves into new HQ near its factory\n\nDrone maker moves into new HQ near its factory\n* \n\nWaymo co-CEO talks about what drives her company"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/windborne-systems",
+    "title": "WindBorne - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "WindBorne's technology and services aim to improve the accuracy of weather predictions and serve sectors such as energy trading and utilities. It was founded in 2019 and is based in Redwood City, California.\n\nHeadquarters Location\n\n1600 Bridge Parkway\nRedwood City, California, 94065,\nUnited States\n207-385-6024\nLoading...\n\n...\n\nAug 8, 2026\nWindBorne raises $37m to expand global weather intelligence infrastructure\nLearn more by requesting a demo\n\nWindBorne Frequently Asked Questions (FAQ)\n\n* When was WindBorne founded?\nWindBorne was founded in 2019.\n* Where is WindBorne's headquarters?\nWindBorne's headquarters is located at 1600 Bridge Parkway, Redwood City.\n* What is WindBorne's latest funding round?\nWindBorne's latest funding round is Series B.\n* How much did WindBorne raise?\nWindBorne raised a total of $69.32M."
+    ]
+   },
+   {
+    "url": "https://www.sbir.gov/portfolio/1615625",
+    "title": "WindBorne Systems Inc.",
+    "excerpts": [
+     "Portfolio Data\nIcon: back arrow Back to Company Search\n\nWINDBORNE SYSTEMS INC.\n\nAddress\n\n809 San Antonio Rd Ste 8 Palo Alto, CA, 94303-4626 USA\nView website\nUEI: EBXXJ9V4JMK9\nNumber of Employees: 14\nHUBZone Owned: No\nWoman Owned: No\nSocially and Economically Disadvantaged: No\n\nSBIR/STTR Involvement\n\nYear of first award: 2020\n3\nPhase I Awards\n2\nPhase II Awards\n66.67%\nConversion Rate\n$352,928\nPhase I Dollars\n$2,637,468\nPhase II Dollars\n$2,990,396\nTotal Awarded\n\nAwards\n\nUp to 10 of the most recent awards are being displayed. To view all of this company's awards, visit the Award Data search page.\nSeal of the Agency: DOD\n\nExpanding Performant Deep Learning NWP Models from Medium-Range to Subseasonal Forecasts\n\nAmount: $231,171 Topic: N241-054\nWindBorne Systems Inc. has developed and deployed WindBorne WeatherMesh, the most accurate AI-based weather model in the world based on current benchmarks."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f8c84fe06e4c44b9bd52338e911af022"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Lumilens",
+  "website": "https://lumilens.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lumilens",
+   "website": "https://lumilens.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.495,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9968219836587323,
+     "canada": 0.0002677244518836105,
+     "united_kingdom": 0.0001055863211540169,
+     "germany": 7.123027039533109e-05,
+     "france": 6.404659365563545e-05,
+     "netherlands": 7.096258511054337e-05,
+     "israel": 0.0012550212937191343,
+     "india": 0.00010066502116133101,
+     "australia": 3.3731745231632825e-05,
+     "singapore": 4.4468531465137085e-05,
+     "other": 0.0004275251249219131,
+     "unknown": 0.0007370544025690909
+    },
+    "confidence": 0.9965330730822535
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.002019306265095438,
+     "51_200": 0.5981541028367781,
+     "201_1000": 0.34359387759360904,
+     "1001_plus": 0.0023946866576617896,
+     "unknown": 0.05383802664685556
+    },
+    "confidence": 0.4976926285459725
+   }
+  },
+  "usage": {
+   "input_tokens": 2789,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/lumilens",
+    "title": "Lumilens | LinkedIn",
+    "excerpts": [
+     "San Jose, California 17,479 followers\n\nThe Connectivity Platform for AI\n\nSee jobs Follow\n* View all 164 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nLumilens is the connectivity platform for AI infrastructure, delivering scale-up and scale-out optical interconnect solutions designed for the performance, power, and bandwidth demands of next-generation AI workloads.\n\n...\n\nWebsite https://www.lumilens.com/\nExternal link for Lumilens\nIndustry Computer Networking Products\nCompany size 201-500 employees\nHeadquarters San Jose, California\nType Privately Held\nFounded 2024\nSpecialties Photonics, System-level design, AI, Manufacturing, Optical networks, Data centers, and Hyperscalers\n\nLocations\n\n* Primary\n2570 N 1st St\nSuite 300\nSan Jose, California 95131, US"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/lumilens",
+    "title": "Lumilens — Unicorn company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nOptical interconnects for AI data centers\nSan Jose, United States Founded 2024 Semiconductors\n\nAbout Lumilens\n\n...\n\nIt addresses a growing bottleneck in AI infrastructure: as hyperscalers link hundreds of thousands of GPUs into single training and inference systems, the copper links and legacy optics that connect them limit bandwidth, power efficiency and how many processors can operate together as one computer.\nThe company's portfolio covers both networks inside an AI data center.\n\n...\n\nIts first scale-out product has entered production deployment at a large hyperscale customer.\nLumilens was founded in early 2024 by Ankur Singla, a repeat founder who serves as chief executive,\n\n...\n\nEmployees 141\nOpen positions 88\nDealroom signal 93.9 /100\nIndustry Semiconductors\nSector Verified Unicorns and $1B Exits, Photonics Tech, Silicon Photonics, AI Computing Infrastructure"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/686155-15",
+    "title": "Lumilens 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2024\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 108\nEmployees\n\n* Latest Deal Type\n\n* Series C\n\n* Latest Deal Amount\n\n* $700M\n\n* Investors\n\n* 24\n\nLumilens General Information\n\nDescription\n\nDeveloper of photonic interconnects designed for scaling AI compute infrastructure. The company's technology uses in-house developed silicon photonics and automated manufacturing to enable cluster-to-cluster and direct GPU-to-GPU architectures, providing AI providers with increased Graphics Processing Unit connection density and infrastructure scalability."
+    ]
+   },
+   {
+    "url": "https://lumilens.com/company",
+    "title": "Company",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nAbout Us\n\nOur mission:\n\nRapidly innovate in photonics and connectivity to enable the massive scaling of AI infrastructure.\n\nOur story\n\nAt Lumilens, our team has spent decades designing the optical and silicon platforms that defined how data moved across the cloud and the Internet. But as AI workloads have exploded, electrical and legacy optical interconnects have reached their limits.\nSo, we set out to build a new, photonics-based foundation for AI infrastructure and data centers.  For both scale out and scale up architectures."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/lumilens",
+    "title": "Lumilens company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nLumilens\nSave\n\nLumilens\n\nSave\nOptical interconnects for AI data centers.\nHQ location\nSan Jose, United States\nWebsite\nlumilens.com\nLaunch date\n2024\nEmployees\n51-200people\nEnterprise value\n$5.5b\n\n...\n\nbandwidth, power efficiency and how many processors can operate together as one computer.\nThe company's portfolio covers both networks inside an AI data center. For scale-out fabrics, which connect racks and rows of servers, it builds pluggable optical transceivers at 800G, 1.6T and higher speeds that replace copper links and carry more data at lower power.\n\n...\n\nIts first scale-out product has entered production deployment at a large hyperscale customer.\nLumilens was founded in early 2024 by Ankur Singla, a repeat founder who serves as chief executive,"
+    ]
+   },
+   {
+    "url": "http://www.redpoint.com/companies/lumilens",
+    "title": "Lumilens | Redpoint Ventures",
+    "excerpts": [
+     "Redpoint\n* Companies\n* Team\n* Content Hub\n* Companies\n* Team\n* Content Hub\n* InfraRed\n* Careers\n© 2026 - Redpoint Ventures, all rights reserved\n   \nBack\nLumilens\nLumilens\nLumilens is an optical connectivity company building the interconnect engines that link GPUs together inside AI clusters. The company spans the full stack — silicon photonics, mixed-signal ICs, lasers, packaging, and manufacturing — starting with pluggable transceivers and building toward next-generation NPO and CPO architectures as scale-up connectivity moves from copper to optical.\nWe first partnered for their Series C in 2026.\nFounders Ankur Singla, Ritesh Kapahi, Samuel Liu\nLocation San Francisco, CA\nWebsite lumilens.com\nStage Invested Series C or Later\nLeads Sai Senthilkumar Scott Raney Adil Bhatia Tanya Jomaa\n\nJoin the Redpoint network\n\nSubmit\n© 2026 - Redpoint Ventures, all rights reserved"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/lumilens/5000578506",
+    "title": "Lumilens - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for Lumilens\n\nLumilens\n\nManufacturing · California, United States · 51-200 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n2570 N 1st St Ste 300, San Jose, Califor...\n\nWebsite\n\nwww.lumilens.com\n\nRevenue\n\n$27.2 Million\n\n...\n\nLumilens is a photonics technology company founded in 2024 and headquartered in Belmont, California, specializing in high-performance photonic interconnect solutions for AI data center infrastructure and high-performance computing applications. The company builds next-generation photonics products that"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/news-insights/lumilens-emerges-with-900m-in-funding",
+    "title": "Lumilens emerges with $900M+ in Funding",
+    "excerpts": [
+     "* Raised more than $700 million in its latest financing, bringing total funding to over $900 million at a valuation of $5.51 billion\n‍\nSAN JOSE, Calif. — August 6, 2026 — Lumilens , the connectivity platform for AI infrastructure, today emerged from stealth, having been founded to solve the growing networking bottlenecks limiting AI scale. In just two years after its founding, the company is commercially shipping its first product into production AI data centers under a multi-billion-dollar customer agreement, and announced more than $700 million in new funding co-led by Atreides Management , Bain Capital Ventures , Meritech , Seligman Ventures and Spark Capital , with participation from Addition , AICONIC VENTURES , Alkeon , Harbourvest , J.P. Morgan Private Capital , Mayfield , MVP Ventures , Qualcomm Ventures , Peak XV, Redpoint Ventures , Seifdune and other top-tier investors."
+    ]
+   },
+   {
+    "url": "http://lumilens.com/",
+    "title": "Home Main",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Insights\nJoin Us Blog\n\nConnectivity Platform for AI\n\nLumilens provides next-gen photonic interconnects for massively scaling out – and scaling up – AI compute infrastructure.\nLearn More\n\nSelected by top-tier customers & investors\n\nPress release\n\nLumilens emerges with $900M+ in Funding\n\nNow shipping optical interconnect products into production hyperscaler AI data centers under a multi-billion-dollar customer agreement.\nRead more\nBlog\n\n...\n\nLumilens = the next-gen of photonic interconnects\n\nWe are rapidly changing how the world’s largest AI providers can use photonics to massively scale their AI infrastructure.\n\n...\n\nLumilens owns its process recipes, automation, test equipment design, and MES — resulting in very high-volume manufacturing and quality.\n\nWhy Lumilens is different"
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/0000du6/lumilens",
+    "title": "Lumilens company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "Operating\nOwnership category enum\nHeadcount range band\n101–250\nakta.pro rank int\nHeadquarters San Jose, United States\nHQ city string\nSan Jose\nHQ country string\nUnited States\nHQ region string\n\n...\n\nIts in-house silicon photonics and AI-optimized manufacturing target next-generation 800G/1.6T optical transceivers.\n* Company type Private\n* Founded 2024\n* Headquarters San Jose, United States\n* Headcount 101–250\n* GTM type B2B\n* Offering Hardware or Manufacturing\n\n...\n\nLumilens is a private, venture-backed company founded in 2024 that designs and manufactures silicon photonics-based photonic interconnects for AI data center infrastructure, headquartered in San Jose, California, with operations in the United States and India/APAC.\n\n...\n\nShow more\n\nLumilens firmographics\n\nFirmographics\nName Lumilens Legal name Lumilens Inc. Website https://lumilens.com Company type Private Founded year 2024 Operating status Operating Headcount range 101–250 employees Short description Lumilens is a private, venture-backed silicon photonics company that designs photonic interconnects (pluggable, near-packaged, and co-packaged optics) for AI hyperscalers and data center operators, enabling scale-out and scale-up GPU cluster architectures."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8c128348ebe5cc98f9f0b8fd3b0a5796"
+ }
+}

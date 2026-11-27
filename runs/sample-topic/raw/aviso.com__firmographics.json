@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Aviso AI",
+  "website": "https://aviso.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviso AI",
+   "website": "https://aviso.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.504,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9898958363042353,
+     "canada": 0.0026907655660845325,
+     "united_kingdom": 0.00036902583903171735,
+     "germany": 0.0001994494389758582,
+     "france": 0.00011536402688757728,
+     "netherlands": 0.00014073830933522023,
+     "israel": 0.001106185754679744,
+     "india": 0.0018491773659953174,
+     "australia": 9.83210054149204e-05,
+     "singapore": 0.0001215111273215019,
+     "other": 0.0017634425966754977,
+     "unknown": 0.0016501826653630802
+    },
+    "confidence": 0.9889772759682567
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0004019546573510551,
+     "51_200": 0.0031644975554817613,
+     "201_1000": 0.960830863334531,
+     "1001_plus": 0.00048734135518394575,
+     "unknown": 0.03511534309745212
+    },
+    "confidence": 0.9510385791681638
+   }
+  },
+  "usage": {
+   "input_tokens": 3154,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/3713385",
+    "title": "Aviso AI | LinkedIn",
+    "excerpts": [
+     "One Agentic AI platform to help modern GTM teams predict revenue, guide sellers, and simplify every revenue action.\n\nFollow\n* View all 391 employees\n* Report this company\n\nAbout us\n\n...\n\nRecognized by IDC, Gartner, Forrester, and G2. Learn more at www.aviso.com.\nWebsite http://www.aviso.com\nExternal link for Aviso AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Redwood City, CA\nType Privately Held\nFounded 2014\nSpecialties Sales Forecasting, Revenue Forecasting, Predictive Analytics, Opportunity Management, Pipeline Management, Artificial Intelligence, Revenue Management, Sales Analytics, Pipeline Inspection, Deal Inspection, Pipeline Analytics, Sales Intelligence, Conversational Intelligence, CRM\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n805 Veterans Blvd.\n300"
+    ]
+   },
+   {
+    "url": "https://gtmtechindex.com/vendors/aviso",
+    "title": "Aviso: capabilities and pricing | GTM Tech Index",
+    "excerpts": [
+     "Pricing is a custom proposal built from the modules a team selects, and Aviso offers to buy out existing vendor contracts and migrates data for free. Aviso says more than 450 revenue teams use it, including Honeywell, New Relic, Elastic, Armis and RingCentral, and it completes an annual SOC 2 Type II audit.\nLast Verified November 16, 2026\nSomething changed? Send us the source Compare Aviso with other vendors\nFounded\n2012\nHeadquarters\nRedwood City, California, United States\nWebsite\nwww.aviso.com\nCategories\nrevenue-intelligence, conversation-intelligence, sales-engagement\nAssessment\n\nCapability Axes\n\nCapability grades\n\n17 of 17 axes rated · 9 graded A or B\nAI Capability\nAI Centrality AI Centrality Whether AI is the product or a feature veneer. The removal test: peel the AI label off, and does anything sellable remain?\n\n...\n\nVendor Published\nAviso prices each deal as a custom proposal. Its pricing page groups the platform into Forecasting Core, Conversation Intelligence, Agentic AI, Relationship and Activity"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/aviso-inc",
+    "title": "Aviso AI | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Create an account\n\nAviso AI\n\nSoftware Development\n\nRedwood City, CA46,773 followers\n\nAviso is an all-in-one revenue intelligence and operations platform and an AI single pane of glass for modern GTM teams.\n\nSee jobs Follow\n* Discover all 312 employees\n* Report this company\n\nAbout us\n\nAviso is the end-to-end AI-powered Revenue Operating System that helps GTM teams deliver 98%+ accurate forecasts, predict future pipeline, and help sellers deliver more value.\n\n...\n\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Redwood City, CA\nType Privately Held\nFounded 2014\n\n...\n\nRevenue Operations & Intelligence Platform | Aviso AI\n\nRevenue Management Software\n\nNo more next content\n\nLocations\n\n* Primary\n805 Veterans Blvd.\n300\nRedwood City, CA 94063, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/about?36899f92_page=4",
+    "title": "About Us | What is Aviso AI? Who are we? | Aviso AI",
+    "excerpts": [
+     "title: \"About Us | What is Aviso AI? Who are we? | Aviso AI\" description: Aviso AI is the only Revenue Intelligence System guided as a single pane of glass for sales, go-to-market, revenue operations teams to find their revenue True North. published: \"Nov 9, 2026, 7:36 AM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nABOUT US\n\nCreate your best future with AI\n\nTrusted by Enterprises and High-Growth Revenue Teams\n\nNot Just Another AI Company. This is Our Story.\n\nWe didn’t set out to build just another AI company.\nWe set out to build an AI-guided future for GTM teams—a future where AI isn’t just a tool, but a partner that works alongside you, evolves with you, and guides you through every step, signal, and shift.\nIn our everyday lives, we rely on systems of guidance: Uber helps us reach our destinations effortlessly. Waze gets us there faster. Tesla offers hands-free driving."
+    ]
+   },
+   {
+    "url": "https://bestsoftwarereviewed.com/company/aviso",
+    "title": "Aviso: Company Profile, Funding, Investors, People & Products | Best Software Reviewed",
+    "excerpts": [
+     "Company profile\nFounded 2012 Redwood City 251-500 employees $46M raised\nVisit aviso.com ↗\n\nAviso company profile\n\nAviso is a software company, founded in 2012, headquartered in Redwood City, with 251-500 employees. It has raised $46M in total, most recently a Series B round (Jun 2019). It makes Aviso.\nAbout Financials People Acquisitions\n$46M Total funding\n0 Funding rounds\n5 Investors\n0 Lead investors\n0 Acquisitions\n0 Employee profiles\n0 Board & advisors\n251-500 Employees\n\nAbout\n\nCompany type For profit\nIPO status Private\nFounded 2012\nHeadquarters Redwood City\nEmployees 251-500\nLast funding type Series B · Jun 2019\nWebsite aviso.com ↗\nLinkedIn ↗\n\nFinancials\n\n...\n\nNo employee profiles yet.\n\nBoard member and advisor profiles\n\nNo board members or advisors listed yet.\n\nAcquisitions\n\nNo acquisitions by Aviso have been reported.\nUpdated Nov 16, 2026"
+    ]
+   },
+   {
+    "url": "https://about.linkedin.com/company/aviso-inc",
+    "title": "Aviso AI | LinkedIn",
+    "excerpts": [
+     "Redwood City, CA 67,259 followers\n\nOne Agentic AI platform to help modern GTM teams predict revenue, guide sellers, and simplify every revenue action.\n\nFollow\n* View all 391 employees\n\n...\n\nTrusted by Lenovo, NetApp, BMC, RingCentral, to achieve up to 98%+ forecast accuracy, 20% higher win rates, and 20 hours saved per rep per week. Recognized by IDC, Gartner, Forrester, and G2. Learn more at www.aviso.com.\nWebsite http://www.aviso.com\nExternal link for Aviso AI\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Redwood City, CA\nType Privately Held\nFounded 2014\nSpecialties Sales Forecasting, Revenue Forecasting, Predictive Analytics, Opportunity Management, Pipeline Management, Artificial Intelligence, Revenue Management, Sales Analytics, Pipeline\n\n...\n\nRedwood City, CA 94063, US\nGet directions\n* Flat No. 101\n\"Wings\", 8-3-960/6/2\nHyderabad,, Srinagar Colony, IN\nGet directions"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/agentic-ai-platform",
+    "title": "Best Agentic AI Platform for RevOps: Automate Revenue | Aviso AI",
+    "excerpts": [
+     "title: \"Best Agentic AI Platform for RevOps: Automate Revenue | Aviso AI\" description: \"Deploy autonomous agents and workflows to qualify leads, accelerate deals, and reach 98%+ forecast accuracy with a no-code studio and 30+ GTM workflows.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nAVISO AGENTIC AI\n\nAgentic Workforce that Gets Your Job Done\n\nDeploy autonomous agents and workflows that continuously diagnose revenue, auto-correct pipeline leaks, and convert CRM data into 98%+ forecast precision, faster conversions and leaner execution.\n\n...\n\nInbound SDR Avatar\nI qualify inbound leads 24/7 from web forms, signals, and CRM, and suggest next-best actions\n[Watch Demo]\nProspecting\nOutbound SDR Avatar\nI convert outbound clicks into qualified conversations, gauge prospect intent, answer queries, and book meetings\n[Watch Demo]\nDeal Execution\nSales Engineer Avatar"
+    ]
+   },
+   {
+    "url": "https://www.newsprint.com/companies/aviso",
+    "title": "Aviso: what it sells, price and AI features",
+    "excerpts": [
+     "We record 4 dated launches and events for it. The latest is dated April 24, 2026.\nUpdated Nov. 11, 2026 . Launches and events from Aug. 6, 2025 to April 24, 2026.\nAviso sells \"One Agentic AI Platform for Modern GTM Teams to Predict, Guide, and Simplify Every Revenue Action.\" It forecasts revenue, scores pipeline health and deals, and runs a library of more than 50 task agents and role-based AI Avatars. Revenue operations teams build custom agents in a no-code studio. MIKI is its AI chief of staff for revenue leaders. More than 450 revenue teams use it.\n\n...\n\nAviso sells \"One Agentic AI Platform for Modern GTM Teams to Predict, Guide, and Simplify Every Revenue Action.\" It forecasts revenue, scores pipeline health and deals, and runs a library of more than 50 task agents and role-based AI Avatars.\n\n...\n\nLaunch, Aug. 6, 2025 . Aviso introduced its agentic AI for sales execution: an AI Brain with persistent memory that orchestrates AI Revenue Avatars, role-specific workflows and background task agents across prospecting, pipeline, forecasting and renewals."
+    ]
+   },
+   {
+    "url": "http://www.aviso.com/compliance",
+    "title": "Compliance - GDPR & SOC2 | Aviso AI",
+    "excerpts": [
+     "title: \"Compliance - GDPR & SOC2 | Aviso AI\" description: Aviso AI is committed to GDPR and SOC 2 in protecting personal data in compliance with the highest standards of privacy and security. published: \"Nov 9, 2026, 7:36 AM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\n\nCompliance\n\nAviso is committed to the highest levels of enterprise-grade security, industry specific regulatory compliance, data privacy and protection, and certification requirements\nGDPR Compliance\nSOC 2 Compliance\n\nAviso’s Commitment to GDPR\n\nWe have completed the internal self-assessment and compliance review as applicable to the GDPR regulation and implemented new controls around data privacy and protection.\n\n...\n\nforth in AICPA TSP Section 100, Trust Services Principles and Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy (applicable trust services criteria)."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/press/aviso-newcom-partnership",
+    "title": "Aviso Partners with NEWCOM to Expand Access to its AI-powered revenue Execution Platform | Aviso PR",
+    "excerpts": [
+     "integrator, to expand access to its AI-powered revenue execution platform for public safety and enterprise markets. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to All News\n\nAviso Partners with NEWCOM to Expand Access to its AI-powered revenue Execution Platform\n\nREDWOOD CITY, CA,\n\nMar 11, 2026\n\nREDWOOD CITY, CA, March 11, 2026 – NEWCOM, a technology solution provider and systems integrator, signed on as an authorized channel partner of Aviso, the world’s leading autonomous revenue execution platform.\nThrough this partnership, NEWCOM will expand its access to the Agentic AI-powered revenue intelligence platform that helps modern GTM teams streamline revenue execution and boost seller productivity.\n\n...\n\nTo date, Aviso’s AI has generated more than 605 billion insights, analyzed over $1 trillion in sales pipeline data, and supported its customers in winning more than $1.5 trillion in deals."
+    ]
+   }
+  ],
+  "decision_id": "decisions_639b7dcd3215200991a02a702ac31ac3"
+ }
+}

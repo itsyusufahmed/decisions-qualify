@@ -1,0 +1,130 @@
+{
+ "icp": "hipaa-gap-stage2-customers",
+ "floor": 0.8,
+ "run_date": "2026-11-27",
+ "companies_in": 1742,
+ "requests_ok": 1742,
+ "companies_with_request_errors": 0,
+ "fit": 748,
+ "review": 506,
+ "dropped": 488,
+ "auto_decided": 1236,
+ "auto_decided_share": 0.71,
+ "dropped_at_gate_first_failing": {
+  "sells_to_industry": 488
+ },
+ "gate_failed_any": {
+  "sells_to_industry": 488
+ },
+ "dropped_no_trigger": 0,
+ "gate_unknown": {
+  "sells_to_industry": 506
+ },
+ "trigger_unknown": {},
+ "trigger_fired": {},
+ "review_reasons": {
+  "unknown:sells_to_industry": 506
+ },
+ "cost_usd": 1.742,
+ "cost_per_1000_companies_usd": 1.0,
+ "wall_clock_s": 193.9,
+ "latency_per_company_s": {
+  "median": 0.53,
+  "p95": 0.74
+ },
+ "citations_per_company": {
+  "median": 10.0,
+  "min": 0,
+  "max": 10
+ },
+ "input_tokens_per_company_mean": 3223,
+ "gates": [
+  "sells_to_industry"
+ ],
+ "triggers": [],
+ "soft": [
+  "names_enterprise_customers",
+  "names_customers_publicly"
+ ],
+ "soft_score_among_fit": {
+  "mean": 0.702,
+  "min": 0.017,
+  "max": 1.0
+ },
+ "by": {
+  "pull_employee_band": [
+   {
+    "value": "201-350",
+    "companies_in": 670,
+    "dropped_at_gate_first_failing": {
+     "sells_to_industry": 204
+    },
+    "dropped_no_trigger": 0,
+    "review": 196,
+    "fit": 270,
+    "dropped": 204,
+    "auto_decided_share": 0.707,
+    "gate_failed_any": {
+     "sells_to_industry": 204
+    },
+    "gate_unknown": {
+     "sells_to_industry": 196
+    }
+   },
+   {
+    "value": "351-500",
+    "companies_in": 292,
+    "dropped_at_gate_first_failing": {
+     "sells_to_industry": 84
+    },
+    "dropped_no_trigger": 0,
+    "review": 84,
+    "fit": 124,
+    "dropped": 84,
+    "auto_decided_share": 0.712,
+    "gate_failed_any": {
+     "sells_to_industry": 84
+    },
+    "gate_unknown": {
+     "sells_to_industry": 84
+    }
+   },
+   {
+    "value": "501-1000",
+    "companies_in": 398,
+    "dropped_at_gate_first_failing": {
+     "sells_to_industry": 103
+    },
+    "dropped_no_trigger": 0,
+    "review": 121,
+    "fit": 174,
+    "dropped": 103,
+    "auto_decided_share": 0.696,
+    "gate_failed_any": {
+     "sells_to_industry": 103
+    },
+    "gate_unknown": {
+     "sells_to_industry": 121
+    }
+   },
+   {
+    "value": "1001-5000",
+    "companies_in": 382,
+    "dropped_at_gate_first_failing": {
+     "sells_to_industry": 97
+    },
+    "dropped_no_trigger": 0,
+    "review": 105,
+    "fit": 180,
+    "dropped": 97,
+    "auto_decided_share": 0.725,
+    "gate_failed_any": {
+     "sells_to_industry": 97
+    },
+    "gate_unknown": {
+     "sells_to_industry": 105
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "CyberCube",
+  "website": "https://cybcube.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CyberCube",
+   "website": "https://cybcube.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.517,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9975361692511365,
+     "canada": 0.00032047341522749225,
+     "united_kingdom": 0.00028290203911905963,
+     "germany": 4.539968289813418e-05,
+     "france": 4.82156606055612e-05,
+     "netherlands": 6.056608377514936e-05,
+     "israel": 0.00011995436454318809,
+     "india": 3.8443644108778986e-05,
+     "australia": 2.9925238976261132e-05,
+     "singapore": 3.219945960515269e-05,
+     "other": 0.0008131308666779384,
+     "unknown": 0.0006726202933265825
+    },
+    "confidence": 0.9973121846376035
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0008910940287763936,
+     "51_200": 0.9760641687941568,
+     "201_1000": 0.00240289274022725,
+     "1001_plus": 0.00028197785499095487,
+     "unknown": 0.020359866581848476
+    },
+    "confidence": 0.9700802109926959
+   }
+  },
+  "usage": {
+   "input_tokens": 5060,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/18514105",
+    "title": "CyberCube | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nCyberCube’s cover photo\n\nCyberCube\n\nSoftware Development\n\nSan Francisco, California 15,173 followers\n\nDelivering data-driven cyber risk analytics for the insurance industry\n\nSee jobs Follow\n* View all 114 employees\n* Report this company\n\nAbout us\n\nCyberCube is delivering the world’s leading cyber risk modeling and analytics. With best-in-class data access and advanced multi-disciplinary analytics, the company’s cloud-based platform helps insurance organizations quantify cyber risk to facilitate placing insurance, underwriting cyber risk and managing cyber risk aggregation. CyberCube’s enterprise intelligence layer provides insights on millions of companies globally and includes modeling on thousands of points of technology failure. The CyberCube platform was established in 2015 within Symantec and now operates as a standalone company exclusively focused on the insurance industry, with access to an unparalleled ecosystem of data partners. It is backed by Morgan Stanley Tactical Value, Forgepoint Capital, HSCM Bermuda, MTech Capital, individuals from Stone Point Capital and Scott G. Stephenson. For more information, please visit cybcube.com or email info@cybcube.com.\nWebsite cybcube.com\nExternal link for CyberCube\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2015\nSpecialties Cyber Insurance, Cybersecurity, Cyber Insurance Analytics, Insurance Analytics, Cyber Underwriting , Cyber Risk Modeling, Cyber Risk, Cyber Risk Management, Data Analytics, Insurance, Reinsurance, Data Modeling , Stochastic Modeling, Catastrophe Modeling, and Catastrophe Insurance\n\nLocations\n\n* Primary\n345 California St\n600\nSan Francisco, California 94104, US\nGet directions\n\nEmployees at CyberCube\n\n* ### Alberto Yépez\n* ### Suresh Kavan\n* ### Carly Cummings\n* ### Jon Laux\nSee all employees\n\nUpdates\n\n* \nCyberCube\n15,173 followers\n2d Edited"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/cybercube-analytics",
+    "title": "CyberCube | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nCyberCube’s cover photo\n\nCyberCube\n\nSoftware Development\n\nSan Francisco, California 15,154 followers\n\nDelivering data-driven cyber risk analytics for the insurance industry\n\nSee jobs Follow\n* View all 114 employees\n* Report this company\n\nAbout us\n\nCyberCube is delivering the world’s leading cyber risk modeling and analytics. With best-in-class data access and advanced multi-disciplinary analytics, the company’s cloud-based platform helps insurance organizations quantify cyber risk to facilitate placing insurance, underwriting cyber risk and managing cyber risk aggregation. CyberCube’s enterprise intelligence layer provides insights on millions of companies globally and includes modeling on thousands of points of technology failure. The CyberCube platform was established in 2015 within Symantec and now operates as a standalone company exclusively focused on the insurance industry, with access to an unparalleled ecosystem of data partners.\n\n...\n\nUpdates\n\n* \nCyberCube reposted this\nDimaggio Rigby (CISMP)\n5mo Edited\n* Report this post\nOur partnership with CyberCube underscores our commitment to advancing Cyber (re)insurance initiatives within Asia. In response to the increasing maturity of the Cyber risk class, we are expanding our presence in key regions characterized by positive penetration forecasts. Watch this space !"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/228014-47",
+    "title": "CyberCube 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Service Providers\n* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nCyberCube Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2015\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 200\nEmployees\n\n* Latest Deal Type\n\n* M&A\n* (Upcoming)\n\n* Investors\n\n* 10\n\nCyberCube General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cybercube/__7T7VRF1X6YZf3lef87r9e4rniqYqPwysfUXmdzu5Nuc",
+    "title": "CyberCube - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website cybcube.com/\nSocial X\nEmail ID *****@cybcube.com\nKey Metrics\nFounded Year\n2016\nLocation\nSan Francisco, United States\nStage\nSeries D\nTotal Funding\n$280M in 5 rounds\nLatest Funding Round\nSeries D, Oct 02, 2025, $*****\nInvestors\nPlug and Play Tech Center & 8 more\nRanked\n33 rd among 435 active competitors\nEmployee Count\n119 as on Apr 30, 2026\nSimilar Companies\nComplyAdvantage & 866 more\nView CyberCube's full profile\n\nLegal entities associated with CyberCube"
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/cybercube",
+    "title": "CyberCube — Funding, Investors & Team | Seedtable",
+    "excerpts": [
+     "Seedtable\nSearch… ⌘K Companies Investors Rankings\n🌐 Set market\nSign In\nCyberCube logo\n\nCyberCube\n\nVerified by Seedtable Editors\n#12 San Francisco Data & Analytics of 546 #63 startup in San Francisco of 5,685 #221 startup in United States of 34,444 #2 in Analytics of 531\n🇺🇸 San Francisco , United States Data & Analytics · E-commerce · Cybersecurity · Fintech · Insurtech · SaaS & Cloud · Cloud Infrastructure · Technology    39views · 60d Updated 31 Aug 2026\nCyberCube builds cyber risk analytics for the insurance industry. Its software models the financial consequences of cyber events so insurers, reinsurers and brokers can underwrite, price and manage accumulation risk in a peril with almost no long-run loss history. The platform is sold as a set of role-specific products - Account Manager for underwriting individual risks, Portfolio Manager for accumulation modelling, Broking Manager for brokers, Exposure Manager for reinsurers, and CyberConnect. The company is based in San Francisco and is led by chief executive Chris Methven, who succeeded Pascal Millaire in February 2026.\n## What makes up this score See the full breakdown → Last funding amount 81 · 25% Funding recency 87 · 20% Total funding 69 · 15% Location 92 · 15% Investor backing 99 · 15% Team size and growth 50 · 10%\n82 Seedtable Score\n0\n0votes\nFollow\nSave to list\nMore\nFunding Stage Series C View latest round\nTotal Funding\n285.0M USD\nView funding history\nEst. Revenue $15M – $40M ↗ How we estimate this Employees 126 ↗ Founded 2015 ↗ View source\n\n...\n\n* SS SimonShreeve | Director Client Management | Director | Verified Sign in to view | — | \nFormer team (1)\n* Name | Title & tenure | Role | Email | Social | Save to list\n* PM PascalMillaire | Senior Advisor (CEO 2018-Feb 2026) Until 2026 | CEO | Verified Sign in to view | Sign in | \n\nOrg Chart\n\nHow CyberCube's leadership is structured — grouped by tier; the data doesn't record individual reporting lines\nBoard\nScottG. Stephenson AlbertoYepez · Forgepoint Capital RobertPetrie MikeFarrell · Spectrum Equity ClayMcCollum · Spectrum Equity AndrewSagon · Hudson Structured Capital Management\nCEO\nCM ChrisMethven CEO\nLeadership\nAK AshwinKashyap Founder\nTeam\nMV MichaelVarshavski Head of Operations\nRF RichardFord VP of Engineering\nBB BrittanyBaker VP of Solution Consulting\nJL JonLaux VP of Analytics\nSS SimonShreeve Director Client Management\n\n...\n\nIndustries (17)\n\nAnalytics Computer security Insurance Big data Software as a service (SaaS) Insurance Technology Cloud computing Software Data analysis Retail Cybersecurity Technology Finance Financial technology Cloud computing security\nPlug and Play\nCommerce\n\nDetails\n\nLast Funding Date 6 Oct 2025\nLast Funding Amount 180.0M USD\nStatus active\nData Source Seedtable Editors\nLegal Name CyberCube Analytics Inc.\nPatents Assigned 1\nHeadquarters Address 🇺🇸 58 Maiden Ln 3rd floor, San Francisco, CA 94108 Every location we hold for CyberCube\nCompany Email Sign in to view\nCompany Phone Sign in to view\n\nRanking over time"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/about",
+    "title": "About Us – CyberCube",
+    "excerpts": [
+     "About Us\nAbout Us Press Hub ESG Careers Leadership Team Contact\n\nAbout Us\n\nCyber risk quantification is our domain\nLearn more\n* Our Journey\n* Values\n* Culture\n\nWe deliver the world’s leading analytics to quantify cyber risk. Our financial cyber analytics improve the resilience of organizations and society.\n\n100+ Clients\n\n75% of the top 40 European and US cyber insurance carriers\n\nAM Best, S&P Global\n\n70% of the top ten reinsurance brokers\n\n50% of the top 20 reinsurance carriers\n\nS&P Global\n\nDriving exceptional outcomes for our clients\n\nSince its inception, CyberCube has been committed to transforming complex cyber threats into clear, actionable strategies, translating cyber risk into financial impact on businesses, markets and society as a whole. We are revolutionizing cyber risk quantification with the unmatched power of artificial intelligence (AI). As leaders in AI, we don’t just use the technology, we shape it. With CyberCube, you’re not just securing your present — you’re safeguarding your business's future with the ultimate fusion of AI innovation and cyber risk expertise in the insurance industry.\nOUR IMPACT 01\n\nUnlock capital for cyber risk to drive innovation\n\nOUR IMPACT 02\n\nTranslate cyber risk into financial impact for organizations\n\nOUR IMPACT 03\n\nEnable societal resilience to systemic risk\n\nJourney\n\nOur Journey\n\nJourney\n\nswipe\ndrag\n\n2015\n\nStarting as a division of Symantec, the global leader in cybersecurity, we developed and validated SaaS products for the cyber insurance industry with Pascal Millaire as General Manager.\nsymantec\n\n2018\n\nCyberCube launched as a standalone, independent VC-backed company in 2018. With a Series A capital raise backed by cybersecurity specialist VC, Forgepoint Capital, we opened our offices in San Francisco and London.\nforgepoint-capital\n\n2019\n\nWe raised Series B capital, led by Hudson Structured Capital Management (Bermuda) alongside MTech Capital and individuals from Stone Point Capital. We expanded our offices into Tallinn, Estonia.\nhudson-structured\n\n2022\n\nCyberCube gains additional growth capital from investment funds managed by Morgan Stanley Tactical Value. Office expansion continues in New York and Chicago.\nmorgan stanley logo\n\n2023\n\nCyberCube partnered with over 100 leading institutions, reflecting the impact of our financial analytics on improving the resilience of organizations and society. Clients include over two-thirds of the global cyber (re)insurance market, by premium.\nForesight NYC 2024 timeline\n\n2025\n\nIn 2025, Spectrum Equity joined some of CyberCube’s existing financial partners as a new cornerstone investor. With a $180+ million investment, Spectrum Equity is accelerating CyberCube’s global growth and fueling innovation across our end-to-end cyber risk analytics for the insurance industry.\nSpectrum_Logo-dark"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/about?sa=X",
+    "title": "About Us – CyberCube",
+    "excerpts": [
+     "About Us\nAbout Us Press Hub ESG Careers Leadership Team Contact\n\nAbout Us\n\nCyber risk quantification is our domain\nLearn more\n* Our Journey\n* Values\n* Culture\n\nWe deliver the world’s leading analytics to quantify cyber risk. Our financial cyber analytics improve the resilience of organizations and society.\n\n100+ Clients\n\n75% of the top 40 European and US cyber insurance carriers\n\nAM Best, S&P Global\n\n70% of the top ten reinsurance brokers\n\n50% of the top 20 reinsurance carriers\n\nS&P Global\n\nDriving exceptional outcomes for our clients\n\nSince its inception, CyberCube has been committed to transforming complex cyber threats into clear, actionable strategies, translating cyber risk into financial impact on businesses, markets and society as a whole. We are revolutionizing cyber risk quantification with the unmatched power of artificial intelligence (AI). As leaders in AI, we don’t just use the technology, we shape it. With CyberCube, you’re not just securing your present — you’re safeguarding your business's future with the ultimate fusion of AI innovation and cyber risk expertise in the insurance industry.\nOUR IMPACT 01\n\nUnlock capital for cyber risk to drive innovation\n\nOUR IMPACT 02\n\nTranslate cyber risk into financial impact for organizations\n\nOUR IMPACT 03\n\nEnable societal resilience to systemic risk\n\nJourney\n\nOur Journey\n\nJourney\n\nswipe\ndrag\n\n2015\n\n...\n\nCyberCube partnered with over 100 leading institutions, reflecting the impact of our financial analytics on improving the resilience of organizations and society. Clients include over two-thirds of the global cyber (re)insurance market, by premium.\nForesight NYC 2024 timeline\n\n2025\n\nIn 2025, Spectrum Equity joined some of CyberCube’s existing financial partners as a new cornerstone investor. With a $180+ million investment, Spectrum Equity is accelerating CyberCube’s global growth and fueling innovation across our end-to-end cyber risk analytics for the insurance industry.\nSpectrum_Logo-dark"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/cybercube-7619556",
+    "title": "CyberCube - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United States › CyberCube\nCyberCube logo\n\nCyberCube\n\nCyberCube delivers the world’s leading cyber risk analytics for the insurance industry. With best-in-class data access and advanced multi-disciplinary analytics, the company’s cloud-based platform helps insurance organizations quantify cyber risk to facilitate placing insurance, underwriting cyber risk and managing cyber risk aggregation. CyberCube’s enterprise intelligence layer provides insights on millions of companies globally and includes modeling on thousands of points of technology failure. The CyberCube platform was established in 2015 within Symantec and now operates as a standalone company exclusively focused on the insurance industry, with access to an unparalleled ecosystem of data partners. It is backed by Morgan Stanley Tactical Value, Forgepoint Capital, HSCM Bermuda, MTech Capital, individuals from Stone Point Capital and Scott G. Stephenson. For more information, please visit cybcube.com or email info@cybcube.com.\nDownload CyberCube Employee Directory\nGet CyberCube Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 150 Employees Found San Francisco, United States Founded 2015 10 Similar Companies\n150 Employees Found\n88% Email Coverage\n$10.0M Est Revenue\n1 Office HQ\n10 Similar Companies\nJul '26 Last Verified\nCompany Overview Email Format Technology Stack\n\nCyberCube Email Format\n\nThe widely used CyberCube email format is {first}{l}@cybcube.com (e.g. johns@cybcube.com), which is used 75% of the time.\n* {first}{l} | johns@cybcube.com | 75%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nCyberCube – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2015 2015\nEmployees\n51-200 employees [View all View all CyberCube employees]()\nHQ\n58 Maiden Ln, 3rd Floor, San Francisco, California 94108, US 58 Maiden Ln, 3rd Floor, San Francisco, California 94108, US\nContact Number\n[(415) 234-3599](tel:4152343599) [(415) 234-3599](tel:4152343599)\nWebsite\n[cybcube.com](cybcube.com/) [cybcube.com](cybcube.com/)\nKeywords\nData Analytics Insurance Data Modeling Cybersecurity Reinsurance Cyber Insurance Cyber Risk Cyber Risk Management Insurance Analytics Stochastic Modeling Catastrophe Modeling Catastrophe Insurance Cyber Insurance Analytics Cyber Underwriting Cyber Risk Modeling"
+    ]
+   },
+   {
+    "url": "https://insurtechlist.com/companies/cybercube/",
+    "title": "CYBERCUBE | InsurTech List",
+    "excerpts": [
+     "CYBERCUBE\n\nCyber risk analytics and modeling for the global insurance industry.\n\nAt a glance\n\n* Field | Value\n* Category | Specialty Solutions\n* Type | Solutions Provider\n* Region | NA\n* Headquarters | San Francisco, California, USA\n* Founded | 2018\n* Stage | Growth\n* Employees | 51-200\n* Funding | Series C+\n\nOverview\n\nCyberCube is the leading cyber risk analytics and modeling company for the global insurance industry. Originally established in 2015 as an internal initiative within Symantec, CyberCube launched as an independent company in 2018 with an exclusive focus on helping insurers, reinsurers, brokers, and MGAs quantify, price, and manage cyber risk.\nThe company's cloud-based analytics platform translates complex cyber threats into financial impact metrics, enabling clients to make better underwriting, pricing, and aggregation management decisions. CyberCube maps over 1 billion technology dependencies through its SPoF (Single Point of Failure) Intelligence framework to help clients model cyber catastrophe scenarios and manage portfolio accumulation risk.\nWith offices in San Francisco, London, Tallinn, New York, and Chicago, CyberCube serves 100+ clients globally, including 75% of the top 40 European and US cyber insurance carriers, 70% of top 10 reinsurance brokers, and 50% of top 20 reinsurance carriers. In 2026, the company expanded into Asian markets with broker partnerships and continues to grow its client base in Europe, North America, and beyond.\n\nSolutions\n\nAccount Manager\n\nScores and prices individual cyber risk accounts for underwriting by insurers, reinsurers, and MGAs.\nCategory: Cyber Risk Assessment Platforms\n\nBroking Manager\n\nHelps insurance brokers assess cyber risk and benchmark placements, including APAC-specific loss and incident data.\nCategory: Cyber Risk Assessment Platforms\n\nExposure Manager"
+    ]
+   },
+   {
+    "url": "https://craft.co/cybercube",
+    "title": "Cybercube Analytics Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Cybercube Analytics\n\nTotal Funding\n$35 M\n\nCybercube Analytics Summary\n\nCompany Summary\n\nOverview Cybercube Analytics is a SaaS technology company that provides cyber risk analytics solutions for the insurance sector. Its products include Single Point of Failure (SPoF) Intelligence, a software that manages risk accumulation; Account Manager, a system that allows users to make data-driven risk selection and pricing decisions; Portfolio Manager, a tool that uses data-driven solutions, etc. The company also provides threat intelligence, consulting, cybersecurity, and software engineering services.\nType Private\nStatus Active\nFounded 2015\nHQ San Francisco, CA, US | view all locations\nWebsite cybcube.com\nCybersecurity rating\nSectors * Technology\n* cloud services(SaaS)\n* cybersecurity\n* enterprise software\n* fraud detection\n* platform\n* Homepage\n* Linkedin\n* facebook\n* youtube\n* twitter\n\nTable of Contents\n\n* Key People\n* Operating Metrics\n* Locations\n* Competitors\n\nKey People\n\n* Pascal Millaire\n\nPascal Millaire, Chief Executive Officer and Director\n\n* Linkedin\n* Ashwin Kashyap\n\nAshwin Kashyap, Co-Founder and Chief Product Officer\n\n* Linkedin\n* Scott G. Stephenson\n\nScott G. Stephenson, Director\n\n* Linkedin\n* Chris Methven\n\nChris Methven, Chief Growth Officer\n\n* Linkedin\n* Jon Laux\n* Brittany Baker\n* and 8 others\n\nOperating Metrics View all\n\nCompanies Tracked\n7M\nMar, 2018\n\nLocations View all\n\n1 location detected\n\n* \n\nSan Francisco, CA HQ\n\nUnited States\n345 California St Ste 600\n\nCompetitors and Similar Companies\n\n* Kovrr Technology- Private\n* Cyberwrite Technology- Private\n* Majesco Technology- Subsidiary\n* Zix Technology- Subsidiary\nCompare competitors"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b53333c036e47c18706c76e8239437c6"
+ }
+}

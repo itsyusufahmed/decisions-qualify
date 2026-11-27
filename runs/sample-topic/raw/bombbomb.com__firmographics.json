@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "BombBomb",
+  "website": "https://bombbomb.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "BombBomb",
+   "website": "https://bombbomb.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.537,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9955797237164163,
+     "canada": 0.00029818450792278175,
+     "united_kingdom": 0.00025911784345263007,
+     "germany": 8.381742069170836e-05,
+     "france": 8.855577611985282e-05,
+     "netherlands": 0.00010302317915710885,
+     "israel": 0.00021600177100045256,
+     "india": 0.0001063233433863251,
+     "australia": 0.00011864093951006525,
+     "singapore": 8.44117125451659e-05,
+     "other": 0.001168278214148278,
+     "unknown": 0.0018939215756494264
+    },
+    "confidence": 0.9951778804179088
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0038479790022198485,
+     "51_200": 0.9669502113129995,
+     "201_1000": 0.0016749996257769226,
+     "1001_plus": 0.0003426409978040527,
+     "unknown": 0.027184169061199852
+    },
+    "confidence": 0.9586877641412495
+   }
+  },
+  "usage": {
+   "input_tokens": 2875,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/bombbomb",
+    "title": "BombBomb | LinkedIn",
+    "excerpts": [
+     "Denver, Colorado 14,003 followers\n\nAuthentically Intelligent Video Messaging\n\nFollow\n* View all 73 employees\n* Report this company\n\nAbout us\n\nBombBomb makes it easy to record, send, and track video messages. Connect with people on a human level. Share ideas, reduce meetings, and build better relationships. Put videos to work at scale by integrating BombBomb in your CRM or helpdesk. Founded in Colorado Springs, CO in 2006, BombBomb serves 40,000 customers across 43 countries.\nWebsite http://www.BombBomb.com\nExternal link for BombBomb\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Denver, Colorado\nType Privately Held\nFounded 2006\nSpecialties Video Email, Video Email Marketing, Email Marketing, Relationships Through Video, Building Relationships, Sales Productivity, Customer Retention, Lead Conversion, Sales, Business Devlopment, Video Prospecting, and Customer Success"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/1810547",
+    "title": "BombBomb | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nBombBomb’s cover photo\n\nBombBomb\n\nSoftware Development\n\nDenver, Colorado 14,011 followers\n\nAuthentically Intelligent Video Messaging\n\nFollow\n* Discover all 73 employees\n* Report this company\n\nAbout us\n\nBombBomb makes it easy to record, send, and track video messages. Connect with people on a human level. Share ideas, reduce meetings, and build better relationships. Put videos to work at scale by integrating BombBomb in your CRM or helpdesk. Founded in Colorado Springs, CO in 2006, BombBomb serves 40,000 customers across 43 countries.\nWebsite http://www.BombBomb.com\nExternal link for BombBomb\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Denver, Colorado\nType Privately Held\nFounded 2006"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/57973-78",
+    "title": "BombBomb 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2006\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 75\nEmployees\n\n* Latest Deal Type\n\n* Series A\n\n* Latest Deal Amount\n\n* $2.43M\n\n* Investors\n\n* 3\n\nBombBomb General Information\n\nDescription\n\nDeveloper of a video communication platform designed to simplify and optimize professional and business communication.\n\n...\n\nscores, custom forms, autoresponders, and drip campaigns, enabling sales, marketing, and customer support teams to improve business collaboration and relationships, increase engagement, and improve customer satisfaction.\n\nContact Information"
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/company",
+    "title": "About BombBomb | Video Messaging & Screen Recording Experts",
+    "excerpts": [
+     "\nVideo messaging that works where you work\n\nWe innovate async video solutions that drive results–anywhere and everywhere you work.\n\nOur values\nWoman smiling and waving behind BombBomb UI\nmission\n1\ncustomers\n45000\ncountries\n43\nfounded\n2006\n\nCompanies that love customers use BombBomb\n\nUWM\nFarmers Insurance\nASU\nAffinitiv\nBerkshire Hathaway\nFlagstar Bank\nFrame 28 | BombBomb\nFrame 28 1 | BombBomb\nFrame 28 2 | BombBomb\nFrame 28 3 | BombBomb\nFrame 76 | BombBomb\n\nOur values\n\nBe Curious\n\nActively seek to learn, explore, and understand. We ask questions, challenge assumptions, and stay open to new ideas that help us grow and innovate.\n\nDo More with Less\n\nApproach every challenge with resourcefulness.\n\n...\n\nEngage features a redesigned, intuitive interface, enterprise-grade security and permissions, faster performance, deeper analytics and our powerful new Copilot automation (available with Core + Copilot and Enterprise plans), which ensures your outreach consistently feels personal."
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/00021y9/bombbomb",
+    "title": "BombBomb company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "Operating status enum\nOperating\nOwnership category enum\nHeadcount range band\n51–100\nakta.pro rank int\nHeadquarters Colorado Springs, United States\nHQ city string\nColorado Springs\nHQ country string\n\n...\n\nBombBomb is a video messaging platform built around its core product, BombBomb Engage, which provides a comprehensive video engagement platform for business communication.\n\n...\n\n* Company type Private\n* Founded 2006\n* Headquarters Colorado Springs, United States\n* Headcount 51–100\n* GTM type B2B\n* Offering Software\n\n...\n\nBombBomb is a cloud-based asynchronous video messaging software company headquartered in Colorado Springs, Colorado, founded in 2006. Its flagship platform, BombBomb Engage, enables professionals to record personalized videos in the browser or via mobile apps and distribute them through email, CRM sequences, browser extensions, and SMS.\n\n...\n\nWebsite https://bombbomb.com Company type Private Founded year 2006 Operating status Operating Headcount range 51–100 employees Short description BombBomb is a cloud-based video messaging SaaS"
+    ]
+   },
+   {
+    "url": "https://www.bombbomb.com/about/",
+    "title": "About BombBomb | Video Messaging & Screen Recording Experts",
+    "excerpts": [
+     "\nVideo messaging that works where you work\n\nWe innovate async video solutions that drive results–anywhere and everywhere you work.\n\nOur values\nWoman smiling and waving behind BombBomb UI\nmission\n1\ncustomers\n45000\ncountries\n43\nfounded\n2006\n\nCompanies that love customers use BombBomb\n\nUWM\nFarmers Insurance\nASU\nAffinitiv\nBerkshire Hathaway\nFlagstar Bank\nFrame 28 | BombBomb\nFrame 28 1 | BombBomb\nFrame 28 2 | BombBomb\nFrame 28 3 | BombBomb\nFrame 76 | BombBomb\n\nOur values\n\nBe Curious\n\nActively seek to learn, explore, and understand. We ask questions, challenge assumptions, and stay open to new ideas that help us grow and innovate.\n\nDo More with Less\n\nApproach every challenge with resourcefulness. We maximize our impact through creativity, efficiency, and smart use of tools and time.\n\nBuild Relationships\n\nPut people first."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/bombbomb",
+    "title": "BombBomb — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "BombBomb is a saas company in COLORADO SPRINGS, United States, founded in 2006.\nMake every message count\nFollow\nSave\nShare Report data issue\nSaaS\nHeadquarters COLORADO SPRINGS, Colorado\nEmployees 51–200\nFounded 2006\nBusiness Model B2B\nWebsite bombbomb.com\n\nAbout\n\nBombBomb is a B2B video messaging and engagement platform founded in 2006 in Colorado Springs, Colorado, that enables sales, marketing, HR, and customer success teams to record, send, and track personalized video messages across email, text, and LinkedIn. Its platform — BombBomb Engage — offers video-on-demand, video editing, content management, analytics, custom branding, and AI-powered Copilot features with deep integrations into tools like Gmail, Outlook, Outreach, and Total Expert. Serving over 45,000 customers across 43 countries, BombBomb is recognized as an enterprise leader in"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/bombbomb",
+    "title": "BombBomb company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nBombBomb\nSave\n\nBombBomb\n\nSave\nBombBomb is a marketing platform where users can make, send, and track the results of traditional emails.\nHQ location\nColorado Springs, United States\nWebsite\nbombbomb.com\nLaunch date\nOct 2006\nEmployees\n51-200people\nEnterprise value\n$2—3m\nhttps://twitter.com/bombbomb https://www.facebook.com/bombbomb https://www.linkedin.com/company/bombbomb/ https://apps.apple.com/app/id449319652 https://play.google.com/store/apps/details?id=com.bombbomb.prod.android\n\n...\n\nOverview Similar companies Patents (1)\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Jan 2013 | * Reach | $500k | Early VC\n* May 2013 | * Reach\n\n...\n\nBombBomb is a video messaging platform designed to enhance business communication and personal connections."
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/pricing/",
+    "title": "BombBomb Pricing | Async Video Messaging",
+    "excerpts": [
+     "\nBuild trust at every step.\n\nWith personalized videos and smarter outreach, find the right plan to build buyer confidence from first hello to closing.\n\n...\n\n* Unlimited email sending, scheduling and templates\n* Email engagement tracking and deliverability tools\n* 3,500 contacts, unlimited lists and relationship insights\n\nEnterprise\n\n...\n\n* Email open & click tracking | Limited | Included | Included\n\n...\n\nCore is $36 and Pro is $56 per user, per month when billed annually, or $42 and $70 if you pay monthly. Enterprise pricing is custom, so we’ll build it around your team.\n\n...\n\nPro adds tools to do more with every relationship, including team video campaigns, email campaigns, contact management, integrations and reporting. Is there a free trial?"
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/bombbomb",
+    "title": "BombBomb Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "BombBomb Headquarters & Office Locations | GraphIQ\n\nBombBomb headquarters is in Colorado Springs, Colorado, United States. Office locations, competitors and company facts from the GraphIQ.ai identity graph. Updated November 2026.\n* Entity ID: https://graphiq.ai/dossier/bombbomb#organization\n* Legal name: BombBomb Inc\n* Sector (inferred): Business Services\n* Headquarters: 11 South 25th Street Suite 230, Colorado Springs Colorado 80904, United States\n* Website: https://bombbomb.com/\n* Founded: 2006\n* Employees: 176\n* Also listed at: https://linkedin.com/company/bombbomb\n* Last updated: 2026-11-23\nHeadquarters11 South 25th Street Suite 230, Colorado Springs, Colorado 80904, United StatesOpen in Google Maps ↗\n\n...\n\nBombBomb is headquartered in Colorado Springs, Colorado, United States. Founded in 2006, the company has 2 recorded locations and employs approximately 176 people worldwide."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c0b70365148203897e57b6b679649f10"
+ }
+}

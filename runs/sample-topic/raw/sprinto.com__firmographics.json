@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Sprinto",
+  "website": "https://sprinto.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sprinto",
+   "website": "https://sprinto.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9755626473935041,
+     "canada": 0.0004584722321655221,
+     "united_kingdom": 0.00022653648252340188,
+     "germany": 9.128205727392188e-05,
+     "france": 9.535763806510753e-05,
+     "netherlands": 9.561233715414769e-05,
+     "israel": 0.00015964024060695863,
+     "india": 0.019708691432694783,
+     "australia": 0.00010867898465183987,
+     "singapore": 0.00011032607180883152,
+     "other": 0.00033557679100111983,
+     "unknown": 0.0030471783385505095
+    },
+    "confidence": 0.9733410698838226
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0003944004083803543,
+     "51_200": 0.003346026476019699,
+     "201_1000": 0.9381600256730671,
+     "1001_plus": 0.0006273225361947527,
+     "unknown": 0.057472224906338076
+    },
+    "confidence": 0.9227000320913339
+   }
+  },
+  "usage": {
+   "input_tokens": 3157,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://linkedin.com/company/sprinto-com",
+    "title": "Sprinto | LinkedIn",
+    "excerpts": [
+     "Sprinto’s cover photo\n\nSprinto\n\nSoftware Development\n\nSan Francisco, California 394,185 followers\n\nMaking trust accessible, frictionless and fast for every business 🚀 Rated 4.8 🌟 on G2\n\nSee jobs Follow\n* Discover all 434 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSprinto is world's first Autonomous Trust Platform, detecting change across your posture, determining what's at risk, and acting across compliance, vendor risk, AI governance, and more, so your organization stays trustworthy without the operational chaos.\n\n...\n\nExternal link for Sprinto\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\n\n...\n\nNo more next content\n\nLocations\n\n* Primary\n580 California St\n12th & 16th Floors\nSan Francisco, California 94041, US\nGet directions\n* 175 & 176, 4th Floor, 91 Springboard\nBengaluru, IN\nGet directions"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489460-78",
+    "title": "Sprinto 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 316\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $20.2M\n\n* Investors\n\n* 4\n\nSprinto General Information\n\nDescription\n\nDeveloper of a compliance automation platform designed to make enterprise-grade security accessible to all.\n\n...\n\nContact Information\n\nWebsite\n\nwww.sprinto.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 580 California Street\n* Office 1234, 12th & 16th Floor\n* San Francisco, CA 94104\n* United States\n\n\n"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/sprinto",
+    "title": "Sprinto - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Sprinto's platform is designed to integrate with cloud services, providing automated evidence collection, vulnerability assessments, and access control management to ensure robust security compliance. It was founded in 2020 and is based in Bangalore, India.\n\nHeadquarters Location\n\n175/176, 91 Springboard, J P Nagar, Bannerghatta Road\nBangalore, 560076,\nIndia\nLoading...\n\nSprinto's Product Videos\n\nfile\nSprinto Introduction\nfile\nSprinto CaseStudy Auditor\n\nESPs containing Sprinto\n\n...\n\nSprinto Frequently Asked Questions (FAQ)\n\n* When was Sprinto founded?\nSprinto was founded in 2020.\n* Where is Sprinto's headquarters?\nSprinto's headquarters is located at 175/176, 91 Springboard, J P Nagar, Bannerghatta Road, Bangalore.\n* What is Sprinto's latest funding round?"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/31215334",
+    "title": "Sprinto | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 201,538 followers\n\nMaking compliance faster & easier for leading tech companies 🚀 Rated 4.8 🌟 on G2\n\nSee jobs Follow\n* Discover all 383 employees\n* Report this company\n\nAbout us\n\nAutomating Information Security Compliances & Privacy Laws for fast growing SaaS companies. Use Sprinto to obtain information security compliance, close enterprise deals faster, and pass vendor security assessments easily.\nWebsite https://www.sprinto.com\nExternal link for Sprinto\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2020\n\nProducts\n\nSprinto: Compliance made easy!\n\n...\n\nBy raising the bar on security, Sprinto ensures compliance, healthy operational practices, and the ability to grow and scale with unwavering confidence.\n\nLocations\n\n* Primary\n580 California St\n12th & 16th Floors\nSan Francisco, California 94041, US\nGet directions\n* 175 & 176, 4th Floor, 91 Springboard"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-mhppgpn5d4a6m",
+    "title": "Sprinto Trust Center | AWS Marketplace",
+    "excerpts": [
+     "Review from a verified AWS customer\n\nWhat is our primary use case?\n\nOur main use case for Sprinto is to automate the security compliance platform, which is also helping our company in the readiness of SOC 2 and ISO 27001.\n\n...\n\nIn my previous organizations, we had in-house cybersecurity experts and ISO auditors handling everything. Our current small company does not have the budget for dedicated engineers. Instead, we have one in-house security engineer, with much of the compliance work managed by Sprinto.\n\nWhat was our ROI?\n\nWe have definitely seen a return on investment. Sprinto has significantly helped us as a small company with about 250 employees. Our IT team is small, and without Sprinto, achieving compliance certifications such as SOC 2 or ISO 27001 would have taken at least a year. With Sprinto, we can identify and address gaps as needed.\n\nWhat's my experience with pricing, setup cost, and licensing?\n\nRegarding pricing, I find it rather costly when we consider the auditing part, where supportive services are charged on a service basis."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/sprinto",
+    "title": "Sprinto — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Autonomous Trust Platform for Compliance, Risk & GRC\nSave\nFollow\nSprinto is a cybersecurity company in San Francisco, United States, founded in 2019. It has raised $30.3M across 3 rounds, most recently a $20.0M Series B in April 2024.\nCybersecurity SaaS\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 201–500\nFounded 2019\nBusiness Model B2B\nWebsite sprinto.com\nTotal Funding $30.3M\nLast Round $20.0M Series B Apr 2024\nRounds 3\n\n...\n\nSprinto provides an autonomous trust platform that detects changes in an organization's security posture, determines risks, and acts across compliance, vendor risk, and AI governance. It structures regulations, contracts, frameworks, and internal policies into machine-readable controls and continuously updates them."
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/sprinto",
+    "title": "Sprinto — Funding, Investors & Team | Seedtable",
+    "excerpts": [
+     "🇺🇸 San Francisco , United States Legal & Compliance · Cybersecurity · SaaS & Cloud · Technology    27views · 60d Updated 28 Aug 2026\n\n...\n\nIt now positions itself more broadly as a governance, risk and compliance platform and says it serves more than 3,000 businesses.\n52 Seedtable Score\n0\n0votes\nFollow\nSave to list\nMore\n\n...\n\nView funding history\nEst. Revenue $15M – $40M ↗ How we estimate this Employees 51–200 ↗ estimated range Founded 2020 ↗ View source\n* Funding Rounds 2\n* Investors 3\n* Management 7\n* Org Chart\n* Jobs\n* Products 1\n\n...\n\nProducts and services built by Sprinto\nAutonomous Trust Platform \nThe main Sprinto platform: continuous control monitoring, automated evidence collection and audit management across compliance frameworks.\n\n...\n\nStatus active\nData Source Seedtable Editors\nHeadquarters Address 🇺🇸 580 California Street, 12th & 16th Floors, San Francisco, California, 94104, USA Every location we hold for Sprinto"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/sprinto-technology-private-limited/__HOBFFJb-i8YJfPsiEcaABxLewKMnqC7Qsg9HR4NK-04",
+    "title": "SPRINTO TECHNOLOGY PRIVATE LIMITED - 2026 Company Profile, Financials & Shareholding - Tracxn",
+    "excerpts": [
+     "SPRINTO TECHNOLOGY PRIVATE LIMITED is a Private Limited Company and was incorporated on Oct 30, 2019 in India.It is registered at Registrar of Companies, ROC Bangalore.Its registered address is 4th floor, 91 SpringBoard, 175 & 176 Bannerghatta Main Road, Dollars Colony, Bangalore, BANGALORE, Karnataka, India, 560076. Its corporate identification number is (CIN) U72200KA2019PTC129157 and its current status is Active.Its industry classification as per MCA is software\n\n...\n\nSPRINTO TECHNOLOGY PRIVATE LIMITED has an employee count of 297 as on May 01, 2026.\nEmployee count trend for SPRINTO"
+    ]
+   },
+   {
+    "url": "https://inc42.com/company/sprinto",
+    "title": "Sprinto | $32M Raised — Profile & Funding Data - Inc42",
+    "excerpts": [
+     "SPRINTO TECHNOLOGY PRIVATE LIMITED\nPrivate\nSPRINTO TECHNOLOGY PRIVATE LIMITED\n2020\n2020\nExport\nFounded in 2020, Sprinto operates in Enterprise Tech industry.\n\n...\n\nTotal funding:\n$31.50 Mn+\nRevenue:\n₹64.4 Cr+ (FY25)\n+134.15% Prev. FY\nInvestors\nEmployee count:\n445\n+0.91%\nLast 90d\n445\n+0.91%\nLast 90d\nWeb traffic:\n269.53K\n269.53K\n-8.62%\nLast 30d\n-8.62%\nLast 30d\n\n...\n\nSprinto is a company based in San Francisco, California, United States, operating in the enterprise tech sector. Founded in 2020, it now employs 238 individuals. The company was established by Girish Redekar, Raghuveer Kancherla.\n\n### What is Sprinto's revenue?\n\nSprinto reported revenue of ₹110.8 Cr in FY25, an increase of 130.3% from FY24 (₹48.1 Cr).\n\n### Where is Sprinto headquartered?\n\nSprinto is headquartered in San Francisco, India.\n\nDisclaimer"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sprinto/__28cXVwdmMmYno3gdsXj_b68R3P55iXnIYSP01NcdeZ8",
+    "title": "Sprinto - 2026 Company Profile, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "* Sign Up for Free\n1. Discover\n2. Companies Sprinto\nLogo for Sprinto\n\nSprinto - Company Profile\n\nLast updated: October 13, 2026\nClaim Profile Suggest Edits\n* Linkedin\n* Twitter\n* Facebook\n* Email\n\n...\n\nRanked\n11 th among 63 active competitors\nAnnual Revenue\n₹100 - ₹500 Cr as on Mar 31, 2025\nSimilar Companies\nKnox Systems & 61 more\nView Sprinto's full profile\n\nLegal entities associated with Sprinto\n\nSprinto is associated with 1 legal entity given below:\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Reports\n* SPRINTO TECHNOLOGY PRIVATE LIMITED\nCIN:"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4a071ea997413dc1e9aac23b37927ebb"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Aviatrix",
+  "website": "https://aviatrix.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviatrix",
+   "website": "https://aviatrix.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.658,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8214821403886318
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.05168789451829138
+   }
+  },
+  "usage": {
+   "input_tokens": 5065,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://aviatrix.com/careers?gh_jid=4713415005",
+    "title": "Aviatrix Careers | Job Openings & Opportunities",
+    "excerpts": [
+     "* Support\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n\nCurrent Job Openings\n\nAll Departments\n* All Departments\n* Customer Success\n* Engineering\n* Product Management\n* Sales\nAll Offices\n* All Offices\n* ANZ\n* APAC\n* Canada\n* Europe\n* United States\nBack\n\nCustomer Success\n\n5 Positions Available\nGeneral #### Sr. Cloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; United States Advanced Cloud Services #### Senior Technical Instructional Designer United States Advanced Cloud Services #### Cloud Network Architect Atlanta; Chicago, Illinois, United States; Dallas, Texas, United States; New York, United States; United States Advanced Cloud Services #### Staff Cloud Network Architect Bengaluru, Karnataka, India (APAC) Customer Support #### Staff Cloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; Texas, United States; United States\n\nEngineering\n\n6 Positions Available\nGeneral #### Staff Engineer - Software Development (Cloud Networking & Network Security) Bengaluru, Karnataka, India (APAC) General #### Distinguished Engineer Bengaluru, Karnataka, India (APAC) General #### Staff Engineer – Backend Engineering Bengaluru, Karnataka, India (APAC) General #### Principal Engineer TL/M - Software Development (PaaS) Santa Clara, CA QA Eng Prod #### Senior MTS SDET, Test Infrastructure Santa Clara, CA QA Eng Prod #### Staff Engineer SDET Santa Clara, CA\n\nProduct Management\n\n2 Positions Available\nProduct Mgmt #### Senior Technical Marketing Engineer United States Product Mgmt #### Principal UX Designer Bengaluru, Karnataka, India (APAC)\n\nSales\n\n5 Positions Available\nSales AE #### Strategic Account Executive - United States United States Sales Other #### Senior Revenue Enablement Manager United States Sales Other #### Inside Sales Representative Dallas, Texas, United States Sales Other #### Senior Inside Sales Representative Dallas, Texas, United States Sales SE #### Principal Solution Engineer Chicago, Illinois, United States\nAviatrix Careers | Job Openings & Opportunities"
+    ]
+   },
+   {
+    "url": "https://aviatrix.com/company/careers/department/",
+    "title": "Aviatrix Careers | Job Openings & Opportunities",
+    "excerpts": [
+     "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy . You can change your cookie settings at any time by clicking “ Preferences .”\nPreferences Decline Accept\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n\nCurrent Job Openings\n\nAll Departments\n* All Departments\n* Customer Success\n* Engineering\n* Product Management\n* Sales\nAll Offices\n* All Offices\n* ANZ\n* APAC\n* Canada\n* Europe\n* United States\nBack\n\nCustomer Success\n\n6 Positions Available\nGeneral #### Sr. Cloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; United States General #### Sr.\n\n...\n\nEngineering\n\n7 Positions Available\nGeneral #### Staff Engineer - Software Development (Cloud Networking & Network Security) Bengaluru, Karnataka, India (APAC) General #### Distinguished Engineer Bengaluru, Karnataka, India (APAC) General #### Staff Engineer – Backend Engineering Bengaluru, Karnataka, India (APAC) General #### Principal Engineer TL/M - Software Development (PaaS) Santa Clara, CA General #### Principal Engineer - Software Development Bengaluru, Karnataka, India (APAC) QA Eng Prod #### Senior MTS SDET, Test Infrastructure Santa Clara, CA QA Eng Prod #### Staff Engineer SDET Santa Clara, CA\n\nProduct Management\n\n2 Positions Available\nProduct Mgmt #### Senior Technical Marketing Engineer United States Product Mgmt #### Principal UX Designer Bengaluru, Karnataka, India (APAC)\n\nSales\n\n4 Positions Available\nSales AE #### Strategic Account Executive - United States United States Sales Other #### Inside Sales Representative Dallas, Texas, United States Sales Other #### Senior Inside Sales Representative Dallas, Texas, United States Sales SE #### Principal Solution Engineer Chicago, Illinois, United States"
+    ]
+   },
+   {
+    "url": "https://aviatrix.com/company/careers/department/4565568005/",
+    "title": "Aviatrix Careers | Job Openings & Opportunities",
+    "excerpts": [
+     "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy . You can change your cookie settings at any time by clicking “ Preferences .”\nPreferences Decline Accept\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n\nCurrent Job Openings\n\nAll Departments\n* All Departments\n* Customer Success\n* Engineering\n* Product Management\n* Sales\nAll Offices\n* All Offices\n* ANZ\n* APAC\n* Canada\n* Europe\n* United States\nBack\n\nCustomer Success\n\n4 Positions Available\nGeneral #### Sr. Cloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; United States Advanced Cloud Services #### Cloud Network Architect Atlanta; Chicago, Illinois, United States; Dallas, Texas, United States; New York, United States; United States Advanced Cloud Services #### Staff Cloud Network Architect Bengaluru, Karnataka, India (APAC) Customer Support #### Staff Cloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; Texas, United States; United States\n\nEngineering"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/aviatrix",
+    "title": "Aviatrix careers: 16 open roles, 58% remote | landed",
+    "excerpts": [
+     "3. Aviatrix\nAviatrix\n\nAviatrix careers\n\nOfficial careers page: job-boards.greenhouse.io/aviatrix ↗\n16 open roles · updated 21 Nov 2026\nRemote 58% of roles 7 of the 16 newest roles\nAviatrix is hiring: 16 open roles as of Nov 21 (1 closed). Most are in Bengaluru, Santa Clara and Chicago; 7 are remote.\nSoftware engineering 10 open\nPrincipal Engineer - Software Development Bengaluru Staff Cloud Network Engineer Dallas Staff Cloud Network Architect Bengaluru\nCustomer success & support 2 open\nSenior Engagement Manager Remote Sr.\n\n...\n\n* Staff Cloud Network Engineer Dallas Let landed apply\n10 free applications · no card\nOpen roles 16\nRemote 58%\nHeadcount 270\nFounded 2013\nUpdated 21 Nov 2026\nAviatrix provides cloud networking software that allows enterprises to build a cloud network backbone and connect gateways across regions, cloud service providers, and data centers. The Aviatrix Cloud Network Security platform delivers secure networking built specifically for the cloud, with a Cloud Native Security Fabric that governs workload communication paths from a single policy plane.\nNewest roles · 16 open\nSee all\nSoftware engineering 10 Customer success & support 2 Security 1 Solutions & developer relations 1 Sales & business development 1 Marketing & growth 1\n\n...\n\n* Open roles | 16\n* This week | 1 role closed.\n* 12 weeks | 18 → 16 open\n* Top cities | Bengaluru 5 · Santa Clara 5 · Chicago 3\n* Remote | 7 roles\n* Posted pay | not posted\nThis week at Aviatrix: 1 role closed.\n16 open\n\nOpen roles at Aviatrix\n\nChecked on Aviatrix’s careers page Nov 21, 2026\nAviatrix Senior Engagement Manager Aviatrix United States Senior Engagement Manager United States Pay not posted 1w ago Aviatrix Sr. Cloud Network Engineer Aviatrix Bengaluru, Karnataka, India (APAC) Sr.\n\n...\n\nCloud Network Engineer Dallas, Texas, United States; Santa Clara, CA; United States Pay not posted 10w ago\n1 2\nApply to Aviatrix with landed\nAviatrix hires through Greenhouse .landed applies on Aviatrix’s own Greenhouse form, with your résumé tailored and every question answered for the role.\n1. 1 Add your résumé and the roles you want\n2. 2 landed picks the Aviatrix roles that fit you\n3. 3 It applies on Greenhouse. Review each one first if you like\nStart free: 10 applications How landed applies on Greenhouse\nHiring over time\n\nIs Aviatrix hiring more or less?\n\nAviatrix had 18 open roles on Sep 5 and 16 now, down. 14 roles opened and 14 closed over these 12 weeks.\nSep 5 Nov 21\nOpen roles at the end of each week, counted from Aviatrix’s careers page.\nLocations\n\n...\n\nFrequently asked\n\nIs Aviatrix hiring right now?\nYes. Aviatrix has 16 open roles live on its own careers page today, and the list above refreshes daily. Does Aviatrix hire remote?\nAbout 9 of Aviatrix’s 16 open roles (58%) are remote. The rest are based in its offices, including Santa Clara, US. Does Aviatrix hire freshers?\nNot right now: none of Aviatrix’s 16 open roles is marked entry level or internship."
+    ]
+   },
+   {
+    "url": "https://babblinglabs.com/companies/aviatrix-systems",
+    "title": "Aviatrix jobs — 16 open roles and who to contact | Babbling Labs",
+    "excerpts": [
+     "Babbling Labs › Companies › Aviatrix\n\nAviatrix jobs\n\nFor enterprises struggling to secure cloud workloads, Aviatrix® offers a single solution for pervasive cloud security.\nBased in United States. 16 open roles, checked Nov 23, 2026.\nFor each role, see who to message at Aviatrix: the hiring manager, a teammate and the recruiter, with a LinkedIn note ready to send — 121 suggested contacts across these roles.\n\nOpen roles at Aviatrix\n\nEngineering (4)\n\n...\n\nQA Eng Prod (2)\n\n* Staff Engineer SDET · Santa Clara, CA\n* Senior MTS SDET, Test Infrastructure · Santa Clara, CA\n\nSales SE (1)\n\n* Principal Solution Engineer · Chicago, Illinois, United States\n\nProduct Mgmt (1)\n\n* Senior Technical Marketing Engineer · United States\n\nCustomer Success (1)\n\n* Sr. Cloud Network Engineer · Dallas, Texas, United States; Santa Clara, CA; United States"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/aviatrix/",
+    "title": "Aviatrix Careers: 16 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Aviatrix\nCompany\nA\n\nJobs at Aviatrix\n\nAviatrix has 16 open roles right now. Most are in Engineering, Consulting & Solutions and Security. Every role here is read from Aviatrix’s own careers page and was checked on Nov 21.\nFollow Aviatrix Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Aviatrix publishes these jobs on aviatrix.com . Every job below opens its posting there; you apply on that site.\nOpen roles 16\nRemote 0\nState the pay 69%\nOpen 90 days or more 50%\nThis week · steady +0 / −1\n✓ States the pay 69% of its open roles state it What the marks mean\nJobs 16 Pay Tech stack Locations Similar companies Closed 2\n\n...\n\nQuestions about jobs at Aviatrix\n\nHow many jobs at Aviatrix are open right now? There are 16 open jobs at Aviatrix on Jobs Every Hour as of Nov 21, 2026. The list is rebuilt every hour from the employers' own careers pages.\nIs Aviatrix hiring right now? Yes: 16 open jobs on its own careers page as of Nov 21, 2026; 0 were added in the last seven days and 1 closed. We re-read the page every hour.\n\n...\n\nWhere are Aviatrix's jobs located? United States (11), Asia-Pacific (5), India (5), Bangalore (5), San Francisco Bay Area (5), California (5); 0 of its open roles are remote.\nWhere is the official Aviatrix careers page? Aviatrix publishes its jobs on aviatrix.com. The 16 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Aviatrix is real? Check that the role is on aviatrix.com, where Aviatrix publishes its openings, and apply only there."
+    ]
+   },
+   {
+    "url": "https://9am.careers/jobs/aviatrix/strategic-account-executive-united-states-17/",
+    "title": "Strategic Account Executive - United States | Aviatrix",
+    "excerpts": [
+     "Jobs / Companies / Aviatrix / Strategic Account Executive - United States\nAviatrix\nApply now\n\nStrategic Account Executive - United States\n\nAVIATRIX \nJobs at Aviatrix\n\nOverview\n\nSalary\n$321.4K – $378.1K\nJob type\nFull Time\nExperience\n8+ years\nUpdated\n23 Oct 2026\nWork Mode\nWork from Office\nLocation\nUnited States of America\n\nPrimary Skills\n\nEnterprise Sales Lead Generation Negotiation Pipeline Management Product Demonstrations Sales Quota Management LinkedIn Outreach GenAI Tools Cloud Networking\n\nSecondary Skills\n\nCloud Security Networking MEDDPICC Cloud Computing\n\nShare this job\n\nShare on Twitter Share on Facebook Share on WhatsApp Share on LinkedIn\n\nJob Description\n\nStrategic Account Executive\nLocation: United States\nAbout the company\nAviatrix is pioneering the Cloud Native Security Fabric — the architecture the Containment Era requires. The Cloud Native Security Fabric governs every workload communication path across every cloud, every VPC, every Kubernetes cluster, and every serverless function, from a single policy plane. One rule. Universal propagation. Enforced at the workload, not at a chokepoint. Trusted by more than 500 of the world's leading enterprises. For more information, visit aviatrix.ai.\nAbout the role\nAre you a highly motivated and results-oriented individual with a passion for sales and cloud technology? Do you thrive in an enterprise sales environment characterized by highly complex transactions?"
+    ]
+   },
+   {
+    "url": "https://channelcareers.com/jobs/inside-sales-representative-aviatrix-dallas-1095",
+    "title": "Inside Sales Representative at Aviatrix (Dallas, TX)",
+    "excerpts": [
+     "Jobs › Entry-level sales (SDR and BDR)\n\nInside Sales Representative\n\nAviatrix · Dallas, Texas\nOTE $104,900 to $123,400 a year\nPay from Aviatrix's job post\nOther jobs in Entry-level sales (SDR and BDR) on ChannelCareers show OTE of $68,000 to $77,000 a year (the middle of their ranges).\n* Full time\n* Dallas, Texas\n* Entry-level sales (SDR and BDR)\nLast confirmed yesterday. Live on Aviatrix's careers site.\nPosted 69 days ago, on September 2\nApply on Aviatrix's site\nOpens Aviatrix's site in a new tab.\nEmail me jobs like this\n\nAviatrix\n\nSupplier\nSee Aviatrix's 2 jobs\n\nAt a glance\n\nSummary by ChannelCareers. Read the full post below.\nThe company sells Cloud network security products, including its Cloud Network Security platform.\nYour job Generate pipeline, progress opportunities, and close small deals with prospects and customers; support strategic deals.\nPay OTE $104,900 to $123,400 a year; base + commission, equity.\nWhere Dallas, Texas; hybrid, Dallas office three days per week (Tuesday–Thursday)\nStands out Conduct 30+ daily outbound calls to prospect and customer accounts.\n\nAbout this job\n\nWHO WE ARE\n\n...\n\nAviatrix is seeking a dynamic, customer-obsessed Inside Sales Representative (ISR) to accelerate pipeline generation, progress opportunities, and drive full-cycle sales execution in partnership with the broader go-to-market team. The ISR will serve as a trusted resource to both prospects and customers, creating quality pipeline, developing deals, and closing small transactions while supporting strategic opportunities. This role demands curiosity, creativity, and relentless drive to deliver customer value.\n\nWork Schedule\n\nThis is a hybrid position that requires working from our Dallas office three days per week (Tuesday–Thursday) .\n\nKey Responsibilities"
+    ]
+   },
+   {
+    "url": "https://opening.live/companies/aviatrix",
+    "title": "https://opening.live/companies/aviatrix",
+    "excerpts": [
+     "opening . live\nHome / Aviatrix jobs\n\nAviatrix Jobs & Careers\n\nAviatrix has 16 open roles as of November 18, 2026, 1 posted in the last 7 days. Hiring is spread across Engineering (10), Sales (2), QA & Testing (2), Other (1), Security & IT (1).\nopening.live Research · Updated November 18, 2026 · Synced from career pages every 10 minutes\nKey takeaways\n* 16 open roles, 1 posted in the last 7 days.\n* Hiring most in Engineering (10), Sales (2), QA & Testing (2).\n* 0% are remote; top locations: Bengaluru, Karnataka, India (APAC), United States, Santa Clara, CA.\nOpen roles 16\nNew this week 1\nRemote 0%\nMedian pay Not posted\nGet alerts for new Aviatrix roles →\n\nNewest aviatrix jobs, live now\n\n...\n\nAviatrix Jobs & Careers: FAQ\n\nIs Aviatrix hiring right now?\n\nYes. Aviatrix has 16 open roles as of November 18, 2026, and 1 were posted in the last 7 days.\n\nWhich teams are hiring at Aviatrix?\n\nEngineering (10), Sales (2), QA & Testing (2), Other (1), Security & IT (1)\n\nHow much does Aviatrix pay?\n\nAviatrix's current listings don't publish a salary range.\n\n...\n\nWhat levels is Aviatrix hiring for?\n\nStaff+ (8), Senior (6), Mid (2)\n\nHow do I apply to Aviatrix?\n\nEvery listing here links straight to Aviatrix's own career page (aviatrix.ai). Applications are read roughly in order, so applying in the first few hours helps. opening.live alerts you within 10 minutes of a new Aviatrix role going live.\n\nCompanies hiring\n\n* Assembly jobs\n* Airapps jobs\n* Agency jobs\n* Airwallex jobs\n* Anthropic jobs\n* Allarahealth jobs\n* Stripe jobs\n* Legora jobs\n* Applied jobs"
+    ]
+   },
+   {
+    "url": "https://cvrocket.ai/jobs/aviatrix/strategic-account-executive-united-states-151b6530fc8f",
+    "title": "Strategic Account Executive - United States at Aviatrix, United States | CV Rocket",
+    "excerpts": [
+     "CV Rocket\nHow it works The engine Pricing Blog Contact\nEnglish Español Português Français Deutsch Русский\nSign in Get started How it works The engine Pricing Blog Contact Sign in\nEnglish Español Português Français Deutsch Русский\nJobs / Aviatrix\nOpen now Posted514 days ago\n\nStrategic Account Executive - United States\n\nAviatrix 16 open roles\nPay $321,385 – $378,100 a year\nWhere United States\nGet the CV for this job\nFrom $25 per CV, paid once. No subscription.\nYour application Open now Strategic Account Executive - United States Aviatrix · United States\n\n...\n\n6. 59.3% 60days\nThis job: posted514 days ago\nAviatrix median: 41 days open\nThe posting\nStrategic Account Executive\nLocation: United States\nWho We Are:\nAviatrix® is pioneering the Cloud Native Security Fabric — the architecture the Containment Era requires. The Cloud Native Security Fabric governs every workload communication path across every cloud, every VPC, every Kubernetes cluster, and every serverless function, from a single policy plane. One rule. Universal propagation. Enforced at the workload, not at a chokepoint. Trusted by more than 500 of the world's leading enterprises. For more information, visit aviatrix.ai.\n\n...\n\nThis policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation and training.\nCPRA - California Applicant Privacy Notice\nOriginal posting on Aviatrix's site ↗\nPosting text belongs to the employer. Removal requests: contact us.\n\nApplying for this one?\n\n...\n\nEvery application goes out with its own CV, written for that posting and paid once. Send enough of them and the law of large numbers finds you the job.\nGet the CV for this job\nBy hand 5–10\nWith CV Rocket 100 100 100\napplications a day\nNearby\n\nLive postings like this one\n\nSame employer first, then the same role elsewhere.\n* 9d ago\n\nSenior Engagement Manager\n\nAviatrix\nUnited States\n* 11d ago\n\nSr. Cloud Network Engineer\n\nAviatrix\nBengaluru, Karnataka, India (APAC)\n* 18d ago\n\nPrincipal Engineer - Software Development\n\nAviatrix\nBengaluru, Karnataka, India (APAC)\n* 1mo ago"
+    ]
+   }
+  ],
+  "decision_id": "decisions_bc85251f60e49aa0ff071ec97801b3b7"
+ }
+}

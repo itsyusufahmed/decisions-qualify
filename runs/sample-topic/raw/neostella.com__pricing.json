@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Neostella",
+  "website": "https://neostella.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Neostella",
+   "website": "https://neostella.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.466,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6738983481346126
+   }
+  },
+  "usage": {
+   "input_tokens": 2756,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://neostella.com/pricing",
+    "title": "Neostella Pricing | Legal Case Management Software",
+    "excerpts": [
+     "Login\nRequest a demo\nPRICING\n\nall fair, no catch.\n\nPackages that grow with your firm, giving you only what you need.\n\nwe keep it simple. we keep it fair.\n\n...\n\nContact us to explore whether this legal case management software pricing is a fit for your practice. how do document storage limits work?\nStorage is pooled across your entire team. Each user license includes 20GB of storage, which combines into one shared total.\nFor example, if you have 100 users, your firm receives 2TB of total shared storage.\n\n...\n\n10 users = 200 chats and 50 summaries total/month\n\noverage\n\n$20/user/month for 5,000 chat + 1,000 summaries\nAI search is unlimited included. Chat and summary count combines across users.\n\n...\n\nFill out the form and our team will contact you to answer your pricing questions and discuss what your firm needs.\n\nstay ahead with neostella ."
+    ]
+   },
+   {
+    "url": "https://neostella.com/wp-content/uploads/2026/09/CompetitorPricing-OnePager-V1-063026-2.pdf",
+    "title": "CompetitorPricing-OnePager-V1-063026 - neostella.com",
+    "excerpts": [
+     "the real cost of legal case management.\n\nTypical Case Management Stack Neostella\n\nBase Platform License $70/user\nIntake $50/user\nDocuments $25/user\nE-Signature $15/user\nPDF Viewer/Annotations $10/user\nFax $5-10/user\nAI features $5-30/user\nIntegrations & API Access $10-20/user\nWorkflow Automation $20/user\n\n$220+ user/month\n\nPLUS… gated features, extra storage, paid support plans…the list goes on.\nBase Platform License Included\nIntake Included\nDocuments & Storage Included*\nE-Signature Included\nPDF Viewer/Annotations Included\nFax Included\nAI features Included*\nIntegrations & API Access Included\nAutomations Included\n\n$175 user/month\n\none platform. one invoice. no nickel-and-diming ever.\n\n*Clear overage pricing applies only if additional storage, webhooks, or expanded AI chat & summary usage is needed.\nNeostella keeps the essentials included from day one—no surprise add-ons."
+    ]
+   },
+   {
+    "url": "https://neostella.com/contact/",
+    "title": "Contact Neostella | Questions, Support & Inquiries",
+    "excerpts": [
+     "## [the legal productivity puzzle: why data matters more than ever.](https://neostella.com/blogs/the-legal-productivity-puzzle-why-data-matters-more-than-ever/)\n  \n  September 18, 2025\n* Practice Areas\n\npractice\n\nEverything you need to beat complexity.\nSee practice\n\nareas\n\n* Personal Injury\n* Mass Tort\n* Veterans Affairs\n* Social Security\n* Immigration\n* Family Law\n\n...\n\nContact Neostella to reach our sales, support, partnerships , or media teams.\n\ncontact neostella\n\nsay hello\n\nContact our team at sales@neostella.com or (414)-215-0980\n\nvisit our hq\n\n200 N Jefferson Street\nMilwaukee, Wisconsin, USA\nGet directions\n\nmedia inquiries\n\nFor press, interviews, or speaking opportunities\n\n...\n\nMarketing Marketing\n* Manage options\n* Manage services\n* Manage {vendor_count} vendors\n* Read more about these purposes"
+    ]
+   },
+   {
+    "url": "https://neostella.com/legal-docs/license-pricing-schedule-work-relay",
+    "title": "License Pricing Schedule Work-Relay - Neostella",
+    "excerpts": [
+     "* Support\n* Login\n\nupcoming events\n\n* \nNEOSTELLA EVENTS\n\nview the calendar\n\nLogin\nRequest a demo\n\nLicense Pricing Schedule Work-Relay\n\nLast Updated: February 27, 2024\n\n...\n\nAny capitalized terms not defined in this Schedule have the definitions in the MSA.\n1. Fees. Neostella offers three types of user-based licenses to access the Work-Relay software at the corresponding fees:\n* License Type | Administrator | Standard | Day Pass*\n* Includes | All the functionality of a Standard user plus the ability to utilize Process, Form and Action Designers to build processes, set up basic Work-Relay configuration options, and deploy processes and forms across environments. | Comprehensive workflow coordination and integrated project management functionality with Gantt and Advanced Scheduling.\n\n...\n\n**The Day Pass Fee is $5 each day a User interacts with the Work-Relay software during each twenty-four (24) hour period between 12:00 am CST and ending 11:59 pm CST.\n1. Additional License."
+    ]
+   },
+   {
+    "url": "https://apis.io/plans/neostella/neostella-plans-pricing",
+    "title": "Neostella Pricing & API Plans | APIs.io",
+    "excerpts": [
+     "Neostella Plans Pricing is the pricing profile for Neostella on the APIs.io network — every figure transcribed verbatim from the provider’s own pricing page on 2026-10-28.\nIt defines 1 plan, including Full platform access — $175 /user/month.\nThe page prices the business product the API comes with, not the API alone, priced per seat.\nTagged areas include Company, Legal Tech, Software-as-a-Service, Case Management, and Enterprise.\n1 Plans Prices the product Basis: per seat\nTranscribed from the provider's pricing page on 2026-10-28 — neostella.com/pricing/ .\nView Source\nCompany Legal Tech Software-as-a-Service Case Management Enterprise\nCompare with the market: Legal & Compliance Tech pricing\n\nPlans\n\nFull platform access\n$175 /user/month\nFull platform access—no hidden fees, no surprises.\n\nSources\n\n* https://neostella.com/pricing/\n\nWork with this as data\n\nEvery plan here is available over the APIs.io API and to AI agents over MCP."
+    ]
+   },
+   {
+    "url": "https://neostella.com/platform",
+    "title": "Legal Case Management Software for Enterprise Firms | Neostella",
+    "excerpts": [
+     "Neostella\n* Platform\n\nplatform\n\nEverything you need to beat complexity.\nSee platform\n\nlatest blog\n\n* 5 questions to ask before automating a legal workflow\n  ARTICLE\n  \n  ## [5 questions to ask before automating a legal workflow](https://neostella.com/blogs/legal-automation-questions/)\n  \n  November 5, 2026\n* Practice Areas\n\npractice\n\n...\n\nTHE CONNECTED LEGAL CASE MANAGEMENT SOFTWARE\n\nbuilt around\n\nyour reality.\nConnect cases, documents, workflows, communications, reporting, and AI in one platform built for growing and enterprise legal teams.\n\n...\n\nOrganize, search, edit, and collaborate on files directly within your legal workflows.\nExplore document management ➝ analytics and reporting\nTurn case and operational data into real-time visibility.\n\n...\n\nGet product updates, legal insights, and industry news delivered to your inbox.\nNeostella\nManage Consent\nA better experience starts with your choice."
+    ]
+   },
+   {
+    "url": "https://www.neostella.com/about",
+    "title": "About us - Neostella",
+    "excerpts": [
+     "* Intake CRM\n* AI solutions\n* Integrations\n\nlatest blog\n\n* what growing trial firms are rethinking in 2026.\nARTICLE\n\nwhat growing trial firms are rethinking in 2026.\n\nJanuary 22, 2026\n\n...\n\nNeostella legal technology company office in Medellín, Colombia.\n\nwho we are.\n\nWe are a legal technology company. We serve legal pros who want clarity, control, and time back. We know the pace and pressure of this work because we’ve lived it.\n\nwe’re built differently because you are.\n\nleadership cascade.\n\nMatt Lautz\n\nCEO – Milwaukee, WI\n\n...\n\nVP, Sales – Milwaukee, WI\n\nWorld-class sales acumen, and customer satisfaction\n\nJosie Slaughter\n\nVP, Marketing & GTM – Chicago, IL\n\nData driven strategy, with a storytelling instinct.\n\n...\n\nExplore openings\n\ncontact us\n\nsay hello\n\nsales@neostella.com\n\nemail us\n\n[sales@neostella.com](mailto: sales@neostella.com)\n\ncustomer support\n\n[help@neostella.com](mailto: help@neostella.com)\n\nmedia inquiries"
+    ]
+   },
+   {
+    "url": "https://www.neostella.com/legal-docs/msa-neostella-legal-products",
+    "title": "MSA Neostella Legal Products - Neostella",
+    "excerpts": [
+     "Automation Builder SKU includes Unlimited Usage. “Unlimited Usage” means usage within ten (10) times “Normal Usage”, as determined by (i) the median usage of other customers of similar size; and (ii) the number of automation executions completed monthly. However, if Customer’s use exceeds eight (8) times Normal Usage, Neostella may notify Customer of an increase in the price of Automation Builder SKU. Upon notice of such increase, Customer will have ninety (90) days to terminate purchase of such SKU without penalty. If Customer terminates purchase of such SKU, Neostella will give Customer a pro rata refund.\n5. License- Products.\n\n...\n\nAll Products will be maintained and available per the SLA available at: https://www.neostella.com/legal-docs/neostella-service-level-agreement/ .\n12. Public API- Generally. Neostella’s Public API (including endpoints) is free to access and use by Customer (along with any legally operating company compliant with Neostella’s use policy)."
+    ]
+   },
+   {
+    "url": "https://neostella.com/about-us/",
+    "title": "About us - Neostella",
+    "excerpts": [
+     "why we exist .\n\nCourage. The courage to question what’s always been and the determination to build what the world needs next.\nNeostella legal technology company office in Medellín, Colombia.\n\nwho we are.\n\nWe are a legal technology company. We serve legal pros who want clarity, control, and time back. We know the pace and pressure of this work because we’ve lived it.\n\n...\n\nTranslating customer needs into products that perform.\n\nRob Busch\n\nVP, Sales – Milwaukee, WI\n\nWorld-class sales acumen, and customer satisfaction\n\nJosie Slaughter\n\nVP, Marketing & GTM – Chicago, IL\n\n...\n\nMar Caspio 2022 Piso 2\nCountry Club, 44610\nGuadalajara, Mexico\n+57-604-5906612\n\ncareers\n\nWe’re building a team that leads with curiosity, care, and a drive to solve real problems. If you want to grow and make an impact, you’ll fit right in.\nExplore openings\n\ncontact us\n\nsay hello\n\nsales@neostella.com\n\nemail us\n\n[sales@neostella.com](mailto: sales@neostella.com)"
+    ]
+   },
+   {
+    "url": "https://neostella.com/legal-docs/neostella-subscription-services-agreement",
+    "title": "Neostella Subscription Services Agreement - Neostella",
+    "excerpts": [
+     "* Partnerships\nDiverse group of businesspeople laughing together\n\npartnerships\n\nBuilding progress together.\nSee partnerships\n\npartner program\n\n* Partnerships\n* Partner Directory\n\nlatest blog\n\n* 5 Signs Your Law Firm’s Technology Is Creating More Work Than It Removes\n\n...\n\nConfidential Information includes, without limitation, information relating to the Disclosing Party’s technology, trade secrets, know-how, business operations, strategies, customers, pricing, personnel, financial information, and other non-public business or technical information. The Subscription Services shall be deemed Confidential Information of Neostella and Customer Data shall be Confidential Information of Customer, whether or not marked as confidential.\n\n...\n\nNeostella is the sole and exclusive owner of all right, title and interest in and to Usage Data, which Neostella may use and share for any legitimate business purpose in compliance with applicable laws."
+    ]
+   }
+  ],
+  "decision_id": "decisions_cec1243b9a2386459587cfd25f6271e1"
+ }
+}

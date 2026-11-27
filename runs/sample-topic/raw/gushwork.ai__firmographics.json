@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Gushwork",
+  "website": "https://gushwork.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Gushwork",
+   "website": "https://gushwork.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.447,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9493848299471712,
+     "canada": 0.0008674231525477167,
+     "united_kingdom": 0.00054733707066956,
+     "germany": 0.00027801782252286273,
+     "france": 0.00020576881697175682,
+     "netherlands": 0.00025234535019561736,
+     "israel": 0.0004499308109366515,
+     "india": 0.038594390295283734,
+     "australia": 0.00028245670296184406,
+     "singapore": 0.0002344561060775771,
+     "other": 0.001190188967134161,
+     "unknown": 0.007712854957527453
+    },
+    "confidence": 0.9447834508514595
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.002300824151142645,
+     "51_200": 0.8993627530294136,
+     "201_1000": 0.07598739971713124,
+     "1001_plus": 0.0007023209603019925,
+     "unknown": 0.02164670214201031
+    },
+    "confidence": 0.8742034412867669
+   }
+  },
+  "usage": {
+   "input_tokens": 2990,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/gushwork",
+    "title": "Gushwork | LinkedIn",
+    "excerpts": [
+     "Generate Qualified Inbound Leads from AI Search Engines like ChatGPT, Gemini and Claude on Autopilot.\n\nSee jobs Follow\n* View all 209 employees\n* Report this company\n\nAbout us\n\n...\n\nWe are a fast-growing team spread around the world and backed by global investors. We started with an SEO agent. It owns one metric: organic leads. Once it ranks pages and brings in leads, it reports them back to the customer. We are now expanding into a Paid Ads agent and a Software Developer agent, each owning an outcome the business cares about.\n\n...\n\nExternal link for Gushwork\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2023\n\n...\n\nSan Francisco, California, US\nGet directions\n\nUpdates\n\n* Gushwork reposted this\nNayrhit B\n4mo Edited\n* Report this post\nToday we launch the next chapter of Gushwork."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/90907926",
+    "title": "Gushwork | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 42,355 followers\n\nGenerate Qualified Inbound Leads from AI Search Engines like ChatGPT, Gemini and Claude on Autopilot.\n\nSee jobs Follow\n* View all 202 employees\n\n...\n\nThen they review the metric each agent delivers. We are a fast-growing team spread around the world and backed by global investors. We started with an SEO agent. It owns one metric: organic leads. Once it ranks pages and brings in leads, it reports them back to the customer. We are now expanding into a Paid Ads agent and a Software Developer agent, each owning an outcome the business cares about.\n\n...\n\nExternal link for Gushwork\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2023\nSpecialties AI, AEO, Marketing, SEO, and AI SEO\n\nLocations\n\n* Primary\nSan Francisco, California, US\nGet directions\n\nEmployees at Gushwork\n\n* ### abhisek majumdar\n* ### Ajith P Venugopal"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/528194-35",
+    "title": "Gushwork 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2023\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 190\nEmployees\n\n* Latest Deal Type\n\n* Seed\n\n* Latest Deal Amount\n\n* $9M\n\n* Investors\n\n* 8\n\nGushwork General Information\n\nDescription\n\nDeveloper of automation software designed to simplify the process of workflows in businesses with the help of a cross-border flexible workforce.\n\n...\n\nContact Information\n\nWebsite\n\nwww.gushwork.ai\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 16192 Coastal Highway\n* Lewes, DE 19958\n* United States\n+1 (888)\n\n\n"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/gushwork",
+    "title": "Gushwork — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Profiles / Companies / Gushwork\nGushwork logo G\nCOMPANY PROFILE\n\nGushwork\n\nRequest full access →\nProviding a reliable support system to businesses through the use of ai-augmented employees\nBengaluru, India Founded 2023 Marketing\n\nAbout Gushwork\n\nGushwork.ai is a cutting-edge platform designed to provide small and medium-sized businesses (SMBs) with on-demand access to a cross-border, AI-augmented remote workforce.\n\n...\n\nThe platform is particularly beneficial for companies looking to optimize their workflows without the overhead costs associated with hiring full-time employees.\nGushwork.ai's business model revolves around a subscription-based service where clients pay for the specific tasks or workflows they need to be managed.\n\n...\n\nMore Less + Source: Dealroom company data\nLocal ecosystem ↗\nValuation $25–50M Last recorded · 2026\nRevenue $1–10M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $10–50M Disclosed equity funding"
+    ]
+   },
+   {
+    "url": "https://sig-asiavc.com/company/gushwork/",
+    "title": "Gushwork | SIG Venture Capital (SVC)",
+    "excerpts": [
+     "Gushwork is building an Agent Operating System for SMBs around the world, a modern business software where AI Agents and humans work together.\nHuman business owners & leaders set goals, configure what each agent may do and review the metric it delivers. The have started with SEO agent which owns organic leads as a metric and are expanding into Paid Ads & Developer Agent. The predominatly serve high value goods and services businesses with fewer than 200 employees.\n\nABOUT Gushwork\n\nLocation: Bengaluru, India / San Francisco, USA\nInvested: 2026\nSector: Software\nhttps://www.gushwork.ai/\n* \n* \n* \nNEXT INVESTMENT\nPREVIOUS INVESTMENT\n\nABOUT Gushwork\n\nLocation: Bengaluru, India / San Francisco, USA\nInvested: 2026\nSector: Software\nhttps://www.gushwork.ai/\n* \n*"
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/02/25/gushwork-bets-on-ai-search-for-customer-leads-and-early-results-are-emerging",
+    "title": "Gushwork bets on AI search for customer leads — and early results are emerging | TechCrunch",
+    "excerpts": [
+     "As AI-powered search tools reshape how businesses are discovered online, India-founded startup Gushwork is helping companies capture customers from platforms such as ChatGPT, Gemini, and Perplexity — with early traction that is beginning to draw investor support.\n\n...\n\nThe round values Gushwork at $33 million post-money, up from about $7.5 million following its Lightspeed-led $2.1 million pre-seed in July 2023, a person familiar with the matter told TechCrunch. The latest financing brings Gushwork’s total funding to $11 million, the startup said.\n\n...\n\nThe startup, headquartered in Delaware with an office in Bengaluru, has about 70 employees in India, along with several contractors.\nTopics"
+    ]
+   },
+   {
+    "url": "https://craft.co/gushwork",
+    "title": "Gushwork Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Gushwork\n\nGushwork\n\nTotal Funding\n$2.1 M\n\nGushwork Summary\n\nCompany Summary\n\nOverview Gushwork (also known as Regents) is a company that provides AI-augmented remote workforce solutions. It offers graphic design, social media analytics, search engine optimization (SEO), lead generation, marketing automation, and other services.\nType Private\nStatus Active\nFounded 2023\nHQ Lewes, DE, US | view all locations\nWebsite https://www.gushwork.ai\nSectors * Technology\n* artificial intelligence\n* automation\n* graphic design\n* lead generation\n* seo\n* workforce management\n\n...\n\n* Adithya Venkatesh\n\nAdithya Venkatesh, Co-Founder\n\n* Linkedin\n\nLocations View all\n\n1 location detected\n\n* \n\nLewes, DE HQ\n\nUnited States\n16192 Coastal Highway\n\nCompetitors and Similar Companies"
+    ]
+   },
+   {
+    "url": "https://www.employbl.com/companies/gushwork",
+    "title": "Gushwork — Jobs, Funding & Culture",
+    "excerpts": [
+     "Employbl logo Employbl\nProduct\nFor companies Pricing Blog Docs\nSign in Start free trial\nStart free trial\nCOMPANY PROFILE · UPDATED 01 AUG 2026\n\nGushwork\n\nGushwork operates as an AI-powered global platform, designed for enterprises to outsource highly complex operational workflows.\nGushwork logo\ngushwork.ai ↗\nThis profile is unclaimed — do you work here? Claim it\nClaim it →\nFounded 2023\nHeadcount 27\nOpen roles 0\nLast raised Seed · Sign in to view\nGushwork website\nContents\n\n...\n\nShikhar Verma\nShikhar Verma\nSign up to see founders →\nOPEN ROLES\n\nHiring at Gushwork\n\nNo open roles listed right now. Check back soon or search all jobs →\nFUNDING\n\nCapital raised\n\nTotal raised\n\n...\n\n16192 Coastal Highway, Lewes, DE, 19958\nLoading map…"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/gushwork",
+    "title": "Gushwork | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nGushwork logo\n\nGushwork\n\n158 people · 0 jobs\nFollow\nScale and manage your business with an on-demand AI-augmented remote workforce!\nIndustries\nAI/ML, Business Development +3\nHeadquarters\nBrooklyn, United States\nEmployees\n1-10\nLinks\n \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nNayrhit Bhattacharya\nCo-Founder 24\nNayrhit Bhattacharya\nCollapse\nAdithya Venkatesh\nCo-founder 0\nSubhajit Gorai\nFounder’s Office - Growth 0\nTK\nTushar Kumar\nHead - Ops & Customer Success 12\nShikhar Verma\nFounder’s Office - Growth 2\nAkash Shaw\nHead of Finance 1\nShreya Das\nContent Team Lead 1\nPB\nPreksha Bharadwaj\nSenior Marketer 0\nShavi Goyal\nSEO Director 0\n\nTeams\n\nContent Production\n\n20people ·0jobs\nTT\nDB\n16 ### Customer Success\n\n...\n\nOffices\n\n* San Francisco\n2 people · 0 jobs\n* HQ\n1 person · 0 jobs"
+    ]
+   },
+   {
+    "url": "https://lsip.com/company/gushwork/",
+    "title": "Gushwork - Venture Capital - Lightspeed India's",
+    "excerpts": [
+     "Gushwork\nFounded 2023\nStatus Private\nGushwork\nLeadership\nNayrhit Bhattacharya - Co-founder & CEO\nAdithya Venkatesh - Co-founder & CPO\nLSIP Investment 2023\nStage Invested Seed\nLightspeed Team\nRahul Taneja - Partner // Advisor\nRomit Mehta - Vice President // Advisor\n* \n* \nGushwork is an agentic AI startup that helps businesses get discovered on AI search engines like ChatGPT, Claude, Perplexity, and Gemini. Gushwork has built complex AI marketing agents that create targeted, technical content to get business websites cited and recommended by AI when buyers research for vendors online.\nGushwork\n\nSign up for our email list\n\nThank you for subscribing!\n* Faction\n* Jobs\n* LP login\n* Events\n* Lighthouse\n* Contact\n© 2025 Lightspeed Management Company, L.L.C. All rights reserved.\n\n...\n\nLightspeed Management Company, L.L.C. (\"LSVP\") and Lightspeed India Partners, L.L.P. (\"LSIP\") are distinct investment advisory entities, are not a unitary enterprise and operate independently of one another."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f66a313e84499812f30689c8765fc306"
+ }
+}

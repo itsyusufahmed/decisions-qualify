@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Eden",
+  "website": "https://edenmed.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Eden",
+   "website": "https://edenmed.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.527,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9009271643427994
+   }
+  },
+  "usage": {
+   "input_tokens": 2557,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://edenmed.com/technology",
+    "title": "Technology — The Eden Imaging Platform",
+    "excerpts": [
+     "Eden Diagnostic OS replaces the fragmented stack of PACS, RIS, viewer, and reporting tools with one cloud-native system.\nSchedule\nCapture\nOrchestrate\nDiagnose\nReport\nDeliver\nMeasure\n\n...\n\nBook a Demo\nRoutes every study by subspecialty, priority, and SLA. Critical findings surface before the worklist opens.\nBook a Demo\nA cloud-native DICOM viewer built for subspecialty interpretation, with advanced visualization including MPR, 3D, PET-CT Fusion, and vessel reconstruction, all from any workstation.*\n\n...\n\nAbstract gray and black digital noise pattern on a white background.\nStewardship\nISO - 27001\nHIPAA\nSOC 2\nFDA\nINVIMA\nANVISA\nData is de-identified at the source. Every partnership is governed by written consent and processed within ISO 27001-certified infrastructure.\nContinuity\nLive dataset\nEvery deployment expands it. Every read enriches it."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/edenmed.com/scorecard.pdf?v=ggkvbi",
+    "title": "Eden: Present of AI Spotlight Scorecard",
+    "excerpts": [
+     "Editorial opinion, not advice.\nA cloud radiology operating system that the company says supports 2,800 imaging departments across 20 countries, backed by Sierra Ventures, with FDA clearance, CE marking, ISO 27001 and HIPAA stated by the company.\nhttps://presentofai.com/spotlight/edenmed.com\nTHE TEN DIMENSIONS AND THE REASON FOR EACH\n01 Founder-Market Fit\nPer Y Combinator, Julian Cantu (CEO) and Raymundo Gonzalez (CTO) lead Eden, which describes itself as the leading radiology and imaging platform in Latin America.\n\n...\n\nfrom individual hospitals to national diagnostic networks. No public pricing is shown.\n09 Trust and Safety\nEden's site states ISO 27001 and HIPAA certifications, FDA clearance and CE marking, per the company; COFEPRIS status is not stated and no certificate or registry listing is linked.\n10 Try-It-Tonight"
+    ]
+   },
+   {
+    "url": "http://edenmed.com/privacy-policy",
+    "title": "Privacy Policy — Eden",
+    "excerpts": [
+     "2.2.1 Higia, Inc. — Jurisdiction: United States (Delaware). Domicile: 300 Delaware Ave., Suite 210 #215, Wilmington, DE 19801, United States of America. Role: Parent — Primary controller.\n\n...\n\n4.2.4 Eden Creator: assistant for drafting conclusions; does not generate diagnoses.\n4.2.5 AI Report: an agent that transforms dictation into structured drafts; requires a physician's signature for release.\n\n...\n\nCATEGORIES OF DATA SUBJECTS, PERSONAL DATA, AND PURPOSES\n\nEden processes personal data of the categories of Data Subjects described in this clause.\n\n...\n\n7.1 Browsing Users. These are Data Subjects who browse the website edenmed.com without maintaining a contractual relationship with Eden.\n7.1.1 Data collected: (a) IP address (anonymized for analytics purposes); (b) browsing data: pages visited, time spent, navigation sequence, and clicks made; (c) technical device data: browser type,"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/en",
+    "title": "Eden — Clinical Superintelligence for Medical Imaging",
+    "excerpts": [
+     "Frontier AI\n\nDiagnostic OS\n\nThe operating system for end-to-end diagnostic workflows. Orchestrates how studies are routed, read, and reported across every site in a health system.\n\nDataset\n\nWith over 6.5B medical images processed every year across our data partner network, Eden powers one of the world's largest and highest-quality diagnostic imaging datasets, enabling frontier AI built on real-world clinical practice.\n\nFrontier AI\n\nCutting-edge research and state-of-the-art architectures that turn imaging into precise clinical answers, at work across thousands of facilities.\nLearn More\n\nThe diagnostic backbone of leading health systems\n\n6.5\nmedical images processed each year\n2800\nimaging departments deployed\n20\ncountries\nISO 27001 certification badge ISO 9001 certification badge ISO 13485 certification badge INVIMA logo ANVISA logo HIPAA logo FDA logo AWS logo\nPROA logo"
+    ]
+   },
+   {
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eden-health-international-inc-dba-eden-728279-06082026",
+    "title": "Eden Health International Inc. dba Eden - 728279 - 06/08/2026 | FDA",
+    "excerpts": [
+     "Delivery Method: VIA ELECTRONIC MAIL READ/DELIVERY RECEIPT REQUESTED Product: Drugs\nRecipient:\nEden Health International Inc. dba Eden\n110 16th St Ste 1431\n\n...\n\nIssuing Office: Center for Drug Evaluation and Research (CDER) United States\nJune 8, 2026\nWARNING LETTER Reference number: MARCS-CMS 728279\nTo Eden:\nThis warning letter advises you of significant violations identified during a U.S.\n\n...\n\nViolations were identified and documented during a review of Eden’s website, https://www.tryeden.com, FDA Establishment Identifier (FEI) 3044020039, in March 2026. FDA observed that your website offers compounded drug products, including semaglutide and tirzepatide products.\n\n...\n\n2\n2. Your website claims that the compounded drug products it offers are sourced from “FDA-licensed 503(a) outsourcing facilities.”"
+    ]
+   },
+   {
+    "url": "https://legal.edenmed.com/t%C3%A9rminos-y-condiciones-de-uso",
+    "title": "Términos y Condiciones de Uso",
+    "excerpts": [
+     "Search this site\nEmbedded Files\n\nTérminos y Condiciones de Uso\n\nContrato de Adhesión\nVersión 7.0\nFecha de Entrada en Vigor: 1 de enero del 2026\nAVISO IMPORTANTE\nLa lectura, comprensión y aceptación de los presentes Términos y Condiciones constituyen condición previa al uso de EDEN SUITE. La aceptación se perfecciona mediante (i) la firma de cualquier Propuesta Comercial, Cotización u Orden de Compra que los incorpore por referencia; (ii) la creación o uso de credenciales de acceso a la plataforma; o (iii) la navegación o uso del sitio web. Quien no acepte la totalidad de estos Términos y Condiciones debe abstenerse de utilizar EDEN SUITE.\n\nPREÁMBULO\n\n...\n\nLa plataforma de software de EDEN, compuesta por los siguientes módulos: (a) EDEN PACS: sistema para visualización, almacenamiento, transferencia y gestión de imágenes médicas; (b) EDEN MANAGEMENT: sistema RIS para administración de flujos, agendas, órdenes y reportes;"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/edenmedicalglobal",
+    "title": "Eden | LinkedIn",
+    "excerpts": [
+     "Follow\n* Discover all 447 employees\n* Report this company\n\nAbout us\n\nDeveloping the AI to unleash diagnostic abundance: accurate and timely medical imaging for all of humanity. Eden is the leading AI-and-cloud-native Diagnostic OS, empowering over 2,600 medical institutions across 18 countries and impacting millions of patients every year. All, with one purpose: building the best tools to perform medicine at its highest level.\nWebsite edenmed.com\nExternal link for Eden\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2016\nSpecialties Innovación tecnológica, Tecnología de la salud, Medicina, Tecnología, Mapeo en tres dimensiones, PACS, RIS, Radiología, and Healthtech\n\nLocations\n\n* Primary\n94301 Homer Ave\nPalo Alto, California 94301, US"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/about-us",
+    "title": "About Us — Eden",
+    "excerpts": [
+     "global\nVariables\nUtilities\nCUSTOM STYLES\nEden\nTechnology Impact Research About\nLog In\nBook a Demo\n\nMedicine is humanity’s most sacred work.\n\nWe build the tools it deserves: Tools for Miracles .\n\nImaging workstation displaying medical scans in a dimly lit space\nThe most important decision in medicine is the diagnosis. Everything else is downstream. A child’s treatment, a mother’s prognosis, the trajectory of a life. The quality of the tools available at that fateful moment is therefore a moral question.\nWhen the tools are worthy of the work, clinicians can practice medicine at its highest expression and create miracles. That is the standard we hold ourselves to.\n\n...\n\nWe chose to begin with medical imaging, the cornerstone of modern disease detection and management, with a single mission: to build Clinical Superintelligence and enable accurate and timely clinical answers for all of humanity."
+    ]
+   },
+   {
+    "url": "http://edenmed.com/terms-conditions",
+    "title": "Terms & Conditions — Eden",
+    "excerpts": [
+     "Anyone who does not accept these Terms and Conditions in their entirety must refrain from using EDEN SUITE.\n\nPREAMBLE\n\nThese Terms and Conditions of Use (the \"Terms\") constitute the adhesion contract governing access to and use of the EDEN SUITE platform and of the other services, modules, websites, and digital channels operated by EDEN.\nEDEN is the commercial name under which the following operate, jointly or individually as applicable to the country and to the specific commercial instrument: Higia, Inc., a company incorporated under the laws of the State of Delaware, United States of\n\n...\n\n18.2 Liability Cap. EDEN's total cumulative liability to the Client for any claim arising from or related to these Terms, EDEN SUITE, or any of its modules (including EDEN CREATOR, EDEN AI, and AI"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/impact",
+    "title": "Impact — Customer Stories and Deployments - edenmed.com",
+    "excerpts": [
+     "We serve more than 2,800 institutions across 20 countries\n\nFrom leading hospitals to remote diagnostic units, every deployment advances one mission: bringing precise diagnostics closer to every patient.\nRadiologist reviewing medical images on a laptop during a flight\n\nRemote\n\nSubspecialist radiologists reading studies for patients hundreds of miles away.\n\n...\n\nCommunities\n\nPrecise diagnostics reaching populations that have never had access to specialist care. In time.\n\nReal results from real world\n\nPatients receiving care through Eden every year\n20\nPatient portal interactions every day\n80000\nStudies read beyond the hospital walls\n40\n\nLatest deployments\n\nBuilding a Centralized Architecture for Hospitals and Teleradiology at Dasa and Lumiax\n\nBuilding a Centralized Architecture for Hospitals and Teleradiology at Dasa and Lumiax\n\nA single platform supporting enterprise hospital operations and distributed teleradiology, with more than 55,000 monthly studies."
+    ]
+   }
+  ],
+  "decision_id": "decisions_edab81b6350ef476e8ae91469298b2cc"
+ }
+}

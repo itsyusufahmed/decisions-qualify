@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Mimica",
+  "website": "https://mimica.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Mimica",
+   "website": "https://mimica.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.598,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.7019481713619928
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.573040602888713
+   }
+  },
+  "usage": {
+   "input_tokens": 3453,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobseveryhour.com/companies/mimica/",
+    "title": "Mimica Careers: 16 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Every role here is read from Mimica’s own careers page and was checked on Nov 22.\nFollow Mimica Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Mimica publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby). Every job below opens its posting there; you apply on that site.\nOpen roles 16\nRemote 16\nState the pay 0%\n\n...\n\n* M Forward Deployed Engineer, Intelligent Automation Mimica · 🇺🇸 USA — Remote Python SQL Docker 2w\n* M Associate Value Engineer (Post-Sales) Mimica · 🇺🇸 New York — Remote Junior Machine Learning SAP Generative AI 2w\n* M Customer Trust Specialist Mimica · 🇺🇸 USA — Remote Internal controls 3w\n\n...\n\nHow many jobs at Mimica are open right now? There are 16 open jobs at Mimica on Jobs Every Hour as of Nov 22, 2026. 1 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Mimica hiring right now? Yes: 16 open jobs on its own careers page as of Nov 22, 2026; 1 were added in the last seven days and 2 closed."
+    ]
+   },
+   {
+    "url": "http://tools.yukai.uk/hiring/company/mimica.ai",
+    "title": "Mimica jobs: 16 open roles, hiring by role and location (2026-11-22)",
+    "excerpts": [
+     "As of 2026-11-22, Mimica has 16 open roles on its career site, mostly sales & business development (6), data science & ai (3) and software engineering (2), in United States (9), United Kingdom (6) and Costa Rica (1). 16 roles are remote. 1 are new this week.\n* Website | mimica.ai\n* Applicant tracking system | Ashby ( careers page ): 16 roles\n* Open roles | 16 (16 remote)\n* New this week | 1\n* Roles with a salary range | 0 (0%)\n* Newest posting date | 2026-11-19\n* In our index since | 2026-10-02\n\nOpen roles by role family\n\nSales & business development 6\nData science & AI 3\n\n...\n\nCustomer Engineering / Customer Value Engineers 2\nEngineering / Machine Learning 2\nProduct / Product 2\nSales / Sales 2\nCustomer Engineering / Customer Engineering 1\nEngineering / Platform 1\n\n...\n\nAs of 2026-11-22, Mimica has 16 open roles on its career site, 1 of them new this week. What roles is Mimica hiring for?"
+    ]
+   },
+   {
+    "url": "https://jobbeacon.app/companies/mimica",
+    "title": "Mimica jobs and hiring activity",
+    "excerpts": [
+     "JobBeacon found 16 active jobs at Mimica across 12 locations, based on its validated career source.\nAlert me to new Mimica jobs\nActive jobs 16\nLocations 12\nLast validated November 21, 2026\nLatest active roles\n\nOpen jobs at Mimica\n\n16 shown\n\nSenior/Lead Python Engineer\n\nRemote Anywhere\nFirst detected by JobBeacon on November 21, 2026\nApply\n\nLead/Staff Product Manager (AI Automation) | Remote\n\nLondon | Canada | Edinburgh | Dublin | Amsterdam | Barcelona | New York\nFirst detected by JobBeacon on November 13, 2026\nApply\n\nForward Deployed Engineer, Intelligent Automation\n\nUSA\nFirst detected by JobBeacon on November 8, 2026\nApply\n\nAssociate Value Engineer (Post-Sales)\n\nNew York | Texas | Rhode Island | South Carolina | Massachusetts | North Carolina | Connecticut | New Jersey | Florida | California\nFirst detected by JobBeacon on November 5, 2026\nApply"
+    ]
+   },
+   {
+    "url": "https://www.orgticker.com/companies/mimica",
+    "title": "Mimica hiring trends: 16 open roles, growth by team | OrgTicker",
+    "excerpts": [
+     "Mimica hiring trends: open roles and growth\n\nMimica has 16 open roles on its Ashby job board as of Nov 21, 2026. In the last 7 days it posted 2 new roles and closed 2.\n16 open roles\n+2 new in 7 days\n2 closed in 7 days\n+1 net since Nov 4\n\nOpen roles by day\n\nOpen roles on Mimica's Ashby job board each morning. Tracked since Nov 4, 2026.\n\nWhat Mimica hires for\n\n* Function |  | Open | New, 30 days\n* Engineering |  | 6 | +4\n* Sales & GTM |  | 4 | \n* Marketing |  | 2 | \n* Other |  | 2 | \n* Data & ML |  | 1 | \n* Product |  | 1 | +1\n\nWhere\n\n* Country | Open\n* United States | 9\n* United Kingdom | 4\n* Not stated | 3\n\nLatest roles posted\n\n* Senior/Lead Python Engineer Engineering · Remote Anywhere · Nov 20\n* Lead/Staff Product Manager (AI Automation) | Remote Product · London · Nov 13\n* Forward Deployed Engineer, Intelligent Automation Engineering · USA · Nov 6\n* Associate Value Engineer (Post-Sales) Engineering · New York · Nov 5\nThe newest roles still open, linked to Mimica's own job board."
+    ]
+   },
+   {
+    "url": "https://remoteroles.so/companies/mimica",
+    "title": "Mimica Jobs | remoteroles",
+    "excerpts": [
+     "Opportunity Remote work from LinkedIn, X, Reddit and Upwork, in one list . Find me work ×\nCompanies › Mimica\n\nMimica jobs\n\nmimica.ai · 12 live roles · 12 remote\nMimica has 12 roles open, including solutions & sales engineering and product management. They span 2 locations.\nWhere we have enough comparable postings, the range shown below is our own estimate. 12 can be done remotely.\nAcross the 16 postings we have tracked, Mimica hires most often for solutions & sales engineering, sales development and product management.\n\nAt a glance\n\nRoles Solutions & Sales Engineering (3) · Product Management (2) · Sales Development (2) · Account Executive · Backend Engineering · 3 more\nCities * London 4\n* New York 3\nRemote (12)\nRemote 12 of 12 (100%)\nStated pay 0 of 12\nPosted 2 in the last 30 days\nVerified Nov 22, 2026\nCareers Mimica on Ashby\n\n12 open roles\n\nNewest first All jobs →\n\nMarketing · 1"
+    ]
+   },
+   {
+    "url": "https://babblinglabs.com/companies/mimica-automation",
+    "title": "Mimica Automation jobs — 16 open roles and who to contact | Babbling Labs",
+    "excerpts": [
+     "Its research and tech are backed by Entrepreneur First, Europe's most successful accelerator and seed fund.\nBased in Remote. 16 open roles, checked Nov 23, 2026.\nFor each role, see who to message at Mimica Automation: the hiring manager, a teammate and the recruiter, with a LinkedIn note ready to send — 85 suggested contacts across these roles.\n\nOpen roles at Mimica Automation\n\nMachine Learning (2)\n\n* Senior/Lead Python Engineer · Remote Anywhere\n* Senior/Lead Machine Learning Engineer · London\n\nProduct (2)\n\n* Lead/Staff Product Manager (AI Automation) | Remote · London\n* Head/VP of Product (AI Process Insights & Automation) · United Kingdom\n\nCustomer Value Engineers (2)\n\n...\n\n* Senior/Lead Solutions Engineer (Pre-Sales) · New York\n\nBDRs (2)\n\n* Business Development Representative · California\n* Associate Business Development Representative · California\n\nCustomer Engineering (1)"
+    ]
+   },
+   {
+    "url": "https://earlystagestartups.com/companies/mimica?place=Illinois%2C%20US%20%2B6%20more",
+    "title": "Mimica Jobs and Careers",
+    "excerpts": [
+     "\nMimica Jobs\n\nmimica.ai ↗ | Business & Operations Software | 16 open roles\nMimica provides AI-powered process intelligence and task mining software.\n\n...\n\nWhat Mimica is hiring for\n\nOpen roles by category.\nEngineering 4\nSales & Business Development 4\nCustomer Success & Support 2\nData & AI 2\nProduct 1\nFinance & Legal 1\nMarketing & Growth 1\nPeople & Talent 1\nHired for before, nothing open right now: Operations .\n\nWhere Mimica is hiring\n\nOpen roles by place.\nUnited States 4\nNew York City, NY, US 3\nUnited Kingdom 1\n\n...\n\nHow many roles were posted and how many closed in each week.\n* 2 Roles posted, 16 November 2026 to 22 November 2026\n* 2 Roles closed, 16 November 2026 to 22 November 2026\nWeeks run Monday to Sunday; hover over a week for its numbers.\n\nWhere the roles are moving"
+    ]
+   },
+   {
+    "url": "https://earlystagestartups.com/companies/mimica",
+    "title": "Mimica Jobs and Careers",
+    "excerpts": [
+     "What Mimica is hiring for\n\nOpen roles by category.\nEngineering 4\nSales & Business Development 4\nCustomer Success & Support 2\nData & AI 2\nProduct 1\nFinance & Legal 1\nMarketing & Growth 1\nPeople & Talent 1\nHired for before, nothing open right now: Operations .\n\nWhere Mimica is hiring\n\nOpen roles by place.\nUnited States 4\nNew York City, NY, US 3\nUnited Kingdom 1\n\n...\n\nHow many roles were posted and how many closed in each week.\n* 2 Roles posted, 16 November 2026 to 22 November 2026\n* 2 Roles closed, 16 November 2026 to 22 November 2026\nWeeks run Monday to Sunday; hover over a week for its numbers.\n\nWhere the roles are moving\n\nOpen roles in each kind of work, Sunday by Sunday, from 4 October 2026 to 22 November 2026.\n4 Oct 11 Oct 18 Oct 25 Oct 1 Nov 8 Nov 15 Nov 22 Nov\nEngineering 5 5 4 5 5 6 4 4"
+    ]
+   },
+   {
+    "url": "https://oteradar.com/company/mimica",
+    "title": "Mimica sales jobs & posted OTE (Nov 2026) | OTE Radar",
+    "excerpts": [
+     "OTE Radar\nOpen Roles Companies Pay Weekly email\nUpdated Nov 23, 2026 · 10,103 open sales roles · 714 companies\n\nMimica sales jobs & posted OTE\n\nIT & automation · 201–500 employees\n4 open sales roles, #456 of 709 companies hiring sellers. Pay posted on 0 (0%). Sales is 25% of its 16 open postings.\nALL 4 open · 0 with pay AE 1 open · 0 with pay SDR 2 open · 0 with pay SE 1 open · 0 with pay\nPay Any pay Pay posted OTE stated No pay posted Remote only Search\n\nOpen sales roles click a column header to sort\n\n* Role | Type | Location | Posted pay | \n* Enterprise & Strategic Account Executive Strategic | AE | New York; Texas; Massachusetts; North Carolina; Connecticut; New Jersey; Florida; California remote | not posted | posting\n* Associate Business Development Representative | SDR | California; Nevada; Colorado; Illinois; Arizona; Michigan; Montana remote | not posted | posting"
+    ]
+   },
+   {
+    "url": "https://yesremotejobs.com/companies/mimica",
+    "title": "Mimica Remote Jobs & Company Profile - YesRemoteJobs",
+    "excerpts": [
+     "YesRemoteJobs YesRemoteJobs\nJobs Companies Analytics\nPost a Job\n1. Home\n2. Companies\n3. Mimica\nMimica\n\nMimica\n\ncomputer software\nLondon, United Kingdom\n10-50 employees\nSince 2018\n16 open positions\nVisit Website\nFollow: linkedin\n\nOpen Positions (16)\n\nMimica ### Senior/Lead Python Engineer • Mimica · 5d 💻Engineering ⏰Full-time ⭐Senior 🇬🇧London, UK 5d ago Mimica ### Lead/Staff Product Manager (AI Automation) | Remote • Mimica · 11d 📦Product ⏰Full-time 🎯Lead / Principal 🇬🇧London, UK 11d ago Mimica ### Forward Deployed Engineer, Intelligent Automation • Mimica · 19d 💻Engineering ⏰Full-time 📈Mid Level 🇺🇸USA 19d ago Mimica ### Associate Value Engineer (Post-Sales) • Mimica · 20d 💼Sales ⏰Full-time 🌱Entry Level 🇺🇸New York, USA 20d ago Mimica ### Customer Trust Specialist • Mimica · 25d 💻Engineering ⏰Full-time 📈Mid Level 🇺🇸USA 25d ago Mimica ### Senior/Lead Machine Learning Engineer • Mimica · 1mo 🏷️Data Science ⏰Full-time ⭐Senior 🇬🇧London, UK 1mo ago"
+    ]
+   }
+  ],
+  "decision_id": "decisions_16de068688badb9edec9d044b443e6fc"
+ }
+}

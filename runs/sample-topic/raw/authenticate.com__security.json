@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Authenticate®",
+  "website": "https://authenticate.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authenticate®",
+   "website": "https://authenticate.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.531,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9982191519698649
+   }
+  },
+  "usage": {
+   "input_tokens": 4132,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://authenticate.com/resources/security-and-compliance",
+    "title": "Security & Compliance in Identity Verification - Authenticate",
+    "excerpts": [
+     "Security at Authenticate\n\nLearn about the compliance standards Authenticate follows, including HIPAA and SOC 2, to guarantee the highest level of data security and privacy protection for our clients.\nHero\n\nCompliance Measures at Authenticate\n\n### PROTECTING SENSITIVE USER INFORMATION check mark # SOC 2 Type 2 and HIPAA Compliance SOC 2 Type 2 Compliance_logo SOC 2 Type 2 Compliance: Our commitment to SOC 2 Type 2 standards involves thorough security measures that protect sensitive information from unauthorized access, ensuring reliability and integrity in managing client data. HIPAA Compliance_logo HIPAA Compliance: We rigorously enforce HIPAA standards to safeguard sensitive data through comprehensive security protocols, maintaining the privacy and security of information. ### ENSURING DATA PROTECTION AND PRIVACY check mark # GDPR and CCPA Compliance GDPR Compliance_logo GDPR Compliance: The GDPR is an EU law on data protection and privacy.\n\n...\n\nExplore Our Robust Compliance & Security Framework\n\nRequest Compliance Certificates Explore Knowledge Base\n\nIn Security We Trust\n\nAt Authenticate, trust is founded on robust compliance and privacy.\nLearn More arrow-right\nicon\n\nRole-Based Access Control (RBAC)\n\nAuthenticate uses a three-tier RBAC system to ensure access is granted according to user roles.\n* Owners have full access, including billing information.\n* Admins can run checks and configure workflows but can't access billing or account management.\n* Viewers are limited to searching and viewing report only.\nicon\n\nCloud Backup\n\nAuthenticate partners with AWS for secure and encrypted data backups. Automated scheduling ensures regular backups, while geographically distributed storage enhances disaster recovery. Regular audits verify compliance with industry security standards.\nicon\n\nData Encryption\n\nAll customer data at Authenticate is encrypted. Data at REST is protected using AES-256 encryption, and data in transit is secured with TLS. Sensitive elements, such as access tokens and keys, are encrypted at the application level before storage.\nicon\n\nDDoS Protection\n\nWe protect against DDoS attacks with rate limiting, IP blacklisting and whitelisting, along with continuous monitoring and adaptive security measures.\n\n...\n\nWe protect your data and security.\n\nWe prioritize safeguarding your data and ensuring robust security measures are in place to maintain confidentiality and integrity.\nContact Us\nData and Security\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved.\nDisclaimer : Authenticating.com LLC d/b/a Authenticate, is not a consumer reporting agency & its service does not constitute \"consumer reporting\" as such term is defined in the federal Fair Credit Reporting Act (FCRA), 15 U.S.C.A. sec 1681 et seq. The data provided from this service may not be used as a factor in establishing a consumer's eligibility for credit, insurance, employment or for any other purpose in the FCRA & you agree not to use this service for such a purpose or to take adverse action regarding any consumer application based on this service.\nNIST AICPA HIPPA PCI iBeta_Level_2 ccpa_compliant gdpr_compliant\n\nContact\n\nToll Free: (833) 2-VERIFY\nEmail: support@authenticate.com\nAddress: 1743 Sidewinder Dr, 109, Park City, UT 84060\nlinkedIn-logo"
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/faqs-compliance",
+    "title": "Explore More About Our Comprehensive Compliance Measures",
+    "excerpts": [
+     "title: Explore More About Our Comprehensive Compliance Measures description: Contact Us for Security Questionnaires and Assessment Reports at support@authenticate.com\n\n🙋‍♂️ Raise a Support Ticket\n<Authenticate>\n* 🙋‍♂️ Raise a Support Ticket\nLooking for answers? Ask us anything.\n* There are no suggestions because the search field is empty.\n\n...\n\nExplore More About Our Comprehensive Compliance Measures\n\nContact Us for Security Questionnaires and Assessment Reports at support@authenticate.com\n\nAuthenticate® rigorously adheres to several critical security and privacy regulations to ensure the protection of sensitive user information across various domains:\n\n1. SOC 2 Type 2 and HIPAA Compliance: Ensuring Protection of Sensitive Data\n\n* SOC 2 Type 2 Compliance: As a framework by the American Institute of Certified Public Accountants (AICPA), SOC 2 Type 2 demands that service providers manage data securely over time, focusing on security, availability, processing integrity, confidentiality, and privacy. Authenticate® meets these standards, safeguarding user data from unauthorized access.\n* HIPAA Compliance: This act mandates that any entity handling protected health information (PHI) must implement comprehensive physical, network, and procedural security measures. Authenticate® meets these requirements through rigorous security protocols and regular audits.\n\n2. PCI DSS Compliance: Securing Credit Card Information"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/products/sex-offender-check-pro/",
+    "title": "Instant National Sex Offender Check | Authenticate",
+    "excerpts": [
+     "Registry Checks\nYour screening process becomes bulletproof with near-instant results, and data enhancement is done when a record is found.\ngraphic\ncheckmark-icon\nInclude International Checks\ncheckmark-icon\nDownload Custom Reports\ncheckmark-icon\nFast and Scalable Criminal Check APIs\nSchedule a Demo\n\nCompliance with\n\nExtensive Coverage\nAuthenticate adheres to the highest industry standards, ensuring full compliance and certification.\ngraphic\ncheckmark-icon\nCompliant with SOC 2, GDPR, and CCPA\ncheckmark-icon\nCovers all counties and states\ncheckmark-icon\nCoverage updated every 24 hours\nLearn More\n\n...\n\nAccordion Icon\nAuthenticate begins with a real-time identity verification—ID document analysis, selfie liveness, and PII confidence scoring—to ensure the subject’s data is accurate. Once identity is verified, our engine queries 600,000+ active sex-offender records across all 50 U.S. states, U.S. territories, tribal registries, and select international sources.\n\n...\n\nIs the Authenticate sex offender check compliant with GDPR, CCPA, and SOC 2?\n\nAccordion Icon\nYes. Authenticate is SOC 2 Type II certified, encrypts data in transit (TLS 1.3) and at rest (AES-256), and follows ISO 27001 controls for auditing and access. For data subjects in the EU or California, processing relies on lawful-interest assessments, minimized retention windows, and granular consent logged via our audit API, satisfying **GDPR** and **CCPA**. Configurable redaction options hide sensitive offense narratives unless legally required, helping you balance user privacy with community safety."
+    ]
+   },
+   {
+    "url": "https://info.authenticate.com/compliance",
+    "title": "How does Authenticate® ensure Compliance? - Knowledge Base",
+    "excerpts": [
+     "How does Authenticate® ensure Compliance?\n\nComprehensive Security and Compliance at Authenticate®: Adhering to SOC 2, HIPAA, PCI DSS, GDPR, CCPA, FCRA, DPPA, and GLBA Standards\n\nAuthenticate ® adheres to stringent security and privacy regulations, including:\n1. SOC 2 Type 2 and HIPAA Compliance: Protecting Sensitive User Information\n* SOC 2 Type 2 Compliance: SOC 2 (Service Organization Control 2) is a framework designed by the American Institute of Certified Public Accountants (AICPA) to ensure that service providers securely manage data to protect the interests of their clients and their clients' customers. SOC 2 Type 2 compliance specifically requires companies to demonstrate that they have implemented controls and processes effectively over a specified period, usually six months or more. These controls typically focus on security, availability, processing integrity, confidentiality, and privacy. By adhering to SOC 2 Type 2 standards, Authenticate ® ensures that sensitive user information is adequately protected against unauthorized access and breaches.\n\n...\n\n* Verification and Background Checks\n* Step-by-Step Hub\n* Admin Profile\n* Compliance\n* Integrations\n* Pricing\n* Troubleshooting\n* Compliance & Consumer Rights\nChill listening crop-3\n1743 Sidewinder Dr, 109, Park City, UT 84060\n \nCopyright © 2026, Authenticate · Consumer rights"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/resources/blog/compliance/",
+    "title": "Ensuring Trust and Security: How Authenticate® Meets SOC 2, HIPAA, and Other Compliance Standards | Authenticate Blog",
+    "excerpts": [
+     "authenticate-logo\nProducts chevron-down-icon Solutions chevron-down-icon Resources chevron-down-icon Pricing\nContact Us Get Started\nauthenticate-logo menu-icon\nSecurity Compliance\n\nEnsuring Trust and Security: How Authenticate® Meets SOC 2, HIPAA, and Other Compliance Standards\n\nPublished 17 August 2024\nDiscover how Authenticate® ensures trust and security by adhering to SOC 2, HIPAA, GDPR, and other compliance standards. Learn about our robust security measures, including role-based access control, cloud-based backup, and data encryption.\n\n...\n\nIn the era of the internet, where the world is online all the time and where data breaches and privacy concerns are increasingly common, the identity verification industry must navigate a complex web of compliance requirements to protect sensitive information. Maintaining regulatory compliance is a legal obligation for businesses in this sector and critical for establishing trust and integrity with customers.\n\nAuthenticate®'s Compliance Framework\n\nAuthenticate® is committed to maintaining the highest data protection and privacy compliance standards. Our robust security framework ensures the safety and confidentiality of all user information, reinforcing our compliance with stringent global and regional regulations.\n\n1. SOC 2 Type 2 and HIPAA Compliance\n\n* SOC 2 Type 2 Compliance: Authenticate® adheres to SOC 2 standards, focusing on security, availability, processing integrity, confidentiality, and user data privacy over a specified period.\n* HIPAA Compliance: We protect sensitive health information by implementing comprehensive security measures, encryption, and regular audits in line with HIPAA requirements.\n\n...\n\nBy prioritizing data protection and regulatory compliance, we provide our clients with a reliable and secure platform for all their identity verification needs.\nYou can trust Authenticate® to handle sensitive data with the utmost care, ensure compliance, and safeguard your business's integrity and customers' trust.\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/products/identity/",
+    "title": "Identity Verification Solutions & KYC Services | Streamline Customer Onboarding",
+    "excerpts": [
+     "Balance Convenience and Security\nAuthenticate simplified the identity verification process with Medallion™ so users can easily prove their identity through a secure web native application.\nPrevent Any Fraudulent Activities\nUse Authenticate for:\n* Driver license verification\n* Age verification\n* KYC and AML requirements\nMeet Regulatory Requirements\nDelight your Security, Compliance, and Risk teams. Authenticate helps businesses to comply with industry standards, rules and regulations by maintaining the highest level of security with annual SOC 2 Type 2 and Health Insurance Portability and Accountability Act (HIPPA) certifications, Payment Card Industry Data Security Standard (PCI DSS) compliance, and compliance with General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), Drivers Privacy Protection Act (DPPA), Gramm-Leach-Bliley Act (GLBA) and more.\nEllipse 3 Ellipse 1"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/solutions/kyc-aml-compliance",
+    "title": "KYC & AML Compliance Solutions - Authenticate",
+    "excerpts": [
+     "Trust Authenticate to Ensure Faster KYC and Enhanced AML Compliance\n\nOur comprehensive suite of KYC/AML products is crafted to address the dynamic challenges of sophisticated financial crimes, money laundering, fraud, and identity theft. Authenticate is committed to delivering a data-driven, customisable platform for seamless, automated KYC and AML monitoring, empowering compliance teams with complete control and efficiency.\nicon\nAdvanced AML Boost\narrow-icon\nAuthenticate strengthens AML compliance by enabling companies to verify user identities, monitor for suspicious activity, and cross-reference users against our proprietary identity graphs. This comprehensive approach helps businesses meet regulatory requirements, prevent financial crimes, and ensure user due diligence.\nicon\nGlobal Coverage\narrow-icon\nAuthenticate delivers robust identity verification and fraud prevention, featuring multi-layered security coverage in all 203 countries with over 85% of US incarceration facilities covered and data updated every 60 seconds!\nicon\nSecure KYC Solutions\narrow-icon\nWe provide robust identity verification utilizing five advanced methods: providing thorough security at user onboarding. This comprehensive, multi-layered verification approach delivers unparalleled accuracy and security, protecting your business against fraud and unauthorized access. Enhance user trust and ensure compliance with our state-of-the-art identity verification solutions.\n\nIndustry-Leading Compliance and Privacy Protection\n\nAuthenticate adheres to the highest industry standards, ensuring full compliance and certification.\nLearn How arrow-right\nshield icon\nSOC 2 Type 2 and HIPAA Compliance Certified\nshield icon\nDPPA and GLBA Compliant\nshield icon\nGDPR and CCPA Compliant\nshield icon\nPCI DSS Compliant\n\nResources\n\n...\n\nSafety and Security\n\nEnhance your business security with Authenticate's instant, user-friendly solutions. Protect against fraud and fulfill all compliance requirements effortlessly with our trusted services.\nGet Started Now Arrow right\nLocation World map\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved.\nDisclaimer : Authenticating.com LLC d/b/a Authenticate, is not a consumer reporting agency & its service does not constitute \"consumer reporting\" as such term is defined in the federal Fair Credit Reporting Act (FCRA), 15 U.S.C.A. sec 1681 et seq."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/resources/blog/Identity-Verification-Infrastructure-as-a-Service/",
+    "title": "Authenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust Online | Authenticate Blog",
+    "excerpts": [
+     "Authenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust Online\n\nPublished 31 August 2022\nMore than 80 businesses and enterprises are already using Authenticate.com to stop cyber crime worldwide.\nSANTA MONICA, Calif., Aug. 31, 2022, -- Authenticate.com ( authenticate.com/ ), a leading provider of information verification technology for governments, corporations, institutions and individuals to prove identity and prevent fraud worldwide has launched their Identity Verification Infrastructure as a Service (IaaS). Now through platforms such as Shopify , Hostaway , Guesty and more, customers of Authenticate.com can verify users to stop fraud without a single line of code.\nNewly released data from the Federal Trade Commission shows that U.S. consumers reported losing more than $5.8 billion to fraud in 2021, an increase of more than 70 percent over the previous year.\n\n...\n\nAbout 18 million victims fell prey to scams through these means and methods last year, according to the 2021 Identify Fraud by Javelin Strategy & Research .\nAuthenticate.com offers worldwide photo ID and passport authentication, optional facial recognition and liveness detection, knowledge quizzes, background checks, continuous monitoring and more, all \"out-of-the-box\". Voluntarily audited and independently certified as SOC 2 Type II compliant Authenticate.com adheres to the highest cybersecurity standards. The company is now in the process of obtaining a formal opinion letter that it meets the rigorous framework published by the National Institute of Standards and Technology in their Special Publication 800-53, an exhaustive list of security and privacy protocols necessary for any vendor to be eligible for use in a federal information system."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/resources/blog/Identity%20Verification%20Infrastructure%20as%20a%20Service",
+    "title": "Authenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust Online | Authenticate Blog",
+    "excerpts": [
+     "Authenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust Online\n\nMore than 80 businesses and enterprises are already using Authenticate.com to stop cyber crime worldwide.\nCover Image of blog\nSANTA MONICA, Calif., Aug. 31, 2022, -- Authenticate.com ( authenticate.com/ ), a leading provider of information verification technology for governments, corporations, institutions and individuals to prove identity and prevent fraud worldwide has launched their Identity Verification Infrastructure as a Service (IaaS). Now through platforms such as Shopify , Hostaway , Guesty and more, customers of Authenticate.com can verify users to stop fraud without a single line of code.\nNewly released data from the Federal Trade Commission shows that U.S. consumers reported losing more than $5.8 billion to fraud in 2021, an increase of more than 70 percent over the previous year. Because the COVID-19 pandemic changed the way people shopped and transferred money, many criminals targeted digital wallets, apps, sites and services that rely on often irreversible or indisputable peer-to-peer payment methods such as Apple Pay and Zelle. About 18 million victims fell prey to scams through these means and methods last year, according to the 2021 Identify Fraud by Javelin Strategy & Research .\nAuthenticate.com offers worldwide photo ID and passport authentication, optional facial recognition and liveness detection, knowledge quizzes, background checks, continuous monitoring and more, all \"out-of-the-box\". Voluntarily audited and independently certified as SOC 2 Type II compliant Authenticate.com adheres to the highest cybersecurity standards. The company is now in the process of obtaining a formal opinion letter that it meets the rigorous framework published by the National Institute of Standards and Technology in their Special Publication 800-53, an exhaustive list of security and privacy protocols necessary for any vendor to be eligible for use in a federal information system. \"Identity fraud is by far and away the number one source of cybercrime worldwide,\" said Steve Ward, Founder & CEO of Authenticate.com . \"By offering Identity Verification Infrastructure as a Service, we are doing the difficult work of collecting sensitive personal data, processing it with the utmost integrity, and ensuring it is protected with best-in-class security."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/resources/blog/identity-verification-service",
+    "title": "The Ultimate Identity Verification Service: Why Authenticate.com Stands Out | Authenticate Blog",
+    "excerpts": [
+     "Compliance with Regulatory Standards\n\nAuthenticate.com helps businesses comply with various industry standards and regulations across sectors. Our identity verification service maintains the highest level of security with certifications such as SOC 2 Type 2, HIPAA, PCI DSS, GDPR, CCPA, FCRA, DPPA, and GLBA. We also offer advanced features like watchlist screening, sanctions monitoring, adverse media filtering, and know-your-business (KYB) checks. This comprehensive approach ensures that your business meets all necessary compliance requirements while protecting sensitive user information and mitigating fraud risks."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f90e7bce2e2dd88ca478204c9e994411"
+ }
+}

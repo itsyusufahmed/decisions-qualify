@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "AmplifAI",
+  "website": "https://amplifai.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "AmplifAI",
+   "website": "https://amplifai.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.605,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.10827547849480117
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.15009669687723362
+   }
+  },
+  "usage": {
+   "input_tokens": 2827,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.amplifai.com/careers",
+    "title": "Join the Team | AmplifAI",
+    "excerpts": [
+     "AmplifAI is recognized in Gartner® research on evaluating AI-driven customer interactions Recognized in Gartner® research\nGet the report\nGrow with AmplifAI\n\nAmplifAI Careers\n\nJob Openings\n\nAmplifAI is a fast-growing cloud-based software company leveraging AI to improve sales and service performance for Fortune 500 enterprises. We are actively looking for innovative, talented individuals to help fuel our continued growth.\n* Product ### Senior .Net Full Stack Developer - Plano We’re looking for a Senior .Net Full Stack Developer in Texas Plano, Texas View opening"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/about",
+    "title": "About Us | AmplifAI Leadership, Board, Investors and Offices",
+    "excerpts": [
+     "Powering High-Performing Human Teams and AI Agents\n\nDriving the Future of Customer Experience\nOur story Platform overview\n✕\n\nInvestors\n\nAmplifAI is backed by industry leaders.\n* CVS Health Ventures\n* Greycroft\n* LiveOak Ventures\n* Dallas Venture Capital\n\nAbout AmplifAI\n\nAmplifAI is the #1 AI-enabled platform for performance and CX management built specifically for contact centers.\nAmplifAI unifies data from all your structured and unstructured sources including voice, chat, email, social, chatbots, IVR/IVA, CRM, QA, WFM, conversational intelligence, and internal systems into a single view of performance.\nAmplifAI delivers role-specific insights and AI-recommended next best actions to frontline associates, team leaders, quality and CX teams, and senior leaders.\nFrom Auto QA to AI-powered coaching and gamification, over 10,000 teams use"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/amplifai",
+    "title": "AmplifAI — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Technology Artificial Intelligence, Deep Tech, Machine Learning\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $100–250M Last recorded · 2025\nRevenue $10–50M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $50–100M Disclosed equity funding\nUnlock exact values This page shows ranges.\n\n...\n\nSenior Software Engineer Engineering · Plano ↗ Account Executive Sales · Plano ↗ Product Manager Product · Plano ↗ Data Scientist Data · Plano ↗ Customer Success Manager Customer success · Plano ↗ Head of Marketing Marketing · Plano ↗ Track hiring at AmplifAI Open roles, team growth and hiring by function Book a demo →\nLooking for a job? The startup jobs board lists open roles.\n\n...\n\nLatest recorded traffic for AmplifAI is 18K monthly website visits, down 25% over the last three months. AmplifAI's team grew 6% over the past year."
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/platform/solutions",
+    "title": "CX and Performance Management Software | Contact Center Intelligence and Action Orchestration | AmplifAI",
+    "excerpts": [
+     "* Coaching Histories and Commitment Visibility | Displays a complete timeline of coaching actions, commitments, and follow-ups for each agent with active commitment tracking.\n* Behavior-Based Coaching | Targets behaviors tied to performance outcomes, not metrics alone, to drive skill development.\n\n...\n\n* Auto QA Design Studio | Your QA team builds, tests and changes Auto QA scorecards in the Auto QA Design Studio, with SCOUT for scorecards, PRISM for the prompts behind them and LENS for reviewing real evaluations, without waiting on a vendor or a data scientist.\n\n...\n\n* Sales Performance Analytics | AmplifAI uses sales-queue transcripts to measure conversion, segment new and existing customers, categorize objections, compare product and campaign performance, analyze competitor mentions, and rank sales representatives.\n\n...\n\n* Performance-Based Participation | Groups participants by performance tiers for fairer competition, giving each cohort a chance to win and advance.\n* Game Hub | A central hub where agents find every active game and contest they can join, all in one place.\n\n...\n\n* Capability | What it does\n* Gen AI Recognition | Generates personalized, context-aware recognition messages in real time, based on performance improvements, behavioral milestones, and system activity."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/amplifai",
+    "title": "AmplifAI company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "AI-Driven people enablement platform for employee-centric workforces.\nHQ location\nPlano, United States\nWebsite\namplifai.com\nLaunch date\n2014\nEmployees\n51-200people\nEnterprise value\n$135—202m\nJobs\n\n...\n\nLogin Book a Demo\nMore about AmplifAI\nMade with AI Edit\nAmplifAI is a technology company specializing in AI-driven performance enablement solutions designed to enhance team productivity, engagement, and retention. Operating primarily in the business-to-business (B2B) market, AmplifAI serves a diverse range of clients including contact centers, sales teams, and customer service departments. The company's platform leverages data analytics and artificial intelligence to provide personalized coaching and performance management, enabling organizations to optimize their workforce's effectiveness. By integrating with existing systems, AmplifAI offers actionable insights and next-best actions tailored to each employee, thereby improving overall performance and job satisfaction."
+    ]
+   },
+   {
+    "url": "https://email.amplifai.com/hubfs/2026%20Assets/Solution%20Guides%20-%202026/AmplifAI%20Solution%20Guide%20-%20Platform%20Overview.pdf",
+    "title": "AmplifAI Solution Guide — Platform Overview",
+    "excerpts": [
+     "How AmplifAI gathers every human, bot and AI agent interaction, connects it into one record, interprets it with a governed AI harness and orchestrates action across the contact center and beyond.\n\nD O C U M E N T\nSolution Guide\n11 pages\nA U D I E N C E\nCX, operations, analytics and AI leaders\nDirector through C-suite\nI S S U E D\n2026\nNovember update\nR E C O G N I T I O N S E C U R I T Y & C O M P L I A N C E\n0 2 I N S I D E T H I S G U I D E\n\nContents\n\n...\n\nThat connected record is what lets one platform explain performance and\nact on it , for the contact center and for the product, marketing, compliance\nand sales teams that depend on what customers say.\n\n...\n\n01 Gather the data Performance data, quality results, customer voice, every interaction channel, the AI agent platforms, and the rosters and hierarchy, because an insight no one owns never gets acted on."
+    ]
+   },
+   {
+    "url": "http://www.amplifai.com/jobs/sr-net-full-stack-developer-plano",
+    "title": "Senior .Net Full Stack Developer - Plano | AmplifAI Careers",
+    "excerpts": [
+     "Senior .Net Full Stack Developer - Plano\nProduct\n\nSenior .Net Full Stack Developer - Plano\n\nWe’re looking for a Senior .Net Full Stack Developer in Texas\nLocation Plano, Texas\nDepartment Product\nPosted July 2, 2025\nEmail and Apply\n\nA few things you can expect to jump in on right away:\n\n* Proficient in .NET technology preferred (C#) & MS SQL WWF/WCF/WPF\n* Proficiency in.NET Framework & NET Technology preferred (C#) is necessary\n* Knowledge and working experience in MS SQL2008,2012,2014\n* Good understanding of object-oriented programming (OOPs)\n* Expertise in designing and working with MVC architecture is necessary\n* JQuery, AJAX, Bootstrap, Web API\n\n...\n\n* Be self-motivated with a passion to code and willing to meet aggressive timelines\n* Possess strong logical ability and thinking skills to meet Client Requirements in specified time\n\nWe’re looking for a great teammate!"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/industries/bpos-and-outsourcing",
+    "title": "Contact Center AI for BPOs and Outsourcers | AmplifAI",
+    "excerpts": [
+     "Auto QA Contact Center AI\n24-43%\nIncrease in employee retention when BPOs implement structured, data-driven coaching programs. (BPO customer outcomes)\n\n...\n\n* Flexible Quality Form Management | Supports multiple custom quality forms with tailored scoring frameworks across teams, roles, channels, and lines of business.\n* QA-Driven Recognition | Extends the feedback loop to high scores and standout interactions with targeted recognition for praiseworthy achievements.\n\n...\n\n* Auto QA Design Studio | Your QA team builds, tests and changes Auto QA scorecards in the Auto QA Design Studio, with SCOUT for scorecards, PRISM for the prompts behind them and LENS for reviewing real evaluations, without waiting on a vendor or a data scientist.\n\n...\n\nIntroduction Identity Verification Closing Feeds Next Best Action Coach Empathy opener for J. Alvarez · from call #48211 ›\nStart the AmplifAI Platform Tour Now\n\nTalk to sales\n\nAmplifAI your CX 30 minutes today can extend your contact center capacity by 30%."
+    ]
+   },
+   {
+    "url": "https://goamplifi.com/careers",
+    "title": "Careers | Amplifi",
+    "excerpts": [
+     "Data & AI Strategy We define data strategies that make AI and change possible. Trusted Data Foundations We build governed, high-quality data foundations you can trust.\n\n...\n\nFilters\nShow filters\nAll locations All locations Remote (UK) Wisconsin\nAll employment types All employment types Full-time\n* \n\nAzure Solution Architect\n\nAs an Azure Solution Architect, you will play a key role in designing, shaping and overseeing the delivery of cloud-based solutions for Amplifi’s clients.\nDate posted 18th September 2026\nLocation Remote (UK)\nEmployment Type Full-time\nSalary £70k-£90k\nView details\n* \n\nData Engineer\n\nAmplifi's Data Engineer will be responsible for designing, building, and maintaining scalable, secure data pipelines that drive analytics and support operational data products.\nDate posted 18th September 2026\nLocation Wisconsin"
+    ]
+   },
+   {
+    "url": "https://www.amplifai.com/integrations",
+    "title": "Call Center Data Integrations | 150+ Sources | AmplifAI",
+    "excerpts": [
+     "AmplifAI is recognized in Gartner® research on evaluating AI-driven customer interactions Recognized in Gartner® research\nGet the report\nIntegrations\n\nCall Center Data Integrations\n\nYour contact center's sources, unified into one performance model.\nRequest a Demo Talk to an integration expert\n\nOne data foundation\n\nAny data, from any source, on one AmplifAI foundation.\n\n...\n\nData & BI Tableau data integration Looker data integration\nA rotating sample of 150+ cloud, on-premise and homegrown sources, unified within AmplifAI.\n\nThe integration catalogue\n\nThe platforms AmplifAI connects to today.\n\n...\n\n* Salesforce data integration ### Salesforce\nSalesforce cases, contacts, and activity history join interaction data inside AmplifAI, tying agent behaviors to the outcomes recorded in your CRM. Sales and service teams see conversion, resolution, and retention beside the coaching that moves them.\n* HubSpot data integration ### HubSpot"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d5cec1defd93babce1f05aec0edb1cd0"
+ }
+}

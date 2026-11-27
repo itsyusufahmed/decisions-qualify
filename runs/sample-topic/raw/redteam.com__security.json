@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "RedTeam - Construction Technology",
+  "website": "https://redteam.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "RedTeam - Construction Technology",
+   "website": "https://redteam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.517,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.1217911866025214
+   }
+  },
+  "usage": {
+   "input_tokens": 3252,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://redteam.com/",
+    "title": "Construction Management Software for GCs | RedTeam",
+    "excerpts": [
+     "See why 850K+ construction pros trust RedTeam to run more profitable jobs.\nRedTeam vs. Other Platforms\nCompare RedTeam to other construction platforms and see where we fit best.\nSee the Comparison\nSuccess Stories\nSee how commercial GCs use RedTeam to save time and protect profit.\nSee All Case Studies\nAbout RedTeam\nLearn who we are and why we’re built for small to mid-size commercial contractors.\nLearn More About RedTeam\n\n...\n\nBuilt for smaller and growing commercial GCs\n\nRedTeam is designed for small and midsize commercial GCs outgrowing tools like Excel, Word, and Dropbox. It brings the back office, field, and project documents into one centralized place.\n\nReal-time financial\n\nvisibility\nEliminate the lag time in job costing. Get up-to-date insight into budgets, profitability, and WIP reporting while the project is still in progress. Not after the job is over.\n\nBuilt-in workflows\n\n...\n\nWhat is RedTeam?\n\nRedTeam is construction management software built for small and mid-sized commercial GCs to manage projects , financials , documents, and team coordination in one connected platform . ##### What if spreadsheets and our current tools are working well enough?\nThey may work for a while. But as you grow, scattered tools make it harder to track documents, workflows, and job costs in one place.\n\n...\n\nConnect your job costs, workflows, documents, and teams in one platform, so you can spot issues sooner and keep more projects on track.\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\n© 2026 RedTeam Software. All rights reserved."
+    ]
+   },
+   {
+    "url": "http://redteam.com/company",
+    "title": "Learn More About Us | RedTeam",
+    "excerpts": [
+     "Who is RedTeam\n\nConsider RedTeam’s experience the cornerstone of your success.\n\nRedTeam was built by experienced contractors who understand the power of technology to enhance the construction industry. After many years in the field, we’ve gained valuable insight into developing rock-solid tools for hard-working people in the construction industry.\nOur solutions are designed to lower the stress level and improve the satisfaction with all your construction projects. Our robust, comprehensive ~~,~~ and integrated software solutions include both customizable and ready-to-go products that have a proven track record. Contractors of all sizes benefit from our field and construction management solutions. We help you streamline workflow s and achieve rewarding project success.\n\nWhy we do it\n\n...\n\nWhat we do\n\nHow RedTeam got here\n\n2004\n\ndd\n\nPaskr is born\n\nFounded by Pat Whelan. HQ in Nashville, Tennessee.\n\n2006\n\ndd\n\nRedTeam is born\n\nFounded by Michael Wright. HQ in Orlando, Florida.\n\n2011\n\ndd\n\nFieldlens is born\n\nFounded by Doug Chambers + Matt Sena. HQ in New York, New York.\n\n2016\n\ndd\n\nRedTeam Flex Mobile App\n\nRedTeam Flex mobile app (formerly FieldShare mobile app) developed to complement RedTeam Flex and launched in 2016.\n\n2017\n\ndd\n\nRedTeam Flex Integrations\n\nIntegrations with QBO, Bim360, PlanGrid and Levelset were launched.\n\n2021\n\ndd\n\nRedTeam + Fieldlens\n\nRedTeam purchased Fieldlens software from WeWork to improve its overall offering.\n\n2021\n\ndd\n\nTeamPlayer for RedTeam Flex\n\nTeamPlayer was launched by RedTeam in 2021 to streamline subcontractor relationships.\n\n2022\n\ndd\n\nRedTeam funding\n\nRedTeam announced its Series B financing round.\n\n2022\n\ndd\n\nRedTeam + Paskr\n\nRedTeam acquired Paskr to grow its footprint and market share in construction software.\n\n2022\n\ndd\n\n...\n\n* Contact\nLogin\nicon\n* Fieldlens by RedTeam\n* RedTeam Go\n* RedTeam\n* TeamPlayer\nNewsletter\nGet the latest RedTeam news and updates on the topics that matter most to you, delivered straight to your inbox every month.\nSubscribe now\n* icon\n* icon\n* icon\n* icon\n* icon\n* Terms of Service\n* Privacy Policy\n* Copyright Policy\nREDTEAM SOFTWARE, LLC © 2024 All rights reserved."
+    ]
+   },
+   {
+    "url": "https://redteam.com/about?sa=X&ved=2ahUKEwimq-yI_OiRAxWVBDQIHeloOGoQwgUoAXoECBoQDg",
+    "title": "Learn More About Us | RedTeam",
+    "excerpts": [
+     "What we do\n\nHow RedTeam got here\n\n2004\n\nPaskr is born\n\nFounded by Pat Whelan. HQ in Nashville, Tennessee.\n\n2006\n\nRedTeam is born\n\nFounded by Michael Wright. HQ in Orlando, Florida.\n\n2011\n\nFieldlens is born\n\nFounded by Doug Chambers + Matt Sena. HQ in New York, New York.\n\n2016\n\nRedTeam Flex Mobile App\n\nRedTeam Flex mobile app (formerly FieldShare mobile app) developed to complement RedTeam Flex and launched in 2016.\n\n2017\n\nRedTeam Flex Integrations\n\nIntegrations with QBO, Bim360, PlanGrid and Levelset were launched.\n\n2021\n\nRedTeam + Fieldlens\n\nRedTeam purchased Fieldlens software from WeWork to improve its overall offering.\n\n2021\n\nTeamPlayer for RedTeam Flex\n\nTeamPlayer was launched by RedTeam in 2021 to streamline subcontractor relationships.\n\n2022\n\nRedTeam funding\n\nRedTeam announced its Series B financing round.\n\n2022\n\nRedTeam + Paskr\n\nRedTeam acquired Paskr to grow its footprint and market share in construction software.\n\n2022\n\n...\n\n* Copyright Policy\nREDTEAM SOFTWARE, LLC © 2024 All rights reserved.\n×\n\nSee for yourself why 850,000+ people are using RedTeam\n\n\"If you're looking for a construction management tool that will help streamline your business and get the most out of your employees, reach out to RedTeam for a demonstration.\"\n\n-Craig F. | CEO- DWC Construction\n\nGet started by"
+    ]
+   },
+   {
+    "url": "https://redteam.com/about/",
+    "title": "About RedTeam | Construction Management Software",
+    "excerpts": [
+     "Bringing order to the job for commercial GCs, 20+ years and counting\n\nRedTeam brings the job into one trusted source of truth, giving small to mid-sized commercial GCs the clarity to work faster, stay organized, and keep projects under control.\nBook a Demo\n\nOUR MISSION\n\nIt's simple: help contractors run better jobs\n\nWe partner with small to mid-size commercial GCs to help them run more profitable jobs with construction management software that’s easy to use and built for the way you actually work.\n$22B\n\nin project value managed through RedTeam\n\n$27M\n\n...\n\nChristian Crenshaw\nCEO, CMC Development & Construction\n\nWe’re building. Come join us.\n\nOur team is growing fast, and we’re always looking for smart people.\nSee Open Positions\n\nGet a Demo\n\nPut out fewer fires. Keep more control of the job.\n\nSee how RedTeam helps your team catch project issues earlier, before they turn into budget surprises.\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\n© 2026 RedTeam Software. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://redteam.com/platform/",
+    "title": "One Platform from Preconstruction to Closeout | RedTeam",
+    "excerpts": [
+     "Get a tailored demo and see how RedTeam helps your team bring project chaos under control.\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\n© 2026 RedTeam Software. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://redteam.com/product-release/",
+    "title": "RedTeam Product Release Notes & Updates",
+    "excerpts": [
+     "Product Updates\n\nFresh updates from RedTeam\n\nCatch up on recent product improvements built to help your team work better.\n* Product Updates\n* 2 MIN READ\n\nRedTeam Flex Release Notes: November 11, 2026\n\nRead More\n* Product Updates\n* 5 MIN READ\n\nRedTeam Go Release Notes: November 9, 2026\n\nRead More\n* Product Updates , RedTeam Flex\n* 4 MIN READ\n\nRedTeam Flex Release Notes: October 27, 2026\n\n...\n\nRead More\nLoad More\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\n© 2026 RedTeam Software. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://redteam.com/product/redteam-go",
+    "title": "One Platform from Preconstruction to Closeout | RedTeam",
+    "excerpts": [
+     "It's built into the platform.\nLess admin. More building.\nRedTeam takes repetitive data entry off your team’s plate, so they can focus on bids, budgets, and the jobsite.\nBook a Demo\nEstimating & bidding\nEnter your scope and pricing once, and RedTeam carries it from bid to subcontract. No re-keying numbers, fewer errors, and more time back for your team. Drawings, documents & specs\nAccess the latest project files from office or field. Daily reports, photos & field updates\nKnow what’s happening on site without driving out there. Daily reports and progress photos come straight from the field, and alerts flag schedule slips early, so you can step in before a small delay turns into a big one.\n\n...\n\nGet a tailored demo and see how RedTeam helps your team bring project chaos under control.\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\nWhat We Do\n\n...\n\n* Customer Support\n* Careers\n* Contact Us\nLogin\n* RedTeam Go\n* RedTeam Flex\n* Fieldlens by RedTeam\n* TeamPlayer\n© 2026 RedTeam Software. All rights reserved.\nPrivacy Policy Subscription & Services Agreement Terms of Service SMS Terms Copyright Policy\nPrivacy Policy | Subscription & Services Agreement | Terms of Service | SMS Terms | Copyright Policy"
+    ]
+   },
+   {
+    "url": "https://main.redteam.com/",
+    "title": "RedTeam",
+    "excerpts": [
+     "RedTeam Software\nConstruction management solutions built for every member of your team.\n\n## \n\nRedTeam\nRedTeam Construction Management Platform."
+    ]
+   },
+   {
+    "url": "https://redteam.com/pressroom/",
+    "title": "Press Room | RedTeam",
+    "excerpts": [
+     "×\nBlogs, help articles, features...\nSearch\nPress Room\n\nWelcome to RedTeam’s press room.\n\nRead about our product updates and company news.\n\nStay up-to-date on all things RedTeam. Explore our press room for updates on our team, product solutions, integration partners and more.\n\nHighlights\n\nSeptember 4, 2025\n\nRedTeam Announces Submittals: Smarter, Faster AI-Enhanced Workflow for Construction Teams\nRead more\n\n...\n\n* TeamPlayer\nNewsletter\nGet the latest RedTeam news and updates on the topics that matter most to you, delivered straight to your inbox every month.\nSubscribe now\n* icon\n* icon\n* icon\n* icon\n* icon\n* icon\n* Subscription and Services Agreement\n* User Terms of Service\n* Privacy Policy\n* Copyright Policy\nREDTEAM SOFTWARE, LLC © 2024 All rights reserved."
+    ]
+   },
+   {
+    "url": "https://redteam.com/construction-project-management-software/",
+    "title": "Construction Project Management Software | RedTeam",
+    "excerpts": [
+     "Why RedTeam\n\nBuilt for growing commercial GCs like you, RedTeam connects the entire project from precon through closeout — so every team works from one source of truth.\n\n$22B\n\nin project value managed through RedTeam\n\n30+ HOURS\n\naverage time saved per week\n\n$27M\n\nin annual margin protected\n\nTrusted By Hundreds Of\n\nCommercial General Contractors Nationwide\n\n...\n\ng2 fall 2026 badge - high performer - small business\ng2 fall 2026 badge - best roi - small business\ng2 fall 2026 badge - fastest implementation - small business\ng2 fall 2026 badge - most implementable - small business\nredteam logo\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work.\nLinkedin Facebook Instagram Youtube\n© 2026 RedTeam Software. All rights reserved."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d6d9a5e1acdceb75149b3bb5400c591b"
+ }
+}

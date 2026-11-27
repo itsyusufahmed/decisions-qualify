@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Owl.co",
+  "website": "https://owl.co",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Owl.co",
+   "website": "https://owl.co",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.604,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "canada",
+    "probabilities": {
+     "united_states": 0.001497500432462913,
+     "canada": 0.9962180308972003,
+     "united_kingdom": 0.00036240600328183716,
+     "germany": 9.17477591279491e-05,
+     "france": 7.033186331913755e-05,
+     "netherlands": 8.535263027147628e-05,
+     "israel": 0.0004707831487062947,
+     "india": 7.458574083330465e-05,
+     "australia": 6.720018685131293e-05,
+     "singapore": 4.65305222081471e-05,
+     "other": 0.0003845191373068175,
+     "unknown": 0.0006310116784302244
+    },
+    "confidence": 0.9958742155242185
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.004380966011021655,
+     "51_200": 0.9801839058178302,
+     "201_1000": 0.000537225762175946,
+     "1001_plus": 0.00033195813785962127,
+     "unknown": 0.014565944271112586
+    },
+    "confidence": 0.9752298822722877
+   }
+  },
+  "usage": {
+   "input_tokens": 2813,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://linkedin.com/company/owldotco",
+    "title": "Owl.co | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Join now \n\nOwl.co\n\nSoftware Development\n\nVancouver, British Columbia 24,593 followers\n\nAI-Guided Claim Insights Enriched by External Data\n\nSee jobs Follow\n* View all 92 employees\n* Report this company\n\nAbout us\n\nOwl.co offers the leading Claims Intelligence technologies that empowers the world's largest insurers to unlock insights, prioritize claims and explore best practices with unprecedented accuracy and efficiency.\nWebsite http://www.owl.co\nExternal link for Owl.co\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Vancouver, British Columbia\nType Privately Held\nFounded 2019\nSpecialties Fraud Detection, Identity Proofing, Data, Data Enrichment, and Team Management\n\nLocations\n\n* Primary\nVancouver, British Columbia V2A , CA\nGet directions\n* Toronto, Ontario M5G, CA"
+    ]
+   },
+   {
+    "url": "https://owl.co/about?sa=X&ved=2ahUKEwip2t-6iOKSAxWZEFkFHfk6JsgQwgUoA3oECBAQEg",
+    "title": "About | Mission and Philosophy | Owl.co",
+    "excerpts": [
+     "Empowering Insurance Teams\n\nOwl.co is a forward-thinking AI company committed to helping claims leaders transform insurance.\nOur technology equips insurers with human-first intelligence for ethical, informed, and swift decisions.\nOur Mission\n\nWe Strive to Provide Knowledge\n\nWith every claim, insurers have the possibility to make a positive difference in someone’s life.\nWe aim to liberate claims teams with intelligence so they can do their best work helping claimants and you can build a human-first future for insurance.\nOur Philosophy\n\nWe Care About Truth\n\nWith clarity and knowledge, insurers have the confidence they need to make impactful claims decisions.\n\n...\n\nVancouver\n1280 Homer St. Vancouver, B.C.\nNew York City\n704-636 Broadway New York City, N.Y.\nToronto\n241 Yonge St., Floor 2 Toronto, ON\nOwl Labs Inc."
+    ]
+   },
+   {
+    "url": "https://owl.co/about",
+    "title": "About | Mission and Philosophy",
+    "excerpts": [
+     "Products ▾ Solutions ▾ Resources ▾ Company ▾\nBook a briefing\n01 About Owl\n\nWe built Owl for the person on the other end of the file.\n\nEvery year, tens of millions of people file an insurance claim on the worst day of their year, and then they wait. Behind every claim is a file of 800 to 2,400 pages no single examiner can read in full. Owl is the company that decided that wait is the problem worth solving.\n02 In production\n0.0 M\nclaimants helped in 2025\n0.0 B\nclaim pages read\n0\ncarriers in production\n0\ndays saved per file, median\n01 Our mission\n\nWe Strive to Provide Knowledge\n\n...\n\nEach one gates a release, sits in a contract, or both.\n01 AI never denies a claim. –\nOwl never makes the adverse decision. Adverse determinations require a licensed human reviewer and a written rationale."
+    ]
+   },
+   {
+    "url": "https://app.welcometothejungle.com/companies/Owl-co",
+    "title": "Owl.co Jobs and Careers | Welcome to the Jungle (formerly Otta)",
+    "excerpts": [
+     "* Jobs Explore jobs\n* Companies Discover companies\n* Sign in Sign in\n\nOwl.co\n\nInsurance fraud detection platform\nOwl.co logo\n21-100 employees\n* B2B\n* Banking\n* Insurance\n* Financial Services\n* SaaS\n* Cyber Security\nGastown, Vancouver, BC\nOwl.co logo\nOwl.co headquarter Google Maps location HQ\nJump to section\n* Company mission\n* Insights\n* Our take\n* Benefits\n* Funding\n* Leadership and people\n* Office\n\nCompany mission\n\nTo bring the state of the art ML and MLP methods to transform traditionally manual activity into an equitable process.\nTop investors\n7% employee growth in 12 months\n### Glassdoor (3.9) Glassdoor star icon Glassdoor star icon Glassdoor star icon Glassdoor star icon Glassdoor star icon\n\nOur take\n\nInsurance fraud is an $80B problem annually for American consumers, and Owl.co is looking to put a stop to it."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/owl-co",
+    "title": "Owl.co — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Owl.co's mission is to streamline the claim process, ensuring that decisions benefit the claimants and lead to quicker resolutions.\nThe business model of Owl.co revolves around providing a software-as-a-service (SaaS) platform.\n\n...\n\nOwl.co makes money through subscription fees paid by insurance companies for access to its platform.\n\n...\n\nThis benefits both insurers and claimants by making the process faster, fairer, and more efficient.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 95\nOpen positions 12\nDealroom signal 78.8 /100\nIndustry Fintech, Marketing\nSub-industry Financial Management Solutions, Marketing Analytics\nSector Insurtech Claim\nTechnology Artificial Intelligence, Machine Learning\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nRevenue $10–50M Latest reported FY"
+    ]
+   },
+   {
+    "url": "https://standout.work/companies/5913fc12-8b86-4257-9fc5-0bc12151ae59",
+    "title": "Owl.co | ai, b2b, enterprise, insurance, software_development | Standout | Standout",
+    "excerpts": [
+     "Standout Standout\nTalk to Standout\nBack to companies\nOwl.co\n\nOwl.co\n\nAI-powered Claims Intelligence platform that helps the world's largest insurers make faster, fairer, and more accurate claims decisions.\nVancouver, British Columbia, Canada\n91 employees\nai, b2b, enterprise, insurance, software_development\nSeries B · $40M\nFounded 2019\nWebsite\n\nAbout Owl.co\n\nOwl.co is the leading Claims Intelligence platform, building applied AI systems for high-stakes, real-world decisions in the insurance industry. Their technology is deployed in production at some of the largest carriers in North America, helping insurers unlock insights, prioritize claims, and explore best practices with unprecedented accuracy and efficiency.\n\n...\n\nLocation Vancouver, British Columbia, Canada\nIndustry ai, b2b, enterprise, insurance, software_development"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/owl_co",
+    "title": "Owl.co company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "A data aggregator/analyzer that helps Financial Institutions know their customers like never before.\nHQ location\nVancouver, Canada\nWebsite\nowl.co\nLaunch date\nAug 2017\nEmployees\n51-200people\nEnterprise value\n$88—132m\nhttps://twitter.com/owldotco https://www.linkedin.com/company/owldotco/\nSomething missing? Suggest an update\n* B2B\n* saas\n* commission\n* fintech\n* marketing\n\n...\n\nThe company operates in the North American market, where many claimants face long delays, incorrect decisions, and high premiums. Owl.co's mission is to streamline the claim process, ensuring that decisions benefit the claimants and lead to quicker resolutions.\nThe business model of Owl.co revolves around providing a software-as-a-service (SaaS) platform. Insurers subscribe to this platform to gain access to its advanced data analytics and machine learning capabilities."
+    ]
+   },
+   {
+    "url": "https://holtxchange.com/owl-co",
+    "title": "OWL.CO – Holt Xchange",
+    "excerpts": [
+     "Menu Close\n* \n* Home\n* Our Portfolio\n* Our Venture Partners\n* In the News\n* Engage With Us\n* Login\n\nOWL.CO\n\nOWL.CO\n\nRegTech\n\nOwl.co\nLinkedIn\nVancouver & Toronto (Canada), New York (US)\nSean Merat – CEO\nSohrab Merat – CPO\nVahid Mirjalili – COO\n\nProblem\n\nFinancial institutions are challenged in terms of knowing their customers better for risk assessment, customized onboarding, product recommendation and fraud detection.\n\nSolution\n\nOwl offers compliant virtual agents that deal with sensitive data to complete sales and improve customer service for various products of banks and insurers. Owl provides a proprietary zero-knowledge platform with unique customer profiling capabilities allowing highly regulated institutions to offer personalized solutions to their customers without compromising security or integrity of data."
+    ]
+   },
+   {
+    "url": "https://www.pitchbook.com/profiles/company/233015-50",
+    "title": "Owl.Co 2025 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2018\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 89\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $30M\n\n* Investors\n\n* 22\n\nOwl.Co General Information\n\nDescription\n\nOperator of an insurance claim monitoring platform intended to help financial institutions know their customers.\n\n...\n\nCorporate Office\n\n* 1280 Homer Street\n* Vancouver, British Columbia V6B 2Y5\n* Canada\n\n\nPrimary Industry\nFinancial Software\nOther Industries\nOther Financial Services\nVertical(s)\n\n...\n\nOwl.Co FAQs\n\n* \n\nWhen was Owl.Co founded?\n\nOwl.Co was founded in"
+    ]
+   },
+   {
+    "url": "https://craft.co/owl-co",
+    "title": "Owl.co Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Supplier Risk\n\nOwl.co\n\nTotal Funding\n$2 M\n\nOwl.co Summary\n\nCompany Summary\n\nOverview Owl.co (also known as Owl Labs) is a company that develops a claims intelligence platform for the insurance industry. Its products include OwlSense, a platform for claims processing by integrating insights; OwlVision, an AI-powered tool designed to analyze claims documents, including medical and legal records; and OwlSignal, a systematically compiles and analyzes internal data, generating a detailed list of insights.\nType Private\nStatus Active\nFounded 2018\nHQ Vancouver, CA | view all locations\nWebsite https://www.owl.co\nCybersecurity rating\nSectors * Technology\n* artificial intelligence\n* documents\n* fintech\n* platform\n* Homepage\n* Linkedin\n* instagram\n* youtube\n* twitter\n\n...\n\n* Locations\n* Competitors\n\nKey People\n\n* \n\nKris Hansen, Chief Technology Officer\n\nLocations View all\n\n3 locations detected\n\n* \n\nVancouver, BC HQ\n\nCanada\n1280 Homer Street\n* \n\nNew York, NY"
+    ]
+   }
+  ],
+  "decision_id": "decisions_bb5d3391da3071090c6208a771590477"
+ }
+}

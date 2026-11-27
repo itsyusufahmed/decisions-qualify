@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Wellinks",
+  "website": "https://wellinks.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Wellinks",
+   "website": "https://wellinks.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.546,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.04604923305466779
+   }
+  },
+  "usage": {
+   "input_tokens": 2448,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.wellinks.com/legal/terms-of-services",
+    "title": "Terms of Services | Wellinks",
+    "excerpts": [
+     "Eligibility to Use the Services\nTo use the Services You must be, and represent and warrant that You are, at least the age of majority in your state, province or jurisdiction of residence, or if You are under the age of majority in Your state, province, or jurisdiction of residence, You represent and warrant that Your parent or legal guardian has reviewed these Terms with You and accepts them on\n\n...\n\nYou are responsible for the data security of the systems used to access the Service and for the transmission and receipt of information using such systems. We are not responsible for any errors or problems that arise from the malfunction or failure of the Internet or Your equipment or software.\n* No Medical Advice\nTo be clear, Wellinks does not provide any healthcare services. WELLINKS IS NOT A MEDICAL SERVICE PROVIDER OR AN EMERGENCY RESPONDER, nor is it a health insurance company or licensed to sell health insurance."
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/legal/privacy-policy",
+    "title": "Privacy Policy | Wellinks",
+    "excerpts": [
+     "This Privacy Policy does not apply to information collected from users who log-in to the password-protected and secure portions of our Services’ platform (\" Secure Platform\n\n...\n\n(ii)\n\nSubsidiaries and Affiliates. We may share your Personal Information with Our parent companies, subsidiaries, joint ventures, and affiliated companies for purposes of management and analysis, decision-making, and other business purposes, consistent with this Privacy Policy.\n\n(iii)\n\nPatient-Authorized Persons.\n\n...\n\nA number of states require us to provide residents of those states with additional information and rights. Please click here to see a list of those states and links to the state-specific disclosures.\n\n...\n\nFor more information, if you are in the European Economic Area (EEA), please contact your local data protection authority in the EEA.\n\n5.\n\nHOW DOES WELLINKS PROTECT MY PERSONAL INFORMATION?\n\nWellinks is committed to protecting the security and conﬁdentiality of Your Personal Information."
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/",
+    "title": "Pulmonary Rehabilitation & COPD Management | Wellinks",
+    "excerpts": [
+     "Wellinks-Logo-Blue\nOur Solution\nSpire RPM System\nWho We Serve\nPayers & Providers Patients\nResources\nAbout COPD Testimonials\nAbout Us\nCompany Careers News\nContact Us\n\nWellinks is redefining how cardiopulmonary care is delivered.\n\nThe Wellinks solution combines virtual chronic care management with remote patient monitoring using its proprietary, FDA-cleared Spire Remote Patient Monitoring System.\n\n...\n\nOur care team helps members understand their conditions, develops individualized care plans, and supports engagement between visits. Each member's goals remain at the center of care.\nhome member left image\nhome meber image\n\nFrom Continuous* Data to Informed Intervention\n\n...\n\nA Platform That Unifies Data, Insights, and Clinical Pathways\n\nWellinks brings together population-level information, data, and evidence-based care pathways to support informed and individualized care.\nRules based engine\nRules based engine\nUses available claims, ADT, demographic, and patient-reported information to support population segmentation and care-team review."
+    ]
+   },
+   {
+    "url": "https://wellinks.com/about",
+    "title": "About Us | Our Story | Wellinks",
+    "excerpts": [
+     "Transforming Respiratory Care for a Healthier Tomorrow\n\nAt Wellinks, we believe that by enhancing care for those with chronic respiratory diseases, we can help individuals achieve healthier, more fulfilling lives.\nGet In Touch\nTwo hands holding each other gently - Wellinks Images\n\nOur Story\n\nTransforming Pulmonary Care with Wellinks\n\nChronic respiratory care often leaves patients with gaps in support, struggling with symptoms, and lacking continuous care. That's where Wellinks steps in.\nWellinks was founded to revolutionize pulmonary care. We offer personalized care plans, one-on-one clinical coaching, and access to healthcare professionals via text, phone, or video. Since our inception, we've empowered thousands of patients to manage their respiratory health and receive essential care between in-person visits."
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/legal/privacy-policy-multistate",
+    "title": "Privacy Policy - Multi-State",
+    "excerpts": [
+     "Wellinks-Logo-Blue\nOur Solution\nSpire RPM System\nWho We Serve\nPayers & Providers Patients\nResources\nAbout COPD Testimonials\nAbout Us\nCompany Careers News\nContact Us\n\nMulti-State Privacy Notice\n\nPrivacy Policy → California Privacy Notice → Nevada Privacy Notice →\nResidents of Colorado, Connecticut, Delaware, Iowa, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Tennessee,\n\n...\n\nThe following additional information is required to be provided by covered businesses under applicable state laws. This Multi-State Privacy Notice (the “Multi-State Notice”) supplements the information contained in the Convexity Scientific Inc.\n\n...\n\nby visiting the “File a Compliant” page here or contacting the Consumer Assistance Unit at 860-808-5420.\n\n5. ADDITIONAL MINNESOTA RIGHTS"
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/about-us",
+    "title": "About Us | Our Story | Wellinks",
+    "excerpts": [
+     "Wellinks-Logo-Blue\nOur Solution\nSpire RPM System\nWho We Serve\nPayers & Providers Patients\nResources\nAbout COPD Testimonials\nAbout Us\nCompany Careers News\nContact Us\n\n...\n\nConfirm my preferences and close\n\nTransforming Cardiopulmonary Care for a Healthier Tomorrow\n\nAt Wellinks, we believe that by enhancing care for those with chronic cardiopulmonary diseases, we can help individuals achieve healthier, more fulfilling lives.\nGet In Touch\nTwo hands holding each other gently - Wellinks Images\n\nOur Story\n\nTransforming Cardiopulmonary Care with Wellinks\n\n...\n\nWellinks is dedicated to revolutionizing chronic cardiopulmonary care management through innovative solutions and patient-centered approaches.\narrow\n85 Willow Street New Haven, CT 06511\nFollow Us\nOur Solution\nSpire RPM System\nWho We Serve\nProviders & Payers Patients\nResources\nAbout COPD Testimonials\nAbout"
+    ]
+   },
+   {
+    "url": "https://www.wellinks.com/legal/hipaa",
+    "title": "HIPAA Notice of Privacy Practices | Wellinks",
+    "excerpts": [
+     "Confirm my preferences and close\n\nHIPAA Privacy Practices\n\nLast Updated: 4/21/2023\nNotice of HIPAA Privacy Practices\nTHIS NOTICE DESCRIBES HOW WE MAY ACCESS HEALTH INFORMATION ABOUT YOU AND HOW THAT INFORMATION MAY BE USED.\n\n...\n\nWhere an applicable state law or any other applicable law or regulation requires more protection for your PHI than HIPAA, we comply with that law or regulation as well.\nBelow, we describe different ways that we may use your PHI amongst ourselves and disclose your PHI to other persons and entities.\n\n...\n\nyour health insurer, or other health care providers) for their health care operations and to certain companies that provide those covered entities with services as their business associates.\n\n...\n\nWe may disclose your PHI to organizations that facilitate organ, eye, or tissue procurement, tissue banking, or transplantation.\nResearch that Does Not Involve Your Treatment.\nWhen a research study does not involve any treatment, we may disclose your PHI to researchers. To do this, we will either ask your permission to use your PHI or we will use a special process that protects the privacy of your PHI."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/wellinkshealth",
+    "title": "Wellinks | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Join now\n\nWellinks\n\nHospitals and Health Care\n\nNew Haven, Connecticut4,115 followers\n\nEvery Breath Counts\n\n...\n\nWellinks provides a welcoming and inclusive environment where members trust they will receive the best possible care and guidance in managing their COPD. Our solution is intuitive, engaging, and fully integrated across the care journey — empowering patients with the peace of mind and freedom to live fully and breathe freely.\nWebsite http://www.wellinks.com\nExternal link for Wellinks\nIndustry Hospitals and Health Care\nCompany size 11-50 employees\nHeadquarters New Haven, Connecticut\nType Privately Held\nFounded 2014\nSpecialties Medical Devices, Consumer Products, Healthcare, Wellness, Fitness, Respiratory, Pulmonology, Asthma, COPD, Startups, Medtech, Pharmaceuticals, Cardiopulmonary, Value-Based Care, Spire, Spire Tag, CHF, Virtual-Care, and Remote Monitoring System"
+    ]
+   },
+   {
+    "url": "https://telescoped.com/company/wellinks",
+    "title": "Wellinks | Telescoped",
+    "excerpts": [
+     "Its product combines wearable monitoring, a patient application, virtual care and care-management support. Its engineers build the software and data systems behind the Spire Remote Patient Monitoring System: devices collect respiratory rate, pulse, sleep and activity information, while the application transmits measurements and connects patients with coaching resources and customized recommendations.\n\n...\n\nEngineers therefore work on systems with privacy, access-control, data-integrity and operational-reliability implications, even though Wellinks states that it is not itself a medical provider or emergency-response service. Wellinks is headquartered in New Haven, Connecticut. The available company information does not specify an engineering work arrangement or eligibility for engineers based in Latin America.\n\nCompany Info\n\nSize\n11-50 employees (LinkedIn)\nLocation\nNew Haven, Connecticut\nWebsite\nwellinks.com\n\nEngineering team"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/wellinks",
+    "title": "Wellinks Funding History: $49.0M | Indexed.vc",
+    "excerpts": [
+     "Indexed logomark indexed .vc\nBrowse Discover Builder Rankings Pricing\nSearch... ⌘K Log in Sign up\n1. Indexed\n2. › Healthcare\n3. › Wellinks\n\nWellinks\n\nPulmonary Rehabilitation | COPD Management\nSave\nFollow\nWellinks is a healthcare company in New Haven, United States. It has raised $49.0M across 3 rounds, most recently a $10.0M Series B in August 2026.\nHealthcare\nShare Claim or update this profile Report data issue\nHeadquarters New Haven, Connecticut\nEmployees 11–50\nBusiness Model B2B2C\nWebsite wellinks.com\nTotal Funding $49.0M\nLast Round $10.0M Series B Aug 2026\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 3 funding rounds and 5 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0a1aa1d3e7873a9689a94ed6c9ac041f"
+ }
+}

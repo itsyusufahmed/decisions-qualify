@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Auterion",
+  "website": "https://auterion.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Auterion",
+   "website": "https://auterion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.718,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9947003503173519
+   }
+  },
+  "usage": {
+   "input_tokens": 2189,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://auterion.com/enterprise/suite",
+    "title": "Auterion Suite | Auterion",
+    "excerpts": [
+     "Try Auterion Suite\nSee pricing\n\nAuterion Suite - subscription for ONLINE services\n\n...\n\nManage and streamline your pilot information and documents across the stack, from the cloud to Auterion Mission Control.\n\nMission Cloud Sync\n\n...\n\nExperience the full power of Auterion Suite with our new Pro Tier, designed for optimal operations efficiency at a competitive price\n\nBasic\n\nGet started with Auterion connected workflows and streamline your operations with the Suite functionalities\n$0\n* Manage up to 2 vehicles\n\n...\n\n* FAA regulatory reports and compliance\n* Dedicated Customer Success Manager\nGet started with Auterion Suite now\nDownload the full Auterion Suite Pricing"
+    ]
+   },
+   {
+    "url": "http://auterion.com/product/suite",
+    "title": "Auterion Suite | Auterion",
+    "excerpts": [
+     "Try Auterion Suite\nSee pricing\n\nAuterion Suite - subscription for ONLINE services\n\n...\n\nManage and streamline your pilot information and documents across the stack, from the cloud to Auterion Mission Control.\n\nMission Cloud Sync\n\nAutomatically synchronizes your mission planning and data, making them easily accessible across all your devices\n\nAsset management"
+    ]
+   },
+   {
+    "url": "https://auterion.com/pricing",
+    "title": "Auterion | The leading platform for autonomous systems",
+    "excerpts": [
+     "Auterion’s Long Range One Way Attack capability delivers precision effects at distances of up to 1,000 miles and combines combat-tested hardware with Auterion’s open, software-defined autonomy stack to deliver resilient, scalable strike capability.\n\nSkynode X\n\nAutonomy. Integrated.\n\nReady to deploy.\nSkynode X is the fastest path from airframe to autonomous operations with the Auterion platform. One tightly integrated compute and autopilot system for mission planning, real-time video, fleet operations, and continuous flight analytics. Built for teams that need reliable autonomy — not another stack to assemble. Deploy smarter workflows, stream data live, and close the loop with cloud-based insights and predictive maintenance.\nStart flying autonomous\nExplore AI Node for Skynode X\n\nAuterionOS\n\nThe operating system for autonomous robots."
+    ]
+   },
+   {
+    "url": "https://auterion.com/products",
+    "title": "Product | Auterion",
+    "excerpts": [
+     "* Product\n* AuterionOS\n* Skynode\n* Auterion Nemyx\n* Nemyx VLS\n* Long Range\n* Partners\n* News\n* Company\n* About\n* Press\n* Code of ethics\n* Legal\n* Contact\n* Careers\nContact Careers\nProduct Overview\n\nEverything you need to deploy autonomy at scale\n\nAuterion turns individual vehicles into a unified robotic fleet.\nOne platform to manage aircraft, ground systems, payloads, data, and applications. One architecture to integrate partners, sensors, and enterprise software. One secure foundation for continuous capability upgrades.\n\n...\n\n* Automate complex workflows.\n* Deliver a consistent user experience across every vehicle.\nFrom a single drone to a global fleet — one platform, one architecture.\nDiscover AuterionOS\nAuterion Suite\n\n...\n\nAuterion Mission Control\n\nOne interface for every vehicle. Every mission.\n\nPlan, execute, and monitor operations from a single application — whether you’re flying one drone or coordinating a global fleet."
+    ]
+   },
+   {
+    "url": "https://auterion.com/wp-content/uploads/2026/08/20260801_AuterionGmbH_AGB_Final.pdf",
+    "title": "20260801_AuterionGmbH_AGB_Final.docx",
+    "excerpts": [
+     "OEM Partner Terms\n9. Trademark License and Publicity\n10. Prices, Taxes and Payment\n11. Warranty and Defect Rights\n12. Liability\n13. Intellectual Property, Feedback and Resultant Data\n14.\n\n...\n\nNotwithstanding the foregoing, Auterion may make changes without such consent where required by a change in applicable law, a binding governmental or court order, or to address a material security vulnerability, provided that the change is limited to what is\n\n...\n\nConclusion of Contract and Order of Precedence ( Vertragsschluss ) 3.1 Auterion's offers, price lists, quotations, product descriptions, online information, forecasts, delivery estimates and other documents are non-binding invitations to submit an order unless expressly designated by Auterion as binding.\n\n...\n\n10.1 Prices are as individually agreed or, absent individual agreement, as set forth in Auterion's current price list at the time of acceptance. Price lists and quotations may be changed by Auterion for future orders unless expressly binding.\n10.2 Unless expressly stated otherwise, all prices are net prices exclusive of VAT, customs, duties,"
+    ]
+   },
+   {
+    "url": "https://auterion.com/products/auterion-os",
+    "title": "AuterionOS | Auterion",
+    "excerpts": [
+     "AuterionOS\n\nOperate a connected robotics fleet\n\nAuterionOS is the only vendor-independent operating system that runs onboard a fleet of interconnected robots.\nIncluded in every Skynode and select partner manufacturers free of charge\n\nWhat AuterionOS can do?\n\n...\n\nCloud connectivity enables automated data workflow from the field to your office, facilitating remote collaboration and decision making\n$\n\nUse-case specific automation at hand\n\nAccess the App store and deploy a variety of apps from Auterion or from 3rd party developers, that maximise the use of autonomous robots\n\n...\n\nOur cutting-edge technology is designed to power, connect, and control autonomous robotic systems that can take on repetitive, precise, or dangerous tasks.\n\nSupported Hardware\n\nSkynode X\n\nPre-integrated payloads NDAA compliant, open system standards Cloud connectivity"
+    ]
+   },
+   {
+    "url": "https://www.auterion.com/solutions/",
+    "title": "Solutions – Auterion",
+    "excerpts": [
+     "a\nProduct\n\nNemyx\n\nCoordinated Swarms at Scale\n\nLong Range\n\nScalable Deep Strike\n\nAuterionOS\n\nOperating System For Robotics\n\nSkynode X\n\nAll-in-one solution to power a fleet\n\nSkynode S\n\nSmall, Powerful and Cost Effective\nSolutions\nPartners\nNews\nCompany\nAbout Auterion\nCareers\nPress\nCode of Ethics\nContacts\nLegal\na\nM\nProducts\n\nAuterionOS\n\nOperating system for robotics\n\nAuterion Suite\n\nManage autonomous fleets\n\nAuterion Mission Control\n\nControl autonomous fleets\n\nAuterion Skynode X\n\nPower autonomous robots\n\nAuterion Skynode S\n\nSmall, powerful and cost-effective\nEverything else\n\n\nEnterprise Drone Operators\n\nSmarter drone workflows\n\n\nDrone Manufacturer\n\nFuture-proof your production\n\n\nDeveloper\n\nExtend Auterion-powered drones\n\n\nGovernment Services\n\n...\n\nAuterion’s cutting-edge operating system for autonomous computing empowers a wide range of autonomous robots\nContact Our Sales Team\nMenu\nBy User Type\nby Use Case\n\nUse cases\n\nMapping"
+    ]
+   },
+   {
+    "url": "https://auterion.com/suite/",
+    "title": "Auterion Suite – Auterion",
+    "excerpts": [
+     "Experience the full power of Auterion Suite with our new Pro Tier, designed for optimal operations efficiency at a competitive price\n\nBasic\n\n...\n\nAn all-in-one integrated autopilot and mission computer to enable autonomous flights, mission planning, live video streams, an operations dashboard, flight analytics and cloud-based predictive maintenance."
+    ]
+   },
+   {
+    "url": "https://auterion.com/",
+    "title": "Auterion | The leading platform for autonomous systems",
+    "excerpts": [
+     "Auterion’s Long Range One Way Attack capability delivers precision effects at distances of up to 1,000 miles and combines combat-tested hardware with Auterion’s open, software-defined autonomy stack to deliver resilient, scalable strike capability.\nDiscover Long Range\n\nNemyx: Coordinated swarms at scale\n\nSwarm autonomy. Built on AuterionOS. Scalable, mission-focused.\nLearn more about Auterion Nemyx Get in touch with our team\nSkynode X\n\nAutonomy. Integrated.\n\nReady to deploy.\nSkynode X is the fastest path from airframe to autonomous operations with the Auterion platform. One tightly integrated compute and autopilot system for mission planning, real-time video, fleet operations, and continuous flight analytics."
+    ]
+   },
+   {
+    "url": "https://auterion.com/auterion-introduces-nemyx-vertical-launch-system-for-drones-from-any-vendor",
+    "title": "Auterion Introduces Nemyx Vertical Launch System for Drones from Any Vendor | Auterion",
+    "excerpts": [
+     "Featured • Press-release\n\nAuterion Introduces Nemyx Vertical Launch System for Drones from Any Vendor\n\nOctober 5, 2026\n\nElectric elevator design fits 30% more drones than launchers without one and launches interceptors, 10-inch FPVs and mid-range loitering munitions from the same system\n\nARLINGTON, Va., October 5, 2026. Auterion today introduced the Nemyx Vertical Launch System (Nemyx VLS) , a modular launcher for drones from multiple manufacturers.\n\n...\n\nInside each tube, drones are stacked vertically. An electric elevator carries the next drone to the top for launch, whatever the airframe. Because drones stack in the tube and ride up to the launch position, Nemyx VLS packs 30% more drones into the same volume than launchers without an elevator.\n3D animation of Nemyx VLS in operation"
+    ]
+   }
+  ],
+  "decision_id": "decisions_129dc7bc39729e4dce58aab17d3a4536"
+ }
+}

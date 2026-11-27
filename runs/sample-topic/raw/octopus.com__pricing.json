@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Octopus Deploy",
+  "website": "https://octopus.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Octopus Deploy",
+   "website": "https://octopus.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.504,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997395995138932
+   }
+  },
+  "usage": {
+   "input_tokens": 5603,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://octopus.com/pricing",
+    "title": "Octopus Deploy pricing - Octopus Deploy",
+    "excerpts": [
+     "Translate with Google\n\nIncredible value for organizations of all sizes\n\nOctopus Cloud Icon Octopus Cloud We host, no technical setup required Octopus Server Icon Octopus Server You host, install Octopus on your own setup\n\nFree\n\n$ 0 USD / year\n10 projects\nGet started\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n* 10 projects Project: A container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations.\n\n...\n\n* RBAC Role-based access control (RBAC): A granular system that controls what users can see and do across projects, environments, spaces, and resources.\n* Community support\n\nProfessional\n\n$ 4,330 USD / year\n20 projects\n* 20 projects\n* 30 projects\n* 40 projects\n* 50 projects\n* 60 projects\n* 70 projects\n* 80 projects\n* 90 projects\n* 100 projects\nContact Sales\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n\n...\n\n* 8/5 support (9–5pm weekdays)\n\nEnterprise\n\n$ 24,600 USD / year\n100 projects\n* 100 projects\n* 120 projects\n* 140 projects\n* 160 projects\n* 180 projects\n* 200 projects\n* 250 projects\n* 300 projects\n* 350 projects\n* 400 projects\n* 450 projects\n* 500 projects\n* 600 projects\n* 700 projects\n* 800 projects\n* 900 projects\n* 1,000 projects\nStart a trial Contact Sales\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n\n...\n\n* Azure Private Link connection Azure Private Links provide private connectivity between your virtual network and Octopus Cloud instance. This feature is currently in Preview, available to a select group of customers. If you are interested, please contact support.\n* Custom billing Contact us or buy through Azure Marketplace\n* Add-on: Premium support\n* Add-on: TAM services\n\nFree\n\n$ 0 USD / year\n10 projects\nGet started\n\n...\n\n* 8/5 support (9–5pm weekdays)\n\nEnterprise\n\n$ 15,600 USD / year\n100 projects\n* 100 projects\n* 120 projects\n* 140 projects\n* 160 projects\n* 180 projects\n* 200 projects\n* 250 projects\n* 300 projects\n* 350 projects\n* 400 projects\n* 450 projects\n* 500 projects\n* 600 projects\n* 700 projects\n* 800 projects\n* 900 projects\n* 1,000 projects\nStart a trial Contact Sales\n\n...\n\nAdd-ons\n\nTenants Icon\n\nTenants\n\n$ 770 USD / year\n10 tenants\n* 10 tenants\n* 20 tenants\n* 30 tenants\n* 40 tenants\n* 50 tenants\n* 60 tenants\n* 70 tenants\n* 80 tenants\n* 90 tenants\n* 100 tenants\n* 120 tenants\n* 140 tenants\n* 160 tenants\n* 180 tenants\n* 200 tenants\n* 250 tenants\n* 300 tenants\n* 350 tenants\n* 400 tenants\n* 450 tenants\n* 500 tenants\n* 600 tenants\n* 700 tenants\n* 800 tenants\n* 900 tenants\n* 1,000 tenants\nEliminate pipeline sprawl by modeling the physical locations you deploy to, like retail stores, or customer-specific cloud resources and configuration, separate from the pipelines that deploy to them. Contact us if you require more than 1,000 tenants.\nLearn more\nMachines Icon\n\nMachines\n\n$ 770 USD / year\n10 machines\n* 10 machines\n* 20 machines\n* 30 machines\n* 40 machines\n* 50 machines\n* 60 machines\n* 70 machines\n* 80 machines\n* 90 machines\n* 100 machines\n* 120 machines\n* 140 machines\n* 160 machines\n* 180 machines\n* 200 machines\n* 250 machines\n* 300 machines\n* 350 machines\n* 400 machines\n* 450 machines\n* 500 machines\n* 600 machines\n* 700 machines\n* 800 machines\n* 900 machines\n* 1,000 machines\nDeploy to Linux, Windows, and other application hosts easily with our bi-directional Tentacle deployment agent and SSH endpoints. Volume pricing is available - contact us if you require more than 1,000 machines.\nLearn more\nPriority Support Icon\n\nPremium Support\n\nContact Sales for details\n\nPremium Support is a quick response addition to your Octopus Enterprise license. We aim to resolve your high-priority issues in the fastest time possible.\nLearn more\nTAM Services Icon\n\nTAM services\n\nContact Sales for details\n\nKeep your Octopus instance and DevOps processes performing at their best with expert advice from our Technical Account Managers (TAMs).\nLearn more\n\nFeature Comparison\n\n100%\n* Features | Free | Professional | Enterprise\n* All core features Release snapshotting, build server integrations, and config variables (secrets management). | Checkmark icon | Checkmark icon | Checkmark icon\n* Projects Project: A container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations. | Maximum of 10 projects | Best for under 100 projects | Best for over 100 projects\n* Tenants | 10 | Tenants as add-ons | Tenants as add-ons"
+    ]
+   },
+   {
+    "url": "https://octopus.com/pricing/overview?sa=X",
+    "title": "Octopus Deploy pricing - Octopus Deploy",
+    "excerpts": [
+     "Translate with Google\n\nIncredible value for organizations of all sizes\n\nOctopus Cloud Icon Octopus Cloud We host, no technical setup required Octopus Server Icon Octopus Server You host, install Octopus on your own setup\n\nFree\n\n$ 0 USD / year\n10 projects\nGet started\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n* 10 projects Project: A container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations.\n\n...\n\n* 8/5 support (9–5pm weekdays)\n\nEnterprise\n\n$ 24,600 USD / year\nDefault\n* 100 projects\n* 120 projects\n* 140 projects\n* 160 projects\n* 180 projects\n* 200 projects\n* 250 projects\n* 300 projects\n* 350 projects\n* 400 projects\n* 450 projects\n* 500 projects\n* 600 projects\n* 700 projects\n* 800 projects\n* 900 projects\n* 1,000 projects\nStart a trial Contact Sales\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n\n...\n\n* Azure Private Link connection Azure Private Links provide private connectivity between your virtual network and Octopus Cloud instance. This feature is currently in Preview, available to a select group of customers. If you are interested, please contact support.\n* Custom billing Contact us or buy through Azure Marketplace\n* Add-on: Premium support\n\nFree\n\n$ 0 USD / year\n10 projects\nGet started\n\n...\n\n* 8/5 support (9–5pm weekdays)\n\nEnterprise\n\n$ 15,600 USD / year\nDefault\n* 100 projects\n* 120 projects\n* 140 projects\n* 160 projects\n* 180 projects\n* 200 projects\n* 250 projects\n* 300 projects\n* 350 projects\n* 400 projects\n* 450 projects\n* 500 projects\n* 600 projects\n* 700 projects\n* 800 projects\n* 900 projects\n* 1,000 projects\nStart a trial Contact Sales\n\n...\n\nAdd-ons\n\nTenants Icon\n\nTenants\n\n$ 770 USD / year\nDefault\n* 10 tenants\n* 20 tenants\n* 30 tenants\n* 40 tenants\n* 50 tenants\n* 60 tenants\n* 70 tenants\n* 80 tenants\n* 90 tenants\n* 100 tenants\n* 120 tenants\n* 140 tenants\n* 160 tenants\n* 180 tenants\n* 200 tenants\n* 250 tenants\n* 300 tenants\n* 350 tenants\n* 400 tenants\n* 450 tenants\n* 500 tenants\n* 600 tenants\n* 700 tenants\n* 800 tenants\n* 900 tenants\n* 1,000 tenants\nEliminate pipeline sprawl by modeling the physical locations you deploy to, like retail stores, or customer-specific cloud resources and configuration, separate from the pipelines that deploy to them. Contact us if you require more than 1,000 tenants.\nLearn more\nMachines Icon\n\nMachines\n\n$ 770 USD / year\nDefault\n* 10 machines\n* 20 machines\n* 30 machines\n* 40 machines\n* 50 machines\n* 60 machines\n* 70 machines\n* 80 machines\n* 90 machines\n* 100 machines\n* 120 machines\n* 140 machines\n* 160 machines\n* 180 machines\n* 200 machines\n* 250 machines\n* 300 machines\n* 350 machines\n* 400 machines\n* 450 machines\n* 500 machines\n* 600 machines\n* 700 machines\n* 800 machines\n* 900 machines\n* 1,000 machines\nDeploy to Linux, Windows, and other application hosts easily with our bi-directional Tentacle deployment agent and SSH endpoints. Volume pricing is available - contact us if you require more than 1,000 machines.\nLearn more\nPriority Support Icon\n\nPremium Support\n\nContact Sales for details\n\nPremium Support is a quick response addition to your Octopus Enterprise license. We aim to resolve your high-priority issues in the fastest time possible.\nLearn more\n\nFeature Comparison\n\n100%\n* Features | Free | Professional | Enterprise"
+    ]
+   },
+   {
+    "url": "https://octopus.com/pricing/faq",
+    "title": "Octopus Deploy Licensing & Purchasing FAQ - Octopus Deploy",
+    "excerpts": [
+     "Pricing & discounts\n\nWhat do the products cost?\n\nWe price per project, with tenants and machines as add-ons.\n* Projects are a resource within Octopus Deploy that stores the deployment configuration for an application.\n* Tenants are a resource within Octopus Deploy that represents a customer, a physical location, a customer’s physical location, or something else that runs a unique copy of the application with a slightly different configuration.\n* Machines are Windows, Linux, or MacOS application hosts registered with Octopus Deploy.\nWe will no longer charge for Kubernetes clusters, Azure Web Apps, Azure Service Fabric clusters, or ECS clusters.\n* Edition | Price\n* Free | $0 / year (USD)\n* Professional | $104 / project / year (USD)\n* Enterprise | $156 / project / year (USD)\n* Tenants (Add-on) | $77 / tenant / year (USD)\n* Machines (Add-on) | $77 / machine / year (USD)\n\nWhat is a project?\n\n...\n\n* Machines are Windows, Linux, or MacOS application hosts registered with Octopus Deploy.\nWe will no longer charge for Kubernetes clusters, Azure Web Apps, Azure Service Fabric clusters, or ECS clusters.\n* Edition | Price\n* Free | $0 / year (USD)\n* Professional | $104 / project / year (USD)\n* Enterprise | $156 / project / year (USD)\n* Tenants (add-on) | $77 / tenant / year (USD)\n* Machines (add-on) | $77 / machine / year (USD)\nTo get a quote or place an order, please reach out to sales@octopus.com .\nIf you have a scenario that involves bursting the number of targets for part of the year (e.g., over the holiday season or tax time), or you deploy to a large number of Azure Websites or other PaaS targets, please contact us for pricing more suited to your usage model."
+    ]
+   },
+   {
+    "url": "https://octopus.com/pricing/server",
+    "title": "Octopus Deploy pricing - Octopus Deploy",
+    "excerpts": [
+     "Translate with Google\n\nIncredible value for organizations of all sizes\n\nOctopus Cloud Icon Octopus Cloud We host, no technical setup required Octopus Server Icon Octopus Server You host, install Octopus on your own setup\n\nFree\n\n$ 0 USD / year\n10 projects\nGet started\nWork email required for signup\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n* 10 projects Project: A container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations.\n\n...\n\n* Community support\n\nProfessional\n\n$ 2,080 USD / year\nDefault\n* 20 projects\n* 30 projects\n* 40 projects\n* 50 projects\n* 60 projects\n* 70 projects\n* 80 projects\n* 90 projects\n* 100 projects\nContact Sales\n* All core features Release snapshotting, build server integrations, and config variables (secrets management).\n* Best for under 100 projects Project: A container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations.\n\n...\n\n* 8/5 support (9–5pm weekdays)\n\nEnterprise\n\n$ 15,600 USD / year\nDefault\n* 100 projects\n* 120 projects\n* 140 projects\n* 160 projects\n* 180 projects\n* 200 projects\n* 250 projects\n* 300 projects\n* 350 projects\n* 400 projects\n* 450 projects\n* 500 projects\n* 600 projects\n* 700 projects\n* 800 projects\n* 900 projects\n* 1,000 projects\nStart a trial Contact Sales\n\n...\n\nAdd-ons\n\nTenants Icon\n\nTenants\n\n$ 770 USD / year\nDefault\n* 10 tenants\n* 20 tenants\n* 30 tenants\n* 40 tenants\n* 50 tenants\n* 60 tenants\n* 70 tenants\n* 80 tenants\n* 90 tenants\n* 100 tenants\n* 120 tenants\n* 140 tenants\n* 160 tenants\n* 180 tenants\n* 200 tenants\n* 250 tenants\n* 300 tenants\n* 350 tenants\n* 400 tenants\n* 450 tenants\n* 500 tenants\n* 600 tenants\n* 700 tenants\n* 800 tenants\n* 900 tenants\n* 1,000 tenants\nEliminate pipeline sprawl by modeling the physical locations you deploy to, like retail stores, or customer-specific cloud resources and configuration, separate from the pipelines that deploy to them. Contact us if you require more than 1,000 tenants.\nLearn more\nMachines Icon\n\nMachines\n\n$ 770 USD / year\nDefault\n* 10 machines\n* 20 machines\n* 30 machines\n* 40 machines\n* 50 machines\n* 60 machines\n* 70 machines\n* 80 machines\n* 90 machines\n* 100 machines\n* 120 machines\n* 140 machines\n* 160 machines\n* 180 machines\n* 200 machines\n* 250 machines\n* 300 machines\n* 350 machines\n* 400 machines\n* 450 machines\n* 500 machines\n* 600 machines\n* 700 machines\n* 800 machines\n* 900 machines\n* 1,000 machines\nDeploy to Linux, Windows, and other application hosts easily with our bi-directional Tentacle deployment agent and SSH endpoints. Volume pricing is available - contact us if you require more than 1,000 machines.\nLearn more\nPriority Support Icon\n\nPremium Support\n\nContact Sales for details\n\nPremium Support is a quick response addition to your Octopus Enterprise license. We aim to resolve your high-priority issues in the fastest time possible.\nLearn more\nTAM Services Icon"
+    ]
+   },
+   {
+    "url": "https://octopus.com/free",
+    "title": "Get Octopus Deploy for free - Octopus Deploy",
+    "excerpts": [
+     "Get started for free and scale whenever you're ready\n\nAll tiers are available on Cloud or Server.\n\nFree\n\n$0\n* All core features\n* 10 projects\n* 10 tenants and 10 machines\n* 10 users\n* Community support\n\nProfessional\n\nFrom $4,170 USD/year\n* All core features\n* Best for 20 - 100 projects\n* Tenants and machines as add-ons\n* Unlimited users\n* 8/5 support (9-5pm weekdays)\n\nEnterprise\n\nFrom $23,400 USD/year\n* All core features\n* Best for over 100 projects\n* Tenants and machines as add-ons\n* Unlimited users\n* 24/7 support\n* Platform Hub\n* And more\n\nReady to simplify your complex deployments?\n\nStart with the Octopus Free tier and give your team the CD platform they need.\nStart deploying for free Work email required.\n\nFrequently asked questions\n\nWhat is a project?\nA project is a container for a single deployable component like an application, microservice, API, or database that holds your deployment process, variables, releases, and configurations. What is a tenant?"
+    ]
+   },
+   {
+    "url": "https://octopus.com/docs/octopus-cloud/frequently-asked-questions",
+    "title": "Octopus Cloud Frequently Asked Questions  | Documentation and Support",
+    "excerpts": [
+     "We license Octopus Cloud in tiers . Our Free tier costs USD $0 per year, and it allows 10 projects, 10 tenants, 10 machines, 10 users, and task cap of 5.\nOur Professional and Enterprise tiers are annual licenses priced per project , with tenants and machines sold as add-ons to suit your requirements. We also charge Professional and Enterprise tier customers a flat annual platform fee based on the task cap selected, which defines the number of concurrent deployments/runbook runs your instance can perform.\n\nDo you support monthly billing?\n\nNo. Annual billing is the only option for Octopus Cloud subscriptions.\n\nHow do I get a quote?\n\nOur Sales team can provide a quote that meets your needs.\n\nHow do I use a purchase order?\n\nFor customers on Professional or Enterprise, please provide our Sales team with your purchase order, which we’ll include in your quote or invoice."
+    ]
+   },
+   {
+    "url": "https://octopus.com/pricing/end-month-to-month",
+    "title": "Free Tier’s impact on existing Starter licenses - Octopus Deploy",
+    "excerpts": [
+     "License tiers\n\nYou must select a license tier when converting to a paid annual subscription. The license tiers and pricing are as follows:\n100%\n*  | Price\n* Starter | $360 / year (USD)\n* Professional | $96 / project / year (USD)\n* Enterprise | $144 / project / year (USD)\n100%\n*  | Add-on price\n* Tenants | $72 per tenant per year (USD)\n* Machines | $72 per machine per year (USD)\nPlease see our pricing page for differences between each tier.\nVolume pricing is available.  We support a variety of use cases and want to work with all our existing customers.  Please contact sales@octopus.com to discuss options."
+    ]
+   },
+   {
+    "url": "https://octopus.com/resellers",
+    "title": "Octopus Deploy Resellers | Octopus Deploy",
+    "excerpts": [
+     "To generate a quote for a new license, you will need to know two things:\n* Whether the customer wants a self-hosted Server license , or an Octopus Cloud instance (see further down).\n* How many machines (targets) they intend to deploy to.\nWhen you know this, follow these steps to request a quote:\n1. Visit our pricing page for Server licenses\n2. Choose the number of targets\n3. Click the \"Buy\" button\n4. Enter your details as the billing contact\n5. Enter the customer's details as the technical contact\n6. Choose \"Quote\" as the payment method\n7. Click Submit\nThe quote will be emailed to you (as the billing contact) as a PDF for your records, and will have payment instructions included.\n\nQuotes for renewals and upgrades"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-ztoeygkpbdvxq",
+    "title": "Octopus Deploy - AWS Marketplace - Amazon.com",
+    "excerpts": [
+     "AWS Marketplace now accepts line of credit payments through the PNC Vendor Finance program. This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nOctopus Deploy\n\nInfo\nView purchase options\nPricing is based on actual usage, with charges varying according to how much you consume. Subscriptions have no end date and may be canceled any time.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\nUsage costs (4)\n\nInfo\n* Dimension | Description | Cost/unit\n* Projects | Projects | $246.00\n* Tenants | Octopus Tenants | $77.00\n* Machines | Octopus Machines | $77.00\n* Task Cap | Octopus Task Cap (concurrent deployments) | $450.00\n\nVendor refund policy\n\nNo refunds provided. Contact sales@octopus.com for more information.\n\nHow can we make this page better?"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-rsv6rann3nbsu",
+    "title": "Octopus Deploy (contract based) | AWS Marketplace",
+    "excerpts": [
+     "Pricing\n\nOctopus Deploy (contract based)\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor. This entitles you to a specified quantity of use for the contract duration. If you choose not to renew or replace your contract before it ends, access to these entitlements will expire.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 12-month contract\n* 24-month contract\n* 36-month contract\n\n12-month contract (3)\n\nInfo\n* Dimension | Description | Cost/12 months\n* Projects | Octopus Projects | $234.00\n* Machines | Octopus Machines | $72.00\n* Tenants | Octopus Tenants | $72.00\n\nAI Insights\n\nInfo\n\nDimensions summary"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9a64fa41d5527e500e6a14e59542760e"
+ }
+}

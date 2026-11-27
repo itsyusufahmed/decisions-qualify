@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Levitate",
+  "website": "https://levitateapp.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Levitate",
+   "website": "https://levitateapp.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.491,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.910662623999502
+   }
+  },
+  "usage": {
+   "input_tokens": 2551,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.levitate.ai/plans",
+    "title": "Plans | Levitate",
+    "excerpts": [
+     "Plans\n\nOne platform, everything included .\n\nBuilt and priced for small businesses. The Relationship Intelligence Platform comes with every feature and a dedicated Success Specialist. Add Website Prestige or ads whenever you're ready.\nBook a Demo\n\nRelationship Intelligence Platform\n\nOne plan with every feature, and a dedicated Success Specialist on every account.\nContact Sales for Pricing\nStay in touch\nReach every client in the way that fits the moment.\n* Emails and automations\n\n...\n\nWebsite Prestige\nPricing\nPrice\n$0 with any Levitate plan\nAdd-on to your Levitate plan\nWhat the site costs on top of your Levitate plan.\nThe Site\nPages (excluding blog posts)\nUp to 25\nUp to 100\n\n...\n\nWebsite Prestige, ads and handwritten cards (priced per card) are optional add-ons, and new customers may get first-year pricing. Book a demo and we'll give you an exact quote on the call. Are there any contracts?\nLevitate subscriptions have a one-year commitment."
+    ]
+   },
+   {
+    "url": "https://help.levitate.ai/article/586-billing-payment-faqs",
+    "title": "Billing & Payment FAQs - Levitate Help Center",
+    "excerpts": [
+     "Levitate Help Center Toggle Navigation\n* Home\n* Help\n* Sign In\n* Contact\n* Contact\n\nBilling & Payment FAQs\n\nQ: Do I need to manually mail payment or is it charged automatically?\nA: Levitate automatically charges the credit card on file for your subscription. You do not need to mail payment or take any manual action. You'll receive an invoice via email after each successful payment.\nQ: When will my credit card be charged?\nA: Your card is charged on your billing anniversary date each quarter (for quarterly subscriptions) or year (for annual subscriptions), based on when you first subscribed.\nQ: What happens if my payment fails?\nA: You'll receive a notification if your payment fails. Update your payment method immediately to avoid service interruption."
+    ]
+   },
+   {
+    "url": "https://levitate.ai/buynow",
+    "title": "Buy Now",
+    "excerpts": [
+     "Time is Running Out! Refer a Friend by 9/10/25 for a Chance to Win Free Groceries for a Year! Read More\n\nOne Step Closer to Happier Clients\n\n$399/month (billed annually) + $800 one-time onboarding fee Includes up to 5 users\n$399/month (billed annually) + $800 one-time onboarding fee\nIncludes up to 5 users\nView full plan details\nNot ready to buy or interested in other plan options and want to talk to a sales expert? Request a demo ️\nTell us a little about your business and we’ll send you a secure payment link to get started.\nAdmin Name\nCompany Name\nEmail\nPhone number\nIndustry Select one... Insurance Financial Real Estate Legal Mortgage Nonprofit Accounting Home Services Other\n\n...\n\n* 26,000+ authentic emails sent\n* 79% average open rate\n* Direct donor conversions from email\n\nFAQs\n\nCan I talk to someone before purchasing? +\nAbsolutely. Click here to request a demo →"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/faqs",
+    "title": "FAQs | Levitate",
+    "excerpts": [
+     "We’ll be there every step of the way to answer any questions you may have.\nHow much does Levitate cost?\nLevitate is one plan with every feature included, built and priced for small businesses. Website Prestige, ads and handwritten cards (priced per card) are optional add-ons, and new customers may get first-year pricing. Book a demo and we'll give you an exact quote on the call.\nWhat does the pricing look like for a business with more than 5 users?\nWe offer pricing plans that can be customized for your business. Schedule a demo with one of our team members and we’ll come up with a plan suited to your needs.\nGeneral\n\nHow Levitate works\n\n...\n\nDoes my business qualify for Local Services Ads?\nGoogle decides which business types and areas are eligible. We'll tell you if yours qualifies.\nDo I need a Levitate plan?\nYes."
+    ]
+   },
+   {
+    "url": "https://adapter.to/blog/how-much-does-levitate-cost",
+    "title": "Levitate Pricing and Cost for Financial Advisors in 2026 | Adapter.to",
+    "excerpts": [
+     "All posts\nPricing\n\nLevitate Pricing and Cost for Financial Advisors in 2026\n\nLevitate pricing for financial advisors: no prices on its plans page since early 2023, the last published list of $199 and $249 a month plus a $450 implementation fee, what each current plan includes, and the first year against FMG Suite and Snappy Kraken.\nBy the Adapter.to team\nOctober 2026 · 7 min read\nThe short answer\nLevitate does not publish its prices: its three plans (Essential, Preferred and Prestige) are sold only through a demo, read October 24, 2026.\n\n...\n\nHow much does Levitate cost?\n\nLevitate does not publish its prices. Its plans page lists three plans, Levitate Essential, Levitate Preferred and Levitate Prestige, and every one of them ends in a \"Book a Demo\" button with no number attached. We read the page on October 24, 2026. The last time Levitate put a price in public was September 2022: Business Silver at $199 a month and Business Gold at $249 a month, both billed annually, plus a $450 implementation fee."
+    ]
+   },
+   {
+    "url": "https://www.g2.com/products/levitate/pricing",
+    "title": "Levitate Pricing November 2026",
+    "excerpts": [
+     "Levitate offers 1 pricing edition , starting at $449 . Levitate pricing tiers are designed to support different usage levels and team sizes. Levitate also offers a free trial .\n\n...\n\nRelationship Intelligence Platform — $449 / Flat Rate Per Month\nRated 4.7 / 5\n*Pricing information is supplied by the software provider or retrieved from publicly accessible pricing materials. Final cost negotiations must be conducted with the seller.\nRelationship Intelligence Platform\nStarting at $449.00\n\n...\n\nIs Levitate free, or does it offer a free trial?\n\nLevitate does not offer a permanent free plan, but it does provide a free trial that lets users to test the product before committing to a paid plan.\n\n...\n\nAccording to G2 data, Levitate pricing in 2026 starts at $449.00. Pricing may vary based on billing terms or usage, so users should review the Levitate's official pricing page for the most current details."
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/faqs?sa=X",
+    "title": "Levitate FAQs",
+    "excerpts": [
+     "You are not required to sign a contract when becoming a Levitate customer. Levitate is an annual subscription service, and you can choose not to renew at your next annual renewal date at any time.\n\n...\n\nHow will I get billed?\n\nLevitate plans are billed annually based on when you signed up for the service.  If you joined on August 1st, you will be billed again on August 1st of the following year.\n\n...\n\nAs soon as you join us, you’ll be assigned to a dedicated Success Specialist who will schedule your onboarding, help you import and organize your contacts, craft your content strategy, and train anyone on your team who wants to use the platform.\n\n...\n\nWhat does the pricing look like for a business with more than 5 users?\n\nWe offer pricing plans that can be customized for your business. Schedule a demo with one of our team members and we’ll come up with a plan suited to your needs.\n‍\n\nHow Levitate Works\n\nHow do I upload my new contacts?\n\nCheck out this tutorial for a quick overview."
+    ]
+   },
+   {
+    "url": "https://levitate.ai/pricing",
+    "title": "Turns out you can buy happiness.",
+    "excerpts": [
+     "Client Happiness Advanced\n\nIncludes everything in the Client Happiness plan PLUS our innovative AI blog content creation.\n* Dedicated Success Specialist for year-round marketing support\n\n...\n\n* AI email and social media content creation, regeneration and translation\n* Unlimited custom GPT-created blog content\n* Website creation, hosting, SEO, and maintenance\nBook a Demo Start a Free Trial\n\nClient Happiness Prestige\n\nEverything you need for authentic connection and client happiness, including a shiny new website – created, hosted, and maintained as part of your plan.\n* Dedicated Success Specialist for year-round marketing support\n* Email, calendar, and outside lead source provider integration\n\n...\n\nCompare plans\n\nClient Happiness\nClient Happiness +AI\nClient Happiness Premium\nClient Happiness + AI\nClient Happiness Advanced\nClient Happiness Prestige\nEvent Registrations"
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/levitate",
+    "title": "Levitate Review 2026: Features, Pricing & Limits",
+    "excerpts": [
+     "If the need is only email marketing, the wider platform may be more than necessary.\n\n03 Where it falls short\n\nThe biggest limitation for buyers is not a missing feature; it is the lack of public operating and pricing details. Levitate does not publish plan prices, seat limits, usage limits, overage costs, or extra-seat costs in the published pricing information.\n\n...\n\nThe pricing information lists a one-year annual commitment, with customized pricing for businesses with more than five users.\n\n...\n\nThe pricing details do not specify the cost difference between these website options.\nAdd-ons can change the bill further.\n\n...\n\nLevitate pricing, compiled via web search from levitate.ai\nLEVITATE · PLANS Nov 10, 2026\n* Relationship Intelligence Platform Quote\n* Levitate Website Quote\n* Website Prestige Quote\nFree plan NO\nTrial —"
+    ]
+   },
+   {
+    "url": "https://help.levitate.ai/article/488-levitate-universal-ai-assistant",
+    "title": "Levitate Universal AI Assistant - Levitate Help Center",
+    "excerpts": [
+     "Building on top of the powerful AI Levitate uses to help you write, edit, and customize content to fit your needs, the Universal AI Assistant is available in every piece of Levitate. The Assistant is conversational, moves seamlessly from page to page, and uses Levitate's extensive knowledge base to answer your questions, provide steps to complete a process, and provide personalized insights to your account.\nGive it a spin! ✨\n\nWhere the Assistant Appears\n\nThe AI assistant drawer is accessible throughout Levitate — open it from any page using the assistant icon in the corner.\n\n...\n\n* Managed accounts\n* User and group management\n\nWhat You Can Do\n\nThe Universal AI Assistant handles a wide range of tasks across your Levitate account. Some highlights:\n\n...\n\nYou can run multiple conversations at the same time; each streams responses independently.\nStill need help? Contact Us Contact Us\nLast updated on November 9, 2026\n© Levitate 2026."
+    ]
+   }
+  ],
+  "decision_id": "decisions_63296a7227debe53caa9bf8442ff6c43"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Luminance",
+  "website": "https://luminance.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Luminance",
+   "website": "https://luminance.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.587,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9991069782314951
+   }
+  },
+  "usage": {
+   "input_tokens": 4559,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.luminance.com/?requestAccessOpen=true&requestedResources=6a70a8dca136d2aec4c3466e",
+    "title": "Trust Center - Luminance",
+    "excerpts": [
+     "Luminance logo Opens in new tab\n|\nTrust Centre\nSubscribe to updates Ask a question Request access\n\nLuminance's Trust Centre\n\nLuminance maintains an Information Security Program to ensure the confidentiality, integrity, and availability of all computer and data communication systems while meeting the necessary legislative, industry, and contractual requirements.\nOur Trust Centre offers customers access to Luminance's latest security reports and documents, including ISO certifications and our SOC 2 report.\nPrivacy Policy Opens in new tab\nOverview Resources Subprocessors Updates FAQ\n\nCompliance\n\nGDPR\nEU AI ACT\nSOC 2 Type II\nISO 27001:2022\n\nResources\n\nView all\n\nCompliance\n\nISO 27001:2022 Certificate\nISO 27001 - Statement of Applicability (SoA)\nSOC 2 Type II Report\n\nWhitepapers\n\nSecurity Whitepaper\nBuilding Luminance's AI\n\nPolicies\n\nPrivacy Policy Opens in new tab\nResponsible AI Policy\nInformation Security Policy\nEnvironmental Policy\n\nGeneral"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/security",
+    "title": "Enterprise Security for Contract Intelligence | Luminance",
+    "excerpts": [
+     "title: \"Enterprise Security for Contract Intelligence | Luminance\" description: Luminance delivers secure Contract Intelligence for the enterprise with single-tenant architecture, encryption, access controls, ISO 27001 certification and SOC 2 Type 2 compliance. published: \"Nov 24, 2026, 3:16 PM UTC\"\n\n[Platform]\n[Solutions]\nSecurity\nCustomers\nResources\n[Company]\nRequest a Demo\nLuminance Forward: Nine new innovations. Read here ↗\nSecurity\n\nSecurity engineered for the enterprise\n\nProtect your contract data at every layer while maintaining control. Luminance combines robust security controls with independently assessed security practices.\nVisit the trust center\nsecurity by design\n\nSecurity built into every layer\n\nContracts contain some of an organization’s most sensitive information. Luminance embeds security across the platform, from infrastructure and encryption to access controls, monitoring and secure development.\nEncrypted at every stage\nYour data is encrypted at rest and in transit. Luminance uses AES-256 encryption with AWS Key Management Service for data hosted in AWS with TLS 1.2 or higher for data in transit.\nGranular access, controlled by you\nControl who can access Luminance and what information each user can see, with configurable role-based access, multi-factor authentication, single sign-on and audit logging.\nPrivate learning that stays private\nCustomer-specific learning remains private to each organization and is not shared across customers.\nTrust at every layer\n\nIndependently assessed security\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nTrust center\nFAQs\nWho can access my data within Luminance?\n+\nHow is customer data encrypted?\n+\nHow does Luminance protect against security threats?\n+\nHow is customer data hosted?\n+\nWhat certifications and audits does Luminance hold?\n+\nHow can customers manage access and permissions?\n+\nPLATFORM\nProduct Overview\nRepository\nNegotiation\nWorkflows\nTechnology Overview\nDocument Search Engine\nModel Opinionated\nDifferential Validation\nLuna\nSecurity\nCustomers\nResources\nSOLUTIONS\nLegal\nFinance\nProcurement\nCompliance\nSales\nExecutive\nHR\nCOMPANY\nAbout\nCareers\nContact\nLegal & Privacy\nCookie Settings\n© 2026 Luminance. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://trust.luminance.com/resources",
+    "title": "Trust Center - Luminance",
+    "excerpts": [
+     "Luminance logo Opens in new tab\n|\nTrust Centre\nSubscribe to updates Ask a question Request access\n\nLuminance's Trust Centre\n\nLuminance maintains an Information Security Program to ensure the confidentiality, integrity, and availability of all computer and data communication systems while meeting the necessary legislative, industry, and contractual requirements.\nOur Trust Centre offers customers access to Luminance's latest security reports and documents, including ISO certifications and our SOC 2 report.\nPrivacy Policy Opens in new tab\nOverview Resources Subprocessors Updates FAQ\n\nResources\n\nBulk download Opens in new tab\n* Compliance\n* Whitepapers\n* Policies\n* General\n* Agreements & Terms\n* [Other resources](trust.luminance.com/resources#Other resources)\n\nCompliance\n\n|#### ISO 27001:2022 Certificate\nCopy link for ISO 27001:2022 Certificate\n* View ISO 27001:2022 Certificate\n* #### ISO 27001 - Statement of Applicability (SoA)\nCopy link for ISO 27001 - Statement of Applicability (SoA)\nSoA\n* Request access ISO 27001 - Statement of Applicability (SoA)\n* #### SOC 2 Type II Report\nCopy link for SOC 2 Type II Report\nRequest access SOC 2 Type II Report |\n\nWhitepapers\n\n|#### Security Whitepaper\nCopy link for Security Whitepaper\n* Request access Security Whitepaper\n* #### Building Luminance's AI\nCopy link for Building Luminance's AI\nRequest access Building Luminance's AI |\n\nPolicies\n\n|#### Privacy Policy\nCopy link for Privacy Policy\n* View Privacy Policy\n* #### Responsible AI Policy\nCopy link for Responsible AI Policy\n* Request access Responsible AI Policy\n* #### Information Security Policy\nCopy link for Information Security Policy"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/why-luminance/security",
+    "title": "Security",
+    "excerpts": [
+     "World-Class Security\n\nLuminance places the utmost value on security to ensure customer data is protected at all costs.\nKey provisions in place include:\nISO 27001 and SOC2 Certifications\nAWS Hosting Environments\nWorld-Leading Security Advisory Board\nRead more about our security\n\nSecurity Advisory Board\n\nInformation security and confidentiality of client data is of the upmost importance to Luminance. Our security principles are overseen by world-leading experts in cyber security technology and nation state-level security.\nJonathan Evans\n\nJonathan Evans\n\n...\n\nEach customer receives a dedicated single-tenant instance, ensuring complete isolation and no co-mingling of data. Our use of AWS allows for full encryption of data both at rest and in transit, applying strong multi-factor encryption standards. AWS’s global infrastructure adheres to rigorous security compliance standards, providing a robust and reliable solution tailored to geographic requirements. Additionally, Luminance complies with various certifications like ISO 27001, assuring adherence to international security standards.\nWhat certifications and audits does Luminance hold to assure security standards?\nLuminance is certified to ISO 27001:2022, reflecting our commitment to maintaining an effective Information Security Management System. Our certification is complemented by successful completion of a SOC 2 Type 2 examination, which assesses our controls related to security, availability, and confidentiality. Our security measures are further validated through regular penetration testing conducted by independent third parties, ensuring continuous improvement and adherence to best practices.\nWho can access my data within the Luminance platform?\nAccess to your data within the Luminance platform is strictly controlled using application-level permissions configured by you, the customer."
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/",
+    "title": "Accelerate legal work with Contract Intelligence | Luminance",
+    "excerpts": [
+     "Built to understand the complexity of enterprise contracts.\n\nLuminance combines specialist legal models with deep contractual context to understand contracts in context not just as text.\nSee what makes Luminance different\nTrust at every layer\n\nSecurity engineered for the enterprise\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nLearn more\nGET STARTED"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/platform/technology",
+    "title": "AI Architecture for Contract Intelligence | Luminance",
+    "excerpts": [
+     "\"Anyone who touches agreements – from our commercial team to HR to real estate and legal – is interacting with Luminance and relying on it.\"\n\nAdrian Lang\nGeneral Counsel & Chief Privacy Officer\nEXPLORE CUSTOMERS\nTrust at every layer\n\nSecurity engineered for the enterprise\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nLearn more\nGET STARTED"
+    ]
+   },
+   {
+    "url": "https://www.luminance.com/legal/technical-organisational-measures",
+    "title": "Technical & Organisational Measures — Luminance",
+    "excerpts": [
+     "Download PDF\n3.0\nLast updated\nOct 1, 2026\nThese Technical and Organisational Measures (the “TOMs”) describe the administrative, physical, technical and organisational measures Luminance applies to protect the Product and the data processed within it. They are referenced by, and incorporated into, the Master Agreement (Clause 16), the Data Processing Addendum and the AI Systems Terms, and are maintained and updated by Luminance from time to time in accordance with the Master Agreement. Capitalised terms have the meanings given in the Luminance Glossary.\nThe Product is a web application hosted in the cloud using AWS and accessed through the Chrome browser. The cloud application environment is managed by Luminance on behalf of the Customer. Users can upload documents into the application either locally or through integration with a third-party document source (such as a document management system or virtual data room). The Customer carries out its document review and usage within the Product, subject to the terms of the applicable Agreement.\nCustomers can choose which AWS data centre (subject to availability) to host Customer Data in. Once selected, data residency is fixed to that data centre and a backup data centre within the same region according to the S3 durability method.\nAll Customer Data is encrypted at rest and in transit. Full backups are taken every 24 hours, and OS security updates are deployed nightly. Strong access controls are in place at all technical levels. The application supports MFA, and single sign-on can be configured on request. Luminance is ISO/IEC 27001 certified (certificate available on request); AWS maintains a range of industry certifications including ISO/IEC 27001 and SOC 2/3."
+    ]
+   },
+   {
+    "url": "https://certreports.com/vendors/luminance-inc/security",
+    "title": "Luminance security and trust center: SOC 2, ISO 27001, HIPAA, GDPR evidence",
+    "excerpts": [
+     "Luminance logo\n\nLuminance\n\nSecurity and trust center evidence\nEnd-to-End AI for Every Contract\nluminance.com Legal tech Last verified 16 Nov 2026\nRequest the report Are you Luminance?\n* Security overview\n* HIPAA\n* SOC 2\n* GDPR\n* FedRAMP\n* PCI DSS\n* ISO 27001\n* CSA STAR\n* Cyber Essentials\n* ISO 27701\n* ISO 42001\n* Regulations\n* Alternatives\nFollow\n\nSummary\n\nSOC 2 mark, CertReports state Vendor-stated as of 21 Sep 2026 SOC 2 Vendor-stated GDPR mark, CertReports state Vendor-stated as of 21 Sep 2026 GDPR Vendor-stated ISO/IEC 27001 mark, CertReports state Vendor-stated as of 21 Sep 2026 ISO 27001 Vendor-stated EU-US Data Privacy Framework mark, CertReports state Expired as of 16 Nov 2026 DPF Expired\nLuminance has 3 vendor-stated rows, and 1 expiredin the CertReports index, last verified 16 Nov 2026. The strongest row is SOC 2 : Vendor states SOC 2 Type II on its trust centre. This page is independent of the vendor’s own trust centre: dates, sources and caveats come from CertReports captures.\n\nReviewer brief\n\nAs of 16 Nov 2026, CertReports holds 3 vendor-stated rows and 1 expired row for Luminance, drawn from its trust centre (Vanta) and the Data Privacy Framework list. Luminance states on its trust centre that it holds a SOC 2 Type II report, a data processing agreement and an ISO/IEC 27001 certificate, captured 21 Sep 2026; these are vendor statements, not independent confirmations. Luminance previously appeared with EU-US Data Privacy Framework evidence, but the listing is no longer active and CertReports found no renewal as of 16 Nov 2026. No public evidence was found for HIPAA, PCI DSS and FedRAMP as of 16 Nov 2026; that is a gap in the public record, not a finding of non-coverage, and the vendor can supply it under NDA.\n* SOC 2: Vendor states SOC 2 Type II on its trust centre, vendor-stated as of 21 Sep 2026\n* GDPR: Vendor states GDPR on its trust centre, vendor-stated as of 21 Sep 2026\n* EU-US Data Privacy Framework: Inactive, expired as of 16 Nov 2026\nFacts only, each dated; nothing here is inferred, scored or advised.\n\nAmong legal tech vendors\n\n0 verified rows\nCategory median 0, across 45 indexed legal tech vendors. Luminance has no registry-verified row yet, like 51 percent of them; its evidence is vendor-stated or reported.\nai contracts clm contract lifecycle management contract review\nCompare with similar vendors\n* Luminance vs SpringCM\n* Luminance vs CORTO\n* Luminance vs Harvey\nPick your own comparison\n\nCompliance grid\n\n* SOC 2 mark, CertReports state Vendor-stated as of 21 Sep 2026 SOC 2 Vendor-stated Vendor states SOC 2 Type II on its trust centre as of 21 Sep 2026 2 sources\n* GDPR mark, CertReports state Vendor-stated as of 21 Sep 2026 GDPR Vendor-stated Vendor states GDPR on its trust centre as of 21 Sep 2026 2 sources\n* ISO/IEC 27001 mark, CertReports state Vendor-stated as of 21 Sep 2026 ISO/IEC 27001 Vendor-stated Vendor states ISO 27001:2022 on its trust centre as of 21 Sep 2026 2 sources\n* EU-US Data Privacy Framework mark, CertReports state Expired as of 16 Nov 2026 EU-US Data Privacy Framework Expired Inactive as of 16 Nov 2026 2 sources\nNo public evidence yet for HIPAA , FedRAMP , PCI DSS , CSA STAR , Cyber Essentials , ISO 27701 , ISO 42001 . This does not mean the vendor lacks them; it means nothing public was found at the last check.\n\nLegal artefacts\n\n...\n\n* Mango Technologies, Inc logo\nMango Technologies, Inc Support tooling · European Union\n* MA\nMicrosoft Azure Infrastructure provider · Location dependent on chosen hosting region\n* OpenAI, LLC logo\nOpenAI, LLC Generative model provider · United States\n\nSecurity profile\n\nDisplayed as a security profile from public statements, not as attestations, as of 21 Sep 2026.\n\nChange history\n\n1. 9 Nov 2026 EU-US Data Privacy Framework state changed State moved from Verified to Expired.\n2. 18 Sep 2026 ISO/IEC 27001 evidence added A ISO/IEC 27001 row entered the index with state Vendor-stated.\n3. 18 Sep 2026 SOC 2 evidence added A SOC 2 row entered the index with state Vendor-stated.\n4. 18 Sep 2026 Subprocessor added: AWS AWS appeared on the subprocessor list.\n5. 18 Sep 2026 Subprocessor added: Google Cloud EMEA Google Cloud EMEA appeared on the subprocessor list."
+    ]
+   },
+   {
+    "url": "https://trust.luminance.com/faq",
+    "title": "Trust Center - Luminance",
+    "excerpts": [
+     "All FAQs\nHow is Luminance hosted?\nLuminance is hosted securely in AWS, with customer environments logically isolated and dedicated data stores providing separation between organisations. Customers can choose from supported hosting regions to meet geographic and jurisdictional requirements.\ntrust.luminance.com/faq?s=f1fiuz77gjjwi2b2g6afbj\nHow is customer data encrypted?"
+    ]
+   },
+   {
+    "url": "https://luminance.com/platform/product",
+    "title": "Contract Intelligence Platform | Luminance",
+    "excerpts": [
+     "Automate routine work at scale with AI agents, keep contracts moving and act on revenue opportunities before value is left on the table. Move faster, realize revenue sooner and keep the enterprise in motion.\nTrust at every layer\n\nSecurity engineered for the enterprise\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nLearn more\nTrust at every layer\n\nSecurity engineered for the enterprise\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nLearn more\nTrust at every layer\n\nSecurity engineered for the enterprise\n\nISO 27001\nLuminance maintains an independently certified Information Security Management System covering the development, operation, sales, and support of its technology platform.\nSOC 2 TYPE II\nLuminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.\nIndependent Penetration Testing\nIndependent third parties regularly test the Luminance application and operational systems against evolving threats. Further information is available through the security review process.\nLearn more\ncustomer stories\nTotalEnergies — Luminance customer story TotalEnergies Transforming legal operations across the enterprise\nCryptomathic — Luminance customer story Cryptomathic Turning contract data into commercial intelligence across the business\nImerys — Luminance customer story Imerys Using portfolio insight to rethink negotiation strategy\nEXPLORE CUSTOMERS\ncustomer stories"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0ad9b3a6b4cf41f1b00e9bc80c75988e"
+ }
+}

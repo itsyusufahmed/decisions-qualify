@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Perceptyx",
+  "website": "https://perceptyx.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Perceptyx",
+   "website": "https://perceptyx.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.538,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9993521425277713
+   }
+  },
+  "usage": {
+   "input_tokens": 2599,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://perceptyx.com/security-trust-center",
+    "title": "Enterprise-Grade Security ",
+    "excerpts": [
+     "We are proudly ISO 27001 and SOC 2 Type II compliant and we provide a dedicated instance of our platform for U.S. federal government customers, authorized by the U.S. Federal Risk and Authorization Management Program (FedRAMP) . With these gold-standard authorizations covering hundreds of policies and procedures, our public and private sector customers can be assured their data is safe with Perceptyx.\n\n...\n\n* SOC 2 Type 2 Attestation: Independent audits verifying the effectiveness of our controls related to security, availability, processing integrity, confidentiality, and privacy.\n\n...\n\nGovernment Authorization: A dedicated platform instance authorized by the Federal Risk and Authorization Management Program (FedRAMP) for use by federal agencies.\n* Compliance\n* Resources\n* Monitoring\n\nCompliance\n\nLogo of SOC 2 Type 2\n\nSOC 2 Type 2\n\nAICPA annual certification\n\n...\n\nWe are dedicated to a robust and continually improving security posture.\n\nTo ensure adherence to industry standards including ISO 27001:2022, our Information Security utilizes a risk based approach in the development of our policies and procedures."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/security-trust-center",
+    "title": "Enterprise-Grade Security - Talk to an Expert at Perceptyx",
+    "excerpts": [
+     "We provide our public and private sector customers with an unwavering commitment to security and data privacy, validated by our adherence to the industry's most stringent frameworks: * Global Security Certifications: Annual certifications under ISO 27001:2022 demonstrating our commitment to information security, cloud security, and personal data protection.\n* SOC 2 Type 2 Attestation: Independent audits verifying the effectiveness of our controls related to security, availability, processing integrity, confidentiality, and privacy.\n* Global Privacy Compliance: Full adherence to key data privacy regulations, including the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA).\n\n...\n\n* Monitoring\n\nCompliance\n\nLogo of SOC 2 Type 2\n\nSOC 2 Type 2\n\nAICPA annual certification\nLogo of ISO/IEC 27001 - ISMS\n\nISO/IEC 27001 - ISMS\n\nCertified and Compliant Information Security Management System"
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Information%20Security%20Overview%20May%202026.docx.pdf",
+    "title": "Information Security Overview May 2026.docx",
+    "excerpts": [
+     "● We have established an ISMS based on the ISO 27001 standard. This framework provides a systematic approach to managing sensitive company information to ensure it remains secure.\n● Our ISO 27001 certification demonstrates that our ISMS meets rigorous international standards for information security. An independent auditor has verified that our security controls are effectively implemented and maintained.\n\n...\n\n○ Continuous improvement: We regularly monitor, review, and improve our ISMS to adapt to evolving threats and business needs.\n2. SOC 2 Type II Compliance\n● We undergo regular SOC 2 Type II audits, which provide an independent assessment of our security controls.\n\n...\n\nBy adhering to the ISO 27001 standard, undergoing SOC 2 Type II audits, and implementing ISO 42001 controls, we demonstrate our ongoing commitment to maintaining a robust security posture and protecting our customer's data."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/security-trust-center/vulnerability-disclosure",
+    "title": "Vulnerability Disclosure | Perceptyx",
+    "excerpts": [
+     "* Why Perceptyx\n\nReporting a security vulnerability to Perceptyx Perceptyx welcomes reports about potential security vulnerabilities in the Perceptyx Platform and in the public web properties we operate. ## How to report Email security@perceptyx.com . Include where you found the issue, the steps needed to reproduce it, and the impact you believe it has. Please send one issue per email, in English. Machine-readable contact details are published at https://www.perceptyx.com/.well-known/security.txt (RFC 9116). ## What happens next A member of the Perceptyx security team will acknowledge your report, tell you whether we have confirmed the issue, and let you know when it has been addressed. Confirmed issues are handled under our vulnerability management process."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Information%20Security%20Policy%20May%202026-2.pdf",
+    "title": "Information Security Policy",
+    "excerpts": [
+     "All Perceptyx personnel are required to complete a background check. An authorized member of Perceptyx must review each background check in accordance with local laws.\nii. Confidentiality\n1.\n\n...\n\nThe review may include gathering applicable compliance audits (SOC 1, SOC 2, PCI DSS, HITRUST, ISO 27001, etc.) or other security compliance evidence. Agreements will be updated and amended as necessary when business, laws, and regulatory requirements change.\n\n...\n\nThis policy and associated procedures are designed to comply with the requirements of\nISO 27001, including:\ni. A.5.1: Policies for Information Security\nb. SOC 2 Trust Service Criteria\ni. CC1.1\nii.\n\n...\n\nPerceptyx does not consider conduct in\nPerceptyx Information Security Policy Rev. May 2026\n5"
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Perceptyx%20Privacy%20Overview%20May%202026.docx.pdf",
+    "title": "Perceptyx Privacy Overview May 2026.docx",
+    "excerpts": [
+     "It uses advanced analytics and machine learning to derive insights from this data, allowing companies to make data-driven decisions aimed at enhancing their workplace culture, increasing retention, and improving employee productivity. Perceptyx acts as a data processor for its customers (“Customers”) and provides data protection-related product functionality to allow Customers to best meet their compliance needs.\n\n...\n\nPerceptyx does not recommend that Customers collect special categories of personal data.\n\n...\n\nGiven the type of data held by Perceptyx, Perceptyx believes it is unlikely such a request would be made.\n\nSecurity Compliance\n\nPerceptyx maintains SOC 2 Type 2 and ISO 27001 certification. Perceptyx encrypts data at rest with AES 256 and data in transit is encrypted using TLS 1.2 or higher. Perceptyx follows security guidance, as applicable, from NIST, ISO, CISA and NSA."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Information%20Security%20Overview%20May%202025.pdf",
+    "title": "Information Security Overview May 2025 - go.perceptyx.com",
+    "excerpts": [
+     "Our information security program comprises a combination of technical, policy, and people\ncontrols, working together to safeguard your information:\n1. Information Security Management System (ISMS)\n● We have established an ISMS based on the ISO 27001 standard. This framework provides a\nsystematic approach to managing sensitive company information to ensure it remains secure.\n● Our ISO 27001 certification demonstrates that our ISMS meets rigorous international\nstandards for information security. An independent auditor has verified that our security controls are effectively implemented and maintained.\n\n...\n\no Continuous improvement: We regularly monitor, review, and improve our\nISMS to adapt to evolving threats and business needs.\n2. SOC 2 Type II Compliance\n● We undergo regular SOC 2 Type II audits, which provide an independent assessment of\nour security controls.\n● These reports validate the effectiveness of our controls over a period and confirm our"
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Information%20Security%20October%202025.pdf",
+    "title": "[PDF] Information Security October 2025",
+    "excerpts": [
+     "●\n\nWe have established an ISMS based on the ISO 27001 standard. This framework provides a systematic approach to managing sensitive company information to ensure it remains secure.\n\n●\n\nOur ISO 27001 certification demonstrates that our ISMS meets rigorous international standards for information security. An independent auditor has verified that our security controls are effectively implemented and maintained.\n\n...\n\nContinuous improvement: We regularly monitor, review, and improve our ISMS to adapt to evolving threats and business needs.\n2. SOC 2 Type II Compliance\n● We undergo regular SOC 2 Type II audits, which provide an independent assessment of our security controls.\n● These reports validate the effectiveness of our controls over a period and confirm our commitment to:\n\no\n\nSecurity: We protect customer data against unauthorized access, use, or disclosure.\n\no"
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/perceptyx",
+    "title": "Application Information for Perceptyx by Perceptyx - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "Summarize this article for me\n\nIn this article\n\nPublisher Attestation: The information on this page is based on a self-assessment report provided by the app developer on the security, compliance, and data handling practices followed by this app. Microsoft makes no guarantees regarding the accuracy of the information.\nLast updated by the developer on: November 26, 2025\n* View in Teams store\n* View in AppSource\n\nGeneral information\n\nInformation provided by Perceptyx to Microsoft:\n* Information | Response\n* App name | Perceptyx\n* ID | WA200005933\n* Office 365 clients supported | Microsoft Teams\n* Partner company name | Perceptyx\n* Company's website | https://www.perceptyx.com\n\n...\n\n| type2\n* Most recent SOC2 certification date | 2025-08-22\n* Does the app comply with Service Organization Controls (SOC 3)? | No"
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/hubfs/trust-center/Perceptyx%20AI%20Model%20Governance%20%26%20Overview.docx%20%281%29.pdf",
+    "title": "Perceptyx AI Model Governance & Overview.docx",
+    "excerpts": [
+     "Perceptyx AI: Model Governance & Overview\n\nDriving Employee Experience through Ethical, Secure, and Actionable AI.\nThis document outlines key information about the AI models utilized to power Perceptyx’s products. Our data science team customizes commercially available LLMs from reputable providers to align with the specific requirements of our offerings.\n\nOur AI Model Portfolio\n\nWe utilize four distinct types of AI to ensure accuracy, privacy, and meaningful insights:\n● Discriminative AI: Our core offering leverages proprietary AI Models that annotate\nemployee comments with emotion, intent, noteworthiness, sentiment, and themes.\n\n...\n\nAccountability Commitment to responsible AI practices that prioritize data privacy and security. Perceptyx is ISO 27001 certified and undergoes annual SOC 2 Type II audits and third-party penetration testing."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b6da2dafcc796ab6ebce833681d774e3"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Together AI",
+  "website": "https://together.ai",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Together AI",
+   "website": "https://together.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.497,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9996016327561319
+   }
+  },
+  "usage": {
+   "input_tokens": 2863,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.reuters.com/legal/transactional/together-ai-raises-800-million-83-billion-valuation-2026-07-01",
+    "title": "Together AI raises $800 million at $8.3 billion valuation | Reuters",
+    "excerpts": [
+     "July 1, 2026 12:05 PM EDT Updated July 1, 2026\nIllustration shows miniature of robot and toy hand\nWords reading \"Artificial intelligence AI\", miniature of robot and toy hand are pictured in this illustration taken December 14, 2023.\n\n...\n\n* Saudi Arabian Oil Co\nFollow\nShow more companies\nJuly 1 (Reuters) - Together AI on Wednesday said it has raised $800 million in a funding round led by Aramco ​Ventures (2222.SE) , opens new tab , more than doubling the artificial intelligence startup's ‌valuation to $8.3 billion.\nFounded in 2022, the startup's platform lets companies train and run AI"
+    ]
+   },
+   {
+    "url": "https://captables.com/explorer/together-ai",
+    "title": "Together AI: funding, investors and ownership — Captables",
+    "excerpts": [
+     "Financing events 5\nNamed participants 36\nCaptables stories 1\nOverview Funding Participants Ownership Coverage\n\nDisclosed primary funding in this record\n\n$1.3B\n\n...\n\n5 confirmed primary rounds with disclosed USD amounts · Record through 2026-09-25\nTHE BUSINESS\n\nGet to know Together AI.\n\n...\n\nTogether AI cloud platform overview ↗ Source checked Sep 24, 2026\nLATEST IN THE RECORD\n\nSeries C\n\n$800M\nJul 1, 2026 · Confirmed\nTogether AI Series C announcement ↗\n\nValuation history\n\n...\n\n5 sourced events · record as of 2026-09-25\nFive separate issuer-announced quantified financing rounds from May 2023 through July 2026 total $1.3335B of source-confirmed primary capital. The March 2024 $106M new financing is separate from the November 2023 $102.5M Series A; the issuer's March post does not state a series label."
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261104879153/en/Together-AI-Launches-Together-Compiler-for-Continual-Optimization-of-Open-Source-AI-Models",
+    "title": "Together AI Launches Together Compiler for Continual Optimization of Open Source AI Models",
+    "excerpts": [
+     "SAN FRANCISCO--( BUSINESS WIRE )-- Together AI , the AI-native cloud, today announced Together Compiler, which uses teams of AI agents to rewrite the GPU code behind the models it serves.\n\n...\n\nTogether Compiler is the first step towards recursive self-improving inference and serves trillions of tokens per day.\nToday's AI workloads are rapidly changing.\n\n...\n\nTogether Compiler’s novel design maximizes agent iteration velocity, running 252x more experiments than existing systems that use agents for inference optimization, keeping costly GPUs fully utilized. Higher agent throughput yields state-of-the-art optimizations in 24 hours and can be immediately deployed to production, where Together Compiler currently serves trillions of tokens.\n\n...\n\nSAN FRANCISCO--( BUSINESS WIRE )--Together AI, the company making it dramatically cheaper and easier to run open source AI models at scale, today announced an $800 million Series C financing at an $8.3 billion post-money valuation."
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/together-ai",
+    "title": "Together AI funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "1. Companies\n2. Together AI\nTogether AI logo\nUnited States · Series C\n\nWho invested in Together AI\n\nA Series C startup in the United States, working in AI and cloud, backed by 27 investors.\nFollow Contact\n   Copy link Link copied\nTop investors\nFunding summary Updated 21 Nov 2026\n$1.1B raised across 2 rounds since 2025, from 8 sources\n$305M Series B $800M Series C\nLatest round Series C, $800M Jul 2026\nLed by Aramco Ventures\nStep-up i 2.6×\nInvestors 27 (3 led)\nSee who backed them ↓\n\nThe funding story\n\nEach circle is a round, placed by date and sized by amount. The line above is the running total.\n2026\n$305M Series B $800M Series C\nFirst round Series B, $305M Feb 2025\nBiggest round $800M Series C · Jul 2026\nBetween rounds 16 months from the last two\n\n...\n\nTogether AI's most recent round was a Series C of $800M in Jul 2026, led by Aramco Ventures.\n\nQ What was Together AI's biggest round?\n\nIts most recent round, $800M in Jul 2026, is also its largest on record."
+    ]
+   },
+   {
+    "url": "https://www.nytimes.com/2026/07/01/business/dealbook/together-ai-funding.html",
+    "title": "As Companies Race for Cheaper A.I. Options, This Start-Up Pitches a Solution - The New York Times",
+    "excerpts": [
+     "As Companies Race for Cheaper A.I. Options, This Start-Up Pitches a Solution\n\nTogether AI, which specializes in open-source artificial intelligence models, is now worth more than $8 billion.\n\n...\n\nJuly 1, 2026\nIn recent weeks, two related developments have threatened to reshape the fast-moving artificial intelligence boom: Companies using the most advanced A.I.\n\n...\n\nOn Wednesday, Together AI announced an $800 million funding round at an $8.3 billion valuation, bringing its total funding to $1.3 billion. The new round was led by Prosperity7 Ventures, the venture arm of Saudi Aramco, Saudi"
+    ]
+   },
+   {
+    "url": "https://www.nytimes.com/2026/07/01/business/dealbook/together-ai-funding.html?eafs_enabled=false",
+    "title": "As Companies Race for Cheaper A.I. Options, This Start-Up Pitches a Solution - The New York Times",
+    "excerpts": [
+     "SKIP ADVERTISEMENT\n\nAs Companies Race for Cheaper A.I. Options, This Start-Up Pitches a Solution\n\nTogether AI, which specializes in open-source artificial intelligence models, is now worth more than $8 billion.\nListen · 5:42 min\n* Share full article\nFrom left, Together AI’s chief executive, Vipul Ved Prakash, with his co-founders Percy Liang and Ce Zhang. Credit... Together AI\nNiko Gallogly\nBy Niko Gallogly\nJuly 1, 2026\nIn recent weeks, two related developments have threatened to reshape the fast-moving artificial intelligence boom: Companies using the most advanced A.I."
+    ]
+   },
+   {
+    "url": "https://www.datacenterdynamics.com/en/news/together-ai-raises-800m-in-series-c-funding-round",
+    "title": "Together AI raises $800m in Series C funding round - DCD",
+    "excerpts": [
+     "* Home\n* News\n* The Cloud & Hybrid Channel\n\nTogether AI raises $800m in Series C funding round\n\nSees company valued at $8.3bn post funding\nJuly 02, 2026\nBy Georgia Butler\nHave your say\n Preferred source\nAI cloud company Together AI has raised $800 million in its Series C funding round, which saw the company achieving an $8.3bn post-money valuation.\nThe funding round was led by Aramco Ventures and saw participation from Vista Equity Partners, General Catalyst, Emergence Capital, Nvidia, March Capital, Pegatron, S Ventures, and others.\n TogetherAI leadership team\n– Together AI\nTogether AI will use the funding to expand its products and to scale its capacity and infrastructure footprint, which it is targeting an increase of 50-fold during the next five years.\n“Intelligence is becoming a foundational resource for the modern economy, every bit as essential as electricity, bandwidth or capital,” said Vipul Ved Prakash, co-founder and CEO of Together AI."
+    ]
+   },
+   {
+    "url": "https://aramcoventures.com/news/together-ai-raises-800-million-at-8-3-billion-valuation-to-make-frontier-ai-accessible-to-all/",
+    "title": "Together AI Raises $800 Million at $8.3 Billion Valuation to Make Frontier AI Accessible to All - Aramco Ventures",
+    "excerpts": [
+     "Menu\n* Home\n* Portfolio\n* News\n* Team\n* Affiliated Programs\n* Contact\n* Careers\nAramco Ventures\nJuly 1, 2026\n\nTogether AI Raises $800 Million at $8.3 Billion Valuation to Make Frontier AI Accessible to All\n\nSource: Together AI Raises $800 Million at $8.3 Billion Valuation to Make Frontier AI Accessible to All\nSAN FRANCISCO–( BUSINESS WIRE )–Together AI, the company making it dramatically cheaper and easier to run open source AI models at scale, today announced an $800 million Series C financing at an $8.3 billion post-money valuation. The round was led by Aramco Ventures, with participation from Vista Equity Partners, General Catalyst, Emergence Capital, NVIDIA, March Capital, Pegatron, S Ventures (SentinelOne) and others.\nThe financing comes as companies building with AI confront an uncomfortable truth: frontier-model pricing can eat their entire margin."
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800M-leaps-to-8-3b-valuation",
+    "title": "Neocloud Together AI raises $800M, leaps to $8.3B valuation | TechCrunch",
+    "excerpts": [
+     "Neocloud Together AI raises $800M, leaps to $8.3B valuation\n\nJulie Bort\n11:29 AM PDT · July 1, 2026\n\n...\n\nTogether AI — an AI neocloud that rents out Nvidia GPU clusters and other AI-specific infrastructure — has raised an $800 million Series C at an $8.3 billion valuation, the company announced on Wednesday . The company was founded in 2022.\nThe round was led by Aramco Ventures, with participation from Vista Equity Partners, General Catalyst, Emergence Capital, Nvidia, March Capital, Pegatron, SentinelOne’s S Ventures, and others.\nTogether AI last raised a $305 million Series B at a $3.3 billion valua tion about 16 months ago. It actually came out of the gate well-funded, with a $102.5 million Series A funding round led by Kleiner Perkins with participation from Nvidia and Emergence Capital back in 2023."
+    ]
+   },
+   {
+    "url": "https://frontierrounds.com/organization/together",
+    "title": "Together AI Funding: 2026 Series C Led by Aramco Ventures | Frontier Rounds",
+    "excerpts": [
+     "Together AI Funding History\n\nTogether AI provides cloud model inference and fine-tuning infrastructure.\n\nCompany Overview\n\nTogether AI logo\n* Series C\n* Model Inference & Deployment\nFounded 2022 · San Francisco, California, US\nOfficial Website ↗\n\nTogether AI Funding Timeline\n\n1. Announced Jul 1, 2026\n\nSeries C\n\nUS$800 million · $8.3Bvaluation\nAlongside the Series C, Together AI said investors had made separate commitments for more than 500 MW of compute capacity.\nLed by Aramco Ventures .Participation included NVIDIA , Vista Equity Partners , General Catalyst , Emergence Capital , Salesforce Ventures .\nSource · businesswire.com ↗\n2. Announced Feb 20, 2025\n\nSeries B\n\nUS$305 million\nTogether AI said the financing would expand its AI cloud and add NVIDIA Blackwell GPU capacity.\nLed by General Catalyst , Prosperity7 Ventures .\nSource · together.ai ↗\n3."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a71cf15c27c652b10c7471e7f7da71cf"
+ }
+}

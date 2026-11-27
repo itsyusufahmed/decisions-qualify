@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "TwelveLabs",
+  "website": "https://twelvelabs.io",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "TwelveLabs",
+   "website": "https://twelvelabs.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.655,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9957411232852378,
+     "canada": 0.00024050018478605613,
+     "united_kingdom": 0.0001171235518224092,
+     "germany": 3.1832092339049936e-05,
+     "france": 3.1186082756961836e-05,
+     "netherlands": 3.308947089819409e-05,
+     "israel": 9.052233752352519e-05,
+     "india": 3.843744527880187e-05,
+     "australia": 3.591744163779597e-05,
+     "singapore": 4.08875236965488e-05,
+     "other": 0.003170649599974184,
+     "unknown": 0.00042873098404860014
+    },
+    "confidence": 0.9953539526748049
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0014122907841120514,
+     "51_200": 0.905508436691538,
+     "201_1000": 0.0010578003003846243,
+     "1001_plus": 0.0003748895592586376,
+     "unknown": 0.09164658266470656
+    },
+    "confidence": 0.8818855458644226
+   }
+  },
+  "usage": {
+   "input_tokens": 5594,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/71606105",
+    "title": "TwelveLabs | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nTwelveLabs’ cover photo\n\nTwelveLabs\n\nTechnology, Information and Media\n\nSan Francisco, California 23,307 followers\n\nBuilding the world's most powerful video understanding platform.\n\nSee jobs Follow\n* View all 173 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nThe world's most powerful video intelligence platform for enterprises.\nWebsite twelvelabs.io\nExternal link for TwelveLabs\nIndustry Technology, Information and Media\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2021\n\nEmployees at TwelveLabs\n\n* ### James Murphy\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 173 employees at TwelveLabs\n\nSign in\n\n...\n\nLocations\n\n* Primary\n55 Green St\nSan Francisco, California 94111, US\nGet directions\n\nUpdates\n\n* \nTwelveLabs\n23,307 followers\n23h Edited\n* Report this post\n🤖 As robot datasets scale, quality and curation will matter even more. That’s one observation we’re taking away from CoRL in Austin, where data kept coming up as both an accelerator and a bottleneck for robotics. One of our favorite parts: meeting people who understand the challenges of egocentric video data as deeply as we do, and often more deeply."
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/about-us",
+    "title": "About TwelveLabs: Video-Native AI Company",
+    "excerpts": [
+     "title: \"About TwelveLabs: Video-Native AI Company\" description: TwelveLabs is pioneering video-native multimodal AI, building foundation models that help machines see, hear, and understand the world. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\n\nSeeing is understanding\n\nWe’re pioneering the first multimodal, video-native AI that sees and understands like humans do – setting a new standard and unlocking the full potential of video for the world.\nA Foundation of Expertise\n\nOur team began with twelve members, each bringing a diverse blend of research expertise spanning language, video, machine learning, and perception.\n\nTransforming the Landscape\n\nToday, powered by the TwelveLabs AI video platform,  we help people navigate the growing content landscape, unlocking new possibilities for creation and discovery.\n\nOuR ADVISORS\n\n...\n\nIndustry trusted\n\nOur Offices\n\nWe’re international innovators.\n\nSan Francisco office\n55 Green Street, San Francisco, CA 94111\nView in map\nSeoul office\n39-11, Itaewon-ro 27-gil, Yongsan-gu, Seoul, Republic of Korea\nView in map\nNew York office\n560 Lexington Avenue - 2nd Floor - New York NY 10022 Office 241\nView in map\nLondon office\n15 Fitzroy Street, London W1T 4BJ Office 1.27\nView in map\nPangyo office\nB1, 660 Daewangpangyo-ro, Bundang-gu, Seongnam-si, Gyeonggi-do\nView in map\nOUR NEWS\n\nWhat we're working on\n\nFrom Footage to Rows: TwelveLabs Pegasus 1.5 Comes to Snowflake\nHow do I make a video archive searchable?\nHow can I find a specific person in a video?\nVisit Blog\n\nUnderstanding AI to  understand our world.\n\n...\n\nOur Research\nPlatform\nPlatform Overview\nModels Overview\nJockey\nCompliance\nEnterprise\nOverview\nCase Studies\nPartners\nSecurity\nDevelopers\nAPI Docs\nSDKs\nDiscord\nDeveloper Hub\nSample Apps\nResearch\nLegal\nWebsite Terms\nTerms of Use\nEnterprise Terms of Service\nPrivacy Policy\nTrust Center\nAdditional Legal Resources\n**Capabilities **\nEmbed\nSearch\nAnalyze\nSolutions\nMedia & Entertainment\nAdvertising\nPhysical AI\nSecurity\nSports & Broadcasting\nGovernment\nCompany\nAbout Us\nCareers\nNewsletter\nBlog\nPress\nSupport\nSocial\nLinkedIn\nYouTube\nx\n2026\nTwelveLabs, Inc. All Rights Reserved"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/twelvelabs/",
+    "title": "TwelveLabs | LinkedIn",
+    "excerpts": [
+     "TwelveLabs’ cover photo\n\nTwelveLabs\n\nSoftware Development\n\nSan Francisco, California 19,400 followers\n\nBuilding the world's most powerful video understanding platform.\n\nSee jobs Follow\n* Discover all 184 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nThe world's most powerful video intelligence platform for enterprises.\nWebsite twelvelabs.io\nExternal link for TwelveLabs\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2021\n\nLocations\n\n* Primary\n55 Green St\nSan Francisco, California 94111, US\nGet directions\n\nEmployees at TwelveLabs\n\n* ### James Murphy\n* ### Dan Germain\n* ### Kelly Hackenburg\n* ### Anirudh Vemprala\nSee all employees\n\nUpdates\n\n* \nTwelveLabs\n19,400 followers\n1d Edited\n* Report this post\nIn the 119th session of #MultimodalWeekly , we feature 4 exciting projects across broadcasting, law enforcement, education, and media. ✅ Gene Pao and Dave EUSON will present \"Determining Sponsorship Media Value,\" which uses TwelveLabs and qibb to detect and calculate sponsorship value in sports-broadcasting content: lnkd.in/gf88pHe8 ✅ Christian Johnson will present Helion, a multi-source intelligence fusion system for video-evidence-heavy investigations: helion.metisos.co/ ✅ Miodrag Tasic will present Swiftnotes; Teach - a productivity workflow that uses Pegasus 1.5 through API for task intent understanding (required for certainty in automation) and OpenAI subscription for Codex compilation and skill creation: lnkd.in/ggfbitTu ✅ Rish Agarwal will present Cutsio , which turns scattered footage into a single library that can search, organize, chat, and share. Register for the webinar here: lnkd.in/gJGtscSH ⬅️\n9\nLike Comment Share\n* \nTwelveLabs reposted this\nVAST Data\n64,715 followers\n1d\n* Report this post\nA video archive can hold millions of hours of footage and still be nearly impossible to understand. Not because the data is missing. Because the meaning is buried across motion, speech, sound, scene changes, timing and sequence – and most systems were never designed to preserve those relationships at scale."
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/twelvelabs?tab=quick-facts",
+    "title": "Report: TwelveLabs Business Breakdown & Founding Story | Contrary Research",
+    "excerpts": [
+     "Contrary Research Contrary Research\nContrary Research Contrary Research\nCompanies Reports Topics About\nSubscribe\nCompanies /\nTwelveLabs\nTwelveLabs logo\n\nTwelveLabs\n\nFoundation Models Data Infrastructure & Databases\nTwelveLabs builds video-native foundation models that let organizations search, analyze, and generate structured data from large video libraries. Its Marengo model turns video into embeddings for natural-language search, and its Pegasus model turns video into text and timestamped metadata, both offered through APIs and on Amazon Bedrock. The company also sells applications built on those models, including the Jockey agent and a media compliance review product, for teams that would otherwise tag and review footage by hand.\nFoundation Models Data Infrastructure & Databases\n  \nFounded 2021\nHQ San Francisco, CA\nFunding $210.1M\nStage Series B\nEmployees 174\nUpdated Oct 15, 2026\nCareers at TwelveLabs\nMenu\n* Memo 27 min\n* Resources 6\n* Quick Facts\n* Memo 27 min\n* Resources 6\n* Quick Facts\n* Memo 27 min\n* Resources 6\n* Quick Facts\nShare\n\nQuick Facts\n\nAbout\n\nFounding\nMarch 2021\nHeadquarters\nSan Francisco, CA\nStage\nSeries B\nEmployees\n174\nTotal funding\n$210.1 million (October 2026)\nFounding team\nJae Lee (CEO) Aiden Lee (CTO) Soyoung Lee (Head of GTM) Dave Chung (GTM, Asia-Pacific) SJ Kim (Co-Founder)\nNotable investors\nNEA, NAVER Ventures, NVentures, Radical Ventures, Index Ventures, Amazon\n\nCore Metrics\n\nAmount Date\nDevelopers using TwelveLabs\nAmount\nOver 30K\nDate\nDecember 2024\nSeries B funding raised\nAmount\n$100 million\nDate\nJuly 2026\n\nAddressable Market\n\nEstimated Size Year of Estimate\nVideo analytics\nEstimated Size\n$14.7 billion\nYear of Estimate\n2026\nMedia asset management\nEstimated Size\n$8.8 billion\nYear of Estimate\n2026\nMultimodal AI\nEstimated Size\n$3.9 billion\nYear of Estimate\n2026"
+    ]
+   },
+   {
+    "url": "https://profiles.crustdata.com/company/twelve-labs",
+    "title": "TwelveLabs - Headcount, Funding & Open Jobs (October 2026)",
+    "excerpts": [
+     "TwelveLabs logo\n\nTwelveLabs\n\nThe world's most powerful video intelligence platform for enterprises.\nTechnology, Information and Media Generative AI Information Technology Software Video\ntwelvelabs.io LinkedIn Twitter\nTwelveLabs is a technology, information and media company headquartered in San Francisco, California, United States. The team counts 176 people, up 25% over the last year. TwelveLabs has 5 open roles right now and a website drawing 142K monthly visits.\nEmployees\n176\n+24.8% YoY\nFounded\n2021\nPrivately Held\nHeadquarters\nSan Francisco\nCalifornia, USA\nMonthly visits\n142K\n-5.8% QoQ\nTop country\nUSA\nMost employees\nHeadcount\n\nEmployee growth\n\nTwelveLabs grew from ~11 employees in September 2021 to 75 by June 2024, reaching 176 by September 2026, tracked weekly in Crustdata's proprietary dataset since September 2021.\nLast 3 months\n-7.9%\nLast 6 months\n+1.7%\nLast 12 months\n+24.8%\nLast 2 years\n+112.0%\nCap table\n\n...\n\nOpen positions\n\nTwelveLabs has 5 open roles, 60% based in the US; engineering are the most-hired functions.\nBy function\nEngineering\n5 open · 100%\n5\nBy location\nUnited States\n3 open · 60%\n3\nSouth Korea\n2 open · 40%\n2\nBy seniority\nSenior\n4 open · 80%\n4\nMid / Other\n1 open · 20%\n1\nTwelveLabs is hiring for 3 roles in United States, mostly in engineering.\nTwelveLabs is hiring for 2 roles in South Korea, mostly in engineering.\n\n...\n\nTwelveLabs FAQs\n\nBelow are 10 of the most common questions about TwelveLabs, answered with data tracked and refreshed weekly using Crustdata's proprietary dataset.\n\nCompany Overview (4)\n\nWhat industry does TwelveLabs operate in?\n\nTwelveLabs operates in Technology, Information and Media.\n\nWhen was TwelveLabs founded?\n\nTwelveLabs was founded in 2021 and is based in San Francisco.\n\nWhere is TwelveLabs headquartered?\n\nTwelveLabs is headquartered in San Francisco, California.\n\nWhere can I find official profiles for TwelveLabs?\n\nTwelveLabs can be found on their website at twelvelabs.io, LinkedIn, and Twitter/X (@twelve_labs).\n\nPeople & Growth (2)\n\nHow many employees does TwelveLabs have?\n\nTwelveLabs has 176 employees, with 24.8% year-over-year growth.\n\nWho are TwelveLabs's investors?\n\nTwelveLabs is backed by 24 institutional investors and 16 individual investors, including Amazon, Databricks Ventures, Expa, Firstman Studios, Han River Partners, and HubSpot Ventures.\n\nMarkets & Operations (2)\n\nIs TwelveLabs publicly traded?\n\nTwelveLabs is privately held and is not listed on any public exchange.\n\nWhat is TwelveLabs's website traffic?\n\ntwelvelabs.io receives approximately 142K monthly visitors, with -5.8% quarter-over-quarter growth.\n\n...\n\n* Web Search API\n* Dataset\n* Webhooks\n\nUse cases\n\n* Power your AI SDR\n* Power your recruiting\n* Power deal sourcing\n* Track champions\n* Build prospect lists\n* Enrich leads\n* Monitor company signals\n© 2026 Crustdata Inc. · Data updated Sep 30, 2026 · Tracked & refreshed weekly via Crustdata's proprietary dataset.\nTerms Privacy LinkedIn info@crustdata.com"
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/twelvelabs",
+    "title": "Report: TwelveLabs Business Breakdown & Founding Story | Contrary Research",
+    "excerpts": [
+     "TwelveLabs\n\nFoundation Models Data Infrastructure & Databases\nTwelveLabs builds video-native foundation models that let organizations search, analyze, and generate structured data from large video libraries. Its Marengo model turns video into embeddings for natural-language search, and its Pegasus model turns video into text and timestamped metadata, both offered through APIs and on Amazon Bedrock. The company also sells applications built on those models, including the Jockey agent and a media compliance review product, for teams that would otherwise tag and review footage by hand.\nFoundation Models Data Infrastructure & Databases\n  \nFounded 2021\nHQ San Francisco, CA\nFunding $210.1M\nStage Series B\nEmployees 174\nUpdated Oct 15, 2026\nCareers at TwelveLabs\nMenu\n* Memo 27 min\n* Resources 6\n* Quick Facts\n* Memo 27 min\n* Resources 6\n* Quick Facts\n* Memo 27 min\n* Resources 6\n* Quick Facts\nShare\nIan Gerstner\nFellow\n\nThesis\n\n...\n\nProduct\n\nTwelveLabs' Platform menu as of October 2026, listing two applications (Compliance by TwelveLabs, marked new, and Jockey, marked research preview), two models (Marengo and Pegasus), and three capabilities (Search, Analyze, and Embed). Source: TwelveLabs\nTwelveLabs provides a video intelligence platform built on two foundation models, Marengo and Pegasus. Marengo is an embedding model that turns video into searchable vectors, and Pegasus is a video language model that turns video into text and structured data. Developers reach the models through three APIs that the company's product menu lists as capabilities (Search, Analyze, and Embed), and TwelveLabs packages them into two applications, the Jockey agent and Compliance by TwelveLabs.\n\n...\n\nMarket\n\nCustomer\n\nTwelveLabs’ customers include organizations that hold large video archives and need to find, label, or reuse footage faster than people can tag it. It organizes its go-to-market around six verticals , which are media and entertainment, advertising, sports and broadcasting, government, security, and, since October 2026, physical AI .\nThe company does not disclose its full customer base, but its published case studies span those verticals, with SBS and UNICEF Korea in media, Dyn Sport and Maple Leaf Sports & Entertainment (MLSE) in sports, GS SHOP, AffiliateNetwork, and Mantis Solutions in advertising and commerce, and Protege as an AI data supplier. Several of those customers, including SBS, UNICEF Korea, and GS SHOP, are South Korean, and TwelveLabs operates offices in Seoul and Pangyo alongside San Francisco, New York, and London. TwelveLabs also sells through Amazon Bedrock, and GS SHOP uses Marengo through Bedrock rather than through TwelveLabs' API."
+    ]
+   },
+   {
+    "url": "https://research.contrary.com/company/twelvelabs/quick-facts",
+    "title": "TwelveLabs Quick Facts | Contrary Research",
+    "excerpts": [
+     "Companies\nReports Foundations & Frontiers\nTech Trends Report\nConversations\nAbout\nBACK\nTwelveLabs logo\n\nTwelveLabs\n\nData Infrastructure & Databases\nFoundation Models\n  \nABOUT\nFounding\nMarch 2021\nHeadquarters\nSan Francisco, CA\nStage\nSeries B\nEmployees\n174\nTotal Funding\n$210.1 million (October 2026)\nFounding Team\nJae Lee (CEO) Aiden Lee (CTO) Soyoung Lee (Head of GTM) Dave Chung (GTM, Asia-Pacific) SJ Kim (Co-Founder)\nNotable Investors\nNEA, NAVER Ventures, NVentures, Radical Ventures, Index Ventures, Amazon\nCORE METRICS\nAmount\nDate\nDevelopers using TwelveLabs\nOver 30K\nDecember 2024\nSeries B funding raised\n$100 million\nJuly 2026\nADDRESSABLE MARKET\nEstimated Size\nYear of Estimate\nVideo analytics\n$14.7 billion\n2026\nMedia asset management\n$8.8 billion\n2026\nMultimodal AI\n$3.9 billion\n2026\n© 2026 Contrary Research · All rights reserved\nPrivacy Policy\nBy navigating this website you agree to our privacy policy ."
+    ]
+   },
+   {
+    "url": "https://content.pitchbook.com/profiles/company/439422-85",
+    "title": "TwelveLabs",
+    "excerpts": [
+     "Ownership status: Privately Held (backing) (as of 2020-01-01) Financing status: Venture Capital-Backed (as of 2026-07-01) Last financing date: 2026-07-01 Last financing size: USD 100 million Last financing deal types: Later Stage VC, Series B Total raised: USD 192.04 million\nEmployees: 180 (as of 2026-07-02) Revenue: USD 4.497 million (TTM 4Q2025)"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/twelve_labs_io",
+    "title": "Twelve Labs company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Twelve Labs\n\nSave\nVideo search and analysis AI for enterprises.\nHQ location\nSan Francisco, United States\nFounding location\nSeoul, South Korea\nWebsite\ntwelvelabs.io\nLaunch date\n2021\nEmployees\n51-200people\nEnterprise value\n$400—600m\nCompany register number\n8458601667\nJobs\nView job openings\ntwitter.com/twelve_labs linkedin.com/company/twelvelabs/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* media\n* deep tech\n* artificial intelligence\n* dt and ls\n* generative ai\n* genai applications\n* core ai\n* woman founder\n* ai model layer\n* genai model maker\n* video content\n* search engine optimization\n* novel ai\nOverview Similar companies People\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n\n...\n\n* R&D budget | 0000 | 0000\nSource: Dealroom estimates\nSign in to unlock notes & more\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about Twelve Labs\nMade with AI Edit\nTwelveLabs provides multimodal AI and APIs that turn video into searchable data for organizations managing large video libraries. Its tools support natural-language video search, scene segmentation, compliance review, highlight creation and content analysis. It sells subscriptions with storage and usage allowances, alongside custom enterprise plans and paid additional usage."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/twelvelabs",
+    "title": "TwelveLabs - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nTwelveLabs company logo\n\nTwelveLabs\n\nAnalyst Briefing Submitted\ntwelvelabs.io\n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n* Customers\n\nFounded Year\n\n2021\n\nStage\n\nSeries B | Alive\n\nTotal Raised\n\n$210.12M\n\nLast Raised\n\n$100M | 3 mos ago\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-6 points in the past 30 days\n\nAbout TwelveLabs\n\nTwelveLabs provides a video intelligence platform within the technology sector. The company offers tools for the ingestion, indexing, and analysis of video content at scale, making raw video searchable and usable for artificial intelligence (AI) applications. TwelveLabs serves various sectors including media, sports, advertising, government, and security, with offerings that include content discovery, compliance, highlights creation, and insights generation from video data. It was founded in 2021 and is based in San Francisco, California.\n\nHeadquarters Location\n\n55 Green Street\nSan Francisco, California, 94111,\nUnited States\n800-559-6592\nLoading...\n\nESPs containing TwelveLabs\n\n...\n\nSep 16, 2026\nAdtech Standardization in the Age of Agentic AI and Contextual Ads\nSep 12, 2026\nEdge AI Daily 早报（9月12日）\nSep 10, 2026\nTwelveLabs Marengo Becomes First Video Model in Amazon Bedrock Managed Knowledge Base, Enabling Managed Semantic Video Search on AWS\nSep 10, 2026\nTwelveLabs Marengo Becomes First Video Model in Amazon Bedrock Managed Knowledge Base, Enabling Managed Semantic Video Search on AWS\nLearn more by requesting a demo\n\nTwelveLabs Frequently Asked Questions (FAQ)\n\n* When was TwelveLabs founded?\nTwelveLabs was founded in 2021.\n* Where is TwelveLabs's headquarters?\nTwelveLabs's headquarters is located at 55 Green Street, San Francisco.\n* What is TwelveLabs's latest funding round?\nTwelveLabs's latest funding round is Series B.\n* How much did TwelveLabs raise?\nTwelveLabs raised a total of $210.12M.\n* Who are the investors of TwelveLabs?\nInvestors of TwelveLabs include Index Ventures, Radical Ventures, Korea Investment Partners, NEA, Naver Ventures and 62 more."
+    ]
+   }
+  ],
+  "decision_id": "decisions_cb849c2d69229665b31fb06cb780d38d"
+ }
+}

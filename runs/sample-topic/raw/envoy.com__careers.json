@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Envoy",
+  "website": "https://envoy.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Envoy",
+   "website": "https://envoy.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 1.134,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.6727572121733015
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.16315824967181128
+   }
+  },
+  "usage": {
+   "input_tokens": 5638,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://envoy.com/jobs",
+    "title": "Careers | Envoy",
+    "excerpts": [
+     "description: Search job openings at Envoy. We’re looking for dreamers and doers to shape the future of Envoy. title: Careers | Envoy image: cdn.prod.website-files.com/64820bb890b5d776bb0c9faf/69b9b3704456491016b295be_Careers-OG_image-Envoy-260317.png\n\nSearch\n<envoy logo><Envoy Logo White>\n\nCareers at envoy\n\nHard is our baseline.\n\nMany tech companies are comfortable. That’s fine. But it’s not us. At Envoy, we embrace the hard stuff. We solve real problems—keeping workplaces safe, compliant, and running smoothly—while sweating the details that shape everyday experiences.\nDriven, hardworking, and collaborative people thrive here. If that sounds like you, come build with us.\nWatch the video Check out the perks\n<Image of a person reviewing code.>\n<Image of a person sitting at a computer>\n\nHelp design how workplaces run for years to come\n\nWork on products that shape how workplaces operate and how people experience work every single day.\nExplore open roles\nENGINEERING, PRODUCT & DESIGN\n\nTrust is in our name—and in everything we ship\n\nTo be an “envoy” is to be entrusted with something important. Our customers rely on us to keep their workplaces running, and that responsibility shapes how we build. Here, you’ll take ideas from concept to production, raise the standard, and own the outcome.\n<A photo of two engineers sitting at their desks.>\n\n...\n\nThink you’ll thrive here? Browse our open positions below.\n\nOpen roles\n\nTeam\nAll\nLocation\nAll\nDate added\nAny time Last week Past 24 hours\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nNo jobs found.\n\nDepartment"
+    ]
+   },
+   {
+    "url": "https://careercorner.ai/companies/envoy",
+    "title": "Envoy careers: 20 open jobs - CareerCorner",
+    "excerpts": [
+     "Envoy jobs\n\nIs Envoy hiring? Yes: 23 open jobs, 11 new in the last 30 days and 2 this week. Counted Nov 23, 2026.\n\nSee which Envoy jobs fit you\n\nAdd your résumé and get a verdict on each job in minutes: Pursue , Maybe or Skip .\nCheck your fit\nFree plan, no card. Sign up, then add your résumé.\n\nOpen jobs\n\nGrouped by location. Links open the job where Envoy posted it.\nJob\nPay\nPosted\nSan Francisco, CA · 16 open\nDeal Desk Manager Check your fit\n$150,000 – $163,750 • Offers Equity\n11 days ago\nProduct Design, Manager Check your fit\n$250K – $350K • Offers Equity\n12 days ago\nSenior Demand Marketing Manager, Velocity Check your fit\n$155,000 – $168,750 • Offers Equity\n17 days ago\nSenior Data Analyst, Marketing Check your fit\n$165K – $190K • Offers Equity\n24 days ago\nSenior Product Marketing Manager Check your fit\n$155,000 – $168,750 • Offers Equity\n24 days ago\nShow all 16 in San Francisco, CA\n\n...\n\n* Member of Technical Staff Engineer, Full-Stack (Staff) Check your fit | $265K – $300K • Offers Equity | 40 days ago\nDenver, CO · 4 open\nScale Customer Success Manager Check your fit\n$110K – $120K • Offers Equity\n5 days ago\nMid Market Customer Success Manager Check your fit\n$117.5K – $127.5K • Offers Equity\n10 days ago\nScale Customer Success Manager Check your fit\n$117.5K – $127.5K • Offers Equity\n10 days ago\nMid Market Account Executive Check your fit\nNot listed\n25 days ago\nAustin, TX · 2 open\nMid Market Customer Success Manager Check your fit\n$110K – $120K • Offers Equity\n5 days ago\nRenewals Manager Check your fit\n$110K – $120K • Offers Equity\n40 days ago\n1 more location\n* London, United Kingdom 1\nIndustry Software Development\nHeadquarters San Francisco, US\nWebsite envoy.com\nOn these lists San Francisco Bay Area Austin London Denver, CO DevTools\n\nHiring pace\n\nNew openings posted each week, last 30 days\n+2 this week #2801 fastest hiring this month\n1. 4\nOct 26\n2. 1\nNov 2\n3. 4\nNov 9\n4. 2\nNov 16\n5. 0\nNov 23\nEnvoy is hiring in San Francisco Bay Area. See more companies hiring in San Francisco Bay Area , or who is hiring right now . Want to know which Envoy jobs fit your experience? Try an AI job search with a coach .\n\nSimilar companies hiring\n\nSame industry, closest match first\nCarta\nSoftware & internet · Jobs in San Francisco Bay Area\n80 Open jobs\nScale AI\nSoftware & internet · Jobs in San Francisco Bay Area\n162 Open jobs\nHackerRank\nSoftware & internet · Jobs in San Francisco Bay Area\n31 Open jobs\n\nKnow which Envoy jobs to apply for\n\nAdd your résumé and get a verdict on each job in minutes: Pursue , Maybe or Skip .\nCheck your fit\nFree plan, no card. Sign up, then add your résumé.\nJobs from Envoy's own postings. Company facts from public sources, listed on the methodology page.\nSomething wrong? Ask us to correct it\nCareer Corner\nThe candidate-owned platform built strictly for your side of the search."
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/envoy/",
+    "title": "Envoy Careers: 23 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Envoy\nCompany\nE\n\nJobs at Envoy\n\nEnvoy has 23 open roles right now. Most are in Engineering, Sales & Business Development and Customer Service & Support. Every role here is read from Envoy’s own careers page and was checked on Nov 22.\nFollow Envoy Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Envoy publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby). Every job below opens its posting there; you apply on that site.\nOpen roles 23\nRemote 0\nState the pay 100%\nOpen 90 days or more 22%\nMedian advertised salary, 22 postings $176K\nThis week · steady +2 / −4\n✓ States the pay 100% of its open roles state it ✓ Few old postings 22% open 90 days or more What the marks mean\nJobs 23 Pay Tech stack Locations Similar companies Closed 4\n\n...\n\nQuestions about jobs at Envoy\n\nHow many jobs at Envoy are open right now? There are 23 open jobs at Envoy on Jobs Every Hour as of Nov 22, 2026. 2 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Envoy hiring right now? Yes: 23 open jobs on its own careers page as of Nov 22, 2026; 2 were added in the last seven days and 4 closed. We re-read the page every hour.\nIs it hard to get hired at Envoy? The postings that state experience ask for 5 years at the median. Levels named in the titles: Senior 5, Lead and above 2. 0 of the 23 open roles are junior roles or internships.\nDoes Envoy pay well? 22 of its 23 open postings state a yearly US-dollar range, with a median of $176K; the middle half advertise $123K to $215K. Pay by field is in the table above.\nWhere are Envoy's jobs located? United States (22), San Francisco Bay Area (16), California (16), Denver, CO (4), Austin, TX (2), Texas (2); 0 of its open roles are remote.\nWhere is the official Envoy careers page? Envoy publishes its jobs on jobs.ashbyhq.com, through the hiring system Ashby. The 23 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Envoy is real? Check that the role is on jobs.ashbyhq.com, where Envoy publishes its openings, and apply only there. A recruiter who writes from an unrelated address, moves the talk to a messenger at once or asks for money or documents before a contract is a warning sign; the job offer safety page lists the checks.\nAre there remote jobs at Envoy? None of the 23 open jobs at Envoy are listed as remote at the moment. Remote roles appear here as soon as employers post them.\nWhat do jobs at Envoy pay?\n\n...\n\n0 of the 23 open jobs at Envoy (0%) are for beginners: junior roles and internships. Of the 17 postings that state experience, the median asks for 5 years. 1 company is hiring and 2 roles were posted in the last seven days. Matching your resume to the skills each posting names helps most; the free resume builder shows the match.\nHow is AI changing jobs at Envoy? 2 of the 23 open jobs at Envoy (9%) ask for AI or machine-learning skills, most often LLM. Employers still list 23 such roles today at 1 company. Counted from the postings' own text on Nov 22, 2026.\nWhat skills do jobs at Envoy ask for?"
+    ]
+   },
+   {
+    "url": "https://theroledesk.com/company/envoy",
+    "title": "Envoy jobs and hiring activity — The Role Desk",
+    "excerpts": [
+     "E\n\nJobs at Envoy\n\n14 open roles listed on Envoy's job board.\nenvoy.com · GitHub\n\nHiring activity\n\nEnvoy is closing more roles than it opens. Measured by The Role Desk, which has checked Envoy's job board every day since August 2026.\nOpened in the last 30 days 7 Closed in the last 30 days 8 Typical time a role stays open 45.9 days (32.1 days across this site) Most common function other Pay disclosed 13 of 14 (93%, against 55% across this site) Advertised over three months 1 of 14 (7%, against 19% across this site)\n\nWhat Envoy advertises\n\nMedian advertised range by function, from the 9 Envoy postings that stated pay, including 8 since taken down. These are the employer's own published figures, not reported salaries.\n* Function | Advertised range | Postings\n* Sales | $117k–$124k | 9\n* E\nMid Market Customer Success Manager\nDenver, CO $118–128k 7d ago\n* E\nScale Customer Success Manager\nDenver, CO $110–120k 7d ago\n\n...\n\n* E\nSenior Technical Recruiter\nSan Francisco, CA $150–200k open 69 days\n* E\nEMEA Outbound BDR\nLondon, United Kingdom £50–55k open 70 days\n* E\nSMB Account Executive\nSan Francisco, CA $117–124k open 113 days\nOpenings gathered daily from company job boards. The Role Desk is not the employer — applications go directly to the company.\nEmail alerts RSS About Privacy Terms Contact"
+    ]
+   },
+   {
+    "url": "https://jobs.a16z.com/jobs/envoy",
+    "title": "Jobs at Envoy | Andreessen Horowitz",
+    "excerpts": [
+     "Envoy Desks gives employees the flexibility to reserve a desk for the days they are in the office. Envoy Rooms provides a simple solution to book meeting rooms and free up unused space. Envoy Deliveries ensures packages reach their recipients without mailroom pile-ups. Envoy Connect combines hospitality with security to welcome visitors in multi-tenant buildings. For more information, please visit envoy.com.\nenvoy.com ↗ X ↗ LinkedIn ↗ Facebook ↗\n\nFilter jobs by role and more\n\nRoles\nSearch roles\nLocation\nSearch locations\nInternships only\nRemote options\nAll jobs\nSalary\nAny\nPosted\nAnytime\n22 jobs\nEnvoy\n\n...\n\n$150K – $200K • Offers Equity · San Francisco, California, United States · Posted 2 months ago\nEnterprise · Series C · 201–500 employees\nApply\nInterested\nEnvoy\nEnvoy\n\nEMEA Outbound BDR\n\n£50K – £55K · London, United Kingdom, London, England, United Kingdom · Posted 2 months ago\nEnterprise · Series C · 201–500 employees\nApply\nInterested\nEnvoy\nEnvoy\n\nMember of Technical Staff Engineer, Full-Stack (Staff)\n\n...\n\n$175K – $200K · San Francisco, California, United States · Posted 6 months ago\nEnterprise · Series C · 201–500 employees\nApply\nInterested\nEnvoy\nEnvoy\n\nProduct Lead, Spaces\n\n$200K – $400K • Offers Equity · San Francisco, California, United States · Posted 8 months ago\nEnterprise · Series C · 201–500 employees\nApply\nInterested\nEnvoy\na16z\nSoftware Is Eating the World\nX LinkedIn Substack\n© 2026Andreessen Horowitz.\nAll Portfolio Jobs Companies Disclosures"
+    ]
+   },
+   {
+    "url": "https://www.orgticker.com/companies/envoy",
+    "title": "Envoy hiring trends: 23 open roles, growth by team | OrgTicker",
+    "excerpts": [
+     "Black November $29 a month for your first year instead of $49. Start your free trial by November 30. Start free trial →\nHome / Companies / Envoy\nTechnology · Ashby job board\n\nEnvoy hiring trends: open roles and growth\n\nEnvoy has 23 open roles on its Ashby job board as of Nov 22, 2026. In the last 7 days it posted 2 new roles and closed 4.\n23 open roles\n+2 new in 7 days\n4 closed in 7 days\n+3 net since Nov 7\n\nOpen roles by day\n\n...\n\nEnvoy's open roles are mostly in United States (22) and United Kingdom (1). Is Envoy's hiring growing or slowing?\nEnvoy's open roles went from 20 to 23 since Nov 7, up 3. Where does this data come from?\nFrom Envoy's own public Ashby job board, which OrgTicker reads every morning. A role is new on the day it first appears and closed on the day it is gone. Nothing is estimated.\nAll companies · This week in tech hiring\n2,992 companies 94,418 open roles indexed 47 verticals read every morning\nOrgTicker\nA daily record of what technology companies publish on their own career pages, reported once a week to the people who need it early.\n5830 E 2nd St, Ste 7000 Casper, WY 82609 United States\n\nProduct\n\nHow it works Companies This week Hard to fill Sample report Pricing\n\nIndex\n\nAbout FAQ Suggest a company\n\nContact\n\nhello@orgticker.com Unsubscribe Privacy Terms and refunds\n© 2026 OrgTicker All figures come from publicly accessible company career pages. The same numbers, posted daily\nOrgTicker uses only the cookies needed to keep you signed in. No ads, no tracking. Privacy\nOK"
+    ]
+   },
+   {
+    "url": "https://jobs.a16z.com/jobs/envoy/e491f074-df66-4d84-851c-dceec3833eb6--deal-desk-manager",
+    "title": "Deal Desk Manager at Envoy | Andreessen Horowitz",
+    "excerpts": [
+     "Sign in\nPortfolio Team Focus Areas Content Programs Company\nTwitter Linkedin Facebook Instagram Youtube Substack\nAll portfolio jobs / Envoy\nEnvoy\na16z portfolio company\n\nDeal Desk Manager\n\nLocation San Francisco, California, United States\nWork arrangement On-site\nJob type Full-time\nCompensation $150,000 – $163,750 • Offers Equity\n\nAbout the role\n\nPosted Nov 12, 2026\nEnvoy protects the places the world relies on most by unifying people, spaces, and communications in one secure, integrated workplace management platform and ecosystem. More than 16,000 workplaces around the world trust Envoy to run secure, compliant, and connected operations across every location.\n\n...\n\nCompleting this application requires you to provide personal data, such as your name and contact information, which is mandatory for Envoy to process your application. Envoy is an EEO Employer and does not discriminate on the basis of any characteristic protected by local, state or federal law.\nExplore what’s next at Envoy.\nApply for this role\n\nAt a glance\n\nLocation San Francisco, CA · San Francisco, California, United States\nWorkplace On-site\nEmployment Full-time\nTeam General & Administrative\nCompensation $150,000 – $163,750 • Offers Equity\nApply for this role\nYou’ll be taken to Envoy to apply.\nI’m interested\nThe company\nEnvoy\n\nEnvoy"
+    ]
+   },
+   {
+    "url": "https://hirq.ai/companies/envoy",
+    "title": "Envoy Jobs: 23 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "Envoy jobs\n\n23 open roles on Envoy's own careers site, read daily by HirQ.\nHiring fast Hires via Ashby Careers site\n80 Excellent\nHiring fast\nMany new roles in the last 30 days, relative to its size, and not slowing down.\nHiring Score 80/100\nOverview Hiring trend Score Jobs FAQ Similar\nOpen roles\n23\nNew in 30 days\n12\nup +71% vs prior 30 d\nMedian days open\n37\nof open roles\nFollow-through ––% See it with Pro\nPay listed\n100%\nof open roles\nRepost rate\n0%\nre-listed at least once\n\n...\n\nHiring trend\n\n18 roles posted and 13 closed since the week of Sep 28, 2026, shown by week.\nNew roles Closed\n0 2 4 6\nSep 28 Oct 19 Nov 2 Nov 23\nNew roles are counted by the date the employer first posted them; closings by the day a role left the board. HirQ began tracking closings on Oct 3, 2026, so the chart starts that week and gets longer as history builds.\nFollow-through, score history and the 12-month view are on Pro\nSee Pro plans\n\n...\n\n* Texas\n2\nMedian listed pay (US)\n$172k /yr\nFrom open roles that list a pay range (100% of roles).\nAbout this data\n* Read from Envoy's Ashby job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 36 roles seen in total.\n* Counts updated Nov 23, 2026.\nHirQ's ghost-risk estimate and company labels are automated opinions based on what we observe on employers' public job boards: how long a listing has been open, whether it was re-listed, wording in the description, and how often roles on that board close. They are not statements about an employer's intent, and a high-risk listing can still be a real opening. Data is refreshed several times a day; figures are as of the date shown.\nHow we measure · Employers: request a review"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/3349992/emea-outbound-bdr-envoy",
+    "title": "EMEA Outbound BDR at Envoy | Emploive",
+    "excerpts": [
+     "EMEA Outbound BDR\n\nEnvoy · London, England · Hybrid · Full-time · Mid level, 2–5 years · Listed 2 months ago\nApply now\n\nAbout this role\n\nEnvoy protects the places the world relies on most by unifying people, spaces, and communications in one secure, integrated workplace management platform and ecosystem. More than 16,000 workplaces around the world trust Envoy to run secure, compliant, and connected operations across every location.\n\n...\n\n## You will\n- Serve as the first point-of-contact for prospective Envoy customers across a range of industries -- from small businesses to some of the largest organizations in the world - Work in close partnership with Sales (AE), Marketing, and BDR Management to deliver a world-class customer experience for prospective customers - Create connections with highly motivated colleagues as you work 4-5 days from our London office - Execute an Account-Based go-to-market motion where you will strategically work high-value accounts while balancing coverage through higher volume activity (e.g >100 outbound calls via Nooks) - Develop a strong knowledge of Envoy’s suite of products and a unique POV on the workplace and visitor management market - Participate in ongoing professional development and advance professionally within Envoy!\n\n...\n\nSalary Not listed\nLocation London, England, United Kingdom\nWork model Hybrid\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Sep 12, 2026\n\nGet alerts for jobs like this\n\n* Full-time job alerts at startups\n* Startup jobs in London\n* Series C startup jobs\nEmail me similar jobs\n\nEnvoy\n\nenvoy.com · Series C · 201–500 employees\n* SaaS & Enterprise Software\n* HR & Workforce\n* Cybersecurity\nEnvoy provides workplace management software for secure, compliant operations. Its platform combines visitor management, resource booking, emergency response, digital signage, mailroom management, and workplace analytics for organizations with physical workplaces.\nAll 18 roles at Envoy"
+    ]
+   },
+   {
+    "url": "https://babblinglabs.com/companies/envoy-inc",
+    "title": "Envoy jobs — 23 open roles and who to contact | Babbling Labs",
+    "excerpts": [
+     "Babbling Labs › Companies › Envoy\n\nEnvoy jobs\n\nVisitor management, threat detection, desk and room booking, and mailroom tools for running workplaces across manufacturing, healthcare, and government sites.\nBased in San Francisco, California. 23 open roles, checked Nov 23, 2026.\nFor each role, see who to message at Envoy: the hiring manager, a teammate and the recruiter, with a LinkedIn note ready to send — 162 suggested contacts across these roles.\n\nOpen roles at Envoy\n\n...\n\nDesign (1)\n\n* Product Design, Manager · San Francisco, CA\n\nData (1)\n\n* Senior Data Analyst, Marketing · San Francisco, CA\n\nRecruiting (1)\n\n* Senior Technical Recruiter · San Francisco, CA\n\nSales Development (1)\n\n* EMEA Outbound BDR · London, United Kingdom\n\nHow to reach the hiring team at Envoy\n\nSkip the application portal: open a role to see who is likely hiring for it — the hiring manager, a teammate and the recruiter — and send a short, personal note instead of one more application."
+    ]
+   }
+  ],
+  "decision_id": "decisions_0324eb656bf9fd65cc231bf03998f1fb"
+ }
+}

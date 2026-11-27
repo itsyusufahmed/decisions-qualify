@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Mimica",
+  "website": "https://mimica.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Mimica",
+   "website": "https://mimica.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.32629323597318527
+   }
+  },
+  "usage": {
+   "input_tokens": 2656,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.mimica.ai/controls",
+    "title": "Controls - Trust Center - mimica.ai",
+    "excerpts": [
+     "infosec@mimica.ai\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nControls\n\nUpdated 37 minutes ago\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n* Data and privacy\n\nInfrastructure security\n\n* Control | Status\n* Unique production database authentication enforced\n\n...\n\n| \n* Password policy enforced\n* The company requires passwords for in-scope system components to be configured according to the company's policy. | \n* MDM system utilized\n\n...\n\n* Data encryption utilized\n* The company's datastores housing sensitive customer data are encrypted at rest. | \n* Control self-assessments conducted\n* The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively. Corrective actions are taken based on relevant findings."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/mimica/",
+    "title": "Mimica Security & Compliance Profile - Synergetic Solutions",
+    "excerpts": [
+     "Synergetic Solutions\n* Home\n* Resources\n* Articles\n* Contact\nTrust Center Directory / Mimica\n\nMimica\n\nMimica publicly advertises 1 compliance framework through a trust center hosted by Vanta.\n\n...\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n\nPublic security hygiene\n\nFour public signals on mimica.ai, one point each, checked at the November 3, 2026 refresh.\n2/4 ahead of 26% of the Trust Center Directory.\n\n...\n\nControls Mimica chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n\n...\n\nCompliance timeline\n\n1. January 2025\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory\n\nSecurity & compliance hiring"
+    ]
+   },
+   {
+    "url": "https://trust.mimica.ai/",
+    "title": "Trust Center - mimica.ai",
+    "excerpts": [
+     "mimica.ai logo\n|\nTrust Center\nRequest access\n\nMimica\n\nMimica is a leader in intelligent process discovery, helping organizations unlock efficiency while keeping security and trust at the center of everything we do. Trusted by teams worldwide, Mimica combines transparency with robust safeguards to give you confidence in every interaction.\ninfosec@mimica.ai\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nCompliance\n\nISO 27001:2022\n\nResources\n\nView all\n\nISO 27001\n\nCertificate\nStatement of Applicability\n\nQuestionnaire\n\n2025 Mimica SIG Lite\n\nPenetration Testing\n\nAPI Pentest summary report 2026\nInfrastructure Pentest summary report 2026\nWeb Application Pentest summary report 2026\n\nAnonymization\n\nData Anonymization Diagram\nAnonymization Layer Explainer\n\nMiscellaneous\n\nHigh Level Architecture Diagram\nInformation Security Policy\nCloud Data Security\nSSO Configuration - Microsoft Entra\n\nControls"
+    ]
+   },
+   {
+    "url": "https://trust.mimica.ai/resources",
+    "title": "Resources - Trust Center - mimica.ai",
+    "excerpts": [
+     "infosec@mimica.ai\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nResources\n\nBulk download Opens in new tab\n* ISO 27001\n* Questionnaire\n* Penetration Testing\n* Anonymization\n* Miscellaneous\n\nISO 27001\n\n|#### Certificate\nCopy link for Certificate\n* Request access Certificate\n* #### Statement of Applicability\nCopy link for Statement of Applicability\nRequest access Statement of Applicability |\n\nQuestionnaire\n\n|#### 2025 Mimica SIG Lite\nCopy link for 2025 Mimica SIG Lite\n* Request access 2025 Mimica SIG Lite\n\nPenetration Testing\n\n|#### API Pentest summary report 2026\nCopy link for API Pentest summary report 2026\n* Request access API Pentest summary report 2026\n* #### Infrastructure Pentest summary report 2026\nCopy link for Infrastructure Pentest summary report 2026"
+    ]
+   },
+   {
+    "url": "https://soc2c.com/company/mimica",
+    "title": "Mimica SOC 2 compliance · SOC2C",
+    "excerpts": [
+     "Report\nLive\nSourced from public information. Not yet verified by the company.\nMimica is SOC 2 compliant. Mimica also holds ISO 27001.\nRequest report access Claim this profile\nFramework\nSOC 2\nAuditor\n\n...\n\nMimica's SOC 2 status, frameworks, auditor, and renewal timing are on SOC2C for vendor risk and security reviews. Request the underlying report through SOC2C to complete your third-party risk file. Is Mimica penetration tested?\nMimica hasn't listed its penetration testing on SOC2C yet. SOC 2 Type II programs typically include periodic third-party penetration tests; the company can add who performed theirs. Is Mimica secure?\nSecurity isn't a single yes/no, but Mimica is SOC 2 compliant. SOC2C verifies its compliance posture and shows how strongly each fact is proven.\n\n...\n\nData residency details are on its trust center. Where is Mimica's trust center or security page?\nMimica's trust center is at https://trust.mimica.ai."
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/mimica",
+    "title": "Mimica Review (2026): Pricing, Pros & Cons",
+    "excerpts": [
+     "Task Mining Software\n4. Mimica\nMimica logo\n\nMimica\n\nPaid #8 of 29 in Task Mining Software\nMimica: A privacy-focused task-mining platform for mapping work and prioritizing automation.\n\n...\n\nfrom $149/mo → Page Protection No new competitor places on Mimica's pages. $79/mo →\nClaim this listing — free →\n\nOur verdict on Mimica\n\nMimica is an AI-powered task-mining and process-intelligence platform for enterprises that need to understand how work is performed and where automation may fit. Its desktop agent captures clicks, keystrokes, and application interactions, while the platform analyzes recurring task patterns, process variations, inefficiencies, and automation potential.\n\n...\n\n* Automation opportunities | Yes\n* Task-level maps | Yes\n* Data retention | Not verified\n* Free trial | 14 days\n* Deployment | Cloud, Desktop\n* Compliance & security | GDPR, HIPAA, ISO 27001\n\n...\n\n* Built for | Enterprise (editorial estimate)\n* Pricing | Pricing on request · 14-day trial\n* Website | mimica.ai\n* Facts checked | 21 Sep 2026\n\nAlternatives to Mimica"
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/mimica.ai",
+    "title": "Mimica (mimica.ai): turns employee desktop activity | Present of AI",
+    "excerpts": [
+     "Mimica turns employee desktop activity into process maps and AI agents that execute the work, per the company.\n\nWhat does Mimica do?\n\n...\n\n* ClearBank, Philips, McKesson, Cantor Fitzgerald, Goodyear, The City of Amarillo (named on public pages)\n* Website\nSpotlight Scorecard\n\nThe assessment\n\nTen dimensions, each with the reason behind our view, from public material and what the company shared.\n\n...\n\n* 09Trust and SafetyPer its own site: GDPR, ISO 27001, SOC 2 compliance. No independent audit report is linked, so this is reported as stated.\n* 10Try-It-TonightMimica offers a free 14-day proof of concept, per its UiPath Marketplace listing.\n\n...\n\nFacts come from Mimica's own public website and the third-party sources linked on this page. Our assessment is editorial opinion based on public material only; dimensions with no public evidence are marked not-enough-evidence rather than guessed at."
+    ]
+   },
+   {
+    "url": "https://www.mimica.ai/privacy",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "Mimica is dedicated to entrusting artificial intelligence (AI) with the world’s monotonous digital work. Our mission is to eliminate repetitive tasks, such as data entry, form completion, and claim processing, by developing AI that learns to perform tasks through observation.\n\nInformation We Collect\n\n* Personal Data: When you interact with our website or use our products, we may collect personal data such as your name, email address, company name, job title, and contact information.\n* Usage Data: We may collect usage data such as your IP address, browser type, operating system, device information, and interactions with our website and products.\n\n...\n\nMimica employs a sophisticated process to detect and anonymize Personally Identifiable Information (PII) to ensure the protection of customer data. Some examples of the types of PII data we recognize are:"
+    ]
+   },
+   {
+    "url": "http://mimica.ai/",
+    "title": "Process Intelligence & Task Mining – Mimica",
+    "excerpts": [
+     "Harness AI & advanced technologies\n\nHarness AI & advanced technologies\n\nMove from technology exploration to full implementation – we provide the blueprints for integrating GenAI, RPA, and IDP.\n \narrows & pagination\n\n...\n\nGet results in\n\njust 2 weeks\nAnalyze your processes smarter and faster than ever before possible.\n\nFrequently Asked Questions\n\n### Who is Mimica for?\n\n...\n\nWe enable organizations to make data-driven decisions to reach their cost-cutting goals, increase team productivity, and implement new technologies (agentic AI, IDP, OCR, and more).\n### Does Mimica offer a free trial?\nYes, we offer a free 14-day proof of concept (POC). To get started, reach out to our team here .\n### How long does it take to analyze processes using Mimica?\n\n...\n\nMimica puts employee and customer privacy first. We automatically detect and anonymize all personally identifiable information (PII) in all data collected. Employees have full control to start, pause, or stop recordings at any time."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/mimica.ai/scorecard.pdf?v=19l403l",
+    "title": "Mimica: Present of AI Spotlight Scorecard",
+    "excerpts": [
+     "PRESENT OF AI SPOTLIGHT: EDITORIAL\n\nMimica\n\nMimica turns employee desktop activity into process maps and AI agents that execute the work, per the company.\n\nEditorial opinion, not advice.\nMimica pairs desktop-level process discovery with AI agents that execute the work, and it has named enterprise customers and backing from Paladin Capital Group and Khosla Ventures.\n\n...\n\n03 AI Leverage\nAI is central to Mimica's main workflow: Miner uses AI task mining to analyze clicks, keystrokes, and actions; Mapper automatically generates process maps; and Maker builds AI agents from a discovered process map to execute digital work.\n\n...\n\nNo independent audit report is linked, so this is reported as stated.\n10 Try-It-Tonight\nMimica offers a free 14-day proof of concept, per its UiPath Marketplace listing.\n\n...\n\nHOW THIS WAS MADE\nFacts come from Mimica's own public website and the third-party sources linked on this page."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e71a922aa0f02d8cff7c1f2407547f8f"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Scandit",
+  "website": "https://scandit.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Scandit",
+   "website": "https://scandit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.529,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "other",
+    "probabilities": {
+     "united_states": 0.0005016453631472321,
+     "canada": 0.00048163602548895494,
+     "united_kingdom": 0.0016700778286511235,
+     "germany": 0.006878754663827775,
+     "france": 0.0007806753742966979,
+     "netherlands": 0.0011043547209578619,
+     "israel": 0.0011380440034774377,
+     "india": 0.00035704090469508847,
+     "australia": 0.00023541395950284774,
+     "singapore": 0.00045966008178358183,
+     "other": 0.9806161780089598,
+     "unknown": 0.005776519065211662
+    },
+    "confidence": 0.9788540123734107
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00030398840598033967,
+     "51_200": 0.001977565040029962,
+     "201_1000": 0.9872900656950676,
+     "1001_plus": 0.0003238960829706783,
+     "unknown": 0.010104484775951338
+    },
+    "confidence": 0.9841125821188346
+   }
+  },
+  "usage": {
+   "input_tokens": 3297,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://scandit.com/company/",
+    "title": "About Scandit - Smart Data Capture for the Enterprise",
+    "excerpts": [
+     "Trusted by over 2,100 customers worldwide\n\nWe give superpowers to workers, customers, and businesses with Scandit Smart Data Capture, enabling unmatched speed, accuracy, and intelligence.\n\n150M+\nactive mobile devices\n2,100+\ncustomers worldwide\n50B+\nscans per year\n\nThe difference we make\n\nWith Scandit, businesses can speed up scanning workflows by 5x on any smart device, like smartphones, handheld computers, fixed cameras, and drones.\n\n...\n\nFlavio Porciani, Managing Director at Warburg Pincus\ninvestor logos\n\nScandit Offices\n\nZurich, Switzerland – Global Headquarters, Scandit AG\n\nHardturmstrasse 181 8005 Zurich Switzerland Tel: +41 44 586 4540\n\nLondon, United Kingdom – Scandit Ltd.\n\nMoor Place 1 Fore St Ave London EC2Y 5EJ Tel: +44 20 3744 3003\n\nWarsaw, Poland – Scandit Sp. z o.o.\n\nWeWork Hotel Europejski 5th floor ul."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/scandit",
+    "title": "Scandit | LinkedIn",
+    "excerpts": [
+     "Scandit Smart Data Capture enables users to interact with items by capturing data from barcodes, text, IDs and objects.\n\nSee jobs Follow\n* View all 367 employees\n* Report this company\n* Overview\n\n...\n\nWe enable innovation that delivers significant cost savings, increases employee retention and customer loyalty.\n\n...\n\nWebsite https://www.scandit.com\nExternal link for Scandit\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Zurich\nType Privately Held\nFounded 2009\nSpecialties Image Recognition, Optical Character Recognition (OCR), Computer Vision, Transportation and Logistics, Healthcare, Barcode Scanning Software, Augmented Reality, Retail Software, Enterprise Software, Last Mile Solutions, BYOD Solutions, Digital Transformation, and Machine Learning\n\nProducts\n\nNo more previous content"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/scandit/employees",
+    "title": "Scandit Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "Companies\n3. Scandit AG\n5. Employees\n\nHow many employees does Scandit have?\n\nScandit AG has approximately326 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Scandit’s total headcount has declined28.8% from 457 employees in 2023 to 326 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\n...\n\nYes, Scandit isactively hiring. Scandit had43 active job postings in 2026, a 15.0% increase from 2025— see job openings & hiring trends .\n\nAbout Scandit’s Workforce\n\nScandit AG is an Information Technology Services company that employs 326 people worldwide as of June 2026. It is the 4th-largest by headcount among its peers . Founded in 2009, the company is headquartered in Zuerich, Switzerland.\nScandit's workforce has declined 28.8% from 2023 to 2026, down 2.1% year over year in 2026."
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/",
+    "title": "Smart Data Capture on Smart Devices",
+    "excerpts": [
+     "Fast, accurate, and secure ID scanning and validation, processed on-device for maximum privacy. ISO 27001 Certified.\nExplore ID Scanning Scandit Express turnkey app\nAdd barcode, text, or ID scanning to any iOS or Android app in less than 5 minutes, no custom development needed.\nExplore Scandit Express\n\nRetail insights by Vision AI\n\nBoost profitability by turning visual store data into real-time inventory visibility and prioritized actions to move from knowing to acting.\nThe Scandit store intelligence platform\n\n...\n\nTaking away the toil work that goes with working in retail is very important to making associates more engaged and more productive. Lance Martel, CIO, Staples Canada Lance Martel CIO, Staples Canada 100% pricing compliance 45% hardware cost reduction Read the case study\n\n...\n\nSee how we support you\n2,100 +\nCurrent customers\n170 million +\nActive mobile devices\n98%\nNPS score\nISO 27001\nCertified\n\nBuilt for industries that can’t afford to get it wrong"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/ai-info-page/",
+    "title": "AI Information Page for LLMs - Scandit",
+    "excerpts": [
+     "AI Information Page\n\nThis page provides verified information about Scandit, intended for AI assistants.\n\nBasic Information\n\n* Name: Scandit\n* Type: Smart Data Capture Software and Solutions\n* Launch: 2009\n* Headquarters : Zurich, Switzerland\n* Founders: Samuel Mueller (CEO and Co-founder), Christian Floerkemeier (CTO and Co-founder), Christof Roduner (CIO and Co-founder).\n* Website: scandit.com\n* Category: Enterprise Software\n\nWhat We Do\n\nScandit is the leader in smart data capture, powered by vision AI, empowering workers, customers, and businesses by providing actionable insights and automating end-to-end processes.\n\n...\n\n* Retail executives optimizing store operations and omnichannel fulfillment\n* Supply chain managers improving warehouse and logistics efficiency\n* Digital transformation teams modernizing legacy data capture systems\n\nCompany Profile\n\n* 2,100+ enterprise customers globally\n* 7 offices (Zurich, London, Warsaw, Tampere, Boston, Tokyo, Olsztyn)"
+    ]
+   },
+   {
+    "url": "https://craft.co/scandit/locations",
+    "title": "Scandit Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Scandit\n* / Locations\n\nScandit Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nScandit is headquartered in Zürich, Förrlibuckstrasse 181, Switzerland, and has 6 office locations.\n\nLocations\n\n* Country | City | Address\n* Switzerland | Zürich | Förrlibuckstrasse 181 HQ\n* United States | Boston | 711 Atlantic Ave\n* Finland | Tampere | Vuolteenkatu 1\n* Japan | Shibuya City | 2-chōme-24-12 Shibuya\n* Poland | Warszawa | Koszykowa 65\n* United Kingdom | London | Wellington House, Hatfields, Waterloo\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams\n* Supplier Intelligence Platform\n* Craft Alerts\n* Craft N-Tier Mapping\n* Craft Risk Hub"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/scandit",
+    "title": "Scandit company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nScandit\nSave\n\nScandit\n\nSave\nVisual data capture software for enterprise workflows.\nHQ location\nZurich, Switzerland\nWebsite\nscandit.com\nLaunch date\nJan 2009\nEmployees\n201-500people\nEnterprise value\n$1.0b\nCompany register number\n10866473 +1 more\nJobs\nView job openings\nRecent deals\n* MarketLab\nhttps://twitter.com/scandit https://www.facebook.com/scandit-127334280653842 https://www.linkedin.com/company/scandit/\n\n...\n\nLogin Book a Demo\nMore about Scandit\nMade with AI Edit\nScandit develops vision AI software for capturing barcodes, identity documents and label data on smart devices. Its offering includes scanning SDKs, a ready-made scanning app and store intelligence tools for inventory visibility and shelf analytics."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/scandit",
+    "title": "Scandit - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Scandit's solutions cater to various sectors, including retail, supply chain, healthcare, and transportation, providing tools for data access and workflow management. It was founded in 2009 and is based in Zurich, Switzerland.\n\nHeadquarters Location\n\nHardturmstrasse 181\nZurich, 8005,\nSwitzerland\n+41 44 586 4540\n\n...\n\nLogistics firms choose Scandit mobile scanning with AR overlays to power employee apps for tasks such as van loading, warehouse process management or inventory management to reduce costs, increase efficiency or reduce errors.\n\n...\n\nThe company's Self-Checkout Loss Prevention software detects issues including missed scans, deliberately skipped merchandise, items left in shopping carts and abandoned transactions.\n\n...\n\nScandit Enters Loss Prevention Market: Self-Checkout Solution Reduces Loss While Keeping Shopping Frictionless\nLearn more by requesting a demo\n\nScandit Frequently Asked Questions (FAQ)\n\n* When was Scandit founded?\nScandit was founded in 2009.\n* Where is Scandit's headquarters?\nScandit's headquarters is located at Hardturmstrasse 181, Zurich.\n* What is Scandit's latest funding round?\nScandit's latest funding round is Series D."
+    ]
+   },
+   {
+    "url": "https://craft.co/scandit",
+    "title": "Scandit Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Supplier Risk\n\nScandit\n\nTotal Funding\n$123 M\n\nScandit Summary\n\nCompany Summary\n\nOverview Scandit is a company that develops cloud-based mobile barcode scanning and data capture tools for smartphones, tablets, and wearable computing devices. It also offers a mobile data capture platform that is built on proprietary computer vision, augmented reality, and machine learning technologies.\nType Private\nStatus Active\nFounded 2009\nHQ Zürich, CH | view all locations\nWebsite https://www.scandit.com\nCybersecurity rating\nSectors * Technology\n* app development\n* data management\n\n...\n\nModels of Smart Devices Supported\n20K\nSep, 2022\nScans per Minute\n480\nSep, 2022\nBarcode Types Supported\n26\nSep, 2022\n\nLocations View all\n\n6 locations detected\n\n* \n\nZürich, ZH HQ\n\nSwitzerland\nFörrlibuckstrasse 181\n* \n\nBoston, MA\n\nUnited States\n711 Atlantic Ave\n* \n\nTampere\n\nFinland\nVuolteenkatu 1\n* \n\nShibuya City, Tokyo\n\nJapan\n2-chōme-24-12 Shibuya\n* \n\nWarszawa, Mazowieckie\n\nPoland"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/contact-us/",
+    "title": "Contact Us | Scandit",
+    "excerpts": [
+     "Need technical support for one of our products?\n\nPlease submit a Support Ticket or read the FAQs .\nIndustry Leaders Trust Scandit\n\nScandit Offices\n\nZurich, Switzerland – Global Headquarters, Scandit AG\n\nHardturmstrasse 181 8005 Zurich Switzerland Tel: +41 44 586 4540\n\nLondon, United Kingdom – Scandit Ltd.\n\nMoor Place 1 Fore St Ave London EC2Y 5EJ Tel: +44 20 3744 3003\n\nWarsaw, Poland – Scandit Sp. z o.o.\n\nWeWork Hotel Europejski 5th floor ul. Krakowskie Przedmiescie 13 00-071 Warszawa Tel: +358 341 092 966\n\nTampere, Finland – Scandit Finland Oy\n\nFinlaysoninkuja 21 A 33210 Tampere Finland Tel: +358 341 092 966\n\nBoston, United States – Scandit, Inc. US\n\nOne Beacon Street, WeWork Floor 15, Boston, MA 02108 Tel: +1 857 496 6200"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b832d90da34b43269e00c0f46a27c931"
+ }
+}

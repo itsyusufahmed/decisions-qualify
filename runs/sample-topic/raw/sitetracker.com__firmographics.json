@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Sitetracker",
+  "website": "https://sitetracker.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sitetracker",
+   "website": "https://sitetracker.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.743,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9965302505397449,
+     "canada": 0.0002113883559252475,
+     "united_kingdom": 0.00026395739624921486,
+     "germany": 8.816870042808025e-05,
+     "france": 5.2905609093910396e-05,
+     "netherlands": 0.0001885779893443148,
+     "israel": 8.546866769911131e-05,
+     "india": 0.00014473551510550402,
+     "australia": 6.37869270212874e-05,
+     "singapore": 6.966388788499505e-05,
+     "other": 0.0008796406986423109,
+     "unknown": 0.0014214557128608236
+    },
+    "confidence": 0.9962148187706308
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0025450482839408993,
+     "51_200": 0.027228051197657695,
+     "201_1000": 0.9497820364005596,
+     "1001_plus": 0.0008596442360425374,
+     "unknown": 0.01958521988179923
+    },
+    "confidence": 0.9372275455006995
+   }
+  },
+  "usage": {
+   "input_tokens": 5437,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.linkedin.com/company/sitetracker/",
+    "title": "Sitetracker | LinkedIn",
+    "excerpts": [
+     "\nSitetracker\n\nSoftware Development\n\nMontclair, NJ 93,690 followers\n\nOne complete platform to Plan, Build, Operate, and Maintain critical infrastructure.\n\nSee jobs Follow\n* View all 413 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSitetracker empowers owners, operators, contractors, and other stakeholders to streamline and optimize the complete asset lifecycle of critical infrastructure. As the leading global complete Asset Lifecycle Management platform, Sitetracker helps innovative companies like Vodafone, Ericsson, ENGIE, Telefonica, Cypress Creek Renewables, Cox, Iberdrola, EVgo, Vantage Towers, Southern Company, Zayo, Tilson, Nextera, EDOTCO, E.On, Axione, and TEP efficiently plan, build, operate, and maintain millions of projects, sites, and assets. Sitetracker delivers operational excellence and creates full transparency across industries such as digital infrastructure, renewables, EV charging, utilities, and real estate by driving safe, efficient teams, ensuring healthy projects, and enabling organizations to manage scale, growth, and complexity. Trusted by hundreds of industry leaders, Sitetracker advances a more connected and sustainable future across the world. Manage What’s Critical, with Sitetracker.\nWebsite sitetracker.com\nExternal link for Sitetracker\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Montclair, NJ\nType Privately Held\nFounded 2013\nSpecialties project management, utilities, alternative energy, asset management, saas, telecommunications, telecom, EV , construction management, operations & maintenance, renewable energy, EV charging infrastructure, data centers, field service management, artificial intelligence, fiber networks, digital transformation, analytics, and vendor management\n\nLocations\n\n* Primary\n491 Bloomfield Ave\n301\nMontclair, NJ 07042, US\nGet directions\n* 150 Grant Ave\nPalo Alto, California 94306, US\nGet directions\n* 16-18 Hatton Garden\n4th Floor\nLondon, England EC1N 8AT, GB\nGet directions\n\nEmployees at Sitetracker\n\n* ### Matty Yohannan\n* ### Albert Kim\n* ### Amerigo Garofano\n* ### Robert (Rob) Lewis\nSee all employees\n\nUpdates\n\n* \nSitetracker\n93,690 followers\n9h\n* Report this post\nWe asked John Leigh , Chief Customer & Operating Officer at Sitetracker, about one area where customers are discovering hidden value from Scout. . . . Here’s a hint: automating tedious, time-consuming tasks so teams can finally focus on what actually matters. Watch the video for more. #ScoutAI\n…more\n9\nLike Comment Share\n* \nSitetracker\n93,690 followers\n2d"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/10379201",
+    "title": "Sitetracker | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nSitetracker’s cover photo\n\nSitetracker\n\nSoftware Development\n\nMontclair, NJ 117,591 followers\n\nOne complete platform to Plan, Build, Operate, and Maintain critical infrastructure.\n\nSee jobs Follow\n* View all employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSitetracker empowers owners, operators, contractors, and other stakeholders to streamline and optimize the complete asset lifecycle of critical infrastructure. As the leading global complete Asset Lifecycle Management platform, Sitetracker helps innovative companies like Vodafone, Ericsson, ENGIE, Telefonica, Cypress Creek Renewables, Cox, Iberdrola, EVgo, Vantage Towers, Southern Company, Zayo, Tilson, Nextera, EDOTCO, E.On, Axione, and TEP efficiently plan, build, operate, and maintain millions of projects, sites, and assets.\n\n...\n\nEmployees at Sitetracker\n\n* ### Matty Yohannan\n* ### Albert Kim\n* ### Amerigo Garofano\n* ### Jean-Paul Lemiere\n* ### Jose Miguel Gutierrez\n* ### Allison Oppocher, SPHR\nSee all employees\n\nLocations\n\n* Primary\n491 Bloomfield Ave\n301\nMontclair, NJ 07042, US\nGet directions\n* 150 Grant Ave\nPalo Alto, California 94306, US\nGet directions\n* 16-18 Hatton Garden\n4th Floor\nLondon, England EC1N 8AT, GB\nGet directions\n\nUpdates\n\n* \nSitetracker\n117,591 followers\n14h"
+    ]
+   },
+   {
+    "url": "https://sitetracker.com/company/contact",
+    "title": "Contact Sitetracker - Sitetracker",
+    "excerpts": [
+     "Contact Us\n\nContact Sitetracker\n\nGet in touch\n\nWe are here for you. Email or chat with us when you need a hand.\n\nNeed to get in touch with our sales team? Have a support request? Want to contribute to our amazing team but don’t see the exact job description that fits? We’d love to hear from you! Send us a message and we’ll get back to you as soon as we can.\nAre you a Sitetracker customer in need of assistance?  Log in to the Community to get help from our team: Sitetracker Community\nOur Austin, TX, Montclair, NJ, and London, UK offices are open 9am – 5pm on weekdays.\nmail icon\n**Montclair Office ** 491 Bloomfield Ave Montclair, NJ 07042 United States\n\nGlobal Office Hubs\n\nWorld map with pins of Sitetracker global office hubs\n\nUnited States\n\n* Austin, Texas\n* Montclair, New Jersey\n\nInternational\n\n* Bengaluru, India\n* London, England\n* Luxembourg\n* Melbourne, Australia\n* Mexico City, Mexico\n* Singapore\nReady to get started?\nSeamlessly plan, build, operate, and maintain critical infrastructure projects with the only complete asset lifecycle management platform built for efficiency and scalability.\nGet A Live Demo"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sitetracker/__LG_u9KPqRjbT9by4vrLg2bhLKoOrj1wPqqPBDQ2tENE",
+    "title": "Sitetracker - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website sitetracker.com/\nSocial X\nEmail ID *****@sitetracker.com\nKey Metrics\nFounded Year\n2013\nLocation\nPalo Alto, United States\nStage\nSeries D\nTotal Funding\n$153M in 7 rounds\nLatest Funding Round\nSeries D, Oct 12, 2022, $*****\nPost Money Valuation\n$***** as on May 29, 2019\nInvestors\nEnergize Capital & 16 more\nRanked\n20 th among 5098 active competitors\nEmployee Count\n435 as on Sep 30, 2026\nSimilar Companies\nProcore & 4894 more\nView Sitetracker's full profile\n\nLegal entities associated with Sitetracker"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2025/07/Modern-Slavery-Statement-FY-2025_Sitetracker_Signed.pdf",
+    "title": "Modern Slavery Statement (FY 2025)_Sitetracker",
+    "excerpts": [
+     "Modern Slavery Statement\n\nThis statement is made pursuant to Section 54 of the Modern Slavery Act 2015 and sets out the steps that Sitetracker has taken during the financial year ending January 31, 2025, to prevent modern slavery and/or human trafficking within its business and supply chain.\nAbout us\nSitetracker is a global leader in providing project and site management software on the Salesforce platform predominantly in the telecommunications and energy sectors. We are committed to helping organizations build, deploy, and maintain the next generation of critical infrastructure faster and more profitably. Sitetracker helps innovative companies manage millions of sites and assets representing over $150 billion in portfolio holdings.\nThe Sitetracker group consists of Sitetracker UK Limited, Sitetracker Luxembourg S.a.r.l., Sitetracker Germany GmbH, Sitetracker Spain, S.L., Sitetracker Pty Limited, Sitetracker Singapore Pte. Ltd, Sitetracker India Private Limited and Sitetracker Israel Ltd. Each of the foregoing entities are ultimately owned by Sitetracker, Inc., a Delaware corporation headquartered in New Jersey, US. Any reference to \"Sitetracker\" is a reference to every company within the group, as we uphold the values set out in this statement regardless of geographic location.\nOur business\nOur business is organised into several departments, including People, Legal, Finance, Sales, Product, Professional Services and Customer Success. All departments collaborate with the ultimate aim of providing software-as-as-service, support and related services to the satisfaction of our customers.\nOur supply chains\nTo effectively provide our services, we rely on third parties to equip us with the tools we need to do so. As an internet-based payment technology business, with the majority of our suppliers being software and professional service providers, Sitetracker operates in a sector that is considered relatively low risk for modern slavery and human trafficking.\n\n...\n\n2\n\nDocusign Envelope ID: D52FAB4B-189F-497A-A229-AF80B267E2D7\nJuly 2, 2025"
+    ]
+   },
+   {
+    "url": "https://content.pitchbook.com/profiles/company/171243-19",
+    "title": "Sitetracker",
+    "excerpts": [
+     "Ownership status: Privately Held (backing) (as of 2013-01-01) Financing status: Venture Capital-Backed (as of 2025-04-03) Last financing date: 2025-04-03 Last financing size: USD 1,000 million Last financing deal types: Buyout/LBO Total raised: USD 207.491 million\nEmployees: 418 (as of 2026-04-15) Revenue: USD 75 million (TTM 4Q2024)"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2024/11/Modern-Slavery-Statement-FY-2024_Sitetracker_Signed.pdf",
+    "title": "Modern Slavery Statement",
+    "excerpts": [
+     "Modern Slavery Statement\n\nThis statement is made pursuant to Section 54 of the Modern Slavery Act 2015 and sets out the steps that Sitetracker has taken during the financial year ending January 31, 2024, to prevent modern slavery and/or human tra cking within its business and supply chain.\nAbout us\nSitetracker is a global leader in providing project and site management software on the Salesforce platform predominantly in the telecommunications and energy sectors. We are committed to helping organizations build, deploy, and maintain the next generation of critical infrastructure faster and more profitably.\n\n...\n\nOur business\nOur business is organised into several departments, including People, Legal, Finance, Sales, Product, Professional Services and Customer Success. All departments collaborate with the ultimate aim of providing software-as-as-service, support and related services to the satisfaction of our customers.\nOur supply chains\nTo effectively provide our services, we rely on third parties to equip us with the tools we need to do so. As an internet-based payment technology business, with the majority of our suppliers being software and professional service providers, Sitetracker operates in a sector that is considered relatively low risk for modern slavery and human tra cking.\n\n...\n\nNext Steps\nWe will continuously monitor our business and supply chain for any noticeable changes that indicate an increased risk of modern slavery or human tra cking. Where appropriate, we commit to introducing further measures to ensure that there is no place for modern slavery or human tra cking within our business and supply chain.\nApproval\nThis statement is made pursuant to section 54(1) of the Modern Slavery Act 2015 and constitutes Sitetracker’s slavery and human tra cking statement for the financial year ending on January 31, 2024.\nMichael Creegan\nSitetracker\nDate:\n\n2\n\nDocusign Envelope ID: 9D73D45F-3E3F-4BB3-AB1F-01203651C972\nNovember 4, 2024"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/company/contact?lang=de",
+    "title": "Kontakt zu Sitetracker - Sitetracker",
+    "excerpts": [
+     "Kontakt zu Sitetracker\n\nKontaktieren Sie uns\n\nWir sind für Sie da. Schicken Sie uns eine E-Mail oder chatten Sie mit uns, wenn Sie Hilfe brauchen.\n\nSie möchten mit unserem Vertriebsteam in Kontakt treten? Sie haben eine Support-Anfrage? Sie möchten Teil unseres großartigen Teams werden, sehen aber nicht genau die passende Stellenbeschreibung? Wir würden uns freuen, von Ihnen zu hören! Senden Sie uns eine Nachricht und wir werden uns so schnell wie möglich bei Ihnen melden.\nSie sind ein Kunde von Sitetracker und brauchen Hilfe? Melden Sie sich bei der Community an, um Hilfe von unserem Team zu erhalten: Sitetracker Community\nUnsere Büros in San Francisco, CA, Austin, TX, Montclair, NJ, und London, UK, sind an Wochentagen von 9 bis 17 Uhr geöffnet.\n**Büro Montclair ** 491 Bloomfield Ave Montclair, NJ 07042 USA\n\nGlobale Büros\n\nWorld map with pins of Sitetracker global office hubs\n\nUnited States\n\n* Austin, Texas\n* Montclair, New Jersey\n\nInternational\n\n* Bengaluru, India\n* London, England\n* Luxembourg\n* Melbourne, Australia\n* Mexico City, Mexico\n* Singapore\nBereit anzufangen?\nPlanen, bauen, betreiben und warten Sie Infrastrukturprojekte reibungslos mit der einzigen vollständigen Asset Lifecycle Management-Plattform, die auf Effizienz und Skalierbarkeit ausgelegt ist.\nDEMO ANFORDERN"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/sitetraker",
+    "title": "Sitetracker - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nJoin a demo\nSearch company, investor...\nSitetracker company logo\n\nSitetracker\n\nUnclaimed\nsitetracker.com\n  \n* Overview & Products\n* Financials\n* People\n* Alternatives & Competitors\n\nFounded Year\n\n2013\n\nStage\n\nSeries D | Alive\n\nTotal Raised\n\n$186.55M\n\nLast Raised\n\n$66M | 4 yrs ago\n\nMosaic Score\n\nThe Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.\n-42 points in the past 30 days\n\nAbout Sitetracker\n\nSitetracker is a company in asset lifecycle management, focusing on critical infrastructure within various sectors. The company provides a platform that supports planning, construction, operations, and maintenance of infrastructure projects. Sitetracker serves industries such as telecommunications, utilities, energy, construction, real estate, and media, offering solutions to meet their asset management needs. Sitetracker was formerly known as SiteTraker. It was founded in 2013 and is based in Montclair, New Jersey.\n\nHeadquarters Location\n\n491 Bloomfield Avenue Suite 301\nMontclair, New Jersey, 07042,\nUnited States\n929-430-3304\nNew call-to-action\nStart free trial\n\nLatest Sitetracker News\n\nConnect44 Selects Sitetracker to Power Efficient, Scalable Fiber and Wireless Rollouts\nMar 3, 2026\nConnect44 has selected Sitetracker to support the delivery of its fiber and wireless network projects across Germany, UK and the PMO organisation.\n\n...\n\nSitetracker Frequently Asked Questions (FAQ)\n\n* When was Sitetracker founded?\nSitetracker was founded in 2013.\n* Where is Sitetracker's headquarters?\nSitetracker's headquarters is located at 491 Bloomfield Avenue, Montclair.\n* What is Sitetracker's latest funding round?\nSitetracker's latest funding round is Series D.\n* How much did Sitetracker raise?\nSitetracker raised a total of $186.55M."
+    ]
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/sitetracker/ts7grdxkbos1csk56",
+    "title": "Sitetracker — Company Profile | The Company Check",
+    "excerpts": [
+     "3. Sitetracker\nSitetracker logo\n\nSitetracker \n\nPalo Alto, United States Founded: 2013 • Age: 13 yrs\nCloud-based project and asset management solutions are offered.\nRequest Access\nReport Incorrect Data\nAnnual revenue $2.9M Latest available\nTotal funding $177.0M 8 rounds\nEmployees 62 Tracked headcount\nInvestors 13 Known backers\nProducts 5 Services tracked\nCompetitors 10 Brand Intelligence\nReport Incorrect Data\nYour name *\nPlease enter your name.\nEmail *\nPlease enter a valid email address.\nWork Phone *\nYour Country is India\nIssue type\nSelect one Outdated information Incorrect value Duplicate company Other\nPlease select an issue type.\nDetails\nPlease add a few details about the issue.\nCancel Send report\nProfile\nProfile About Products & Services 5 People Financials Funding Insights Investors 13 Investments & Acquisitions Financials Market Comparisons Competitors 10 News 5 More FAQs\n\nAbout Sitetracker\n\nSitetracker is a company based in Palo Alto (United States) founded in 2013. Sitetracker has raised $177 million across 8 funding rounds from investors including Wells Fargo , National Grid and Bridge Community Bank . The company has 62 employees as of April 10, 2024. Sitetracker offers products and services including Project Management, Financial Management, Field Work Management, Site & Asset Management, and Reporting & Analytics. Sitetracker operates in a competitive market with competitors including Procore , Hover , Snow Software , BigChange and Nemetschek Group , among others.\n* Headquarter Palo Alto, United States\n* Employees 62 as on 10 Apr, 2024\n* Sectors\nReal Estate & Construction\nTechnology\n+1 more\n* Email\nLocked\n* Phone\nLocked\n* Website\nLocked\n* Social\nLocked\n* Legal Name Sitetracker India Private Limited\n* Date of Incorporation 25 Feb, 2022\n* Jurisdiction Bangalore, Karnataka, India\nOperational Areas\nReal Estate & Construction → Property Technology (PropTech) → Unlock Sub-Sector → Unlock Segment\nTechnology → Enterprise IT Services & Distribution → Unlock Sub-Sector → Unlock Segment\nTechnology → Enterprise Software & Productivity Solutions → Unlock Sub-Sector → Unlock Segment\nKey Metrics\n* Annual Revenue\n$2.9 M (USD)\n0\nas on Mar 31, 2023\n* Net Profit\n$281.87 K (USD)\n0\nas on Mar 31, 2023\n* EBITDA\n$419.78 K (USD)\n0\nas on Mar 31, 2023\n* Total Equity Funding\n$177 M (USD)\nin 8 rounds\n* Latest Funding Round\nNot available\n* Investors\nWells Fargo\n& 12 more\n* Employee Count\n62\nas on Apr 10, 2024\nUpgrade to premium\nUnlock complete access to The Company Check\nGet unrestricted viewing across everything we track — from companies and brands to investors, funding rounds, acquisitions, financials, and more.\nUpgrade to Premium No viewing limits. Your plan controls exports and screening usage.\nIncluded in your Premium account\n\n...\n\nPeople of Sitetracker\n\nHeadcount 50-200\nEmployee Profiles 184\nEmployee Profiles\nPeople\nDerek Human\nEngagement Architect\nPeople\nDavid Green\nManager, Solution Delivery\nPeople\nJeremiah Roy\nProject Manager, Solution Delivery\nPeople\nPhilip Lonappan\nSenior Engineering Manager\nUnlock access to complete employee profiles.\nTeams\nHrishikesh Patil Kevin Spadaro Joel Rivera Mindy Chou +49 ### Software Development Team 53 people Kimberly Dsouza Fabrizio Mundici Ashton Cleveland Massimo Duraturo +22 ### Sales and Marketing 26 people Pasquale Piccolo Jeremy Foreman JP Giuseppe Incitti +22 ### Leadership Team 26 people Michael Roach Sarah Hartley Pigott Brant Carter Bailee Warsing +13 ### Product Management Team 17 people Luca Fenoglio MM Dashika Thangarajah Courtney Thomas +9 ### Senior Team 13 people Laura-Elisa Alsfasser Sindhura Nalluri CN David Green +3 ### Manager Team 7 people John Leigh Avery L.\n\n...\n\nSitetracker Comparisons\n\nSitetracker logo\nSitetracker Primary company\nDescription\nCloud-based project and asset management solutions are offer...\nLocation\nPalo Alto, United States\nFounded Year\n2013\nAnnual Revenue\n$2.9 M (USD)\nNet Profit\n$281.87 K (USD)\nEBITDA\n$419.78 K (USD)\nEmployees\n62\nAs of 2024\nPremium access\n\nPeer comparison for Sitetracker\n\nNamed peer metrics, headcount, funding, location, and side-by-side benchmarks require an active premium plan.\n\n...\n\nFrequently Asked Questions about Sitetracker\n\nWhen was Sitetracker founded?\nSitetracker was founded in 2013 and raised its 1st funding round 4 years after it was founded.\nWhere is Sitetracker located?\nSitetracker is headquartered in Palo Alto, United States. It is registered at Palo Alto, California, United States.\nWho is the current CEO of Sitetracker?\nGiuseppe Incitti is the current CEO of Sitetracker.\nIs Sitetracker a funded company?\nSitetracker is a funded company, having raised a total of $177M across 8 funding rounds to date.\nHow many employees does Sitetracker have?\nAs of Apr 10, 2024, the latest employee count at Sitetracker is 62.\nWhat is the annual revenue of Sitetracker?\nAnnual revenue of Sitetracker is $2.9M as on Mar 31, 2023.\nWhat does Sitetracker do?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_55e4570450aad07782c3283fea1e7524"
+ }
+}

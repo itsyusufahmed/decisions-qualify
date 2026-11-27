@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Scandit",
+  "website": "https://scandit.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Scandit",
+   "website": "https://scandit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.596,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.4864189660268526
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.5727965211146654
+   }
+  },
+  "usage": {
+   "input_tokens": 3148,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobstacky.com/company-status/scandit",
+    "title": "https://jobstacky.com/company-status/scandit",
+    "excerpts": [
+     "Application outcomes\n\nLatest reported status per application\nNo application data yet.\n\nWhere the roles are\n\nOpen roles on their career page, grouped by location\n* Finland\n4 · 44%\n* Poland\n2 · 22%\n* United Kingdom\n2 · 22%\n* United States\n1 · 11%\n\nOpen roles\n\nPulled directly from SCANDIT's own career page · 9 open roles\nSenior Accountant, GL (6-month Fixed-Term Contract) Warsaw, PL Senior Greenhouse · Posted 20 hours ago\nAssociate, Product Engineer (working student) Tampere, FI Entry Greenhouse · Posted 3 days ago\n\n...\n\nQuestions about SCANDIT\n\nChecked on November 24, 2026\n\nIs SCANDIT hiring right now?\n\nAs of November 24, 2026, SCANDIT's own career page on Greenhouse lists 9 open roles. The most common locations are Finland, Poland and the United Kingdom. The newest one was posted on November 23, 2026. See all open roles at SCANDIT .\n\nWhat happens after you apply to SCANDIT?\n\nNo applications have been reported here yet."
+    ]
+   },
+   {
+    "url": "https://jobsbylevel.com/companies/scandit",
+    "title": "Scandit careers",
+    "excerpts": [
+     "Scandit careers\n\n11 open roles · 1 work on AI, 2 use AI, 8 involve little AI · 3 remote\n\nKey numbers\n\nAs of November 24, 2026, Scandit has 11 open roles listed on Level. 1 of Scandit's open roles work on AI (AI Level 3). 2 of Scandit's open roles use AI (AI Level 2). 8 of Scandit's open roles involve little AI (AI Level 1). Scandit's open roles are most often located in Finland, United Kingdom and Poland. 3 of Scandit's open roles (27.3%) are marked remote.\n\nOpen roles\n\n* Senior Accountant, GL (6-month Fixed-Term Contract): AI centrality 35 out of 100.\n* Associate, Product Engineer (working student): AI centrality 65 out of 100.\n* Software Engineering Internship - Tampere 2027: AI centrality 45 out of 100.\n* Product Engineer: AI centrality 0 out of 100.\n* IT Operations Manager/Engineer: AI centrality 0 out of 100."
+    ]
+   },
+   {
+    "url": "https://hirq.ai/companies/scandit",
+    "title": "Scandit Jobs: 11 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Software & SaaS\n4. Scandit\nS\nSoftware & SaaS\n\nScandit jobs\n\n11 open roles on Scandit's own careers site, read daily by HirQ.\n\n...\n\nRepost rate\n18%\nre-listed at least once\n\nIs Scandit hiring right now?\n\nYes. Scandit has 11 open roles on its own careers site. It posted 14 new roles in the last 30 days. That is 56% more than the 30 days before (9). HirQ labels it Hiring fast with a Hiring Score of 66/100.Figures as of Nov 23, 2026.\n\nHiring trend\n\n...\n\nIt is recomputed several times a day. How it works .\n\nTeams hiring\n\n* Software Engineering\n4\n* IT & Systems\n3\n* People & HR\n1\n* Customer Success\n1\n* Sales\n1\n* Finance & Accounting\n1\n\nWhere it hires (US)\n\n* Massachusetts\n2\n9% of open roles are remote.\nAbout this data\n* Read from Scandit's Greenhouse job board, last checked Nov 23, 2026."
+    ]
+   },
+   {
+    "url": "https://rocketlist.ai/companies/scandit",
+    "title": "https://rocketlist.ai/companies/scandit",
+    "excerpts": [
+     "Active roles are refreshed daily from public hiring sources.\n\nOpen roles at Scandit (16)\n\nS\nScandit logo\n\nProduct Engineer\n\nScandit · Tampere · Mid\nProduct\nOpen full page\nS\nScandit logo\n\nKey Account Manager\n\nScandit · Boston, United States · Mid\nSales & Account Management\nOpen full page\nS\nScandit logo\n\nCustomer Success Engineer\n\nScandit · Boston, United States · Mid\nSales & Account Management\nOpen full page\nS\nScandit logo\n\nSenior UX Designer\n\nScandit · Zurich, Switzerland · Senior\nDesign\nOpen full page\nS\nScandit logo\n\nSenior UX Designer\n\nScandit · Germany · Senior\nDesign\nOpen full page\nS\nScandit logo\n\nBusiness Development Representative - French Speaker\n\nScandit · London, United Kingdom · Mid\nSales & Account Management\nOpen full page\nS\nScandit logo\n\nSenior Machine Learning Engineer - Video Understanding\n\nScandit · Germany · Senior\nData & AI"
+    ]
+   },
+   {
+    "url": "https://confidential.careers/job-detail/business-development-representative-french-speaker-scandit-london",
+    "title": "Business Development Representative - French Speaker at…",
+    "excerpts": [
+     "This is a hybrid role. You will work from our London office 2-3 days per week, with the flexibility to work remotely on the other days. You need to live within commuting distance of Moorgate, London.\nWhat You Will Do\n* Generate pre-sale opportunities through targeted outreach via phone, email, social and others.\n\n...\n\n* Consistent delivery of quality outreach that drives engagement in senior personas in target accounts.\n* Research named accounts based on quarterly performance, organisational challenges, executive personnel changes, market conditions, and existing technology.\n\n...\n\n* 1 or more years of tech sales or related market experience with exposure sales/client outreach within software/SaaS (mobile a plus)\n* Fluent in French and English , additional languages are a plus\n\n...\n\nImagine the What. Build the How.\n#LI-MC1\nAdvertisement\nPosted November 19, 2026\n\nRelated Jobs\n\nField Sales Representative\nDbnews71\nSales\nBusiness Development Manager"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/scandit/",
+    "title": "Scandit Careers: 11 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Scandit\nCompany\nS\n\nJobs at Scandit\n\nScandit has 11 open roles right now. Most are in Engineering, Sales & Business Development and HR & Recruiting. Every role here is read from Scandit’s own careers page and was checked on Nov 22.\nFollow Scandit Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Scandit publishes these jobs on scandit.com . Every job below opens its posting there; you apply on that site.\nOpen roles 11\nRemote 0\nState the pay 0%\nOpen 90 days or more 0%\n\n...\n\nHow many jobs at Scandit are open right now? There are 11 open jobs at Scandit on Jobs Every Hour as of Nov 22, 2026. 1 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Scandit hiring right now? Yes: 11 open jobs on its own careers page as of Nov 22, 2026; 1 were added in the last seven days and 2 closed."
+    ]
+   },
+   {
+    "url": "https://tryremotely.com/company/scandit",
+    "title": "Scandit Careers and Employment - Remotely",
+    "excerpts": [
+     "* Share via LinkedIn\n* Share via Twitter\nScandit logo\n\nScandit\n\nSee open jobs\nSubscribe to job alerts\nOverview\nJobs 15 Salaries Benefits\n\n...\n\nHiring regions\n🌍 Europe 🌍 North America 🌍 Worldwide\nHiring positions\nBusiness & Management Customer Support Design Engineering Finance HR & People Sales\n\nAbout Scandit\n\n...\n\nWe are hiring, take a look at our career opportunities - https://www.scandit.com/careers/\nSee more\n\nFlexibility at Scandit\n\nJob Type\n\nFull-Time 86%\nPart-Time 6%\nContract 6%\nInternship 0%\n\nWork Model\n\nRemote 26%\nHybrid 66%\nOn-site 6%\n* Based on all jobs posted on Remotely\n\nJobs at Scandit\n\n(23)\n\n...\n\nOn-site\n🇫🇮 Tampere\nPart time\n💰 Salary not provided\n4 days ago\nScandit logo\n\nTechnical Talent Acquisition Specialist (6 month FTC)\n\nScandit\nHybrid\n🇫🇮 Tampere\nContract\n💰 Salary not provided\n5 days ago"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/",
+    "title": "Smart Data Capture on Smart Devices",
+    "excerpts": [
+     "Associates each lose 4.4 hours a week to bad store data. See Scandit's new research. Read the report\nDismiss\nSmart Data Capture powered by Vision AI\n\nTurn Camera Input into Decision-Making\n\nSmart data capture powered by vision AI turns barcodes, IDs, and store data into real-time decisions - on any device, in any environment, at any scale.\nTry for free Get pricing\n\nCapture everything. Miss nothing.\n\nCapture barcodes, IDs, and label data with vision AI that improves real-world accuracy and turns each scan into insight you can act on.\nScan barcodes\n\n...\n\nExplore ID Scanning Scandit Express turnkey app\nAdd barcode, text, or ID scanning to any iOS or Android app in less than 5 minutes, no custom development needed.\nExplore Scandit Express\n\nRetail insights by Vision AI\n\n...\n\nDrive 5% more transactions and improve compliance. Learn more\n* ### Self-checkout loss prevention Recover or deter >75% of self-checkout losses with real-time vision AI."
+    ]
+   },
+   {
+    "url": "https://www.flyhirevia.com/companies/scandit/",
+    "title": "Scandit · Hirevia",
+    "excerpts": [
+     "Companies / Scandit\n\nScandit\n\nOpen their careers page scandit.com\nHires in Worldwide\nRemote policy Hybrid\nEmployees 201 to 1,000\nStack DevOps, JavaScript, Mobile, Python\nIn the list since 25 October 2020\nProfile last changed 25 October 2020\n\nAbout Scandit\n\nScandit's technology is a unique machine learning platform combining leading-edge barcode scanning, text recognition (OCR), object recognition and augmented reality (AR) for use on any camera-equipped smart device, from smartphones to drones, wearables and robots.\n\n...\n\nhttps://www.scandit.com/careers/\n\nOpen remote roles 0\n\nRead from their Greenhouse job board on 23 November 2026 . 11 other roles there are on-site or hybrid.\n\n...\n\nOpen roles come straight from each company's own job board, last read on 23 November 2026 and read again every 3 hours."
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/scandit",
+    "title": "Scandit careers: 11 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Scandit\n\nJobs at Scandit\n\nScandit provides smart data capture software powered by vision AI.\n\n...\n\nIndustry AI & Machine Learning, SaaS & Enterprise Software, Logistics & Supply Chain\nCompany size 201–500 employees\nStage Series D\nOpen roles 11\nGet Scandit job alerts\nAll 11 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Senior Accountant, GL (6-month Fixed-Term Contract) Warsaw, Poland Contract · Remote — 5 hours ago\n2. Associate, Product Engineer (working student) Tampere, Finland Internship · Hybrid, On-site — 3 days ago\n3. Software Engineering Internship - Tampere 2027 Tampere, Finland Internship · Hybrid — 1 week ago\n4. Product Engineer Tampere, Finland Full-time · Hybrid — 2 weeks ago\n5. IT Operations Manager/Engineer Warsaw, Poland Full-time · Hybrid — 2 weeks ago"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4851df7fffc5c9a084919e20c27faccc"
+ }
+}

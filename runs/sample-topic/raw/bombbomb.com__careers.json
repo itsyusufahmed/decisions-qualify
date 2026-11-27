@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "BombBomb",
+  "website": "https://bombbomb.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "BombBomb",
+   "website": "https://bombbomb.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.592,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.19381169547611188
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.06474490081257199
+   }
+  },
+  "usage": {
+   "input_tokens": 2765,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://kickstartremote.com/company/bombbomb",
+    "title": "Remote Jobs at BombBomb | Kickstart Remote ",
+    "excerpts": [
+     "Find your next remote opportunity · 3 Open Positions\nBombBomb logo\n\nBombBomb\n\nSoftware Development\nYou're the trusted advisor.\n\n...\n\n$160,000 - $180,000 per year\nLead\n✅ Product Manager\n137d\nApply\nSave job\n\n...\n\nLeading product design initiatives and aligning marketing strategies to improve customer engagement.\nView job details\n🇺🇸 United States\nFull-time\n$150,000 - $175,000 per year\nLead\n🎨 Product Designer (UI/UX)\n201d\nApply\nSave job\nBombBomb logo\n207d\nSave job\n\nSenior Business Development Representative\n\n#### BombBomb\nSenior Business Development Representative for BombBomb, driving outbound sales for a video messaging platform."
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/",
+    "title": "BombBomb Video Engagement Platform",
+    "excerpts": [
+     "\nDon’t be a stranger\n\nin their inbox.\nPut a face and voice behind your messages with personal video that helps you stand out, build trust, and turn more conversations into business.\nStart free trial Talk to sales\nA couple smiling at a phone, next to a BombBomb video and notifications that Mark Delgato watched and liked the video\n\nYou’re in good company\n\nFrom leading homebuilders to real estate agents, lenders, and sales teams, thousands of professionals choose BombBomb.\n* NVR\n* Drees Homes\n* Maronda Homes\n* Schuber Mitchell Homes\n* Keller Williams\n\n...\n\nFirst Impressions Home Tours Sales Follow-Ups Progress Updates Referral Requests\n\nBe memorable from\n\nthe first hello\nA new lead has your name and plenty of other options.\n\n...\n\nGet started\nThe BombBomb web app recording a new video, with AI speaker notes\n\nReach them where they actually respond.\n\nSome people live in their inbox. Others prefer a quick text."
+    ]
+   },
+   {
+    "url": "https://careers.narreach.com/companies/bombbomb/jobs/92259041-demand-generation-manager",
+    "title": "Demand Generation Manager @ BombBomb | REACH Job Board",
+    "excerpts": [
+     "Search jobs Explore companies Join talent network Talent\nMy job alerts\n\nDemand Generation Manager\n\nBombBomb\nBombBomb\nThis job is no longer accepting applications\nSee open jobs at BombBomb. See open jobs similar to \"Demand Generation Manager\" REACH.\nSales & Business Development\nRemote\nUSD 90k-110k / year\nPostedon Sep 4, 2026\n\nDemand Generation Manager\n\nLocation: Remote within approved US states Reports to: Director of Marketing\n\nAbout BombBomb\n\nBombBomb is on a mission to help relationship-driven sales teams create authentic connections with their customers.\n\n...\n\nYou’ll execute across several core digital marketing functions, use AI tools to work faster and smarter, and grow into more scope over time.\n\nWhat You’ll Own\n\nLanding Pages & Campaign Assets\n* Build and launch landing pages (using HubSpot’s page builder or similar tools) for campaigns, events, and content offers"
+    ]
+   },
+   {
+    "url": "https://coldiq.com/tools/bombbomb",
+    "title": "BombBomb Review: Features, Pricing & Alternatives (2026) - ColdIQ",
+    "excerpts": [
+     "BombBomb helps sales, marketing, support, and recruiting teams connect with people using video messaging and screen recording. It lets them create, send, and track personalized videos within their existing workflows via integrations and a user-friendly platform, providing analytics to optimize for better engagement.\n\n...\n\nAsk about BombBomb BombBomb\n\nBombBomb Core Capabilities\n\nVideo-on-demand editing\nContent management system\nCustom branding options\nShow More\n\nLinks\n\nVisit Website\n\nSocial\n\n...\n\nWhat is BombBomb\n\nBombBomb is a video messaging tool designed to boost email engagement and conversions for sales, marketing, HR, and support teams.\n\n...\n\nBombBomb integrates smoothly with CRMs and email platforms, allowing users to record, send, and track videos within their existing sales and marketing workflows."
+    ]
+   },
+   {
+    "url": "https://careers.narreach.com/companies/bombbomb/jobs/85760129-principal-product-manager",
+    "title": "Principal Product Manager @ BombBomb | REACH Job Board",
+    "excerpts": [
+     "Search jobs Explore companies Join talent network Talent\nMy job alerts\n\nPrincipal Product Manager\n\nBombBomb\nBombBomb\nThis job is no longer accepting applications\nSee open jobs at BombBomb. See open jobs similar to \"Principal Product Manager\" REACH.\nProduct\nRemote\nUSD 160k-180k / year\nPostedon Jul 9, 2026\n\nPrincipal Product Manager\n\nReports to: President & COO Location: Remote (U.S.) Travel: Up to 10–25%\n\nOverview\n\nBombBomb pioneered video messaging to help relationship-driven professionals build authentic connections.\n\n...\n\nDetermining that future is one of the most important challenges facing the company.\nThis transformation requires more than feature development.\n\n...\n\n* Led product strategy through significant company change\n* Owned products tied directly to retention, expansion, and revenue growth\n* Conducted extensive customer discovery and market research"
+    ]
+   },
+   {
+    "url": "https://bombbomb.com/features",
+    "title": "BombBomb Engage Video Engagement Platform",
+    "excerpts": [
+     "Make every message count\n\nGet Started\n* Solutions\n\nUse Cases\n\n* Sales\n* Marketing\n* HR & Recruiting\n* Success & Support\n* Sales\n* Marketing\n* HR & Recruiting\n* Success & Support\n\nIndustries\n\n...\n\nHumanize your brand and boost conversions\n\nSuccess and Support\n\nTurn Customer Support into Customer Connection\n\nHR and Recruiting\n\nStrengthen culture and connect with your workforce\n\nEverything you need in one platform\n\nVideo-on-Demand\n\nTrim, stitch, and polish videos in seconds. No training needed.\n\nContent Management\n\nOrganize and govern videos in team workspaces using labels, permissions, and admin controls.\n\nCustom Branding\n\nMatch every video to your brand with custom video player pages at the company-level and the team-level.\n\nAccess Controls\n\nAssign permissions by role, team or user to stay secure and consistent.\n\nIntegrations\n\nRecord, send and track videos directly from your CRM.\nhp everything bb ui | BombBomb"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/1810547",
+    "title": "BombBomb | LinkedIn",
+    "excerpts": [
+     "14,011 followers\n3mo\n* Report this post\n🎬 Scene 8: Closing the Deal Closing isn't about applying more pressure. It's about making the next step feel easy.\n\n...\n\n🎬 Scene 4: Bringing in the Decision Makers Ever had a great conversation with a prospect and then realize... They're not the only one who needs to say yes. Whether it's a manager, a partner, a VP, or a board, there are often people behind the scenes helping make the final decision.\n\n...\n\n* ### Emmre Software Development Colorado Springs, Colorado\nShow more similar pages Show fewer similar pages\n\nBrowse jobs\n\n* ### Manager jobs 1,880,925 open jobs\n\n...\n\nShow more jobs like this Show fewer jobs like this\nMore searches More searches\n* \n* BombBomb jobs\n* Manager jobs\n* Specialist jobs\n* Engineer jobs\n* Account Manager jobs\n* Senior Program Manager jobs\n* Marketing Manager jobs\n* Marketing Specialist jobs\n* Marketing Coordinator jobs\n* Project Manager jobs\n* Lead jobs\n* Intern jobs\n* Junior Engineer jobs\n* Director jobs"
+    ]
+   },
+   {
+    "url": "https://hub.bombbomb.com/",
+    "title": "Join the webinar: AI Should Reduce Work, Not Responsibility",
+    "excerpts": [
+     "BombBomb\nLog in Jump to content\n\nThe Conversation Continues: Monthly Webinar Series\n\nSales isn’t broken—but the way we measure it is.\nThe Conversation Continues is a live webinar series for modern sales and revenue leaders who are tired of chasing ghost deals, inaccurate forecasts, and funnels that reward activity instead of intent.\nEach month, we tackle one real, uncomfortable question facing sales teams today—and back it up with real data, real stories, and real solutions you can actually use.\nRegister Now\n\nReality vs. Reasonable: Bridging the Gap for Sales Teams\n\nThe Problem:\n\nThe modern sales playbook expects every rep to be a content creator, demand gen expert, social media strategist, and relationship builder — all at the same time.\n\n...\n\nScalable sales workflows (solo or team) | Use video for follow-up, onboarding, and client education | Systems for consistent results—without more work\n\nWhen?\n\nApril 22nd, 2026 | 10:00 AM MT"
+    ]
+   },
+   {
+    "url": "https://coldiq.com/category/video-email-platforms",
+    "title": "Best Video Email Platforms in 2026 for Easy GTM Wins by ColdIQ",
+    "excerpts": [
+     "Marketers, sales teams, and customer success teams all benefit.\nHere’s what teams gain from using these tools:\n* Higher email open and click rates\n* More personalized customer interactions\n\n...\n\n* BombBomb | Personal video emails | Sales & marketing | Limited | Salesforce, HubSpot\n* Bonjoro | Personalized videos | Customer success, onboarding | Yes | Zapier, Slack\n* Sendspark | Lightweight video emails | Marketing drip campaigns | Yes | Gmail, Outlook\n* HippoVideo | All-in-one video + email | Large sales teams | No | Salesforce, HubSpot\n* Personaliz.ai | AI-based personalization | Automated video content | No | CRM integrations\n\n...\n\n* Potion | Interactive videos | Marketing engagement | Yes | HubSpot, Salesforce\nThis curated list gives you options whether you want free trials or premium features to scale.\n\n...\n\nBombBomb ### BombBomb View BombBomb helps sales, marketing, support, and recruiting teams connect with people using video messaging and screen recording."
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "Home / Guides / Find companies hiring their first SDR\n\nHow to Find Companies Hiring Their First SDR (Free Methods + How to Check)\n\nBy the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:"
+    ]
+   }
+  ],
+  "decision_id": "decisions_03623fa66eb83d198fe17c8cd6c3d11c"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "SpotDraft",
+  "website": "https://spotdraft.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SpotDraft",
+   "website": "https://spotdraft.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.627,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.5603099821851565
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.37698434785789664
+   }
+  },
+  "usage": {
+   "input_tokens": 3016,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://interviewos.ai/companies/spotdraft",
+    "title": "SpotDraft careers: 14 open jobs | InterviewOS",
+    "excerpts": [
+     "Oct 26\n1\n0\n1\n0\nthis week\nView these weekly figures as a table\n* Week beginning | New listings\n* October 5, 2026 | 1\n* October 12, 2026 | 0\n* October 19, 2026 | 0\n* October 26, 2026 | 5\n* November 2, 2026 | 1\n* November 9, 2026 | 0\n* November 16, 2026 | 1\n* November 23, 2026 (in progress) | 0\n\nOpen jobs\n\n14 open · updated today\nPeople Operations Lead Ops · Spotdraft Hq NEW 6 days ago Talent Community Talent Repository · Spotdraft Hq 18 days ago Global SDR Manager Gtm · Spotdraft Inc Ny 23 days ago Community Manager - US Gtm\n\n...\n\nBrowse all companies hiring now →\n\nCommon questions\n\nIs SpotDraft hiring now?\nYes. There are 14 open jobs, with 7 added in the last 30 days.\n\n...\n\nDeduplicated live listings observed daily on SpotDraft's own hiring system; last check November 23, 2026. Stale and syndicated posts on aggregator sites are not counted."
+    ]
+   },
+   {
+    "url": "https://legalopscareers.com/jobs/account-executive-us-spotdraft-42bc1aec",
+    "title": "Account Executive- US at SpotDraft — SpotDraft Inc. NY | Legal Ops Careers",
+    "excerpts": [
+     "LO Legal Ops Careers\nJobs Categories Employers Guides Blog\nJob alerts Find jobs Post a job\nJobs Categories Employers Job alerts\n← Back to jobs\nListing information dated 2026-11-23\n\nAccount Executive- US\n\nSpotDraft · SpotDraft Inc. NY\nLegal technology Hybrid Full-time\nApply\nApply on listing website View original listing\nConfirm that the vacancy is still open and read the employer’s current requirements before applying.\nEmployer listing\n\nJob description\n\nAbout SpotDraft.\n\n...\n\nThis is a full-cycle sales role, you will own pipeline creation, run end-to-end sales cycles, and close deals across both enterprise and mid-market segments.\n\n...\n\n* Own the full sales cycle: pipeline generation → discovery → demo → negotiation → close\n* Build and maintain 4x pipeline coverage for your target quota"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/spotdraft",
+    "title": "SpotDraft careers: 3 open roles | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. SpotDraft\nSpotDraft\n\nSpotDraft careers\n\nOfficial careers page: spotdraft.freshteam.com/jobs ↗\nSpotDraft is hiring: 3 open roles as of November 23, 2026, 100% of them mid level. The roles ask most for React, Angular and Javascript.\n3 open roles · updated 23 Nov 2026\nData science & analytics 1 open\nData Scientist Karnataka\nFinance & accounting 1 open\n\n...\n\n* Frontend Engineer Karnataka Let landed apply\n* Associate- Accounts and Admin Karnataka Let landed apply\n* Data Scientist Karnataka Let landed apply\n10 free applications · no card\nOpen roles 3\n\n...\n\nNewest roles · 3 open\nData science & analytics 1 Finance & accounting 1 Software engineering 1\n* Frontend Engineer Karnataka\n* Associate- Accounts and Admin Karnataka\n* Data Scientist Karnataka\nBe first to the next SpotDraft role\nSpotDraft has 3 roles open today. landed checks its careers page every day and applies the day a role that fits you opens.\nWatch SpotDraft for me"
+    ]
+   },
+   {
+    "url": "https://waitwhatdoyoudo.com/jobs/data-scientist-at-spotdraft-cd4be95c",
+    "title": "Data Scientist at SpotDraft, Karnataka, Bengaluru, India",
+    "excerpts": [
+     "Wait , What Do You Do?\nJobs\nCreate profile\nBack to jobs\nS\nSpotDraft\n\nData Scientist\n\nKarnataka, Bengaluru, India\nOpen 5 months, first seen by us 175 days ago\nPay Pay not listed\nWork setting Not stated\nEmployment Full-time — employment source\nEmployment type in the employer’s posting: FULL_TIME\nFrom the employer’s posting\n\nWhat you’ll work on\n\nFull posting\n\n...\n\nShare this record Report an error\nOpen 5 months We first saw this posting 175 days ago and it is still up. Roles open this long are often slow to fill or kept open to collect applications.\nStatus in our records Live\nFirst seen by us Jun 2, 2026 175 days ago\nRecorded sightings 84\nLast seen by us Nov 24, 2026\nJun 2, 2026 today\nThese dates show when we found the posting. Check the employer’s website to confirm it is still accepting applications."
+    ]
+   },
+   {
+    "url": "https://jobr.pro/company/410216516/spotdraft",
+    "title": "SpotDraft Careers: Jobs & Open Positions (2026) | Jobr",
+    "excerpts": [
+     "Jobr logo\n* Services\n* Jobs\n* Tools\n* Blog\nSign In\nJobs SpotDraft\nSpotDraft logo\n\nSpotDraft\n\nInformation Technology & Services\nVisit site LinkedIn Twitter Facebook Instagram YouTube\nAuto apply for me\nAI + human review\n\nAbout SpotDraft\n\nSpotDraft is an AI-native contract lifecycle management (CLM) software for in-house legal teams at growth stage and mid-market companies.\n\n...\n\nTech stack\n\nSaaS\nExtracted from active job descriptions\n\nOpen roles (11)\n\nUS roles only: 0 · All: 11\nPeople Operations Lead SpotDraft HQ, Bengaluru · 5 days ago On-site View role Talent Community SpotDraft HQ, Bengaluru · 2 weeks ago On-site View role Global SDR Manager SpotDraft Inc.\n\n...\n\nNY · 3 weeks ago 🏡 Remote View role Senior Sales Development Representative - SaaS SpotDraft Inc."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/jobs/286178-senior-sales-development-representative-saas-spotdraft",
+    "title": "Senior Sales Development at SpotDraft | Present of AI",
+    "excerpts": [
+     "description: This role is about creating new business from scratch through outbound work across phone, social, video and email, plus showing up in person at events. title: Senior Sales Development at SpotDraft | Present of AI\n\npresentofai\n← All AI jobs\nSpotDraft · Legal\n\nSenior Sales Development Representative - SaaS\n\nSales · SpotDraft Inc. NY · Remote · FullTime · Mid level\nApply at SpotDraft →\nOur read\nWhat it needs\nThis role is about creating new business from scratch through outbound work across phone, social, video and email, plus showing up in person at events and NYC meetups.\n\n...\n\nAI tools speed up research and outreach personalization, so the repetitive parts of prospecting take less time and the bar for volume and relevance rises. What stays human is the judgment about which accounts and people to target, the quality of a live conversation, and the ability to read a room at an event."
+    ]
+   },
+   {
+    "url": "https://jobiba.com/company/spotdraft-careers",
+    "title": "SpotDraft careers and jobs",
+    "excerpts": [
+     "SpotDraft careers and jobs\n\nSpotDraft is hiring: 14 open jobs on Jobiba as of 22 November 2026, including 10 in India and 4 in the United States.\nAs of: 22 November 2026 · Source: live jobs on Jobiba · Page: https://jobiba.com/company/spotdraft-careers\n\nIn short\n\n* SpotDraft has 14 live jobs on Jobiba as of 22 November 2026.\n* Of these, 10 are in India and 4 in the United States.\n* Jobiba picked up 14 new postings from SpotDraft in the last 30 days.\n* The most posted roles are Product Manager, Account Executive- US and Chief Of Staff to the CTO.\n* 29% of the live jobs are remote.\n\nCompany facts\n\n* Live jobs on Jobiba: 14\n* Hiring in: 2 countries\n* Remote jobs: 29%\n* Website: spotdraft.com\n\nNewest open jobs\n\n1. Senior Performance Marketing Specialist — Bangalore, Karnataka, India · added 19 November 2026\n2."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/jobs/18406-senior-sales-development-representative-apac-spotdraft",
+    "title": "Senior Sales Development at SpotDraft | Present of AI",
+    "excerpts": [
+     "description: This role is for someone with three to four years of outbound sales development experience in fast growing business software, ideally selling to legal. title: Senior Sales Development at SpotDraft | Present of AI\n\npresentofai\n← All AI jobs\nSpotDraft · Legal\n\nSenior Sales Development Representative - APAC\n\nSales · SpotDraft HQ, Bengaluru · FullTime · Senior level\nApply at SpotDraft →\nOur read\nWhat it needs\nThis role is for someone with three to four years of outbound sales development experience in fast growing business software, ideally selling to legal, procurement, or similar business buyers. A strong candidate builds their own pipeline through cold calls, social outreach, video, and email, and researches accounts deeply instead of relying on templates."
+    ]
+   },
+   {
+    "url": "https://www.insiderone.in/jobs/senior-sales-development-representative-saas-at-spotdraft-spotdraft-inc-ny-b3808f31-839a-422f-9c0e-ade2e20860b1",
+    "title": "Senior Sales Development Representative - SaaS (work from home) at SpotDraft",
+    "excerpts": [
+     "insider One\nSign in\nSpotDraft Official careers listing\nPosted 3w ago\n\nSenior Sales Development Representative - SaaS\n\nPay\nNot stated\nLocation\nSpotDraft Inc. NY\nRemote\nSkills this role screens for\nCommunication Research CRM Lead generation\nOpens on SpotDraft's site.Sign in first and we keep it in your pipeline.\nSave for later Still studying? Sales internships open now →\nThe work\n\nABOUT THE ROLE\n\nWE'RE LOOKING FOR A HIGH-ENERGY, OUTBOUND-FIRST SALES DEVELOPMENT REPRESENTATIVE TO JOIN OUR US TEAM.\n\n...\n\n* Our business is to delight Customers\n* Be Transparent. Be Direct\n* Be Audacious\n* Outcomes over everything else\n* Elevate each other\n* Be Passionate. Take Ownership.\n* Be 1% better every day\n\nApply here in one step\n\n...\n\nYou apply on the company's own site\nView company page spotdraft.com\n\nFrom the Wire Desk\n\n* Brief ·22 Nov 2026 PM Modi says AI won’t replace skilled Indian workers and global demand will rise"
+    ]
+   },
+   {
+    "url": "https://presentofai.com/jobs/18417-legaltech-sales-development-representative-spotdraft",
+    "title": "LegalTech - Sales Development at SpotDraft | Present of AI",
+    "excerpts": [
+     "description: LegalTech - Sales Development Representative at SpotDraft. This role asks for someone who can hunt for new business across phone, email, social. title: LegalTech - Sales Development at SpotDraft | Present of AI\n\npresentofai\n← All AI jobs\nSpotDraft · Legal\n\nLegalTech - Sales Development Representative\n\nSales · SpotDraft Inc. NY · Remote · FullTime · Mid level\nApply at SpotDraft →\nOur read\nWhat it needs\nThis role asks for someone who can hunt for new business across phone, email, social, and in person events. A strong candidate has a few years of outbound sales experience in business software, can talk to legal or operations leaders about their workflow problems, and is comfortable working a room of senior executives.\n\n...\n\nAI tools help this role personalize outreach at scale and research accounts faster, so the repetitive parts of prospecting shrink. What stays human is the live conversation, the event floor presence, and the judgment to qualify a real bottleneck."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e2832e444d7aae619d191dfe384796fc"
+ }
+}

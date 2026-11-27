@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Verifiable",
+  "website": "https://verifiable.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Verifiable",
+   "website": "https://verifiable.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.501,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.998308686667377,
+     "canada": 0.00011518493311167406,
+     "united_kingdom": 9.599765239704422e-05,
+     "germany": 4.92671553878153e-05,
+     "france": 3.923463059867133e-05,
+     "netherlands": 4.855151575164551e-05,
+     "israel": 0.00026051402910323484,
+     "india": 3.2745484494897644e-05,
+     "australia": 3.7890904648746754e-05,
+     "singapore": 3.8666748448713344e-05,
+     "other": 0.00014206088703284508,
+     "unknown": 0.000831199391647521
+    },
+    "confidence": 0.9981549309098658
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0012945712327219136,
+     "51_200": 0.9713425209451083,
+     "201_1000": 0.0007509120705578184,
+     "1001_plus": 0.00037641776760667786,
+     "unknown": 0.026235577984005297
+    },
+    "confidence": 0.9641781511813854
+   }
+  },
+  "usage": {
+   "input_tokens": 2991,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/verifiable-credentials",
+    "title": "Verifiable | LinkedIn",
+    "excerpts": [
+     "Austin, Texas 8,003 followers\n\nProvider Network Management, Automated.\n\nSee jobs Follow\n* View all 135 employees\n* Report this company\n\nAbout us\n\nVerifiable is the modern infrastructure for healthcare credentialing. We are on a mission to reduce administrative waste and move healthcare forward through industry-leading technology, APIs, and autonomous AI.\n\n...\n\nCredAgent™ enables a single credentialing specialist to manage a team of agents, unlocking 10X productivity and improved operating margins.\n\n...\n\nExternal link for Verifiable\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Austin, Texas\nType Privately Held\nSpecialties Primary Source Verifications, APIs, Credentialing, Provider Enrollment, Sanctions & Exclusions, and Provider Network Management\n\nLocations\n\n* Primary\nAustin, Texas, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://himalayas.app/companies/verifiable",
+    "title": "Verifiable",
+    "excerpts": [
+     "* Yes, Verifiable has 3 open remote jobs on Himalayas.\n* Which countries does Verifiable have remote employees in?\n* Verifiable has employees in United States. Check the location requirements on each of its open remote jobs .\n* When was Verifiable founded?\n* Verifiable was founded in 2019.\n* Who is the CEO of Verifiable?\n* Nick Macario is the CEO of Verifiable.\n* How many employees does Verifiable have?\n* Verifiable has 51-200 employees.\n* What industries or markets does Verifiable operate in?\n* Verifiable operates in the following markets: Healthcare Technology, API Platforms, Credentialing Solutions, Provider Network Management, Compliance Automation, Healthcare Operations, Data Management, Workflow Automation, Patient Care Solutions, and Healthcare IT.\n\n...\n\n<Verifiable logo>VE\nUnited States only\nSolutions Engineer Verifiable\nEmployee count: 51-200\nFull Time\nSolutions Engineering\nView job\n<Verifiable logo>VE\nUnited States only"
+    ]
+   },
+   {
+    "url": "https://craft.co/verifiable/locations",
+    "title": "Verifiable Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Verifiable\n* / Locations\n Verifiable\n* Overview\n* Locations\n* Financials\n* Operating Metrics\n* Human Capital\n* Competitors\n* Supplier Risk\n\nVerifiable Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nVerifiable is headquartered in Austin, 9901 Brodie Ln ste 160 #1077, United States, and has 1 office location.\n\nLocations\n\n* Country | City | Address\n* United States | Austin | 9901 Brodie Ln ste 160 #1077 HQ\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams\n* Supplier Intelligence Platform\n* Craft Alerts\n* Craft N-Tier Mapping\n* Craft Risk Hub\n* Chrome extension\n\nSolutions\n\n* Supplier Intelligence\n* Sales Intelligence"
+    ]
+   },
+   {
+    "url": "https://verifiable.com/about",
+    "title": "We're Building the Engine for Smarter Healthcare ...",
+    "excerpts": [
+     "Login Support Book a Demo\n\nWe're Building the Engine for Smarter Healthcare Management\n\nHealthcare operations shouldn't have to choose between speed and safety. We are pioneering the future of credentialing by combining the power of autonomous agents with the rigor of regulatory compliance.\nSee Open Positions\n\nWhat We Do\n\nWe are tackling one of the biggest challenges in healthcare operations: the false choice between speed and safety. We help organizations scale their networks and accelerate revenue without compromising the rigorous compliance required to protect patients.\n\n...\n\nBeyond simple automation, our platform is powered by CredAgent®—the industry’s first autonomous agent designed to scale human expertise. Unlike \"Black Box\" tools, we provide full transparency, connecting directly to  over 3,200 primary source verification types to deliver audit- ready citations, decision logs, and verified results in seconds."
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/verifiable",
+    "title": "Verifiable Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "Verifiable Headquarters & Office Locations | GraphIQ\n\nVerifiable headquarters is in Austin, Texas, United States. Office locations, competitors and company facts from the GraphIQ.ai identity graph. Updated November 2026.\n* Entity ID: https://graphiq.ai/dossier/verifiable#organization\n* Legal name: Verifiable Inc.\n* Sector (inferred): Business Services\n* Headquarters: 9901 Brodie Ln ste 160 #1077, Austin Texas 78748, United States\n* Website: https://verifiable.com/\n* Founded: 2020\n* Employees: 165\n* Also listed at: https://linkedin.com/company/verifiable-credentials\n* Last updated: 2026-11-24\nHeadquarters9901 Brodie Ln ste 160 #1077, Austin, Texas 78748, United StatesOpen in Google Maps ↗\n\n...\n\nVerifiable is headquartered in Austin, Texas, United States. Founded in 2020, the company has 2 recorded locations and employs approximately 165 people worldwide.\n\nWhere is Verifiable's main office?"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/verifiable/employees",
+    "title": "Verifiable Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at Verifiable?\n\nVerifiable, Inc. has approximately131 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Verifiable’s total headcount has grown34.5% from 98 employees in 2023 to 131 in 2026.\n\n...\n\nis an Information Technology Services company that employs 131 people worldwide as of March 2026. It is the 9th-largest by headcount among its peers . Founded in 2019, the company is headquartered in Austin, Texas.\nVerifiable's workforce has grown 34.5% from 2023 to 2026, though it is down 4.4% year over year in 2026.\n\n...\n\nHeadquarters Austin, Texas\nFounded 2019\nIndustry Information Technology Services\nEmployees 131\nYoY -4.4% (-10)\nAs of March 2026\n\nVerifiable workforce metrics\n\nHeadcount 131 ▼4.4% YoY\nAvg. Salary $125.6k ▼1.9% YoY\n\n...\n\nVerifiable Annual Employee Count (2023-2026)\n\nInteractive chart of Verifiable annual worldwide employee count from 2023 to 2026.\n* Verifiable had 131 employees in 2026, a 4.4% decline (-10) from 2025."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/verifiable-austin-tx-us",
+    "title": "Verifiable - aVenture Company Research",
+    "excerpts": [
+     "UpdatedNov 17, 2026\n<Verifiable logo>\n\nVerifiable\n\nAutomating primary source verifications with an API-first platform.\n* Employees\n* 175\nwebsite crunchbase\nfacebook\ngithub\nlinkedin\ntwitter\nycombinator\n* Founded\n* 2019\n* HQ\n* Austin, TX, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=68c9670a93e4)United States\n* Accelerator\n\n...\n\nVerifiable is an API-first platform dedicated to automating primary source verifications to streamline provider credentialing and simplify network management.\n\n...\n\nVerifiable has made significant strides in the healthcare industry by providing error-free, fast credentialing that complies with NCQA standards.\n\n...\n\n* Venture-backed\n* Tags\n* SaaS\n* Also Known As\n* Verifiable Inc.\n* Headquarters\n* 9901 Brodie Ln\n* Suite 160 # 1077\n* Austin, TX, 78748\n* US\n* NAICS\n* 51InformationEdition: 2022"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439506-55",
+    "title": "Verifiable 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Verifiable Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2019\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 147\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $27M\n\n* Investors\n\n* 29\n\nVerifiable General Information\n\nDescription\n\nDeveloper of a real-time credential verification platform designed to verify licenses, sanctions, and other important records.\n\n...\n\nContact Information\n\nWebsite\n\nwww.verifiable.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 9901 Brodie Lane\n* Suite 160, Number 1077\n* Austin, TX"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/verifiable",
+    "title": "Verifiable — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Austin, United States Founded 2019 AI\n\nAbout Verifiable\n\nVerifiable.com is a tech startup that operates in the healthcare sector, providing a streamlined solution for healthcare providers' data intake and credentialing processes.\n\n...\n\nThe company generates revenue by selling its software solutions and APIs to healthcare providers and payers. By integrating Verifiable's powerful credentialing automation capabilities into their existing systems, clients can streamline their provider management workflows and unlock new ways to power their provider network.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 138\nOpen positions 3\nDealroom signal 65.2 /100\nIndustry Enterprise Software\nSector Core AI, Hard Tech, AI Applications, YC S20\nTechnology Blockchain, Artificial Intelligence\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nRevenue $10–50M Latest reported FY\nHeadcount 100–500 Current team size"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/verifiable-inc/482419251",
+    "title": "Verifiable - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for Verifiable\n\nVerifiable\n\nHealthcare Software · Texas, United States · 51-200 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n9901 Brodie Ln Ste 160, Austin, Texas, 7...\n\nPhone Number\n\n(650) 294-8976\n\nWebsite\n\nwww.verifiable.com\n\nRevenue\n\n$27.9 Million\n\nIndustry\n\nHealthcare Software Software\n* About\n* Org Chart\n* Similar Companies ## About Verifiable\n\n...\n\nHenry Schein\nView Full List\nSee more top companies ## Frequently Asked Questions Regarding Verifiable\nWhat is Verifiable's official website? Verifiable's official website"
+    ]
+   }
+  ],
+  "decision_id": "decisions_c939de82ee48074a5ccf9705f28c6fc9"
+ }
+}

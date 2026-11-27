@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Typeface",
+  "website": "https://typeface.ai",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Typeface",
+   "website": "https://typeface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.627,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.012455582038462858
+   }
+  },
+  "usage": {
+   "input_tokens": 4351,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.usagepricing.com/blueprint/typeface",
+    "title": "Typeface Pricing | UsagePricing",
+    "excerpts": [
+     "* Typeface sells Arc, an enterprise marketing AI platform (brand-grounded text, image and video generation plus marketing agents) on a sales-led, quote-only basis. Typeface sells Arc, an enterprise marketing AI platform (brand-grounded text, image and video generation plus marketing agents) on a sales-led, quote-only basis.\n* Its own site has no pricing page — /pricing returns a 404 and every CTA is 'Get a demo.' Its own site has no pricing page — /pricing returns a 404 and every CTA is 'Get a demo.'\n* Third-party trackers report indicative per-seat tiers around $49 and $99 per user per month, with enterprise budgets reported in the hundreds of thousands to millions of dollars a year. Third-party trackers report indicative per-seat tiers around $49 and $99 per user per month, with enterprise budgets reported in the hundreds of thousands to millions of dollars a year.\n\n...\n\n* March 2025 'Arc' relaunch repositioned it from a content-generation app to an agentic marketing orchestration engine. March 2025 'Arc' relaunch repositioned it from a content-generation app to an agentic marketing orchestration engine.\nPricing summary\nTypeface (Arc) 2026 — Pricing overview\nSales-led, quote-only. No public rate card; per-seat figures below are reported third-party indicative numbers, not a vendor price list.\nTeam\n~$49 /user/mo*\nSmaller marketing teams (reported indicative tier)\nBusiness\n~$99 /user/mo*\nGrowing marketing orgs (reported indicative tier)\nEnterprise (Arc)\nGet a demo\nBrands standardizing on Arc agents & Brand Hub\n* Per-seat figures ($49 Team / $99 Business) are reported third-party indicative numbers (eesel AI and other trackers); Typeface publishes no rate card. Enterprise is fully quoted.\n\nAbout\n\n...\n\nWhat’s unique : Typeface’s distinctive pricing mechanics\n\n1. Pricing is invisible by design. Most enterprise vendors gate pricing behind a “contact sales” form; Typeface goes further — its pricing page is gone entirely (a 404), and even the early per-seat tiers third parties once listed are no longer on the site. For a $1B-valuation company, that is an unusually hard sales-only posture.\n2. Brand workspaces are a real pricing axis. The Arc Graph / Brand Hub layer — one living brand-knowledge graph per brand — means multi-brand enterprises (think a CPG holding company) consume and pay for more of the platform. Pricing scales with brand portfolio, not just users.\n3. Agent depth is the new meter. Since the Arc relaunch, the variable that moves a quote is how many specialized marketing agents you run and how deeply they automate. The product deliberately blurs “seats” and “usage” into a single platform-depth conversation that only sales can resolve.\n\n...\n\nSpend governance & pooling\n\nTypeface documents no spend caps, budget alerts or pooling controls.\nTypeface publishes no pricing, billing or usage-limit pages: the homepage offers only 'Get a demo' and /pricing returns a 404 (both captured 2026-11-09). Spend controls, if any, live in the enterprise contract.\nChecked Nov 9, 2026 against Typeface's own pricing, docs and billing help pages.\n\nStrategic wins : Why Typeface’s pricing decisions worked\n\n1. Selling the platform, not the seat\n\n...\n\nEach milestone below corresponds to a public pricing change, product launch, or material adjustment. Major events use a filled marker; minor adjustments use a faded one.\n\nNo public pricing page; fully sales-led \n\nJun 2026\ntypeface.ai/pricing returns a 404 and the only CTA is 'Get a demo.' Reported indicative per-seat figures ($49/$99 per user/mo) circulate via third parties; enterprise reported at ~$100K–$1M+/yr.\nDated Jun 16, 2026\n\n'Arc' relaunch — agentic marketing orchestration \n\nMar 2025\nTypeface repositioned from a generative-content app to a marketing orchestration engine: Arc Agents, Arc Graph/Brand Hub and Spaces. Pricing moved further toward platform/agent-depth quoting.\nDated Mar 13, 2025\n\n$100M Series B at $1B valuation \n\nJun 2023\nSalesforce Ventures-led round (with Microsoft's M12, GV, Lightspeed, Madrona, Menlo) took Typeface to a $1B valuation and ~$165M raised, funding an enterprise, sales-led go-to-market rather than self-serve.\nDated Jun 29, 2023\nTrivia"
+    ]
+   },
+   {
+    "url": "https://toolbrief.tools/tools/typeface",
+    "title": "Typeface Review: Agents, Security and Pricing - ToolBrief",
+    "excerpts": [
+     "2. Typeface\nResearched\n\nTypeface\n\nEnterprise marketing orchestration for brand context, agents, campaign creation, approvals, integrations, and activation.\nLast verified Aug 9, 2026 Visit official site ↗\nShare\n\nResearch facts\n\nPricing Typeface does not publish a self-service price list. Current product and Academy pages route buyers to demonstrations, sales or a Customer Success Manager, and several Arc, Ads, connector and enterprise-governance capabilities explicitly require an Enterprise plan.\n\n...\n\nPricing and procurement\n\nTypeface publishes no price table. The current site requests a demo, while Academy guides say Arc campaign and Ads capabilities require Enterprise and route connector setup through Customer Success. As a result, price and entitlement depend on a negotiated order.\nAsk for a module map covering Graph, Agents, Spaces, Forge/Agent Studio, creation modalities, campaign types, brands, users, viewer and approver seats, models, generations, storage, audience records, integrations, APIs, environments and analytics. Price services separately: discovery, brand ingestion, template conversion, connector work, model evaluation, training, change management and support.\n\n...\n\n! Limitations\n\n* No public pricing or definitive package matrix makes generation, agents, brands, users, audience scale, connectors, implementation and overages quote-dependent\n* Brand guardrails and automated evaluation reduce inconsistency but cannot guarantee factual, legal, cultural, accessibility, channel-policy or audience suitability\n* Agents and connectors can read customer or performance data and publish at scale, rapidly amplifying bad segmentation, stale context, unsafe prompts or approval mistakes\n\n...\n\nFrequently asked questions\n\nHow much does Typeface cost?\nTypeface does not publish standard prices. Arc campaign, Ads and connector guides identify Enterprise access and direct users to sales or Customer Success. Ask for a line-item quote covering all modules, brands, seats, model and generation usage, audience scale, connectors, services, support, security, renewal, overages and exit. Does Typeface own customer content?"
+    ]
+   },
+   {
+    "url": "https://aitoprating.com/tools/typeface",
+    "title": "Typeface Review, Features, Pricing & Pros and Cons - Aitoprating",
+    "excerpts": [
+     "Typeface is an enterprise marketing platform that turns a company’s brand guidelines, approved assets, audience data and campaign results into structured knowledge that AI agents use to produce emails, ads, web pages, images and short videos. The current product, the Typeface Orchestration Engine, has three layers: Arc Graph stores and enforces the brand, Arc Fabric runs agents and multi-step workflows, and Arc Loop feeds performance data back into the next brief. It targets the familiar problem of generic AI copy that brand and legal teams end up rewriting, and it plugs into Salesforce, Microsoft, Google, Figma and MCP-compatible assistants. The weak spots are access and cost: there is no public price list or self-serve plan, and independent user reviews are scarce. Typeface is still an independent company backed by Microsoft’s venture fund, not a Microsoft product. Pick it if you run multi-brand, multi-market campaigns at enterprise scale.\n\n...\n\nSmall businesses and solo creators\n\nYou will struggle here. There is no self-serve plan or published price, and the product assumes brand systems, data connections and onboarding support that a small team rarely has. A lighter writing tool will get you to a first draft faster.\nTakeaway: Typeface fits large marketing organizations that need brand control across many markets; smaller teams should look at simpler self-serve tools.\n\nTypeface pricing\n\nTypeface does not publish prices. There is no pricing page on typeface.ai, every call to action leads to a demo request or the sales team, and contracts are customized per company. Expect the quote to follow the scope you bring: number of teams, brands and markets, which agents and connectors you need, and how much hands-on onboarding you want. The only public plan names appear on the Microsoft Marketplace listing, where “subscribing” is a request for information rather than a purchase.\nEssentials\nCustom. Listed on Microsoft Marketplace; a Typeface representative follows up with a private offer tailored to your needs.\nTeams\nCustom. Same process on Microsoft Marketplace, aimed at broader team rollouts; no public seat or usage limits are published.\nEnterprise\nCustom. Typeface Academy ties some capabilities, such as training a custom image style for visual consistency, to the Enterprise plan. Arc Graph, Arc Fabric and Arc Loop are described as available to enterprise customers.\nFree plan or trial\nnone published. The interactive product tour and a live demo are the only ways to see the product before talking terms.\nTakeaway: ask for a scoped pilot on one brand and one channel, with written success metrics, before you sign a long contract."
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/terms-of-service",
+    "title": "Typeface Terms of Service",
+    "excerpts": [
+     "All payments for transactions are non-refundable and non-transferable except as expressly provided in these Terms. You will pay any applicable taxes, if any, relating to any such purchases, transactions or other monetary transaction interactions.\n3.3 Subscription Plans.\n1. Subscription Services; Subscription Fees . We may make certain portions of our Service available on an automatically renewing subscription basis, such as Service Account upgrades (the “ Subscription Services ”) for recurring fees (“ Subscription Fees ”). For the most current information about our Subscription Fees, please review our Pricing and Payment Terms at our website, which are incorporated by reference herein. We may make any available Service on a subscription basis, discontinue subscriptions for Subscription Services, or add or amend the Subscription Fees at our sole discretion. When we add or amend the Subscription Fees, we will update our Pricing and Payment Terms."
+    ]
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/product/typefaceinc1703020628869.typefaceent?tab=overview",
+    "title": "Typeface Generative AI Platform for Essentials | Teams | Enterprise",
+    "excerpts": [
+     "\nMicrosoft separator Marketplace\nSign in \nProducts\nTypeface Generative AI Platform for Essentials | Teams | Enterprise\nTypeface Generative AI Platform for Essentials | Teams | Enterprise image\n\nTypeface Generative AI Platform for Essentials | Teams | Enterprise\n\nby Typeface Inc\n\nSaaS\nStarting at $1.00/year\nGet it now\nOverview Plans + Pricing Ratings + reviews Details + support\n\nTypeface is a Generative AI platform to supercharge personalized content for work\n\nTypeface supercharges personalized content creation for workflows. Together, Typeface and Microsoft accelerate your campaigns and team productivity. Harness personalized generative AI to create faster, easier, on-brand content across all channels, right within your existing Microsoft applications."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/typeface",
+    "title": "Typeface Review 2026: Pricing, Features & Limits",
+    "excerpts": [
+     "Strong campaign orchestration for enterprises; custom pricing and unpublished limits make value hard to judge.\nTypeface brings brand intelligence, campaign workflows, custom agents and creative production into an enterprise marketing platform. Its strongest case is coordinating work across people, AI agents and systems while carrying brand context into campaigns.\nThe catch is commercial clarity. Typeface lists no monthly or annual price, and seat and usage limits are unpublished. Treat it as a demo-led enterprise evaluation, not a tool with a known entry price.\n\nGood fit if\n\n* Enterprise teams coordinating campaign workflows\n* Marketers with structured brand guidelines\n* Teams using Figma, Photoshop or Illustrator\n\nSkip it if\n\n* Buyers who need public pricing\n* Small teams needing a known seat cap\n* Writers seeking a simple text generator\nTypeface homepage Typeface homepage, captured Nov 10, 2026\n\n...\n\n04 Typeface pricing: what you'll actually pay\n\nTypeface lists one plan: Enterprise. The price is custom, with access handled through a demo-led sales process. The pricing page publishes no monthly or annual rate, so there is no verified starting price to quote.\nThere is also no published tier-to-tier price jump to calculate: the available plan information lists Enterprise, not a menu of priced tiers."
+    ]
+   },
+   {
+    "url": "https://www.exploreai.directory/tools/typeface",
+    "title": "Typeface Review, Pricing & Alternatives (2026) | All About AI",
+    "excerpts": [
+     "Typeface describes REST APIs, an Embed SDK, tenant isolation, role-based access controls, SSO, MFA, and audit controls. Its security page states SOC 2 Type II, ISO 27001, and ISO/IEC 42001:2023 certifications, plus AES-256 encryption at rest and TLS 1.2 or higher in transit. The company says customer prompts, inputs, and outputs remain private and are not used to train models.\nTypeface does not publish a current dollar price table, seat allowance, credit balance, or generation limit. Its website offers “Try now,” demonstrations, contact with sales, and custom packages, leaving the cost of a production deployment opaque. Typeface Academy and the company’s Terms state that new users receive a 30-day free trial, although the Terms allow the duration to change and direct paid fees to separate pricing and payment terms. A Microsoft for Startups page mentions up to three months of free access to a Teams Plan for eligible members, but that offer is not a generally available plan. Current public plan names, seats, credits, and usage caps are not published. For buyers, the practical risk is an uncertain expansion bill as more teams, content volume, workflow automation, and enterprise deployment requirements are added, so request a written quote with limits, overage rules, and renewal terms.\nTypeface offers an enterprise marketing platform built around brand governance, multimodal content creation, and agent-based workflows. Its public pricing is a significant limitation: the company publishes a 30-day trial, but no current dollar prices, seat allowances, credit quotas, or generation limits, with paid access handled through custom packages and sales contact. Typeface says it supports REST APIs, an Embed SDK, preferred cloud regions, and potentially on-premises deployment, while its security page lists SOC 2 Type II, ISO 27001, ISO/IEC 42001:2023, encryption, tenant isolation, RBAC, SSO, and MFA.\n\n...\n\nTypeface Pricing (2026)\n\nPricing model: Paid . All prices in USD.\n* Plan | Price | What you get\n* Enterprise | Custom | Contact sales for commercial terms. Typeface does not publish seats, credits, generation limits, or feature availability.\n\nPros and Cons\n\nPros\n\n* Typeface combines brand intelligence with multimodal content generation.\n* The platform includes REST APIs and an Embed SDK for integrations.\n* The company describes strong enterprise security and governance controls.\n* Arc adds workflow and agent capabilities beyond basic asset generation.\n\nCons\n\n* Current public pricing, seats, and generation limits are unavailable.\n* The product’s model list does not confirm selectable models for each workspace.\n* Self-hosting and open-source distribution are not publicly offered.\n\nWho should look elsewhere?\n\n* Individuals seeking a transparent monthly subscription with published usage limits.\n* Teams requiring a public self-hosted package or open-source model.\n* Buyers who need fixed pricing before contacting sales.\n\nTechnical Details\n\nOpen Source No\nSelf-Hosted Yes\nAPI Access Yes\n\nFrequently Asked Questions\n\nHow much does Typeface cost?\n\nTypeface does not publish a current dollar price table. The company presents demo and contact-sales routes, and its terms say paid fees are governed by separate pricing or payment terms. Typeface Academy and the terms describe a 30-day free trial. Seats, credits, generation allowances, and enterprise package prices require a quote.\n\nDoes Typeface have a free plan?\n\nTypeface does not publish a permanent free plan. It describes a 30-day free trial through Academy and its terms, with a caveat that the duration may change. A Microsoft for Startups page references up to three months of Teams Plan access for eligible members, but that offer is not presented as general public pricing."
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/?source=himalayas.app",
+    "title": "Typeface | Enterprise Marketing AI Platform for Agentic Workflows",
+    "excerpts": [
+     "Ready to get started?\n\nBook a personalized demo and explore how Typeface's enterprise-grade AI solutions\ncan be tailored to your precise business needs.\nGet a demo Take a tour\n\nFooter\n\nTypeface logo\nThe Orchestration Engine for the world's leading enterprises.\nLinkedIn Twitter Youtube\n\nProduct\n\n* Arc Graph\n* Arc Fabric\n* Arc Agents\n* Arc Loop\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://www.eesel.ai/blog/typeface-ai-pricing",
+    "title": "Typeface AI pricing in 2026: A complete and honest guide | eesel AI",
+    "excerpts": [
+     "A complete overview of Typeface AI pricing\n\nAlright, so what does this all cost? This is where it gets a little fuzzy. If you head over to the Typeface website, you won’t find a pricing page . This is pretty standard for enterprise software that prefers to give custom quotes, but it usually means you have to sit through a sales demo just to get a ballpark figure.\nTypeface's Microsoft Marketplace listing shows Teams, Essentials and Enterprise plans only as private offers, with $1.00 placeholder prices and no real rate card. The per-user figures in the table below circulate on third-party sites and I couldn't confirm them with Typeface, so treat them as a rough guide only.\nTypeface plans on Microsoft Marketplace, each listed as a $1.00 placeholder for a private offer, as taken from Microsoft Marketplace\nTypeface plans on Microsoft Marketplace, each listed as a $1.00 placeholder for a private offer, as taken from Microsoft Marketplace\nHere's the unconfirmed information out there:"
+    ]
+   },
+   {
+    "url": "https://recatools.com/ai-directory/typeface",
+    "title": "Typeface Review — Practical Tools. Trusted Intelligence.",
+    "excerpts": [
+     "* Brand-personalized AI content\n* Core content generation apps\n* 14-day free trial\nTeams\nCustom\nMulti-user plan with shared brand hub and collaboration.\n* Shared brand assets and workspaces\n* Collaboration and approvals\n* Quote via sales\nEnterprise\nCustom\nTypeface's primary offering — custom annual contracts, no public prices.\n* Custom usage and seat volume\n* Salesforce, Microsoft and Google integrations\n* Security review and dedicated support\n\nUse cases"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0f445b39ccb7cef44d929e8906259e78"
+ }
+}

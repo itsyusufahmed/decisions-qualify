@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Funnel",
+  "website": "https://funnel.io",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Funnel",
+   "website": "https://funnel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.617,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "other",
+    "probabilities": {
+     "united_states": 0.00201521069218331,
+     "canada": 0.002622846569931604,
+     "united_kingdom": 0.0019353670931296957,
+     "germany": 0.0011342254140319916,
+     "france": 0.0013608770945616416,
+     "netherlands": 0.0033323198000291517,
+     "israel": 0.0020565922515210057,
+     "india": 0.0010452771476042188,
+     "australia": 0.0007566234659005664,
+     "singapore": 0.000638030109204483,
+     "other": 0.967196953945496,
+     "unknown": 0.015905676416406483
+    },
+    "confidence": 0.964214858849632
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00025691081403483493,
+     "51_200": 0.0010478477497157972,
+     "201_1000": 0.9806776632961532,
+     "1001_plus": 0.0003066492924289025,
+     "unknown": 0.017710928847667177
+    },
+    "confidence": 0.9758470791201914
+   }
+  },
+  "usage": {
+   "input_tokens": 4933,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/9397630",
+    "title": "Funnel | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nFunnel’s cover photo\n\nFunnel\n\nSoftware Development\n\nStockholm, Stockholm County 74,207 followers\n\nThe global marketing intelligence platform.\n\nSee jobs Follow\n* View all 374 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nFunnel is the leading marketing intelligence platform for marketing and data teams. It brings all their marketing data together and puts it to work, from reporting and AI agents to marketing mix modeling (MMM). Funnel Data Hub collects, stores and prepares dependable data from 600+ sources, with consistent definitions and complete history. It delivers that data wherever teams need it, including BI tools and data warehouses. Funnel Measure builds on that data with MMM, incrementality testing and budget optimization. Reporting and measurement run on the same data, with numbers teams can trace back to the source. Founded in 2014, Funnel serves thousands of brands and agencies worldwide, with offices in Stockholm, Boston, Hamburg and Sydney.\nWebsite funnel.io/\nExternal link for Funnel\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Stockholm, Stockholm County\nType Privately Held\nFounded 2014\nSpecialties Online Advertising Business Intelligence, Advertising Analytics, Marketing Technology, Marketing Analytics, Marketing Reporting, Marketing Dashboard, ETL, Data as a Service, Data aggregation, and data automation\n\nProducts\n\nNo more previous content\n* Funnel, Marketing Analytics Software\n\nFunnel\n\nMarketing Analytics Software\n\n* Funnel Measure, Marketing Analytics Software\n\nFunnel Measure\n\nMarketing Analytics Software\n\nNo more next content\n\nEmployees at Funnel\n\n* ### Fredrik Skantze\n* \n\nLinkedIn Member\n\n...\n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 374 employees at Funnel\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nKlarabergsgatan 23\nStockholm, Stockholm County 111 21, SE\nGet directions\n* 175 Federal Street\nBoston, Massachusetts 02110, US\nGet directions\n* 2 Windmill Lane\nDublin, County Dublin, IE\nGet directions\n* London, GB\nGet directions\n* 300 Barangaroo Av\nUnit 87 Level 24 Tower 3\nBarangaroo, New South Wales 2000, AU\nGet directions\nShow more locations Show fewer locations"
+    ]
+   },
+   {
+    "url": "https://jobs.funnel.io/jobs",
+    "title": "\n      Jobs list - Funnel\n    ",
+    "excerpts": [
+     "We build products that help marketers to work smarter. Want to help us?\nSearch\nJob filters\nDepartments All Account Management EMEA Account Management US Business Operations Customer Experience Customer Success EMEA Customer Success US Design Development, Product & Design Finance Growth Integration Engineering EMEA Integration Engineering US IT Legal Management team Marketing Measurement Partnerships People Product Product Marketing Revenue Revenue Enablement Revenue Operations Sales EMEA Sales US Scaled Revenue EMEA Scaled Revenue US Security Solutions Consulting EMEA Solutions Consulting US Support Support EMEA Support US Departments\nLocations All Boston, Massachusetts, United States Dublin, Ireland Hamburg, Germany Stockholm, Sweden Sydney, Australia Locations\n\n3 jobs\n\n* Senior Software Engineer - Data Platform Infrastructure Development, Product & Design · Stockholm, Sweden\n* Product Engineer - AI Product Experience Stockholm, Sweden\n* Integration Engineering - Boston Integration Engineering US · Boston, Massachusetts, United States\n\nAbout Funnel\n\nFunnel is the marketing data foundation for organizations that need dependable marketing data everywhere decisions are made. We give marketing and data teams one trusted layer for collecting, storing, preparing, and sharing marketing data across reporting, dashboards, data warehouses, measurement, BI, AI agents, and the tools teams already use, so every report, model, and decision starts from data they can trust.\nFounded in 2014, Funnel passed $70M in ARR in 2026 and is trusted by 3,000+ customers. Funnel now powers around 12% of global digital ad spend. We are a global team of 300+ employees across four offices: our Stockholm headquarters plus Boston, Sydney, and Hamburg.\nFounded in 2014\nCo-workers 300+\n\nAlready working at Funnel?"
+    ]
+   },
+   {
+    "url": "https://jobs.funnel.io/locations",
+    "title": "\n      Locations - Funnel\n    ",
+    "excerpts": [
+     "* Jobs\n* Locations\n* People at Funnel\n* Blog\n* Our Recruitment Process\nEmployee Log in as employee Candidate Log in to Connect Homepage funnel.io\nFunnel career site Funnel career site\nShare page\nFacebook X LinkedIn\n\nLocations\n\n* Boston, Massachusetts, United States\n* Dublin, Ireland\n* Hamburg, Germany\n* Stockholm, Sweden\n* Sydney, Australia\n\nAbout Funnel\n\nFunnel is the marketing data foundation for organizations that need dependable marketing data everywhere decisions are made. We give marketing and data teams one trusted layer for collecting, storing, preparing, and sharing marketing data across reporting, dashboards, data warehouses, measurement, BI, AI agents, and the tools teams already use, so every report, model, and decision starts from data they can trust.\nFounded in 2014, Funnel passed $70M in ARR in 2026 and is trusted by 3,000+ customers. Funnel now powers around 12% of global digital ad spend. We are a global team of 300+ employees across four offices: our Stockholm headquarters plus Boston, Sydney, and Hamburg.\nFounded in 2014\nCo-workers 300+\n\nCareer site\n\n* Start\n* Departments\n* Jobs\n* Locations\n* People at Funnel\n* Blog\n* Our Recruitment Process\n* Data & privacy\n* Manage cookies\n\nLocations\n\n* Stockholm, Sweden\n* Dublin, Ireland\n* Boston, Massachusetts, United States\n* London, England\n* Sydney, Australia\n* Hamburg, Germany\n\nDepartments\n\n* Business Operations\n* Revenue\n* Customer Experience\n* Development, Product & Design\n* People Experience\n* Marketing\nfunnel.io/\nLinkedIn Instagram\nEmployee login\nCandidate Connect login\n\nAlready working at Funnel?"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/funnel-io",
+    "title": "Funnel | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nFunnel’s cover photo\n\nFunnel\n\nSoftware Development\n\nStockholm, Stockholm County 74,550 followers\n\nThe global marketing intelligence platform.\n\nSee jobs Follow\n* View all 364 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nFunnel is the leading marketing intelligence platform for marketing and data teams. It brings all their marketing data together and puts it to work, from reporting and AI agents to marketing mix modeling (MMM). Funnel Data Hub collects, stores and prepares dependable data from 600+ sources, with consistent definitions and complete history. It delivers that data wherever teams need it, including BI tools and data warehouses. Funnel Measure builds on that data with MMM, incrementality testing and budget optimization. Reporting and measurement run on the same data, with numbers teams can trace back to the source.\n\n...\n\n* Primary\nKlarabergsgatan 23\nStockholm, Stockholm County 111 21, SE\nGet directions\n* 175 Federal Street\nBoston, Massachusetts 02110, US\nGet directions\n* 2 Windmill Lane\nDublin, County Dublin, IE\nGet directions\n* London, GB\nGet directions\n* 300 Barangaroo Av\nUnit 87 Level 24 Tower 3\nBarangaroo, New South Wales 2000, AU\nGet directions\nShow more locations Show fewer locations\n\nEmployees at Funnel\n\n* ### Fredrik Skantze\n* ### Cecilia Borg\n* ### Björn Ekengren\n* ### Per Made\nSee all employees\n\nUpdates\n\n* \nFunnel\n74,550 followers\n1d\n* Report this post\nThe results look great and everyone’s celebrating 🎉 But what happens when someone discovers the numbers aren’t quite right? Our latest Marketing Intelligence Research explores why marketers sometimes hesitate to challenge misleading data, even when they know something is wrong. Read the full report 🔗 lnkd.in/ew_RCuFr\n…more\n8\nLike Comment Share\n* \nFunnel\n74,550 followers\n2d"
+    ]
+   },
+   {
+    "url": "https://funnel.io/about",
+    "title": "About Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "aboutus_funnelers_pictures copy\n\nWe are Funnel Funnel is the leading marketing intelligence platform for marketing and data teams. Since its founding in 2014, Funnel has grown to more than 300 employees across offices in Stockholm, Boston, Hamburg and Sydney. Today it serves more than 3,000 mid-market and enterprise businesses around the globe.\n\nVertical---2026TOP100-GLOBAL 3years\n\nrocket-00966C\n\n$100 Million+\n\nRaised in total financing\npeople-00966C\n\n300+\n\nteam members across 4 offices\ngrid-00966C\n\n200 Billion+\n\nrows of data exported each day\nlightning-00966C\n\n99.99%\n\naverage uptime over the past year\n\nLoved by marketers worldwide\n\n* MarketingAnalytics_Leader_Small-Business_Leader\n\n...\n\nThe product Marketing teams have more data than ever. The hard part is knowing which numbers to trust.\n\nFunnel brings all your marketing data together and puts it to work, from reporting and AI agents to marketing mix modeling (MMM). Data Hub collects and prepares dependable data from 600+ sources. Measure builds on it with MMM, incrementality testing and budget optimization.\nMarketing data you can depend on, available wherever your business needs it.\nRead more\nmarketing-connectors\n\nFunnel in the media\n\nJanuary 20, 2026\n\nIPA Bellwether: The brands winning right now aren’t relying on the same marketing mix they’ve always used\n\nArrow icon\nJanuary 15, 2026"
+    ]
+   },
+   {
+    "url": "https://jobs.funnel.io/",
+    "title": "\n      Life and career at Funnel - Funnel\n    ",
+    "excerpts": [
+     "At Funnel, we're dedicated to not just building, but also delivering a product that amazes our customers. We believe that collaboration amongst diverse minds isn’t just more enjoyable — it’s crucial for effective innovation. If you thrive in an environment that values experimentation, learning, and continuous improvement, then Funnel is the place for you 💥\nWe recognize the importance of face-to-face interactions in driving innovation and solving problems. At Funnel, you'll spend at least four days a week in one of our offices, collaborating directly with your team 🌟\n\nCurrent job openings\n\n* Product Engineer - AI Product Experience Stockholm, Sweden\nAll jobs\n\nDepartments\n\n* Development, Product & Design\n* Revenue\n* Customer Experience\nAll Departments\n\nLocations\n\n* Stockholm, Sweden\n* Hamburg, Germany\n* Boston, Massachusetts, United States\nAll locations\n\n...\n\n* Still Learning, Still Listening: Jenny’s Three Years at Funnel\nWhat happens when you mix a love for problem-solving with deep product knowledge? You get...\nSelect location Stockholm, Sweden Boston, Massachusetts, United States Dublin, Ireland Hamburg, Germany Sydney, Australia\n\nAbout Funnel\n\nFunnel is the marketing data foundation for organizations that need dependable marketing data everywhere decisions are made. We give marketing and data teams one trusted layer for collecting, storing, preparing, and sharing marketing data across reporting, dashboards, data warehouses, measurement, BI, AI agents, and the tools teams already use, so every report, model, and decision starts from data they can trust.\nFounded in 2014, Funnel passed $70M in ARR in 2026 and is trusted by 3,000+ customers. Funnel now powers around 12% of global digital ad spend. We are a global team of 300+ employees across four offices: our Stockholm headquarters plus Boston, Sydney, and Hamburg.\nFounded in 2014\nCo-workers 300+\n\nCareer site\n\n* Start\n* Departments\n* Jobs\n* Locations\n* People at Funnel\n* Blog\n* Our Recruitment Process\n* Data & privacy\n* Manage cookies\n\nLocations\n\n* Stockholm, Sweden\n* Dublin, Ireland\n* Boston, Massachusetts, United States\n* London, England\n* Sydney, Australia\n* Hamburg, Germany\n\nDepartments\n\n* Business Operations\n* Revenue\n* Customer Experience\n* Development, Product & Design\n* People Experience\n* Marketing\nfunnel.io/\nLinkedIn Instagram\nEmployee login\nCandidate Connect login\n\nAlready working at Funnel?\n\nLet’s recruit together and find your next colleague.\nLog in\nCareer site by Teamtailor"
+    ]
+   },
+   {
+    "url": "https://funnel.io/company/",
+    "title": "About | We help marketers be truly data driven | Funnel",
+    "excerpts": [
+     "We are Funnel We are on a mission to empower marketers to make truly data-driven decisions so they can achieve their marketing goals.\n\nFunnel is an internationally operating company with a software as a service product for marketers and data teams. Since its founding in 2014, the Funnel team has grown to more than 300 employees across offices in Stockholm, Boston, Dublin, London, and Sydney. Funnel now serves more than 2000 businesses around the globe, helping them work smarter with data.\n\n$100 Million+\n\nRaised in pre-IPO financing\n\n300+\n\nteam members across 4 offices\n\n200 Billion+\n\nrows of data exported each day\n\n99.99%\n\naverage uptime over the past year\n\nLoved by marketers worldwide\n\nThe product Funnel is the leading Marketing Intelligence platform designed to empower marketers by simplifying the process of collecting, analyzing, and utilizing marketing data. Funnel's innovative approach and robust features help marketing teams make data-driven decisions with confidence.\n\nFunnel's primary goal is to provide an unparalleled marketing intelligence solution.\nRead more\n\nFunnel in the media\n\nJune 26, 2024\n\nMarketing Intelligence platform Funnel acquires measurement firm Adtriba\n\nJanuary 11, 2024\n\nBuilding a global SaaS company with Funnel CEO Fredrik Skantze\n\nSeptember 20, 2023"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/162844-84",
+    "title": "Funnel 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Funnel Comparisons\n\nDescription\nPrimary Industry\nHQ Location\nEmployees\nTotal Raised\nPost Valuation\nLast Financing Details\nFunnel\nDeveloper of marketing data software designed to assist in gathering and mapping advertising performance data. The compa\nBusiness/Productivity Software\nStockholm, Sweden\n300 As of 2026\nlogo\nKing of Prussia, PA\nlogo\nHelsinki, Finland\nAdd Comparison\nPitchBook’s comparison feature gives you a side-by-side look at key metrics for similar companies. Personalize which data points you want to see and create visualizations instantly.\nRequest a free trial"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/funnel/__0_6sMY6iR9fZx6MzBxQHZBU6FTptvILWPxRhQkAWDVU",
+    "title": "Funnel - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website funnel.io\nSocial X\nEmail ID *****@funnel.io\nPhone Number +1 **********\nKey Metrics\nFounded Year\n2014\nLocation\nStockholm, Sweden\nStage\nSeries C\nTotal Funding\n$131M in 5 rounds\nLatest Funding Round\nConventional Debt, Jan 28, 2026, $*****\nInvestors\nBalderton Capital & 11 more\nRanked\n3 rd among 839 active competitors\nEmployee Count\n387 as on Sep 30, 2026\nInvestment & Acquisitions\nAdTriba\nSimilar Companies\nAgillic & 1060 more\nView Funnel's full profile"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/funnel-1",
+    "title": "Funnel — Colt company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nFunnel Overview Knowledge graph Open roles Investors Talent Market sentiment\nProfiles / Companies / Funnel\nFunnel logo F\nCOMPANY PROFILE\n\nFunnel\n\nRequest full access →\nDesigns and develops software/platforms that help marketers automate their data collection for reporting and analysis\nStockholm, Sweden Founded 2014 Marketing\n\nAbout Funnel\n\nFunnel.io is a data analytics and reporting platform that serves as a centralized hub for marketing data. The company primarily serves modern, data-driven marketers, providing them with a comprehensive tool to manage, analyze, and share their marketing data. The platform operates in the data analytics market, which is a rapidly growing sector due to the increasing importance of data-driven decision making in business.\nThe business model of Funnel.io is based on providing a subscription-based service. Customers pay a recurring fee to access the platform and its features, which include data collection from various marketing sources, secure data storage, data transformation for analysis, and data sharing capabilities. The company prides itself on its user-friendly interface, which requires no coding skills, and its extensive collection of marketing connectors, boasting over 500 connections.\nFunnel.io generates revenue through its subscription fees. The pricing is transparent and straightforward, with no hidden costs. The company also offers expert support and a fast onboarding process, reducing the time and effort required by customers to start using the platform. This customer-centric approach has earned Funnel.io the trust of over 2000 customers worldwide.\nMore Less + Source: Dealroom company data\nLocal ecosystem ↗\nRevenue $50–100M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $100–500M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Funnel and the history behind them.\nRevenue Revenue 2020–2025\nSee revenue and margins Book a demo\nWorkforce by country 15 countries\n\n...\n\nKnowledge graph\n\nFounder mafias, market maps, lists and research connected to this company by Dealroom\nMarket map Creator Economy companies Market map AI CRMs Market map Next-Generation Sales Prospecting AI Landscape Jun 24, 2026\n\nOpen roles\n\nSenior Software Engineer Engineering · Stockholm ↗ Account Executive Sales · Stockholm ↗ Product Manager Product · Stockholm ↗ Data Scientist Data · Stockholm ↗ Customer Success Manager Customer success · Stockholm ↗ Head of Marketing Marketing · Stockholm ↗ Track hiring at Funnel Open roles, team growth and hiring by function Book a demo →\nLooking for a job? The startup jobs board lists open roles. Startups hiring now →\n\n...\n\nInvestors\n\n11 investors on the cap table\nFrom Dealroom's funding and investor records, grouped by the round each investor first entered.\n\nSeed 1 investor entered at this stage\n\n* Industrifonden\n\nSeries A 5 investors entered at this stage\n\n* Balderton Capital\n* Zobito\n* Oxx\n* Eight Roads Ventures\n* Kreos Capital\n\nSeries B and later 5 investors entered at this stage\n\n* AP4\n* Stena Sessan\n* F-Prime\n* HSBC Innovation Banking\n* Hercules Capital\n\nTalent\n\n🔒 Book a demo to see the people →\nEmployees mapped 409 incl. 11 AI specialists\nFounders 81 Hidden — book a demo /100 quality score\nKey operators 8 quality 71 Hidden — book a demo /100\nPotential founders 7 Hidden — book a demo likely future founders\nStartup mafia 5 Hidden — book a demo alumni-founded startups\nTalent movements 60 Hidden — book a demo in · 36 Hidden — book a demo out past 12 months\nSource: Dealroom Talent Intelligence.\n\nSee Funnel on the full Dealroom platform"
+    ]
+   }
+  ],
+  "decision_id": "decisions_ef812f80b9674d846c122034c417896c"
+ }
+}

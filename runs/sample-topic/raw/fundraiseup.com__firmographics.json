@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Fundraise Up",
+  "website": "https://fundraiseup.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fundraise Up",
+   "website": "https://fundraiseup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.617,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9991115954674897,
+     "canada": 5.891891469622931e-05,
+     "united_kingdom": 3.2146217290277616e-05,
+     "germany": 1.8767449714915198e-05,
+     "france": 1.200411886203277e-05,
+     "netherlands": 1.677705075074734e-05,
+     "israel": 0.0003243564348364448,
+     "india": 1.958021392685363e-05,
+     "australia": 1.2989001484815553e-05,
+     "singapore": 1.2952918010481487e-05,
+     "other": 0.00019923288860440122,
+     "unknown": 0.00018067932433294567
+    },
+    "confidence": 0.9990308314190797
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0011075784910387115,
+     "51_200": 0.0725158583355154,
+     "201_1000": 0.7911443281232741,
+     "1001_plus": 0.0009482185162743058,
+     "unknown": 0.1342840165338974
+    },
+    "confidence": 0.7389304101540924
+   }
+  },
+  "usage": {
+   "input_tokens": 5884,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fundraiseup.com/about",
+    "title": "About Fundraise Up | Fundraise Up",
+    "excerpts": [
+     "description: Fundraise Up proudly serves good causes everywhere from our home in Brooklyn, New York by providing the best online donation experience for your donors. title: About Fundraise Up | Fundraise Up image: ucarecdn.com/67094b9c-42ad-457f-a04d-488c36a6a5e2/about-og-image.png\n\nUnlocking the world’s generosity potential\n\nWe’re a technology company unlocking the world’s generosity potential by optimizing how people give.\n2017\nfounded\nStory\n\nWhy we exist\n\nNonprofits deserve better technology.\nThis was the premise under which we launched in 2017. We’d encountered one too many donation forms that proved to be exercises in mental gymnastics rather than easy ways to give.\nSo we introduced nonprofits to the checkout, a technology typically used on e-commerce websites to increase sales conversion.\nWe hypothesized that the for-profit practices driving sales growth at retailers would similarly lead to greater giving for nonprofits. It was the right call.\n Today, nonprofits across the globe use Fundraise Up to improve the donor experience and increase revenue. The extra support means more help for the world’s greatest needs. And that’s what keeps us going.\n<Story>\n3,500+\nnonprofits using Fundraise Up\nMission\n\nWhat we do\n\nEverybody has an ability and willingness to give — we call it their generosity potential. Our mission is to unlock this potential by optimizing how people give.\nWe accomplish this through our donation platform. It helps nonprofits engage more supporters and grow revenue by providing easy ways to increase conversion, enable modern payment methods, and personalize the giving experience for every donor.\n<Mission>\n<Mission>\n350+\nteam members around the world\npeople\n\nLeadership\n\nTasked with seeing the future and making smart moves, our leadership team guides us toward new ways of unlocking the world’s generosity potential.\n<Peter - Co-founder & CEO>\nPeter\nCo-founder & CEO\n<Anton - Co-founder>\nAnton\nCo-founder\n<Yuriy - Co-founder>\nYuriy\nCo-founder\n<Anna - CFO>\nAnna\nCFO\n<Ahmed - CRO>\nAhmed\nCRO\n<Brandon - CPO>\nBrandon\nCPO\n<Allison - CHRO>\nAllison\nCHRO\n<Igor - CTO>\nIgor\nCTO\nNYC\nBrooklyn, New York\nHeadquarters\n\nWhere we work\n\nBuilt and based in Brooklyn, New York, Fundraise Up is a true NYC startup.\nNow headquartered at Industry City , a sprawling campus of manufacturers, artisans, and technology companies like Fundraise Up, we collaborate in a space that connects our local, remote, and international teams.\nIn the neighborhood? Stop by for a visit. There’s lots to see and the drinks are on us.\n<Industry City headquarters>\n\nFAQ\n\nWhen was Fundraise Up founded?\nFundraise Up was founded in 2017.\nWho uses Fundraise Up?\nFundraise Up is used by 3,500+ nonprofits worldwide, including organizations across international relief, animal welfare, environment, education, and faith-based fundraising.\nIs Fundraise Up a CRM?\nNo. Fundraise Up is a donation and fundraising platform, not a CRM. It’s built to integrate with the CRM you already use, syncing donation data automatically rather than replacing your system of record.\nWhere is Fundraise Up based?\nFundraise Up is headquartered in Brooklyn, New York, with team members working locally, remotely, and internationally.\n\nHelp unlock the world’s generosity potential\n\nWe’re a technology company unlocking the world’s generosity potential by optimizing how people give.\nJoin the Fundraise Up team\n[{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"@id\":\"fundraiseup.com/#organization\",\"url\":\"fundraiseup.com/\",\"name\":\"Fundraise Up\",\"legalName\":\"Fundraise Up, Inc.\",\"foundingDate\":\"2017\",\"description\":\"Fundraise Up is a donation platform that helps nonprofits increase online revenue with AI-optimized donor experiences, advanced payment options, and deep analytics.\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"fundraiseup.com/apple-touch-icon.png\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"219 36th Street, Unit 4, Suite A100\",\"addressLocality\":\"Brooklyn\",\"addressRegion\":\"NY\",\"postalCode\":\"11232-2403\",\"addressCountry\":\"US\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"support@fundraiseup.com\",\"availableLanguage\":"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/13633982",
+    "title": "Fundraise Up | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nFundraise Up’s cover photo\n\nFundraise Up\n\nSoftware Development\n\nBrooklyn, New York 72,268 followers\n\nUnlocking the world's generosity potential\n\nSee jobs Follow\n* View all 398 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nFundraise Up is a technology company unlocking the world’s generosity potential by optimizing the way people give. Our donation platform helps nonprofits engage more supporters and grow revenue by providing easy ways to increase conversion, enable modern payment methods, and personalize the giving experience for every donor. Fundraise Up is the partner of choice for UNICEF USA, The Salvation Army UK, American Heart Association, and other impactful organizations across the globe. For more information, visit fundraiseup.com.\nWebsite fundraiseup.com/\nExternal link for Fundraise Up\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Brooklyn, New York\nType Privately Held\nFounded 2017\nSpecialties Fundraising, Donation, Non-profits, Technology, Widget, Artificial Intelligence, Machine Learning, Donor Retention, Recurring Giving, P2P Fundraising, Donation Optimization, and Online Giving\n\nProducts\n\nFundraise Up\n\nFundraise Up\n\nFundraising Software\n\nFundraise Up is an online donation platform that helps nonprofits engage more supporters and grow revenue by providing easy ways to increase conversion, enable modern payment methods, and personalize the giving experience for every donor.\n\nEmployees at Fundraise Up\n\n* ### Melina Garda\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 398 employees at Fundraise Up\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n219 36th St\nSuite A100\nBrooklyn, New York 11232, US\nGet directions\n\nUpdates\n\n* \nFundraise Up\n72,268 followers\n1d\n* Report this post\nWhy does a donor give $50 through a DAF but only $20 on a credit card? Rupert Schutz, Senior Director of Digital Operations at Boys & Girls Clubs of America, tested DAFpay directly on their donation forms."
+    ]
+   },
+   {
+    "url": "https://kg.linkedin.com/company/fundraiseup?trk=public_profile_topcard-current-company",
+    "title": "Fundraise Up | LinkedIn",
+    "excerpts": [
+     "Fundraise Up\n\nSoftware Development\n\nBrooklyn, New York66,463 followers\n\nUnlocking the world's generosity potential\n\nSee jobs Follow\n* Discover all 341 employees\n* Report this company\n\nAbout us\n\nFundraise Up is a technology company unlocking the world’s generosity potential by optimizing the way people give. Our donation platform helps nonprofits engage more supporters and grow revenue by providing easy ways to increase conversion, enable modern payment methods, and personalize the giving experience for every donor. Fundraise Up is the partner of choice for UNICEF USA, The Salvation Army UK, American Heart Association, and other impactful organizations across the globe. For more information, visit fundraiseup.com.\nWebsite fundraiseup.com/\nExternal link for Fundraise Up\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Brooklyn, New York\nType Privately Held\nFounded 2017\nSpecialties Fundraising, Donation, Non-profits, Technology, Widget, Artificial Intelligence, Machine Learning, Donor Retention, Recurring Giving, P2P Fundraising, Donation Optimization, and Online Giving\n\nProducts\n\nFundraise Up\n\nFundraise Up\n\nFundraising Software\n\nFundraise Up is an online donation platform that helps nonprofits engage more supporters and grow revenue by providing easy ways to increase conversion, enable modern payment methods, and personalize the giving experience for every donor.\n\nLocations\n\n* Primary\n219 36th St\nSuite A100\nBrooklyn, New York 11232, US\nGet directions\n\nEmployees at Fundraise Up\n\n* ### Melina Garda\n* ### Ajay Chidrawar\n* ### Sean Staggs\n* ### Julie (Hanson) Snyder\nSee all employees\n\nUpdates\n\n* \nFundraise Up\n66,463 followers\n16h\n* Report this post\nNow that Ramadan’s here, make it easy for donors to give! 💡 With our Zakat calculator, donors can calculate with clarity. Our recent blog post breaks down how it can be used to build stronger connections, starting this Ramadan: hubs.ly/Q047cb4j0 #Ramadan #Zakat #Nonprofit #Fundraising\n6\nLike Comment Share\n* \nFundraise Up\n66,463 followers\n1d Edited"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/contact-us",
+    "title": "Contact Us | Fundraise Up",
+    "excerpts": [
+     "description: Get in touch with Fundraise Up for demo requests, support, or partnership opportunities. All our contact details are available on one page title: Contact Us | Fundraise Up image: ucarecdn.com/1fb4c384-ef03-4f41-b863-122d15f4eb43/contact-us-og-image.png\n\nContact us\n\nLet’s connect\n\nHave a question or want to know more about us? Reach out anytime.\n\nContact sales\n\nWant to start? We’d love to hear from you.\nTalk to an expert\n\nSupport\n\nHelp to optimize your fundraising with Fundraise Up\nGet support\n\nPartner program\n\nGrow your business and increase revenue\nExplore the partner program\n\nOffice\n\n219 36th Street Unit 4, Suite A100, 11232‑2403 Brooklyn, USA\n\nCareers\n\nJoin Fundraise Up\n\nSocial\n\nFacebook · X · LinkedIn\n[{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"@id\":\"fundraiseup.com/#organization\",\"url\":\"fundraiseup.com/\",\"name\":\"Fundraise Up\",\"legalName\":\"Fundraise Up, Inc.\",\"foundingDate\":\"2017\",\"description\":\"Fundraise Up is a donation platform that helps nonprofits increase online revenue with AI-optimized donor experiences, advanced payment options, and deep analytics.\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"fundraiseup.com/apple-touch-icon.png\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"219 36th Street, Unit 4, Suite A100\",\"addressLocality\":\"Brooklyn\",\"addressRegion\":\"NY\",\"postalCode\":\"11232-2403\",\"addressCountry\":\"US\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"support@fundraiseup.com\",\"availableLanguage\":"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435640-33",
+    "title": "Fundraise Up 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Fundraise Up Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2017\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 180\nEmployees\n\n* Latest Deal Type\n\n* PE Growth\n\n* Financing Rounds\n\n* 7\n\nFundraise Up General Information\n\nDescription\n\nDeveloper of an online fundraising platform designed to replace traditional website donation forms with modern technology. The company's platform creates an innovative artificial intelligence-powered donor-centric widget that removes friction from the donation process, enabling non-profit organizations to raise donations in a simplified manner."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/fundraise-up/employees",
+    "title": "Fundraise Up Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "1. Companies\n3. Fundraise Up, Inc.\n5. Employees\n\nHow many employees work at Fundraise Up?\n\nFundraise Up, Inc. has approximately490 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Fundraise Up’s total headcount has grown145.7% from 200 employees in 2023 to 490 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\nIs Fundraise Up hiring right now?\n\nYes, Fundraise Up isactively hiring. Fundraise Up had274 active job postings in 2026, a 118.6% increase from 2025— see job openings & hiring trends .\n\nAbout Fundraise Up’s Workforce\n\nFundraise Up, Inc. is a Digital Commerce Services company that employs 490 people worldwide as of March 2026. It is the 7th-largest by headcount among its peers . Founded in 2017, the company is headquartered in Brooklyn, New York.\nFundraise Up's workforce has grown 145.7% from 2023 to 2026, up 2.2% year over year in 2026. Its workforce is concentrated most in North America ( 48.3% ), followed by Southern Europe ( 21.1% ) and Central and Western Asia ( 9.0% ).\nFundraise Up's functional groups are Finance and Operations ( 47.1% ), Engineering ( 31.6% ), and Sales and Marketing ( 21.3% ), with Finance and Operations growing fastest (up 9.6% ). The average salary is $86,689, ranging from a median of $121,000 in North America to $14,000 in Central and Western Asia, down 3.4% year over year in 2026.\nFundraise Up's active job postings rose 118.6% in 2026 to 274 , with new postings per month climbing from 19 in 2023 to 131 in 2026. Overall employee sentiment is negative and declining.\nSourced from Revelio Labs workforce data.\nHeadquarters Brooklyn, New York\nFounded 2017\nIndustry Digital Commerce Services\nEmployees 490\nYoY +2.2% (+109)\nAs of March 2026\n\nFundraise Up workforce metrics\n\nHeadcount 490 ▲2.2% YoY\nAvg. Salary $86.7k ▼3.4% YoY\nGrowth Rate 2.2% ▲5.1pts YoY\nTenure 0.0yr Unlock Metrics\nHiring Rate 00.0% Unlock Metrics\nAttrition Rate 00.0% Unlock Metrics\nUnlock hiring rate, attrition rate, and 12 additional workforce metrics for Fundraise Up. Compare to peers, export the dataset, and access the full quarterly history.\nUnlock Metrics\n\nFundraise Up Annual Employee Count (2023-2026)\n\nInteractive chart of Fundraise Up annual worldwide employee count from 2023 to 2026.\n* Fundraise Up had 490 employees in 2026, a 2.2% increase (+109) from 2025.\n* Fundraise Up had 469 employees in 2025, a 1.9% increase (+110) from 2024.\n* Fundraise Up had 359 employees in 2024, a 1.6% increase (+130) from 2023.\n* Fundraise Up had 229 employees in 2023, a 4.2% increase (+70) from 2022.\nFundraise Up's total workforce has grown from 200 employees in 2023 to 490 in 2026.\n\nFundraise Up, Inc. quarterly employee count\n\n* Year | Qtr | Employees | YoY Change | YoY %\n* 2026 | Q1 | 490 | +109 | +2.2%\n* 2025 | Q4 | 469 | +110 | +1.9%\n* 2025 | Q3 | 444 | +132 | +3.5%\n* 2025 | Q2 | 399 | +108 | +0.4%\n* 2025 | Q1 | 381 | +104 | -2.9%\n* 2024 | Q4 | 359 | +130 | +1.6%\n* 2024 | Q3 | 312 | +99 | -0.9%\n* 2024 | Q2 | 291 | +91 | +3.8%\n* 2024 | Q1 | 277 | +101 | +6.6%\n* 2023 | Q4 | 229 | +70 | +4.2%\n* 2023 | Q3 | 213 | +61 | +6.6%\n* 2023 | Q2 | 200 | +52 | +5.0%\nSee Fundraise Up's complete headcount history, including quarterly breakdowns.\nGet the Data\n\nFundraise Up Employee Count by Region (2026)\n\nNorth America accounts for the largest share of Fundraise Up's global workforce with approximately 48% of total employees, followed by Southern Europe and Central and Western Asia.\n\nFundraise Up employees by region\n\n...\n\nFrequently Asked Questions About Fundraise Up\n\nHow fast is Fundraise Up growing? In 2026, Fundraise Up's headcount grew 2.2% to 490 employees, up from 381 in 2025. See the full headcount history\nWhere are Fundraise Up employees located? Most Fundraise Up employees are based in North America ( 48.3% of headcount), followed by Southern Europe and Central and Western Asia."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/fundraise-up",
+    "title": "Fundraise Up | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nFundraise Up logo\n\nFundraise Up\n\n349 people · 0 jobs\nFollow\nFundraise Up empowers non-profits to raise donations by supplying them with a powerful AI-powered donor-centric widget that removes friction from the donation process.\nIndustries\nFunding Platform\nHeadquarters\nNY, United States\nEmployees\n51-200\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nPeter Byrnes\nCo-Founder & CEO 172\nPeter Byrnes\nCollapse\nAjay Chidrawar\nChief Customer Officer 2\nAnton Isaykin\nCo-Founder 70\nSergei Dokukin\nVP Of Design 10\nYuriy Smirnov\nCo-Founder 0\nAnna Daher\nChief Financial Officer 2\nJamie Mueller\nVice President, Partnerships 28\nAL\nAllison Griggs Lee\nChief People Officer 11\nRob Haber\nVP Of Customer Success 23\nEM\nElena M.\nGeneral Counsel 0\nAN\nAhmed Naiem\nChief Revenue Officer (CRO) 14\nRachel Zimpleman\nManager of Executive Operations 1"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/fundraise-up/__DJTTauY97XY5Lv5vJeKCrEoLofvFa2Luh1MUnZAhXgw",
+    "title": "Fundraise Up - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website fundraiseup.com\nSocial X Facebook\nEmail ID *****@fundraiseup.com\nRegistered Address 114 8Th Street, Brooklyn, NY\nKey Metrics\nFounded Year\n2017\nLocation\nNew York City, United States\nStage\nSeries B\nTotal Funding\n$82M in 2 rounds\nLatest Funding Round\nSeries B, Dec 23, 2024, $*****\nInvestors\nSummit Partners & 2 more\nRanked\n17 th among 547 active competitors\nAnnual Revenue\n$0 - $1M as on Dec 31, 2019\nEmployee Count\n377 as on Jul 31, 2026\nSimilar Companies\nSnap Raise & 755 more\nView Fundraise Up's full profile"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/fundraiseup/__DJTTauY97XY5Lv5vJeKCrEoLofvFa2Luh1MUnZAhXgw",
+    "title": "Fundraise Up - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website fundraiseup.com\nSocial X Facebook\nEmail ID *****@fundraiseup.com\nRegistered Address 114 8Th Street, Brooklyn, NY\nKey Metrics\nFounded Year\n2017\nLocation\nNew York City, United States\nStage\nSeries B\nTotal Funding\n$82M in 2 rounds\nLatest Funding Round\nSeries B, Dec 23, 2024, $*****\nInvestors\nSummit Partners & 2 more\nRanked\n17 th among 586 active competitors\nAnnual Revenue\n$148K as on Dec 31, 2019\nEmployee Count\n364 as on May 31, 2026\nSimilar Companies\nSnap Raise & 796 more\nView Fundraise Up's full profile"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/fundraise-up",
+    "title": "Fundraise Up — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Fundraise Up\n\nFundraise Up\n\nFundraise Up is an artificial intelligence company in New York, United States, founded in 2020. It has raised $121.6M across 4 rounds, most recently a $70.0M Growth Equity in January 2025.\nThe nonprofit digital fundraising platform for online giving\nFollow\nSave\nShare Claim or update this profile Report data issue\nArtificial Intelligence SaaS\nHeadquarters New York, New York\nEmployees 51–200\nFounded 2020\nBusiness Model B2B\nWebsite fundraiseup.com\nTotal Funding $121.6M\nLast Round $70.0M Growth Equity Jan 2025\nRounds 4\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nIndexed holds 4 funding rounds and 3 investors for this company. The full record is free with an account or through the API .\n\nAbout\n\nFundraise Up is a donation platform that helps nonprofits engage more supporters and grow revenue by optimizing donor conversion. Founded in 2017, the company applies e-commerce checkout techniques to online giving, enabling modern payment methods and personalized donor experiences. Over 3,500 nonprofits globally use the platform.\nSummary\nIt lists 51–200 employees. It has raised $121.6M in total across 4 rounds, most recently a $70.0M Growth Equity round in Jan 2025. Investors include Summit Partners, Telescope Partners and Splash Capital.\nLinkedIn X (Twitter)"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b3d304c67c9963f1eae632dd76634c41"
+ }
+}

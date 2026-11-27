@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Octopus Deploy",
+  "website": "https://octopus.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Octopus Deploy",
+   "website": "https://octopus.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.502,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996641060862822
+   }
+  },
+  "usage": {
+   "input_tokens": 4339,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.octopus.com/",
+    "title": "Trust Center - Octopus Deploy",
+    "excerpts": [
+     "Octopus Deploy logo Opens in new tab\n| Trust Center\nRequest access\n\nOctopus Deploy\n\nWelcome to the Octopus Deploy Trust Center! We are committed to providing you with world class standards of security & data privacy for all your deployment and continuous delivery needs.\nYou can explore our frequently asked questions Opens in new tab , request access to comprehensive security documentation, and gain a clear understanding of how we safeguard your data Opens in new tab .\nAdditionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives, just click the bell in the upper right corner of this screen to do so.\ncompliance@octopus.com\nPrivacy Policy\nFilter by\nSubprocessor Types\nOverview Resources Controls Subprocessors FAQ Updates Media\n\nCompliance\n\nISO 27001:2022\nSOC 2\nSOC 3\nGDPR\nCCPA\nPCI DSS - SAQ A-EP\nDigital Operational Resilience Act\nNIS 2 Directive\nUS Data Privacy\n\nResources\n\nView all\n\nCertifications - Octopus Deploy\n\n2026 - SOC2 Type II - Octopus Deploy & Codefresh\n2024-2027 - ISO/IEC 27001:2022 Certificate of Registration - Octopus Deploy\n2025 SOC 3 Report - Octopus and Codefresh\nPCI DSS SAQ A Attestation\nView 1 more\n\nPenetration Tests - Octopus Deploy\n\n2024 Octopus Deploy Github Web Application Pen. Test Report\n2025 Octopus Deploy Penetration Test Report\nOffensive Security Assessment Report Octopus - Connection Agent Solution Report\n\nCertifications - Codefresh\n\n2026 - SOC2 Type II - Codefresh & Octopus Deploy\n\nPenetration Tests - Codefresh\n\n2024 Codefresh Pen. Testing Report\n2025 Codefresh Penetration Test\n\nPolicies - Octopus & Codefresh"
+    ]
+   },
+   {
+    "url": "https://octopus.com/company/trust",
+    "title": "Trust Center - Security and Legal information from Octopus Deploy - Octopus Deploy",
+    "excerpts": [
+     "Translate with Google\nTrust\n\nHow we earn your trust\n\nThousands of DevOps teams trust Octopus to automate their deployments and operational tasks.\nTrust Center\n\nThe security and privacy of our customers' personal, company, and intellectual property data, are top priorities at Octopus. We're dedicated to maintaining and continuously improving our security and compliance programs.\n\nEnterprise compliant\n\nWe undergo regular third-party audits and technical assessments of our data security to ensure privacy and safety. Our security credentials include:\n* ISO 27001:2022 ( Download our ISO 270001 certificate )\n* SOC 2 Type II ( View or request access to our SOC 2 Type II confirmation )\n* SOC 3 report ( View or request access to our SOC 3 report )\nWe also provide a CSA Consensus Assessment Initiative Questionnaire (CAIQ) lite , which is a convenient, standards-based, mechanism for aligning different compliance frameworks with our own.\nWe comply with applicable legal and regulatory requirements in relation to handling personal data such as GDPR and CCPA. See our Privacy Policy and our GDPR disclosures for more information, or refer to our Data Processing Agreement .\nEmail our compliance team for more information about our commitment to the above standards.\n\nProactive platform security\n\nWe perform ongoing security testing, including:\n* Vulnerability scanning\n* Penetration testing\n* External testing via our Bugcrowd bug bounty program\nEvery year Octopus undergoes a security review conducted by a third-party company. Request access to our penetration test report to find out more.\nWe also tell you about problems as soon as we know about them, with real-time status updates .\nSee our trust report for a comprehensive, real-time look at our security controls, policies, and compliance reports.\n\nSecurity operations\n\nOur Security Operations, Product, Engineering, IT Operations & Compliance teams, build security into all our processes.\nOur secure, industry-standard development practices help prevent security threats.\nSoc 2 certification logo SOC3 icon ISO 27001 badge White GDRP text on a blue circle with 12 yellow stars\nProduct Security\n\nSecure by design\n\nData encryption\n\nWe already encrypt data we believe is sensitive, but you can encrypt any variables you want to protect.\n\nSecure comms\n\nOctopus communicates with deployment targets using transport encryption and tamper-proofing techniques.\n\nSimpler auditing\n\nCreate a culture of team trust and accountability. Every action is traceable in Octopus's extensive audit logs.\n\nAccess control\n\nSet controls for different teams in your organization with single-sign-on (SSO) and role-based access control (RBAC).\nOctopus audit UI screen\n\nSecurity admin controls\n\nVerify team members and control who can do what in Octopus.\nThe tools include:\n* Identity and access control\n* HTTP security controls\n* Single sign-on (SSO)\n* IT service management (ITSM) integrations for enterprise customers\nLearn more about product security\nIntegrations\n\n...\n\n* Export Control Classification Number (ECCN): EAR99 (no CCATS number)\n* We're a resident of Australia for income tax purposes. See our 2024 certificate , 2025 certificate and 2026 certificate.\n* Airwallex Bank account verification letter .\n\nFor more information\n\nEmail us for more information about our security credentials and the security features of our product."
+    ]
+   },
+   {
+    "url": "https://trust.octopus.com/updates",
+    "title": "Trust Center - Octopus Deploy",
+    "excerpts": [
+     "Octopus Deploy logo Opens in new tab\n| Trust Center\nRequest access\n\nOctopus Deploy\n\nWelcome to the Octopus Deploy Trust Center! We are committed to providing you with world class standards of security & data privacy for all your deployment and continuous delivery needs.\nYou can explore our frequently asked questions Opens in new tab , request access to comprehensive security documentation, and gain a clear understanding of how we safeguard your data Opens in new tab .\nAdditionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives, just click the bell in the upper right corner of this screen to do so.\ncompliance@octopus.com\nPrivacy Policy\nFilter by\nSubprocessor Types\nOverview Resources Controls Subprocessors FAQ Updates Media\n\n...\n\n* Compliance\n\nNew SOC2 Type II & ISO Report Available for Octopus & Codefresh customers\n\nPublished April 2, 2026\nWe are pleased to share that our latest SOC 2 Type II report is now available for download.\nThis report is scoped to include both Octopus Deploy and Octopus Cloud, as well as the Codefresh products, making it useful for all our customers when checking our security posture against this standard. The audit period for this report is from February 1, 2025, to January 31, 2026, and we plan to commence our next SOC2 audit in January 2027.\nISO Certification: Our current ISO 27001 attestation is updated and covers our core infrastructure and product suites.\nYou can request access to both attestations in our Resources section Opens in new tab\nHappy deployments!!\n* Read more Read more about New SOC2 Type II & ISO Report Available for Octopus & Codefresh customers\n* Compliance\n\n2025 Pen Test Report Available\n\nPublished March 10, 2026\n* Our 2025 Pen Test Report is now available. If you already have access to the Trust Center, you can download the report without signing an additional NDA. If you haven't completed an NDA, you will be asked to fill one out before requesting access to the report.\n* General"
+    ]
+   },
+   {
+    "url": "https://octopus.com/security",
+    "title": "Security  | Documentation and Support",
+    "excerpts": [
+     "2. Security\n\nSecurity\n\nWe pride ourselves on making Octopus Deploy a secure product. The security and integrity of your Octopus Deploy installation is the result of a partnership between us as the software vendor, and you as the host and administrators of your installation.\nThis section provides information about the responsibility we take to provide a secure software product, and considerations for you as the host and administrator of your Octopus Deploy installation.\n\nOur Certifications Bookmark\n\nOctopus Deploy is compliant with cybersecurity standards such as ISO27001 & SOC II. Every year Octopus undergoes a security review conducted by a third-party company. We also run several public bug bounty programs to encourage the security community to help us keep our customers safer. We are an active member of MITRE through its CVE program as a CNA, meaning that we’re responsible for disclosing any vulnerabilities in our product to allow customers security teams to make informed decisions.\nA comprehensive overview of our security controls is available in our Trust Centre where it is possible to request access to our certifications and penetration test reports, as well as other supporting documents and policies.\nWe often hear from customers who want to know more about our security posture. We’ve performed a self assessment against various industry-standard controls . Feel free to use this in any vendor assessments you need to perform."
+    ]
+   },
+   {
+    "url": "https://trust.octopus.com/resources",
+    "title": "Trust Center - Octopus Deploy",
+    "excerpts": [
+     "Octopus Deploy logo Opens in new tab\n| Trust Center\nRequest access\n\nOctopus Deploy\n\nWelcome to the Octopus Deploy Trust Center! We are committed to providing you with world class standards of security & data privacy for all your deployment and continuous delivery needs.\nYou can explore our frequently asked questions Opens in new tab , request access to comprehensive security documentation, and gain a clear understanding of how we safeguard your data Opens in new tab .\nAdditionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives, just click the bell in the upper right corner of this screen to do so.\ncompliance@octopus.com\nPrivacy Policy\nFilter by\nSubprocessor Types\nOverview Resources Controls Subprocessors FAQ Updates Media\n\nResources\n\n...\n\nCertifications - Octopus Deploy\n\n|#### 2026 - SOC2 Type II - Octopus Deploy & Codefresh\nCopy link for 2026 - SOC2 Type II - Octopus Deploy & Codefresh\n2026 - SOC2 Type II - Octopus Deploy & Codefresh\n* Request access 2026 - SOC2 Type II - Octopus Deploy & Codefresh\n* #### 2024-2027 - ISO/IEC 27001:2022 Certificate of Registration - Octopus Deploy\nCopy link for 2024-2027 - ISO/IEC 27001:2022 Certificate of Registration - Octopus Deploy\n2024-2027 - ISO/IEC 27001:2022 Certificate of Registration - Octopus Deploy\n* View 2024-2027 - ISO/IEC 27001:2022 Certificate of Registration - Octopus Deploy\n* #### 2025 SOC 3 Report - Octopus and Codefresh\nCopy link for 2025 SOC 3 Report - Octopus and Codefresh\nSOC 3 Report\n* View 2025 SOC 3 Report - Octopus and Codefresh\n\n...\n\n* #### Offensive Security Assessment Report Octopus - Connection Agent Solution Report\nCopy link for Offensive Security Assessment Report Octopus - Connection Agent Solution Report\nView Offensive Security Assessment Report Octopus - Connection Agent Solution Report |\n\nCertifications - Codefresh\n\n|#### 2026 - SOC2 Type II - Codefresh & Octopus Deploy\nCopy link for 2026 - SOC2 Type II - Codefresh & Octopus Deploy\n2026 - SOC2 Type II - Codefresh & Octopus Deploy\n* Request access 2026 - SOC2 Type II - Codefresh & Octopus Deploy\n\nPenetration Tests - Codefresh"
+    ]
+   },
+   {
+    "url": "https://octopus.com/docs/octopus-cloud/frequently-asked-questions",
+    "title": "Octopus Cloud Frequently Asked Questions  | Documentation and Support",
+    "excerpts": [
+     "Security\n\nHow does Octopus Cloud approach security?\n\nWe pride ourselves on making Octopus Deploy a secure product . In addition, Octopus Cloud instances are secure and compliant out-of-the-box.\n\nIs Octopus Cloud compliant with GDPR?\n\nOctopus complies with the European Union’s General Data Protection Regulation ( GDPR ).\n\nIs Octopus Cloud compliant with SOC 2?\n\nWe’re regularly audited and maintain a SOC 2 Type II certification. You can request access to our confirmation from our Trust Center .\n\nIs Octopus Cloud compliant with ISO 27001?\n\nOur information security management system has been assessed and found to conform with ISO 27001:2013. You can view our certificate via our Trust Center .\n\nIs Octopus Cloud compliant with HIPAA?\n\nOctopus Deploy is not a covered entity under HIPAA. We don’t process personally identifiable health data directly or on behalf of our customers. Octopus Cloud has global healthcare industry customers operating on our platform.\n\nWhere can I learn more about Octopus Deploy compliance?\n\nThe security and privacy of our customers’ personal, company, and intellectual property data are top priorities at Octopus. We’re dedicated to maintaining and continuously improving our security and compliance programs, which we publish on our Trust Center .\n\nWhich authentication providers are supported?"
+    ]
+   },
+   {
+    "url": "https://octopus.com/docs/security",
+    "title": "Security  | Documentation and Support",
+    "excerpts": [
+     "Security\n\nCopy as markdown Copied * Open this page as markdown\nOpen in Claude * Open in Claude\n* Open in ChatGPT\nEdit on GitHub\nWe pride ourselves on making Octopus Deploy a secure product. The security and integrity of your Octopus Deploy installation is the result of a partnership between us as the software vendor, and you as the host and administrators of your installation.\nThis section provides information about the responsibility we take to provide a secure software product, and considerations for you as the host and administrator of your Octopus Deploy installation.\n\nOur Certifications"
+    ]
+   },
+   {
+    "url": "https://trust.octopus.com/faq",
+    "title": "Trust Center - Octopus Deploy",
+    "excerpts": [
+     "trust.octopus.com/faq?s=zglnoghjgi1qdqvbjfswg\nHow long do you retain log data for?\nWe keep security logs for at least 12 months, this helps us perform the necessary forensic investigations in the unlikely event of a security incident. This is also done in order for us to meet ISO27001 & SOC II cybersecurity standards.\ntrust.octopus.com/faq?s=le86m196hk0dolsht9lbl\nHow does Octopus Cloud approach credential management?\nHere at Octopus we pride ourselves on taking industry standards and current thinking in the cybersecurity space and applying them in our environment.\n\n...\n\ntrust.octopus.com/faq?s=zrzvcn2c021bmabg0jct\nWhat certifications do you have that relate to security incident management?\nOur ISO27001 certification and SOC II Reports require us to undergo independant audits against a variety of security controls which include reviewing all of our security incidents and their management practices against our policies and procedures.\ntrust.octopus.com/faq?s=8glr8gcs4gbw7yxtny7e8\nWhen will the 2025 Certificates of Currency be available?\nWe are currently awaiting our insurers providing us formal certificates of currency for our 2025-26 policies. We will update as soon as these certificates are received, which we expect in May 2025. We regret any inconvenience this may cause."
+    ]
+   },
+   {
+    "url": "https://trust.octopus.com/controls",
+    "title": "Trust Center - Octopus Deploy",
+    "excerpts": [
+     "Additionally, we invite you to subscribe for updates to stay informed about the latest advancements in our security and compliance initiatives, just click the bell in the upper right corner of this screen to do so.\ncompliance@octopus.com\nPrivacy Policy\nFilter by\nSubprocessor Types\nOverview Resources Controls Subprocessors FAQ Updates Media\n\nControls\n\nUpdated 6 minutes ago\n* Organizational security\n* Internal security procedures\n* Infrastructure security\n* Product security\n* Data and privacy\n\nOrganizational security\n\n* Control | Status\n\n...\n\n* Development lifecycle established The company has a formal systems development life cycle (SDLC) methodology in place that governs the development, acquisition, implementation, changes (including emergency changes), and maintenance of information systems and related technology requirements. | \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report | \n* Board oversight briefings conducted The company's board of directors or a relevant subcommittee is briefed by senior management at least annually on the state of the company's cybersecurity and privacy risk. The board provides feedback and direction to management as needed. | \n* Board charter documented The company's board of directors has a documented charter that outlines its oversight responsibilities for internal control. |"
+    ]
+   },
+   {
+    "url": "https://octopus.com/blog/trust-security-customer-protection",
+    "title": "Building Trust Through Security—our Commitment To Customer Protection  | Octopus blog",
+    "excerpts": [
+     "2. Building trust through security—our commitment to customer protection\nA stylized Octopus and shield icon.\n\nBuilding trust through security—our commitment to customer protection\n\nSimon Canning\nSimon Canning March 10, 2025\nOur top priority at Octopus Deploy is ensuring our customers can deploy safely and securely. We’re proud that 4000+ customers trust us and our products to deliver their changes into production. We take that responsibility seriously, and our security guiding principles prioritize our customers’ security interests over ours.\nIn this post, I walk you through our most recent product security updates.\n\nProduct security enhancements\n\nWe’re happy to announce improvements to the Octopus Server in 2025.1, which have already rolled out to Octopus Cloud customers. We made changes to our encryption support across data at rest and in transit. These changes provide you with enhanced security, lower network latency, and the potential for improved operational efficiency.\nThe changes include:\n* Using AES-256 by default for Master Key encryption of sensitive data in the Octopus database for all new server instances.\n* Adding TLS 1.3 support to Octopus Server and Octopus Cloud for the Octopus Tentacle communication channel.\n\nSecurity and compliance programs\n\nWe’re dedicated to maintaining and continuously improving our security and compliance programs alongside continued product improvements . We undergo regular third-party audits and technical assessments of our data security to ensure privacy and safety.\nOur security credentials include:\n* SOC 2 Type II: This demonstrates the robustness of our controls around security, privacy, availability, and confidentiality in Octopus. It reflects our commitment to earning and maintaining customer trust in our product and service.\n* ISO 27001:2013: This certifies that Octopus’s information security management system meets industry-standard requirements for protecting customers’ information.\n\nConclusion\n\nAt Octopus, security is everybody’s business. We’re continuously making product improvements to meet the security needs of our customers. We’re also dedicated to security and compliance programs. We pride ourselves on making Octopus a secure product for our customers.\nHappy deployments!\n\nTags:\n\n* Product\n* Trust and Security\nSimon Canning\nSimon Canning Published: March 10, 2025"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a3aed4c176d36785b8d0d84e8b2a8028"
+ }
+}

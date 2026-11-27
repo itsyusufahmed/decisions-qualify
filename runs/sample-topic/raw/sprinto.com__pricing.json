@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sprinto",
+  "website": "https://sprinto.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sprinto",
+   "website": "https://sprinto.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.462,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9960948632003097
+   }
+  },
+  "usage": {
+   "input_tokens": 2624,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.sprinto.com/settings/billing/sprinto-plans-and-pricing",
+    "title": "Sprinto Plans and Pricing",
+    "excerpts": [
+     "Sprinto Plans and Pricing\n\nLearn about Sprinto's Foundation and Growth plans, enterprise GRC solutions, and choose the pricing option that best fits your compliance and governance needs.\n\n...\n\nSprinto offers flexible pricing designed to support organisations at every stage of their compliance journey.\n\n...\n\nSprinto's pricing and available features continue to evolve. For the most up-to-date information on plan features, enterprise modules, and availability, visit the Sprinto Pricing page.\nPricing page: https://sprinto.com/pricing/\n{% hint style=\"info\" %}\n\nNote\n\nFeature availability varies by plan and enterprise module. Contact your Sprinto Customer Success Manager or Sales representative to discuss the best option for your organisation."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-ixyb464cbjkam",
+    "title": "Sprinto - Governance, Risk and Compliance Automation Platform | AWS Marketplace",
+    "excerpts": [
+     "Sold by: Sprinto GRC\nDeployed on AWS\nSprinto is a Governance Risk and Compliance automation platform GRC for fast growing tech companies that want to move fast and win big.\n\n...\n\nPricing is based on the duration and terms of your contract with the vendor. This entitles you to a specified quantity of use for the contract duration.\n\n...\n\nUse the AWS Pricing Calculator to estimate your infrastructure costs.\n\n12-month contract (2)\n\nInfo\n* Dimension | Description | Cost/12 months\n\n...\n\n* First Compliance Framework | Choice of one framework from our core frameworks including SOC2, ISO27001, HIPAA, CPRA and GDPR, starting at $2000 each. This is an add-on to the Sprinto Starter Platform | $2,000.00\n\nVendor refund policy\n\nContact our support team at support@sprinto.com for refund information.\n\nHow can we make this page better?"
+    ]
+   },
+   {
+    "url": "https://docs.sprinto.com/settings/billing",
+    "title": "Billing | Sprinto Docs",
+    "excerpts": [
+     "The Billing section in Sprinto enables you to view your subscription details, compare available plans, and manage payment notifications. This feature ensures you have complete visibility into your current plan, included features, and renewal reminders.\n\nAccessing the Billing Section\n\n1. Log in to the Sprinto dashboard.\n2. From the left navigation menu, select Settings.\n3. Click Billing.\n\nViewing Subscription Details\n\nOn the Subscriptions tab, you can:\n* View your current plan name, start and end dates.\n* Check included features and add-ons.\n* Click Browse all plans to explore other available plans.\n\nBrowsing and Comparing Plans\n\nThe Plans tab provides:\n* A list of all available plans (Starter, Professional, Advanced, Enterprise).\n* Feature breakdowns for each plan.\n* A Compare all features table to evaluate capabilities side by side.\n\nManaging Payment and Renewal Notifications"
+    ]
+   },
+   {
+    "url": "https://sprinto.com/grc/pricing/",
+    "title": "GRC Software Pricing in 2026: A Complete Cost Breakdown",
+    "excerpts": [
+     "How much does GRC software cost?\n\nWhat you pay depends mostly on company size and on the kind of platform you buy.\n\n...\n\n* Onspring | Mid-market | Custom pricing across four tiers (Bronze to Platinum) | Quote-based | Toolradar , verified Sep 2026\n* LogicManager | Mid-market | One plan (Risk Cloud) | Quote-based | PricingSaaS , Nov 2026\n* MetricStream | Enterprise | Multi-year module bundles | $180,000 for a 36-month contract (CyberGRC Prime or ESGRC Prime) | AWS Marketplace listing\n* IBM OpenPages | Enterprise | Bundles by deployment (SaaS on AWS, IBM Cloud, on-premises) | Indicative list prices from $3,300 (SaaS Essentials) to $9,000 (IBM Cloud Enterprise); on-premises is quote-based | IBM OpenPages pricing\n\n...\n\nRead the report\n\nHow much does Sprinto’s GRC platform cost?\n\nSprinto prices by company size and the frameworks you need, and sends a quote after a short scoping call."
+    ]
+   },
+   {
+    "url": "https://sprinto.com/pricing/",
+    "title": "From First Audit to Enterprise GRC | Sprinto Plans",
+    "excerpts": [
+     "Sprinto white-logo Sprinto-mulberry-logo\nBook a demo\nbanner-bg-strip\n\nPlans that meet you where you are\n\nEvery journey is different. Sprinto adapts to yours — whether you’re gearing up for your first audit, automating your compliance, or running a full-fledged GRC program.\nFor Compliance Automation For Mature GRC Teams\nbackground-img\n\nFoundation\n\nFor startups on their first certification\nContact sales\nFOUNDATION INCLUDES: Compliance Automation:\n* 25+ frameworks automated out of the box\n* 200+ frameworks digitized\n* Continuous Monitoring across 300+ integrations\n* Automated Evidence Collection\nAudit Management\n* Audit planning and management\n* Sprinto network auditor access\nPolicy Management\n* Al-assisted policies for your custom environment\n* Employee Policy acknowledgement campaigns"
+    ]
+   },
+   {
+    "url": "https://www.aisprinto.com/pricing",
+    "title": "Pricing — One simple plan | Sprinto",
+    "excerpts": [
+     "Free trial No credit card required Cancel anytime\nLocked in\n$97/mo\nUsers\nUnlimited\nSetup\nMinutes\nFounding plan\n$149\n$149\nSave 35%\n$97 /mo\n🔒 Locked in for life. Start during launch, keep this price forever.\nAfter launch pricing ends, new signups will pay significantly more. Early adopters keep this rate locked in permanently.\nAll features included\n\n...\n\n4 plans + custom\nServiceTitan\nCustom quote\n\nEverything. In one plan .\n\nNo locked features. No \"Pro\" tier. No surprises at checkout. One price, all of Sprinto.\n\n...\n\nCustom quote\nMonthly cost\n$97\nCustom quote\n$400+ per tech\n\n...\n\nMonthly cost $97\nSetup fees None\nContract required No — cancel anytime\nMulti-user access Included\nCRM included Yes\nCustomer link Yes\nFree trial 14 days\nTime to get started Minutes"
+    ]
+   },
+   {
+    "url": "https://startupcompliancecompare.com/vendor-pricing/sprinto",
+    "title": "Sprinto pricing 2026: plans, limits and what is published | Compliance Pricing",
+    "excerpts": [
+     "By The Cost Desk, Compliance Pricing · Published 2026-09-29 · Prices and plans as published on vendor pages; see each source's read date. Scytale pricing refreshed 2026-11-10.\n\nDoes Sprinto publish a price?\n\nNot published\nThe pricing page describes Foundation in detail and a Growth tier above it. No prices are shown.\nCTA on the pricing page: Contact sales\nSource: Sprinto pricing page · read 2026-10-21\n\nWhat does each Sprinto plan include?\n\nFor startups on their first certification\n\nSprinto\n\nRECEIPT NO. CP-2609-SPR READ 2026-10-21 PLAN: Foundation\nSEGMENT: For startups on their first certification\n\n...\n\n* Professional Services ADD-ON\nPUBLISHED PRICE Not published, quote on request\nSOURCE: sprinto.com READ: 2026-10-21 CTA ON PAGE: Contact sales\n\n...\n\n* Sprinto vs Thoropass pricing\n* Sprinto alternatives by published price\n* Check which Sprinto plan fits you\n\nQuestions buyers ask\n\nHow much does Sprinto cost? +\nSprinto does not publish prices."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/pricing/sprinto",
+    "title": "Sprinto Pricing 2026: Plans, Costs & Fees | Search Legion",
+    "excerpts": [
+     "⇄ search legion\nCategories Reviews Comparisons Price tracker News How we review\nHome / GRC software / Sprinto pricing\nPrice check · Nov 10, 2026\nSprinto\n\nSprinto pricing\n\nSprinto sells on a quote basis; public plan details show inclusions, not what each tier costs.\nEdited by Jared Mousseau · Updated Nov 10, 2026\nReview Pricing\n5.2 /10 Value score\n\n...\n\nSprinto does not publish a starting price, monthly rate or annual rate. Foundation, Growth and Enterprise / Continuous Compliance are quote-based, so you will need a vendor quote to compare the tiers.\n\n...\n\nAsk for a written breakdown before you compare Sprinto with another GRC platform.\n\n01 Every plan, line by line\n\n* Plan | Billed annually | Billed monthly | Built for\n* Foundation | — | Quote | Startups pursuing their first certification\n* Growth | — | Quote | Organizations scaling compliance programs"
+    ]
+   },
+   {
+    "url": "https://www.glamdringresearch.com/post/sprinto-pricing",
+    "title": "Sprinto pricing: official plans, September 2026",
+    "excerpts": [
+     "Sprinto does not publish a price for its Foundation or Growth plans on its pricing page, checked 28 September 2026. 1 Both plans include one selected framework; additional frameworks are listed as add-ons. 1 To establish your cost, request a quote for the plan and framework scope you need. 1\n\nTL;DR\n\n* The advertised framework library exceeds the included allowance: both plans list 25+ automated frameworks and 200+ digitized frameworks, while the plan note specifies one selected framework. 1\n\n...\n\n1 The pricing page gives no monetary upgrade amount, so the additional cost requires a quote. 1\n\nHow many frameworks does each Sprinto plan include?\n\n...\n\n1 Plans that meet you where you are: Foundation and Growth https://sprinto.com/pricing/ Checked 28 Sept 2026\nCompany-owned pages establish what a company says. They do not prove a market conclusion."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-upzeowcpyofas",
+    "title": "Sprinto GRC Automation Platform (IN) | AWS Marketplace",
+    "excerpts": [
+     "Sprinto GRC Automation Platform (IN)\nListing Thumbnail\n\nSprinto GRC Automation Platform (IN)\n\nInfo\nSold by: Sprinto Technology Private Limited\nDeployed on AWS\nSprinto is a powerful compliance automation platform that helps cloud companies achieve and maintain frameworks like SOC 2, ISO 27001, GDPR, and more effortlessly.\n(0)\nView purchase options\n\n...\n\nSprinto GRC Automation Platform (IN)\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor.\n\n...\n\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 12-month contract - save up to 7%\n* 24-month contract - save up to 3%\n\n...\n\nIncludes full platform access for either SOC 2 or ISO 27001, audit readiness, and integrations for up to 25 employees | $8,500.00 | 6%\n\nVendor refund policy\n\nContact our support team at support@sprinto.com"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6807ab250afb00724c08d0cc6aacd5be"
+ }
+}

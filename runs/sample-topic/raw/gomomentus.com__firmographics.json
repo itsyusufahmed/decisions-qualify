@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Momentus Technologies",
+  "website": "https://gomomentus.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Momentus Technologies",
+   "website": "https://gomomentus.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.561,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9429927358846361,
+     "canada": 0.0006790077893115458,
+     "united_kingdom": 0.0006493931499648887,
+     "germany": 0.04849240618690512,
+     "france": 0.00034835687972888785,
+     "netherlands": 0.0003681802136095432,
+     "israel": 0.0005397260702862048,
+     "india": 0.00023128397542715502,
+     "australia": 0.00022451621112351653,
+     "singapore": 0.00016280372998079995,
+     "other": 0.0014842694296455738,
+     "unknown": 0.0038273204793809992
+    },
+    "confidence": 0.9378102573286938
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0006410278520917332,
+     "51_200": 0.0007383006850094286,
+     "201_1000": 0.9581572592040948,
+     "1001_plus": 0.0005216860150617941,
+     "unknown": 0.039941726243742405
+    },
+    "confidence": 0.9476965740051185
+   }
+  },
+  "usage": {
+   "input_tokens": 2727,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://gomomentus.com/about-us",
+    "title": "About Momentus | Leading Venue & Event Management Software",
+    "excerpts": [
+     "Making Extraordinary Moments Possible\n\nFor more than 30 years, we have empowered 60,000 users in thousands of venues worldwide.\n\n...\n\nThis was a critical step in our company’s history after the acquisitions of EventBooking, Priava, Showorks and Risk Manager two years prior. Today, our brand represents what we’ve become since we started on this path — a portfolio of brilliant people, modern technology and science-backed solutions to provide our customers with the best solutions for venue and event management.\n\n...\n\n40\n+\nYears of experience\n15\n‍\nCountries where our team works\n450\n+\nGlobal employees\n45\n‍\nCountries of customer venues\n\nOur Leadership Team\n\nMeet the team that will guide our company — and industry — into the future.\nAlex Alexandrov\nChief Executive Officer\nRead bio\nChief Executive Officer\nAlex Alexandrov"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/momentustechnologies",
+    "title": "Momentus Technologies | LinkedIn",
+    "excerpts": [
+     "See jobs Follow\n* View all 428 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nMomentus Technologies is a global provider of industry-leading venue and event management solutions that empower organizations to create extraordinary moments. With over 60,000 users in more than 57 countries, Momentus serves the needs of convention and exhibition centers, higher education, corporate, stadiums and arenas, and arts and culture centers. Its powerful intuitive platform alongside intelligent data-driven solutions and unparalleled expertise provides customers a view of past, present and future event operations to increase end-to-end visibility, optimize efficiency and achieve business goals. Founded in 1985, Momentus is headquartered in the United States.\n\n...\n\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters St Louis, MO\nType Privately Held\nFounded 1985"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/",
+    "title": "Momentus | Venue & Event Management Software",
+    "excerpts": [
+     "Company\nAbout Us Careers Contact Us\nBook demo\nProducts\nOverview\nVenues\nOverview\nWho We Are\nOverview\nResources\nOverview\n\nONE PLATFORM. ENDLESS VENUE POTENTIAL.\n\n...\n\nTrusted by Levi’s Stadium, Mercedes-Benz Stadium, State Farm Stadium, and more\nDiscover more\n\nConvention Centers\n\nMore than 85% of the largest convention centers in the world manage scheduling, operations, and exhibitions with the industry’s #1 event management platform.\nTrusted by Royal Jaarbeurs, Excel London, Oregon Convention Center, and more\nDiscover more\n\nCorporate Campuses\n\nFor thousands of employees at world-renowned corporate campuses, our robust corporate event management platform streamlines event requests, boosts employee satisfaction and increases productivity.\nTrusted by Google, Microsoft, Nike, and more\nDiscover more\n\nUniversities\n\nOver 175 leading higher education institutions rely on our college and university event management software to manage campus events across athletic departments, student organizations, and theaters."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/233445-43",
+    "title": "Momentus Technologies 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Momentus Technologies Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 1985\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 416\nEmployees\n\n* Latest Deal Type\n\n* Debt - Acquisition\n\n...\n\nThe company's software offers solutions including customer relationship management and sales management, space booking and management, event planning and communications and order and exhibition management, enabling its clients to reduce cost, save time and increase revenue.\n\nContact Information\n\nWebsite\n\nwww.gomomentus.com\nFormerly Known As\nUngerboeck Software International\nOwnership Status\nPrivately Held"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/impressum",
+    "title": "Impressum",
+    "excerpts": [
+     "Momentus Technologies Momentus Technologies\nMomentus Enterprise Momentus Elite Momentus WeTrack\nAI\nMomentusMAX\nTrusted, secure, and innovative AI built for venue and event operations\n\n...\n\nThe #1 Venue and Event Management Platform for Convention Centers , Corporate and University Campuses\nMomentus Elite\n\n...\n\nEvents & On-Demand Learning\nWebinars Events Illuminate Conferences\nCompany\nAbout Us Careers Contact Us\nBook demo\nProducts\nOverview\nVenues\nOverview\nWho We Are\nOverview\nResources\nOverview\n\nImpressum\n\nUNGERBOECK SYSTEMS INTERNATIONAL GMBH\n\n‍\n‍ ADRESSE:\nUngerboeck SystemsInternational GmbH\nErika-Mann-Straße 63,3. OG\n80636 München\nDeutschland\n‍\nKONTAKT:\n‍Telefon: Nichtverfügbar\n‍Fax: Nichtverfügbar\n‍E-Mail: legal@gomomentus.com\nWebseite: https://gomomentus.com/, https://gomomentus.com/de/\n‍GESCHÄFTSFÜHRUNG:\nAlexander Alexandrov,Geschäftsführer (CEO, Director)"
+    ]
+   },
+   {
+    "url": "https://builtin.com/company/momentus-technologies",
+    "title": "Momentus Technologies Careers, Perks + Culture | Built In",
+    "excerpts": [
+     "Companies Momentus Technologies\n\nMomentus Technologies\n\nSave Saved\nHQ\nO'Fallon\nTotal Offices: 9\n466 Total Employees\nYear Founded: 1985\nView Website\n* Overview\n* Jobs\n* Offices\n* Perks + Benefits\n* Is This Your Company? Manage Jobs\nEvents Software\nMomentus Momentus Technologies is a global provider of industry leading venue and event management solutions that empower organizations to create extraordinary moments. With over 60,000 users in more than 57 countries, Momentus serves the needs of convention and exhibition centers, higher education, corporate, stadiums and arenas, and arts and culture centers. Its powerful intuitive platform alongside intelligent data-driven solutions and unparalleled expertise provides customers a view of past, present and future event operations to increase end-to-end visibility, optimize efficiency and achieve business goals. Founded in 1985, Momentus is headquartered in the United States."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/momentus-technologies/__X7xVRusE-HgZ99qoUg_cUUhO8mRCAyFIwDdxh-QjX3U",
+    "title": "Momentus Technologies - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "lock All Related Reports lock Market Share & Retention lock\n\nMomentus Technologies - About the company\n\nMomentus Technologies is a funded company based in O Fallon (United States), founded in 1985.\n\n...\n\nO Fallon, United States\nStage\nFunding Raised\nInvestors\nCove Hill Partners & 1 more\nRanked\n2 nd among 94 active competitors\nEmployee Count\n419 as on Sep 30, 2026\nInvestment & Acquisitions\nWeTrack\n\n...\n\nMomentus Technologies has 419 employees as of Sep 26. Here is Momentus Technologies's employee count trend over the years:\nEmployee count trend for Momentus Technologies\n\n...\n\nMomentus"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/57378",
+    "title": "Momentus Technologies | LinkedIn",
+    "excerpts": [
+     "operations to increase end-to-end visibility, optimize efficiency and achieve business goals. Founded in 1985, Momentus is headquartered in the United States. The company’s employees work across the globe in Momentus offices and remotely. To learn more, visit gomomentus.com. We believe the happiest employees are the best employees.\n\n...\n\nWe are proud to be a national winner in the first-ever Top Workplace and Top Technology Workplace awards for 2021.\nWebsite http://gomomentus.com\nExternal link for Momentus Technologies\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters St Louis, MO\nType Privately Held\nFounded 1985\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n100 Ungerboeck Park\nSt Louis, MO 63368, US\nGet directions"
+    ]
+   },
+   {
+    "url": "https://investors.momentus.space/static-files/6e5d44ab-f4dc-4f1e-b7b7-ecc15a994687",
+    "title": "Form 10-K for Momentus INC filed 03/31/2026",
+    "excerpts": [
+     "These risks and uncertainties include, without limitation, the ability of the Company to raise additional capital to\n\n...\n\nwhich are essential to its operations; the ability of the Company to effectively market and sell satellites and satellite\n\n...\n\nMany of our employees bring significant experience from prior positions working for leading defense primes, satellite manufacturers, other commercial and military aerospace companies, and government agencies. As of March 15, 2026, the Company had 35 employees.\nAvailable Information\nWe are subject to the informational requirements of the Securities Exchange Act of 1934, as amended (the “Exchange Act”) and file or furnish reports, proxy statements, and other information with the SEC.\n\n...\n\nManagement has concluded that its mitigation plans alleviate the substantial doubt about the Company’s ability to continue as a going concern for at least one year from the date these consolidated financial statements are issued."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/momentus-technologies-launches-momentusmax-an-ai-platform-built-for-venues-and-brings-max-for-sales-to-general-availability-302878223.html",
+    "title": "Momentus Technologies Launches MomentusMAX, an AI Platform Built for Venues, and Brings MAX for Sales to General Availability",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nMomentus Technologies Launches MomentusMAX, an AI Platform Built for Venues, and Brings MAX for Sales to General Availability\n\nNews provided by\n\n...\n\nThis release marks the launch of MomentusMAX, the new platform that will house a growing suite of AI products , with MAX for Sales as its latest offering.\nVenue sales teams spend up to 70 percent of their week on administrative work rather than selling\n\n...\n\nMore information is available at gomomentus.com/max-for-sales\nAbout Momentus Technologies\nMomentus Technologies is a global provider of"
+    ]
+   }
+  ],
+  "decision_id": "decisions_611223d7516b35c8eddebd6f450f5439"
+ }
+}

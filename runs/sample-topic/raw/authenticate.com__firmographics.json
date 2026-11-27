@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Authenticate®",
+  "website": "https://authenticate.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authenticate®",
+   "website": "https://authenticate.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.562,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9904384502915495,
+     "canada": 0.001110905178879243,
+     "united_kingdom": 0.0004667676657685716,
+     "germany": 0.00023678163275921689,
+     "france": 0.00017079367428745395,
+     "netherlands": 0.00022982307808703923,
+     "israel": 0.00032136109905999224,
+     "india": 0.00015863902883459595,
+     "australia": 0.00024573996811387094,
+     "singapore": 0.0001913199778869297,
+     "other": 0.0010324473153930185,
+     "unknown": 0.0053969710893803395
+    },
+    "confidence": 0.9895692184998722
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9513001502893387,
+     "51_200": 0.0006403031144455741,
+     "201_1000": 0.00035685100572784787,
+     "1001_plus": 0.0002874187270601439,
+     "unknown": 0.047415276863427704
+    },
+    "confidence": 0.9391251878616732
+   }
+  },
+  "usage": {
+   "input_tokens": 5334,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/authenticatedotcom",
+    "title": "Authenticate® | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nAuthenticate®’s cover photo\n\nAuthenticate®\n\nSoftware Development\n\nPark City, Utah 49,397 followers\n\nEmpowering Trust in the Digital World.\n\nFollow\n* View all 13 employees\n* Report this company\n\nAbout us\n\n𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐞® - 𝐘𝐨𝐮𝐫 𝐏𝐫𝐞𝐦𝐢𝐞𝐫 𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲 𝐕𝐞𝐫𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 🔒 At Authenticate®, our cutting-edge identity verification platform empowers businesses to combat fraud, enhance safety, and ensure compliance. We offer comprehensive solutions that streamline verification processes while leveraging state-of-the-art technology and sophisticated algorithms while boosting security and trust. 𝐖𝐡𝐲 𝐂𝐡𝐨𝐨𝐬𝐞 𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐞®? • 𝐑𝐨𝐛𝐮𝐬𝐭 𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲 𝐕𝐞𝐫𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧: Thoroughly authenticate user identities with Government-Issued Photo ID Authentication, SSN Verification, Knowledge-Based Authentication, Financial Account Ownership, and 2FA.\n\n...\n\n• 𝐂𝐨𝐦𝐩𝐫𝐞𝐡𝐞𝐧𝐬𝐢𝐯𝐞 𝐁𝐚𝐜𝐤𝐠𝐫𝐨𝐮𝐧𝐝 𝐂𝐡𝐞𝐜𝐤𝐬: We ensure you know your users from simple criminal record checks to detailed federal and county-level investigations and civil court history reviews. • 𝐓𝐫𝐮𝐞 𝐂𝐨𝐧𝐭𝐢𝐧𝐮𝐨𝐮𝐬 𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠: Stay ahead of risks with True Continuous Monitoring (TCM), which provides real-time alerts on critical developments in an individual's background. • 𝐑𝐞𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐞™: Enhance user re-verification with our cutting-edge ReAuthenticate™ technology that confirms identities using selfies compared against database records, facilitating faster and more secure transactions.\nWebsite authenticate.com\nExternal link for Authenticate®\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Park City, Utah\nType Privately Held\nFounded 2018\nSpecialties authentication, identity, verification, and background checks\n\nProducts\n\nNo more previous content\n\n...\n\nEmployees at Authenticate®\n\n* ### Steve Ward\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 13 employees at Authenticate®\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n1743 Sidewinder Dr\n109\nPark City, Utah 84060, US\nGet directions\n\nUpdates\n\n* \nAuthenticate®\n49,397 followers\n1mo"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/?source=himalayas.app",
+    "title": "Identity Authentication & Background Verification API & SDK",
+    "excerpts": [
+     "Verify who they are. And what’s behind the name.\n\nAuthenticate is an identity verification platform that confirms a person is real and who they claim to be, then checks the criminal, driving, employment and education records behind the name. One provider instead of two.\n\n...\n\nDRIVER LICENCE TX\nNAME\nDOB\nID NUMBER\nADDRESS\nIDENTITY\nBACKGROUND RECORDS\nGovernment ID\n99\nLiveness & Face Match\n91\nKnowledge Based Auth\nPassed\nSSN Verification\nMatch\n7-Year Criminal\nClear\nCounty & Federal\nClear\nMVR & DMV\n2 Records\nEmployment\nConfirmed\nGlobal Watchlist\nClear\n99\nCONFIDENCE RATING\nRISK ASSESSMENT\nLOW\nIdentity confirmed · one driving record to review\nMONITORING\n\n...\n\nContact Us\n\nSubmit the form with any questions, and we'll be in touch within 24 hours.\nloader\nLoading...\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved.\nDisclaimer : Authenticating.com LLC d/b/a Authenticate, is not a consumer reporting agency & its service does not constitute \"consumer reporting\" as such term is defined in the federal Fair Credit Reporting Act (FCRA), 15 U.S.C.A. sec 1681 et seq. The data provided from this service may not be used as a factor in establishing a consumer's eligibility for credit, insurance, employment or for any other purpose in the FCRA & you agree not to use this service for such a purpose or to take adverse action regarding any consumer application based on this service.\nNIST AICPA HIPPA PCI iBeta_Level_2 ccpa_compliant gdpr_compliant\n\nContact\n\nToll Free: (833) 2-VERIFY\nEmail: support@authenticate.com\nAddress: 1743 Sidewinder Dr, 109, Park City, UT 84060\nlinkedIn-logo"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/authenticate/__nLkX70v1Md2Oox91onhqKGJk65gEvBCHQHdzp1cCnHw",
+    "title": "Authenticate - 2026 Company Profile, Team & Competitors - Tracxn",
+    "excerpts": [
+     "Website authenticate.com\nSocial Facebook\nEmail ID *****@authenticate.com\nKey Metrics\nFounded Year\n2017\nLocation\nSanta Monica, United States\nStage\nUnfunded\nRanked\n68 th among 180 active competitors\nEmployee Count\n13 as on Sep 30, 2026\nSimilar Companies\nEntrust & 155 more\nView Authenticate's full profile\nPDF Illustration Image\nSign up to download Authenticate's company profile\nSign Up for Free"
+    ]
+   },
+   {
+    "url": "https://authenticate.com/terms-of-use/",
+    "title": "Terms & Conditions Of Use - Authenticate",
+    "excerpts": [
+     "authenticate-logo\nProducts chevron-down-icon Solutions chevron-down-icon Resources chevron-down-icon Pricing\nContact Us Get Started\nauthenticate-logo menu-icon\nAuthentic ate.com\n\nTerms of Use\n\nVersion 3.0 · Effective November 11, 2026\nPrior versions are available on request to legal@authenticating.com.\nThese Terms of Use (\"Terms\") govern your access to and use of the websites, portals, hosted interfaces, APIs and services (together, the \"Services\") operated by Authenticating.com LLC d/b/a Authenticate (\"Authenticate,\" \"we,\" \"us\"), a Delaware limited liability company with offices at 1743 Sidewinder Dr, #109, Park City, UT 84060. By accessing or using the Services you agree to these Terms. If you are using the Services on behalf of an organization, you represent that you are authorized to bind it, and \"you\" includes that organization.\n\n...\n\n18. Contact. Authenticating.com LLC 1743 Sidewinder Dr, #109, Park City, UT 84060 General: support@authenticate.com Legal notices: legal@authenticating.com Privacy: privacy@authenticating.com Consumer disputes and file requests: disputes@authenticating.com Security: security@authenticating.com\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved.\nAuthenticate is a consumer reporting agency for the services it classifies as Regulated Services. Not for use in decisions about hiring or retaining employees. Identity verification results are not consumer reports and may not be used to decide eligibility. Your rights: authenticate.com/consumer-rights .\nNIST AICPA HIPPA PCI iBeta_Level_2"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/472511-08",
+    "title": "Authenticate 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Status\n\n* Private\n\n* Employees\n\n* 12\nEmployees\n\n* Latest Deal Type\n\n* 2ndary - Private\n\nAuthenticate General Information\n\nDescription\n\nDeveloper of identity verification and fraud prevention tools designed to support secure online identity validation. The company's platform uses forensic identity analysis, biometric facial recognition, and multi-source data triangulation to verify government-issued documents and passports, enabling businesses to automate user onboarding, conduct background checks, and meet regulatory requirements."
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/authenticate",
+    "title": "Authenticate® Overview, Address & Contact - prospeo.io",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nAuthenticate®\n\nAuthenticate®\n\nSoftware Development • Flag of US Santa Monica, California, United States • 11-20 Employees\nView Top Employees At Authenticate®\nCompany overview\n* Headquarters | 730 Arizona Ave, 230, Santa Monica, California 90401, US\n* Website | authenticate.com\n* Keywords | Identity, Authentication, Background Checks, Verification\n* Founded | 2018\n* Employees | 11-20\n* Socials | \nKey Contacts at Authenticate®\nFlag of IN\nAnshaj Goel\nCo-Founder & Cto\n@authenticate.com\nView Details\nFlag of US\nSteve Ward\nFounder Ceo\n@authenticate.com\nView Details\nView All Employees\nEmails Format About Revenue Employees Insights Funding Tech Stack Trending Companies FAQ\n\n...\n\nAbout Authenticate®\n\nIdentity Authentication & Background Checks\nView contact profiles from Authenticate®\n$\nAuthenticate® revenue & valuation\n* Annual revenue | $1,283,325\n* Revenue per employee | $86,000\n* Estimated valuation ? This valuation is estimated based on industry average for the Software Development industry and current estimated revenues | $4,200,000\n* Total funding | No funding\n\nEmployees by Management Level\n\nTotal employees: 11-20\nSeniority\nEmployees\nEntry\n7\nC-Suite\n2\nManager\n1\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nAuthenticate® has 10 employees across 5 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n5\nHR\n2\nDesign\n1\nShow all departments\nSee all employees\n\nFunding Data\n\nAuthenticate® has never raised funding before.\n\n...\n\nFrequently asked questions\n\nWhat is the address of Authenticate®?\nAuthenticate® is located in Santa Monica, California, US.\nWhen was Authenticate® founded?\nAuthenticate® was founded in 2018 , making it 8 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Authenticate® have?\nAuthenticate® has approximately 11-20 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contacts at Authenticate®\nFlag of IN\nAnshaj Goel\nCo-Founder & Cto\n@authenticate.com\nView Details\nFlag of US\nSteve Ward\nFounder Ceo\n@authenticate.com\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/authenticate",
+    "title": "Authenticate - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "* Open Jobs\nLoading...\nAuthenticate company logo\n\nAuthenticate\n\nUnclaimed\nauthenticate.com\n* Overview & Products\n* People\n* Alternatives & Competitors\n\nFounded Year\n\n2018\n\nAbout Authenticate\n\nAuthenticate focuses on identity verification and background checks within the security and compliance sector. The company offers services such as government-issued photo ID authentication and passport verification, as well as background checks that include criminal and employment history. Authenticate's solutions cater to various sectors including financial institutions, marketplaces, and healthcare. It was founded in 2018 and is based in Santa Monica, California.\n\nHeadquarters Location\n\n730 Arizona Avenue Suite 230\nSanta Monica, California, 90401,\nUnited States\nLoading...\nLoading...\n\n...\n\nBy assembling a world-class work group of experts, and filing a patent for its groundbreaking AI technology, Authenticate aims to commercialize applications that promote a more just and equitable society. For more information, visit authenticate.com . SOURCE EthicAi™\nSep 1, 2022\nHow identity theft is thwarted by identity verification infrastructure as a service\nSep 1, 2022\nAuthenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust Online\nAug 31, 2022\n13:30 EDT Authenticate.com Launches its Identity Verification Infrastructure as a Service (IaaS) for Platforms to Increase Trust...\nAug 17, 2021\nFIDO Alliance Announces Authenticate 2021 Agenda\nLearn more by requesting a demo\n\nAuthenticate Frequently Asked Questions (FAQ)\n\n* When was Authenticate founded?\nAuthenticate was founded in 2018.\n* Where is Authenticate's headquarters?\nAuthenticate's headquarters is located at 730 Arizona Avenue, Santa Monica.\n* Who are Authenticate's competitors?\nCompetitors of Authenticate include AuthenticID and 5 more.\nLoading..."
+    ]
+   },
+   {
+    "url": "https://authenticate.com/",
+    "title": "Identity Authentication & Background Verification API & SDK",
+    "excerpts": [
+     "Verify who they are. And what’s behind the name.\n\nAuthenticate is an identity verification platform that confirms a person is real and who they claim to be, then checks the criminal, driving, employment and education records behind the name. One provider instead of two.\n\n...\n\nDRIVER LICENCE TX\nNAME\nDOB\nID NUMBER\nADDRESS\nIDENTITY\nBACKGROUND RECORDS\nGovernment ID\n99\nLiveness & Face Match\n91\nKnowledge Based Auth\nPassed\nSSN Verification\nMatch\n7-Year Criminal\nClear\nCounty & Federal\nClear\nMVR & DMV\n2 Records\nEmployment\nConfirmed\nGlobal Watchlist\nClear\n99\nCONFIDENCE RATING\nRISK ASSESSMENT\nLOW\nIdentity confirmed · one driving record to review\nMONITORING\n\n...\n\nContact Us\n\nSubmit the form with any questions, and we'll be in touch within 24 hours.\nloader\nLoading...\nAuthenticate.com\nCopyright © 2026 Authenticating.com LLC. All rights reserved.\nAuthenticate is a consumer reporting agency for the services it classifies as Regulated Services. Not for use in decisions about hiring or retaining employees. Identity verification results are not consumer reports and may not be used to decide eligibility. Your rights: authenticate.com/consumer-rights .\nNIST AICPA HIPPA PCI iBeta_Level_2"
+    ]
+   },
+   {
+    "url": "https://remotefirstjobs.com/companies/authenticate",
+    "title": "Authenticate® | Remote First Jobs",
+    "excerpts": [
+     "* Share on LinkedIn\nIdentity verification platform with background checks and continuous monitoring.\nOverview Jobs Benefits\nAuthenticate® Logo\n## Authenticate®\n11-50 2018 authenticate.com\nIdentity verification platform with background checks and continuous monitoring.\nSpecialties\nAuthentication Identity Verification Background Checks\nFollow \nUpdated Feb 7, 2026\nView company jobs →\n\nAbout Authenticate®\n\nWe offer an identity verification platform to help businesses prevent fraud, enhance security, and comply with regulations. Our platform uses technology to streamline verification processes.\nOur identity verification services include Government-Issued Photo ID Authentication, SSN Verification, Knowledge-Based Authentication, Financial Account Ownership, and 2FA. We can analyze over 7,500 types of government-issued photo IDs and passports from 196 countries, using forensic analysis to detect forgery and fraud.\nWe also provide background checks, from criminal record checks to detailed federal and county-level investigations and civil court history reviews. Our True Continuous Monitoring (TCM) service offers real-time alerts on developments in an individual’s background. Our ReAuthenticate™ technology allows for user re-verification by comparing selfies against database records for faster, more secure transactions. Optional features include facial recognition, liveness detection, and knowledge quizzes.\nWe were founded in 2018. Our clients include Equifax, Guesty, Thomson Reuters, Twilio, AWS, TransUnion, Hostaway, DataDog, CIC, and Fideo.\n\nTeam & Culture\n\nWe have 11 to 50 employees.\n\nFrequently Asked Questions\n\n...\n\nAuthenticate®’s platform analyzes over 7,500 types of government-issued photo IDs or passports from 196 countries, utilizing advanced forensic analysis to detect fraud.\nDoes Authenticate® offer continuous monitoring for verified identities?\nYes, Authenticate® offers True Continuous Monitoring (TCM), which provides real-time alerts on critical developments in an individual’s background.\nWhat is ReAuthenticate™?\nReAuthenticate™ is a technology used for user re-verification. It confirms identities by comparing selfies against database records to facilitate faster and more secure transactions.\nWhen was Authenticate® founded?\nAuthenticate® was founded in 2018.\nWhat industries and sectors does Authenticate® specialize in?\nAuthenticate® is active in the Authentication, Identity, Verification, and Background Checks markets.\nHow many people work at Authenticate®?\nAuthenticate® has 11-50 employees.\nWhere does Authenticate® hire?\nAuthenticate® hires globally with a remote-first approach, allowing employees to work from anywhere.\nIs Authenticate® hiring?\nAuthenticate® is not actively hiring at the moment. Check back later for new opportunities.\nDoes Authenticate® hire for remote and work from home roles?\nYes, Authenticate® is a remote-first company.\nWhat is Authenticate®'s website?\nAuthenticate®'s website is authenticate.com .\nWhere to find Authenticate® on social media?\nYou can find Authenticate® on LinkedIn ."
+    ]
+   },
+   {
+    "url": "https://himalayas.app/companies/authenticate",
+    "title": "Authenticate",
+    "excerpts": [
+     "Authenticate\n\nAuthenticate.com provides identity verification and fraud prevention services to businesses, helping them stop cybercrime, ensure compliance (KYC/AML), and build trust online through their IaaS platform and various verification tools.\nOverview Tech Stack\n\nAbout Authenticate\n\nBusinesses and their customers today face significant challenges with online trust and security. The rise of sophisticated identity fraud and cybercrime means companies are constantly battling to protect sensitive data, prevent unauthorized access, and ensure the legitimacy of their users.\n\n...\n\nFAQs\n\n* When was Authenticate founded?\n* Authenticate was founded in 2017.\n* Who is the CEO of Authenticate?\n* Steve Ward is the CEO.\n* What industries or markets does Authenticate operate in?\n* Authenticate operates in the following markets: Identity Verification, Cybersecurity, Fraud Prevention, Regulatory Compliance, KYC AML Compliance, Digital Identity, Fintech, SaaS, Authentication Services, and Online Security Infrastructure.\n* How many employees does Authenticate have?\n* Authenticate has 11-50 employees.\n* Where does Authenticate have employees?\n* Authenticate has employees in United States.\n* Does Authenticate support remote work or working from home?\n* Yes, Authenticate is a remote-friendly company.\n* Does Authenticate offer a four-day work week?\n* No, Authenticate does not offer a four-day work week.\n* What is Authenticate's tech stack?\n* Authenticate has 2 technolog ies in their tech stack.\n* What is Authenticate's website?\n* Authenticate 's website is authenticate.com .\n* Where can I find Authenticate on social media?\n* You can find Authenticate on LinkedIn .\n\nTech stack\n\nLearn about the tools and technologies that Authenticate uses to build, market, and sell its products.\nView tech stack\n<Android SDK logo> Android SDK <React logo> React\nAuthenticate employees can create an account to update this tech stack.\nClaim this profile <Authenticate logo>AUAuthenticate\n\nCompany size\n\n11-50 employees\n\nFounded in\n\n2017\n\nChief executive officer\n\nSteve Ward\n\nMarkets\n\nIdentity Verification Cybersecurity Fraud Prevention Regulatory Compliance KYC AML Compliance Digital Identity Fintech SaaS Authentication Services Online Security Infrastructure\n\nEmployees live in\n\nUnited States\n\nSocial media\n\nAuthenticate's LinkedIn\nVisit authenticate.com\n\n...\n\nIdentity Verification Fraud Prevention\n{\"@context\":\"schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Himalayas\",\"item\":\"himalayas.app\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Remote companies\",\"item\":\"himalayas.app/companies\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Authenticate\",\"item\":\"himalayas.app/companies/authenticate\"}]}\n{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"name\":\"Authenticate\",\"url\":\"himalayas.app/companies/authenticate\",\"logo\":\"cdn-images.himalayas.app/q2bewhpcrlteeoxbt80p243i40su\",\"sameAs\":[\"authenticate.com?source=himalayas.app\",\"linkedin.com/company/authenticatedotcom/\"]}"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d459c639e52c6beeff8334f15ef88894"
+ }
+}

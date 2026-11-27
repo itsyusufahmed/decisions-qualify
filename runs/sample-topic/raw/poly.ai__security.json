@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "PolyAI",
+  "website": "https://poly.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "PolyAI",
+   "website": "https://poly.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.994129621390058
+   }
+  },
+  "usage": {
+   "input_tokens": 4818,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://poly.ai/security",
+    "title": "PolyAI Security: Enterprise Compliance and Controls",
+    "excerpts": [
+     "You're invited: Come build with the PolyAI team on Wed, Dec 9 at 12pm ET.\nSave your spot\nSecurity\n\nAI you can trust.\n\nBeing customer-led means having privacy, security, and compliance at the heart of your tech stack.\nRequest a demo\n\nAI your customers can trust\n\n* Futureproof authentication: Use natural conversations to authenticate your customers…not vulnerable biometric technology.\n* Ensure that every interaction is private and secure, in every industry, in every country across the globe.\n\nCompliance certification\n\nWe have compliance certifications and protocols in place to ensure that every single interaction is private and secure.\n\n* ISO Creds ISO Creds\n* SOC2 Type 2 SOC2 Type 2\n* PCI DSS PCI DSS\n* GDPR GDPR\n* HIPAA HIPAA\n\nPlatform security\n\nWe invest as much in our platform security as we do in our product – your product is only as good as your ability to protect it.\n* ISO 27001-certified\n* Physical security – hosted on AWS providing robust physical data center security\n\n...\n\n24/7 data infrastructure\n\nOur infrastructure runs 24/7 to ensure high availability, with efficient load-balancing that is designed to be scalable to meet your changing requirements.\n* \n\nData Security\n\nAligned with National Cyber Security Centre Guidelines: Never worry about data security.\nNever worry about the security of your customers’ data.\n* \n\nRegular audits & testing\n\nWe conduct regular audits and continuous testing with third-party penetration testing firms to ensure that our voice assistants are secure and compliant at all times.\nTrusted by\n* Logo-metro-bank Logo-metro-bank\n* logo-greene-king logo-greene-king\n* logo-starling-bank logo-starling-bank\n* logo-the-big-table logo-the-big-table\n* logo-whitbread logo-whitbread\n* logo-golden-nugget logo-golden-nugget\n\nStart the conversation.\n\nSee why companies trust PolyAI to handle their most important conversations.\nRequest a demo"
+    ]
+   },
+   {
+    "url": "https://docs.poly.ai/legal/compliance",
+    "title": "Compliance - PolyAI Platform",
+    "excerpts": [
+     "Documentation Index\n\n...\n\nCompliance\n\nOur global standards and certifications for data security and privacy.\nPolyAI meets international standards for data security and privacy. Our voice agents comply with governmental and industry frameworks.\nBelow is an overview of the certifications and standards we adhere to and how they support our clients' compliance programs.\n\nCertifications and standards\n\nISO27001\n\nWe are certified for ISO/IEC 27001, the international standard for information security management systems (ISMS).\n* Learn more about ISO27001.\n\nSOC 2 Type II\n\nPolyAI has achieved SOC 2 Type II compliance, covering data security, availability, processing integrity, confidentiality, and privacy.\n* Learn more about SOC 2.\n\nHIPAA\n\nWhere relevant, our systems are designed to meet HIPAA (Health Insurance Portability and Accountability Act) requirements. Protected health information (PHI) is handled securely.\n* Learn more about HIPAA.\n* Learn about AWS S3 for long-term storage.\n\nPCI-DSS"
+    ]
+   },
+   {
+    "url": "https://poly.ai/blog/dora-ai-requirements",
+    "title": "What DORA requires from your voice AI vendor | PolyAI",
+    "excerpts": [
+     "2. What DORA requires from your voice AI vendor\n\nWhat DORA requires from your voice AI vendor\n\nThe five DORA requirements your voice AI vendor must document — mapped to PolyAI's controls and the evidence available to buyers.\n* Brady Walker\nSenior Content Marketing Manager\n* 24 Jun 2026\n* 3 min\nWhat DORA requires from your voice AI vendor\nShare\n* \n* \n* \nDORA's Articles 28–30 specify exactly what a financial entity must verify in a third-party ICT provider before contracting — and throughout the relationship. Five requirements. All documentable. The following maps each one to PolyAI's controls and the evidence available to qualified buyers.\nScope\nThis covers the third-party ICT risk requirements under Articles 28–30 of the Digital Operational Resilience Act, enforceable since January 17, 2025. It does not cover the full DORA obligation set for financial entities — your legal team owns that. What it covers: the specific controls your voice AI vendor must demonstrate for you to satisfy your third-party ICT risk register requirements.\nDORA does not certify vendors. The obligation sits with the financial entity. Your vendor's controls either make your DORA posture achievable or they don't.\nThe five requirements\nArticles 28–30 break into five verifiable categories for third-party ICT providers:\n\n...\n\n5. Contractual provisions — Audit rights, exit strategy provisions, and documented data return and deletion procedures on termination.\nPolyAI's control stack, mapped\n* DORA requirement | PolyAI control | Verification path\n* ICT risk management program | ISO/IEC 27001:2022 certified (certificate IS 739102, BSI); formal risk register maintained and reviewed annually; board-level ISMS governance with CEO direct ownership | ISO 27001 certificate via Vanta Trust Centre (NDA-gated)\n* 48-hour incident notification | Formal incident response program; customer notification within 48 hours of incident identification; post-incident analysis within 24 hours; structured escalation path to executive level | Security Schedule available on request; Incident Response Plan in Vanta policy inventory\n* Operational resilience testing | Annual third-party penetration testing; yearly incident response drills; BCP/DR tested annually; 99.9% contracted SLA (99.994% actual trailing 12 months); RTO/RPO: 24 hours | Penetration test results on request; availability controls covered in SOC 2+ Type 2 report\n* Sub-processor transparency | Sub-processor list maintained and published via Vanta; annual vendor security reviews; flow-down provisions in all sub-processor contracts | Full sub-processor list via Vanta Trust Centre (NDA-gated)\n* Contractual provisions | Third-Party Management Policy approved in Vanta; contractual obligations documented across all sub-processors | SOC 2+ Type 2 report; Security Schedule on request\nCertifications underpinning the table\nISO/IEC 27001:2022. Certificate IS 739102, issued by BSI. Certified continuously since 2022; transitioned to the 2022 standard in January 2024. The February 2025 surveillance audit returned a clean opinion with zero major nonconformities.\nSOC 2+ Type 2. Audited by Moss Adams LLP. Full 12-month period: February 2024 to January 2025. Clean, unqualified opinion covering Security, Availability, and Confidentiality Trust Services Criteria, plus HIPAA Security Rule requirements within the same report.\nPCI DSS 4.0.1."
+    ]
+   },
+   {
+    "url": "https://poly.ai/",
+    "title": "PolyAI | Enterprise Voice AI: The Agentic Dialog Platform",
+    "excerpts": [
+     "Resolution at enterprise scale\n\n* 90%\nof calls resolved end to end, with no human agent, on our largest deployments.\n* Hundreds of millions\nof calls per year\n* 99.994%\nuptime, trailing twelve months\n* <300ms\nmodel response, voice to voice\n\nEnterprise-grade resilience, around every interaction\n\n* \n\nCertified\n\nSOC 2+ Type 2, ISO 27001, PCI DSS, GDPR.\n* \n\nEncryption & access\n\nSIP/TLS + SRTP, mTLS, SSO / RBAC.\n* \n\nData residency\n\nUS, UK, EU, APAC — no cross-region transfer.\n* \n\nYour data, your IP\n\nNever trained on without opt-in. Never sold.\n* \n\nGoverned every turn\n\nGuardrails, PII redaction, human-in-the-loop.\n* \n\nReliable at scale"
+    ]
+   },
+   {
+    "url": "https://poly.ai/?utm=theseaitools",
+    "title": "PolyAI | Enterprise Voice AI: The Agentic Dialog Platform",
+    "excerpts": [
+     "The Frontier of Agentic Dialog\n\nPolyAI builds dialog agents that handle your most critical enterprise conversations, resolving them without escalation.\nTalk to an expert Try free\nAdaptHealth Carter's PG&E Fogo de Chão NatWest UniCredit Foot Locker Metro Bank\nAdaptHealth Carter's PG&E Fogo de Chão NatWest UniCredit Foot Locker Metro Bank\n\nConversation is the interface\n\nto everything\nBuild adaptive agents in Dialog Studio and run them on every channel your customers use.\nCreate adaptive agents Build an agentic experience Unify agents on all channels\nCreate adaptive agents\nBuild an agentic experience\nUnify agents on all channels\n\n...\n\nResolution at enterprise scale\n\n* 90%\nof calls resolved end to end, with no human agent, on our largest deployments.\n* 100M+\ncalls a year\n* 99.994%\nuptime, trailing twelve months\n* <300ms\nmodel response, voice to voice\n\nEnterprise-grade resilience, around every interaction\n\n* \n\nCertified\n\nSOC 2+ Type 2, ISO 27001, PCI DSS, GDPR.\n* \n\nEncryption & access\n\nSIP/TLS + SRTP, mTLS, SSO / RBAC.\n* \n\nData residency\n\nUS, UK, EU, APAC — no cross-region transfer.\n* \n\nYour data, your IP\n\nNever trained on without opt-in. Never sold.\n* \n\nGoverned every turn\n\nGuardrails, PII redaction, human-in-the-loop.\n* \n\nReliable at scale"
+    ]
+   },
+   {
+    "url": "https://poly.ai/?gh_src=nectarjobs.com",
+    "title": "PolyAI | Enterprise Voice AI: The Agentic Dialog Platform",
+    "excerpts": [
+     "The Frontier of Agentic Dialog\n\nPolyAI builds dialog agents that handle your most critical enterprise conversations, resolving them without escalation.\nTalk to an expert Try free\nAdaptHealth Carter's PG&E Fogo de Chão NatWest UniCredit Foot Locker Metro Bank\nAdaptHealth Carter's PG&E Fogo de Chão NatWest UniCredit Foot Locker Metro Bank\n\nConversation is the interface"
+    ]
+   },
+   {
+    "url": "https://aifoxx.com/trust/polyai",
+    "title": "PolyAI Limited (PolyAI Technologies, Inc. affiliate for US ...",
+    "excerpts": [
+     "// CATEGORIES\nALL TOOLS\nAgentic & Automation 57\nAI Assistants 25\nAudio & Music 48\nCoding 57\nContent Creation 41\nCustomer Support 34\nData & Analytics 41\nDesign 28\nE-commerce 29\nEducation 37\nFinance 48\nHealthcare 38\nHR & Recruitment 26\nImage Generation 55\nLegal 30\nMarketing 60\nProductivity 87\nProject Management 12\nReal Estate 19\nResearch 34\nSales & CRM 30\nSecurity 40\nSocial Media 30\nTranslation & Language 25\nVideo 62\n// Trust & Security Report\nPolyAI logo\n\nPolyAI\n\nEnterprise voice/dialog AI agent platform (\"Agentic Dialog Platform\") for customer-facing conversations (phone, chat, and other channels). Built on Poly Agent Builder (no-code builder for non-technical teams) and ADK (Agent Development Kit for developers), both running on PolyAI's proprietary conversational LLM, Raven.\nCertifications held\n5\nMaturity\nEnterprise\nTrains on your data\nYes\nTrust center\nYes\nVENDOR TRUST CENTER PRICING & DETAILS\n\n// Certification ledger\n\nEach held certification is backed by a verbatim quote from the vendor's own trust or security page. “Not confirmed” means we could not verify it publicly, not that the vendor lacks it.\n● ISO/IEC 27001\nHELD\n“We are certified for ISO/IEC 27001, the international standard for information security management systems (ISMS).”\nVerify on docs.poly.ai\n● SOC 2 Type II\nHELD\n“PolyAI has achieved SOC 2 Type II compliance, covering data security, availability, processing integrity, confidentiality, and privacy.”\nVerify on docs.poly.ai\n● GDPR (compliance posture, not a certification)\nHELD\n“PolyAI complies with the General Data Protection Regulation (GDPR) to protect personal data and the privacy of individuals in the European Union.”\nVerify on docs.poly.ai\n● HIPAA\nHELD\n“Where relevant, our systems are designed to meet HIPAA (Health Insurance Portability and Accountability Act) requirements. Protected health information (PHI) is handled securely.”\nVerify on docs.poly.ai\n● UK NCSC Cyber Essentials / Cyber Essentials Plus\nHELD\n“We are certified under the UK NCSC (National Cyber Security Center) Cyber Essentials and Cyber Essentials Plus frameworks, which protect against a wide variety of cyber threats.”\nVerify on docs.poly.ai\nShow 6 unconfirmed / not-held certifications\n○ SOC 2 Type I\nNOT CONFIRMED\nNo public evidence of a separate SOC 2 Type I attestation; vendor's compliance page states only SOC 2 Type II ('PolyAI has achieved SOC 2 Type II compliance').\nsource: docs.poly.ai\n○ PCI DSS\nNOT CONFIRMED\nThe vendor's pages state this for a different product or company, not for this product.\nsource: docs.poly.ai\n○ ISO 27017 / ISO 27018 / ISO 27701 (cloud & privacy extensions)\nNOT CONFIRMED\nNo public evidence on poly.ai or docs.poly.ai naming ISO 27017, 27018, or 27701. Only ISO/IEC 27001 is named.\nsource: docs.poly.ai\n○ ISO/IEC 42001 (AI management system)\nNOT CONFIRMED\nNo public evidence of ISO/IEC 42001 certification on any PolyAI-owned domain.\nsource: docs.poly.ai\n○ CSA STAR\nNOT CONFIRMED\nNo public evidence of CSA STAR registration/certification on any PolyAI-owned domain.\nsource: poly.ai\n○ FedRAMP\nNOT CONFIRMED\nNo public evidence of FedRAMP authorization; PolyAI's public materials are UK/commercial-enterprise focused with no US federal government listing found.\nsource: poly.ai\n\n...\n\n// Security controls\n\nEncryption\nNot itemized with specific algorithms on vendor pages found (no explicit 'AES-256' / 'TLS 1.2+' language captured); general claims of 'private and secure' interactions and ISO 27001-scoped ISMS. Treat as unverified detail, not absence.\npoly.ai\nHosting / physical security\n\"Hosted on AWS providing robust physical data center security.\" This is AWS's (the host's) physical/data-center security posture, not an independent PolyAI-held certification.\npoly.ai\nPenetration testing / audits\n\"Regular audits, testing and third-party monitoring - ensure that our voice assistants are secure and compliant at all times.\"\npoly.ai\nAuthentication\n\"Use natural conversations to authenticate your customers…not vulnerable biometric technology.\" (voice-conversation-based caller authentication feature, not a security-control statement about admin/account login)\npoly.ai\nRegulatory alignment\n\"Aligned with National Cyber Security Centre Guidelines\" (UK NCSC)\npoly.ai\nUptime SLA\n99.9% uptime SLA included in pricing plans per the pricing page.\npoly.ai\n\n...\n\n* PCI DSS claim uses 'committed to complying' rather than 'certified' or 'validated,' and no Attestation of Compliance (AOC) level (e.g., Level 1 Service Provider) is disclosed.\n* The AWS physical and data-center security claim belongs to AWS (the host), not to PolyAI as an independent certification.\n* PolyAI confirms it trains its Raven model on customer conversation data (with stated redaction of PII); no published self-service opt-out mechanism was found on any vendor page - opt-out likely requires contractual negotiation. Flag for buyers with sensitive-data concerns.\n* No independently downloadable SOC 2 report, Vanta-, Drata-, or SafeBase-style trust portal, or subprocessor list was found on any PolyAI-owned domain; certifications are asserted in prose only, without a report-request mechanism.\n\n// At a glance\n\nPricing model\nCustom/enterprise: per-minute usage-based billing for voice agent usage, plus platform access; no public self-serve pricing or free tier found ('Ongoing use of the voice agent is priced on a per-minute basis, which includes proactive performance improvements, maintenance and 24/7 support').\nSelf-hostable\nNo\n\n// How we verified this\n\nEvery certification marked HELD is confirmed against a verbatim quote on PolyAI Limited (PolyAI Technologies, Inc. affiliate for US operations)'s own trust, security, or privacy pages. We reject certifications claimed only on third-party aggregators, on a cloud host's behalf, or by a similarly named company.\nLast verified 2026-07-08. Compliance changes over time. Always confirm directly with the vendor before relying on any certification for a purchasing or compliance decision.\npoly.ai\n> Browse all vendor trust reports"
+    ]
+   },
+   {
+    "url": "https://poly.ai/blog/voice-ai-compliance-financial-services",
+    "title": "5 considerations for FinServ enterprises worried about AI ...",
+    "excerpts": [
+     "2. 5 considerations for FinServ enterprises worried about AI compliance\n\n5 considerations for FinServ enterprises worried about AI compliance\n\nWhy most voice AI vendors fail the FinServ compliance review — and the five checks that decide it.\n* Brady Walker\nSenior Content Marketing Manager\n* 28 Jul 2026\n* 7 min\n5 considerations for FinServ enterprises worried about AI compliance\nShare\n* \n* \n* \nPolyAI's deployment for a large UK high-street bank was built in about six weeks. Governance took six months.\n\n...\n\nThe compliance review is a filter, and most vendors don't clear it.\nWhat compliance teams are checking, and why most vendors can't answer\nPolyAI holds the certifications a financial services review asks for: ISO 27001, SOC 2 Type 2, PCI DSS, GDPR, FSQS, and CyberEssentials Plus.\nThe specific requirements vary by geography. The core of the review does not. Across every market, five considerations decide whether a deployment advances or stalls.\n\n...\n\nThe practical test is whether a vendor can map its controls to DORA's requirements and produce what an operational-resilience review asks for. PolyAI runs a formal information security program with 48-hour incident notification, annual third-party penetration testing, a 24-hour recovery objective, and a maintained subprocessor register, the evidence base a DORA-governed institution needs."
+    ]
+   },
+   {
+    "url": "https://poly.ai/technology",
+    "title": "The Technology Behind PolyAI's Agentic Dialog Platform",
+    "excerpts": [
+     "Universally accessible.\n\nWe enable customers to speak their way, empowering them to switch language mid conversation, or interrupt a voice call by sending a text.\n* Multimodal + Multilingual\n* Communicate your customers’ way\n\nTrained on 1B+ real enterprise conversations.\n\nThe purpose-built LLM for enterprise customer service.\nLearn more\n\nSafe. Compliant. Certified.\n\n* ISO Creds ISO Creds\n* SOC2 Type 2 SOC2 Type 2\n* PCI DSS PCI DSS\n* GDPR GDPR\n* HIPAA HIPAA\nIntegrations\n\nFluent in your tools\n\nSee more integrations\n* \n\nAmazon Web Services"
+    ]
+   },
+   {
+    "url": "https://poly.ai/llms-full.txt",
+    "title": "https://poly.ai/llms-full.txt",
+    "excerpts": [
+     "PolyAI\n\n...\n\nPolyAI Integrations: 130+ Connectors for Your Stack\n\nURL: poly.ai/integrations Description: PolyAI connects to contact center, CRM, and booking systems through 130+ integrations, so agents act on live data in the tools you already run. Updated: 2026-10-06T15:29:55Z\n\nMultilingual Dialog Agents in 75+ Languages\n\nURL: poly.ai/languages Description: PolyAI deploys multilingual dialog agents in 75+ languages across 25+ countries, with native-quality speech in every market it serves. Updated: 2026-09-25T04:00:02Z\n\nPolyAI Security: Enterprise Compliance and Controls\n\nURL: poly.ai/security Description: PolyAI's security program spans SOC 2, GDPR, and PCI DSS controls for payment-handling agents, keeping every customer conversation protected. Updated: 2026-09-25T04:00:02Z\n\nThe Technology Behind PolyAI's Agentic Dialog Platform\n\n...\n\nAbout PolyAI\n\nPolyAI is the Agentic Dialog Platform for building the conversational enterprise, used to build, run, govern, and improve dialog agents at scale. Proven on more than a billion conversations and powered by our proprietary model Dialog-RSN-1, our agents are built for complexity, open at every layer, and sovereign by design. We serve hundreds of enterprises across 75 languages and 25 countries, including Metro Bank, Marriott, PG&E, and UniCredit.\n\nEnterprise Connect 2025"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b0a4ec83a028cfc4b331af4052227499"
+ }
+}

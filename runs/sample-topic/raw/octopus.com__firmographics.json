@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Octopus Deploy",
+  "website": "https://octopus.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Octopus Deploy",
+   "website": "https://octopus.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.486,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "australia",
+    "probabilities": {
+     "united_states": 0.0021120953032743913,
+     "canada": 0.00036857328469845136,
+     "united_kingdom": 0.009875034464462166,
+     "germany": 8.13731750378798e-05,
+     "france": 7.624262466859424e-05,
+     "netherlands": 9.08964989895257e-05,
+     "israel": 9.025315176132819e-05,
+     "india": 7.841741017439966e-05,
+     "australia": 0.984686033396335,
+     "singapore": 0.0001001592742948326,
+     "other": 0.0017221149848272526,
+     "unknown": 0.0007188064314762729
+    },
+    "confidence": 0.9832938546141836
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.00029757239299917386,
+     "51_200": 0.0032698941309315297,
+     "201_1000": 0.9840768381053057,
+     "1001_plus": 0.000296361248695819,
+     "unknown": 0.012059334122067751
+    },
+    "confidence": 0.9800960476316319
+   }
+  },
+  "usage": {
+   "input_tokens": 2849,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/octopus-deploy",
+    "title": "Octopus Deploy | LinkedIn",
+    "excerpts": [
+     "Accelerate software delivery with repeatable deployments\n\nSee jobs Follow\n* View all 328 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nOctopus Deploy sets the standard for Continuous Delivery (CD), empowering software teams to deliver value in an agile way.\n\n...\n\nOctopus also actively contributes to the developer community with open-source projects. Handle complex software delivery at any scale with Octopus Deploy.\nWebsite https://octopus.com\nExternal link for Octopus Deploy\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters South Brisbane, Queensland\nType Privately Held\nFounded 2012\nSpecialties DevOps, Automated Deployment, Release Management, .NET Deployment, java deployment, node.js deployment, kubernetes deployment, aws deployment, azure deployment, Continuous Delivery, Continuous Deployment, Operations, and Kubernetes"
+    ]
+   },
+   {
+    "url": "https://ir.octopus.com/",
+    "title": "Octopus Deploy Investor Relations",
+    "excerpts": [
+     "Octopus Deploy is on mission to set the standard for Continuous Delivery. We are a privately held company, but we believe in operating with the transparency of a public one. We are building a world-class software business, and we're proud to share our progress along the way.\n\n...\n\nWe publish updates to this site quarterly. Subscribe to be notified when we post a new update.\nSubscribe\n\nOctopus at a glance\n\nJanuary 2026, all figures in USD\n$83M\nEnding ARR\n10%\nYear-on-year ARR growth\n1%\nNon-GAAP rolling 12 month cash profit\n90%\nNon-GAAP gross margin\n106%\nDollar-based NRR\n89%\nDollar-based GRR\n3,861\nTotal customers\n149\nCustomers with ARR > $100K\n\nLatest announcements\n\n10\nJun\n\nOctopus Deploy Q4 FY2026 Results and Presentation"
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/11480295",
+    "title": "OCTOPUS DEPLOY LTD overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search for a company or officer\nSearch Advanced company search Link opens in new window\n\nOCTOPUS DEPLOY LTD\n\nCompany number 11480295\nFollow this company File for this company\n\n...\n\nRegistered office address Octopus Deploy 3rd Floor, 86-90 Paul Street, London, England, EC2A 4NE\nCompany status Active\nCompany type Private limited Company\nIncorporated on 24 July 2018\n\nAccounts\n\nNext accounts made up to 31 January 2027 due by 31 October 2027\nLast accounts made up to 31 January 2026\n\nConfirmation statement\n\nNext statement date 13 December 2026 due by 27 December 2026\nLast statement dated 13 December 2025\n\nNature of business (SIC)\n\n* 62020 - Information technology consultancy activities\nTell us what you think of this service (link opens a new window) Is there anything wrong with this page? (link opens a new window)"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/3565351",
+    "title": "Octopus Deploy | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nOctopus Deploy’s cover photo\n\nOctopus Deploy\n\nSoftware Development\n\nSouth Brisbane, Queensland 34,775 followers\n\nAccelerate software delivery with repeatable deployments\n\nSee jobs Follow\n* View all 328 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nOctopus Deploy sets the standard for Continuous Delivery (CD), empowering software teams to deliver value in an agile way."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/octopus-deploy",
+    "title": "Octopus Deploy — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Continuous Deployment & Delivery Software for DevOps teams\nSave\nFollow\nOctopus Deploy is a devops company in Brisbane, Australia, founded in 2012. It has raised $220.1M across 3 rounds, most recently a $45.6M Series B in October 2025.\nDevOps Developer Tools\nShare Claim or update this profile Report data issue\nHeadquarters Brisbane\nEmployees 201–500\nFounded 2012\nBusiness Model SaaS\nWebsite octopus.com\nTotal Funding $220.1M\nLast Round $45.6M Series B Oct 2025\nRounds 3\n\n...\n\nOctopus Deploy builds deployment and operations automation software for professional software teams. Founded in Brisbane, Australia in 2012 by Paul and Sonia Stovell, the platform handles release management, deployment automation, and runbooks\n\n...\n\nLinkedIn X (Twitter) GitHub\n\nFunding History\n\nData from Indexed.vc · Updated September 2, 2026 · Cite"
+    ]
+   },
+   {
+    "url": "https://octopus.com/company",
+    "title": "Our story and our team - Octopus Deploy",
+    "excerpts": [
+     "Connect on LinkedIn\nJoanna Wyganowska\n\nJoanna Wyganowska\n\nChief Marketing Officer. Joanna has more than 20 years of experience running product marketing for software startups and software giants alike.\nConnect on LinkedIn\nOrli Remez\n\nOrli Remez\n\nChief People Officer. Orli is passionate about creating workplaces where everyone can perform at their best.\nConnect on LinkedIn\nAndrew Best\n\nAndrew Best\n\nChief Technology Officer. Andrew leads engineering at Octopus and is responsible for Octopus's technical strategy and execution.\nConnect on LinkedIn\nMike Nguyen\n\nMike Nguyen\n\nChief Customer Officer. Mike leads our technical customer-facing teams from first contact to production, helping customers get real, measurable results from Octopus\nConnect on LinkedIn.\nAlex Rolley\n\n...\n\nOctopus surpasses $50M in revenue and 3,700 customers, and has over 200 employees .\nseven people conference photo history of octopus 2023\n\nFun facts we're proud of"
+    ]
+   },
+   {
+    "url": "https://craft.co/octopus-deploy",
+    "title": "Octopus Deploy Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Supplier Risk\n\nOctopus Deploy\n\nTotal Funding\n$174.5 M\n\nOctopus Deploy Summary\n\nCompany Summary\n\nOverview Octopus Deploy is a company developing a deployment and runbook automation platform. It enables companies to manage releases, automate deployments, and operate applications with automated runbooks.\nType Private\nStatus Active\nFounded 2012\nHQ South Brisbane, AU | view all locations\nWebsite https://octopus.com/\nCybersecurity rating\nSectors * Technology\n* automation\n* developer tools\n* enterprise software\n* Homepage\n* Linkedin\n* facebook\n* youtube\n* twitter\n\nTable of Contents\n\n* Operating Metrics\n* Locations\n* Competitors\n\nOperating Metrics View all\n\nDeployments to Date\n150M\nNov, 2021\nTrademarks (US)\n1\nNov, 2021\nUsers\n350K\nNov, 2021\n\nLocations View all\n\n1 location detected\n\n* \n\nSouth Brisbane, QLD HQ"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/octopus-deploy",
+    "title": "Octopus Deploy Overview, Address & Contact",
+    "excerpts": [
+     "Prospeo\n* Login\n* Get Started\nHero Section Background Hero Section Background\nOctopus Deploy\n\nOctopus Deploy\n\nSoftware Development • Flag of AU Brisbane, Queensland, Australia • 201-500 Employees\nView Top Employees At Octopus Deploy\nCompany overview\n* Headquarters | 199 Grey St, Level 4, South Brisbane, Queensland 4101, AU\n* Phone number | +6115128230256\n* Website | octopus.com\n\n...\n\n* Founded | 2012\n* Employees | 201-500\n* Socials | \nKey Contact at Octopus Deploy\nFlag of AU\nLucy Edmonds\nExecutive Assistant to Chief Executive Officer\n\n...\n\nWhat is the address of Octopus Deploy?\nOctopus Deploy is located in Brisbane, Queensland, AU.\nWhat is the phone number of Octopus Deploy?\nYou can reach Octopus Deploy at +6115128230256 .\n\n...\n\nOctopus Deploy has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.\nHow much funding has Octopus Deploy raised?"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/octopusdeploy/__0gCa5rs8cM9zHxMhgCuoFF0DQ6n-hL5DysYFEY329EY",
+    "title": "Octopus Deploy - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Octopus Deploy - Company Profile\n\nsoonicorn\nLast updated: June 4, 2026\nClaim Profile Suggest Edits\n\n...\n\n16 th among 233 active competitors\nEmployee Count\n379 as on May 31, 2026\nInvestment & Acquisitions\nCodefresh & 1 more\nSimilar Companies\nNetlify & 239 more\nView Octopus Deploy's full profile\n\nLegal entities associated with Octopus Deploy\n\nOctopus Deploy is associated with 1 legal entity given below:\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Documents\n\n...\n\nOctopus Deploy's employee count trend\n\nOctopus Deploy has 379 employees as of May 26. Here is"
+    ]
+   },
+   {
+    "url": "http://octopus.com/company/contact",
+    "title": "Contact Octopus Deploy - Octopus Deploy",
+    "excerpts": [
+     "Translate with Google\nContact Us\n\nContact Octopus Deploy Sales and Support\n\nFor Sales and Support\n\nUse this form if you're interested in learning more about Octopus, or if you're an existing customer with questions or need help from our Support team.\nRequired fields are marked with *\nFirst name *\nLast name *\nEmail *\nCompany name\nPhone Number\nCountry/Region Select...\n\n...\n\nWe'll keep the information you give us safe and only use your details for what you've asked for.\nLeave this field empty\nSend\n\nOther ways to contact Octopus\n\nContact Sales directly\n\nEmail: sales@octopus.com\nPhone: +1 512-823-0256\n\nContact Finance\n\nEmail: accounts.receivable@octopus.com\n\nContact Technical Support\n\n...\n\nOctopus Deploy office address\n\nLevel 4, 199 Grey Street, South Brisbane, QLD 4101, Australia\nView on Google Maps\n\nReport a security incident\n\nEmail: security@octopus.com"
+    ]
+   }
+  ],
+  "decision_id": "decisions_99e3edc2ce6096b95dfa2efea4b7fa4d"
+ }
+}

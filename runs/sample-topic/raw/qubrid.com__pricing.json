@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Qubrid AI",
+  "website": "https://qubrid.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Qubrid AI",
+   "website": "https://qubrid.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.49,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9351563091762503
+   }
+  },
+  "usage": {
+   "input_tokens": 2830,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.qubrid.com/pricing",
+    "title": "Pricing | Qubrid AI Platform | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nSimple, transparent pricing\n\nPay only for what you use. No hidden fees across AI models, GPU compute, and hardware.\nAI Models GPU Compute AI Appliances\nShow: 5 / page 10 / page 20 / page 50 / page\nGet API Key\n* Model | Input / 1M | Output / 1M\n* Qwen/Qwen4-Max | $1.62 | $4.88\n* thinkingmachines/Inkling-2-Small | $0.34 | $1.15\n* RekaAI/reka-edge-2603 | $0.11 | $0.11\n* RekaAI/reka-flash-3 | $0.11 | $0.23\n* Qwen/Qwen3.8-Max | $1.90 | $5.69\n* Qwen/Qwen3.8-Max-0902 | $1.90 | $5.69\n* Qwen/Qwen3.8-Flash | $0.13 | $0.44\n* Qwen/Qwen3.8-27B | $2.00 | $6.00\n* Qwen/Qwen3.7-Max | $2.50 | $7.50\n* Qwen/Qwen3.7-Plus | $0.40 | $1.60\n1–10 of 68 models\n1 2 3 4 5\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/ai-appliances",
+    "title": "AI Appliances - Pre-Built AI Workload Environments",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nAI Appliances\n\nPre-configured AI server hardware, factory burn-in tested and ready to deploy with Qubrid AI OS.\nShowing 4 of 4 systems\n* Appliance | GPUs | SKU | Compute | GPU Memory | Starting At | \n* LLM Gen AI Appliance Server 8 x NVIDIA RTX PRO 6000 96GB GPU Blackwell Edition NVIDIA RTX | 8 | QAI-LLM-8SRPRO6000 | 128 Cores | 768GB (8 x 96GB) | $234,000 $254,000 SALE | \n* Qubrid LLM Gen AI Appliance Server 8 x NVIDIA B200 180GB HGX NVLink GPU Air Cooled NVIDIA B200 | 8 | QAI-LLM-8SB200 | 128 Cores | 1440GB (8 x 180GB) | $564,000 $600,000 SALE | \n* Qubrid LLM Gen AI Appliance Server 8 x NVIDIA H200 141GB HGX NVLink GPU NVIDIA H200 | 8 | QAI-LLM-8LH200 | 192 Cores | 1128GB (8 x 141GB) | $388,600 $421,000 SALE | \n* Qubrid LLM Gen AI Appliance Server 8× NVIDIA B300 288GB HGX NVLink GPU Air-Cooled Server Appliance NVIDIA B300 | 8 | QAI-LLM-8SB300 | 128 Cores | 2304GB (8 x 288GB) | $680,000 $735,500 SALE |"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/contact",
+    "title": "Contact Us | Sales & Enterprise Support | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nGet in Touch\n\nContact the Qubrid AI team\n\nWhether you’re planning a new AI initiative, scaling GPU infrastructure, or evaluating hybrid deployment options, our specialists can help you design the right architecture, pricing model, and onboarding plan.\n\nEnterprise deployments\n\nDesign reserved clusters, dedicated bare metal, or on-prem appliances with managed services.\n\nAI platform onboarding\n\n...\n\nExplore integrations, OEM opportunities, and co-sell programs tailored to your market.\n\nSupport & success\n\nAlready a customer? Let us know how we can assist with operations, optimization, or training.\n703-570-7300\nTalk directly with our sales engineering team about your GPU needs.\ndigital@qubrid.com\nSend project details or partnership questions and we’ll respond within one business day."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/faq",
+    "title": "FAQ - Qubrid AI",
+    "excerpts": [
+     "What is Qubrid AI and how can it benefit my team?\nQubrid AI is a comprehensive AI platform that provides GPU compute, model inference, fine-tuning, and RAG capabilities. It benefits teams by offering scalable infrastructure, cost-effective pricing, and seamless deployment of AI models without the complexity of managing hardware. How does the free trial work?\nSign up and get access to our platform with free credits to test GPU instances, model inference, and fine-tuning capabilities. No credit card required for the initial trial period. Can I change my plan later?\nYes, you can upgrade or downgrade your compute instances and billing plans anytime from your dashboard. Scale up during high-demand periods and scale down to save costs. Do you offer any discounts?"
+    ]
+   },
+   {
+    "url": "https://platform.qubrid.com/billing",
+    "title": "AI Models Catalog | Qubrid AI Platform",
+    "excerpts": [
+     "Get started with just $5 deposit\nGPU\nModels\nAgents New\nCompare\nAPI Keys\nDocs\nBuy Credits\nLogin\n\nOne API for All Models\n\nNo need to sign up with multiple model providers. One API for Qwen, Deepseek, Kimi and other models.\nEstimate API costs\nAll Models Text Code Vision OCR\nRequest New Model Get API Key View Docs\nShowing 80 of 80 models\nSort by: Trending\nProviders: All\nClear\n* Model | Category | Context | Provider | Parameters | Price ( per 1M Tokens) | Action\n* MiniMaxAI/MiniMax-M3 logo MiniMaxAI/MiniMax-M3 logo MiniMax M3 latest | Vision | Per MiniMax M3 limits | MiniMax | MiniMax-M3 | Context <= 512K 50% off Input: $0.60 $0.30 Cached: $0.12 $0.060 Output: $2.4 $1.2 See more (2 tiers) | Get API key\n* Qwen/Qwen3.7-Plus logo Qwen/Qwen3.7-Plus logo Qwen3.7 Plus latest | Vision | Up to 256K tokens / multi-image |"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/",
+    "title": "More than a NeoCloud - The Unified Platform for GPUs & Open Models",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nMore than a NeoCloud The Unified Platform for GPUs & Open Models\n\nAny GPU. Any Model. Anywhere! GPUaaS and one API for inference on open models. Deploy on-demand in the cloud or reserve dedicated infrastructure on-premises for sovereign AI.\nLaunch GPUs Explore Models\n$1.38 /hr\nOn-Demand starts at\n< 60 sec\nGPU Provisioning\n65 +\nOpen Source Models\n$0.12 /1M\nInference, starting at\nLive Model Inference Sandbox\nZero Cold Start\n\n...\n\n} , { \"role\" : \"user\" , \"content\" : \"Optimize our GPU inference pipeline.\" } ] , temperature = 0.6 , stream = True ) for chunk in response : print ( chunk . choices [ 0 ] . delta . content or \"\" , end = \"\" )\nBase URL: https://qubrid.com/v1 Get API Key\nModels GPUs\n\n...\n\nlogo ### RekaAI/reka-edge-2603 NEW Reka AI • 16,384 Tokens $0.11 / 1M input tokens $0.11 / 1M output tokens Reka AI logo Reka AI logo ### RekaAI/reka-flash-3 NEW Reka AI • 65,536 Tokens $0.11 / 1M"
+    ]
+   },
+   {
+    "url": "https://platform.qubrid.com/pricing",
+    "title": "Pricing | Qubrid AI Platform | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nSimple, transparent pricing\n\nPay only for what you use. No hidden fees across AI models, GPU compute, and hardware.\nAI Models GPU Compute AI Appliances\nShow: 5 / page 10 / page 20 / page 50 / page\nGet API Key\n* Model | Input / 1M | Output / 1M\n* Qwen/Qwen3.8-Max | $1.90 | $5.69\n* Qwen/Qwen3.8-Max-0902 | $1.90 | $5.69\n* Qwen/Qwen3.8-Flash | $0.13 | $0.44\n* Qwen/Qwen3.8-27B | $2.00 | $6.00\n* Qwen/Qwen3.7-Max | $2.50 | $7.50\n* Qwen/Qwen3.7-Plus | $0.40 | $1.60\n* Qwen/Qwen3.8-Omni-Flash | $0.17 | $0.54\n* moonshotai/Kimi-K2.6 | $0.89 | $3.71\n* mistralai/Mistral-7B-Instruct-v0.3 | $0.09 | $0.15\n* nvidia/NVIDIA-Nemotron-3-Super-120B-A12B | $0.34 | $1.03\n1–10 of 79 models\n1 2 3 4 5\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/about",
+    "title": "About Us | A Note From Our Founder | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nA note from our founder\n\nFrom $5 to $5B — AI Infrastructure for All\n\nPranay Prakash — Founder and CEO of Qubrid AI\nPranay Prakash\n- Founder & CEO, Qubrid AI\nTo our partners, developers, and the global enterprise community:\nWhen I launched Qubrid AI, I saw a severe flaw crippling the artificial intelligence landscape.\n\n...\n\nOur platform is engineered to eliminate the friction of both training and inference workloads, giving you total data governance and flexible compute that scales precisely with your needs.\n\n...\n\nTap directly into our unified serverless Model API. With just a $5 deposit, you can immediately start low-latency inference over dozens of leading open-source models without managing any underlying hardware.\n\n...\n\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b9366a4fc3dba248e375962ec42d272c"
+ }
+}

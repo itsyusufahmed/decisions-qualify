@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "On3 Works",
+  "website": "https://on3works.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "On3 Works",
+   "website": "https://on3works.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.457,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.05034896020722685
+   }
+  },
+  "usage": {
+   "input_tokens": 2094,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://on3works.com/about",
+    "title": "About ON3 Works: AI-Native Tech Recruitment Agency (UK & Spain)",
+    "excerpts": [
+     "ON3 Works is an AI-native technical recruitment agency that finds, vets and shortlists engineers, developers and IT specialists for companies hiring in the United Kingdom and Spain.\n\n...\n\n* →Companies hiring staff, principal, founding and technical leadership roles\n* →Cybersecurity and deep-tech teams (HPC, chips, embedded systems)\n\n...\n\nWe communicate by email and video call.\n\nKey facts about ON3 Works\n\n* Company name | ON3 Works\n* Type | AI-native technical recruitment agency (tech headhunter)\n* Founded | 2022\n* Founders | John Kinloch (Co-founder & CEO) and Daniel Kinloch (Co-founder)\n* Headquarters | Mallorca, Spain (remote-first)\n* Markets | United Kingdom and Spain\n* Website | on3works.com\n* Core offering | Permanent hiring of engineers, developers and IT specialists"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/on3works",
+    "title": "ON3 WORKS | LinkedIn",
+    "excerpts": [
+     "* View all 14 employees\n* Report this company\n\nAbout us\n\nOn3 Works is an AI-native technical recruiting firm specialising in developers, engineers, and IT professionals across the UK and Spain.\n\n...\n\nBoth services run on the same proprietary technology, the same private database, and the same technical recruiting judgment. The difference is how much human vetting you need before a candidate reaches your team. Founded in 2022. 90%+ twelve-month retention across placed candidates.\nWebsite http://www.on3works.com\nExternal link for ON3 WORKS\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters London\nType Privately Held\nFounded 2022\nSpecialties HR, TECH, and recruitment\n\nEmployees at ON3 WORKS\n\n* ### Chris Kamarianakis\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 14 employees at ON3 WORKS\n\nSign in\n\nWelcome back"
+    ]
+   },
+   {
+    "url": "http://www.on3works.com/",
+    "title": "ON3 Works — AI-Native Technical Recruitment, UK & Spain",
+    "excerpts": [
+     "— INDEX 003 · IN THEIR WORDS\n\"\nOn3 Works has become my favorite external recruiting partner.\n\n...\n\nRead → COMPARE · TOPTAL ### Toptal Alternative for Permanent Hiring in Europe (2026) Freelance hourly vs permanent placement — cost, vetting and compliance compared. Read → GUIDE · FEES-UK ### Recruitment Agency Fees UK: What You'll Pay in 2026 15–30% vs 7–20% — UK agency fee models, hidden costs, real examples.\n\n...\n\nWe are AI-native recruiters. Our process is built around proprietary AI, our own technical talent database, and a curated network of top developers and IT professionals across the UK and Spain. Traditional agencies often rely on LinkedIn searches, inbound applicants, and manual outreach. We combine AI search, structured data, network access, and technical recruiting judgment to find candidates who are already qualified.\n02 What do you mean by \"qualified candidates\"?\n+\nA qualified candidate is someone with evidence of being able to do the actual work required."
+    ]
+   },
+   {
+    "url": "https://on3works.com/about-us",
+    "title": "ON3 Works — Hire the top 3% of engineers in the UK & Spain",
+    "excerpts": [
+     "— INDEX 003 · IN THEIR WORDS\n\"\nOn3 Works has become my favorite external recruiting partner.\n\n...\n\n◇ 90-day replacement window\nTalk to Atelier →\n— INDEX 008 · QUESTIONS\n\nStraight\n\nanswers.\n01 What makes you different from a normal recruitment agency?\n+\nWe are AI-native recruiters. Our process is built around proprietary AI, our own technical talent database, and a curated network of top developers and IT professionals across the UK and Spain. Traditional agencies often rely on LinkedIn searches, inbound applicants, and manual outreach. We combine AI search, structured data, network access, and technical recruiting judgment to find candidates who are already qualified.\n02 What do you mean by \"qualified candidates\"?\n+\nA qualified candidate is someone with evidence of being able to do the actual work required."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/on3/",
+    "title": "ON3 Mobile Learning Platform Security & Compliance Profile",
+    "excerpts": [
+     "ON3 Mobile Learning Platform maintains an access-gated trust center hosted by Vanta; its framework claims are not publicly visible.\nHR & Workforce\n0\nAdvertised frameworks\nVanta\nTrust center platform\n\n...\n\nON3 Mobile Learning Platform’s trust center requires a request-access step, so its framework claims were not publicly visible as of November 3, 2026. The Trust Center Directory reports only what is public; request access on the trust center to see current claims.\n\nPublic security hygiene\n\nFour public signals on on3.ai, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n* ✗ security.txt : a contact file at /.well-known/security.txt\n\n...\n\nCheck your own with the scorecard .\n\nCompliance timeline\n\n1. March 2025\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory"
+    ]
+   },
+   {
+    "url": "https://on3works.com/es/sobre-nosotros",
+    "title": "Sobre ON3 Works: agencia de selección técnica con IA (España y UK)",
+    "excerpts": [
+     "title: \"Sobre ON3 Works: agencia de selección técnica con IA (España y UK)\" meta: author: \"ON3 Works\" description: \"ON3 Works es una agencia de selección técnica con IA fundada en 2022 por John y Daniel Kinloch.\n\n...\n\nEN Contacto →\n— SOBRE NOSOTROS · ON3 WORKS\n\nDos hermanos mallorquines, reclutando con IA desde 2022.\n\n...\n\nNos comunicamos por email y videollamada.\n\nDatos clave de ON3 Works\n\n* Nombre | ON3 Works\n* Tipo | Agencia de selección técnica con IA (headhunter IT)\n* Fundada | 2022\n\n...\n\n¿ON3 Works es una agencia de selección?\n\nSí. ON3 Works es una agencia de selección técnica para contratos en plantilla, construida sobre IA propia en lugar de búsquedas manuales en LinkedIn. Una persona valida a cada candidato antes de que lo veas.\n\n¿Quién fundó ON3 Works?\n\nLos hermanos John y Daniel Kinloch fundaron ON3 Works en Mallorca en 2022."
+    ]
+   },
+   {
+    "url": "https://on3works.com/network",
+    "title": "Profiles We Cover — Engineering, Data, ML, DevOps, Security & IT Talent | ON3 Works",
+    "excerpts": [
+     "title: \"Profiles We Cover — Engineering, Data, ML, DevOps, Security & IT Talent | ON3 Works\" meta: author: \"ON3 Works\" description: \"The technical profiles we recruit across the UK and Spain:\n\n...\n\n/\n3. Profiles We Cover\n— PROFILES WE COVER\n\nThe technical profiles we recruit — and the network they come from.\n\nWe recruit across the full technical stack: engineering, data, ML, DevOps, security, IT and technical leadership. Every profile we put in front of you is sourced from a private network of practitioners across the UK and Spain who have shipped real systems, operated real production environments and passed a serious technical bar.\nOur network is not a job board. It is a curated, continuously refined group of senior practitioners — sourced through proprietary AI, engineer referrals, and direct technical conversations."
+    ]
+   },
+   {
+    "url": "https://on3works.com/ai-recruiting",
+    "title": "AI Recruiting Explained: How the Pipeline Works & What It Costs (2026)",
+    "excerpts": [
+     "Responsiveness and professionalism through the process.\nEvery signal becomes a structured data point in ON3's database. Profiles are not static documents — they are continuously enriched as new interactions occur and re-scored as new roles arrive.\n— The database\n\n1.7M+ structured profiles, continuously scored\n\nON3 Works does not start every search from zero. The ON3 database contains 1.7M+ technical profiles across the UK and Spain, parsed into structured fields: skills, frameworks, seniority, experience history, salary data, location, availability, and signals from prior screening conversations.\n\n...\n\nCritically, profiles are continuously re-scored as new roles arrive. When a client submits a brief, ON3's pipeline does not just search the database — it re-evaluates every relevant profile against the new requirements.\n\n...\n\nON3 Works runs a three-stage AI pipeline against its database of 1.7M+ structured UK and Spanish technical profiles."
+    ]
+   }
+  ],
+  "decision_id": "decisions_727180f43d0ed1df00365d5eb6095996"
+ }
+}

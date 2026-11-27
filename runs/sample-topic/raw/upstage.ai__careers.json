@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Upstage",
+  "website": "https://upstage.ai",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Upstage",
+   "website": "https://upstage.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.594,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.963220872557909
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.15653315700977224
+   }
+  },
+  "usage": {
+   "input_tokens": 2746,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://careers.upstage.ai/en/o/226753",
+    "title": "SDR (Sales Development Representative, 계약직 1년)",
+    "excerpts": [
+     "logo\nHomepage ↗\nNewsroom↗\nAbout Us\nHiring Process\nNotice\nJob Openings\nEnglish\nSDR (Sales Development Representative, 계약직 1년)\nDivision\nUpstage\nJob group\nBusiness\nJob\nSales Development Representative\nExperience Level\nExperienced 1 years or more\nJob Types\nFixed-term contract\nLocations\n강남 오피스 서울특별시 강남구 테헤란로7길 22 한국과학기술회관 2관 8-10층\n\n...\n\n* Salesforce, HubSpot 등 CRM 및 세일즈 자동화 툴 경험\n* 고객의 니즈를 파악하고 리드 적합도를 판단할 수 있는 역량\n* 단순 미팅 수 확보보다 전환 가능성이 높은 리드를 발굴·관리한 경험\n우대 사항\n* B2B SaaS 또는 테크 기업에서 SDR, BDR, Account Development 경험\n* 생성형 AI, LLM, AI Agent 등 AI 기술 및 시장에 대한 이해\n\n...\n\n본 포지션은 Upstage의 B2B AI 비즈니스 확장을 위한 SDR(Sales Development Representative), 1년 계약직 포지션입니다. 고객 발굴부터 리드 검증, Discovery Call, SQL 전환 및 세일즈 핸드오프까지 초기 세일즈 파이프라인의 품질을 책임지는 핵심 역할을 수행하며, 이를 위해 다음과 같은 업무를 수행합니다."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/careers",
+    "title": "Careers | Upstage AI",
+    "excerpts": [
+     "Join our Team\n\nWe’re committed to make AI beneficial so that businesses can achieve their best work, every day.\nSee Open Roles\n\nOne team\n\nWe believe great things happen when people work together.\n\nOne step more\n\nWe are always looking for new ways to improve the way we work.\n\nPersonal growth\n\nWe strive for both personal and professional growth.\n\nSharing\n\nWe promote clear communication, both within our team and customers.\n\nEthics\n\nMake choices that you can be proud of.\n\nLife at Upstage\n\nAt Upstage, we call our members \"Stars.\" Here's how Stars work as one team.\n\nAutonomous and flexible remote work environment\n\nRemote working system\nFlexible working hours\n\n...\n\nBirth and adoption gift—even for pets!\n\nJoin Upstage\n\nOur dynamic, fast-paced environment is perfect for those who thrive on innovation, creativity, and a shared commitment to excellence.\nSee Open Roles"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/",
+    "title": "Upstage AI - Building intelligence for the future of work",
+    "excerpts": [
+     "Supercharge\n\nInsurance\n\nFinance\n\nHealthcare\n\nManufacturing\n\nwith AI.\n\nExperience the future of work.\n\nUpstage builds powerful large language models and document processing engines to transform workflows and empower leading businesses like yours.\nTry Studio\nDeveloper Console\n\nHigh-performance AI built by experts\n\nBuilt and refined by our team of AI experts, our technology brings the highest standards of accuracy and performance to your business.\nDocument Parse Process image\n\nDocument Parse\n\nConvert PDFs, scans, and emails into clean, machine-readable text ready for AI pipelines.\nTry in Playground Learn more\nInformation extract Process image\n\n...\n\nEnterprise-grade language model family optimized for speed and groundedness.\nTry Solar Chat Learn more\n\nTransforming high-stakes industries\n\nOur enterprise-grade AI models deliver tailored solutions for industries where accuracy, and reliability are mission-critical."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/about",
+    "title": "About Us | Upstage AI",
+    "excerpts": [
+     "Solar Mini 4.5 Preview is now live on Console Learn more → Solar Mini 4.5 Preview is now live on Console\nLearn more →\n\nWe build intelligence\n\nfor the future of work\nWe build intelligencefor the future of work\n\nOur mission\n\nAt Upstage, our mission is to build intelligence for the future of work. By building advanced language models and document processing engines, we help organizations redefine the way they work — making processes smarter, more efficient, and ultimately more human-centered.\n\nOur team\n\nFounded in 2020, we’re a dynamic team of 100+ top AI researchers, engineers, and business leaders with a proven track record of building AI solutions trusted by major enterprises worldwide. Our team collaborates remotely, with hubs in Seoul, San Francisco, and Tokyo.\n\nOur investors\n\nRaised over $100M from incredible investors like SoftBank Ventures Asia, SK Networks, Korea Telecom, Company K Partners, Primer Sazze Partners, and more."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/upstage_1",
+    "title": "Upstage company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nUpstage\nSave\n\nUpstage\n\nSave\nFoundational large language models for enterprise productivity.\nHQ location\nYongin-si, South Korea\nWebsite\nupstage.ai\nLaunch date\n2020\nEmployees\n201-500people\nEnterprise value\n$1.5—2.3b\nCompany register number\n8308801918\nJobs\nView job openings\nRecent deals\n* Timely\n* Daum Communications\n* AXZ\nhttps://twitter.com/upstageai https://www.facebook.com/upstageai https://www.linkedin.com/company/upstageai/ upstage.ai\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* commission\n\n...\n\n* Jun 2026 * | * Mirae Asset Venture Investment\n* Korea Development Bank\n* Industrial Bank of Korea\n* Sazze Partners\n* * Shinhan Venture Investment | $381m | Series D\n* Total Funding |  | 000k |"
+    ]
+   },
+   {
+    "url": "https://careers.upstage.ai/en/aboutus",
+    "title": "Upstage 채용 - Upstage AI",
+    "excerpts": [
+     "logo\nHomepage ↗\nNewsroom↗\nAbout Us\nHiring Process\nNotice\nJob Openings\nEnglish\nUpstage is an AI company that brings artificial intelligence beyond research and into real-world business and everyday life.\nBuilt on our expertise in LLMs and Document Intelligence, we design and operate AI services that companies can actually use in practice.\nRather than focusing on model development or technology demos, we build AI that works in real environments and delivers real impact.\nAt Upstage, we believe in the potential of AI—and we are looking for people who want to turn that potential into reality with us.\nHow we work\nUpstage Way\n01\nOne team\n\n...\n\nFlexible work environment\n* Remote work & flexible working hours\n* Support for workspace expenses (cafés, study rooms, co-working spaces)\nEfficiency-driven culture"
+    ]
+   },
+   {
+    "url": "https://aistartupjobs.com/jobs/llm-engineer",
+    "title": "LLM Engineer jobs — AI Startup Jobs",
+    "excerpts": [
+     "All jobs › Categories › LLM Engineer\n\nLLM Engineer jobs — 69 recorded open listings\n\n69 recorded open LLM Engineer jobs across 37 companies. Listings come from scans of the employers' official careers pages. A scan timestamp records our operational scan; it does not by itself verify that an individual role is still open.\nCompanies with recorded listings include Preferred Networks, Dynamo AI, Upstage.\nRecorded timing: most recently recorded listing first recorded by AISJ 2026-11-24 · Last scan: 24 Nov.\nWe're still debugging this data — it's published so it can be checked, not because it's been checked yet.\n\nNewest recorded listings\n\n...\n\n* Senior LLM Engineer — Multiverse Computing, Barcelona, Spain · First recorded by AISJ 2026-11-04\n* Senior Machine Learning Engineer (LLM) — Multiverse Computing, Zaragoza, Spain · First recorded by AISJ 2026-11-04"
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/getting-started",
+    "title": "Start Using Upstage AI | Setup Guide for Developers",
+    "excerpts": [
+     "Terms of Use Privacy Policy Service level agreement\nGetting started\n\nLet's build something great today.\n\nHere, you can discover production-ready AI models developed by Upstage, to build your applications with ease. If you're looking to leverage LLMs for complex document tasks—such as building a document QA service or extracting key information—you’ve come to the right place. Concerned about privacy? Rest assured, we do not store or reuse any data sent to our APIs, unless you opt in to contributor mode . For more details, check our terms .\nCopy Markdown\n\nStart building\n\nSign up\n\nTo sign up, press the Log in button at the upper right of this page.\n\nGet an API key\n\nTo get an API key, just click the Create new key below. You can view keys in the API keys page .\n\nMake an API request"
+    ]
+   },
+   {
+    "url": "https://llm24.net/organization/upstage",
+    "title": "Upstage AI LLM Models - LLM24",
+    "excerpts": [
+     "1. All Models\n2. Organizations\n4. Upstage\nUpstage\n\nUpstage\n\nupstage\n\nOrganization Information\n\n* Slug | upstage\n* Aliases | upstage upstage-ai upstageai\n\nLinks\n\n* Website | Visit Website\n\nAbout Upstage\n\nUpstage is a Korean AI company developing the Solar family of large language models. Their Solar Pro and Solar Open models use Mixture-of-Experts architecture with 102B total parameters and 12B active parameters, achieving world-class multilingual capabilities. Selected as South Korea's national representative AI for the Independent AI Foundation Model Project.\nBrowse 12 LLM models developed by Upstage. Compare prices, provider availability, and performance metrics.\n\nModels (12)\n\n* Name | Slug | Release Date |  | \n* Solar Pro 4 | solar-pro4 | 2026-08-06 |  | Show"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/products/information-extract",
+    "title": "Upstage Information Extract",
+    "excerpts": [
+     "Businesses process vast amounts of unstructured documents with irregular layouts—contracts, invoices, forms, financial statements, and more. Manual data extraction is inefficient, while custom solutions are costly and time-consuming to build.\nUpstage Information Extract eliminates this challenge, delivering high-accuracy structured data extraction instantly from any document type.\nGet Started\nContact us\nVideo thumbnail\n\n...\n\nExtracts not only what’s explicitly written, but also what’s implied—like totals from line items or unlabeled details that signal intent.\n\nSchema-agnostic and adaptable\n\nCan dynamically process and generate structured outputs aligned to any given schema—enabling on-demand customization across diverse use cases.\n\nWorks with any document type\n\nProcesses scanned images, PDFs, Office files, rotated pages, and even 500+ page documents—ensuring seamless data extraction across all formats and lengths.\n\nSeamless integration"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d590be2f87c74bbd1f8f22b579ce3214"
+ }
+}

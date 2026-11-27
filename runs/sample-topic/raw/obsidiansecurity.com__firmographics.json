@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Obsidian",
+  "website": "https://obsidiansecurity.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Obsidian",
+   "website": "https://obsidiansecurity.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:49-05:00",
+ "http_status": 200,
+ "latency_s": 0.546,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9931246076476083,
+     "canada": 0.0003740328449190573,
+     "united_kingdom": 0.003486938178826411,
+     "germany": 0.00017352671550406482,
+     "france": 9.329750190912715e-05,
+     "netherlands": 0.00010535979228653968,
+     "israel": 0.00016317121097865746,
+     "india": 0.00014308781980671833,
+     "australia": 0.0001285062528519041,
+     "singapore": 9.224050112440046e-05,
+     "other": 0.00019736883995580075,
+     "unknown": 0.001917862694228606
+    },
+    "confidence": 0.9924995719792091
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0018240577079596462,
+     "51_200": 0.4858555980423459,
+     "201_1000": 0.3775758256677614,
+     "1001_plus": 0.0018811089832984364,
+     "unknown": 0.1328634095986347
+    },
+    "confidence": 0.35731949755293235
+   }
+  },
+  "usage": {
+   "input_tokens": 2912,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/11110209",
+    "title": "Obsidian Security | LinkedIn",
+    "excerpts": [
+     "Palo Alto, California 84,103 followers\n\nComprehensive Security for your Enterprise Applications\n\nSee jobs Follow\n* View all 272 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\n...\n\nTrusted by the world's most regulated, highest-scale enterprises. If you're adopting AI, you're adopting third-party software faster than ever we make sure that doesn't mean adopting its risk.\n\n...\n\nWebsite http://www.obsidiansecurity.com\nExternal link for Obsidian Security\nIndustry Computer and Network Security\nCompany size 51-200 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2017\nSpecialties Advanced Threat Protection, Insider Threat Protection, Threat Detection, Threat Response, Automated Intelligence, Machine Learning, Information Security Software, SaaS Security , Incident Response, Visibility and Monitoring, and compliance\n\nLocations\n\n* Primary\nPalo Alto, California, US\nGet directions\n* Newport Beach, California, US\nGet directions\n* Cheltenham, GB"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/obsidiansecurity/",
+    "title": "Obsidian Security | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Join now \n\nObsidian Security\n\nComputer and Network Security\n\nPalo Alto, California 67,194 followers\n\nComprehensive Security for your Enterprise Applications\n\nSee jobs Follow\n* Discover all 259 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nProtect your business-critical applications by mitigating threats and reducing risk with Obsidian, the first truly comprehensive security solution for SaaS. The company is backed by Greylock Partners, Wing, GV and Norwest Venture Partners.\nWebsite http://www.obsidiansecurity.com\nExternal link for Obsidian Security\nIndustry Computer and Network Security\nCompany size 51-200 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2017\nSpecialties Advanced Threat Protection, Insider Threat Protection, Threat Detection, Threat Response,"
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/contact?sa=X&ved=2ahUKEwjinNb_gqiOAxWymIkEHdijH_QQwgUoAnoECBgQDw",
+    "title": "Contact Obsidian Security",
+    "excerpts": [
+     "Contact Us\n\nReach Out\n\nGeneral Inquires general@obsidiansecurity.com\nSales sales@obsidiansecurity.com\nSupport support@obsidiansecurity.com\nPress press@obsidiansecurity.com\n\nOur Offices\n\nHeadquarters ‍ 660 Newport Center Drive Suite 200 Newport Beach, CA 92660\n**Silicon Valley ** 577 College Ave Palo Alto CA 94306\n\nContact Us"
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/obsidian-security",
+    "title": "Obsidian Security Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "Obsidian Security Headquarters & Office Locations | GraphIQ\n\nObsidian Security headquarters is in Newport Beach, California, United States.\n\n...\n\n* Legal name: Obsidian Security, Inc.\n* Sector (inferred): Business Services\n* Headquarters: 680 Newport Center Dr suite 200, Newport Beach California 92660, United States\n* Website: https://obsidiansecurity.com/\n* Founded: 2017\n* Employees: 155\n* Also listed at: https://linkedin.com/company/obsidiansecurity\n* Last updated: 2026-11-22\nHeadquarters680 Newport Center Dr suite 200, Newport Beach, California 92660, United StatesOpen in Google Maps ↗\nLegal name\nObsidian Security, Inc.\nIndustry\nSecurity Software\nFounded\n2017\nPhone\n\n...\n\nLinkedIn profile for Obsidian Security ↗\n\nObsidian Security office locations\n\n8 total · 3+ countries\n* City | State / region | Country | Type\n* Newport Beach | California | United States | Headquarters"
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/privacy-policy",
+    "title": "Obsidian Privacy Policy",
+    "excerpts": [
+     "When Obsidian operates as a data controller (i.e., when we determine the manner, purposes and means of the processing of others’ personal information), Obsidian may collect from, transfer to, or process, and store your personal information in the United States and other countries other than the country where you live. When we transfer personal data from the EU, Switzerland, or UK to any other country, we will do so according to an adequate mechanism of transfer as required by applicable laws or regulations.\n\n2.\n\n...\n\nWe will post any changes to this page. For additional information about the Company’s data privacy practices, please review our Privacy Policy .\nCategories of Personal Information Collected\n\n...\n\n* all activity on communications systems, including phone calls, call logs, voice mails, text messages, chat logs, app use, mobile browsing and search history, mobile email communications, and other information regarding an employee’s use of company-issued devices.\nGeolocation Data."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/obsidian_security",
+    "title": "Obsidian Security company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nObsidian Security\nSave\n\nObsidian Security\n\nSave\nComprehensive security and governance for SaaS applications.\nHQ location\nNewport Beach, United States\nWebsite\nobsidiansecurity.com\nLaunch date\nMay 2017\nEmployees\n201-500people\nEnterprise value\n$1.1b\nJobs\nView job openings\nhttps://twitter.com/obsidiansec https://www.linkedin.com/company/obsidiansecurity/\nSomething missing? Suggest an update\n* B2B\n* subscription\n* security\n\n...\n\nThe company's platform is designed to give security and IT teams unified visibility and control over their complex SaaS ecosystems, which often include hundreds of interconnected applications like Microsoft 365, Salesforce, Workday, and ServiceNow.\n\n...\n\nObsidian Security has raised over $200 million in funding, achieving a valuation of $1.1 billion after its Series D round in August 2026."
+    ]
+   },
+   {
+    "url": "http://sacra.com/c/obsidian-security",
+    "title": "Obsidian Security revenue, valuation & growth rate | Sacra",
+    "excerpts": [
+     "Obsidian Security logo\nObsidian Security\nFollow\nSave\nProvides real-time visibility, governance, and runtime security for AI agents and third-party SaaS applications\n#cybersecurity #data-security\nRevenue\n\n$65.00M\n\n2026\nValuation\n\n$1.10B\n\n2026\nGrowth Rate (y/y)\n\n52.9%\n\n2025\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nPalo Alto, United States\nCEO\nHasan Imam\nWebsite\nobsidiansecurity.com\n  \nMilestones\nFOUNDING YEAR\n2017\nListed In\n#cybersecurity #data-security\nObsidian Security\nOverview Metrics News\nHighlight\nUnhighlight\n\nRevenue\n\n...\n\nObsidian Security grew from $3M ARR in 2021 to $10M in 2022, $20M in 2023, and $34M in 2024. Deloitte ranked the company No.\n\n...\n\nUpload files or images\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nPalo Alto, United States\nCEO\nHasan Imam\nWebsite\nobsidiansecurity.com\n  \nMilestones\nFOUNDING YEAR\n2017\nListed In"
+    ]
+   },
+   {
+    "url": "https://www.obsidiansecurity.com/company",
+    "title": "Obsidian Security – Who We Are",
+    "excerpts": [
+     "Security built for how enterprises actually operate\n\nThird-party apps and AI agents are where your business runs. We make sure they're not where it breaks.\n\nWhy we exist\n\n**The perimeter\n\nis gone.**\nYour data doesn't live behind a firewall. It lives in Salesforce, Workday, ServiceNow and 35K+ third-party enterprise apps you don't own, and on infrastructure you don't run.\n\n**A new identity is in\n\n...\n\nLogs are buried in individual apps. Threats are invisible until it’s too late. And there's no single place to see what's happening across the SaaS and AI estate.\n\nOur mission\n\nMake AI adoption unstoppable\n\nby bringing trust and control across every third-party application agents touch.\nSecurity teams have been handed an impossible brief: defend actions by identities they can barely enumerate, across apps they didn't build, on infrastructure they don't control.\nWe give our customers the visibility into what's connected, controls to enforce what's allowed, and clarity on what needs to change."
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Obsidian-Security-1812",
+    "title": "Obsidian Security Overview, Revenue & Tech Stack | ContactOut",
+    "excerpts": [
+     "The company is backed by Greylock Partners, Wing, GV and Norwest Venture Partners.\nDownload Obsidian Security Employee Directory\nGet Obsidian Security Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nComputer and Network Security 277 Employees Found Cheltenham, United Kingdom Founded 2017 1657 Similar Companies\n277 Employees Found\n94% Email Coverage\n\n...\n\nCompany Overview Email Format Employees Technology Stack Buying Signals Headcount Decision Makers News\n\nObsidian Security Email Format\n\n...\n\nObsidian Security – Company Information\n\nIndustry\nComputer and Network Security Computer and Network Security\nFounded\nFounded 2017 2017\nEmployees\n201-500 employees [View all View all Obsidian Security employees](#)\nHQ\nPalo Alto, California, US Palo Alto, California, US\nWebsite"
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/obsidian-2",
+    "title": "Obsidian — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "Newport Beach, US · Founded 2017 · 265 employees on LinkedIn · 14 known investors\n\nFind your way into Obsidian\n\nEach arrow is one introduction. Sign up to fill in the first one.\n\n...\n\nOwnership\n\nprivate\nCompiled by commissioned research from 21 cited public sources — announcements, filings, and press listed under research sources below.\n\nKey figures\n\nlatest reported\nCustomers spending $100K+ annually Aug 2026 100 customers\nCustomers spending $1M+ annually Aug 2026 14 customers\nEmployee count Jul 2026 207 employees\n\n...\n\nHow much funding has Obsidian raised? Obsidian has disclosed $166.5M raised across 2 of its 6 known rounds.\nWhere is Obsidian headquartered? Obsidian is headquartered in Newport Beach, US.\nWebsite & social Obsidian website preview obsidiansecurity.com ↗\n/obsidiansecurity\nCompany facts\nFounded 2017\nHQ Newport Beach, US\nStatus active\nDisclosed funding\n$166.5M\nacross 2 of6 known rounds"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5c9881c69c330765408a664148c44f23"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Multiplier",
+  "website": "https://multiplierholdings.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Multiplier",
+   "website": "https://multiplierholdings.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.438,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "singapore",
+    "probabilities": {
+     "united_states": 0.00030300054378106433,
+     "canada": 6.806734492150824e-05,
+     "united_kingdom": 0.0002529748009445965,
+     "germany": 2.2445564396537796e-05,
+     "france": 2.9266341875515796e-05,
+     "netherlands": 3.3024605819846757e-05,
+     "israel": 6.3570962602052e-05,
+     "india": 3.833324193505352e-05,
+     "australia": 9.764508592211293e-05,
+     "singapore": 0.998388801354722,
+     "other": 0.00037771058637330464,
+     "unknown": 0.00032515956670624703
+    },
+    "confidence": 0.9982423287506058
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.8795675039318204,
+     "51_200": 0.06652662187404397,
+     "201_1000": 0.022710436881415497,
+     "1001_plus": 0.0020485329641876495,
+     "unknown": 0.029146904348532537
+    },
+    "confidence": 0.8494593799147754
+   }
+  },
+  "usage": {
+   "input_tokens": 2662,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/multiplier-holdings",
+    "title": "Multiplier Holdings | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nMultiplier Holdings’ cover photo\n\nMultiplier Holdings\n\nTechnology, Information and Internet\n\nMultiplier is a technology company that acquires and transforms boutique service businesses\n\nSee jobs Follow\n* View all 37 employees\n* Report this company\n\nAbout us\n\nWe are not PE and we do not sell software. Multiplier acquires specialized, premium professional-services firms and builds proprietary technology around how their experts work.\nWebsite https://multiplierholdings.com\nExternal link for Multiplier Holdings\nIndustry Technology, Information and Internet\nCompany size 11-50 employees\nHeadquarters Singapore\nType Privately Held\n\nEmployees at Multiplier Holdings\n\n* ### Paul Sorensen\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member"
+    ]
+   },
+   {
+    "url": "https://www.multiplierholdings.com/about",
+    "title": "About | Multiplier Holdings",
+    "excerpts": [
+     "PORTFOLIO IDEAS CAREERS ABOUT\nCONTACT US\n\nAbout us\n\nMission\nMultiplier is on a mission to bridge the AI adoption gap in professional services by partnering with the best customer-focused firms and deploying custom AI technology to scale the number of clients they can serve, elevate the experience for clients and staff and increase the impact they have on their industry.\nMULTIPLIER\nOur Principles\n01\nPremium Service\nWe are nothing without our customers. The most important principle in our business is a relentless focus on serving our clients well. We deliver quality work and excellent customer service. We never reach for efficiencies where it would come at the expense of work quality or client satisfaction.\n02\nAlignment\n\n...\n\nIf your firm is ready to explore innovation, scale, and reach with us, we'd love to hear from you.\ncontact us \nMULTIPLIER\nPORTFOLIO Ideas Careers ABOUT\nLocations\nSingapore\nSan Francisco\nLondon"
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/multiplierholdings",
+    "title": "Multiplierholdings — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "Investors · 9\n\nLI Lightspeed Venture Partners ✓ confirmed by Multiplierholdings Menlo Park · $1M – $5M\nHow we know: the company's own site · research · thefinancestory.com · Not right? Tell us\n\n...\n\nMultiplier Holdings is a Singapore-headquartered holding company that acquires established professional-services firms — primarily boutique tax, accounting and advisory practices — and builds AI tools around the way those firms already work. Rather than licensing software to outside practices, Multiplier owns the firms where its technology is deployed, embedding a team of technologists\n\n...\n\nBecause Multiplier owns the firms in which its technology is deployed, its engineers work inside the practices and have direct access to workflows, data and practitioners, which the company positions as a way around the adoption barriers that have limited software use in professional services.\nRevenue derives from the fees charged by the wholly or majority owned professional-services firms in its portfolio for"
+    ]
+   },
+   {
+    "url": "https://multiplierholdings.com/",
+    "title": "Multiplier",
+    "excerpts": [
+     "rocket We're hiring!\nOverview\nMultiplier is a technology company that acquires and transforms high-stakes [0] service businesses.\nIn the future all successful professional services firms will be technology companies.\nThe biggest challenge for any high-end service firm is hiring and retaining enough top-tier talent to meet demand.\nWe find great customer-focused teams and deploy AI technology to scale the number of clients they can serve to meet growing demand, while elevating the experience for clients and staff and increasing the impact they have on their industry.\n\n...\n\nThese firms operate in information heavy areas like tax, accounting, audit, and other administrative industries.\nMission\nOur mission is to Multiply the return on talent.\nThe Multiplier Model starts off by working with established leading businesses in high value professional services niche industries (e.g."
+    ]
+   },
+   {
+    "url": "https://www.multiplierholdings.com/?from=jobs",
+    "title": "Home | Multiplier Holdings",
+    "excerpts": [
+     "PORTFOLIO IDEAS CAREERS ABOUT\nCONTACT US\n\nMultiply the returns on talent\n\nBuilding the platform that scales professional services firms through technology. Led by experts, powered by AI.\n\n...\n\nThe Multiplier partnership has opened doors we couldn't have opened alone. There are key people on our team today who wouldn't have joined us without it. For a firm building into new markets, that recognition is invaluable.\nJoshua Ashman\nCEO and Founder\nExpat Tax Professionals\nSERVICE\n\n...\n\ncyllcpa.com\nPartnering with Multiplier hasn't changed how we run our practice — if anything, it's given us more room to focus on what we do best.\nByron Chan\nSenior Partner\nCYLL CPA\nSERVICE\n\n...\n\nIf your firm is ready to explore innovation, scale, and reach with us, we'd love to hear from you.\ncontact us \nMULTIPLIER\nPORTFOLIO Ideas Careers ABOUT\nLocations\nSingapore\nSan Francisco\nLondon"
+    ]
+   },
+   {
+    "url": "https://www.multiplierholdings.co/",
+    "title": "Home | Multiplier Holdings",
+    "excerpts": [
+     "The Multiplier partnership has opened doors we couldn't have opened alone. There are key people on our team today who wouldn't have joined us without it. For a firm building into new markets, that recognition is invaluable.\nJoshua Ashman\nCEO and Founder\nExpat Tax Professionals\nSERVICE\n\n...\n\ncyllcpa.com\nPartnering with Multiplier hasn't changed how we run our practice — if anything, it's given us more room to focus on what we do best.\nByron Chan\nSenior Partner\nCYLL CPA\nSERVICE\nCorporate accounting and finance firm in New Zealand and Australia focusing on early-stage and high-growth businesses.\nOXYGENADVISORS.COM\n\n...\n\nIf your firm is ready to explore innovation, scale, and reach with us, we'd love to hear from you.\ninfo@multiplierholdings.com \nMULTIPLIER\nPORTFOLIO Ideas Careers ABOUT\nLocations\nSingapore"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260804445816/en/Multiplier-Raises-%2435-Million-Series-B-to-Build-a-New-Model-for-Professional-Services",
+    "title": "Multiplier Raises $35 Million Series B to Build a New Model for Professional Services",
+    "excerpts": [
+     "Former Slack CFO Allen Shim joins as President and CFO as Multiplier expands its network of specialized accounting and professional-services firms\nSINGAPORE--( BUSINESS WIRE )-- Multiplier, a technology company that acquires premium professional-services firms and builds AI tools around how those firms work, today announced a $35 million Series B led by The General Partnership, with participation from Ribbit Capital and Lightspeed Venture Partners.\nThe company also announced that Allen Shim, the former Chief Financial Officer of Slack, has joined Multiplier as President and CFO.\n\n...\n\nIts team of more than 30 technologists, recruited from leading software companies, works directly inside the firms to build AI tools around their daily operations.\nMultiplier is structured as a permanent holding company rather than a traditional short-term acquisition vehicle."
+    ]
+   },
+   {
+    "url": "https://rooled.com/resources/rooled-joins-multiplier-holdings/",
+    "title": "Rooled Joins Multiplier Holdings | Rooled",
+    "excerpts": [
+     "Rooled has been acquired by Multiplier Holdings . Johnnie Walker, Jason Granado, and David Johnson remain directors of the firm, and every controller and CFO stays on the accounts they already run. We will now be identified as Rooled, a Multiplier company.\n\n“Clients hired us for the relationship,” said Johnnie Walker, director of Rooled. “Multiplier lets us build tools around how we already work, instead of asking clients to change how they work with us.”\n\nWho Multiplier Is\n\nMultiplier acquires established professional services firms without changing who’s in charge or who clients call. A firm keeps its name and its leadership. Client relationships don’t move either. What Multiplier adds is long-term capital and custom technology, built around how the firm already operates rather than a system everyone has to learn from scratch."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/depth-over-breadth-multiplier-proves-durability-of-the-global-exchange-for-work-reaching-100m-arr-302890565.html",
+    "title": "Depth Over Breadth: Multiplier Proves Durability of the Global Exchange for Work, Reaching $100M ARR",
+    "excerpts": [
+     "Two pillars. $100M ARR.\nSix years. Two pillars. $100M ARR.\nInstead of absorbing every adjacent HR workflow in-house, Multiplier focuses on its core infrastructure and sourced best-in-class partners for the rest.\n\n...\n\nWhile Multiplier originated in the Asia-Pacific (APAC) region out of Singapore, its depth-first approach has triggered significant global adoption across more than 160 countries. In particular, while many industry peers have scaled back their U.S. presence, North America has become Multiplier's primary growth engine:\n* 60% of Current Revenue: North America now accounts for the"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20260826206248/en/Multiplier-Raises-%246M-Seed-Financing-to-Build-AI-for-Asset-Managers",
+    "title": "Multiplier Raises $6M Seed Financing to Build AI for Asset Managers",
+    "excerpts": [
+     "Aug 26, 2026 5:00 AM Eastern Daylight Time\n\nMultiplier Raises $6M Seed Financing to Build AI for Asset Managers\n\nShare\nNEW YORK--( BUSINESS WIRE )-- Multiplier, an AI company making agent harnesses for asset managers, has raised a $6 million seed financing round. The round was led by Lux Capital with participation from Y Combinator, GoAhead Ventures, Rebel Fund, General Advance, Unpopular Ventures, and Amino Capital.\n\n...\n\nThe first check was written by Greg Jensen, who also invested early in OpenAI and wrote Anthropic’s first outside check. Jensen, Managing Chief Investment Officer of Bridgewater’s Alpha Engine (its flagship human-managed fund) and of AIA Labs (its AI-managed fund), said he was “impressed and excited by what the Multiplier team is building.”"
+    ]
+   }
+  ],
+  "decision_id": "decisions_720563bf588649fce230bbe55f6f73d0"
+ }
+}

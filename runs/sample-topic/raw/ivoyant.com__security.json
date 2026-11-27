@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "iVoyant",
+  "website": "https://ivoyant.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "iVoyant",
+   "website": "https://ivoyant.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.551,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9995493430230327
+   }
+  },
+  "usage": {
+   "input_tokens": 4537,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.ivoyant.com/certifications",
+    "title": "Certifications: ISO 9001, ISO/IEC 27001 and SOC 2 | ivoyant",
+    "excerpts": [
+     "Technology Association of Georgia\nivoyant named to TAG TOP40\nivoyant named to Georgia's Top 40 Innovative Companies 2026.\nRead the announcement\n\nIndependently audited for quality and information security\n\nivoyant is certified to ISO 9001 and ISO/IEC 27001, and holds a SOC 2 Type 2 report. Each is independently audited. Certificates and the report are available to clients and prospects on request, under NDA.\nRequest certificates\n\nWhat we're certified to\n\n* \n\nISO 9001:2015\n\nQuality management system\nRead the announcement\nScope Design, software development and professional IT services, including requirements, solution architecture, user experience, web and mobile applications, API and data integration, AI and data analytics, cloud and low-code delivery.\nWhat it means on your project Requirements and acceptance criteria are agreed before work starts, changes are reviewed and approved, and client feedback has to be acted on.\nCertificate Current. Available on request under NDA.\n* \n\nISO/IEC 27001:2022\n\nInformation security management system\nRead the announcement\nScope The information security management system supporting ivoyant's design, software development and professional IT services.\nWhat it means on your project Security risks to your data and systems are assessed and treated, access is limited to what each role needs, and incidents follow a defined process.\nCertificate Current. Available on request under NDA.\n* \n\nSOC 2 Type 2\n\nIndependent attestation report (AICPA Trust Services Criteria)\nRead the announcement\nScope The controls supporting ivoyant's design, software development and professional IT services, assessed against the Security, Availability and Confidentiality trust services criteria.\nWhat it means on your project An independent CPA firm tested our controls in operation over a review period, and the report sets out what it tested and what it found.\nReport Current. Available on request under NDA.\n\nRequesting our certificates\n\nWe share certificates and security documentation with clients and prospects under a mutual NDA.\n1. 1\nAsk your ivoyant account contact, or use the contact form and mention the certificates or report you need.\n2. 2\nWe put an NDA in place, using ours or yours.\n3. 3\nOnce it's signed, we share the certificates, the SOC 2 report and, if you need them, our answers to your security questionnaire.\nReviewing technology partners? Ask us how our quality and security practices apply to your project.\nLet's Talk!\nivoyant\n\nContact\n\nMail info@ivoyant.com\nAddress 1155 Perimeter Center West, Atlanta, GA 30338\nPhone +1 (770) 274 4336\nStay Connected\n   \n\nSubscribe to our Content Hub\n\nEmail Subscribe\nCertified and independently audited\n* \n* \n* \nCopyright © 2026 ivoyant\nPrivacy Policy Cookie Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/blogs/ivoyant-completes-soc-2-type-2-audit",
+    "title": "SOC 2 Type 2 Audited Software Development Partner | ivoyant",
+    "excerpts": [
+     "Technology Association of Georgia\nivoyant named to TAG TOP40\nivoyant named to Georgia's Top 40 Innovative Companies 2026.\nRead the announcement\nBlogs Digital Transformation\n\nOur SOC 2 Type 2 Report Is Ready\n\nIf your vendor risk team has a checklist, a SOC 2 Type 2 report is probably on it. ivoyant now has one. Here's what an independent CPA firm tested, what the report shows, and what stays your responsibility.\nivoyant Compliance Team\nOct 31, 2026 · 4 mins read\nSOC 2 Type 2 badge beside the headline: Security, tested over time.\nTL;DR\n* ivoyant has a SOC 2 Type 2 report, issued by an independent CPA firm.\n* It covers the controls behind our design, software development and professional IT services, assessed against the Security, Availability and Confidentiality trust services criteria.\n* Clients and prospects can request the report under NDA.\nIf your vendor risk team has a checklist, “SOC 2 Type 2 report” is probably on it. It’s the document that lets them stop reading a vendor’s claims and start reading an auditor’s test results.\nivoyant now has one. An independent CPA firm tested the security controls behind our design, software development and professional IT services over a review period, and reported on each control it tested and what it found.\nIt sits alongside our ISO 27001 and ISO 9001 certifications , so whichever format your procurement process asks for, we can answer it.\n\nSOC 2 Type 1 vs Type 2: why the review period matters\n\nA Type 1 report looks at controls on a single date and says whether they were designed suitably. It’s a snapshot.\nA Type 2 report covers a period, usually three to twelve months. The auditor samples evidence from across that period to check that each control ran as described, every time it was meant to. Access reviews happened when they were scheduled. Changes were approved before they shipped. Leavers lost access on their last day.\nThat’s why vendor risk teams prefer Type 2. It shows how a vendor’s security worked in practice, over time, and that’s the kind we have.\n\nThe five Trust Services Criteria, and the three our report covers\n\nSOC 2 is a reporting framework from the American Institute of Certified Public Accountants (AICPA). The auditor tests a service organization’s controls against the AICPA’s Trust Services Criteria, which fall into five categories:\n* Category | What it covers\n* Security | Protection against unauthorized access, use or change. Always included\n* Availability | Whether systems are available to operate and be used as committed\n* Processing integrity | Whether processing is complete, valid, accurate, timely and authorized\n* Confidentiality | Protection of information designated as confidential\n* Privacy | Collection, use, retention and disposal of personal information\nOur report covers Security, Availability and Confidentiality. Availability looks at whether the systems behind our services run as committed, and Confidentiality at how information a client designates as confidential is protected and disposed of.\n\nWhat your security team will find in the report\n\nEvery SOC 2 Type 2 report follows the same structure:\n* Our description of the system and the services it supports.\n* Our management’s assertion that the description is accurate and the controls were effective.\n* The auditor’s opinion.\n* Each control, the test the auditor ran on it, and the result, including any exceptions.\n* The complementary user entity controls: what a client is expected to do on its side for the overall system to be secure.\nThat last section is the one we’d point you to first. It spells out which parts of security we own and which stay with you, so nobody on a shared project assumes the other side has it covered.\n\nSOC 2 vs ISO 27001: which does your procurement team need?\n\n...\n\nWhat it means for your project\n\n* Your vendor risk team reads an independent auditor’s test results for our controls, which can answer much of a security questionnaire before the first call.\n* Responsibilities on a shared system are written down before work starts.\n* Confidential information you share with us is covered too, including how it’s disposed of when the work ends.\n* It supports the reviews common in the industries we build for, including government , healthcare and financial services .\n\nFrequently asked questions\n\nIs ivoyant SOC 2 compliant?\n\nThere’s no SOC 2 certificate to pass. What a company can show is a report from a licensed CPA firm. ivoyant has a SOC 2 Type 2 report covering the Security, Availability and Confidentiality criteria.\n\nHow often is a SOC 2 Type 2 report renewed?\n\n...\n\nHow do I get a copy of ivoyant’s SOC 2 report?\n\nWe share it with clients and prospects under NDA. See our certifications for how it works.\n\nRequest the report\n\nIf a vendor review is between you and your next project, talk to us . We’ll put an NDA in place, send the report, and walk your security team through anything specific to your project.\n← Back to blogs\nOn this page"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/blogs/ivoyant-is-iso-9001-and-iso-27001-certified",
+    "title": "ISO 27001 and ISO 9001 Certified Software Partner | ivoyant",
+    "excerpts": [
+     "Technology Association of Georgia\nivoyant named to TAG TOP40\nivoyant named to Georgia's Top 40 Innovative Companies 2026.\nRead the announcement\nBlogs Digital Transformation\n\nWe're Now ISO 27001 and ISO 9001 Certified\n\nBefore you hand a software partner your code and your customers' data, your security team wants proof. Ours is now independently audited. Here's what the auditors checked, what it means for your project, and what a certificate can't tell you.\nivoyant Compliance Team\nOct 30, 2026 · 5 mins read\nISO 9001 and ISO/IEC 27001 badges beside the headline: Held to the global standard.\nTL;DR\n* ivoyant is certified to ISO/IEC 27001:2022 for information security and ISO 9001:2015 for quality management.\n* Both certificates cover the design, software development and professional IT services we deliver to clients.\n* Clients and prospects can request copies under NDA.\nBefore a software partner touches your code or your customers’ data, someone on your side has to answer a hard question: can we trust how these people work? Usually that means a security questionnaire, a few calls, and a fair amount of taking the vendor’s word for it.\nWe’d rather you didn’t have to take our word for it. ivoyant is now certified to ISO/IEC 27001:2022 for information security and ISO 9001:2015 for quality management. An independent certification body audited how we run projects and how we protect information, and certified both for the design, software development and professional IT services we deliver.\n\n...\n\nWhat a certificate can’t tell you\n\nWe’d be overselling this if we stopped there. ISO/IEC 27001 certifies a management system. It doesn’t penetration-test your application, and it doesn’t replace your own review of the services you’re buying.\nSo check that the scope on the certificate covers the work you’re hiring us for, and ask us about the things only your project has: where your data will live, who on our team can reach it, and how a release gets approved. We’d rather have that conversation early.\nFor the control-by-control test results that US enterprise buyers often ask for, see our SOC 2 Type 2 report .\n\nFrequently asked questions\n\nIs ivoyant ISO 27001 certified?\n\n...\n\nMore Articles\n\nOur SOC 2 Type 2 Report Is Ready\n\nIf your vendor risk team has a checklist, a SOC 2 Type 2 report is probably on it. ivoyant now has one. Here's what an independent CPA firm tested, what the report shows, and what stays your responsibility.\nDigital Transformation 4 mins read\n\nMigrating a Marketing Site Without Losing What Works\n\nA practical account of moving a 87-page marketing site off a hosted builder onto a static framework — what to measure, what to leave alone, and the mistakes that cost the most time.\nWeb Development, Modernization 8 mins read"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/27041701",
+    "title": "iVoyant | LinkedIn",
+    "excerpts": [
+     "Products\n\n...\n\nTwo very different outcomes. At ivoyant LLC, we build that traceability into the systems teams run, so autonomy comes with a record. If agents are moving into your real workflows, it is worth a conversation. #AgenticAI #AIGovernance #EnterpriseAI #Auditability #DigitalTransformation\n9\nLike Comment Share\n* \niVoyant\n76,710 followers\n1mo Edited\n* Report this post\n🔓 Milestone unlocked, and we could not be prouder! ivoyant is now SOC 2 Type II certified. The badge follows a full audit by TÜV SÜD, who looked at how we handle security, confidentiality, and availability, not at a single point in time but across several months of everyday operations. For the organizations we work alongside, this is what really matters. It shows how seriously we take your data, and it reflects the trust you place in us every day. To the teams who made this happen, a big thank you. This one is yours. 👏 #SOC2 #DataSecurity #InformationSecurity #Compliance #ivoyant #EnterpriseTechnology\n35\nLike Comment Share\n* \niVoyant\n76,710 followers\n1mo\n* Report this post\nWhat if platform teams could spend less time fighting alerts, and more time building better developer experiences? AIOps is reshaping how platform engineering works by turning operational noise into actionable intelligence, automating repetitive response, improving reliability, and helping teams control cloud waste.\n\n...\n\nNothing here guarantees zero failures, however it lowers what one fooled agent can cost, which is the honest goal. We build AI systems with this in mind and test them the way an attacker would. If AI is entering your workflows, let's talk about securing it before it ships. Message us or reach info@ivoyant.com . #PromptInjection #EnterpriseAI #AISecurity #AIGovernance #LLMSecurity\n12\nLike Comment Share\n* \niVoyant\n76,710 followers\n1mo Edited"
+    ]
+   },
+   {
+    "url": "https://ivoyant.com/",
+    "title": "Cloud Software, AI/ML, DevOps & App Development | ivoyant",
+    "excerpts": [
+     "* Case Studies\nCompany\n* About Us\n* Careers\nContact Us\nTechnology Association of Georgia\nivoyant named to TAG TOP40\nivoyant named to Georgia's Top 40 Innovative Companies 2026.\nRead the announcement\n\nTransforming ideas into Digital Experiences\n\nWe navigate through technology complexities to create meaningful and delightful digital solutions for your organization.\nLet's Talk!\nCircular composition of dots IT consulting Product design Business strategy Product engineering\n\n...\n\nExplore our Services\n\nArtificial Intelligence and Data Analytics Cloud Services API and Data Integration Excellence Web and Mobile Application Development UX Design and Strategy Low Code\nEngineers brainstorming ways to use AI\n\nArtificial Intelligence and Data Analytics\n\nUtilize the power of AI, machine learning, and real-time analytics to unlock hidden insights and accelerate innovation. ivoyant delivers tailored data solutions to help you stay ahead.\n\n...\n\n* Data Visualization\nLearn More about Artificial Intelligence and Data Analytics\nCloud computing infrastructure on a monitor\n\nCloud Services\n\nEnhance business agility with ivoyant’s secure and scalable cloud solutions. From migration to optimization, we ensure high performance, resilience, and speed.\n* Cloud Strategy & Consulting\n* Cloud Migration\n* DevOps & Automation\nLearn More about Cloud Services\nFuturistic interface showing API integration\n\n...\n\nHealthcare Telecommunication Aviation Retail Transportation and Logistics Fintech Government Services\n\nProducts\n\nKoodisi Avikto Ryv Engage Studio Data Mapper ErrorNex\n\nCompany\n\nAbout Us Career\n\nResources\n\nBlogs Case Studies Contact Us\nSubscribe to our Content Hub\nEmail Subscribe\nCopyright © 2026 ivoyant\nPrivacy Policy Cookie Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/capability-statement",
+    "title": "Capability Statement | ivoyant",
+    "excerpts": [
+     "* Fuses data from 50+ systems into a live, auditable integration layer—bringing real-time visibility, control, and intelligence to every operation.\nArea of Expertise\nArtificial Intelligence and Machine Learning Solutions\nData Analytics & Business Intelligence\nAPI Integration & Workflow Automation\nCloud Solutions, Migration, & Integration\nCustom Software & Product Development\nDevOps, Agile & Project Management\nUX Design, Prototyping and Testing\nLow-Code & No-Code Development\nCybersecurity, Compliance, & Risk Management\nIT Staffing\nNAICS Codes"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/about-us/",
+    "title": "About ivoyant | Software Development Experts",
+    "excerpts": [
+     "About Ivoyant\n\nEmpowering Ideas, Driving Growth!\nIvoyant is a solutions and services provider for technology-led enterprise business transformation. We help enterprises leverage data and digital solutions to grow revenues, strengthen customer relationships, improve operational performance, manage risks, navigate disruptions and capitalize on new market opportunities.\n\nPeople at Ivoyant\n\nWe are an elite and seasoned team of technologists, strategists and business leaders with collective vision, expertise and experience to shape enterprises of the future. Our co-founders collectively possess over 70 years of experience in leveraging state-of-the-art technologies to engineer business transformation."
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/ivoyant-llc",
+    "title": "iVoyant | LinkedIn",
+    "excerpts": [
+     "iVoyant\n\nIT Services and IT Consulting\n\nAtlanta, Georgia55,109 followers\n\nEmpowering the World of Digital Transformation\n\nSee jobs Follow\n* Discover all 86 employees\n* Report this company\n\nAbout us\n\niVoyant is a technology and digital solutions company helping enterprises re-imagine and transform their business to thrive in the current digital era. iVoyant is a team of consultants and software engineers who blend the concepts of human-centric design, user experience and modern engineering capabilities to help enterprises innovate and realize business value. iVoyant is headquartered in one of the largest technology hubs in Atlanta, Georgia. In addition, iVoyant has offices in Bangalore, India and Nairobi, Kenya. These locations have been instrumental in iVoyant's ability to attract and retain talent that fosters us as a digital innovation company."
+    ]
+   },
+   {
+    "url": "https://koodisi.com/about",
+    "title": "About Ivoyant | Koodisi",
+    "excerpts": [
+     "* Resources\nSign In Get Started\nAbout Ivoyant\n1. Home /\n2. About\n\nThe team behind Koodisi\n\nIvoyant is a solutions and services provider for technology-led enterprise business transformation. We help enterprises use data and digital solutions to expand revenues, enhance customer relationships, improve operations, manage risks, and capitalize on market opportunities.\n\nWho we are\n\nIvoyant is led by an elite and seasoned team of technologists, strategists, and business leaders — with over 70 years of collective experience among co-founders in leveraging advanced technologies for business transformation.\nKoodisi is our flagship integration platform — built from hard lessons running enterprise integrations at scale. It's the platform we wished existed: one that covers not just building workflows, but operating them in production with full visibility and control.\n\nOur mission"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/webflow/media/6793563e9c7f2f3d231446b6_Company-Overview-ivoyant-LLC.pdf",
+    "title": "Why partner with ivoyant LLC?",
+    "excerpts": [
+     "1. Software Development & Engineering\nWe offer full-cycle software development services tailored to your business needs, from custom applications to enterprise-level solutions, ensuring agility and scalability.\n2. Cloud Architecture & DevSecOps\nOur team designs and implements robust cloud architectures, focusing on security, scalability, and efficiency. We integrate DevSecOps practices to ensure security is embedded throughout the development process.\n3. Integration & Microservices\nIvoyant specializes in seamless system integrations and microservices architecture, helping organizations modernize their IT infrastructure while ensuring interoperability across platforms.\n4. Artificial Intelligence & Machine Learning\nWe leverage advanced AI/ML technologies to develop intelligent solutions that drive automation, improve decision-making, and enhance operational efficiency."
+    ]
+   }
+  ],
+  "decision_id": "decisions_26735b4465f01623e71ee5004e3eba2f"
+ }
+}

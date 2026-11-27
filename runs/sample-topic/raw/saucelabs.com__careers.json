@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Sauce Labs",
+  "website": "https://saucelabs.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sauce Labs",
+   "website": "https://saucelabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.612,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.6038679591502353
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.34194077982215754
+   }
+  },
+  "usage": {
+   "input_tokens": 5526,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://job-boards.greenhouse.io/saucelabs/jobs/8267329",
+    "title": "Job Application for Account Executive at Sauce Labs Inc.",
+    "excerpts": [
+     "Back to jobs\n\nAccount Executive\n\nLondon, UK\nApply\n\nAbout Us\n\nSauce Labs is the world’s largest full-lifecycle, test automation platform, and the company behind Selenium. Trusted by 80% of the world’s top ten largest financial institutions and over 300,000 enterprise users, Sauce Labs provides the only AI platform capable of turning business intent into autonomous testing and quality assurance. With a proprietary dataset of 8.7 billion test runs, Sauce Labs empowers the Fortune 2000 to bridge the gap between AI-driven code generation and enterprise-grade software quality. Learn more at saucelabs.com .\n\nRelease Assurance at the Speed of AI | Meet the new Sauce Labs\n\nThe Role\nThis is a hybrid /hub role working from your home in London, which means you may be expected to work from a designated co-working space from time to time, and will otherwise work remotely from home, until such time as a dedicated office is established.\n* Account Executives (AEs) are responsible for leading sales efforts, expanding new business, cross-sells and renewals within existing accounts to meet, exceed financial and business objectives.\n* AEs are the account owners and coordinate all activities within their accounts – ISR/SDR for new opportunities, Solution Engineers (SE) for technical pre/post sales, executive sponsorship, etc.\n* AEs will be focused on our “build territories” handling a larger number of accounts with smaller ARR, but a large white space potential for growth. The AE territory will approximately consist of 70% expansion accounts and 30% new logos.\n\nResponsibilities\n\n* Ensures the achievement of sales revenue and pipeline goals including evaluating current business, identifying new opportunities within accounts, coordinating account strategies, and developing account plans"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/careers",
+    "title": "Sauce Labs Careers & Opportunities",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI\nX\nCAREERS\n\nJoin the movement\n\nWe apply our passion for innovation to solve day-to-day software testing challenges. For us, leading solutions doesn't mean following the same old blueprint. We encourage our team to think differently, test their potential, and change the future.\nOUR VISION\n\nOur values put people first\n\n01\n\nTransparency\n\nWe collaborate in a trusting, safe environment. We share knowledge openly as a team to increase our collective understanding and adapt our plans when needed.\n02\n\nRespect individuality\n\n...\n\nThe best things I like about the Sauce family are the people and the culture of innovation. I have developed my skills and learned from many amazing individuals that are passionate about what they do and enable each other's growth in an environment that embraces diversity.\"\nSadaf Yadegari\nSenior Software Engineer | Berlin, Germany\nGLOBAL PRESENCE\n\nJoin us in one of our regional hubs or remote-flex\n\nREGIONAL HUB\n\nUnited States\n\n450 Sansome Street, 9th Floor San Francisco, CA 94111 USA\nREGIONAL HUB\n\nGermany\n\nWarschauer Platz 11-13 10245 Berlin, Germany\nREGIONAL HUB\n\nPoland\n\nProsta 20 St., 2nd floor 00-850 Warsaw, Poland\nREGIONAL HUB\n\nIndia\n\n...\n\nFor EMEA & APAC Saucers\n\nLanguage learning offering: For our EMEA team members we offer 4 language classes per month through an easy and flexible online platform.\nCAREER OPPORTUNITIES\n\nCurrent positions at Sauce Labs\n\nAll\n—\nEngineering\n—\nSales\n—\nMarketing\n—\nOperations\n—\nPeople\n—\nProduct\n—\nLOCATION\nAll Locations\n© 2026 Sauce Labs Inc., All rights reserved. Sauce and Sauce Labs are registered trademarks owned by Sauce Labs Inc. in the United States, EU, and may be registered in other jurisdictions.\nTerms of Service Privacy Policy EEA CCPA Your Privacy Choices"
+    ]
+   },
+   {
+    "url": "https://interviewos.ai/companies/sauce-labs",
+    "title": "Sauce Labs careers: 12 open jobs, H-1B & hiring data",
+    "excerpts": [
+     "Sauce Labs is an H-1B sponsor. 1\nMore\nWebsite\nsaucelabs.com\nHeadquarters\nSan Francisco, United States\nIndustry\nTechnology\nCategory\nCloud & Dev Tools\nEmployees\n444\nVisa sponsor\nYes\n\nHiring activity\n\n12 Open jobs\n+6 Added in 30 days\n−3 Closed in 30 days\nNew jobs added per week 2\n1\nAug 31\n3\n0\n0\n1\n1\n0\n1\n1\n1\n0\n4\nthis week\nView these weekly figures as a table\n* Week beginning | New listings\n* September 28, 2026 | 1\n* October 5, 2026 | 1\n* October 12, 2026 | 0\n* October 19, 2026 | 1\n* October 26, 2026 | 1\n* November 2, 2026 | 1\n* November 9, 2026 | 0\n* November 16, 2026 (in progress) | 4\n\nOpen jobs\n\n12 open · updated today\nTechnical Product Marketing Manager Development · Gurugram NEW 2 days ago Senior Marketing Operations Manager Product Marketing · Gurugram NEW 2 days ago Web Developer Development · Gurugram NEW 2 days ago Senior Software Engineer (python/go, infrastructure) Development · Warsaw NEW 5 days ago VP, Sales Sales Management · Remote 19 days ago Data Center Engineer Data Center Ops - COR · Atlanta, GA 22 days ago Senior Software Engineer (Python, Infrastructure, IAM) Development · Gurugram 32 days ago Account Executive Sales Reps · London 43 days ago Senior Director, Growth Enterprise Marketing · San Francisco, CA 71 days ago Software Engineer Development · Gurugram 74 days ago Senior Product Manager Product Management · Gurugram 143 days ago AI Architect Development · Gurugram 168 days ago\nPage 1 of 1, most recently added first 3\nWant to know which of these 12 jobs are worth your time?\n\n...\n\nIs Sauce Labs hiring now?\nYes. There are 12 open jobs, with 6 added in the last 30 days.\nDoes Sauce Labs sponsor H-1B visas?\nYes. Government records show 5 approved petitions from FY2021 to FY2023.\nHow much does Sauce Labs pay?\nPosted pay runs $161,000 to $200,000 a year, and the median is $180,500. We only show pay the company printed itself, never estimates.\nInterview OS\nCompany pages built from direct checks of real hiring systems.\nCreate free account\n\nNotes & sources\n\n48 daily listing observations, Jun 7 to Nov 22 window Rechecked daily , last November 22, 2026\n1. 1. Company description. Written by InterviewOS from Sauce Labs's public materials and press coverage; facts are checked against the sources below.\n2. 2. Weekly counts. A count is the number of listings the pipeline saw for the first time in that week. Weeks begin Monday; the onboarding week is excluded from the scale and every average.\n3. 3. Live counts. Deduplicated live listings observed daily on Sauce Labs's own hiring system; last check November 22, 2026. Stale and syndicated posts on aggregator sites are not counted.\n4. 4. Posted pay. Ranges extracted from the text of Sauce Labs's own listings; a range appears only when the employer printed one. Extraction is still rolling out, so this table can lag the board."
+    ]
+   },
+   {
+    "url": "https://hirq.ai/companies/sauce-labs-inc",
+    "title": "Sauce Labs Inc. Jobs: 12 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "Sauce Labs Inc. jobs\n\n12 open roles on Sauce Labs Inc.'s own careers site, read daily by HirQ.\nActively hiring Hires via Greenhouse Careers site\n68 Strong\nActively hiring\nA steady flow of new roles in the last 30 days.\nHiring Score 68/100\nOverview Hiring trend Score Jobs FAQ Similar\nOpen roles\n12\nNew in 30 days\n6\nup +100% vs prior 30 d\nMedian days open\n29\nof open roles\nFollow-through ––% See it with Pro\nPay listed\n33%\nof open roles\nRepost rate\n0%\nre-listed at least once\n\nIs Sauce Labs Inc. hiring right now?\n\nYes. Sauce Labs Inc. has 12 open roles on its own careers site. It posted 6 new roles in the last 30 days. That is 100% more than the 30 days before (3). HirQ labels it Actively hiring with a Hiring Score of 68/100.Figures as of Nov 23, 2026.\n\nHiring trend\n\n9 roles posted and 6 closed since the week of Sep 28, 2026, shown by week.\nNew roles Closed\n0 1 2 3 4\nSep 28 Oct 19 Nov 2 Nov 23\nNew roles are counted by the date the employer first posted them; closings by the day a role left the board. HirQ began tracking closings on Oct 3, 2026, so the chart starts that week and gets longer as history builds.\nFollow-through, score history and the 12-month view are on Pro\nSee Pro plans\n\n...\n\nSauce Labs Inc.'s Hiring Score is 68 out of 100: actively hiring.\nActivity 00\nMomentum 00\nFollow-through 00\nReposts 00\nFreshness of openings 00\nPay transparency 00\nSee why Sauce Labs Inc. scores 68\nPro shows the reasons behind every Hiring Score: activity, momentum, follow-through, reposts, stale roles and pay transparency.\nSee Pro plans\n\nOpen roles at Sauce Labs Inc.\n\nNewest first. Each links to the full posting with its HirQ score.\nSearch all\n* SL\n\nWeb Developer\n\nSauce Labs Inc. · Gurgaon, India Hybrid\n77 · Strong\nNo pay listed 4d ago 77 · Strong\n* SL\n\nTechnical Product Marketing Manager\n\n...\n\nTeams hiring\n\n* Software Engineering\n4\n* Marketing\n3\n* Sales\n2\n* Data & Analytics\n1\n* Data Science & AI\n1\n* Product Management\n1\n\nWhere it hires (US)\n\n* California\n1\n* Georgia\n1\nAbout this data\n* Read from Sauce Labs Inc.'s Greenhouse job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 18 roles seen in total.\n* Counts updated Nov 23, 2026.\nHirQ's ghost-risk estimate and company labels are automated opinions based on what we observe on employers' public job boards: how long a listing has been open, whether it was re-listed, wording in the description, and how often roles on that board close. They are not statements about an employer's intent, and a high-risk listing can still be a real opening. Data is refreshed several times a day; figures are as of the date shown.\nHow we measure · Employers: request a review"
+    ]
+   },
+   {
+    "url": "https://tools.yukai.uk/hiring/company/saucelabs.com",
+    "title": "Sauce Labs Inc. jobs: 10 open roles, hiring by role and location",
+    "excerpts": [
+     "TidyTools Hiring Index · data as of 2026-11-14 · updated daily\nHiring Index › Companies › Sauce Labs Inc.\n\nSauce Labs Inc. is hiring: 10 open roles\n\nAs of 2026-11-14, Sauce Labs Inc. has 10 open roles on its career site, mostly software engineering (3), sales & business development (2) and consulting & strategy (1), in India (4), United States (3) and United Kingdom (1). 1 roles are remote.\n* Website | saucelabs.com\n* Applicant tracking system | Greenhouse ( careers page ): 10 roles\n* Open roles | 10 (1 remote)\n* New this week | 0\n* Roles with a salary range | 5 (50%)\n* Newest posting date | 2026-11-02\n* In our index since | 2026-10-02\n\nOpen roles by role family\n\nSoftware engineering 3\nSales & business development 2\nConsulting & strategy 1\nData & analytics 1\nData science & AI 1\nMarketing & communications 1\nProduct management 1\n\nOpen roles by country\n\nIndia 4\nUnited States 3\nUnited Kingdom 1\nPoland 1\n\nTop locations\n\nGurgaon, India 3\nSan Francisco, CA 2\nAtlanta, GA 1\nGurugram, India 1\nLondon, UK 1\nRemote 1\nWarsaw, Poland 1\n\nTeams and departments\n\n3210:Development 5\n1120:Data Center Ops - COR 1\n2210:Sales Management 1\n2410:Enterprise Marketing 1\n2500:Revenue Ops 1\n3310:Product Management 1\n\nMost common job titles\n\n* Title | Openings\n* Account Executive | 1\n* AI Architect | 1\n* Data Center Engineer | 1\n* Senior Director, Growth | 1\n* Senior GTM Strategy & Planning Analyst | 1\n* Senior Product Manager | 1\n* Senior Software Engineer (python/go, infrastructure) | 1\n* Software Engineer | 1\n* Software Engineer (Python/Go, Infrastructure) | 1\n* VP, Sales | 1\n\nOpen roles by posting month\n\nMonth of the posting date the ATS gives, for roles still open on 2026-11-14.\n2026-11 1\n2026-10 3\n2026-09 4\n2026-07 1\n2025-07 1\n\nSauce Labs Inc. in hiring lists\n\n* Software engineers in India 2\n* Consultants in United States 1\n* Data engineers and analysts in United States 1\n* Data scientists and AI engineers in India 1\n* Marketers in United States 1\n* Product managers in India 1\n* Salespeople in United Kingdom 1\n* Software engineers in Poland 1\n\nMore about saucelabs.com\n\n* What is saucelabs.com built with? CMS, framework, CDN and analytics (Tech Stack Index)\n* Does saucelabs.com block GPTBot and other AI crawlers? (AI Crawler Index)\n\nGet Sauce Labs Inc.'s 10 open roles as data"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/company/careers/7096532",
+    "title": "AI Architect - Careers",
+    "excerpts": [
+     "* Resources\nBook a Demo\nLog In\nSign up for free\nSaucelabs Saucelabs Saucelabs Saucelabs\nProducts\nexpand menu\nSauce AI\nPricing\nDevelopers\nexpand menu\nResources for devs & testers\nDocumentation\nChangelog\nSupport\nFAQs\nSelenium Tips\nQuickstart guides\nSelenium\nAppium\nCypress\nPlaywright\nGetting started guides\nMobile app testing\nWeb app testing\nCI\nIntegrations\nlocation CI/CD\nlocation Test automation\nlocation Test management\nlocation Test creation\nlocation Accessibility\nlocation API Management\nSet up & configure\nIntegrations\nSupported browsers & devices\nPlatform configurator\nTest configuration\nResources\nexpand menu\nWhat’s new\nBook a Demo\nLog In\nTry it free Sauce Labs Image\nBack to careers\nCareers\nPosted August 25, 2026\n\nAI Architect\n\nlocation\nGurugram, India\nApply for this job\nApply for this job\nquote\nAbout Us:\nSauce Labs is the world’s largest full-lifecycle, test automation platform, and the company behind Selenium."
+    ]
+   },
+   {
+    "url": "https://jobera.com/employer/sauce-labs-inc",
+    "title": "Sauce Labs Inc. Careers | Onsite, Remote | 32 Open Positions ...",
+    "excerpts": [
+     "VP, Sales\n\n$225k–$260k /year\n48\nLow\nLocation - Remote / Hybrid This role leads our Named / Strategic Enterprise Accounts segment and can be performed remotely or in a hybrid arrangement. It reports to the Chief Revenue Officer. About Us Sauce Labs is the world’s largest full-lifecycle, test automation platform, and the company definin\nSales Account Executive Mid\nSee 2 similar>\nQuick Apply\n1 0 0 19d ago\nSauce Labs Inc.\nSauce Labs Inc. · · Remote"
+    ]
+   },
+   {
+    "url": "https://hiredearly.com/companies/sauce-labs",
+    "title": "Sauce Labs jobs: 11 open roles, 0 new this week · HiredEarly",
+    "excerpts": [
+     "HiredEarly See today's roles\nHiredEarly › Companies › Sauce Labs\n\nSauce Labs jobs\n\n11 open roles at Sauce Labs, read from Sauce Labs's own career page (saucelabs.com) and updated every few hours.\n11 open roles\n0 new this week\n9% remote\n55% show a salary\n10 days ago latest new role\n\nTeams hiring\n\n3210:Development 5 2210:Sales Management 1 1120:Data Center Ops - COR 1 2410:Enterprise Marketing 1 2500:Revenue Ops 1 2230:Sales Reps 1 3310:Product Management 1\nGet Sauce Labs's new roles every morning. Free. New roles from Sauce Labs and similar companies, the day they go live. Start free\n\nOpen roles at Sauce Labs\n\n* VP, Sales Remote · Remote · $240k–260k 10 days ago\n* Data Center Engineer Atlanta, GA · $86k–96k 14 days ago\n* Software Engineer (Python/Go, Infrastructure) Gurgaon, India 23 days ago\n* Account Executive London, UK 34 days ago\n* Senior Software Engineer (python/go, infrastructure) Warsaw, Poland · PLN 29k–33k 45 days ago\n* Senior Director, Growth San Francisco, CA · $230k–270k 61 days ago\n* Senior GTM Strategy & Planning Analyst San Francisco, CA · $110k–130k 64 days ago\n* Software Engineer Gurgaon, India 65 days ago\n* Inside Sales Representative Boston, Massachusetts · $60k–80k 79 days ago\n* Senior Product Manager Gurgaon, India 134 days ago\n* AI Architect Gurugram, India 477 days ago\nHome Blog Companies hiring Remote software jobs Chrome extension Privacy Terms\nHiredEarly reads company career pages every morning, so you see new roles first."
+    ]
+   },
+   {
+    "url": "https://trulyremotework.com/jobs/vp-sales-sauce-labs",
+    "title": "VP, Sales at Sauce Labs | TrulyRemoteWork.com",
+    "excerpts": [
+     "VP, Sales\n\nCompany: Sauce Labs Location: Worldwide (Fully Remote) Salary: $225,000—$260,000 Category: 2210:Sales Management Posted: Thu Nov 05 2026 Page: trulyremotework.com/jobs/vp-sales-sauce-labs Apply: job-boards.greenhouse.io/saucelabs/jobs/8337614 Tags: Senior, Contract, VP, 2210:Sales Management\n\nSummary\n\nYou will lead, scale, and inspire a high-performing organization of sales leaders and Senior Account Executives focused exclusively on our largest and highest-potential enterprise…\n\nDescription\n\nLocation - Remote / Hybrid\nThis role leads our Named / Strategic Enterprise Accounts segment and can be performed remotely or in a hybrid arrangement. It reports to the Chief Revenue Officer.\nAbout Us\nSauce Labs is the world’s largest full-lifecycle, test automation platform, and the company defining the vision and leading the charge on the new AI-based automated end-to-end code verification stack, bringing together AI agents to author and execute tests, diagnose failures and self-heal."
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/7512583/account-executive-sauce-labs-inc",
+    "title": "Account Executive at Sauce Labs Inc. | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › Sauce Labs Inc. › Account Executive\n\nAccount Executive\n\nSauce Labs Inc. · London, England · Remote, Hybrid · Full-time · Mid level, 2–5 years · Listed 1 month ago\nApply now\n\nAbout this role\n\nAbout Us\n\nSauce Labs is the world’s largest full-lifecycle, test automation platform, and the company behind Selenium. Trusted by 80% of the world’s top ten largest financial institutions and over 300,000 enterprise users, Sauce Labs provides the only AI platform capable of turning business intent into autonomous testing and quality assurance. With a proprietary dataset of 8.7 billion test runs, Sauce Labs empowers the Fortune 2000 to bridge the gap between AI-driven code generation and enterprise-grade software quality. Learn more at saucelabs.com .\n\nRelease Assurance at the Speed of AI | Meet the new Sauce Labs\n\nThe Role\nThis is a hybrid /hub role working from your home in London, which means you may be expected to work from a designated co-working space from time to time, and will otherwise work remotely from home, until such time as a dedicated office is established.\n- Account Executives (AEs) are responsible for leading sales efforts, expanding new business, cross-sells and renewals within existing accounts to meet, exceed financial and business objectives.\n- AEs are the account owners and coordinate all activities within their accounts – ISR/SDR for new opportunities, Solution Engineers (SE) for technical pre/post sales, executive sponsorship, etc.\n- AEs will be focused on our “build territories” handling a larger number of accounts with smaller ARR, but a large white space potential for growth. The AE territory will approximately consist of 70% expansion accounts and 30% new logos.\n\nResponsibilities\n\n- Ensures the achievement of sales revenue and pipeline goals including evaluating current business, identifying new opportunities within accounts, coordinating account strategies, and developing account plans\n\n...\n\nYou’ll be expected to fully comply with all policies and procedures related to security at the department and org wide level and exercise a ‘security first’ approach to how we design, build & run our products and services.\nSalary Not listed\nLocation London, England, United Kingdom\nWork model Remote, Hybrid\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Oct 9, 2026"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a0fa168700baa434ad3da824f574d74f"
+ }
+}

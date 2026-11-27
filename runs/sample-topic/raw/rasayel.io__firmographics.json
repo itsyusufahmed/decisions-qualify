@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Rasayel",
+  "website": "https://rasayel.io",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Rasayel",
+   "website": "https://rasayel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.5,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.42377570043663515,
+     "canada": 0.02578995758813493,
+     "united_kingdom": 0.0010598767554960433,
+     "germany": 0.0006684546157759504,
+     "france": 0.000702465832032779,
+     "netherlands": 0.0007339476081404094,
+     "israel": 0.0016406693031079528,
+     "india": 0.001217739375953009,
+     "australia": 0.0010892919022942673,
+     "singapore": 0.0006230150343918952,
+     "other": 0.14330590099198448,
+     "unknown": 0.399392980556053
+    },
+    "confidence": 0.371391673203602
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9508793988554416,
+     "51_200": 0.0014108679412517908,
+     "201_1000": 0.0005221414157629412,
+     "1001_plus": 0.00042101558445625624,
+     "unknown": 0.04676657620308745
+    },
+    "confidence": 0.938599248569302
+   }
+  },
+  "usage": {
+   "input_tokens": 2963,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.rasayel.io/about",
+    "title": "Rasayel - About us",
+    "excerpts": [
+     "title: Rasayel - About us description: \"Rasayel is a WhatsApp platform and a Meta Business Partner helping B2B companies sell & grow on WhatsApp\" published: \"Nov 9, 2026, 3:24 PM UTC\"\n\norChat on WhatsApp\nMeet Cleo. Your AI sales teammate on WhatsApp. Get early access now →\n[Features]\nPartners\nPricing\nBlog\nLogin\nSign up\nBook a demo\n\nThe team behind  Rasayel\n\nWe are a crew of passionate, diverse and hardworking dreamers. We think from first principles and don't shy away from hard work - if it needs to get done, we get it done. We've created an environment where everyone can share their ideas, be heard, and learn from each other.\n\n...\n\nBeing backed by world class investors give us the means to pursue of mission with access to the best talents and advisors.\n\n+5 years in the making\n\nWe have been working hard for over 5 years and are optimising for long-term impact.\n\nMeet our team\n\nTarek Khalil\nCEO & Co-founder"
+    ]
+   },
+   {
+    "url": "https://by.linkedin.com/company/rasayel",
+    "title": "Rasayel | LinkedIn",
+    "excerpts": [
+     "Official Meta Business Partner.\n\nSee jobs Follow\n* View all 29 employees\n* Report this company\n\nAbout us\n\nWhatsApp communication and automation platform for sales teams. Rasayel is a Meta Business Partner, and a Meta Tech Provider. Free consultations available.\nWebsite https://www.rasayel.io\nExternal link for Rasayel\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Remote\nType Privately Held\nFounded 2022\nSpecialties Customer support, Inbox, WhatsApp Business Platform, WhatsApp for Teams, WhatsApp Inbox, WhatsApp for\n\n...\n\nLive Chat Software\n\nRasayel is a communication platform built for WhatsApp to help you grow your business with a collaborative team inbox, broadcasts, chat bots, mobile app, automations, roles & permissions, integrations, developer friendly APIs and much more.\n\nLocations\n\n* Primary\nRemote, US\nGet directions\n\nEmployees at Rasayel\n\n* ### Will Neale #### Founder | Investor"
+    ]
+   },
+   {
+    "url": "https://craft.co/rasayel/locations",
+    "title": "Rasayel Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Rasayel\n* / Locations\n Rasayel\n* Overview\n* Locations\n* Financials\n* Operating Metrics\n* Human Capital\n* Competitors\n* Supplier Risk\n\nRasayel Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nRasayel is headquartered in Cork, Ireland, and has 1 office location.\n\nLocations\n\n* Country | City | Address\n* Ireland | Cork | HQ\n\nFooter menu\n\n* Contact us\n\nProduct\n\n* Intelligence Suite\n* Supplier Intelligence Platform\n* Craft Intelligence Portal\n* Craft API\n* Craft for Teams\n* Supplier Intelligence Platform\n* Craft Alerts\n* Craft N-Tier Mapping\n* Craft Risk Hub\n* Chrome extension\n\nSolutions\n\n* Supplier Intelligence\n* Sales Intelligence\n* Aerospace and Defense\n\nResources\n\n* Resource center\n* Blog\n\nCompany\n\n* About\n* Careers\n* Contact\n* Terms of Service\n* Privacy Policy"
+    ]
+   },
+   {
+    "url": "https://www.rasayel.io/",
+    "title": "Rasayel - WhatsApp for B2B sales teams",
+    "excerpts": [
+     "title: Rasayel - WhatsApp for B2B sales teams description: Better sales on WhatsApp. Chatbots, AI, broadcasts, shared inbox, open API, and more. published: \"Nov 9, 2026, 3:24 PM UTC\"\n\norChat on WhatsApp\nMeet Cleo. Your AI sales teammate on WhatsApp. Get early access now →\n[Features]\nPartners\nPricing\nBlog\nLogin\nSign up\nBook a demo\n\nThe WhatsApp platform for sales, support, and retention\n\nTrack every conversation, automate follow ups, and sync WhatsApp with your CRM—so your team sells more, supports better, and keeps customers happy.\n\nNo credit\ncard needed\nYour guide to B2B sales on WhatsApp\nLearn how to run and scale your sales inside WhatsApp.\\\nSuitable for sales teams of 10+ people.\nDownload for free →\nRasayel's COO\n\n...\n\nB2B software sales teams tell us the same thing over & over: WhatsApp is personal and engaging\n\nOptimised for WhatsApp\n\nRasayel has been designed specifically for WhatsApp."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507248-38",
+    "title": "Rasayel 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 17\nEmployees\n\n* Latest Deal Type\n\n* Seed\n\n* Investors\n\n* 3\n\nRasayel General Information\n\nDescription\n\nDeveloper of a customer communication platform designed to help businesses manage social media conversations and customer messaging workflows.\n\n...\n\nContact Information\n\nWebsite\n\nwww.rasayel.io\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* Alberta, Alberta\n* Canada\n\n\n\nPrimary Industry\nCommunication Software\nVertical(s)\nSaaS , Mobile\n\n..."
+    ]
+   },
+   {
+    "url": "https://www.pubrio.com/companies/ece43c77-512a-497f-b90b-3ddaca1e798c/rasayel-io",
+    "title": "Rasayel - Pubrio Company Profile & Intent",
+    "excerpts": [
+     "Privately Held\n \nInformation Technology & Services · 27 employees · Founded 2022 · 🇺🇸 United States\nFollow Sequence Save Contact 2 Export\nSee more\nHeadquarters 🇺🇸 Oregon, United States (+1)\nIndustry Information Technology & Services\nEmployees 27\nFounded 2022\nCompany type Privately Held\nRanking #7,407,355\nRasayel provides a WhatsApp platform tailored for B2B sales teams. It enables tracking conversations, automating follow-ups, and syncing WhatsApp with CRM systems, enhancing efficiency and organization.\n\n...\n\nWhat does Rasayel do?\n\nRasayel provides a WhatsApp platform tailored for B2B sales teams. It enables tracking conversations, automating follow-ups, and syncing WhatsApp with CRM systems, enhancing efficiency and organization."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/rasayel",
+    "title": "Rasayel company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Talk to your customers over any social and SMS messaging channel.\nHQ location\nCalgary, Canada\nWebsite\nrasayel.io\nLaunch date\n2022\nEmployees\n11-50people\nhttps://twitter.com/rasayelio https://www.facebook.com/rasayelio https://www.linkedin.com/company/rasayel/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* telecom\n* marketing\n\n...\n\nRasayel.io is a technology company specializing in providing a unified inbox for businesses to manage customer interactions across multiple social messaging channels, including WhatsApp, Telegram, Facebook, Viber, and SMS.\n\n...\n\nOperating in the customer communication and engagement market, Rasayel.io targets small to medium-sized enterprises (SMEs) and larger corporations that require efficient and effective ways to manage their social messaging channels. The business model is subscription-based, offering a 14-day free trial with no credit card required, followed by tiered pricing plans based on the number of users and features required."
+    ]
+   },
+   {
+    "url": "https://telescoped.com/company/rasayel",
+    "title": "Rasayel | Telescoped",
+    "excerpts": [
+     "Telescoped The Network for Software Engineers\nFor engineers For companies\nSign in\nCompany Sign Up Engineer Sign Up\nRasayel\n\nRasayel\n\n11-50 employees\n\nAbout\n\nRasayel is a WhatsApp communication and automation platform for sales teams. The company is an official Meta Business Partner and a Meta Tech Provider. Its listed specialties include customer support, a shared inbox, the WhatsApp Business Platform and API, WhatsApp bots, and WhatsApp use cases for sales, support and B2B. Rasayel offers free consultations. It is a privately held software development company with 11-50 employees, based remotely in the US.\n\nCompany Info\n\nSize\n11-50 employees (LinkedIn)\nFounded\n2022\nLocation\nRemote\nWebsite\nrasayel.io\n\nEngineering team\n\nRasayel's engineering work is organized around product engineering, and the team works remotely.\nWork model Remote\nLocation Remote"
+    ]
+   },
+   {
+    "url": "https://bestsoftwarereviewed.com/company/rasayel",
+    "title": "Rasayel: Company Profile, Funding, Investors, People & Products | Best Software Reviewed",
+    "excerpts": [
+     "Company profile\nFounded 2022 Remote 11-50 employees\nVisit rasayel.io ↗\n\nRasayel company profile\n\nRasayel is a software company, founded in 2022, headquartered in Remote, with 11-50 employees. It makes Rasayel.\nAbout Financials People Acquisitions\n— Total funding\n0 Funding rounds\n0 Investors\n0 Lead investors\n0 Acquisitions\n0 Employee profiles\n0 Board & advisors\n11-50 Employees\n\nAbout\n\nCompany type For profit\nIPO status Private\nFounded 2022\nHeadquarters Remote\nEmployees 11-50\nWebsite rasayel.io ↗\nLinkedIn ↗\n\nFinancials\n\nFunding rounds\n\n...\n\nNo board members or advisors listed yet.\n\nAcquisitions\n\nNo acquisitions by Rasayel have been reported.\nUpdated Nov 18, 2026\n\nRasayel products 1\n\nRasayel logo Rasayel 68\n\n...\n\nCompany details come from the company's own website and from the company itself. Last updated November 18, 2026."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/rasayel",
+    "title": "Rasayel — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Indexed logomark indexed .vc\nBrowse Discover Builder Rankings Pricing\nSearch... ⌘K Log in Sign up\n1. Indexed\n2. › SaaS\n3. › Rasayel\n\nRasayel\n\nRasayel is a saas company in Ireland, founded in 2019.\nWhatsApp for B2B sales teams\nFollow\nSave\nShare Report data issue\nSaaS\nEmployees 11–50\nFounded 2019\nBusiness Model B2B\nWebsite rasayel.io\n\nAbout\n\nRasayel is a B2B customer communication platform purpose-built for WhatsApp, enabling sales and support teams to manage customer relationships at scale through a collaborative team inbox. The platform provides shared inbox management, chatbot automation, broadcast campaigns, workflow automation, and detailed reporting — all within the WhatsApp Business API ecosystem.\n\n...\n\nFounded by a distributed team with roots in Ireland, Egypt, Canada, and Belgium, Rasayel has been building for over five years with backing from world-class investors including Seedcamp."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e88a5736b1a6e76b830c9d32587f693b"
+ }
+}

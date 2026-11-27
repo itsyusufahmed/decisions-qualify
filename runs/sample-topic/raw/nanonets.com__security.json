@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Nanonets",
+  "website": "https://nanonets.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Nanonets",
+   "website": "https://nanonets.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.544,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9955748687700446
+   }
+  },
+  "usage": {
+   "input_tokens": 4659,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://legal.nanonets.com/security-policy",
+    "title": "Security",
+    "excerpts": [
+     "Security\n\nSecurity Policy at Nano Net Technologies Inc. Effective day 10th June 2021\n\nOverview \n\nAt Nanonets we take the protection of customer data extremely seriously. This Nanonets Security Policy describes the organizational and technical measures Nanonets implements platform wide designed to prevent unauthorized access, use, alteration or disclosure of customer data. The Nanonets services operate on Amazon Web Services (“AWS”); this policy describes activities of Nanonets within its instance on AWS unless otherwise specified. As you continue to learn more about Nanonets we recommend you also review our Terms of Service and Privacy Policy.\n\nSecurity Team \n\nOur infrastructure and security team includes people who’ve played lead roles in designing, building, and operating highly secure Internet facing systems at companies ranging from startups to large public companies.\n\nBest Practices\n\n...\n\nInfrastructure \n\n* All of our services run in the cloud. Nanonets does not run our own routers, load balancers, DNS servers, or physical servers.\n* All of our services and data are hosted in AWS and GCP facilities  and protected by AWS and GCP security, as described at aws.amazon.com/security/sharing-the-security-responsibility and cloud.google.com/security. Nanonets services have been built with disaster recovery in mind.\n\n...\n\n* On an application level, we produce audit logs for all activity, ship logs to our service providers for analysis, and use S3/Glacier for archival purposes.\n* All access to Nanonets applications is logged and audited.\n* Bastion hosts are used to login to devices.\n* All actions taken on production consoles or in the Nanonets application are logged.\n\nSecurity Audits and Certifications \n\n* We bi-annually engage with well-regarded third-party auditors to audit our code-base, and work with them to resolve potential issues.\n* We use technologies to provide an audit trail over our infrastructure and the Nanonets application. Auditing allows us to do ad-hoc security analysis, track changes made to our setup and audit access to every layer of our stack.\n* Nanonets is SOC 2 compliant and ISO/IEC 27001 certified, with independently attested SOC 2 Type I and Type II reports available upon request. To obtain copies of these reports, please sign our NDA and contact legal@nanonets.com.\n* Information about AWS security certifications and obtaining copies of security reports from AWS is available at aws.amazon.com/compliance/pci-data-privacy-protection-hipaa-soc-fedramp-faqs/\nAll payment instrument processing for purchase of the Nanonets services is performed by Stripe. For more information on Stripe’s security practices, please see stripe.com/docs/security/stripe."
+    ]
+   },
+   {
+    "url": "https://nanonets.com/?r=dpm",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "New Meet Trail, the company brain for AI agents , from the team behind Nanonets . Explore Trail\nNanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\n\nTurn your business processes into AI agents\n\nNanonets converts policies, procedures, systems, knowledge into AI agents that run your business. business processes.\nBook a demo\nGet started for free $50 free credits, no card required.\n\n...\n\nWrong inputs can break everything downstream. Nanonets OCR-3, our proprietary model, is the most accurate data extraction model in the world, making the rest of your pipeline safe to automate.\nNanonets OCR-3 standing on top of the IDP Leaderboard podium ahead of GPT-5, Gemini, and Claude See benchmark leaderboards\nEnterprise controls\n\nBuilt for how modern enterprises work.\n\nNanonets meets the highest industry standards for your security & compliance. We include all default controls that you'd expect, including SAML SSO, audit logs, IP allow-listing, data lifecycle management, and much more.\nSSO & SCIM\nSAML, OIDC, and SCIM user provisioning with Okta, Azure AD, Google Workspace.\nRole-based access\nFull RBAC and fine-grained access control across orgs, workspaces, agents.\nAudit logs\nEvery agent run, approval, and data access is recorded, and streams to your SIEM.\nPrivate deployment\nVPC, single-tenant cloud, or on-prem. Choose your infra and network policies.\nData residency\nPin data processing to US, EU, APAC regions. Customer data never leaves your boundary.\nHuman-in-the-loop\nConfigure approval gates to route edge cases to Slack, Teams, or email for review.\nEncryption at rest & in transit\nAES-256 at rest, TLS 1.3 in transit. BYOK supported for customer-managed keys.\nUsage quotas & rate limits\nPer-team budgets and API quotas with real-time cost dashboards. No surprises.\nEnterprise security\n\nSecurity built in, not bolted on.\n\nNanonets gets independently audited every year. We take compliance seriously and enforce it rigorously on our platform.\nSOC 2 Type II\nCertified for ongoing security controls.\nGDPR\nAligned with EU data protection laws.\nISO 27001\nCompliant with global ISMS standards.\nHIPAA\nBAA available for enterprise plans.\nSOC 2\nGDPR\nISO 27001\nHIPAA\nSOC 2\nGDPR\nISO 27001\nHIPAA\n\nWhat our customers say.\n\nFrom the operators running Nanonets on real processes at scale.\nUniPro\n“Our E2E order processing went from manual to 93% touchless. Nanonets saves us over 10,000 hours of data entry every single year.”\nLouie Newton\nCIO, UniPro\n93%\ntouchless processing\n10K\nhours/year saved\n15×\nfaster turnaround\nRead case study →\nMondelez\n“With Nanonets, the process is much more autonomous.\n\n...\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Free AI Tools\n* Customers\nGet in touch\n* +1 (650) 381-0077\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "http://nanonets.com/solutions/order-management",
+    "title": "Order Management Software | Nanonets",
+    "excerpts": [
+     "Built for how modern\n\nenterprises work.\nNanonets meets the highest industry standards for your security & compliance. We include all default controls that you'd expect, including SAML SSO, audit logs, IP allow-listing, data lifecycle management, and much more.\nSSO & SCIM SAML, OIDC, and SCIM user provisioning with Okta, Azure AD, Google Workspace.\nRole-based access Full RBAC and fine-grained access control across orgs, workspaces, agents.\nAudit logs Every agent run, approval, and data access is recorded, and streams to your SIEM.\nPrivate deployment VPC, single-tenant cloud, or on-prem. Choose your infrastructure and network policies.\nData residency Pin data processing to US, EU, APAC regions. Customer data never leaves your boundary.\nHuman-in-the-loop Configure approval gates to route edge cases to Slack, Teams, or email for review.\nEncryption at rest & in transit AES-256 at rest, TLS 1.3 in transit. BYOK supported for all customer-managed keys.\nUsage quotas & rate limits Per-team budgets and API quotas with real-time cost dashboards. No surprises.\n\nSecurity built in, not bolted on.\n\nYour data and your company brain never leave your boundary. Independently audited every year, with compliance controls enforced by the platform — not promised on a page.\nHeld and current — not roadmap targets.\nSOC 2 Type II SOC 2 Type II Ongoing security controls\nGDPR GDPR EU data protection\nISO 27001 ISO 27001 Global ISMS standard\nHIPAA HIPAA BAA on enterprise plans\nFAQ\n\n...\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Trail: company brain for AI agents\n* Trail-code (open source)"
+    ]
+   },
+   {
+    "url": "https://nanonets.trust.site/compliance",
+    "title": "Compliance frameworks followed by Nanonets",
+    "excerpts": [
+     "Org Logo\nFounded in 2017\nNanonets is an AI-powered Intelligent Document Processing (IDP) platform trusted by enterprises in 50+ countries to automate critical workflows across invoices, purchase orders, insurance forms, and other high-volume documents. From financial services and logistics to manufacturing and healthcare, organizations rely on Nanonets to extract, classify, and orchestrate sensitive business data at scale , without compromising on security, privacy, or compliance. Our healthcare vertical takes this further, deploying revenue cycle AI agents that automate intake, insurance verification, and reimbursement workflows for US-based physician groups, where data integrity and regulatory compliance are non-negotiable. Security is not an afterthought at Nanonets . Our cloud-native infrastructure on AWS is architected with defense-in-depth principles , and our on-premise deployment options give regulated industries full data-residency control . An API-first design ensures every integration point is authenticated, auditable, and built to enterprise security standards. We combine advanced machine-learning models with the governance frameworks, access controls, and compliance certifications that security-conscious enterprises demand, so your teams can move fast while your data stays protected.\nFounded in 2017\nRequest access\nPrivacy Policy |\nTerms of service |\nContact us\nPrivacy Policy |\nTerms of service |\nContact us\n\nCompliances (6)\n\nHere are the compliance frameworks that Nanonets follows which showcases our adherence to industry-standard security guidelines and practices.\nCompliance Logo\nSOC 2\nCompliant\nView supporting doc\nCompliance Logo\nHIPAA\nCompliant\nThe Health Insurance Portability and Accountability Act, a U.S. law that mandates standards for protecting sensitive patient health information.\nView supporting doc\nCompliance Logo\nISO 27001\nCompliant\nA globally recognized standard for establishing, implementing, maintaining, and continually improving an information security management system (ISMS).\nView supporting doc\nCompliance Logo\nGDPR\nCompliant\nThe General Data Protection Regulation, a comprehensive data protection law in the EU, governs how organizations must protect personal data and privacy.\nView supporting doc\nCompliance Logo\nUK GDPR\nCompliant\nUK General Data Protection Regulation (UK GDPR) is the UK’s data protection law post-Brexit. It ensures organizations comply with UK-specific data privacy requirements.\nView supporting doc\nCompliance Logo\nVAPT\nCompliant\nVulnerability Assessment and Penetration Testing are two processes used to identify, evaluate, and address security vulnerabilities in systems and networks.\nView supporting doc\nCreate your own Trust Center | Powered by Sprinto Logo"
+    ]
+   },
+   {
+    "url": "http://nanonets.trust.site/",
+    "title": "Nanonets - Trust Center - Security & Privacy",
+    "excerpts": [
+     "Org Logo\nFounded in 2017\nNanonets is an AI-powered Intelligent Document Processing (IDP) platform trusted by enterprises in 50+ countries to automate critical workflows across invoices, purchase orders, insurance forms, and other high-volume documents. From financial services and logistics to manufacturing and healthcare, organizations rely on Nanonets to extract, classify, and orchestrate sensitive business data at scale , without compromising on security, privacy, or compliance. Our healthcare vertical takes this further, deploying revenue cycle AI agents that automate intake, insurance verification, and reimbursement workflows for US-based physician groups, where data integrity and regulatory compliance are non-negotiable. Security is not an afterthought at Nanonets . Our cloud-native infrastructure on AWS is architected with defense-in-depth principles , and our on-premise deployment options give regulated industries full data-residency control . An API-first design ensures every integration point is authenticated, auditable, and built to enterprise security standards. We combine advanced machine-learning models with the governance frameworks, access controls, and compliance certifications that security-conscious enterprises demand, so your teams can move fast while your data stays protected.\nFounded in 2017\nRequest access\nPrivacy Policy |\nTerms of service |\nContact us\nPrivacy Policy |\nTerms of service |\nContact us\n\nCompliances\n\nDetails\nCompliance Logo\n\nSOC 2\n\nCompliant\nCompliance Logo\n\nHIPAA\n\nCompliant\nCompliance Logo\n\nISO 27001\n\nCompliant\nCompliance Logo\n\nGDPR\n\nCompliant\nCompliance Logo\n\nUK GDPR\n\nCompliant\nCompliance Logo\n\nVAPT\n\nCompliant\n\nControls\n\nDetails\n\nProduct security\n\nProduction System User Review\nSituational Awareness For Incidents\nVulnerability Remediation Process\nView 4 more controls\n\nData security\n\nIdentify Validation\nTermination of Employment\nProduction Databases Access Restriction\nView 13 more controls\n\nNetwork security"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/solutions/software",
+    "title": "Document Intelligence API for Engineering Teams | Nanonets",
+    "excerpts": [
+     "Built for how modern\n\nenterprises work.\nNanonets meets the highest industry standards for your security & compliance. We include all default controls that you'd expect, including SAML SSO, audit logs, IP allow-listing, data lifecycle management, and much more.\nSSO & SCIM SAML, OIDC, and SCIM user provisioning with Okta, Azure AD, Google Workspace.\nRole-based access Full RBAC and fine-grained access control across orgs, workspaces, agents.\nAudit logs Every agent run, approval, and data access is recorded, and streams to your SIEM.\nPrivate deployment VPC, single-tenant cloud, or on-prem. Choose your infrastructure and network policies.\nData residency Pin data processing to US, EU, APAC regions. Customer data never leaves your boundary.\n\n...\n\nSecurity built in, not bolted on.\n\nYour data and your company brain never leave your boundary. Independently audited every year, with compliance controls enforced by the platform — not promised on a page.\nHeld and current — not roadmap targets.\nSOC 2 Type II SOC 2 Type II Ongoing security controls\nGDPR GDPR EU data protection\nISO 27001 ISO 27001 Global ISMS standard\nHIPAA HIPAA BAA on enterprise plans\n\nSee it run on your process.\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Customers\nGet in touch\n* +1 (650) 381-0077\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/solutions/sap",
+    "title": "AI Document Automation for SAP | Nanonets",
+    "excerpts": [
+     "Security built in, not bolted on.\n\nYour data and your company brain never leave your boundary. Independently audited every year, with compliance controls enforced by the platform — not promised on a page.\nHeld and current — not roadmap targets.\nSOC 2 Type II SOC 2 Type II Ongoing security controls\nGDPR GDPR EU data protection\nISO 27001 ISO 27001 Global ISMS standard\nHIPAA HIPAA BAA on enterprise plans\n\nSee it run on your process.\n\nFrom AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/solutions/supply-chain",
+    "title": "Supply Chain Document Automation for Logistics Teams | Nanonets",
+    "excerpts": [
+     "From AI-native hypergrowth companies to Fortune 500 enterprises, Nanonets automates business processes so teams can focus on what matters.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\n* SAP Integration\nResources\n* Documentation\n* Blog\n* IDP Leaderboard"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/agent",
+    "title": "Nanonets Agents: AI Workforce for Enterprise Data Processing | Nanonets",
+    "excerpts": [
+     "Verifiable Work: Every extracted field links back to its source. Side-by-side citations you can audit.\nContext Awareness: Agents see the document inline while working, preserving full context end-to-end.\nIntelligent Comparison: Discrepancies between documents or versions are surfaced automatically.\nEnterprise trust\n\nTrusted by enterprises. Built for enterprises.\n\nSecurity\n* Encrypted data at rest and in transit\n* GDPR, ISO 27001, HIPAA, SOC 2\n* Cloud, single-tenant, or on-prem\nIdentity\n* SAML, 2FA, SCIM\n* Granular role-based access\n* Detailed audit logs streamed to your SIEM\nPrivacy\n* Zero training guarantee\n* Customer data is never used for model training\n* BYO keys with KMS integration\nStability\n* 99.95%+ uptime SLA\n* Mission-critical infrastructure\n* Forward-deployed engineering\n\nSee it run on your process, with your documents.\n\nStart free. No credit card. Or talk to our team about your workflow.\nBook a demo Start free trial\nNanonets Nanonets\nThe system of action for processes that start with unstructured data.\nSOC 2 HIPAA GDPR ISO\nProducts\n* Nanonets Agents\n* Agentic Data Extraction\n* Open Source Models\n* Pricing\nSolutions\n* Accounts Payable\n* Order Management\n* Logistics\n* Healthcare\nResources\n* Documentation\n* Blog\n* IDP Leaderboard\n* Customers\nGet in touch\n* +1 650 382 8676\n* info@nanonets.com\n* 2261 Market Street #4010, San Francisco, CA 94114, USA\n© 2026 Nanonets. All rights reserved.\nTerms of Service Privacy Policy DPA"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/llms-txt",
+    "title": "Nanonets llms.txt - AI Documentation | Document Processing Platform",
+    "excerpts": [
+     "## Security & Compliance\n- GDPR, SOC 2, and HIPAA compliant - On-premise deployment options available - Enterprise-grade security with encryption - Regular security audits and certifications - Private cloud hosting for additional data security\n## Pricing & Trial Information\n- Free Trial: New users receive $200 worth of free credits upon signup to test the platform. First 100 invoices are free for invoice OCR tool. - Pay-as-You-Go Model: Credit-based pricing where users are charged per workflow block run. No platform fees or fixed costs. - Volume Discounts: Credit Accelerate program offers up to 40% savings for high-volume users based on monthly processing volume."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ebfbc8271c3990c7c4f577072c62d6dc"
+ }
+}

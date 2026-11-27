@@ -1,0 +1,58 @@
+# Library probe: every criterion asked once per company (predicates and categoricals as gates, scales as soft) to
+# measure abstention, refusals and probability spread. Not a qualification rule; the accept lists are placeholders.
+
+name: library-probe
+description: Every criterion in the library asked once per company, as a gate (choice with unknown) or, for scales,
+  a soft score, to measure abstention and refusals.
+floor: 0.8
+layout: topic
+params:
+  since: '2025-05-10'
+  industry: healthcare
+  tool: Salesforce
+  country: United States
+gates:
+- criterion: hq_country
+  accept:
+  - united_states
+- criterion: employee_band
+  accept:
+  - '1_50'
+- criterion: company_type
+  accept:
+  - independent_private
+- criterion: funding_stage
+  accept:
+  - none_or_bootstrapped
+- criterion: primary_offering
+  accept:
+  - software
+- criterion: raised_since
+- criterion: independent_operating
+- criterion: hiring_sales_now
+- criterion: hiring_ai_ml_now
+- criterion: hiring_engineers_now
+- criterion: hiring_in_country_now
+- criterion: states_soc2
+- criterion: states_iso27001
+- criterion: states_hipaa
+- criterion: has_trust_center
+- criterion: public_pricing
+- criterion: has_free_tier_or_trial
+- criterion: has_enterprise_plan
+- criterion: has_public_api
+- criterion: has_public_docs
+- criterion: lists_integration_with
+- criterion: sells_to_industry
+- criterion: names_customers_publicly
+- criterion: names_enterprise_customers
+- criterion: offers_self_hosted
+- criterion: has_partner_program
+- criterion: has_mobile_app
+- criterion: names_model_provider
+- criterion: launched_since
+- criterion: leadership_change_since
+- criterion: has_engineering_blog
+soft:
+- criterion: pricing_transparency
+- criterion: ai_centrality

@@ -1,0 +1,73 @@
+{
+ "icp": "sample-us-midmarket-seller-split",
+ "floor": 0.8,
+ "run_date": "2026-11-25",
+ "companies_in": 120,
+ "requests_ok": 840,
+ "companies_with_request_errors": 0,
+ "fit": 34,
+ "review": 30,
+ "dropped": 56,
+ "auto_decided": 90,
+ "auto_decided_share": 0.75,
+ "dropped_at_gate_first_failing": {
+  "hq_country": 27,
+  "employee_band": 18
+ },
+ "gate_failed_any": {
+  "hq_country": 27,
+  "employee_band": 21
+ },
+ "dropped_no_trigger": 11,
+ "gate_unknown": {
+  "employee_band": 16,
+  "hq_country": 4
+ },
+ "trigger_unknown": {
+  "hiring_sales_now": 23,
+  "raised_since": 14
+ },
+ "trigger_fired": {
+  "hiring_sales_now": 29,
+  "raised_since": 67
+ },
+ "review_reasons": {
+  "unknown:hiring_sales_now": 9,
+  "unknown:hiring_sales_now,raised_since": 7,
+  "unknown:employee_band": 6,
+  "unknown:raised_since": 3,
+  "unknown:hq_country": 3,
+  "unknown:employee_band,hiring_sales_now": 2
+ },
+ "cost_usd": 0.84,
+ "cost_per_1000_companies_usd": 7.0,
+ "wall_clock_s": 96.3,
+ "latency_per_company_s": {
+  "median": 3.83,
+  "p95": 4.28
+ },
+ "citations_per_company": {
+  "median": 56.0,
+  "min": 34,
+  "max": 67
+ },
+ "input_tokens_per_company_mean": 23980,
+ "gates": [
+  "hq_country",
+  "employee_band"
+ ],
+ "triggers": [
+  "hiring_sales_now",
+  "raised_since"
+ ],
+ "soft": [
+  "states_soc2",
+  "public_pricing",
+  "hiring_ai_ml_now"
+ ],
+ "soft_score_among_fit": {
+  "mean": 0.629,
+  "min": 0.28,
+  "max": 0.948
+ }
+}

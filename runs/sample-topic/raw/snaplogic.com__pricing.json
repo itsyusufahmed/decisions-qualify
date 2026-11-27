@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SnapLogic",
+  "website": "https://snaplogic.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SnapLogic",
+   "website": "https://snaplogic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.565,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9977631550545598
+   }
+  },
+  "usage": {
+   "input_tokens": 2456,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.snaplogic.com/pricing",
+    "title": "SnapLogic Pricing Model for iPaaS, ETL, AI Agents",
+    "excerpts": [
+     "title: \"SnapLogic Pricing\" url: \"https://www.snaplogic.com/pricing\" date: \"2026-11-10 15:45:01\" type: \"page\"\n\nEnterprise Integration and AI Automation at a Predictable Price\n\nChoose from transparent packages that scale with your business, including unlimited pipelines, data movement, and transformations.\nBook a Demo\n<SnapLogic pricing>\n\n...\n\nFlexible bundles that grow with you\nWhether you’re just getting started or scaling globally, SnapLogic’s Essential, Professional and Enterprise One packages are designed to adapt to your needs. Seamlessly scale as your platform usage evolves.\nUnlimited data movement, infinite possibilities\nScale your enterprise automation without worrying about budget limits.\n\n...\n\nWhether you’re modernizing legacy platforms, scaling enterprise automation, or operationalizing AI initiatives, SnapLogic Professional Services helps you deploy faster, adopt best practices, and maximize business outcomes."
+    ]
+   },
+   {
+    "url": "https://getpulsesignal.com/pricing/snaplogic",
+    "title": "Snaplogic Pricing 2026: Plans, Cost | PulseSignal",
+    "excerpts": [
+     "Pricing · Data Integration & ETL — iPaaS & Application Integration\n\nSnaplogic pricing (2026)\n\nSnaplogic does not publish prices; plans are quoted on request. Read from snaplogic.com; last checked on November 16, 2026.\nSource snaplogic.com/pricing · Verified 2026-11-16\nRead from the vendor's public page; plans structured by AI and checked against the page text. How we read pages\nStarts at Custom contact sales\nPlans 3\nFree plan Not confirmed\nPricing model Flat-rate\nCost\n\nHow much does Snaplogic cost?\n\nSnaplogic offers 3 pricing plans.\nSnaplogic uses flat-rate pricing, custom pricing is offered on request, primarily targets Enterprise.\nPlans\n\nSnaplogic plans and prices\n\nPrices read on November 9, 2026 from Snaplogic's public pricing page; last checked on November 16, 2026, unchanged; rechecked weekly.\nPlan\nPrice\nPeriod\nFeatures\nTrial"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/blog/snaplogic-delivers-predictable-pricing",
+    "title": "SnapLogic Delivers Predictable Pricing | SnapLogic",
+    "excerpts": [
+     "* Transformation Snaps\n* Binary Snaps\n\nSnapLogic premium Snaps\n\nWe do charge for certain Snap Packs. These are referred to as our premium snaps. There are two levels of premium Snaps–Tier One (+$45K USD) and Tier Two (+$15K USD). Typically, Tier One Snap Packs or a collection of functions customized for specific Enterprise applications such as Workday , NetSuite , etc.\n\nConfiguration-based pricing\n\nAs mentioned, SnapLogic packages are highly configurable.\n\n...\n\nOptionally, additional production or sandbox Orgs are available to purchase to meet your distributed processing needs.\n\n...\n\nThe power of predictable pricing\n\nBecause we do not implement consumption-oriented pricing for our traditional packages, the price you pay is predictable and easy to budget."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-qgvvpkghahrr2?sr=0-1&ref_=beagle&applicationId=AWSMPContessa",
+    "title": "AWS Marketplace: SnapLogic",
+    "excerpts": [
+     "SnapLogic\n\nInfo\nSold by: SnapLogic\nDeployed on AWS\nVendor Insights\nSnapLogic is the Agentic Integration Company, integrating AI, data, applications, and microservices into one powerful platform that transforms how enterprises connect, automate, and scale.\n\n...\n\nView purchase options\nOverview\nFeatures\nPricing New\nLegal\nUsage\nResources\nSupport\nProduct comparison New\nReviews\n\nOverview\n\nTry agent mode\nCreate proposal\nAsk question\nPlay video\n\nProduct video\n\n...\n\n* IIP for Higher Education | SnapLogic for Higher Education | $125,000.00\n* Snaplogic Mainframe Accelerator | Mainframe Accelerator uses AI to connect z/OS and load data into a CDW | $0.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing bills through contracts priced in units. You start with the SnapLogic Platform, the base data and application integration platform. Three add-ons extend it for specific needs. IIP for Amazon Connect adds contact-center integration. IIP for Higher Education targets education workflows."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-qgvvpkghahrr2",
+    "title": "SnapLogic by SnapLogic | AWS Marketplace",
+    "excerpts": [
+     "Financing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nSnapLogic\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor.\n\n...\n\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 12-month contract\n\n...\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing bills through contracts priced in units. You start with the SnapLogic Platform, the base data and application integration platform. Three add-ons extend it for specific needs. IIP for Amazon Connect adds contact-center integration. IIP for Higher Education targets education workflows.\n\n...\n\nPricing follows a package approach tied to those connections rather than to data volume, since data movement, pipelines, and transformations are unlimited."
+    ]
+   },
+   {
+    "url": "https://slateindex.ai/products/snaplogic/pricing",
+    "title": "SnapLogic Pricing & Plans · Slate Index",
+    "excerpts": [
+     "On its official pricing page, the company says customers can choose from transparent packages that scale with their business, and that those packages include unlimited pipelines, data movement, and transformations for the same predictable price.\n\n...\n\nWhat is publicly disclosed is still limited. SnapLogic names Essential, Professional, and Enterprise One on the pricing page, but it does not publish public list prices, billing cadence, or seat minimums there. The company instead pushes interested buyers toward a demo for customized pricing. For specific capabilities, SnapLogic does disclose some add-on pricing in its blog: premium Snap Packs are listed at Tier One (+$45K USD) and Tier Two (+$15K USD).\n\n...\n\nThe company does not publish public prices, seat minimums, annual-vs-monthly billing cadence, or trial length on the official pricing page.\n\n...\n\nNot publicly disclosed\nNot publicly disclosed\n* Flexible package designed to scale with business needs.\n* Unlimited pipelines.\n* Unlimited data movement.\n* Unlimited transformations."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/snaplogic",
+    "title": "SnapLogic Review 2026: Enterprise Integration and Unpriced",
+    "excerpts": [
+     "Its listed plans include unlimited pipelines, data movement and integrations, but the vendor does not publish prices or explain the package cost calculation.\n\n...\n\n* Includes AI-agent building and orchestration tools\n* Plans list unlimited pipelines and integrations\n\nWhat doesn't\n\n* Starting price is not published\n* Package pricing depends on selected endpoints\n\n...\n\nThe pricing page describes all three as package-based, with cost tied to selected endpoints, but does not list dollar amounts.\n\n...\n\nIts pricing page lists Essential, Professional and Enterprise One as per-package plans, with package cost based on selected endpoints.\n\n...\n\nReddit: Is working with Low code ETL tools worth it career wise? (Snaplogic)\nSNAPLOGIC · PLANS Nov 10, 2026\n* Essential Quote\n* Professional Quote\n* Enterprise One Quote\nFree plan NO\nTrial —"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/company/newsroom/press-releases/snaplogic-launches-mcp-discovery-hub-expands-ai-agent-governance",
+    "title": "SnapLogic Launches MCP Discovery Hub, Expands AI Governance",
+    "excerpts": [
+     "LONDON – INTEGRATEAI 2026 – November 17, 2026 – SnapLogic , the AI operational layer for the Agentic Enterprise, today announced new advancements to its Agentic Integration and Applied AI Platform , including the launch of Discovery Hub, a centralized registry for discovering and reusing Model Context Protocol (MCP) servers and tools. The company also introduced expanded agent-building capabilities in SnapCode , enhanced pipeline governance and persistent conversations in SnapGPT , and plans for new Agent Observability capabilities designed to provide greater visibility into the activities of SnapLogic agents.\n“The more MCP servers an enterprise deploys, the harder it becomes to keep track of what’s already been built, what’s being used, and whether teams are following the same standards,” said Jeremiah Stone, CTO of SnapLogic."
+    ]
+   },
+   {
+    "url": "https://freedom251.com/apps/snaplogic",
+    "title": "SnapLogic in 2026: Pricing, Plans and Alternatives | Freedom251",
+    "excerpts": [
+     "SnapLogic lists three plans: Essential, Professional, and Enterprise One. Pricing is available on request, and no plan prices are published here. The listed details do not explain how capabilities differ between those plans, so buyers will need to discuss their requirements with SnapLogic when evaluating them. The product is listed for web access, while hybrid is the stated deployment model.\n\n...\n\nWhat to know first\n\n* Pricing is available only on request.\n* Plan prices are not published.\n* Plan-by-plan differences are not described.\n\nPlans\n\n* Plan | Billed and limits | Price\n* Essential | Contact sales · Unlimited pipelines · unlimited data movement · unlimited integrations | On request\n\n...\n\n* Enterprise One | Contact sales · Unlimited pipelines · unlimited data movement · unlimited integrations | On request\nAs snaplogic.com lists them, read 15 Oct 2026."
+    ]
+   },
+   {
+    "url": "https://everythingxiaomi.com/apps/snaplogic/",
+    "title": "SnapLogic in 2026: Pricing, Plans and Alternatives",
+    "excerpts": [
+     "The facts below are what the maker publishes about SnapLogic, checked and dated. Our editors have not written about it yet.\n\nPlans and prices\n\nFrom SnapLogic's own pricing page, checked 15 Oct 2026.\nAll about pricing\n* Plan | Price | What it gives you\n* Enterprise One | Priced on request | Unlimited pipelines · unlimited data movement · unlimited integrations · Contact sales\n* Essential | Priced on request | Unlimited pipelines · unlimited data movement · unlimited integrations · Contact sales\n* Professional | Priced on request | Unlimited pipelines · unlimited data movement · unlimited integrations · Contact sales\n\nThe facts\n\nEach one read from SnapLogic's own pages, with the date it was checked.\n\nWhat it does\n\nAgentCreator AgentCreator is a no-code product for building applications that apply large language models to documents and workflows."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c2ccc9bb7407b171fa4aebd24a5747c6"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "icp": {
+  "name": "hipaa-gap-stage2-customers",
+  "description": "Markets its product to the healthcare industry, per its own solutions, industry or customer pages.",
+  "floor": 0.8,
+  "params": {},
+  "state": {},
+  "use_after_date": true,
+  "location": null,
+  "layout": "topic",
+  "soft_predicate_as": "noul",
+  "trigger_as": "noul",
+  "gates": [
+   {
+    "role": "gate",
+    "criterion": "sells_to_industry",
+    "id": "sells_to_industry",
+    "params": {
+     "industry": "healthcare",
+     "today": "2026-11-27"
+    },
+    "accept": [
+     "yes"
+    ]
+   }
+  ],
+  "triggers": [],
+  "soft": [
+   {
+    "role": "soft",
+    "criterion": "names_enterprise_customers",
+    "id": "names_enterprise_customers",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "weight": 1.0
+   },
+   {
+    "role": "soft",
+    "criterion": "names_customers_publicly",
+    "id": "names_customers_publicly",
+    "params": {
+     "today": "2026-11-27"
+    },
+    "weight": 1.0
+   }
+  ]
+ },
+ "icp_file": "icps/hipaa/stage2_customers.yaml",
+ "library_file": "criteria/library.yaml",
+ "companies_file": "stage2_input.csv",
+ "run_date": "2026-11-27",
+ "groups": [
+  {
+   "id": "customers",
+   "advanced_settings": null,
+   "questions": {
+    "sells_to_industry": {
+     "type": "choice",
+     "instructions": "Does the company market its product to the healthcare industry, by a dedicated industry or solutions page, named healthcare customers, or an explicit statement that it serves healthcare? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's site has a healthcare solutions page, names healthcare customers, or states it serves healthcare.",
+      "no": "The site describes its customers and target industries and healthcare is not among them.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "names_enterprise_customers": {
+     "type": "noul",
+     "instructions": "Does the company name at least one large-enterprise customer on its website (a Fortune 500 or Global 2000 company, or a company with more than 5,000 employees)?",
+     "criteria": {
+      "true": "At least one named customer on the site is a large enterprise.",
+      "false": "The site names customers and none is a large enterprise, or it names no customers."
+     }
+    },
+    "names_customers_publicly": {
+     "type": "noul",
+     "instructions": "Does the company name at least two customers on its website (logo wall, case studies, testimonials)? Partners and investors do not count as customers.",
+     "criteria": {
+      "true": "At least two customer names appear on the company's site as customers.",
+      "false": "The site has a customers or case-studies section that names fewer than two customers, or none at all."
+     }
+    }
+   },
+   "question_ids": [
+    "sells_to_industry",
+    "names_enterprise_customers",
+    "names_customers_publicly"
+   ]
+  }
+ ],
+ "companies": 1742,
+ "requests_planned": 1742,
+ "price_per_request_usd": 0.001,
+ "started_at": "2026-11-27T10:19:00-05:00",
+ "workers": 8,
+ "rpm": 540,
+ "finished_at": "2026-11-27T10:22:14-05:00",
+ "wall_clock_s": 193.9,
+ "requests_ok": 1742,
+ "requests_failed_last_pass": 0,
+ "stopped_on_402": false
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "CloudTalk",
+  "website": "https://cloudtalk.io",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CloudTalk",
+   "website": "https://cloudtalk.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.525,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996549883082282
+   }
+  },
+  "usage": {
+   "input_tokens": 2467,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.cloudtalk.io/security",
+    "title": "CloudTalk Security & Compliance - SOC2, GDPR, CCPA Compliant",
+    "excerpts": [
+     "Secure login procedures, multi-factor authentication, and regular software updates and patches to ensure maximum protection against potential cyber threats.\n\nSecurity and Certifications\n\nWe are SOC 2 Type 2 and ISO/IEC 27001 compliant, meeting the rigorous international standards for protecting information assets. In addition, we are fully compliant with key data privacy regulations, including the General Data Protection Regulation (GDPR) in Europe and the California Consumer Privacy Act (CCPA) and The Health Insurance Portability and Accountability Act (HIPAA) in the United States.\n\n...\n\nCloudTalk uses highly secure and reliable data centers provided by Amazon AWS and Google Cloud Platform across 9 locations globally with SOC2 Type II and ISO 27001 certifications. They employ multi-level biometrics and other security measures to ensure physical access is only granted to authorized personnel. Full redundancy guarantees data safety in case of a system failure."
+    ]
+   },
+   {
+    "url": "https://media.cloudtalk.io/2026/11/CloudTalk-Security-Whitepaper-Nov-2026.pdf",
+    "title": "WELCOME TO THE CloudTalk Security Whitepaper",
+    "excerpts": [
+     "You can navigate this whitepaper through the following sections:\n\nAbout CloudTalk\nOur Security Framework\nInformation Security: SOC 2 and ISO 27001 Compliance\n\n...\n\nWe recognize that the trust our clients place in us is built upon our ability to protect their sensitive information, ensure the confidentiality of their communications, and comply with the ever-evolving landscape of data protection regulations. You can view all our certificates and other supporting documentation at trust.cloudtalk.io\n\nCloudTalk is SOC 2 Type II compliant and ISO/IEC 27001 certified, demonstrating\nour adherence to the highest international standards of information security.\nThese independent attestations confirm that our policies, processes, and controls\nare designed to safeguard customer data, ensure operational resilience,\nand maintain integrity across our platform.\nWe have also successfully completed the STAR Level 1 Self-Assessment"
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/",
+    "title": "CloudTalk - AI Call Center Software",
+    "excerpts": [
+     "Contact Sales See All Integrations\n\nSecurity and compliance built into every call\n\nEvery call your team makes carries customer data. CloudTalk protects it with security controls independently audited against SOC 2 Type II and ISO 27001, strong encryption, and privacy safeguards that support GDPR, CCPA and HIPAA requirements.\nGDPR compliant ISO 27001 certified AICPA SOC 2 CCPA compliant HIPAA compliant PCI DSS compliant CSA compliant\n\nIndependently audited\n\nISO 27001 certified and SOC 2 Type II attested. Independent auditors verify our controls every year, so your vendor review starts with the evidence already in hand.\n\nPrivacy and GDPR compliance"
+    ]
+   },
+   {
+    "url": "http://www.cloudtalk.io/privacy",
+    "title": "Privacy Center - CloudTalk",
+    "excerpts": [
+     "Welcome to the CloudTalk Privacy Center. Protecting your data is our top priority, and we are committed to maintaining the highest standards of security and privacy.\n\n...\n\nAI Features and Your Data\n\nOur AI features are governed by our Terms and Conditions and operated through carefully selected sub-processors that are fully GDPR compliant.\n\n...\n\nEvery sub-processors is assessed to ensure their technical and organisational measures are compliant with GDPR and international standards such as SOC 2 and ISO 27001.\n\n...\n\nYou can find all supporting documentation at trust.cloudtalk.io .\n\nHow do you protect my data?\n\nWe implement strict security measures including encryption, access controls, and regular audits, in line with our ISO 27001 certification and SOC 2 audit. All measures are described in our Security Whitepaper .\n\nDo you have a data protection officer?\n\nYes. You can contact our dpo at privacy@cloudtalk.io ."
+    ]
+   },
+   {
+    "url": "http://trust.cloudtalk.io/",
+    "title": "CloudTalk Trust Center | Powered by Conveyor",
+    "excerpts": [
+     "12 Documents 9 Badges\nQuick links\nWebsite URL\nReport a Vulnerability\nQuick links\nWebsite URL\nReport a Vulnerability\n\nBadges\n\niso-27001-2022\nISO 27001:2022 hipaa\nHIPAA gdpr\nGDPR ccpa\nCCPA pci\nPCI csa\nCSA eu-us-data-privacy\nEU-US DPF uk-extension-to-eu-us-dpf\nUK-US DPF soc2-type-2\nSOC 2 Type II\n\nOur Documentation\n\nTransfer Impact Assessment\n\ngdpr #### SOC 2 Type II Report\n\n...\n\niso-27001-2022\ncsa\nsoc2-type-2\npci\ngdpr\n\nAnnouncements\n\nAug 20, 2025\n\nCloudTalk is SOC 2 Type II Compliant\n\nWe’re proud to announce that CloudTalk has successfully completed a SOC 2 Type II audit, conducted by independent auditors.\nThis achievement highlights our ongoing commitment to protecting customer data and upholding the highest standards of information security."
+    ]
+   },
+   {
+    "url": "https://media.cloudtalk.io/2026/06/CloudTalk-Security-Whitepaper.pdf",
+    "title": "WELCOME TO THE CloudTalk Security Whitepaper",
+    "excerpts": [
+     "measures we have in place to protect your data and ensure the reliability of our services.\n\nFor more information on our data privacy compliance, please visit our Privacy Center.\n\n...\n\nYou can view all our certificates and other supporting documentation at trust.cloudtalk.io\n\nCloudTalk is SOC 2 Type II compliant and ISO/IEC 27001 certified, demonstrating\nour adherence to the highest international standards of information security.\nThese independent attestations confirm that our policies, processes, and controls\nare designed to safeguard customer data, ensure operational resilience,\nand maintain integrity across our platform.\nWe have also successfully completed the STAR Level 1 Self-Assessment\nof the Consensus Assessments Initiative Questionnaire (CAIQ) available\nat cloudsecurityalliance.org/star/registry/cloudtalk.\n\nInformation Security: SOC 2, ISO 27001 Compliance and STAR Level 1"
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/gdpr/",
+    "title": "Privacy Center - CloudTalk",
+    "excerpts": [
+     "Privacy at CloudTalk\n\nWelcome to the CloudTalk Privacy Center. Protecting your data is our top priority, and we are committed to maintaining the highest standards of security and privacy.\n\n...\n\nAI Features and Your Data\n\nOur AI features are governed by our Terms and Conditions and operated through carefully selected sub-processors that are fully GDPR compliant. All AI-related data is stored within the EU, and every sub-processor is bound by Data Processing Agreements including Standard Contractual Clauses.\n\n...\n\nEvery sub-processors is assessed to ensure their technical and organisational measures are compliant with GDPR and international standards such as SOC 2 and ISO 27001. The TIA and other relevant documentation is available at trust.cloudtalk.io .\n\nWhat is the legal basis for processing my data?"
+    ]
+   },
+   {
+    "url": "https://trust.cloudtalk.io/documents",
+    "title": "CloudTalk Trust Center | Powered by Conveyor",
+    "excerpts": [
+     "PCI csa\nCSA eu-us-data-privacy\nEU-US DPF uk-extension-to-eu-us-dpf\nUK-US DPF soc2-type-2\nSOC 2 Type II\n\nOur Documentation\n\nTransfer Impact Assessment\n\ngdpr #### SOC 2 Type II Report\n\n...\n\nAnnouncements\n\nAug 20, 2025, 12:55 UTC\n\nCloudTalk is SOC 2 Type II Compliant\n\nWe’re proud to announce that CloudTalk has successfully completed a SOC 2 Type II audit, conducted by independent auditors.\nThis achievement highlights our ongoing commitment to protecting customer data and upholding the highest standards of information security. By meeting the rigorous SOC 2 Type II requirements, we provide our customers and partners with the assurance that CloudTalk’s systems and processes are built on a strong foundation of trust and reliability.\nYou can access the full report and details directly in our Trust Portal.\nMar 7, 2025, 13:55 UTC\n\nWe have launched our trust center"
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/call-center-software",
+    "title": "The Best Cloud Call Center Software for Support and Sales",
+    "excerpts": [
+     "* Analytics | Live monitoring, real-time dashboards and wallboards, and call recording.\n* Security | SOC 2 Type 2 audited, ISO/IEC 27001 certified and GDPR compliant. Reports are available in the CloudTalk Trust Center .\n* Pricing | Starter $25, Essential $29 and Expert $49 per user/month billed annually, with monthly billing available.\n\n...\n\n* Security | SOC 2 Type II, GDPR and HIPAA (with a BAA).\n* Pricing | From $30/license/mo (annual, 3-license minimum). See the full plan list below.\n\n...\n\n* Supervision & analytics | Listen, whisper and barge, call and screen recording, real-time dashboards; WFM is an add-on.\n* Security | SOC 2 Type II, ISO 27001, GDPR (DPA) and HIPAA-ready.\n* Pricing | Support from $80/user/mo (annual). See the full plan list below.\n\n...\n\n* Security | SOC 2 Type 2, ISO 27001, PCI DSS, GDPR and HIPAA (with a BAA).\n* Pricing | From $29/user/mo (annual, 2-user minimum). See the full plan list below."
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/phone-system-for-healthcare/",
+    "title": "HIPAA-Compliant Phone System for Healthcare & Medical ...",
+    "excerpts": [
+     "1,970 + Reviews\n\nHIPAA-Compliant Call Center Software for Healthcare Teams\n\nDeliver secure, compliant patient communication with CloudTalk. Built for hospitals, clinics, and healthcare providers — certified under SOC 2 Type II and GDPR, with signed BAAs and encrypted EU-based data storage.\n* HIPAA + BAA: Signed BAAs for healthcare customers\n* Patients routed right: IVR to the right department fast\n* After-hours covered: AI answers when the desk is closed\n* Predictable pricing: From $25/user per month\n\n...\n\nCloudTalk is HIPAA-compliant and aligned with SOC 2 Type II and GDPR , with encryption in transit and at rest and EU-based encrypted storage options.\n* PHI coverage across workflows: Calls, call recordings , transcripts , SMS (and supported integrations), IVR flows , and outbound campaigns can be configured to handle PHI securely."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3ce745b92427a84cb79f09bf8b3ffd94"
+ }
+}

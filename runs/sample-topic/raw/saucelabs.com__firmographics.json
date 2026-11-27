@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Sauce Labs",
+  "website": "https://saucelabs.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sauce Labs",
+   "website": "https://saucelabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.472,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9973432639717661,
+     "canada": 0.0005426459610688428,
+     "united_kingdom": 0.00017912620485776348,
+     "germany": 8.84403422781639e-05,
+     "france": 5.4512293694973874e-05,
+     "netherlands": 5.866201501899671e-05,
+     "israel": 0.00018997676975185184,
+     "india": 0.0001671202589916771,
+     "australia": 5.05360942495673e-05,
+     "singapore": 5.3637226386352706e-05,
+     "other": 0.0008650676027167443,
+     "unknown": 0.000407011259219011
+    },
+    "confidence": 0.9971017425146539
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0004576035331793836,
+     "51_200": 0.004411378024459808,
+     "201_1000": 0.9566664660824384,
+     "1001_plus": 0.0005095553707431498,
+     "unknown": 0.03795499698917911
+    },
+    "confidence": 0.9458330826030481
+   }
+  },
+  "usage": {
+   "input_tokens": 2920,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/sauce-labs",
+    "title": "Sauce Labs | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 71,676 followers\n\nSauce Labs AURA is the only closed-loop agentic platform for intent-driven test authoring, execution, and analysis.\n\nSee jobs Follow\n* View all 335 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSauce Labs is the leading enterprise release assurance and test automation platform for web and mobile apps.\n\n...\n\nSauce Labs holds SOC 2 Type II, ISO 27001, ISO 27701, and ISO/IEC 42001 certifications. More than 300,000 enterprise users rely on Sauce Labs, including eight of the top 10 global financial institutions. Learn more at saucelabs.com.\nWebsite https://saucelabs.com\nExternal link for Sauce Labs\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2008\nSpecialties Selenium, Cross browser testing, Mobile testing, Cloud testing, Manual testing, Continuous Integration, Continuous"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/55089-10",
+    "title": "Sauce Labs 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2008\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 322\nEmployees\n\n* Latest Deal Type\n\n* 2ndary - Private\n\n* Financing Rounds\n\n* 15\n\n* Investments\n\n* 6\n\nSauce Labs General Information\n\nDescription\n\nDeveloper a of a continuous testing cloud platform intended for web and mobile application quality assurance.\n\n...\n\nContact Information\n\nWebsite\n\nwww.saucelabs.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nPrivate Equity-Backed\n\nCorporate Office\n\n* 450 Sansome Street\n* 9th Floor\n* San Francisco, CA 94111\n* United States\n+1 (415)\n\n\n"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/891955",
+    "title": "Sauce Labs | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 71,532 followers\n\nSauce Labs AURA is the only closed-loop agentic platform for intent-driven test authoring, execution, and analysis.\n\nSee jobs Follow\n* View all 331 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSauce Labs AURA (AI-Unified Release Assurance) is the only closed-loop agentic AI platform that authors, runs, and analyzes tests with human oversight. Cut production incidents 90%, ship 47% faster, and reclaim 38% of engineering capacity. Built by the founders of Selenium and Appium.\n\n...\n\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2008\n\n...\n\nLocations\n\n* Primary\n450 Sansome St\n9th Floor\nSan Francisco, California 94111, US"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/contact-us",
+    "title": "Contact Sauce Labs",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI\nX\nGet in touch\n\nHow can we help?\n\nHave a question? Want more information on our products? Let us know and we'll be in touch soon!\n** GENERAL INQUIRIES ** inquiries@saucelabs.com **\nCONTACT SALES ** sales@saucelabs.com **\nCONTACT SUPPORT ** support.saucelabs.com **\n\n...\n\nYou may withdraw your consent at any time.\nLET'S TALK\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n\nOffice Locations\n\nUSA\n\nSauce Labs - San Francisco (HQ)\n\n450 Sansome Street, 9th Floor San Francisco, CA 94111 USA\nIndia\n\nSauce Labs - New Delhi\n\n03-109, Blue One Square, Udyog Vihar Phase 4 Rd, Phase IV, Udyog Vihar, Sector 18, Gurugram, Haryana 122015, India\nGERMANY\n\nSauce Labs - Berlin\n\nWarschauer Platz 11-13 10245 Berlin, Germany\nPOLAND\n\nSauce Labs - Warsaw\n\nProsta 20 St., 2nd floor, 00-850 Warsaw, Poland"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/contact-us?sa=X&ved=2ahUKEwjo2Mev3fyOAxWgGLkGHee3E7UQwgUoAnoECAoQDw",
+    "title": "Contact Sauce Labs",
+    "excerpts": [
+     "Turn quality into a strategic advantage—accelerate outcomes with Sauce AI.\nExplore more\nx\n\nContact Us\n\nHow can we help?\n\nHave a question? Want more information on our products? Let us know and we'll be in touch soon!\n### General inquiries inquiries@saucelabs.com ### Need support? support@saucelabs.com ### Contact sales sales@saucelabs.com\n\nOffice locations\n\nUSA\n\nSauce Labs - San Francisco (HQ)\n\n450 Sansome Street, 9th Floor San Francisco, CA 94111 USA\n\nGERMANY\n\nSauce Labs - Berlin\n\nWarschauer Platz 11-13 10245 Berlin, Germany\n\nPOLAND\n\nSauce Labs - Warsaw\n\nProsta 20 St., 2nd floor, 00-850 Warsaw, Poland\nTerms of Service\nPrivacy Policy\nEEA\nCCPA\nCookie Settings\n© 2025 Sauce Labs Inc., all rights reserved. SAUCE and SAUCE LABS are registered trademarks owned by Sauce Labs Inc. in the United States, EU, and may be registered in other jurisdictions."
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/about-us",
+    "title": "About Sauce Labs",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI\nX\nABOUT US\n\nWhere DevOps teams come together to test smarter and faster\n\nDevOps teams need to develop and release faster than ever before to meet the demands of today's consumers. The Sauce Labs Platform for Test helps DevOps teams evolve their testing and error monitoring processes so they can develop, update, and release market-leading web and mobile apps, faster.\nAUTOMATED TESTING & ERROR MONITORING\n\nWhat is Sauce Labs?\n\nSauce Labs is the world's largest full-lifecycle, test automation platform, and the company behind Selenium and other major test frameworks. Trusted by 80% of the world's top ten largest financial institutions, helping over 800 enterprise companies to safeguard the digital experience for their customers.\nVideo Cover Poster\nTEST. INTEGRATE."
+    ]
+   },
+   {
+    "url": "https://fortune.com/company/sauce-labs/",
+    "title": "Sauce Labs Company Profile, Stock Price, News, Rankings | Fortune",
+    "excerpts": [
+     "* Live Media\n* Magazine\n* Newsletters\n* Press Releases\n* Video\n* Podcasts\n* For Subscribers\n* Fortune Profiles\n* Save & Follow\n* Subscriber Perks\n1. Companies\n2. Companies\n3. Sauce Labs\n\nSauce Labs\n\nCompany Information\nCompany Information\n* Company Information\n* Updated:\n* Country/Territory:\n* Headquarters: San Francisco, Calif.\n* Industry: Information Technology\n* CEO:\n* Website: https://saucelabs.com\n* Company type:\n* Revenues ($M):\n* Profits ($M):\n* Market value ($M):\n* Number of employees:\n\nSauce Labs in Fortune Rankings\n\nBest Small and Medium Workplaces in the Bay Area\nBest Small and"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/company",
+    "title": "About Sauce Labs",
+    "excerpts": [
+     "Where DevOps teams come together to test smarter and faster\n\nDevOps teams need to develop and release faster than ever before to meet the demands of today's consumers. But they can't do it with yesterday's way of testing. The Sauce Labs Platform for Test helps DevOps teams evolve their testing and error monitoring processes so they can develop, update, and release market-leading web and mobile apps, faster.\nContact us\n\n...\n\nMedia Image\n\nTEST. INTEGRATE. ACCELERATE.\n\nWhy use Sauce Labs?\n\nToday, every brand experience starts online. Ensuring that experience is as seamless as possible comes down to working code.\n\n...\n\nContact us\n\nMeet our executive leadership team\n\nlinkedin icon\n\nPrince Kohli\n\nCHIEF EXECUTIVE OFFICER, PRESIDENT, BOARD MEMBER\n\nlinkedin icon\n\nAnoop Tripathi\n\nCHIEF TECHNOLOGY OFFICER\n\nlinkedin icon"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/company/news/sauce-labs-expands-aura-with-model-choice-giving-enterprises-freedom-to-use-the-llms-they-trust",
+    "title": "Sauce Labs Expands AURA with Model Choice, Giving Enterprises Freedom to Use the LLMs They Trust",
+    "excerpts": [
+     "* Enterprises gain model freedom while keeping the context and infrastructure required to prove software is ready to release.\nSauce Labs, the agentic software quality assurance leader created by the founders of Selenium and Appium, today announced bring-your-own-model capabilities are available now to Sauce Labs enterprise customers. Organizations can work with their Sauce Labs account team to enable model choice within AURA . An industry first for release assurance, AURA now supports open-source, open-weight, or proprietary large language models (LLMs) as its underlying model layer, standardizing release assurance without forcing organizations to rely on a single AI provider for coding.\n\n...\n\nSauce Labs AURA closes the loop from business intent to production confidence by authoring, executing, analyzing, and self-healing tests at AI speed, with humans in control."
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/sauce-labs",
+    "title": "Sauce Labs | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nSauce Labs logo\n\nSauce Labs\n\n266 people · 0 jobs\nFollow\nThe world's largest continuous testing cloud of web and mobile applications. Access web browsers, mobile emulators, simulators, and real mobile devices.\nIndustries\nInformation Technology\nHeadquarters\nSan Francisco, United States\nEmployees\n201-500\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nPrince Kohli\nCEO 177\nPrince Kohli\nCollapse\nGrant Smith\nCRO 41\nMartha Jensen\nChief People Officer 13\nShubha Govil\nChief Product Officer 16\nAngela Pettinato\nExecutive Assistant To The Chief Executive Officer 0\nAnoop Tripathi\nChief Technology Officer 65\nEric Deeds\nGeneral Counsel and Corporate Secretary 7\nVH\nVinod Hariharan\nChief Financial Officer 9\nSuriel Lopez\nSvp, Operations & Customer Experience 18\n\nBoard & advisors\n\nRobin Pederson\nChair\nArt Heidrich\nBoard Member\nRamesh Venugopal\nDirector\nTatyana Mamut"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fa016dec8149c29124ef1bc192de7849"
+ }
+}

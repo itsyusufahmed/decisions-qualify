@@ -1,0 +1,89 @@
+{
+ "company": {
+  "name": "Spacelift",
+  "website": "https://spacelift.io",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Spacelift",
+   "website": "https://spacelift.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.446,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9839431225210437
+   }
+  },
+  "usage": {
+   "input_tokens": 1776,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://spacelift.io/blog/spacelift-vs-terraform-enterprise",
+    "title": "Spacelift vs Terraform Enterprise: Features & Pricing Comparison",
+    "excerpts": [
+     "* Spacelift runs Terraform, OpenTofu, Terragrunt, Pulumi, CloudFormation, Kubernetes, and Ansible, with managed or private workers and pricing based on plan tier and worker capacity rather than Resources Under Management (RUM).\n\n...\n\nFor public HCP Terraform, the pricing lands around $0.10 per resource-month, for Essentials, $0.47 for Standard, and $0.99 for Premium, billed on hourly peak usage.\n\n...\n\nThe problem here is that your bill grows every time somebody adds a new resource, more IAM policies, etc. Stacks on TFE also require RUM licensing.\nSpacelift bills on plan tier and worker capacity, with no per-resource charge. Free covers two users, Starter starts at $399 per month for 10 users, and Business and Enterprise are quoted, with unlimited users and public or private workers. See the pricing page for what each plan includes.\n\nSummary table\n\nThe table below summarizes the differences between Terraform Enterprise and Spacelift.\n* Area | Terraform Enterprise | Spacelift"
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/pricing/spacelift",
+    "title": "Spacelift Pricing 2026: Plans, Costs and Caps | Search Legion",
+    "excerpts": [
+     "Edited by Jared Mousseau · Updated Nov 10, 2026\nReview Pricing\n5.0 /10 Value score\nWe may earn a commission if you buy through links on this page. It never changes a score or a ranking. How we make money\nShort answer\nPaid plans start at $399/mo . There's also a free plan.\nSpacelift has a free plan and three paid tiers. The pricing page lists Starter at $399 per month on an annual subscription; Business and Enterprise prices are not published. Free includes two users and one API key, while Starter allows 10 users and two public workers. Business has unlimited users, and Enterprise starts at five workers. Starter and Business are annual subscriptions. Enterprise is an annual subscription with monthly or annual payment options listed, so confirm the billing terms and total contract value before budgeting.\n\n01 Every plan, line by line"
+    ]
+   },
+   {
+    "url": "https://spacelift.io/pricing?sa=X&ved=2ahUKEwi4ntGA6ceTAxWb4MkDHRWAKakQwgUoA3oECA4QEg",
+    "title": "Plans and Pricing | Free plan | Spacelift",
+    "excerpts": [
+     "* Silver customer success program (incl. Slack channel and CSM)\n* Silver support SLAs\n\nEnterprise\n\nFor companies that need SaaS/Self-hosted with special security, compliance, & support.\n\n...\n\n* Can I adjust my plan if I decide I don't need all the features of my current plan?\nAlthough we can’t remove features or remove workers from an annual subscription, if your usage or needs are lower than you anticipated, please contact sales and we will be happy to work with you.\n\n...\n\n* Are there multiyear subscription options?\nYes, Starter+, Business, and Enterprise can be purchased as multiyear subscriptions. Please request a quote to discuss multiyear agreements.\n\n...\n\nThe Free plan includes 2 users and 1 public worker\nThe Starter plan is a monthly subscription that includes 10 users and 2 public workers.\n\n...\n\nIf the software has been activated, the plan can not be canceled.\n* Can I buy more than one public worker in Starter?\nWe offer the ability to add one additional public worker via self-service in the product on the Starter plan, but if you need more, you can contact the CS team."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-drrpy7qnpny5s",
+    "title": "Spacelift by Spacelift Inc. | AWS Marketplace",
+    "excerpts": [
+     "Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\n12-month contract (1)\n\nInfo\n* Dimension | Description | Cost/12 months\n* Starter | 2 Public Workers; 10 Users | $3,990.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing offers one Starter plan sold as a contract. Your subscription is packaged as fixed units rather than usage-based billing. You get 2 public workers and 10 users included in the plan. Public workers are the compute resources that run your infrastructure jobs, managed for you in a shared, isolated pool. Pricing does not scale up automatically; the plan covers the set quantities above. To add capacity beyond these units, you would move to a different plan through the vendor.\n\nTop-of-mind questions for buyers\n\nWhat exactly counts as one public worker in this plan?\nA worker is a set of compute resources tuned for building, provisioning, and deploying infrastructure as code."
+    ]
+   },
+   {
+    "url": "https://spacelift.io/blog/terraform-cloud-pricing",
+    "title": "Terraform Cloud / Enterprise Pricing - Tiers Overview 2026 - Spacelift",
+    "excerpts": [
+     "* Price (monthly) | Free | 20$/user | 70$/user + 500$ per extra concurrency | Undisclosed, you need to contact their sales team\n* Features | – State Management & Locking – VCS Integration – Private Module Registry – API Tokens –\n\n...\n\n* Premium – top SaaS tier, with advanced governance & enterprise features, starts around $0.99 per managed resource per month*.\n*IBM also quotes roughly equivalent hourly rates for each resource (e.g., around $0.00013/hour for the entry paid tier). Exact pricing can change and is region- and contract-dependent, so always confirm on the official pricing page. See the official pricing page and plans overview for more information.\nNote: HashiCorp says the legacy “Free (Legacy)” HCP Terraform plan ends March 31, 2026. Organizations still on the legacy plan will be automatically transitioned to the enhanced Free tier (introduced in 2023), which includes up to 500 managed resources at no charge and unlimited users."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-lzybqpkgpv7os",
+    "title": "Spacelift Overages | AWS Marketplace",
+    "excerpts": [
+     "This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nSpacelift Overages\n\nInfo\nView purchase options\nPricing is based on actual usage, with charges varying according to how much you consume. Subscriptions have no end date and may be canceled any time.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\nUsage costs (1)\n\nInfo\n* Dimension | Cost/unit\n* Monthly Overage | $500.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing carries a single pricing dimension: Monthly Overage, billed by usage. It is not a standalone plan or tier. Instead, it charges you for usage that exceeds what your base subscription includes, measured in units. The amount you pay scales with how many overage units you consume in a given month."
+    ]
+   }
+  ],
+  "decision_id": "decisions_db73737db00ae396474f3b48c59618dd"
+ }
+}

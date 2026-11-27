@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Malachyte",
+  "website": "https://malachyte.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Malachyte",
+   "website": "https://malachyte.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.471,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.020948978600721965
+   }
+  },
+  "usage": {
+   "input_tokens": 2418,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.malachyte.com/product",
+    "title": "Product | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\n\nPersonalized search and discovery for every user on any surface.\n\nMaximize RPV and engagement with powerful search, recommendation, and page-level personalization solutions that adapt to every shopper in every session. Your team stays in control with tools that let them tune results, set parameters, visualize results, and analyze business impact. Built for scale, speed, and control.\nBook a Demo\n\nContinuous ranking and re-ranking\n\nMalachyte continuously ranks and re-ranks content based on real time behavior, rather than nightly batches. As shopper intent is understood throughout the session, recommendations improve, ensuring the most relevant options surface at every moment. Nothing is static. Nothing is stale."
+    ]
+   },
+   {
+    "url": "https://www.teardown.ai/companies/malachyte",
+    "title": "Malachyte: business model, traction, and outlook — Teardown",
+    "excerpts": [
+     "The August 6, 2026 seed did not publish a priced post-money valuation. Revenue Undisclosed. Malachyte has not published ARR, customer count or ACV.\n\n...\n\nBusiness model and pricing\n\nMalachyte is a SaaS subscription. It does not publish rate-card pricing on its site, its docs portal or the Shopify App Store listing captured in press coverage as of August 2026.\n\n...\n\nGiven the Shopify GA path plus an API for larger retailers, the plausible price geometry is a two-tier commercial model — a Shopify-app subscription in the low four figures monthly for GA merchants and a negotiated enterprise contract for API deployments — with usage or GMV-based components on top."
+    ]
+   },
+   {
+    "url": "http://malachyte.com/product/understand",
+    "title": "Product",
+    "excerpts": [
+     "title: Product description: Malachyte is the first AI platform that adapts in real time, responding to behavior instantly. published: \"May 12, 2026, 6:27 PM UTC\"\n\nProduct\nPilot Program\nCase Studies\n\n...\n\nMiQ is Malachyte’s continuously learning AI engine that understands customer intent, makes decisions in real time, and powers personalized experiences everywhere they matter.\nUnderstand\nReach\nControl\n\nUnderstand every customer, instantly\n\nMIQ is built to understand intent the moment a session begins — even when a customer is completely unknown. By continuously learning from every past behavior, MiQ can understand each interaction as it happens and adapt immediately.\nGet Started\n\nCold Start Activation\n\nMiQ generates intelligence for every visitor the moment they arrive."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/about",
+    "title": "About Us | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nA New Era of Ecommerce Intelligence\n\nRethinking How Commerce\n\nDecisions Are Made\n\n...\n\nMalachyte was founded by engineers and operators who previously built large-scale personalization systems at companies like Google and Spotify.\n\nIan Anderson\n\nCo-Founder, CTO\n\n...\n\nToday, Malachyte powers smarter product discovery across ecommerce experiences. But the long-term vision is bigger. The same intelligence that helps determine what products appear in search or recommendations can also inform decisions across merchandising, marketing, inventory planning, and product strategy. Malachyte is building the intelligence layer that helps retailers turn data into better decisions across the entire business."
+    ]
+   },
+   {
+    "url": "https://www.uselayers.com/articles/malachyte-vs-nosto",
+    "title": "Malachyte vs Nosto: Differences and Similarities (2026) - Layers",
+    "excerpts": [
+     "Lukas Tanasiuk · Sep 23, 2026 · 10 min read\n\nOn this page\n\n1. Overview\n2. Top differences between Malachyte and Nosto\n3. How does each one personalize a shopper?\n4.\n\n...\n\n* ML reranking from behavior | ✓ Yes | ✓ Yes\nPricing and reviews\n*  | Malachyte | Nosto\n* Pricing model | Quote-only, none published | Quote-only, revenue-indexed\n* Independent reviews | None yet | G2 4.4/5\nVerified September 2026 from each vendor's product documentation and independent review sites. Features and pricing change; confirm before you buy.\n\n...\n\nVendr lists an average contract around $47,591 , and the loudest reviews concern annual lock-in and billing after cancellation .\nMalachyte publishes no pricing, tiers, or model as of September 2026. There is no public reference point at all, which is common for a vendor this early.\nPricing transparency\nMalachyte: none published ⚠️\nNosto: quote-only, revenue-indexed ⚠️"
+    ]
+   },
+   {
+    "url": "https://www.uselayers.com/articles/malachyte-vs-algolia",
+    "title": "Malachyte vs Algolia: Top Differences and Similarities (2026) - Layers",
+    "excerpts": [
+     "* Capability | Malachyte | Algolia\n* Published pricing | ❌ Quote-only | ✅ Usage-based, public\n* Runs without developers | ✅ No-code portal | ❌ Needs a dev front end\n\n...\n\nSemantic matching comes from NeuralSearch , which \"adds vector search to your keyword search, then merges and ranks the results.\"\nThe catch is the tier. NeuralSearch carries the callout \"this feature isn't available on every plan,\" and the pricing matrix places it on Elevate, Algolia's top tier.\n\n...\n\nIt is usage-based , billed on search requests and records, with Grow at $0.50 per 1,000 extra searches and Grow Plus at $1.75 per 1,000, the tier where more AI turns on. Elevate is custom.\nThe recurring complaint is predictability. One developer summed it up: \"It's basically impossible for me to know whether... Algolia will cost $100/month or $1,000/month or $10,000/month.\"\nMalachyte does not publish pricing. There is no public price list or tier table as of September 2026, so cost requires a sales conversation.\n* Malachyte: quote-only, no published tiers."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/about-us",
+    "title": "About Us | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nA New Era of Ecommerce Intelligence\n\nRethinking How Commerce\n\nDecisions Are Made\n\n...\n\nMalachyte was founded by engineers and operators who previously built large-scale personalization systems at companies like Google and Spotify.\n\nIan Anderson\n\nCo-Founder, CTO\n\n...\n\nIn industries like music and video, vector-based AI changed how people discover content by understanding taste, context, and intent, helping millions of people find exactly what they were looking for, often before they knew it themselves.\n\n...\n\nMalachyte was created to change that.\n\nWe build platforms that scale.\n\nOur team has a track record of developing and deploying enterprise-grade, scalable platforms at top-tier companies.\nSpotify\n\n...\n\nMalachyte is building the intelligence layer that helps retailers turn data into better decisions across the entire business."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/technology",
+    "title": "Technology | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\nThe Intelligence Layer for Modern Commerce\n\nHow Malachyte works\n\nThe Intelligence Layer for Modern Commerce\n\nHow Malachyte works\n\nOur Vector AI turns every click, hover, search, and scroll into a live behavior intelligence model, so every experience adapts in real time.\nContinuous learning ensures that your users get the best possible results for every visit on every surface.\nBook a Demo\nHow It Works\n\nFrom user behavior to ranked products, instantly\n\nThe same way that an LLM suggests the next most likely word, Malachyte's Vector AI suggests the next most likely behavior. Just three steps, repeating in real-time while a shopper is on your site.\n1.\n\n...\n\nWhat is Vector AI?\n\nVector AI is the engine behind Malachyte. Instead of sorting shoppers into broad segments or waiting for batch models that process overnight, it represents each shopper as a Vector AI profile — a live, evolving snapshot of behavior and intent."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/product/reach",
+    "title": "One intelligence engine, everywhere it matters",
+    "excerpts": [
+     "title: Product description: Malachyte is the AI personalization platform for DTC ecommerce — built to learn your shoppers and adapt every touchpoint automatically.\n\n...\n\nGet AI Playground\n\nMiQ is a real-time intelligence engine for modern commerce\n\nMiQ is Malachyte’s continuously learning AI engine that understands customer intent, makes decisions in real time, and powers personalized experiences everywhere they matter.\nUnderstand\nReach\nControl\n\nOne intelligence engine, everywhere it matters\n\nMiQ powers every experience from a single, unified intelligence layer. It acts as a unified decision-maker across the entire customer journey, applying the same real-time understanding wherever a customer engages.\nGet Started\n\nUnified Brain Across the Journey\n\nLike a real-time decision maker across every touchpoint, MiQ learns from every interaction and applies that understanding everywhere. Intent discovered in one moment immediately informs decisions across the rest of the experience, eliminating disconnected tools, duplicated logic, and inconsistent personalization."
+    ]
+   },
+   {
+    "url": "https://docs.malachyte.com/how-it-works/overview",
+    "title": "Overview - docs.malachyte.com",
+    "excerpts": [
+     "Malachyte Portal\n\nOverview\n\nHow to get started with the Malachyte Portal\nThe Malachyte Portal helps you build and manage personalized product experiences across your site — without requiring engineers.\nThrough the Portal, you can preview customer experiences and customize product recommendations using a simple no-code interface.\nNote: this documentation is primarily for Shopify users. Instructions for a headless setup may differ slightly depending on your configuration.\n\nRecommend\n\nMalachyte Recommend allows you to customize the recommendations that display on your website. Recommendations rely on supervised machine learning models that are trained on your product data and user interactions.\nA visual of a table of components\n\nAvailable Models\n\n...\n\n* Recently Viewed: Displays products the user has interacted with lately.\n* Recommended for You: Personalized suggestions based on individual behavior."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e4bf52ea4bdfa02ef43d754ac5369ea3"
+ }
+}

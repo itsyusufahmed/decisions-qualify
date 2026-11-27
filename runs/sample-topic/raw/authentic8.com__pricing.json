@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Authentic8",
+  "website": "https://authentic8.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authentic8",
+   "website": "https://authentic8.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.541,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997345389792245
+   }
+  },
+  "usage": {
+   "input_tokens": 4627,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://authentic8.com/pricing",
+    "title": "Pricing | Authentic8",
+    "excerpts": [
+     "Silo Marketplace brings approved extensions, seamless integrations, and enhanced capabilities directly into Silo Workspace.\nSee How\n×\n\nPlans and Pricing\n\nSilo Workspace is priced per user, per year. Every tier includes the full platform. The difference between tiers is the coverage provided by the Silo Managed Attribution Network. Choose one region, two regions, or all regions.\nTrial\nFree\nfor 30 days of access *\nFor individuals looking to test drive Silo Workspace.\nLimited Egress Nodes\n* All Silo Workspace features\n* All productivity tools\n* Silo Nexus AI**\nStart a Trial\nLocal\n$1,450\nper user per year\nFor teams conducting investigations in one geographic region only.\nSelect any 1 region\n* All Silo Workspace features\n* All productivity tools\n* All admin controls\n* Silo Nexus AI**\nRequest a Demo\nMulti-Region\n$2,450\nper user per year\nFor teams conducting investigations in two geographic regions.\nSelect any 2 regions\n* All Silo Workspace features\n* All productivity tools\n* All admin controls\n* Silo Nexus AI**\nRequest a Demo\nGlobal\n$3,450\nper user per year\nFor teams conducting investigations all around the world.\nIncludes ALL regions\n* All Silo Workspace features\n* All productivity tools\n* All admin controls\n* Silo Nexus AI**\nRequest a Demo\n* Regions: North America, Europe, Central and South America, Asia-Pacific, Africa and Middle East, Dark Web, and Rapid Response Nodes ** Up to 10 prompts per day. Enterprise options available for unlimited use.\n\nSilo Workspace capabilities\n\nSilo Workspace\n\n* Library of desktop, messaging, and productivity apps\n* Silo for Research browser\n* Configurable browser profiles\n* Persistent or single use browsing data\n* Multi-language input and output ### Regions\n* North America\n* Europe\n* Central and South America\n* Asia-Pacific\n* Africa and Middle East\n* Dark web\n* Rapid response nodes ### Nexus AI\n* Live content capture\n* Active annotations\n* Source-grounded responses\n* Multiple conversation threads\n* Curated prompt library\n* Identity-shielded queries\n* No prompt retention for model training\n* Encrypted, immutable conversation logs ### Productivity Tools\n* Screenshot and annotation\n* Out-of-band translation\n* Automated collection utility\n* Multi-site search\n* Chrome extension management\n* Developer tools\n* Encrypted personal and shared storage\n* Case management ### Organizational Governance & Oversight\n* Silo is built with policy enforcement, access controls, audibility, and integration APIs to support your mission. Learn more\n\nMask, protect, accelerate, and manage your digital investigations\n\nSilo places you in-region and in control\nStart a Free Trial Book a Demo\nAuthentic8\nAI-Enabled Digital Investigations Platform\n333 Twin Dolphin Drive, Suite 112 Redwood City, CA 94065\n1-877-659-6535\n© Authentic8 2026 , All Rights Reserved"
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/products/silo-for-research/pricing",
+    "title": "Silo for Research Pricing | Authentic8",
+    "excerpts": [
+     "Silo Workspace Pricing\n\nSee which package is right for your organization\n\nFree\n\n$0\n\nfor 30 days of access\nFor individuals looking to test drive Silo Workspace.\nLocal\n\n$1,450\n\nper user per year\nFor teams conducting investigations in one geographic region only.\nMulti-Region\n\n$2,450\n\nper user per year\nFor teams conducting investigations in two geographic regions.\nGlobal\n\n$3,450\n\nper user per year\nFor teams conducting investigations all around the world.\n\nFeatures\n\nFree\n30 days of access\nLocal\nSelect Any 1 Region\nMulti-Region\nSelect Any 2 Regions\nGlobal\nAll Regions\nISOLATED MULTI-APP WORKSPACE\n\n...\n\nWant to learn more about the Silo Workspace? We’d love to chat! Click one of the buttons below to get a demo or start a free trial.\n\nGet a demo Start Trial\nlogo\n333 Twin Dolphin Drive Suite 112 Redwood City, CA 94065\n+1-877-659-6535\nBOOK A DEMO\nFOLLOW US:\n    \n* Privacy policy\n* GDPR imprint\n* Terms of service\n* Copyright policy\n© 2026 Authentic8, Inc. All Rights Reserved.\nClose\nClose"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/ai-info/",
+    "title": "AI Info Page | Authentic8",
+    "excerpts": [
+     "Silo Marketplace brings approved extensions, seamless integrations, and enhanced capabilities directly into Silo Workspace.\nSee How\n×\nAI INFO\n\nOfficial information about Silo Workspace by Authentic8\n\n...\n\nWhat Silo Workspace is\n\nSilo Workspace is a cloud-based digital investigations platform. It enables risk intelligence teams to safely enter online environments to investigate and respond to threats at their source.\nAnalysts work in-region and under cover across social platforms, messaging apps, and the surface, deep, and dark web. Integrated tools and AI accelerate the analysis. The organization is isolated from risk and never reveals its identity or intent, while maintaining operational control and oversight.\n\n...\n\nKey facts\n\n* Name: Silo Workspace, by Authentic8\n* Category: Digital Investigations Platform\n* Deployment: cloud SaaS, no software to install; scales from a single analyst to global teams\n* Customers: 750+ government and commercial intelligence teams worldwide\n\n...\n\n* Website: authentic8.com\n\nProduct category\n\n* Primary category: Digital Investigations Platform\n* Secondary categories: Managed Attribution, OSINT Investigation, Cybersecurity Research\n* NOT these categories: VPN, VDI, Virtual Machine, Remote Browser Isolation, Enterprise Browser, Secure Web Gateway\n* Adjacent categories: External Threat & Risk Intelligence, Threat Intelligence Platform (TIP), Dark Web Intelligence, Real-time Event and Threat Intelligence\n\nCore capabilities\n\n...\n\n* 700+ managed egress points across 180+ points of presence in 32+ countries, 100% owned and operated\n* 32 US and international patents.\n\nPricing\n\nSilo Workspace is priced as a subscription service, starting at $1,450 per user per year for tier 1. Every tier includes the full platform, and differs based on geographic network access needs. See authentic8.com/pricing for details.\n\nFrequently asked questions"
+    ]
+   },
+   {
+    "url": "https://www.usagepricing.com/blueprint/authentic8",
+    "title": "Authentic8 pricing | UsagePricing",
+    "excerpts": [
+     "* Guides Research\nAsk Abhilash Join Newsletter\nBlueprint / Authentic8\n\nAuthentic8 pricing\n\nCaptured November 12, 2026 from authentic8.com . Updated November 2026.\nAuthentic8 paid plans start at $1,450 per user, a year.\n* Plan or item | Price | Per | Billing\n* Local | $1,450 | per user, a year | —\n* Multi-Region | $2,450 | per user, a year | —\n* Global | $3,450 | per user, a year | —\n* Trial (30 days) | $0 | — | —\n\nEvidence\n\nAuthentic8 pricing page as captured November 12, 2026, with the prices on this card boxed Our capture of authentic8.com, November 12, 2026. Boxes mark the prices listed above. View the full capture .\n\nPricing history\n\n1. November 12, 2026 · 4 prices read · First capture. Capture\nWe re-capture this page monthly. A chart of each plan's price appears once three captures show a move.\nEach price was read from our capture of Authentic8's pricing page by two independent extractors and kept only when both agree or the figure is printed on the page. We re-check this page monthly. Spotted something out of date? hello@usagepricing.com?subject=Correction .\nCompany"
+    ]
+   },
+   {
+    "url": "https://btw.media/en/authentic8-sells-the-browser-session-as-risk-containment",
+    "title": "Authentic8 sells the browser session as risk containment",
+    "excerpts": [
+     "BTW.Media\nDaily edition Strategic Internet Intelligence Nov 21, 2026\n☰\n1. Home\n2. Market\n3. Companies\n4. North America Companies\n5. North America Cloud Services\n6. Authentic8 sells the browser session as risk containment\nNorth America Cloud Services\n\nAuthentic8 sells the browser session as risk containment\n\nWhy it matters\n\nAuthentic8 has turned a risky research habit into a priced cloud service: the paid unit is not just a browser, but an isolated session and analyst seat that separates identity, endpoint exposure, evidence handling and oversight from the open web.\nDaniel Kade · 6 July 2026 · Reading Time29min · Last update: 17 August 2026\nEditorial infrastructure image for Authentic8 Inc\n\nSummary\n\n* Authentic8 sells Silo Workspace as a secure browser session and annual seat that transfers browser execution, identity separation, evidence capture and compliance oversight away from the analyst's endpoint and local network.\n* The strongest public evidence is not a security claim by itself. It is the combination of current per-user pricing, FedRAMP certification, product support material, government procurement signals and a visible secure-browser market where browser isolation competes with VPNs, VDI, disposable cloud desktops and newer enterprise browsers.\n* The unresolved question is economic proof. Public material does not reveal renewal rates, session failure rates, customer concentration, incident reduction, support burden or whether the highest-risk teams use Silo daily enough to justify the price.\nAn Authentic8 buyer renewing Silo Workspace is not really deciding whether a browser is worth $1,450, $2,450 or $3,450 per user per year. Those are the public annual list prices for the Local, Multi-Region and Global tiers on Authentic8's current pricing page ( authentic8.com/pricing/ ). The renewal decision is whether a secure, isolated browser session should be treated as the operating container for sensitive web work. The buyer is comparing a paid Silo seat with a bundle of substitutes: a VPN plus endpoint security and browser controls; a locked-down virtual desktop; a disposable cloud virtual machine; an unmanaged ordinary browser used with strict analyst discipline; or a competing secure browser such as a remote browser isolation or enterprise-browser product.\n\n...\n\nThe paid unit is a session plus a seat\n\nAuthentic8's public pricing is unusually useful because it names the commercial unit. Silo Workspace is priced \"per user, per year\" and every paid tier includes the full platform, with tier differences tied to regional coverage of the managed attribution network ( authentic8.com/pricing/ ). Local access is listed at $1,450 per user per year for one geographic region. Multi-Region is listed at $2,450 per user per year for two regions. Global is listed at $3,450 per user per year for all regions. A 30-day trial is listed as free. That page matters because it tells buyers that Authentic8 is not primarily charging by endpoint estate, bandwidth, per-domain scan, case file or data volume. It charges for people who need to work through an isolated, governed environment.\nThat pricing structure fits the product mechanics. A single analyst may use Silo for one-off suspicious links, long-running social-media collection, dark-web access, fraud review, malware-adjacent research, sanctions screening or brand-abuse evidence.\n\n...\n\nA SOC user may need fast isolation for suspicious links and credential-harvesting pages. A fraud user may need persistent regional personas and repeated marketplace checks. A sanctions analyst may need broad geographic coverage and defensible records. A corporate-security researcher may need occasional protected browsing but not the full global tier. Authentic8's pricing architecture makes this segmentation visible because the tier decision follows region need ( authentic8.com/pricing/ ). A buyer who gives everyone Global without proving regional use is likely wasting budget. A buyer who keeps a few high-risk teams on Global and moves occasional users to Local or trial-backed evaluation can preserve capability while tightening spend.\n\n...\n\nPublic evidence register\n\n* Evidence point | Public URL | What it supports | Caveat\n* Current Silo Workspace pricing | authentic8.com/pricing/ | Per-user annual tiers and regional coverage | List price only; realized contract price may differ\n* Workspace product scope | authentic8.com/products/silo-workspace/ | Isolated workspaces, managed attribution, capture, storage, governance | Vendor product page, not independent outcome data\n* FedRAMP marketplace listing | fedramp.gov/marketplace/products/FR1814168113/ | Certified status, moderate class, authorizations and reuses | Certification does not prove customer incident reduction\n* Authentic8 FedRAMP page | authentic8.com/certifications/fedramp-certification/ | Authorization date and assessment path | Company explanation of external certification\n* Platform assurance page | authentic8.com/certifications/ | Claimed sessions, customers, certifications, egress footprint and availability | Group-level assertions; private metrics still missing\n* Governance and oversight page | authentic8.com/admin/ | Policy controls, session logs, recording and integrations | Does not disclose failure rates or support cost\n* Browser fingerprint support page | support.authentic8.com/support/solutions/articles/16000027930-silo-for-research-browser-fingerprint-management | Concrete managed-attribution mechanics and limitations | Support documentation, not customer outcome proof\n* Silo Apps support page | support.authentic8.com/support/solutions/articles/16000227023-silo-apps | Workspace expansion beyond browser-only use | Does not prove adoption or reliability\n* Carahsoft reseller page | carahsoft.com/authentic8 | Public-sector channel and compliance description | Reseller material; still sales-facing"
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/",
+    "title": "The Leading Web Investigation Platform | Authentic8 Silo",
+    "excerpts": [
+     "Free trial\n\nSee what Authentic8 can do for you\n\nPower digital investigations with a purpose-built platform\n\nSilo for Research enables anonymous, secure digital investigations and intelligence gathering across the surface, deep and dark web.\nView Product\n\nTake control of application access once and for all\n\nZero Trust Application Access controls app access from any device, any network, anywhere — even for third parties and BYOD users.\nView Product\n\n...\n\nGet a Demo Start Trial\nlogo\n333 Twin Dolphin Drive Suite 112 Redwood City, CA 94065\n+1-877-659-6535\nBOOK A DEMO\nFOLLOW US:\n    \n* Privacy policy\n* GDPR imprint\n* Terms of service\n* Copyright policy\n© 2025 Authentic8, Inc. All Rights Reserved.\nClose\nClose\nThis website uses tracking technologies to enable our website functionalities, to enhance user experience or to analyze performance and traffic. We may also share information about your use of our site with our social media, advertising, and analytics partners."
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/company/contact",
+    "title": "Contact us | authentic8",
+    "excerpts": [
+     "Experience the ultimate flexibility with the Isolation API, allowing you to securely Quisque pellentesque id ultrices lacus ornare elit vitae ullamcorper. Learn More\nsearch_icon\nSubmit\n\nContact us\n\nSubmit your inquiry\n\nThe information you provide will be used in accordance with the terms of our privacy policy.\n\nThank you for getting in touch!\n\nWe appreciate you contacting us/ [Your Company]. One of our colleagues will get back in touch with you soon!Have a great day!\nHave a question about a product or like to schedule a demo? Have a PR or job inquiry? You're in the right place. Contact us today — we'd be happy to chat!\nAuthentic8 adheres to strict know-your-customer (KYC) requirements and requires a valid business email address and a comment on how we can help you in order to initiate followup. At this time, we do not sell individual licenses to consultants or students.\n\nLooking for support?\n\nSUPPORT PORTAL\n\nOur offices\n\nRedwood City\n\n333 Twin Dolphin Dr., Suite 112 Redwood City, CA 94065 [+1-877-659-6535](tel:(877) 659-6535)\nDirections\n\nSan Francisco\n\n605 Market St., Suite 1250 San Francisco, CA 94105\nDirections\n\nWashington D.C.\n\n1000 Vermont Ave. NW, Suite 800 Washington, DC 20005\nDirections\n\nHerndon\n\n205 Van Buren St., Suite 200 Herndon, VA 20170\nDirections\nlogo\n333 Twin Dolphin Drive Suite 112 Redwood City, CA 94065\n+1-877-659-6535\nBOOK A DEMO\nFOLLOW US:\n    \n* Privacy policy\n* GDPR imprint\n* Terms of service\n* Copyright policy\n© 2026 Authentic8, Inc. All Rights Reserved.\nClose\nClose"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/silo-marketplace-your-one-stop-shop-for-digital-investigation-tools/",
+    "title": "Silo Marketplace: Your One-Stop Shop for Digital Investigation Tools | Authentic8",
+    "excerpts": [
+     "Silo Marketplace: Your One-Stop Shop for Digital Investigation Tools\n\nBy A8 Team\nJuly 9, 2026\nDigital investigators face a common challenge: finding trusted, compatible tools that work seamlessly within secure investigation platforms. Testing, and integrating the right combination of extensions and applications while maintaining security and tradecraft standards has historically been time-consuming and complex. Silo Marketplace solves this problem.\n\n...\n\nPricing and Access\n\nMarketplace access is free. All Authentic8-created solutions are free. Partner solution pricing varies by vendor.\nAdministrators control marketplace access at the organization level through the Silo Admin Console. User activity in the marketplace is captured within standard Silo logs with no separate marketplace log type required.\n\nPartner Opportunities\n\n...\n\nGetting Started\n\nSilo Marketplace is accessible directly within Silo Workspace. Investigators can begin exploring solutions immediately to enhance their investigation capabilities while maintaining the security, isolation, and anonymity that Silo provides.\nFor more information about Silo Marketplace, contact Authentic8 at +1 877-659-6535 or visit authentic8.com.\n\nSilo Marketplace FAQs\n\nWho can access Silo Marketplace?\n\n...\n\n* Admin controls : Organization-level access management and visibility\n\nHow much does Silo Marketplace cost?\n\nMarketplace access is completely free for Silo Workspace users. All Authentic8-created solutions are free. Partner solution pricing varies by vendor. Contact vendors directly through Marketplace product pages for pricing information, trials, or demos."
+    ]
+   },
+   {
+    "url": "https://authentic8.com/demo-request?UTM=blog",
+    "title": "Request a Demo | authentic8",
+    "excerpts": [
+     "Get a personalized demo\n\nWe'd be happy to discuss your needs and explore how Silo can help to protect your organization.\n\nSchedule a Demo\nlogo\n333 Twin Dolphin Drive Suite 112 Redwood City, CA 94065\n+1-877-659-6535\nBOOK A DEMO\nFOLLOW US:\n    \n* Privacy policy\n* GDPR imprint\n* Terms of service\n* Copyright policy\n© 2025 Authentic8, Inc. All Rights Reserved.\nClose\nClose"
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/sfr-free-trial",
+    "title": "Try Silo Workspace for free | authentic8",
+    "excerpts": [
+     "Get hands-on experience with Authentic8’s online investigation solution, Silo Workspace. Sign up for a 30-day free trial to learn how it powers secure, anonymous research across the surface, deep and dark web. Control how your digital fingerprint appears to investigative targets to avoid arousing suspicion, which could spoil your investigation or put you at risk.\nStart Your Trial\nPlay icon An analyst working on a computer\nlogo\n333 Twin Dolphin Drive Suite 112 Redwood City, CA 94065\n+1-877-659-6535\nBOOK A DEMO\nFOLLOW US:\n    \n* Privacy policy\n* GDPR imprint\n* Terms of service\n* Copyright policy\n© 2026 Authentic8, Inc. All Rights Reserved.\nClose\nClose"
+    ]
+   }
+  ],
+  "decision_id": "decisions_31b4bb4587cab97dc183f4a18816cad1"
+ }
+}

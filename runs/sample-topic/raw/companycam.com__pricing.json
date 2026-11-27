@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "CompanyCam",
+  "website": "https://companycam.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CompanyCam",
+   "website": "https://companycam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:31-05:00",
+ "http_status": 200,
+ "latency_s": 0.52,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9998203334922311
+   }
+  },
+  "usage": {
+   "input_tokens": 4825,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://companycam.com/pricing/",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "Document every job. Never lose proof of work.\n\nStart your free trial. Cancel anytime.\nmulti user icon\nCalculate for your crew:\n-\nMonthly Annual\nsave 20%\nUSD GBP\nCore\nFor Solo & Small Teams\n/ month\nIncludes 1 User (2 User Limit) Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nDocument every job so nothing gets lost, disputed, or forgotten.\nCore Features:\n* Timestamped photos & videos\n* Auto-organized project history\n* Turn job photos into reports\n* Collect payment on-site (US-based companies)\n* Send clients live job updates\n* Work offline, sync automatically\n* Personalized price book & invoicing\nCrew\nFor Growing Teams\n/ month\n3 Users Included Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nCoordinate teams without constant calls, texts, and check-ins.\nEverything in Core, plus:\n* Track jobs real-time without asking\n* Standardize checklists across teams\n* Auto-generate job reports\n* Assign tasks across every crew\n* Manage multiple jobs in one place\n* View all jobs on a live map\n* Give clients custom access\n* Create proposals using voice notes and photos\nScale\nFor Multi-Crew Operations\n/ month\n3 Users Included Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nImprove margins and reduce rework as you grow.\nEverything in Crew, plus:\n* Standardize your workflows with unlimited templates\n* Auto-generate unlimited job reports\n* See every location in one view\n* Control subcontractor access\n* Measure rooms without leaving camera\n* Send, sign, and store agreements\n* Auto-translate team communication\nEnterprise\nFor Multi-Locations Operations\nLet's Chat\nIncludes 50+ Users Talk with us to get the best rate for your team of 50+. USD / Billed Annually\nContact Sales\nGovernance, security, and hands-on rollout.\nEverything in Scale, plus:\n* Secure access with single sign-on\n* Manage multiple locations from one simple hub\n* White-glove implementation\n* Quarterly business reviews\n* Onboard every team, your way\n* Standardize your workflows across all regions\n* Get a dedicated success manager\n* Access new features first\nNeed SSO or a corporate portal? Available on any plan - contact sales\n\ndo more with your plan.\n\nGo from getting by to standing out in your market.\nContact Sales\nMarketing Suite\nYou do the work. We do the marketing . Turn projects into professional videos and posts in one automated flow.\n* Social posts created for you\n* Google review management\n* Two-way Google Business Profile sync\n* Send review requests after jobs\n99\n79\nTalk to Sales\n\nTrusted by pros on every job site:\n\nLogo 2\nLogo 3\nLogo 4\nLogo 5\nLogo 2\nLogo 3\nLogo 4\nLogo 5\n\nCompare Plans\n\nIt all comes down to the features.\nCore\nDocument every job so nothing gets lost, disputed, or forgotten.\n63 /month\nCrew\nCoordinate teams without constant calls, texts, and check-ins.\n129 /month\nScale\nImprove margins and reduce rework as you grow.\n199 /month\n\nCapture\n\nPhotos\nVideo\n5 min\n10 min\n10 min\nBefore & Afters\nAnnotations\nQuick Caption\nText Scanning\nLogo Sticker\nLiDAR\nDual Video\n\nProject Organization\n\nProjects\nPhoto Tags\nProject Map\nProject Timelines\nProject Labels\nStarring\nOffline Mode\nSearch and Filtering\nProject Boards\nCustomers\nProject Groups\nTemplates\n5\nUnlimited\n\nDocuments\n\nReports\nDaily Logs\nFile Uploads\nChecklists\nSignatures\n\nCollaboration & People\n\nComments\nAdding Users\nAssigning Users\nGuest Access\nCollaborators\nTranslations\n\nWebsite\n\nPortfolio Site\n\nSales Process\n\nPayment Processing (US-based companies)\nInvoices (US & CA based companies)\nPrice Book (US & CA based companies)\nProposals (US & CA based companies)\n5\n15\nUnlimited\n\nAI Features\n\nTotal AI Credits\n10 credits\n100 credits\nUnlimited\nAI Walkthrough\nAI Powered Documents\nAI Checklists\n\nMarketing Suite Add-on\n\nAI Social Media Content\nAdd-on\nAdd-on\nAdd-on\nReview Requests & Management\nAdd-on\nAdd-on\nAdd-on\nGoogle Business Profile Sync\nAdd-on\nAdd-on\nAdd-on\nWebsite Gallery\nAdd-on\nAdd-on\nAdd-on\nWebsite Map\nAdd-on\nAdd-on\nAdd-on\nCustomer Reviews\nAdd-on\nAdd-on\nAdd-on\n\nCorporate Management\n\nSingle Sign-On (SSO)\nCONTACT SALES\nCONTACT SALES\nCONTACT SALES\nCorporate Portal\nCONTACT SALES\nCONTACT SALES\nCONTACT SALES\nFAQs\n* ### What’s the difference between monthly and annual billing?\nAnnual is discounted and billed once per year. Monthly bills month-to-month for more flexibility. You can switch at renewal, and we’ll remind you before your annual plan renews.\n* ### Do annual subscriptions auto-renew?\nYes. Annual plans auto-renew at the end of the term. We’ll email you ahead of time so there are no surprises.\n* ### Can I switch plans or change my billing?\nYes. You can upgrade, downgrade, or switch between monthly and annual anytime. At the end of your annual term, you can switch to monthly before your plan renews. If you cancel mid-year, you’ll keep access through the end of your annual term."
+    ]
+   },
+   {
+    "url": "https://companycam.com/premium",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "close popup icon\nWe'll Show You\n\nCOMPANYCAM PRICING\n\nEvery plan comes with the important stuff—unlimited photo, video, and document storage. After that, it's all up to you!\nCalculate for your team:\nmulti user icon\nEvery plan starts at 3 users. Leave seats empty or fill them for better collaboration.\nPay Once a Month Pay Once a Year\nBest Deal\nPro\nCapture every detail of the job.\n79 / month\nIncludes 3 Users\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nKey Features:\n* Capture project details with unlimited photo storage .\n* Document every job with unlimited projects .\n* Create and share professional PDF Reports .\n* Track, assign, and complete tasks with Checklists .\n* Improve communication with 5-minute Video Capture .\n* Show off progress with Before & Afters .\n* Upload and save job files with unlimited document storage .\n* Connect to all your tech with unlimited integrations .\nPremium\nStreamline day-to-day workflows.\n129 / month\nstar image indicating most popular choice\nIncludes 3 Users\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nEverything in Pro, and:\n* Work closely with subs and other contractors as collaborators .\n* Cut down on repetitive tasks with Project, Report, and Checklist Templates .\n* Generate shareable overview docs with unlimited AI-powered actions .\n* Capture every detail in real time with 10-minute Video Capture .\n* Brand your job site photos with logo stickers .\n* Get a high-level view of productivity with the Company Dashboard .\nElite\nSell with ease, deliver with confidence.\n199 / month\nIncludes 3 Users\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nEverything in Premium, and:"
+    ]
+   },
+   {
+    "url": "https://help.companycam.com/en/articles/14477655-companycam-plans-explained",
+    "title": "CompanyCam Plans Explained | Help Center",
+    "excerpts": [
+     "CompanyCam Plans Explained\n\n...\n\nPlan comparison\n\n* Core is designed for solo operators and small teams of up to 2 users who need essential photo documentation and job site tools without the complexity.\n* Crew is built for growing teams that want to standardize processes, collaborate more efficiently, and unlock more powerful AI and workflow tools across the whole company.\n* Scale is the best fit for larger operations that need advanced team management, deep customization, and client-facing tools to win more work and run a tighter business.\n\n...\n\nPlan pricing\n\nCore is available for teams of 1–2 users. Crew and Scale start at a base of 3 users, with additional users available at any time.\nAll prices are shown in United States Dollars (USD).\n* Plan | Users included | Monthly price | Additional Users | Annual price | Additional Users\n* Core | 1–2 | $79/mo | $34/mo | $63/mo *billed annually | $29/mo/User *billed annually\n* Crew | 3 | $149/mo | $34/mo | $119/mo *billed annually | $29/mo/User *billed annually\n* Scale † | 3 | $299/mo | $34/mo | $249/mo *billed annually | $29/mo/User *billed annually\n* Enterprise | 50+ users | Custom |  | Custom | Custom\n† If you signed up for Scale before September 17, 2026 , and haven't moved to the new pricing, here's what you're on instead:\n* Users included | Monthly price | Additional Users | Annual price | Additional Users | Proposals\n* 3 Users | $249/mo | $34/mo | $199/mo/ User *billed annually | $29/mo/ User *billed annually | 5/mo, company-wide\n\nAnnual billing\n\nSwitching to annual billing gives you a discounted rate compared to month-to-month billing. See our Annual Subscription Policy to learn how annual billing works, including proration and renewal terms.\n\nAdditional users\n\nYou can add users to any plan at any time. Additional users are billed at the per-user rate for your plan — see the pricing table above.\n\nFeature comparison\n\nCore features — included on all plans\n\n...\n\n* Portfolio Map | Not Included | Not Included | Included*\n* Customer Reviews | Not Included | Not Included | Included*\n*If you signed up for Scale before September 17, 2026, Portfolio Gallery, Portfolio Map, and Customer Reviews stay included. If you sign up on or after that date, they're part of the Marketing Suite Add-On instead. ​\n\nEnterprise features"
+    ]
+   },
+   {
+    "url": "https://companycam.com/faq",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "Document every job. Never lose proof of work.\n\nStart your free trial. Cancel anytime.\nmulti user icon\nCalculate for your crew:\n-\nMonthly Annual\nsave 20%\nUSD GBP\nCore\nFor Solo & Small Teams\n/ month\nIncludes 1 User (2 User Limit) Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nDocument every job so nothing gets lost, disputed, or forgotten.\nCore Features:\n* Timestamped photos & videos\n* Auto-organized project history\n* Turn job photos into reports\n* Collect payment on-site (US-based companies)\n* Send clients live job updates\n* Work offline, sync automatically\n* Personalized price book & invoicing\nCrew\nFor Growing Teams\n/ month\n3 Users Included Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nCoordinate teams without constant calls, texts, and check-ins.\nEverything in Core, plus:\n* Track jobs real-time without asking\n* Standardize checklists across teams\n* Auto-generate job reports\n* Assign tasks across every crew"
+    ]
+   },
+   {
+    "url": "https://www.companycam.com/how-it-works/",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "COMPANYCAM PRICING\n\nEvery plan comes with the important stuff—unlimited photo, video, and document storage. After that, it's all up to you!\nCalculate for your team:\nEvery plan starts at 3 users. Leave seats empty or fill them for better collaboration.\nPay Once a Month Pay Once a Year\nBest Deal\nPro\nCapture, store, and share with ease.\n79 / month\nIncludes 3 Users and Unlimited Cloud Storage\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nPro Tools\n+ Core Functionality\n* Unlimited projects\n* 5-minute video capture\n* Real-time translations for in-app conversations and project tasks\n* Checklist and task builder for team accountability\n* Shareable PDF photo reports\n* Before & after photo creation\n* Payment collection in-app\n* Unlimited integrations\nPremium\nCollaborate, automate, and customize.\n129 / month\nIncludes 3 Users and Unlimited Cloud Storage\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nEverything in Pro\n+ Automation & Insights"
+    ]
+   },
+   {
+    "url": "https://companycam.com/premium-app",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "* Unlimited integrations\nPremium\nCollaborate, automate, and customize.\n129 / month\nstar image indicating most popular choice\nIncludes 3 Users and Unlimited Cloud Storage\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nEverything in Pro\n+ Automation & Insights\n* AI-powered site walkthroughs and checklists\n* AI-powered full Page translations\n* AI-powered summaries, recaps, and daily logs\n* Custom templates for projects and checklists\n* Extended 10-minute video capture\n* Custom branding on photos\n* Company insights dashboard\n* No-charge collaborator access for subcontractors\nElite\nSell with ease, deliver with confidence.\n199 / month\nIncludes 3 Users and Unlimited Cloud Storage\n+$ 29 / Additional User\nUSD / Billed Annually\nGet Started\nEverything in Premium\n+ Customer-Facing Sales Tools\n* Customer review collection\n* Secure document signing\n* Embedded website gallery & project map"
+    ]
+   },
+   {
+    "url": "https://companycam.com/resources/blog/companycam-pricing-plan-overview",
+    "title": "CompanyCam Pricing Plan Overview: Tools to… | CompanyCam Blog",
+    "excerpts": [
+     "- [Download App](companycam.com/download)\nLogin\nSign Up\nRESOURCES / BLOG\n\nCompanyCam Pricing Plan Overview: Tools to Document, Organize, and Scale Your Business\n\nCompanyCam Team\nApr 16, 2026\nMax 10 min read\nCompany Cam Pricing Plans\nShare Tweet Share Email\nChoosing the right tools for your crew matters. CompanyCam gives you a simple way to capture job site photos, organize projects, and keep your team aligned.\nPlans start at one user and scale based on team size, feature access, and business needs. Add-ons and custom enterprise options are available too.\nThis guide covers what’s included and how CompanyCam supports teams at different stages. For exact pricing, visit our pricing page or contact support@​companycam.​com .\n\nWhat’s included in CompanyCam\n\nCompanyCam gives you one place to capture, organize, and manage every part of your job site. Your crew can document work with photos, videos, measurements, and files that are automatically timestamped, GPS-tagged, and stored in the cloud."
+    ]
+   },
+   {
+    "url": "https://companycam.com/",
+    "title": "CompanyCam | How Field Work Moves Forward",
+    "excerpts": [
+     "Field solutions\n\nfor every team.\nSmall\nMedium\nEnterprise\nFranchise\n50+ Trades\nSmall Business Blurb\nMedium Business Blurb\nEnterprise Business Blurb\nFranchise Business Blurb\nTrades Business Blurb\n1-10 employees documenting work and sharing updates.\nSolutions for Small Businesses\nSmall Business\nKeep your whole team connected with unlimited photo storage, easy communication tools, and simple sharing features.\nSee Pricing\n11-49 employees at a growing business managing multiple crews.\nSolutions for Medium Businesses\nMedium\nCoordinate work across job sites and the office, track progress, and maintain consistency with standardized workflows.\nSee Pricing\n50+ employees at a large organization with complex operations."
+    ]
+   },
+   {
+    "url": "https://companycam.com/terms/",
+    "title": "Terms & Conditions | CompanyCam",
+    "excerpts": [
+     "5. FEES AND PAYMENT\n5.1 Fees. Customer shall pay CompanyCam all fees as set forth in the applicable Order Form and/​or invoice (“ Fees ”). Except as set forth herein, all payment obligations are non-cancelable, and Fees paid are non-refundable. Customer is responsible for providing complete and accurate billing and contact information to CompanyCam and promptly notifying CompanyCam of any changes to such information.\n5.2. Non-Payment Suspension. Customer may dispute in good faith the amount on an invoice in writing before the due date of such invoice, and shall work diligently with CompanyCam to promptly resolve the dispute."
+    ]
+   },
+   {
+    "url": "https://companycam.com/pricing?sa=X",
+    "title": "CompanyCam Pricing",
+    "excerpts": [
+     "* Track jobs real-time without asking\n* Standardize checklists across teams\n* Auto-generate job reports\n* Assign tasks across every crew\n* Manage multiple jobs in one place\n* View all jobs on a live map\n* Give clients custom access\n* Create proposals using voice notes and photos\nScale\nFor Multi-Crew Operations\n/ month\n3 Users Included Additional Users: $ 29 each USD / Billed Annually\nStart Free Trial\nImprove margins and reduce rework as you grow.\nEverything in Crew, plus:\n* Standardize your workflows with unlimited templates\n* Auto-generate unlimited job reports\n* See every location in one view\n* Control subcontractor access\n* Measure rooms without leaving camera\n* Send, sign, and store agreements\n* Auto-translate team communication\nEnterprise\nFor Multi-Locations Operations\nLet's Chat\nIncludes 50+ Users Talk with us to get the best rate for your team of 50+. USD / Billed Annually\nContact Sales\nGovernance, security, and hands-on rollout.\nEverything in Scale, plus:\n* Secure access with single sign-on\n* Manage multiple locations from one simple hub\n* White-glove implementation\n* Quarterly business reviews\n* Onboard every team, your way\n* Standardize your workflows across all regions\n* Get a dedicated success manager\n* Access new features first\nNeed SSO or a corporate portal? Available on any plan - contact sales\n\ndo more with your plan.\n\nGo from getting by to standing out in your market.\nContact Sales\nMarketing Suite\nYou do the work. We do the marketing . Turn projects into professional videos and posts in one automated flow.\n* Social posts created for you\n* Google review management\n* Two-way Google Business Profile sync\n* Send review requests after jobs\n99\n79\nTalk to Sales\n\nTrusted by pros on every job site:\n\nLogo 2\nLogo 3\nLogo 4\nLogo 5\nLogo 2\nLogo 3\nLogo 4\nLogo 5\n\nCompare Plans\n\nIt all comes down to the features.\nCore\nDocument every job so nothing gets lost, disputed, or forgotten.\n63 /month\nCrew\nCoordinate teams without constant calls, texts, and check-ins.\n129 /month\nScale\nImprove margins and reduce rework as you grow.\n199 /month\n\nCompare & Capture\n\nPhotos\nVideo\n5 min\n10 min\n10 min\nBefore & Afters\nAnnotations\nQuick Caption\nText Scanning\nLogo Sticker\nLiDAR\nDual Video\n\nProject Organization\n\nProjects\nPhoto Tags\nProject Map\nProject Timelines\nProject Labels\nStarring\nOffline Mode\nSearch and Filtering\nProject Boards\nCustomers\nProject Groups\nTemplates\n5\nUnlimited\n\nDocuments\n\nReports\nDaily Logs\nFile Uploads\nChecklists\nSignatures\n\nCollaboration & People\n\nComments\nAdding Users\nAssigning Users\nGuest Access\nCollaborators\nTranslations\n\nWebsite\n\nPortfolio Site\n\nSales Process\n\nPayment Processing (US-based companies)\nInvoices (US & CA based companies)\nPrice Book (US & CA based companies)\nProposals (US & CA based companies)\n5\nUnlimited\n\nAI Features\n\nTotal AI Credits\n10 credits\n100 credits\nUnlimited\nAI Walkthrough\nAI Powered Documents\nAI Checklists\n\nMarketing Suite Add-on\n\nAI Social Media Content\nAdd-on\nAdd-on\nAdd-on\nReview Requests & Management\nAdd-on\nAdd-on\nAdd-on\nGoogle Business Profile Sync\nAdd-on\nAdd-on\nAdd-on\nWebsite Gallery\nAdd-on\nAdd-on\nAdd-on\nWebsite Map\nAdd-on\nAdd-on\nAdd-on\nCustomer Reviews\nAdd-on\nAdd-on\nAdd-on\n\nCorporate Management\n\nSingle Sign-On (SSO)\nCONTACT SALES\nCONTACT SALES\nCONTACT SALES\nCorporate Portal\nCONTACT SALES\nCONTACT SALES\nCONTACT SALES\nFAQs\n* ### What’s the difference between monthly and annual billing?\nAnnual is discounted and billed once per year. Monthly bills month-to-month for more flexibility. You can switch at renewal, and we’ll remind you before your annual plan renews.\n* ### Do annual subscriptions auto-renew?\nYes. Annual plans auto-renew at the end of the term. We’ll email you ahead of time so there are no surprises.\n* ### Can I switch plans or change my billing?\nYes. You can upgrade, downgrade, or switch between monthly and annual anytime. At the end of your annual term, you can switch to monthly before your plan renews. If you cancel mid-year, you’ll keep access through the end of your annual term."
+    ]
+   }
+  ],
+  "decision_id": "decisions_06832263c6731d8ed3b2cc4046c8905d"
+ }
+}

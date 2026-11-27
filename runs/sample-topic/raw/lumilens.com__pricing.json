@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lumilens",
+  "website": "https://lumilens.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lumilens",
+   "website": "https://lumilens.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.532,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.04265430690502057
+   }
+  },
+  "usage": {
+   "input_tokens": 2478,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://lumilens.com/company",
+    "title": "Company",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nAbout Us\n\nOur mission:\n\nRapidly innovate in photonics and connectivity to enable the massive scaling of AI infrastructure.\n\nOur story\n\nAt Lumilens, our team has spent decades designing the optical and silicon platforms that defined how data moved across the cloud and the Internet. But as AI workloads have exploded, electrical and legacy optical interconnects have reached their limits.\nSo, we set out to build a new, photonics-based foundation for AI infrastructure and data centers.  For both scale out and scale up architectures."
+    ]
+   },
+   {
+    "url": "https://www.redpoint.com/companies/lumilens/",
+    "title": "Lumilens | Redpoint Ventures",
+    "excerpts": [
+     "Redpoint\n* Companies\n* Team\n* Content Hub\n* Companies\n* Team\n* Content Hub\n* InfraRed\n* Careers\n© 2026 - Redpoint Ventures, all rights reserved\n   \nBack\nLumilens\nLumilens\nLumilens is an optical connectivity company building the interconnect engines that link GPUs together inside AI clusters. The company spans the full stack — silicon photonics, mixed-signal ICs, lasers, packaging, and manufacturing — starting with pluggable transceivers and building toward next-generation NPO and CPO architectures as scale-up connectivity moves from copper to optical.\nWe first partnered for their Series C in 2026.\nFounders Ankur Singla, Ritesh Kapahi, Samuel Liu\nLocation San Francisco, CA\nWebsite lumilens.com\nStage Invested Series C or Later\nLeads Sai Senthilkumar Scott Raney Adil Bhatia Tanya Jomaa\n\nJoin the Redpoint network\n\nSubmit\n© 2026 - Redpoint Ventures, all rights reserved"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/photonic-interconnects",
+    "title": "Photonic Interconnects",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nPhotonic Interconnects\n\nLumilens photonic interconnects enable next-generation scale out and scale up AI architectures, allowing hyperscalers to massively expand GPU clusters and build denser compute nodes.\nLumilens provides next-gen photonic interconnects for massively scaling out – and scaling up – AI compute infrastructure.\n\nFull coverage for \n\nscale-out + scale-up\nLumilens has a full portfolio of photonic interconnects including high-density pluggable, near-packaged, and co-packaged optics to support very large scale out and scale up architectures.\n\nScale GPU-to-GPU direct connections by 100x\n\nUnique scale up architecture breaks today’s GPU-to-GPU limitation to enable massive pod scaling, as well as disaggregation of very large clusters to better manage power limitations."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/102735195",
+    "title": "Lumilens | LinkedIn",
+    "excerpts": [
+     "Lumilens is backed by Addition, Atreides Management, Bain Capital Ventures, Mayfield, Meritech, Redpoint Ventures, Seligman Ventures, Spark Capital, and other leading venture capital and private investors.\nWebsite https://www.lumilens.com/\nExternal link for Lumilens\nIndustry Computer Networking Products\nCompany size 201-500 employees\nHeadquarters San Jose, California\nType Privately Held\nFounded 2024\n\n...\n\nGet directions\n\nEmployees at Lumilens\n\n* ### David Friedman\n* ### Mark Weiner\n* ### Samira Naraghi\n* ### Ankur Singla\nSee all employees\n\nUpdates\n\n* \nLumilens\n18,023 followers\n2d Edited\n\n...\n\nOn the data center side, more capital for AI models means more AI infrastructure getting deployed, and more pressure on the optical links that tie it all together."
+    ]
+   },
+   {
+    "url": "https://lumilens.com/news-insights/lumilens-emerges-with-800m-in-funding",
+    "title": "Lumilens interim recruiting site",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany Join Us Blog\n\nLumilens Emerges from Stealth with More Than $900 Million in Funding to Break AI’s Connectivity Constraint\n\n...\n\n— August 6, 2026 — Lumilens , the connectivity platform for AI infrastructure, today emerged from stealth, having been founded to solve the growing networking bottlenecks limiting AI scale. In just two years after its founding, the company is commercially shipping its first product into production AI data centers under a multi-billion-dollar customer agreement, and\n\n...\n\nMorgan Private Capital , Mayfield , MVP Ventures , Qualcomm Ventures , Peak XV, Redpoint Ventures , Seifdune and other top-tier investors. The financing values the company at $5.51 billion and brings its total capital raised to over $900 million."
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/0000du6/lumilens",
+    "title": "Lumilens company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "M&A and investment is available on the Subscription and Enterprise plan. Contact sales →\nLumilens logo\n\nLumilens\n\nPhotonic Interconnects for AI Data Centers lumilens.com\nLumilens is a private, venture-backed silicon photonics company that designs photonic interconnects (pluggable, near-packaged, and co-packaged optics) for AI hyperscalers and data center operators, enabling scale-out and scale-up GPU cluster architectures.\n\n...\n\nJump to any of the sixteen akta.pro company data categories , or click a card on the canvas to read its raw fields .\nOverview Firmographic Industry Location Business Model Product Offering Customer Profile Technology Strategic Signal Company Assessment Digital Presence Financial Estimate Management Profile Funding Detail M&A and Investment Also on this page: Frequently asked questions\n\n...\n\nLumilens is a private, venture-backed company founded in 2024 that designs and manufactures silicon photonics-based photonic interconnects for AI data center infrastructure, headquartered in San Jose, California, with operations in the United States and India/APAC.\n\n...\n\nLumilens designs, manufactures, and sells photonic interconnect hardware — high-density pluggable, near-packaged, and co-packaged optics — for AI data center infrastructure."
+    ]
+   },
+   {
+    "url": "http://lumilens.com/",
+    "title": "Home Main",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Insights\nJoin Us Blog\n\nConnectivity Platform for AI\n\nLumilens provides next-gen photonic interconnects for massively scaling out – and scaling up – AI compute infrastructure.\nLearn More\n\nSelected by top-tier customers & investors\n\nPress release\n\n...\n\nLumilens = the next-gen of photonic interconnects\n\nWe are rapidly changing how the world’s largest AI providers can use photonics to massively scale their AI infrastructure.\n\n...\n\nLumilens leverages unique silicon photonics, high power light sources, electrical-optical interposers – all designed for high-volume production, yield, reliability and superior margins.\n\n...\n\nUltra high-performance, scalable to over 100x of current GPU direct connect limits with minimal latency\nBuilt for high-volume manufacturing with tightly integrated optics"
+    ]
+   },
+   {
+    "url": "https://lumilens.nl/",
+    "title": "\n      Lumi Lens - Screen Free Digital Camera\n",
+    "excerpts": [
+     "* Lumi Lens Green - Screen Free Digital Camera - Lumi Lens Lumi Lens Pink - Screen Free Digital Camera - Lumi Lens\n\nLumi Lens Green - Screen Free Digital Camera\n\nSale\n\nLumi Lens Green - Screen Free Digital Camera\n\nRegular price €67,50\nRegular price ~~€75,00~~ Sale price €67,50\nSale\n* Lumi Lens Blue - Screen Free Digital Camera - Lumi Lens Lumi Lens Yellow - Screen Free Digital Camera - Lumi Lens\n\nLumi Lens Blue - Screen Free Digital Camera\n\nSale\n\nLumi Lens Blue - Screen Free Digital Camera\n\nRegular price €67,50\nRegular price ~~€75,00~~ Sale price €67,50\nSale\n\n...\n\n* Lumi Lens Silver - Screen Free Digital Camera - Lumi Lens Lumi Lens Yellow - Screen Free Digital Camera - Lumi Lens\n\nLumi Lens Silver - Screen Free Digital Camera\n\nSale\n\nLumi Lens Silver - Screen Free Digital Camera\n\nRegular price €71,95"
+    ]
+   },
+   {
+    "url": "https://lumilens.com/terms-of-use",
+    "title": "Lumilens Website Terms of Use",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Insights\nJoin Us Blog\n\nLumilens Website Terms of Use\n\nLast Updated and Effective Date: October 24, 2025\nLumilens Inc. and its affiliates (“Lumilens” or “we” or “us” or “our”) provide www.lumilens.com (the “Website”) to you subject to these Website Terms of Use (“Terms”), which may be updated by us from time to time pursuant to Section 1 herein.\n\n...\n\nWe may change or discontinue any aspect, service, or feature of the Website at any time, including, but not limited to, content, availability, and equipment needed for access or use.\n\n3. Third Party Sites and Content.\n\nWe may provide links for you to receive more information about our services, sign up for mailing lists, or for other business or information purposes; however, third parties may operate these services or certain features.\n\n...\n\nThe section headings used herein are for convenience only and shall not be given any legal import.\n\n12. Contact Us.\n\nIf you have any questions about these Terms, please feel free to contact us at:\nLumilens Inc."
+    ]
+   },
+   {
+    "url": "https://lumilens.com/next-gen-manufacturing-robotics-ai",
+    "title": "Next-gen Manufacturing Robotics & AI",
+    "excerpts": [
+     "Technology\nPhotonic Interconnects Next-Gen Manufacturing\nCompany\nAbout Us News & Blogs\nJoin Us Blog\n\nNext-Gen Manufacturing\n\nLumilens has developed highly automated manufacturing through the extensive use of robotics and AI-optimized processes.  The result is extremely efficient photonics manufacturing with very high yield and quality, as well as faster innovation cycles.\n\nEnd-to-end automation\n\nCustomized robotics for high consistency and dynamic learning\nAI-optimization of die attach, wire bond, and active alignment of key optical components\n\nHigher yields & ability to scale\n\nContinuous yield improvement through big data and analytic tools\nAutomated data collection for component- and unit-level tracking and analysis\nHigher scalability via an open ecosystem of suppliers"
+    ]
+   }
+  ],
+  "decision_id": "decisions_03ee7afbf98037a4850bffe2ac0ef45e"
+ }
+}

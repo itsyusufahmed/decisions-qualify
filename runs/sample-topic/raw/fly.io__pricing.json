@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Fly.io",
+  "website": "https://fly.io",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fly.io",
+   "website": "https://fly.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.646,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9997584423385562
+   }
+  },
+  "usage": {
+   "input_tokens": 5686,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fly.io/pricing",
+    "title": "Fly.io pricing",
+    "excerpts": [
+     "title: \"Fly.io pricing\" description: \"What Fly.io costs: per-second Machines pricing, metered Sprites usage, Managed Postgres cluster plans, support tiers and compliance.\"\n\nFly.io pricing\n\nCompute bills by the second, storage on what you provision. Two account plans: Free, with $5 of usage every month, and Pay As You Go. Managed Postgres is sized by cluster plan.\nCanonical page: fly.io/pricing/ Sign up: fly.io/app/sign-up/\nStart on the Free plan with $1 of starter credit, no credit card required. Add a card to keep going when it is used up or expires. The Free plan gives $5 of usage every month after you add a card.\nPrices in USD, excluding tax. Compute prices are for Ashburn (iad); other regions vary — see docs.fly.io/reference/regions.\n\nPlans\n\nPlan — Free, $0 / mo\n\nSmall projects, free every month.\n* $5 of usage, every month\n* Up to 3 Machines and 3 Sprites\n* 1 user\n* A Developer Managed Postgres database, paid from the $5\n* At $5, you move to Pay As You Go and keep running\n* Community support\nCredit card required. The $5 covers Machines, Sprites, volumes, bandwidth and networking, and a Developer Managed Postgres database. Partner databases and extensions aren't available on Free.\nSign up: fly.io/app/sign-up/?plan=free\n\nPlan — Pay As You Go, $0 / mo + usage\n\nFrom first sandbox to production, on one plan.\n* Everything in Free, with no caps on compute or spend\n* Invite your whole team\n* Partner databases and extensions\n* Email support, additional support available for purchase\n* No minimum spend\nUsage is billed monthly. Cancel anytime.\nSign up: fly.io/app/sign-up/?plan=payg\n\nMachines\n\nBilled by the second while a Machine runs.\n\nMachines — compute\n\nEvery preset takes more RAM at $6.00 per GB per month, up to 128GB.\n* Preset | Per hour | Per month\n* shared-cpu-1x · 256MB | $0.0030 | $2.19\n* shared-cpu-2x · 512MB | $0.0061 | $4.39\n* shared-cpu-4x · 1GB | $0.0122 | $8.78\n\n...\n\nMachines — storage and network\n\nVolumes bill on provisioned capacity, not usage. First 10GB of snapshots free each month. Every app gets a shared IPv4 and unlimited Anycast IPv6.\n* Item | Price\n* Volumes, per GB / month | $0.15\n* Snapshots, per GB / month | $0.08\n* Egress, North America and Europe | $0.02 / GB\n* Egress, Asia Pacific, Oceania and South America | $0.04 / GB\n* Egress, Africa and India | $0.12 / GB\n* Dedicated IPv4 | $2.00 / mo\n\nMachines — reserved compute\n\nReserve compute and save 30%. One-year blocks from $42/yr for shared, $168/yr for performance. See docs.fly.io/about/pricing#machine-reservation-blocks.\n\nGlobal CPU/RAM reservations\n\nCommit for twelve months across all regions and Machine classes. Save 20% with upfront payment or 10% with monthly payment. Credits expire monthly and apply only to CPU/RAM, after region/class reservations. Existing purchases retain their original terms. Choose any whole-dollar monthly credit from $100 to $50,000; the table shows examples. For more, contact billing@fly.io.\n* Monthly CPU/RAM credit | Upfront payment (20% off) | Monthly payment for 12 months (10% off)\n* $100.00 | $960.00 | $90.00\n* $500.00 | $4800.00 | $450.00\n* $1000.00 | $9600.00 | $900.00\ndocs.fly.io/about/pricing#global-cpuram-reservations.\n\nSprites\n\nCPU, memory and hot storage are metered per hour of active use; a Sprite that exists but does nothing costs nothing beyond its stored data.\n\nSprites — compute\n\n* Resource | Detail | Rate\n* CPU time | Cumulative CPU usage measured by cpu.stat | $0.0385 / CPU-hour\n* Memory time | Actual memory usage | $0.021875 / GB-hour\n\nSprites — storage\n\nStorage bills in GB-hours at two rates. Hot storage stops billing when the Sprite goes to sleep; cold storage bills for as long as the data exists, so a Sprite that is asleep all month still accrues it. Per-month figures are the hourly rate over a 730-hour month.\n* Tier | When it bills | Rate | Per GB-month\n* Hot | Bills while the Sprite is awake | $0.000683 / GB-hour | $0.50\n* Cold | Bills for as long as you keep it | $0.000027 / GB-hour | $0.02\nEstimate a workload at fly.io/calculator/.\n\nManaged Postgres\n\nManaged Postgres — cluster plans\n\nEvery plan includes high availability and automated backups. Basic and up add connection pooling and point-in-time restore. Developer includes its storage, up to 5GB, and pauses after 15 minutes without a client.\n* Plan | CPU and RAM | Per month\n* Developer | shared-1x · 256MB | $4\n* Basic | shared-2x · 1GB | $38\n* Starter | shared-2x · 2GB | $72\n* Launch | performance-2x · 8GB | $282\n* Scale | performance-4x · 32GB | $962\n* Performance | performance-8x · 64GB | $1,922\n\nManaged Postgres — Developer plan\n\nFor agents, side projects and small apps, $4 per month.\n* Two shared-1x 256MB members with failover\n* 1GB of storage at create, up to 5GB, included in the price\n* Clients connect straight to Postgres through fly-proxy, with no PgBouncer\n* A full backup every day, without point-in-time restore\n* Pauses after 15 minutes without a client and wakes on the next connection\n* On the Free plan, 1 Developer cluster per org, paid from the $5 of monthly usage\n\nManaged Postgres — storage\n\nBilled on the storage your databases use, for a 30-day month, metered hourly. Creating or deleting a cluster mid-month is prorated. Same-region transfer is free.\n* Item | Price\n* Database storage, per GB | $0.28\n* Example: 10GB used | $2.80 / mo\n* Maximum per cluster | 1,000 GB\n\nSupport"
+    ]
+   },
+   {
+    "url": "https://fly.io/pricing?sa=X",
+    "title": "Fly.io pricing",
+    "excerpts": [
+     "title: \"Fly.io pricing\" description: \"What Fly.io costs: per-second Machines pricing, metered Sprites usage, Managed Postgres cluster plans, support tiers and compliance.\"\n\nFly.io pricing\n\nCompute bills by the second, storage on what you provision. No plans to pick up front on Machines or Sprites; Managed Postgres is sized by cluster plan.\nCanonical page: fly.io/pricing/ Sign up: fly.io/app/sign-up/\nEvery new user gets a $1 free trial, no credit card required, and invoices under $5 are waived.\nPrices in USD, excluding tax. Compute prices are for Ashburn (iad); other regions vary — see docs.fly.io/reference/regions.\n\nMachines\n\nBilled by the second while a Machine runs.\n\nMachines — compute\n\nEvery preset takes more RAM at $6.00 per GB per month, up to 128GB.\n* Preset | Per hour | Per month\n* shared-cpu-1x · 256MB | $0.0030 | $2.19\n* shared-cpu-2x · 512MB | $0.0061 | $4.39\n* shared-cpu-4x · 1GB | $0.0122 | $8.78\n* shared-cpu-6x · 1.5GB | $0.0183 | $13.16\n* shared-cpu-8x · 2GB | $0.0244 | $17.55\n* performance-1x · 2GB | $0.0458 | $33.00\n* performance-2x · 4GB | $0.0917 | $66.00\n* performance-4x · 8GB | $0.1833 | $132.01\n* performance-6x · 12GB | $0.2750 | $198.01\n* performance-8x · 16GB | $0.3667 | $264.01\n* performance-10x · 20GB | $0.4584 | $330.01\n* performance-12x · 24GB | $0.5500 | $396.02\n* performance-14x · 28GB | $0.6417 | $462.02\n* performance-16x · 32GB | $0.7334 | $528.02\n* Stopped Machine, per GB rootfs | — | $0.15\n\nMachines — compute by region\n\nA region's price is the Ashburn price above times its multiplier, applied to vCPU and RAM. Volumes and snapshots do not take this markup, and egress is priced by destination rather than by the Machine's region.\n* Region | Code | Multiplier | shared-cpu-1x · 256MB | performance-1x · 2GB\n* Secaucus, NJ (US) | ewr | 1.000 | $2.19 | $33.00\n* Ashburn, Virginia (US) | iad | 1.000 | $2.19 | $33.00\n* Amsterdam, Netherlands | ams | 1.038 | $2.28 | $34.27\n* Stockholm, Sweden | arn | 1.038 | $2.28 | $34.27\n* Toronto, Canada | yyz | 1.115 | $2.45 | $36.81\n* Paris, France | cdg | 1.135 | $2.49 | $37.44\n* London, United Kingdom | lhr | 1.135 | $2.49 | $37.44\n* Frankfurt, Germany | fra | 1.154 | $2.53 | $38.08\n* San Jose, California (US) | sjc | 1.192 | $2.62 | $39.35\n* Los Angeles, California (US) | lax | 1.200 | $2.63 | $39.59\n* Dallas, Texas (US) | dfw | 1.250 | $2.74 | $41.25\n* Chicago, Illinois (US) | ord | 1.250 | $2.74 | $41.25\n* Singapore, Singapore | sin | 1.269 | $2.78 | $41.89\n* Sydney, Australia | syd | 1.269 | $2.78 | $41.89\n* Johannesburg, South Africa | jnb | 1.303 | $2.86 | $43.00\n* Tokyo, Japan | nrt | 1.308 | $2.87 | $43.16\n* São Paulo, Brazil | gru | 1.615 | $3.54 | $53.31\n\nMachines — storage and network\n\nVolumes bill on provisioned capacity, not usage. First 10GB of snapshots free each month. Every app gets a shared IPv4 and unlimited Anycast IPv6.\n* Item | Price\n* Volumes, per GB / month | $0.15\n* Snapshots, per GB / month | $0.08\n* Egress, North America and Europe | $0.02 / GB\n* Egress, Asia Pacific, Oceania and South America | $0.04 / GB\n* Egress, Africa and India | $0.12 / GB\n* Dedicated IPv4 | $2.00 / mo\n\nMachines — reserved compute\n\nReserve compute and save 40%. One-year blocks from $36/yr for shared, $144/yr for performance. See docs.fly.io/about/pricing#machine-reservation-blocks.\n\nSprites\n\nNo plans and no tiers, and nothing charged per Sprite. CPU, memory and hot storage are metered per hour of active use; a Sprite that exists but does nothing costs nothing beyond its stored data.\n\n...\n\n* Plan | CPU and RAM | Per month\n* Basic | shared-2x · 1GB | $38\n* Starter | shared-2x · 2GB | $72\n* Launch | performance-2x · 8GB | $282\n* Scale | performance-4x · 32GB | $962\n* Performance | performance-8x · 64GB | $1,922\n\nManaged Postgres — storage\n\nBilled on the storage your databases use, for a 30-day month, metered hourly. Creating or deleting a cluster mid-month is prorated. Same-region transfer is free.\n* Item | Price\n* Database storage, per GB | $0.28\n* Example: 10GB used | $2.80 / mo\n* Maximum per cluster | 1,000 GB\n\nSupport\n\nCommunity support is free and always has been. The paid plans add an easily nerd-sniped support team that feels like an extension of your own.\n\nSupport — Standard, $29 / mo\n\nBasic support for single developers and small teams. Great for personal projects and startups.\n* 36-hour first response time\n* Technical architecture support\n\nSupport — Premium, $199 / mo"
+    ]
+   },
+   {
+    "url": "https://fly.io/docs/about/pricing",
+    "title": "Fly.io Resource Pricing · Fly Docs",
+    "excerpts": [
+     "* Sign Up\nSearch...\nNavigation\nAbout\nFly.io Resource Pricing\nFly docs Machines API Sprite docs Sprites API\nAbout\n\nFly.io Resource Pricing\n\nSee what Fly.io bills for, from Machines and volumes to Managed Postgres, data transfer, IPs, SSL, support plans and extensions, with sample app costs.\nFly.io bills for the resources you use, with no monthly platform fee. The smallest always-on app costs $2.19 per 30 days. A small web app with a Managed Postgres database costs about $44 a month. The table below lists what we charge for, followed by a few examples of what real-ish apps cost.\n\n...\n\nEverything we bill for\nPrices are in USD. Machine prices in this table are for Ashburn, Virginia ( iad ) and Secaucus, NJ ( ewr ), our lowest-priced regions. Machine prices vary by region; see Started Fly Machines for the full list. Monthly Machine prices assume 30 days of continuous runtime. Machines are billed by the second while they’re running, so an always-on Machine costs slightly more in a 31-day month.\n* What you pay for | Price | Notes\n* Started Machine, shared-cpu-1x with 256MB RAM | $2.19/month | Smallest Machine size. Billed by the second while running\n* Started Machine, shared-cpu-1x with 512MB RAM | $3.69/month | \n* Started Machine, shared-cpu-1x with 1GB RAM | $6.70/month | \n* Started Machine, shared-cpu-2x with 2GB RAM | $13.39/month | \n* Started Machine, performance-1x with 2GB RAM | $33.00/month | \n* Started Machine, performance-2x with 4GB RAM | $66.00/month |\n\n...\n\n* $0.050/GB in Africa and India | Data transfer within a region is free. Different rates apply to some older organizations; see data transfer pricing\n* Managed Postgres | $38/month (Basic) to $1,922/month (Performance) | Storage is $0.28/GB/month based on usage. See Managed Postgres pricing\n* Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free\n* Extensions such as Tigris and Upstash | Provider’s list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice\n* App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders\nNew organizations use Pay As You Go pricing. There’s no monthly platform fee; you pay for the resources and services you use."
+    ]
+   },
+   {
+    "url": "https://docs.fly.io/about/free-plan",
+    "title": "Fly.io Free Plan",
+    "excerpts": [
+     "Fly.io Free Plan\n\nLearn how the Fly.io Free plan works: $1 of credit to start, $5 of usage every month once you add a card, its limits, what happens when credit runs out, and how to upgrade.\nEvery new Fly.io account starts on the Free plan. You get $1 of credit with no credit card, and $5 of usage every month once you add a card. This page explains what it covers, its limits, and what happens when you use it up.\n\nHow the Free plan works\n\nThe Free plan is for your personal organization, the one we create when you sign up. It doesn't expire.\n* Without a credit card: you get $1 of credit when you create your account. It's a one-time credit, and it expires after 7 days.\n* With a credit card: you get $5 of usage every month.\nAdding a card doesn't move you to Pay As You Go. Your organization stays on the Free plan, with the same limits. Moving to Pay As You Go is a separate plan change that you choose. See Upgrade to Pay As You Go.\n\nWhat the credit covers\n\nThe $1 credit and the monthly $5 cover:\n* Machines\n* Volumes and volume snapshots\n* Data transfer\n* Sprites\n* One Managed Postgres cluster on the $4 Developer plan\nWith a card, you get the full $5 in your first month, and a new $5 on the 1st of every month. Any of your $1 credit that's left is used first. New Free organizations with a card also get the $30 Sprites credit, which is used before the $5.\nEach card can be on only one organization's Free plan."
+    ]
+   },
+   {
+    "url": "https://docs.fly.io/about/billing",
+    "title": "Fly.io Billing",
+    "excerpts": [
+     "Fly.io Billing\n\nUnderstand how Fly.io bills each organization monthly: Machine, volume and snapshot charges, invoices, unified billing, payment options, and account deletion.\n\nOverview\n\nBilling for Fly.io is monthly per organization. Organizations are administrative entities that enable you to add members, share app development environments, and manage billing.\nNew customers and all new organizations (including those created by previously existing customers) are billed monthly for resource usage. Refer to our resource Pricing page for details.\n\nView invoices\n\nYou can view and download invoices from the Billing section of your dashboard for each organization.\nTo download a past invoice, click View for the relevant cycle. You'll be sent to the Stripe billing portal where you'll have the option to download the invoice."
+    ]
+   },
+   {
+    "url": "https://docs.fly.io/about/pricing",
+    "title": "Fly.io Resource Pricing",
+    "excerpts": [
+     "* Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing\n* Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free\n* Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice"
+    ]
+   },
+   {
+    "url": "https://fly.io/docs/about/billing",
+    "title": "Fly.io Billing · Fly Docs",
+    "excerpts": [
+     "Docs About Fly.io Fly.io Billing\n\nFly.io Billing\n\n Overview\n\nBilling for Fly.io is monthly per organization. Organizations are administrative entities that enable you to add members, share app development environments, and manage billing.\nNew customers and all new organizations (including those created by previously existing customers) are billed monthly for resource usage. Refer to our resource Pricing page for details.\n\n View invoices\n\nYou can view and download invoices from the Billing section of your dashboard for each organization.\nTo download a past invoice, click View for the relevant cycle. You’ll be sent to the Stripe billing portal where you’ll have the option to download the invoice.\n\n Understand your invoice charges"
+    ]
+   },
+   {
+    "url": "https://fly.io/llms.txt",
+    "title": "fly.io",
+    "excerpts": [
+     "Product\n\n* Fly.io: What Fly.io is, what it runs, and where to start.\n* Sprites: Persistent, hardware-isolated Linux computers for agents.\n* Fly Machines: Fast-booting VMs for running the apps agents build.\n* Managed Postgres: Production PostgreSQL with backups and failover, from $4 a month on the Developer plan.\n* Pricing: The Free plan ($5 of usage every month) and Pay As You Go, per-second rates for Machines, Sprites usage, and Managed Postgres plans from $4 a month.\n\nPayments\n\n* Add credit with MPP: An agent can buy Fly.io credit over MPP (HTTP 402) at POST fly.io/api/v1/mpp/credits, paying with Link. The endpoint is in the OpenAPI spec."
+    ]
+   },
+   {
+    "url": "https://fly.io/",
+    "title": "Fly.io: deploy apps and agents on hardware-isolated VMs",
+    "excerpts": [
+     "* Fly Machines — hardware-virtualized containers for running your finished apps, APIs and background jobs. fly.io/machines.md\n* Sprites — self-contained sandboxes for agents, untrusted code and AI-generated code, with checkpoints and per-second billing. fly.io/sprites.md\n* Managed Postgres — production PostgreSQL with backups and failover, from $4 a month on the Developer plan. fly.io/mpg.md\nPrices for all three: fly.io/pricing.md. Sign up: fly.io/app/sign-up\n\nWork with the agents and tools you already use\n\nYour agent gets a Fly computer and all the plugins, SDKs and templates it loves. Claude Code, OpenAI Codex, Cursor, OpenAI Agents SDK, Google ADK, OpenCode, Hermes Agent, OpenClaw and Pi. fly.io/sprites/ecosystem"
+    ]
+   },
+   {
+    "url": "https://fly.io/calculator",
+    "title": "Fly.io Pricing Calculator · Fly",
+    "excerpts": [
+     "Support\nAccess to our dedicated team of engineers. Learn more\nNone (Free) Standard — $29/mo Premium — $149/mo Enterprise (custom)\n\nMore Resources\n\nObject Storage\n\nAdd S3-Compatible Object Storage with Tigris. Learn more\nData Storage Small: 5GB (Free) Medium: 1TB ($20/mo) Large: 100TB ($2,000/mo)\nWrite Requests\nx1000\nRead Requests\nx1000 #### IP Addresses\nNeed something more than IPv6 addresses and shared IPv4 Anycast addresses? (Those come free.) Learn more\nRoutable IPv4 Addresses\nStatic Machine IP Addresses (Hours)\nMonthly Cost\nCompute $0.87\nMemory $1.88\nTotal $2.74\nSign up\n\nLike Saving Money?\n\nCreate a machine reservation to lower your costs. Learn more\nNone Regional Global\nFrankie the flying balloon mascot holding a receipt\nSign up to the Fly.io Newsletter\nWhat we shipped, what we learned, like ... stuff you put in a newsletter. Get it monthly.\nCompany\nYour name Email address Subscribe\nYou're subscribed. Look out for the next issue.\nCopyright © 2026 Fly.io"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1aff81b78b7a74c9453b6584509ea1ec"
+ }
+}

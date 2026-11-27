@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Cast AI",
+  "website": "https://cast.ai",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Cast AI",
+   "website": "https://cast.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.701,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.8472200941665532
+   }
+  },
+  "usage": {
+   "input_tokens": 4755,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://cast.ai/pricing",
+    "title": "Cast AI Pricing for Automated Kubernetes Management – Cast AI",
+    "excerpts": [
+     "CAST RADAR : Kubernetes context for your team and AI agents. Learn more →\nCast AI\nPricing request\n\nGet a custom quote\n\nCast AI’s pricing model depends on a few factors that are specific to your environment, so we’ll need to get in touch to give accurate pricing information.\n4.8/5 262 reviews\nTrusted by 2100+ companies globally"
+    ]
+   },
+   {
+    "url": "https://cast.ai/pricing?sa=X&ved=2ahUKEwiFi7KuoqCPAxVAIxAIHZo4G_kQwgUoA3oECBYQEA",
+    "title": "Pricing - Cast AI",
+    "excerpts": [
+     "Flexible pricing for every team\n\nPlans that scale with your needs – from startups to enterprise-level operations.\nInfrastructure optimization\nWorkload optimization\nDatabase optimization\nFully compatible with any Kubernetes (K8s) environment.\n\nFree\n\nUnlimited Kubernetes cost and performance monitoring.\n$0\nper month\nConnect up to 3 clusters\nMonitor connected clusters\nGet started\nFree plan includes:\n* Full platform access for 30 days\n* Kubernetes cost monitoring\n* Real-time cost dashboards\n* 90-day data retention\n\nGrowth\n\nPopular\nCloud savings with automated optimization.\n$1,000\nper month\n+\n$5\nper CPU\nAutoscale up to 2,000 CPUs\nOptimize unlimited clusters\nContact us\nAdd-ons:\nWorkload Optimization\n+$4/CPU\nContainer live migration\n+$3/CPU\nGPU management\nStarting at\n+5¢/GPU hr\nRuntime security & visibility\n+$2/CPU\nAI Enabler\n+$500/mo\nEverything you get for free, plus:\n* Dedicated onboarding\n* Dedicated 24-hour weekday support\n* Technical Account Manager\n* Slack message support\n* Stable and predictable cloud costs\n* Spot Instance automation with fallback\n\nEnterprise\n\nEnterprise-grade cloud cost control.\nCustom\nContact us for pricing\nAutoscale unlimited CPUs\nOptimize unlimited clusters\nContact us\nAdd-ons:\nWorkload Optimization\nCustom\nContainer live migration\nCustom\nGPU management\nCustom\nRuntime security & visibility\nCustom\nAI Enabler\nCustom\nEverything from Growth, plus:\n* Enterprise SSO\n* Multi-team support 24/7\n* Dedicated Slack channels and on-call service\n* Technical Account Manager (dedicated TAM support available)\n* RBAC included\n2-minute install. Designed for Karpenter and the native autoscalers on EKS, GKE, AKS, OKE, all major clouds, on-prem, and Cast AI smart cluster autoscaler .\n\nFree\n\nUnlimited Kubernetes cost and performance monitoring.\n$0\nper month\nGet started\nFree plan includes:\n* Full platform access for 30 days\n* Kubernetes cost monitoring\n* Real-time cost dashboards\n* 90-day data retention\n\nGrowth\n\nPopular\nAdvanced workload optimization with automated scaling.\n$1,000\nper month\n+\n$5\nper CPU\nContact us\nAdd-ons:\nRuntime security & visibility\n+$2/CPU\nEverything you get for free, plus:\n* GPU observability\n* Dedicated onboarding\n* Technical Account Manager\n* Dedicated 24-hour weekday support\n* Slack message support\n* Stable and predictable cloud costs\n* Runtime security\n\nEnterprise\n\nComplete workload optimization suite with enterprise features.\nCustom\nContact us for pricing\nContact us\nAdd-ons:\nRuntime security & visibility\nCustom\nEverything from Growth, plus:\n\n...\n\nFree\n\nAccess unlimited insights into query performance and database efficiency.\n$0\nper month\nMonitor 1 physical database\nBasic optimization insights\nGet started\nFree plan includes:\n* Database performance monitoring\n* Query analysis and recommendations\n* Basic cost tracking\n* 30-day data retention\n\nGrowth\n\nPopular\nAdvanced database optimization with automated tuning.\nCustom\nContact us for pricing\nMonitor up to 100 databases\nAutomated optimization for all supported engines\nContact us\nEverything you get for free, plus:\n* Technical Account Manager\n* Real-time performance alerts\n* Advanced analytics dashboard\n* 24/7 database monitoring\n* Multi-cloud database support\n\nEnterprise\n\nComplete database optimization suite with enterprise features.\nCustom\nContact us for pricing\nUnlimited database monitoring\nEnterprise-grade optimization\nContact us\nEverything from Growth, plus:\n* Enterprise SSO integration\n* Dedicated database architect\n* Custom optimization strategies\n* Multi-team governance\n* SLA guarantees\n* Priority support with dedicated TAM\n* RBAC included\nPlatform fees apply once. You can layer additional optimization products without paying twice.\nTrusted by 2100+ companies globally\nFAQ\n\nYour questions, answered\n\nHow does the free plan work?\nThe free plan gives you everything you need to get started at no cost. You’ll have access to real-time cloud cost monitoring, automated optimization insights, and security checks for your Kubernetes clusters.\nWith DBO’s free plan, you get monitoring and passthrough mode for unlimited database instances, plus full caching for one database (up to 3 logical DBs). It’s the easiest way to see performance improvements and cost savings before you commit.\nWhat is the Cast AI Growth Plan?\nThe Growth Plan includes everything in the free tier, plus powerful automation features like instant rebalancing, autoscaling, and Spot Instance management to help you save faster and scale smarter. It supports unlimited Kubernetes clusters and up to 2000 CPUs, with access to live chat support.\nDBO’s Growth Plan includes unlimited database instances, full access to autonomous caching, and dedicated onboarding to help you start optimizing immediately. \nWhat platforms does Cast AI support?\nCast AI works on both managed Kubernetes services (AWS/EKS, Azure/AKS, and GCP/GKE) and self-managed, on-prem Kubernetes clusters (Red Hat OpenShift, Rancher etc).\nCast AI also supports alternative cloud environments such as Oracle Cloud, IBM Cloud, Linode etc.\nHow does the Cast AI pricing model work?\nAll of Cast AI’s plans are usage-based, with pricing tied to your actual compute consumption. There is no need to estimate future spending or savings. Each plan includes a fixed base and a clear rate per CPU.\nFor DBO, pricing is a flat rate per database instance. There are no limits on caching volume or database size, making it simple and predictable as you scale.\nHow does the Enterprise Plan work?\nThe Enterprise Plan is built for teams running at scale and looking for advanced cloud cost and security optimization. It includes everything in the Free and Growth plans, plus priority onboarding, 24/7 multi-team support, and unlimited clusters and CPUs.\nFor DBO, the Enterprise Plan offers full access to autonomous caching and optimization across all your database instances, with advanced support and onboarding tailored to your database architecture.\nAre there any limitations to how I use my Free Plan?\nNo, you can use our savings insights and cost reports across any number or size of clusters.\nChoose if you want to implement optimization recommendations manually or automatically – for the latter, you’ll need to select one of our premium plans.\nCan’t find what you’re looking for?\nContact us\n4.8/5 50+ reviews\n\nBoost Kubernetes performance, security, and cost optimization\n\nStart free\nBook a demo\nCast AI is the leading Application Performance Automation platform, enabling customers to cut cloud costs, improve performance, and boost productivity.\n* Facebook\n* GitHub\n* Slack Community\n* LinkedIn\n* X\n© 2025 CAST AI Group Inc.\n* Privacy policy\n* Terms of service\n* Customer data processing\n* EU Projects\n* Information security policy"
+    ]
+   },
+   {
+    "url": "http://cast.ai/platform/cast-radar",
+    "title": "Cast Radar - Cast AI",
+    "excerpts": [
+     "Org-level views\n\nRoll up cost across every cluster, with workload insights per team.\n\nPriced by CPU, not by cluster\n\nCast Radar is priced by average monitored CPU per month. Clusters are unlimited on every plan, and each plan is one flat monthly fee up to its ceiling.\n* Plan | Average vCPUs | Price\n* Free | Below 250 | $0\n* Starter | 250 to 400 | $249 a month\n* Team | 400 to 900 | $499 a month\n* Scale | 900 to 1,500 | $699 a month\n* Above 1,500 | 1,500+ | Talk to us\nCompare plans +\n* Capability | Free (below 250 CPUs) | Paid (from 250 CPUs)\n* Cost reports by cluster, namespace, workload | ✓ | ✓\n* Cluster cost and efficiency reports | ✓ | ✓\n\n...\n\nTake the next step\n\nReports first. Automation is a separate decision whenever you are ready for it, on the same platform.\n### Start free Connect a cluster in minutes. Start free ### Read the docs Install options and what Cast Radar reports. Read the documentation ### Talk to us For clusters above 1,500 CPUs, or questions about plans. Talk to us\n\nYour questions,\n\nanswered\nCan’t find what you’re looking for?\nContact us\nHow do my AI agents use it?\nOn paid plans, the built-in MCP Server exposes cost and health data to the agents and automation your team is already building, so nobody checks another dashboard. How does Cast Radar get my data?\nA lightweight install in your cluster reports usage, cost and performance data to Cast AI."
+    ]
+   },
+   {
+    "url": "https://costanalyst.ai/blog/cast-ai-pricing",
+    "title": "CAST AI Pricing 2026 at $1,000 a Month Plus $5 per CPU | CostAnalyst",
+    "excerpts": [
+     "CAST AI Pricing With What Is Free and How It Compares to Kubecost\n\nBy the CostAnalyst team\nSpend Console\nCloud + SaaS\nLoaded AWS GCP Azure SaaS\nFind savings in Re-scan\nIdentified\nprojected this month if unattended\nSpend by team\nBudget forecast\nProjected EoQ $124k\nWith savings\nNo account access · money never moves Upload your export\nCAST AI does not publish a price. As of 9 September 2026 the pricing page at cast.ai/pricing is a quote request form headed \"Get a custom quote\", and it says plainly that \"Cast AI's pricing model depends on a few factors that are specific to your environment, so we'll need to get in touch to give accurate pricing information.\" There is no tier table, no per-CPU rate card and no stated trial length on cast.ai. There is one first-party rate card, and it is not on the vendor site: CAST AI's own AWS Marketplace listing (prodview-vtvxyzbzs3huy, sold by Cast AI, read 16 September 2026) prices Growth at $1,000 a month or $12,000 a year for up to 4 managed clusters and 500 CPU, GrowthPro at the same $1,000 a month for unlimited clusters and up to 2,000 CPU, Enterprise at $5,000 a month or $60,000 a year, a Cost Monitoring add-on at $200 a month, and an additional hourly charge per managed CPU of $0.00694444, which is $5.00 per CPU per 720-hour month. The listing states that CAST AI does not currently offer refunds. Every other CAST AI dollar figure in search results comes from a competitor blog, a reseller or a review aggregator.\nThat matters more than it sounds, because the figures circulating are precise enough to look authoritative.\n\n...\n\nHow much does CAST AI cost?\n\nOn the public AWS Marketplace rate card, CAST AI costs $1,000 a month for Growth (up to 4 managed clusters and 500 CPU) or GrowthPro (unlimited clusters, up to 2,000 CPU), $5,000 a month for Enterprise (unlimited clusters and CPU), each \"charged based on usage\" through an additional metered fee of $0.00694444 per managed CPU per hour, about $5 per CPU per month. A twelve-month term costs exactly twelve times the monthly price, so there is no annual discount on the public card, and quantity configuration is disallowed, so you buy one plan at a time. A 500-CPU Growth estate therefore lists at about $42,000 a year; a 2,000-CPU GrowthPro estate at about $132,000."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-vtvxyzbzs3huy",
+    "title": "Cast AI - EKS fully automated cost optimization and monitoring | AWS Marketplace",
+    "excerpts": [
+     "Info\nGet express private offer\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor, and additional usage. You pay upfront or in installments according to your contract terms with the vendor. This entitles you to a specified quantity of use for the contract duration. Usage-based pricing is in effect for overages or additional usage not covered in the contract. These charges are applied on top of the contract price. If you choose not to renew or replace your contract before the contract end date, access to your entitlements will expire.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n* 1-month contract\n* 12-month contract\n\n1-month contract (6)\n\nInfo\n* 1\n* Dimension | Description | Cost/month\n* Free | Get unlimited Kubernetes monitoring and cost reduction insights. | $0.00\n* Growth | Up to 4 managed clusters. Up to 500 CPU (charged based on usage) | $1,000.00\n* GrowthPro (deprecated) | Deprecated plan | $1,000.00\n* Enterprise | Unlimited managed clusters. Unlimited CPU (charged based on usage) | $5,000.00\n* Growth (deprecated) | Deprecated plan | $1,000.00\n* Cost Monitoring | Analyze your Kubernetes spending with detailed breakdowns across workloads, namespaces, and allocation groups. | $200.00\n\nAdditional usage costs (2)\n\nInfo\nThe following dimensions are not included in the contract terms, which will be charged based on your usage.\n* Dimension | Description | Cost/unit\n* Additional hourly charge per managed CPU as defined at cast.ai/pricing | Additional hourly charge per managed CPU as defined at cast.ai/pricing | $0.00694444\n* Consumption Fee | Usage-based charges scaled according to platform consumption beyond base allocations. | $0.01\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis listing bills through a contract with tiered plans plus usage-based add-ons. The Free tier gives you Kubernetes monitoring and cost insights at no charge. Growth supports up to 4 managed clusters and up to 500 CPU, charged on usage. Enterprise removes those limits, covering unlimited clusters and CPU. Cost Monitoring provides spending breakdowns by workload and namespace. Two deprecated plans, GrowthPro and Growth, remain listed but are no longer active choices. On top of the plans, a Consumption Fee and an additional hourly charge per managed CPU scale costs with how much you use.\n\nTop-of-mind questions for buyers\n\nWhat counts as one managed CPU for the hourly charge and usage-based plans?\nA managed CPU is a provisioned vCPU on nodes that the platform actively optimizes in your cluster. Charges scale with how many CPUs run under management. The Growth plan meters up to 500 CPU this way, while Enterprise meters unlimited CPU, both billed on actual usage."
+    ]
+   },
+   {
+    "url": "https://console.cloud.google.com/marketplace/product/castai-public/cast-ai",
+    "title": "Cast AI - K8s cost monitoring and optimization – Marketplace – Google Cloud console",
+    "excerpts": [
+     "Cast AI Kubernetes cost monitoring is free Simply connect one or more of your GKE clusters and get detailed cost reports for them: customize by cluster, namespace, and tags. Analyze the real-time spend by minutes, hours or any other time period. See cost, utilization, requested and provisioned CPUs and memory, and more. You can also access all the time series data via Grafana or other tools that you use. And the best part: we don’t limit access to your historical data so you have the ability to compare for periods as long as you want. Kubernetes cost optimization reduce your cost by 50%+ in minutes Cast AI significantly reduces your compute costs with automated cost management and optimization.\n\n...\n\nAdditional details\n\n* Type: SaaS & APIs\n* Last product update: 3/23/26\n* Category: DevOps , Compute , Monitoring , Analytics\n* \n\nPricing\n\nCost monitoring - Free Growth Enterprise\nFree\nSubscription Period*\n1 month - Free\nSelect USD 1,000.00/mo + usage fee\nSubscription Period*\n1 year - USD 1,000.00/mo + usage fee\nSelect USD 5,000.00/mo + usage fee\nSubscription Period*\n1 year - USD 5,000.00/mo + usage fee\nSelect\nUnlimited cost monitoring Yes Yes Yes\nActionable cost recommendations 1 Yes Yes Yes\nInstant and automated cost optimization No Yes Yes\nAutomated rebalancing No Yes Yes\nReal time up & down autoscaling No Yes Yes\nSpot instance automation with fallback No Yes Yes\nMax number of clusters Unlimited Unlimited Unlimited\nMax number of CPUs Unlimited 2,000 Unlimited\nPlatinum support 24/7 Yes Cancellation and change policy"
+    ]
+   },
+   {
+    "url": "https://cast.ai/platform",
+    "title": "Kubernetes Workloads and AI infrastructure. Tuned together. - Cast AI",
+    "excerpts": [
+     "* Pricing\n* Resources\n* Company\nBook a call Sign in Start free trial\n#1 on G2 262 reviews\n\nKubernetes workloads, cloud and AI infrastructure, tuned together.\n\nCast AI continuously optimizes Kubernetes and the resources beneath it. Start read-only, automate when you’re ready, and verify the results in production.\nStart free trial\n1. Nothing changes until you say so\n2. No credit card required\n3. 30-day free trial, no commitment\nWorkloads and nodes GPU sharing GPU capacity Storage Databases\nWorkloads and nodes GPU sharing GPU capacity Storage Databases\n01\nSee where capacity is idle\nSix workloads sit across four partially used nodes.\nResources used Resources requested\n6 workloads 4 active nodes\nTrusted by 2,100+ companies"
+    ]
+   },
+   {
+    "url": "https://docs.cast.ai/",
+    "title": "Cast AI Documentation | Getting Started | Cast AI Docs",
+    "excerpts": [
+     "1. Introducing Cast AI\n\nGetting started\n\nLearn how to cut your Kubernetes expenses, monitor your costs, and improve container security all in one place.\nHere's the most important information, guides, and tutorials to bring you up to speed on using the platform.\n\nWhat is Cast AI, and what does it help you achieve?\n\nCast AI is an all-in-one Kubernetes automation, optimization, security, and cost management platform. It abstracts layers of provider-specific technical complexity so that you can easily manage Kubernetes operations on all three major cloud providers (GCP, AWS, Azure) and beyond with Cast AI Anywhere."
+    ]
+   },
+   {
+    "url": "http://cast.ai/?ref_id=267",
+    "title": "Kubernetes Workloads and AI infrastructure. Tuned together. - Cast AI",
+    "excerpts": [
+     "One platform for Kubernetes and the infrastructure beneath it\n\nWorkloads, nodes, storage, databases, and GPU capacity, with automation you can verify, not just trust.\nKubernetes Optimization ### Right-size workloads, and the nodes follow Cast AI sets CPU and memory to real usage, then consolidates pods and fits node capacity to match. Keep Cluster Autoscaler or Karpenter, or use Cast AI’s own autoscaler."
+    ]
+   },
+   {
+    "url": "https://freedom251.com/apps/cast-ai",
+    "title": "CAST AI in 2026: Pricing, Plans and Alternatives | Freedom251",
+    "excerpts": [
+     "What it does well\n\n* Adjusts CPU, memory, limits, requests, and replicas based on workload behavior.\n* Predicts Spot interruptions up to 30 minutes ahead.\n* Runbook changes require approval before shipping.\n* Can connect clusters read-only without infrastructure changes.\n* Includes cost allocation, forecasting, rightsizing guidance, and commitment management.\n\nWhat to know first\n\n* Pricing is custom and requires contacting CAST AI for a quote.\n* A free trial is available, but no free plan is listed.\n\nLimits\n\nPricing depends on factors specific to the customer’s environment, and an accurate quote requires contacting CAST AI. The listed offer includes a free trial; no free plan is listed.\n\nPlans\n\n* Plan | Billed and limits | Price\n* Custom quote | Pricing depends on factors specific to your environment; contact CAST AI for accurate pricing | On request\nAs cast.ai lists them, read 8 Oct 2026. The maker's own page has the final word.\n\nGetting started"
+    ]
+   }
+  ],
+  "decision_id": "decisions_77845501d02a671d4ee39e00af1e10b3"
+ }
+}

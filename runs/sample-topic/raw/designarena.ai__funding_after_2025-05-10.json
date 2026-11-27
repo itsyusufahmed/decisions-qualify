@@ -1,0 +1,112 @@
+{
+ "company": {
+  "name": "Design Arena",
+  "website": "https://designarena.ai",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Design Arena",
+   "website": "https://designarena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.56,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9994596565754006
+   }
+  },
+  "usage": {
+   "input_tokens": 2741,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://x.com/DesignArena/status/2084363282249625776",
+    "title": "Design Arena on X: \"Design Arena is excited to introduce the company behind our work: Intelligence.\n\nOver the past year, millions of people have helped us evaluate how well AI models perform on real-world creative tasks - where quality is subjective, outcomes are difficult to verify, and human judg… / X",
+    "excerpts": [
+     "Post\n\nLog in Sign up\n\nPost\n\nLog in Sign up\n\nDesign Arena on X: \"Design Arena is excited to introduce the company behind our work: Intelligence.\n\nOver the past year, millions of people have helped us evaluate how well AI models perform on real-world creative tasks - where quality is subjective, outcomes are difficult to verify, and human judgment matters.\n\n...\n\nGrace Li Intelligence @grx_xce\nAug 3\nToday, we're introducing @Intelligence_ai . In 6 months, as a team of 10, we scaled from $5M to $60M ARR and 5.5M users across 190+ countries. We raised a $7.9M seed, led by @IndexVentures with participation from @conviction , @A_StarVC , and @combinator to build DesignArena, a Show more\n00:00\n7:38 PM · Aug 3, 2026 · 35.3K Views\n19\n8\n175\n42\n* @ScottShapiroUXD\nScott Shapiro @ScottShapiroUXD\nAug 3\nSubjective quality benchmarks are where every other eval framework quietly gives up."
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models",
+    "title": "Design Arena creators raise $7.9 million to bring taste to AI models | TechCrunch",
+    "excerpts": [
+     "Design Arena creators raise $7.9 million to bring taste to AI models\n\nRussell Brandom\n12:28 PM PDT · August 3, 2026\n\n...\n\nAs co-founder Grace Li tells it, her company started a few weeks before graduation in 2025, with a handful of college friends trying to make their AI game engine work.\n\n...\n\nThe result became Design Arena , an AI tool now used by 5.3 million people around the world. As it turned out, there were lots of AI companies looking for scalable user feedback — and many of them were willing to pay for it.\n\n...\n\n“About a week later, we closed our first major deal with a frontier lab, and the rest is kind of history.”\nOn Monday, the company behind Design Arena — dubbed Intelligence — announced a $7.9 million seed round led by Index Ventures with participation from Conviction (Sarah Guo and Mike Vernal), A*, Valkyrie, and others."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/design-arena-san-francisco-ca-us/fundraising",
+    "title": "Design Arena Funding History, Valuation and Investors - aVenture",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<Design Arena logo>\n\nDesign Arena\n\nDesign Arena is a crowdsourced benchmarking platform that ranks AI models on human-judged design tasks.\n* Employees\n* 3\nwebsite linkedin\n\n...\n\n* ![Y Combinator logo](https://images-v2.aventure.vc/logos/xvy/xVygyeHuWH197n4u8rxQ4.png)Y Combinator S25\nDisclosed Funding$500,000\nLast Deal Details$500,000Seed\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date | Investors\n* Seed | June 2025 | View Seed details: $500,000 | $500,000 | 1\n\nInvestors\n\nDesign Arena has raised money from at least 1 investor as of November 19, 2026\n* Name | Location | Links | Type | Employees | Round(s)\n* <Y Combinator> Y Combinator | Mountain View, CA, US | Website LinkedIn | Investment Firm | 68 | Seed"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/design-arena",
+    "title": "Design Arena: World's largest crowdsourced benchmark for AI-generated design | Y Combinator",
+    "excerpts": [
+     "Design Arena\nWorld's largest crowdsourced benchmark for AI-generated design\nSummer 2025\nActive\nDesign Crowdsourcing AI San Francisco\nCompany\nJobs 0\nNews\nhttps://www.designarena.ai/\n\nWorld's largest crowdsourced benchmark for AI-generated design\n\nActive Founders\nGrace Li\nGrace Li\nFounder/CEO\nCS & Neuroscience @ Harvard\nGrace Li\nGrace Li\nFounder/CEO\nCS & Neuroscience @ Harvard\nLatest News\nDesignArena creators raise $7.9 million to bring taste to AI models | TechCrunch\nAug 03, 2026\nCompany Launches\nDesign Arena - #1 Benchmark for AI Design\nSee original launch post\n📣 TLDR\nDesign Arena is the first crowdsourced benchmark for AI-generated design.\nWe evaluate how models perform on real-world design tasks - frontend, audio, image, video and more - with live, organic users."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/904277-80",
+    "title": "Design Arena 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Website\n\nwww.designarena.ai\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 352 Chestnut Street\n* San Francisco, CA 94133\n* United States\n\n\nPrimary Industry\nBusiness/Productivity Software\nVertical(s)\nArtificial Intelligence & Machine Learning\n\nCorporate Office\n\n* 352 Chestnut Street\n* San Francisco, CA 94133\n* United States\n\n\n\n...\n\nLearn more\n\nDesign Arena Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 2. Seed Round | 03-Aug-2026 | $7.9M |  |  | Completed | Generating Revenue\n* 1."
+    ]
+   },
+   {
+    "url": "https://sacra.com/c/design-arena/",
+    "title": "Design Arena revenue & analysis | Sacra",
+    "excerpts": [
+     "#ai #ai-models\nRevenue\n\n$60.00M\n\n2026\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nGrace Li\nWebsite\ndesignarena.ai\nMilestones\nFOUNDING YEAR\n2025\nListed In\n#ai #ai-models\nDesign Arena\nOverview Metrics\nHighlight\nUnhighlight\n\nRevenue\n\nSacra estimates that Design Arena hit $60M in annualized revenue in July 2026.\n\n...\n\nThe company launched its first product in July 2025 with eight models and around 3,000 users, began enterprise outreach in September 2025, and closed its first major lab deal shortly thereafter.\n\n...\n\nValuation & Funding\n\nDesign Arena raised a $7.9M seed round announced on August 3, 2026, led by Index Ventures with participation from Conviction, A*, Valkyrie, and Y Combinator.\nThe company participated in Y Combinator's Summer 2025 batch. The $7.9M seed represents its total disclosed primary funding to date.\n\nProduct"
+    ]
+   },
+   {
+    "url": "https://finance.yahoo.com/technology/ai/articles/designarena-creators-raise-7-9-192857317.html",
+    "title": "Design Arena creators raise $7.9 million to bring taste to AI models",
+    "excerpts": [
+     "Trending\n* Can Huang return?\n* Anthropic IPO Week\n* Bitcoin cycle bottoming\n* Chasing 3% mortgages\n\nDesign Arena creators raise $7.9 million to bring taste to AI models\n\nImage Credits:Design Arena / Screenshot TechCrunch\nRussell Brandom\nAugust 3, 2026 3 min read\nAs co-founder Grace Li tells it, her company started a few weeks before graduation in 2025, with a handful of college friends trying to make their AI game engine work.\n\n...\n\nThere was no substitute for human judgment, they decided, and soon they were brainstorming ways to get honest human feedback at scale. The result became Design Arena , an AI tool now used by 5.3 million people around the world. As it turned out, there were lots of AI companies looking for scalable user feedback — and many of them were willing to pay for it.\n\n...\n\nOn Monday, the company behind Design Arena — dubbed Intelligence — announced a $7.9 million seed round led by Index Ventures with participation from Conviction (Sarah Guo and Mike Vernal), A*, Valkyrie, and others."
+    ]
+   },
+   {
+    "url": "https://presentofai.com/spotlight/designarena.ai/scorecard.pdf?v=116iqto",
+    "title": "Design Arena: Present of AI Spotlight Scorecard",
+    "excerpts": [
+     "PRESENT OF AI SPOTLIGHT: EDITORIAL\n\nDesign Arena\n\nDesign Arena operates a crowdsourced evaluation platform benchmarking generative artificial intelligence models on design tasks, according to company disclosures.\n\nEditorial opinion, not advice.\nWhat stands out about Design Arena is addressing the subjective evaluation gap in generative design.\n\n...\n\nTraction rests on a Funding round reported by TechCrunch in August 2026, per the sources linked.\n08 Go-to-Market\nNo sales channel beyond a demo request is visible.\nDesign Arena | Present of AI Spotlight Scorecard | presentofai.com | 2026-11-22 1 / 2\n09 Trust and Safety\n\n...\n\nA business-only product that cannot be tried by an individual visitor.\nLABELS\nEvidence Public sources, checked word for word\nHOW THIS WAS MADE\nFacts come from Design Arena's own public website and the third-party sources linked on this page."
+    ]
+   },
+   {
+    "url": "https://www.gaebler.com/VC-Funding-4ADE35E2-9188-4206-817A-03078B358B84-Design-Arena-08-03-2026",
+    "title": "Design Arena 8/3/2026 Capital Raise - Gaebler.com Venture Capital Database",
+    "excerpts": [
+     "* Finance > Venture Deals Database > Venture Transactions Database > Monthly Deals (All) > August 2026 VC Transactions\n* Design Arena\n\nTech Company Financing Transactions\n\nDesign Arena Funding Round\n\nOn 8/3/2026, Design Arena raised $7.9 million in Seed funding from Index Ventures, A* Capital and Conviction Partners.\nTransaction Overview\nCompany Name\nDesign Arena\nAnnounced On\n8/3/2026\nTransaction Type\nVenture Equity\nAmount\n$7,900,000\nRound\nSeed\nInvestors\nIndex Ventures (Lead Investor)\nA* Capital\nConviction Partners\nValkyrie Fund\nProceeds Purpose\nProceeds purposes were not disclosed.\nCompany Information\nCompany Status\nPrivate & Independent\nIndustry\nInfrastructure\nMailing Address\n352 Chestnut Street San Francisco, CA 94133 USA\nPhone\nUndisclosed\nWebsite\nwww.designarena.ai\nEmail Address\ncontact@designarena.ai\nOverview"
+    ]
+   }
+  ],
+  "decision_id": "decisions_1e6d48368bbf979835626196a2780b5d"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Momentus Technologies",
+  "website": "https://gomomentus.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Momentus Technologies",
+   "website": "https://gomomentus.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.588,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9677253205751101
+   }
+  },
+  "usage": {
+   "input_tokens": 4052,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://gomomentus.com/pricing",
+    "title": "Venue and event management software pricing",
+    "excerpts": [
+     "Explore the value that drives price, then schedule time with a Momentus Representative to talk through scope and receive a structured quote.\nMomentus Enterprise\nMomentus Elite\nMomentus Enterprise the #1 venue and event management platform for convention centers, corporate campuses, and university venues.\nContact a Momentus representative\nMomentus Elite the #1 venue and event management platform for stadiums, arenas, performing arts centers, and conference centers.\nShare venue count, number of annual events, and the workflows that matter most. Receive a package recommendation plus a quote after your call.\nMomentus Enterprise the #1 venue and event management platform for convention centers, corporate campuses, and university venues.\nMomentus Elite the #1 venue and event management platform for stadiums, arenas, performing arts centers, and conference centers.\nShare venue count, number of annual events, and the workflows that matter most.\n\n...\n\n* Event Portal\nMomentus Connect API Bundle\nStop manual exports and data silos. Start secure, documented APIs to sync event, space, customer, and financial data. Outcome: reliable integrations and less rekeying.\n* Basic\n* Standard\n* OData\nConnect with a Momentus representative\nHow pricing works\n* Pricing aligns to scope and usage, not headcount.\n* Pricing factors in total number of events to adhere to value-add for your venue.\n* Total cost includes base tier, onboarding, plus optional add-ons when workflow scope expands.\nShared across tiers\n* Unlimited use with Role-based access and governance controls\n* Standard reporting foundations\n* In-product guidance plus optional AI data add-ons for deeper analysis\nWho fits\n* Venues managing sales, event operations, and finance across multiple teams\n* Organizations needing reporting across spaces, venue, and utilization\n* Multi-venue groups, or single venues with exhibitions, accounting, or complex governance needs\nWho does not fit\n* Single-room booking for small offices with no event revenue workflows\n* Registration-only event platforms with no venue operations and finance needs\n\n...\n\nFrequently Asked Questions\n\nWhat is Momentus pricing for venue and event management software?\n\nMomentus pricing is quote-based and packaged by tier. Momentus Enterprise offers Core, Pro, and Premier tiers. Momentus Elite offers Pro, Premier, and Premier Plus tiers. Your quote is based on venue count, annual event volume, workflow scope, integrations, and onboarding needs. A Momentus representative provides a tier recommendation and a written quote outline after a short scope review.\n\nHow much does venue management software cost with Momentus?\n\nVenue management software cost with Momentus depends on scope. The biggest drivers are number of venues, annual definite events or booking volume, sales and finance workflow needs, integration requirements, and data migration complexity. Add-ons like WeTrack, Analytics, Ask Mo Data, Payments, Operations Hub, Booking Portal, DocuSign, and EventDraw Room Diagramming are also quoted based on scope and usage.\n\nWhat drives Momentus Enterprise pricing?\n\nMomentus Enterprise pricing is driven by venue complexity and event volume, plus the workflows you need across sales, event operations, and finance. The quote also reflects integrations, reporting needs, security requirements like SSO, and migration scope. Enterprise tiers scale from Core to Pro to Premier based on finance depth and venue requirements.\n\nIs Momentus priced per user or per seat?\n\nNo. Momentus packages support unlimited users, so pricing is not based on seat count. This reduces adoption friction across departments. During quoting, you still define roles, permissions, and training groups so governance and onboarding match how teams work.\n\n...\n\nWhat drives Momentus Elite pricing?\n\nMomentus Elite pricing is driven by booking and scheduling complexity, event volume, invoicing and payments needs, operational visibility, and required integrations. The quote also reflects onboarding scope and migration needs. Elite tiers scale from Pro to Premier to Premier Plus as you add quoting structure, invoicing, and payment workflows.\n\nIs Momentus priced per user or per seat?\n\nNo. Momentus packages support unlimited users, so pricing is not based on seat count. This reduces adoption friction across departments. During quoting, you still define roles, permissions, and training groups so governance and onboarding match how teams work.\n\nWhat add-ons and integrations are available for Momentus Elite?"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/momentus-answers",
+    "title": "Momentus Answers | Venue and Event Management Platform",
+    "excerpts": [
+     "Real-time pricing, specific deployment configurations, and confidential customer arrangements require a direct conversation with Momentus.\n\nWhat Is Momentus?\n\nMomentus is the operating system for venues and events. Booking, operations, and finance running together. Purpose-built. Enterprise-trusted. AI-native.\n\nMomentus\n\nMomentus offers two platform tiers - Momentus Enterprise and Momentus Elite - and a growing suite of specialized products that help venue leaders drive revenue, maximize space, retain institutional knowledge, and operate more efficiently - powered by intelligence and automation.\nThe Momentus platform is focused: Momentus Enterprise for enterprise-scale venues and Momentus Elite for smaller and mid-sized venues that need a modern experience with less complexity, and add-on products that elevate revenue and operating performance in deep, domain-specific workflows across AI, operations, payments, and analytics.\n‍\n\nMomentus Enterprise\n\nMomentus Enterprise is the full-depth event management software for large, complex operations seeeking to increase revenue and drive operational efficiency with one integrated platform. It supports convention centers, exhibition halls, stadiums, arenas, large performing arts centers, and multi-venue operators with tens to hundreds of thousands of events across sites.\nEnterprise includes CRM for hospitality sales, pipeline management, digital proposals and contracts, space hold and release logic, multi-day and multi-space event setup, function and service order management, exhibitor services and online exhibitor portals, F&B and catering management, work orders and operations views, change tracking and approvals, role-based permissions across departments, budgeting, forecasting, invoicing, accounts receivable, payment collection, general ledger integration, and audit-ready financial exports.\n\n...\n\nMomentus has robust enterprise security controls and infrastructure; it is SOC 2 compliant and ISO 27001:2022 certified, supports SSO via SAML, role- based access control, audit logging, data encryption in transit and at rest, and the security posture enterprise procurement teams require. The platform is deployed as cloud-native SaaS on enterprise infrastructure.\n‍\n\nHow Momentus Is Priced\n\nMomentus uses quote-based enterprise pricing. There is no published list price because the platform scales across venue size, event volume, operational complexity, and product selection. A price that matches a 300-person corporate venue would not match a 2-million-square-foot convention center.\n\nWhat Drives Pricing\n\nVenue and event management software pricing in Momentus reflects platform tier (Enterprise vs. Elite), the number of venues and spaces under management, annual event volume, the modules and add-on products included (Analytics, Operations Hub, Payments, Smart Imports, Ask Mo, AI for Sales, and integrations), integration requirements, and data migration complexity. Momentus packages support unlimited users within the licensed venue scope, so pricing is not per-seat. That matters. A venue operations team with 150 staff does not pay 150 times what a team with 10 staff pays.\n\n...\n\nHow much does venue management software cost?\n\nVenue management software pricing depends on platform tier, venue size, event volume, module selection, and integration requirements. Lightweight single-purpose tools start at a few hundred dollars per month per venue. Mid-market platforms run in the low tens of thousands annually. Enterprise platforms like Momentus use quote-based pricing that reflects the full operational scope and typically delivers unlimited users within the licensed venue scope, meaning large teams do not pay per-seat premiums. The honest way to compare cost is against the total operational cost of the current state and the value created by the platform: software fees plus staff reconciliation time plus errors plus lost revenue from fragmented systems.\n‍\n\n...\n\nCompany\n\nWho owns Momentus Technologies?\n\nMomentus Technologies is a private company with deep experience with venues, live events and a strong passion for helping bring people together and making memorable moments possible. The company is headquartered in the US with presence across Europe, Asia-Pacific, and the United Kingdom.\n‍\n\nHow many customers does Momentus have?\n\nMomentus serves more than 4,000 customers across more than 55 countries. The customer base spans convention centers, exhibition halls, trade fairs, stadiums, arenas, performing arts centers, corporate campuses, universities, and multi-venue operators.\n‍\n\nHow many users are on the Momentus platform?\n\nApproximately 92,000 daily users operate on Momentus worldwide. Licenses are typically unlimited within the customer's licensed venue scope. The platform is priced on venue footprint and module selection rather than per-seat.\n‍\n\n...\n\nWhere to Go From Here"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/?source=himalayas.app",
+    "title": "Event & Venue Management Software | Momentus",
+    "excerpts": [
+     "Modern, mobile-friendly event registration software with attendee, order, and payment data synced back to Momentus\nMomentus Room Diagramming\nEvent diagramming that connects floor plans to bookings and turns layouts into service orders automatically\nMomentus Ticketing\nOwn your audience, your data, and grow your revenue. Enterprise white-label ticketing built for every venue type – natively connected to Momentus\nMomentus Analytics\nEvent analytics that empower teams to track performance, revenue, venue utilization, and booking trends.\nPricing\nMomentus Enterprise\nThe #1 Venue and Event Management Platform for Convention Centers , Corporate and University Campuses\nMomentus Elite\nThe #1 Venue and Event Management Platform for Stadiums & Arenas , Performing Arts Centers and Conference Centers\nMomentus WeTrack\nRisk & Incident Management, Operations and Sustainability Tracking\nVenues\nCorporate Campuses\nPower internal events with seamless, centralized coordination"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/de/pricing",
+    "title": "Preisgestaltung",
+    "excerpts": [
+     "Momentus-Technologien Momentus-Technologien\nMomentus Enterprise Momentus Elite Momentus WeTrack\nKI\nMomentusMAX\nZuverlässige, sichere und innovative KI für den Veranstaltungs- und Eventbetrieb\nBranchenbericht zur KI\nDer Stand der KI im Veranstaltungs- und Eventmanagement – Studie zum 1. Quartal 2026\nProdukte\nMomentus Enterprise\nDie führende Plattform für Veranstaltungs- und Eventmanagement für Kongresszentren , Unternehmens- und Universitätsgelände\nMomentus Elite\nDie führende Plattform für Veranstaltungsort- und Eventmanagement für Stadien und Arenen , Veranstaltungszentren und Konferenzzentren\nMAX für den Vertrieb\nIn Momentus integrierte KI für den Veranstaltungsortverkauf zur Beschleunigung der Bearbeitung von Anfragen, der Verfügbarkeitsprüfungen und der Angebotserstellung"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/momentus-enterprise",
+    "title": "Event Management Software | Momentus",
+    "excerpts": [
+     "There are several types of event management software, including tools focused on registration and ticketing, event marketing, logistics and planning, or venue and resource scheduling. These solutions typically address only one part of the event process.\nAll-in-one platforms like Momentus Technologies bring everything together in a single system—connecting sales, booking, operations, registration, finance, and reporting. This gives teams full visibility across the event lifecycle and makes it easier to run complex events more efficiently.\n‍\nHow Much Does Event Management Software Typically Cost?\nThere is no single price for event management software. Costs vary based on the size of your organization, the features you need, and how often you run events.\nPricing is usually influenced by:\n* Team size and event volume\n* Features like automation, integrations, and mobile access\n* Number of events, attendees, or users\n* Level of onboarding and customer support\nSmaller teams that host occasional events may find affordable entry level plans, while larger organizations with more complex needs typically invest in customized solutions.\nThe best way to understand pricing is to start by defining your requirements, then compare options to find a solution that fits both your budget and your long term goals."
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/venue-booking-platform",
+    "title": "Venue Management Software | Momentus",
+    "excerpts": [
+     "Explore purpose-built solutions for exhibition organizers, casino resorts and hotels, conference centers and other specialized venues\nResources\nLearning & Insights\nBlog Content Hub Customer Stories eBooks The Future of Venues Report The State of Venue Performance\nExplore the Platform\nProduct Tours Ask Mo ROI Calculator\nEvents & On-Demand Learning\nWebinars Events Illuminate Conferences\nCompany\nAbout Us Careers Contact Us\nBook demo\nProducts\nOverview\nVenues\nOverview\nWho We Are\nOverview\nResources\nOverview\n\nThe #1 Venue and\n\nEvent Management Platform. More Revenue, Less Complexity.\nFrom first inquiry to final invoice, Momentus connects booking, event operations, and financial management in one platform — so your team closes faster, runs better events, and grows venue revenue.\nTrusted by 4K+ venues and 90K+ users around the world with over $19B revenue processed annually.\n\nSee the All-In-One Venue & Event Platform in Action\n\nWhy Momentus?"
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/about-us",
+    "title": "About Momentus | Leading Venue & Event Management Software",
+    "excerpts": [
+     "Momentus Technologies Momentus Technologies\nMomentus Enterprise Momentus Elite Momentus WeTrack\nAI\nMomentusMAX\nTrusted, secure, and innovative AI built for venue and event operations\nAI Industry Report\nThe State of AI in Venue & Event Management – Q1 2026 research\nProducts\nMomentus Enterprise\nThe #1 Venue and Event Management Platform for Convention Centers , Corporate and University Campuses\nMomentus Elite\nThe #1 Venue and Event Management Platform for Stadiums & Arenas , Performing Arts Centers and Conference Centers\nMAX for Sales\nAI for venue sales, built into Momentus, to speed up lead response, availability checks, and proposals\nMomentus WeTrack\nRisk & Incident Management, Operations and Sustainability Tracking\nMomentus Registration"
+    ]
+   },
+   {
+    "url": "https://pricingsaas.com/companies/gomomentus",
+    "title": "Momentus Technologies Pricing Plans & History (2026) — PricingSaaS",
+    "excerpts": [
+     "← All companies\nMomentus Technologies logo\n\nMomentus Technologies Pricing Plans & History (2026)\n\nBusiness Operations\nWeldon Spring, Missouri-based venue and event management software company founded 1985 (formerly Ungerboeck). Private. Serves convention centers, stadiums, higher education and arts venues with booking, event planning…\nEmployees\n101-1000\nWebsite\nVisit\n\nAbout Momentus Technologies pricing\n\nMomentus Technologies, a Business Operations product, is tracked by PricingSaaS for every pricing change, plan update, and packaging shift. Momentus Technologies currently offers 6 pricing plans and 5 add-ons. Below you'll find the current Momentus Technologies pricing plans for 2026, recent pricing history, and answers to common questions about how Momentus Technologies prices its product.\n\nMomentus Technologies Pricing Plans\n\nElite Premier Plus\n\nPricing not disclosed\n\nElite Pro\n\nPricing not disclosed\n\nElite Premier\n\nPricing not disclosed\n\nEnterprise Core\n\nPricing not disclosed\n\nEnterprise Pro\n\nPricing not disclosed\n\nEnterprise Premier\n\nPricing not disclosed\n\nAdd-ons\n\nBooking Bundle\n\nPricing not disclosed\n\nRegistration Bundle\n\nPricing not disclosed\n\nSelf Service Bundle\n\nPricing not disclosed\n\nExhibitor Management Bundle\n\nPricing not disclosed\n\nMomentus Connect API Bundle\n\nPricing not disclosed\n6 plans 5 add-ons Live pricing page\n\nPricing history for Momentus Technologies\n\nQ1 2026\nQ4 2025\nQ3 2025\nSee full pricing history\n\nFrequently asked questions about Momentus Technologies pricing\n\nHow much does Momentus Technologies cost in 2026? +\nMomentus Technologies publishes its current pricing tiers on its pricing page. PricingSaaS tracks every plan, price point, and add-on so you can see the latest Momentus Technologies pricing at a glance, plus how it has changed over time. When did Momentus Technologies last change its pricing? +\nPricingSaaS monitors Momentus Technologies's pricing page continuously. Sign in to PricingSaaS Pulse to see the full pricing history and get alerts whenever Momentus Technologies updates plans, prices, or packaging. Does Momentus Technologies offer a free plan or trial? +\nFree plans, trials, and freemium tiers (when offered) are listed in the plan grid above."
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/enterprise-event-management-software",
+    "title": "All-In-One Event Management Software | Momentus",
+    "excerpts": [
+     "How Much Does Event Management Software Typically Cost?\n\nThere is no single price for event management software. Costs vary based on the size of your organization, the features you need, and how often you run events.\nPricing is usually influenced by:\n* Team size and event volume\n* Features like automation, integrations, and mobile access\n* Number of events, attendees, or users\n* Level of onboarding and customer support\nSmaller teams that host occasional events may find affordable entry level plans, while larger organizations with more complex needs typically invest in customized solutions.\nThe best way to understand pricing is to start by defining your requirements, then compare options to find a solution that fits both your budget and your long term goals."
+    ]
+   },
+   {
+    "url": "https://gomomentus.com/ai",
+    "title": "MomentusMAX | AI-Powered Venue and Event Management",
+    "excerpts": [
+     "What is MomentusMAX?\n\nMomentusMAX is a suite of AI-powered capabilities built into the Momentus platform, grounded in 20+ years of venue and event data. It delivers instant answers, real-time insights, and automated workflows designed to amplify your team’s expertise.\n‍\nEvery Momentus Enterprise customer can experience MomentusMAX today. Ask Mo Support — which provides step-by-step platform guidance in plain language — is included for all Enterprise users at no additional cost.\n‍\nAdditional MomentusMAX capabilities are available by migrating to an Enterprise Pro or Premier package:\n‍\nAsk Mo Data — Ask revenue, pacing, and utilization questions in plain language and get answers with interactive charts and written summaries."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b08207145896f431fba9ec25b2640a2a"
+ }
+}

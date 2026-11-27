@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Incorta",
+  "website": "https://incorta.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Incorta",
+   "website": "https://incorta.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.513,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.8020883190664272
+   }
+  },
+  "usage": {
+   "input_tokens": 2686,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://marketplace.microsoft.com/en-us/marketplace/apps/incorta.incorta_direct_data_platform?tab=PlansAndPrice",
+    "title": "INCORTA OPEN DATA DELIVERY PLATFORM",
+    "excerpts": [
+     "INCORTA OPEN DATA DELIVERY PLATFORM\n\nby Incorta\n\nSaaS\nAzure benefit eligible\n 4.6 (58ratings)\nStarting at $4,166.67/1-month\nGet it now\nOverview Plans + Pricing Ratings + reviews Details + support\nPlan\nDescription\nPrice/payment options\nBilling term\nSubtotal\nIncorta Workbench for Workday Get it now\nSpecific to Workday customers. Includes 1 Production Environment and 1 Development Environment, 64 GB RAM, 1 Data Application. Limited to 10 users and Delivering of data to Workday Products\n$4,166.67/1-month\n$50,000.00/1-year\n$100,000.00/one-time payment\n$150,000.00/one-time payment\n1-month subscription\n1-year subscription\n2-year subscription\n3-year subscription\n$4,166.67\n$50,000.00\n$100,000.00\n$150,000.00\n\n...\n\nEntitlements for Incorta Standard Configuration: 1 Production and 1 Development environment authorized to run on max of 64 GB RAM\n$11,250.00/1-month\n$135,000.00/1-year\n$270,000.00/one-time payment\n$405,000.00/one-time payment"
+    ]
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/product/saas/incorta.incorta_direct_data_platform?tab=overview",
+    "title": "INCORTA OPEN DATA DELIVERY PLATFORM",
+    "excerpts": [
+     "Microsoft separator Marketplace\nProducts \n\n\n\nSign in \n All Products  Categories  Industries  Partners \nProducts\nINCORTA OPEN DATA DELIVERY PLATFORM\nINCORTA OPEN DATA DELIVERY PLATFORM image\n\nINCORTA OPEN DATA DELIVERY PLATFORM\n\nby Incorta\n\nSaaS\n 4.6 (58ratings)\nStarting at $4,166.67/month\nGet it now\nOverview Plans + Pricing Ratings + reviews Details + support\n\nAn open data delivery platform for data ingest, inquiry, and insight.\n\nIncorta is an open data delivery platform. Incorta uses smart lakehouse technology to give users the ability to extract data simultaneously from many ERP systems and sources, refresh data incrementally and deliver that data to cloud storage, cloud warehouse, or any other business application required.\nIncorta uses a proprietary analytics engine to ingest, model, map, and deliver data anywhere your business requires it for reporting and analytics."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-i23dq7nm2d74g",
+    "title": "AWS Marketplace: INCORTA OPEN DATA DELIVERY PLATFORM",
+    "excerpts": [
+     "This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nINCORTA OPEN DATA DELIVERY PLATFORM\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor. This entitles you to a specified quantity of use for the contract duration.\n\n...\n\nUse the AWS Pricing Calculator to estimate your infrastructure costs.\n* 1-month contract\n* 12-month contract - save up to 92%\n\n1-month contract (2)\n\nInfo\n* Dimension | Description | Cost/month\n* Incorta Open Data Delivery Platform - Standard | 1 Prod and 1 Dev Environment, and starting at auth 64 GB RAM, 8vCPUs | $0.001\n* Incorta Open Data Delivery Platform - Enterprise | 3 Environments, Incorta Data Apps + Premium Support. Contact Us | $0.001\n\nVendor refund policy\n\nnone\n\nHow can we make this page better?"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-4vnhp7q2eyppg",
+    "title": "Incorta Open Data Delivery Platform | AWS Marketplace",
+    "excerpts": [
+     "Incorta is the first and only unified data analytics platform that enables real-time analysis of live, detailed data across all systems of record without the need for complex ETL processes.\n\n...\n\nThis program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nIncorta Open Data Delivery Platform\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor.\n\n...\n\n* Incorta Standard | Prod and Dev Environment, and starting at auth 64 GB RAM, 8vCPUs | $11,250.00\n* Incorta Premium | Prod and Dev Environment, with CoPilot features. Auth 64 RAM, 8vCPUs | $14,750.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nYou buy this platform on a contract basis, priced by gigabytes of RAM. Two options are available. Incorta Standard (GB) covers both production and development environments, starting at an authorized level of 64 GB RAM and 8 vCPUs."
+    ]
+   },
+   {
+    "url": "https://docs.incorta.com/5.1/faqs-product",
+    "title": "FAQs → Product",
+    "excerpts": [
+     "Incorta logo\nDocumentation\nRESOURCES\nSTART FOR FREE\n\nFAQs → Product\n\n General\n\n What is Incorta?\n\nIncorta is the only Direct Data Platform™ that provides a true self-service data analytics experience.\n\n...\n\nIncorta gives users fast query performance by leveraging Direct Data Mapping with an in-memory, columnar analytics engine that is fast, memory efficient, and easy to operate.\n\n Data Sources\n\n How does Incorta support native connectivity to cloud and on-premises enterprise applications?\n\nIncorta has a series of pre-built connectors for business data sources. The available connectors are listed below. In addition, because Incorta allows for custom JDBC drivers and custom connectors in the platform, the ability to support customer data sources goes beyond what is available in the application."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/product/apps",
+    "title": "AI Applications",
+    "excerpts": [
+     "Salesforce SAP S/4HANA SAP BW Kinaxis See the demo Product Recall and Cost Analysis Workbench demo video thumbnail Supply Chain ### Product Recall and Cost Analysis Workbench Trace a defective component through every job and finished lot, then see inventory exposure, value at risk and a clear risk score.\n\n...\n\nOracle ERP Cloud SAP Payables See the demo\n\nProduction-ready AI, built on data you can trust\n\nWorkday Adaptive Data Foundation app screenshot\n\nRun on live, transaction-level data\n\nEvery app reads source-level data straight from your systems of record and refreshes continuously, so forecasts, investigations and exceptions reflect what is happening in the business now, not last period’s snapshot.\nSee it in Workday Adaptive Data Foundation\nInvoice Matching Workbench app screenshot\n\nAct, not just analyze\n\nAI apps close the loop.\n\n...\n\nThe featured apps connect to systems including Workday Adaptive Planning, Oracle ERP Cloud and Oracle manufacturing, SAP S/4HANA, SAP BW and SAP Payables, Salesforce and Kinaxis, through Incorta’s prebuilt connectors."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/press-releases/incorta-intelligence-moves-enterprise-analytics-from-dashboards-to-decisions",
+    "title": "Incorta Intelligence Moves Enterprise Analytics From Dashboards to Decisions | Press Release | Incorta",
+    "excerpts": [
+     "FOSTER CITY, Calif., June 30, 2026 — Incorta, the pioneering open data delivery platform, today announced the general availability of Incorta Intelligence, a unified decision intelligence platform\n\n...\n\nbusiness users analyze data, build applications, automate processes, and take action directly within a governed environment—without relying on IT resources, exporting data to spreadsheets, or incurring unpredictable AI costs.\n\n...\n\nIncorta Intelligence represents the next evolution: decision intelligence, where business users can analyze data, generate AI-powered applications, automate workflows, and execute decisions from a single governed environment. Rather than stopping at insights, organizations can operationalize decisions directly where their data lives.\n\n...\n\nAvailability\n\nIncorta Intelligence, including Incorta Builder and Incorta Smart Agent, is generally available beginning June 30, 2026."
+    ]
+   },
+   {
+    "url": "https://console.cloud.google.com/marketplace/product/incorta/incorta-direct-data-platform",
+    "title": "INCORTA OPEN DATA DELIVERY PLATFORM – Marketplace – Google Cloud console",
+    "excerpts": [
+     "Learn more # INCORTA OPEN DATA DELIVERY PLATFORM\n\nIncorta, Inc.\nSecure, real-time access to 100% of your Oracle data in Google Cloud Overview Pricing Documentation Support\n\nOverview\n\nIncorta delivers high-powered operational analytics with unlimited access to 100% of your business application and enterprise data at speed and scale in the cloud. By directly mapping to data sources, Incorta eliminates the need for time-consuming data transformation, reshaping, and aggregation required by other platforms, speeding time to insight.\n\n...\n\nNo matter how much data you have or how many datasets you want to combine, you can deliver the data that business stakeholders need in seconds vs.\n\n...\n\n* Contact the vendor for their custom prices and Terms of Service for this product. We’re currently using USD to calculate costs, which can be changed in the billing setup."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/platform/incortaone",
+    "title": "IncortaOne with Incorta Analytics Platform | Incorta",
+    "excerpts": [
+     "IncortaOne\n\nIncortaOne is our first freemium version of Incorta’s end-to-end platform which gives non-technical users easy access to transaction level data from all operational source systems.\n\n...\n\nTransaction level detail\nAccess to operational data details contained within ERP, CRM, manufacturing, and other systems. This information is a digital twin of the data source information, down to the smallest detail, accessed from any report or dashboard using Incorta or leading BI tools.\nOne view for all data\nIncorta directly connects to all operational and enterprise data source systems sources while automating and simplifying the data modeling process to give you access to all of your data in one view.\nRefreshed data in minutes\nIncorta ingests data directly from the source reducing the time between data refreshes and increasing the data modeling query times from hours to seconds."
+    ]
+   },
+   {
+    "url": "https://incorta.com/platform",
+    "title": "Platform | Incorta",
+    "excerpts": [
+     "All Resources Incorta Blog Press Releases Demo Center Customers On Demand Webinars\nCompany\nCompany\nAbout Us Leadership Contact Us Legal\nLogin Try Incorta\nOVERVIEW\n\nThe Incorta Platform\n\nConnect your systems, understand your data, and put it to work across your business - all on one powerful platform.\nTry it for free Explore the demo center\n\nConnect. Understand. Act.\n\nIncorta is the best data foundation for AI and decision-making. Powered by Direct Data Mapping™ , it connects directly to your source systems in real time, with no waiting and no complex, expensive data work. It automatically enriches your data with business context and lets you act on what you learn across your entire organization, without the pipelines, delays, or complexity that typically slow decisions down.\n\n...\n\n‍ - Live digital twin of your entire operation - Entity relationships mapped across every source - Structured and unstructured data unified - Near-real-time insights at enterprise scale"
+    ]
+   }
+  ],
+  "decision_id": "decisions_54ef0521296f618f79e4f5446222a63b"
+ }
+}

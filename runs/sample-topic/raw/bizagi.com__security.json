@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Bizagi",
+  "website": "https://bizagi.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bizagi",
+   "website": "https://bizagi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.568,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.24781992909426986
+   }
+  },
+  "usage": {
+   "input_tokens": 4142,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.bizagi.com/en/platform/compliance",
+    "title": "Compliance | Bizagi",
+    "excerpts": [
+     "Compliance\n\nSimplify compliance with Bizagi\n\nBizagi cloud makes it easy to maintain compliance with increasingly demanding local and global regulations.\n\nISO-27001-logo.png\n\nISO 27001\n\nBizagi is ISO/IEC 27001:2022 certified. Bizagi's information security Management System (ISMS) is based on ISO/IEC 27001:2022 standard.\nFedRAMP logo\n\nFedRAMP\n\nBizagi Cloud for US Government is compliant with the Federal Risk and Authorization Management Program (FedRAMP) at the Moderate Level. Details can be found on the FedRAMP Marketplace.\n\nIndependent reviews have concluded that Bizagi Cloud meets the requirements of the HIPAA/HITECH regulations.\n\nHIPAA\n\nIndependent reviews have concluded that Bizagi Cloud meets the requirements of the HIPAA/HITECH regulations.\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data.\n\nGDPR\n\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data. For more information please refer to GDPR compliance with Bizagi.\n\nISO-27001-logo.png\n\nAnnual Transparency Report\n\nBizagi's Annual Transparency Report provides details of all government requests for customer data.\n\nTrust Center\n\nOverview\n\nRead more\n\nSecurity\n\nRead more\n\nAvailability\n\nRead more\nCopyright © 2026 - Bizagi | Terms of Use | Privacy Policy | Sitemap"
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/docs/en/security_controls.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Cloud Platform > Security > Security and compliance > Security controls\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Security Controls\n\n|<< Click to Display Table of Contents >>\nNavigation: Bizagi Cloud Platform > Security > Security and compliance >\n\nSecurity Controls |   |\n\n| --- | --- |\nOverview\nBizagi implements security controls and measures for data integrity, confidentiality and availability aligned to leading information security standards and frameworks such as ISO 27001, NIST and FedRAMP.\nThe security controls in place are listed below:\n• Access Controls and Authentication\n• Audit and Accountability\n• Business Continuity and Operational Resilience\n• Change Control and Configuration Management\n• Data Security\n• Incident Response\n• Logging and Continuous Monitoring\n• Physical Security\n• Secure Software Development process & Azure Services security\n• Regulatory compliance\n• Risk Assessment and vulnerability management\n• Workforce Security\nPlease note that the above list is not exhaustive.\n\n...\n\nAudit and Accountability\n\nBizagi has an Audit Management process that serves to consolidate all audit mechanisms such as audit planning, risk analysis, security control assessment, remediation schedules, report generation, and review of past reports and supporting evidence.\nBizagi's Audit Management process allows us to verify compliance with relevant standards, regulations, legal/contractual, and statutory requirements.\nBizagi performs internal and external audits on a yearly basis.\n\nBusiness Continuity and Operational Resilience\n\n...\n\nPhysical security\n\nBizagi Automation Service relies on Microsoft Azure as its cloud provider. The Azure infrastructure is designed to meet a broad set of international and industry-specific compliance standards and regulations, including ISO/IEC 27017, SOC 1 and SOC 2, PCI/DSS, NIST-800-171, FedRAMP, HIPAA/HITECH, and EU Model clauses, among others. see Azure facilities, premises, and physical security .\n\n...\n\nRegulatory compliance\n\nBizagi is built for enterprise security, standards and scalability, ensuring that your process applications meet your needs and the stringent requirements of global regulators.\nBizagi is FedRAMP Authorized, ISO:27001:2013 certified, HIPAA compliant, and GDPR compliant. See Trust Center .\n\nRisk Assessment and vulnerability management\n\nBizagi acknowledges the importance of risk and vulnerability analysis and management functions. Bizagi follows a Risk management methodology. This methodology establishes guidelines for information security and privacy risk analysis and management."
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/platform/security",
+    "title": "Security | Bizagi",
+    "excerpts": [
+     "Forrester Wave [Catch up on the latest features for business transformation](bizagi.com/en/bizagi-pulse/video-library)\nSign in Contact us\nDE EN ES PT\n\nSecurity\n\nSafeguard your data with Bizagi\n\nBizagi cloud’s security features comply with the latest industry standards for data security and privacy.\n\nSecurity Controls\n\nAlign to leading information security standards and frameworks such as ISO 27001, NIST and FedRAMP.\n* Access Controls and Authentication\n* Audit and Accountability\n* Contingency Planning\n* Incident Response\n* Workforce Security\n* Physical Security\n* Risk Assessment and vulnerability management\n* Secure Software Development process\n* Systems Communication Protection\n* Regulatory compliance\n\nIdentification and Authentication\n\nEnterprise security features enable you to manage access.\n* SAML, OAUTH, LDAP\n* Login and password management features, compliant with different security frameworks\n* Virtual Private Network (VPN) for integration purposes in Automation Services\n* Segregation of duties role-based, delegated administration platform security\n* Two-factor authentication\n\nSecure Architecture & Features\n\n...\n\n* File integrity monitoring\n* PaaS based architecture\n\nContinuous Monitoring\n\nCloud Services are continuously monitored.\n* Security monitoring for advanced threats\n* Performance and health\n* Service level agreements\n* Uptime/availability\n\nDefense-in-depth protection\n\nMultiple layers of security which apply defense-in-depth security strategy to the global infrastructure.\n\n...\n\nEncryption and data isolation\n\nStrong encryption technologies in data transit and at rest.\n* Transport Layer Security (TLS) for end-user connections\n* Customer data backups are encrypted\n* Secure connection channels with customer data sources\n\nVulnerability testing\n\nBizagi contracts an independent expert security firm to perform tests on Bizagi Cloud Services.\n* Vulnerability scanning and source code review\n* Internal and external penetration testing\n* Customers are notified about critical vulnerabilities and remediation actions are taken\n\nWorkforce Security\n\nIntegration with multiple identity providers.\n* Formal screening process that includes appropriate levels of background check\n* Extensive information security and privacy training\n* Continuous training on industry best practices\n\nSecurity incident management\n\nBizagi takes security seriously. We encourage our community to report security vulnerabilities and security incidents to Bizagi."
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/platform/en/regulatory_compliance.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Cloud Platform > Security > Regulatory compliance\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Regulatory compliance\n\n|<< Click to Display Table of Contents >>\nNavigation: Bizagi Cloud Platform > Security >\n\nRegulatory compliance |   |\n\n| --- | --- |\nCompliance\nBizagi Cloud Platform introduces a cloud-centric architecture which leverages the best services and techniques to offer a secure reliable and high-performance cloud environment.\nMicrosoft Azure has been widely recognized for its compliance with different local and global standards and regulations, including ISO/IEC 27017, SOC 1 and SOC 2, PCI/DSS, NIST-800-171, FedRAMP, HIPPA/HITECH, and EU Model clauses.\nISO 27001\nISO 27001 is recognized worldwide as one of the premier international information security management standards.\nBizagi's security policies and procedures are based on this standard, while also considering applicable addenda to address cloud privacy.\nFedRAMP\nBizagi Cloud for US Government is compliant with the Federal Risk and Authorization Management Program (FedRAMP) at the Moderate Level. Details can be found on the FedRAMP Marketplace .\nHIPAA\nIndependent reviews have concluded that Bizagi Cloud Platform meets the requirements of the HIPAA/HITECH regulations.\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data.\nGDPR\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data.\nFor more information please refer to:\n• GDPR compliance in Bizagi in Bizagi Portals\nLast Updated 9/17/2025 3:04:40 PM"
+    ]
+   },
+   {
+    "url": "https://portal.bizagi.com/bpm-suite/en/regulatory_compliance.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Studio Collaboration Services > Security and compliance > Regulatory compliance\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Regulatory compliance\n\n|<< Click to Display Table of Contents >>\nNavigation: Bizagi Studio Collaboration Services > Security and compliance >\n\nRegulatory compliance |   |\n\n| --- | --- |\nCompliance\nStudio Collaboration Services is powered by Microsoft Azure and managed by Bizagi. It introduces a cloud-centric architecture which leverages the best services and techniques to offer a secure reliable and high-performance cloud environment.\nMicrosoft Azure has been widely recognized for its compliance with different local and global standards and regulations, including ISO/IEC 27017 , SOC 1 and SOC 2 , PCI/DSS , NIST-800-171 , FedRamp , HIPPA/HITECH , and EU Model clauses.\nISO 27001\nISO 27001 is recognized worldwide as one of the premier international information security management standards.\nBizagi's security policies and procedures are based on this standard, while also considering applicable addenda to address cloud privacy.\nFedRAMP\nBizagi Cloud for US Government is compliant with the Federal Risk and Authorization Management Program (FedRAMP) at the Moderate Level. Details can be found on the FedRAMP Marketplace .\nHIPAA\nIndependent reviews have concluded that Bizagi Cloud meets the requirements of the HIPAA/HITECH regulations.\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data.\nGDPR\nBizagi is committed to providing the features to achieve GDPR compliance and enforce privacy and protection of personal data.\nFor more information please refer to:\n• GDPR compliance in Bizagi Portals\n• GDPR compliance in the Work Portal"
+    ]
+   },
+   {
+    "url": "https://portal.bizagi.com/Studio/11.2.5/security_controls.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Studio Collaboration Services > Security and compliance > Security controls\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Security controls\n\n|<< Click to Display Table of Contents >>\nNavigation: Bizagi Studio Collaboration Services > Security and compliance >\n\nSecurity controls |   |\n\n| --- | --- |\nOverview\nBizagi implements security controls and measures for data integrity, confidentiality and availability aligned to leading information security standards and frameworks such as ISO 27001, NIST and FedRAMP.\nThe security controls in place are listed below:\n• Access Controls and Authentication\n• Audit and Accountability\n• Business Continuity and Operational Resilience\n• Change Control and Configuration Management\n• Data Security\n• Incident Response\n• Logging and Continuous Monitoring\n• Physical Security\n• Secure Software Development process\n• Regulatory compliance\n• Risk Assessment and vulnerability management\n• Workforce Security\nPlease note that the above list is not exhaustive.\n\n...\n\nAudit and Accountability\nBizagi has an Audit Management process that serves to consolidate all audit mechanisms such as audit planning, risk analysis, security control assessment, remediation schedules, report generation, and review of past reports and supporting evidence.\nBizagi's Audit Management process allows us to verify compliance with relevant standards, regulations, legal/contractual, and statutory requirements.\nBizagi performs internal and external audits on a yearly basis.\nBusiness Continuity and Operational Resilience\nBizagi enforces business continuity management and operational resilience policies and procedures.\n\n...\n\nlogs maintained within an application are backed-up consistently with the information backup policies and data recovery processes to ensure that the information is readily available in the manner required.\nPhysical security\nBizagi Automation Service relies on Microsoft Azure as its cloud provider. The Azure infrastructure is designed to meet a broad set of international and industry-specific compliance standards and regulations, including ISO/IEC 27017, SOC 1 and SOC 2, PCI/DSS, NIST-800-171, FedRamp, HIPAA/HITECH, and EU Model clauses, among others. see Azure facilities, premises, and physical security .\nSecure Software Development process\nBizagi implements a software development cycle that enforces industry-standard high security controls, to enable the Bizagi system (and whole service) to successfully counter potential hacking and mitigate overall security risks.\n\n...\n\nRegulatory compliance\nBizagi is built for enterprise security, standards and scalability, ensuring that your process applications meet your needs and the stringent requirements of global regulators.\nBizagi is FedRamp Authorized, ISO:27001:2013 certified, HIPAA compliant, and GDPR compliant. See Trust Center .\nRisk Assessment and vulnerability management\nBizagi acknowledges the importance of risk and vulnerability analysis and management functions. Bizagi follows a Risk management methodology. This methodology establishes guidelines for information security and privacy risk analysis and management."
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/docs/en/cloud_platform_security.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Cloud Platform > Security\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Bizagi Studio Cloud Services\nStudio Cloud Services provides a collaborative environment in which you and your coworkers can work on the same project at the same time. If you have several processes in your project, you might need to restrict access to some resources to prevent other users from modifying objects that will affect other processes.\nSee: Defining Bizagi Studio security\nBizagi Automation Service\nThere are many levels at which you can configure the information your users have access to.\nSee: Managing Access to Information\nSecurity controls\nBizagi implements security controls and measures for data integrity, confidentiality and availability aligned to leading information security standards and frameworks such as ISO 27001, NIST and FedRAMP.\n\n...\n\n• Reliability is designed for all underlying services of the Bizagi Cloud Platform and is especially enforced through a highly available storage layer.\n• Bizagi provides Disaster Recovery (DR) services to increase the dependability of Automation Service.\nRegulatory compliance\nBizagi is compliant with global regulations.\n• Bizagi is HIPAA compliant.\n• Bizagi is GDPR compliant.\n• Bizagi is FedRAMP authorized.\n• Bizagi is ISO 27001 certified.\nLast Updated 2/17/2026 12:17:00 PM"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/platform/trust",
+    "title": "Trust Center - Trust, Compliance and Performance | Bizagi",
+    "excerpts": [
+     "Forrester Wave [Catch up on the latest features for business transformation](bizagi.com/en/bizagi-pulse/video-library)\nSign in Contact us\nDE EN ES PT\n\nTrust Center\n\nTrust. Compliance. Performance\n\nBizagi is built for enterprise security, standards and scalability, ensuring that your process applications meet your needs and the stringent requirements of global regulators. That’s why Bizagi is used by banks, government agencies and in every other industry across the globe.\n\nSecurity\n\nBizagi cloud’s security features comply with the latest industry standards for data security and privacy.\nView more\n\nCompliance\n\nBizagi cloud makes it easy to maintain compliance with increasingly demanding local and global regulations.\nView more\n\nAvailability\n\nBizagi cloud enables users to access applications whenever they need to from wherever they are, even during maintenance and service upgrades.\nView more\n\nPrivacy Policy\n\nView Bizagi’s privacy practices in relation to the use of the Bizagi websites and the related applications, services, training classes, eBooks, and programs offered by Bizagi.\nRead\n\nESG Policies\n\nFind documents outlining our dedication to governance, transparency, and accountability.\nVisit ESG hub\n\nAI Hub\n\nFind documents outlining our dedication to governance, privacy and security for AI initiatives.\nVisit AI Hub\n\nMicrosoft Certification\n\nMicrosoft recognizes Bizagi as a Financial Services AI Certified Software.\nCopyright © 2026 - Bizagi | Terms of Use | Privacy Policy | Sitemap"
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/platform/en/security_and_compliance.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tBizagi Cloud Platform > Security > Security and compliance\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Security and compliance\n\n|<< Click to Display Table of Contents >>\nNavigation: Bizagi Cloud Platform > Security >\n\nSecurity and compliance |   |\n\n| --- | --- |\nOverview\nAs businesses are increasingly interested in shifting their operations toward the cloud, security and compliance requirements have become more demanding and critical.\nThis chapter describes how Bizagi Cloud Platform implements governance and security requirements so that data privacy, and overall system security are not a concern for customers wanting to use Bizagi Cloud Platform.\nFurthermore, Bizagi Cloud Platform has been designed with security as its top priority.\nCloud_Security\nSecurity, our first priority\nBizagi Cloud Platform has been designed with security as its top priority. By using technologies and controls that enable an isolated environment for each customer, Bizagi Cloud Platform delivers a virtual private cloud where customer data is not shared.\n\n...\n\n• Constant monitoring of the service as a whole and staff who receive alerts about anomalies.\nPlease note that the above list is not exhaustive.\nSecurity in maintenance\nBizagi maintains a secure service and environment which includes ensuring the timely application of patches, fixes and updates to services and underlying infrastructure so that Bizagi Cloud Platform as a whole remains secure from vulnerabilities.\nLast Updated 8/16/2023 9:20:59 AM"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/privacy-policy",
+    "title": "Privacy Policy | Bizagi",
+    "excerpts": [
+     "12. Security\nThe security of your Data is a priority for Bizagi. We maintain a comprehensive information security program aligned with internationally recognized standards, including ISO/IEC 27001, to protect your data from loss, misuse, unauthorized access, disclosure, alteration, or destruction.\nBizagi implements a combination of physical, administrative, and technical safeguards designed to ensure the confidentiality, integrity, and availability of personal information.\nIn the event that your personal information is acquired—or reasonably believed to have been acquired—by an unauthorized party, and if applicable law requires notification, Bizagi will notify you by e-mail or mail.\n\n...\n\n20. Contact Us\nQuestions regarding this Privacy Policy or the information practices of Bizagi’s Websites and Services should be directed to privacy@bizagi.com .\nData Protecction Officer:\nSymmetry Solutions Ltd, Building 11, The Tara, 15 Tara St, Dublin, D02 RY83, Ireland\nV.4.0 April 2025.\nCopyright © 2026 - Bizagi | Terms of Use | Privacy Policy | Sitemap"
+    ]
+   }
+  ],
+  "decision_id": "decisions_3ca973ba55f4414c0a4bd6148c13f3b3"
+ }
+}

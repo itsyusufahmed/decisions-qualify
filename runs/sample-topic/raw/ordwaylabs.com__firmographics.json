@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Ordway",
+  "website": "https://ordwaylabs.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Ordway",
+   "website": "https://ordwaylabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.466,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9942746300901348,
+     "canada": 0.000376846017967691,
+     "united_kingdom": 0.000290391466695762,
+     "germany": 0.00018940507202787224,
+     "france": 0.00010563209297133948,
+     "netherlands": 0.00010790025532370412,
+     "israel": 0.0007030658082244819,
+     "india": 0.0020323154141396447,
+     "australia": 7.422112819060899e-05,
+     "singapore": 9.893578826540652e-05,
+     "other": 0.00033584075283649004,
+     "unknown": 0.0014108161132222435
+    },
+    "confidence": 0.9937541419165107
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.02025068877685413,
+     "51_200": 0.9550316544641715,
+     "201_1000": 0.0003529883442146262,
+     "1001_plus": 0.00026398755750433396,
+     "unknown": 0.024100680857255353
+    },
+    "confidence": 0.9437895680802144
+   }
+  },
+  "usage": {
+   "input_tokens": 2909,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/ordway",
+    "title": "Ordway - Billing and Revenue Automation | LinkedIn",
+    "excerpts": [
+     "Software Development\n\nWashington, District of Columbia 4,321 followers\n\nThe finance platform for innovative business models\n\nFollow\n* View all 62 employees\n* Report this company\n\nAbout us\n\nOrdway is a high-growth SaaS company based in Washington DC. We offer a suite of financial software applications that provide subscription billing, accounts receivable, revenue recognition and business KPI reporting. Ordway works with many of the world's most innovative companies to help them implement innovative pricing strategies and contract structures.\nWebsite https://ordwaylabs.com\nExternal link for Ordway - Billing and Revenue Automation\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Washington, District of Columbia\nType Privately Held\nFounded 2018\nSpecialties billing, invoicing, SaaS, payments and collections, finance, revenue recognition, saas metrics, ARR reporting, and accounts receivable\n\nLocations\n\n* Primary\n1707 L St NW\nSuite 850"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/11682218",
+    "title": "Ordway - Billing and Revenue Automation | LinkedIn",
+    "excerpts": [
+     "Ordway - Billing and Revenue Automation’s cover photo\n\nOrdway - Billing and Revenue Automation\n\nSoftware Development\n\nWashington, District of Columbia 4,304 followers\n\nThe finance platform for innovative business models\n\nFollow\n* View all 64 employees\n* Report this company\n\nAbout us\n\nOrdway is a high-growth SaaS company based in Washington DC. We offer a suite of financial software applications that provide subscription billing, accounts receivable, revenue recognition and business KPI reporting.\n\n...\n\nWebsite https://ordwaylabs.com\nExternal link for Ordway - Billing and Revenue Automation\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Washington, District of Columbia\nType Privately Held\nFounded 2018\nSpecialties billing, invoicing, SaaS, payments and collections, finance, revenue recognition, saas metrics, ARR reporting, and accounts receivable\n\nLocations"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/ordway-washington-dc-us/employees",
+    "title": "Ordway Employees, Leadership and Locations - aVenture Research",
+    "excerpts": [
+     "UpdatedNov 2, 2026\n<Ordway logo>\n\nOrdway\n\nOrdway Labs, Inc.: A SaaS company providing efficient billing, finance, and automated invoicing solutions.\n* Employees\n* 51\nwebsite crunchbase\nfacebook\nlinkedin\ntwitter\nwellfound\n* Founded\n* 2018\n* HQ\n* Washington, DC, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=0e75f29ef64f)United States\nCurrent Employees\n51\n\nLeadership\n\n<Sameer Gulati> Sameer Gulati Founder & CEO / Founder Sameer Gulati LinkedIn\nC-SuiteManagementWashington, DC, US\n\nAddresses & Locations\n\nLoading map...\n\nContact Information\n\nLocations\nSelect Location\nWashington, DC\nAddress HQ\n1707 L Street NW\nSuite 850\nWashington, DC, 20036\nUSUnited States\nWebsite\nordwaylabs.com\n\n...\n\n-dc-us/employees\",\"name\":\"Ordway Employees, Leadership and Locations - aVenture Research\",\"description\":\"Staff, leadership, and office locations for Ordway headquartered in Washington, DC,"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/229943-62",
+    "title": "Ordway 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2018\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 61\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Latest Deal Amount\n\n* $20M\n\n* Investors\n\n* 6\n\nOrdway General Information\n\nDescription\n\nDeveloper of a billing and revenue automation platform designed to help businesses in the management of billing and finance operations.\n\n...\n\nintegration with a payment gateway, enabling clients to eliminate the need and risks associated with error-prone spreadsheets for creating invoices and running leaner finance organizations.\n\nContact Information\n\nWebsite"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/ordway-labs",
+    "title": "Ordway Labs — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Ordway Labs\n\nRequest full access →\nBilling and revenue automation platform\nWashington DC, United States Founded 2018 Fintech\n\nAbout Ordway Labs\n\n...\n\nThe business model of Ordway Labs revolves around offering software-as-a-service (SaaS) solutions. Clients subscribe to Ordway's platform, paying a recurring fee for access to its suite of tools.\n\n...\n\nOrdway makes money by charging these subscription fees, which can vary based on the size of the client and the complexity of their billing needs.\n\n...\n\nIn summary, Ordway Labs is revolutionizing the way businesses handle billing and subscription management by providing automated, efficient, and scalable solutions. Their software not only saves time but also improves accuracy and financial reporting, making it an invaluable tool for modern businesses.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 59\nOpen positions 5\nDealroom signal 84.9 /100\nIndustry Fintech"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/ordway_labs",
+    "title": "Ordway Labs company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Billing and revenue automation platform.\nHQ location\nWashington DC, United States\nWebsite\nordwaylabs.com\nLaunch date\n2018\nEmployees\n51-200people\nEnterprise value\n$40—60m\nJobs\nView job openings\nhttps://twitter.com/ordwaylabs https://www.linkedin.com/company/ordway/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* fintech\n* financial management solutions\n* accounting\n* invoicing\nOverview Similar companies People\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Jun 2018 | * Founder Collective\n* Lerer Hippeau\n* Middleland Capital\n\n...\n\nOrdway provides billing and revenue management software for businesses with subscription and usage-based pricing. Its suite combines invoicing, payment collection, accounts receivable, revenue recognition and SaaS metrics reporting."
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/ai-llm/",
+    "title": "Ordway | AI & LLM Machine-Readable Context for Quote-to-Cash Automation",
+    "excerpts": [
+     "Ordway at Glance\n\n* Company | Ordway\n* Legal name | Ordway Labs, Inc.\n* Founded | 2018\n* Founder and CEO | Sameer Gulati\n* Industry | Financial technology and business software\n* Product category | Billing and revenue management\n* Primary use case | Quote-to-cash automation for recurring revenue business models with, subscription and usage-based pricing models\n* Headquarters | 3627 Ordway Street, NWWashington, DC 20016\n* Website | ordwaylabs.com\n* Application | app.ordwaylabs.com\n* API documentation | ordwaylabs.stoplight.io\n* Sales and demos | Request a demo\n* Phone | 202-602-2291\n* Email | contact@ordwaylabs.com\n\n...\n\nOrdway is an AI-powered billing and revenue management platform for companies with recurring revenue business models and subscription or usage-based pricing."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/ordway-labs",
+    "title": "Ordway Labs — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Ordway - Billing & Revenue Automation Software for SaaS Business - Ordway\nSave\nFollow\nOrdway Labs is a fintech company in Washington, United States, founded in 2018. It has raised $32.5M across 3 rounds, most recently a $20.0M Growth Equity in August 2026.\nFintech SaaS\nShare Claim or update this profile Report data issue\nHeadquarters Washington, District of Columbia\nEmployees 51–200\nFounded 2018\nBusiness Model B2B\nWebsite ordwaylabs.com\nTotal Funding $32.5M\nLast Round $20.0M Growth Equity Aug 2026\nRounds 3\n\n...\n\nOrdway is an AI-powered billing and revenue management platform for companies with recurring revenue business models and subscription or usage-based pricing.\n\n...\n\nLinkedIn X (Twitter) GitHub\n\nFunding History\n\nData from Indexed.vc · Updated September 2, 2026 · Cite\nGrowth Equity Growth Capital Round Aug 2026"
+    ]
+   },
+   {
+    "url": "https://profiles.crustdata.com/company/ordway",
+    "title": "Ordway - Billing and Revenue Automation - Headcount, Funding &…",
+    "excerpts": [
+     "ordwaylabs.com LinkedIn Twitter\nOrdway - Billing and Revenue Automation is a software development company headquartered in Washington, District of Columbia, United States. The team counts 65 people, up 25% over the last year. Ordway - Billing and Revenue Automation has a website drawing 70K monthly visits and most of the team based in IND.\nEmployees\n65\n+25.0% YoY\nFounded\n2018\nPrivately Held\nHeadquarters\nWashington\nDistrict of Columbia, USA\nMonthly visits\n70K\n-11.5% QoQ\nTop country\nIND\nMost employees\nHeadcount\n\nEmployee growth\n\nOrdway - Billing and Revenue Automation changed from ~76 employees in September 2021 to 44 by July 2024, reaching 65 by September 2026, tracked weekly in Crustdata's proprietary dataset since September 2021.\n\n...\n\nHow many employees does Ordway - Billing and Revenue Automation have?\n\nOrdway - Billing and Revenue Automation has 65 employees, with 25.0% year-over-year growth."
+    ]
+   },
+   {
+    "url": "https://ordwaylabs.com/company/overview/",
+    "title": "Meet Ordway - The finance platform for innovative business ...",
+    "excerpts": [
+     "title: \"Overview\" description: \"Meet Ordway - a subscription billing company. Learn about the company's vision, history, product suite, and leadership team.\" url: \"https://ordwaylabs.com/company/overview/\" type: \"Page\" publisher: \"Ordway\" language: \"en-US\" published: \"2022-02-10T18:51:21+00:00\" updated: \"2025-11-21T13:29:50+00:00\"\n\nOverview\n\nMeet Ordway\n\nThe finance platform for innovative business models\n\nThe Ordway Vision\n\nThe first billing system with code written in future tense\nOrdway wasn’t designed for how business was done in the past, but for how it is done today and how it will be done in the future.\nMost billing and revenue systems are designed for how pricing and contracts were structured in the 2000s and 2010s."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f3e79950439ef1524ae7f8bf56e11a26"
+ }
+}

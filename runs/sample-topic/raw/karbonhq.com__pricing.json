@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Karbon",
+  "website": "https://karbonhq.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Karbon",
+   "website": "https://karbonhq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.512,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9995878929152645
+   }
+  },
+  "usage": {
+   "input_tokens": 4871,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://karbonhq.com/pricing?rm_gid=125056109674",
+    "title": "Practice Management Plans to Suit Every Accounting Firm | Karbon",
+    "excerpts": [
+     "Practice Management Software for Accounting Firms\n\nPractice Management Plans to Suit Every Accounting Firm\n\n$34,688 saved per employee, per year for the average customer. It's no surprise Karbon is the #1-ranked accounting practice management software on G2.\n\nTeam\n\n$59/month, per user, paid annually\nOr $79/month per user, paid monthly\nThe essential workflow and collaboration tools for small accounting firms.\nIntegrated Email\nTeam Collaboration Tools\nWorkflow and To-Do Lists\nTime Tracking & Budget Reporting\nBilling\nPayments\nEngagements\nBook a Demo\nMost popular\n\nBusiness\n\n$89/month, per user, paid annually\nOr $99/month per user, paid monthly\nWorkflow automation and integrations to increase efficiency and visibility for growing practices.\nIncludes everything in Team, plus:\nAutomatic Client Reminders\nTask Automation\nIndustry Integrations\nBook a Demo\n\nEnterprise\n\nCustom Pricing\nCollaboration, security and reporting tools for large accounting firms.\nIncludes everything in Team and Business, plus:\nEnterprise Platform\nDedicated Karbon Contact\nCustomization\nUnlimited Usage Limits\nExplore Enterprise\nCurrency AUD BRL CAD EUR GBP MXN NZD USD ZAR\n\nAll Plans Include\n\nEmail Triage\nShare, assign and comment on emails across your team.\nTeam Collaboration\nCollaborate in the context of work, email, tasks and clients.\nPowerful Workflow\nAssign tasks, create work from templates, schedule jobs, and view dashboards.\nClient Management\nShared contact profiles, activity timelines, and automated client requests.\nClient Portal\nCollaborate with clients in one streamlined workflow with tasks and document sharing.\nDocument Management\nAutomatically store and organize documents against clients and jobs.\nBilling & Payments\nFlexible billing and faster payments, built into your workflow.\nEcosystem Integrations\nIntegrate with a suite of apps to streamline data and automate processes.\nEnterprise-grade Security\n24/7 support, 99.9% uptime, enterprise-grade security and regular updates.\n\nCompare Plans\n\nTeam Business Enterprise\nApp\nWeb App\nyes\nyes\nyes\niOS App\nyes\nyes\nyes\nAndroid App\nyes\nyes\nyes\nWorkflow Management\nWork Timelines More info\nyes\nyes\nyes\nWorkflow Statuses More info\n35\n50\nUnlimited\nWork Templates More info\n40\n75\nUnlimited\nWork Types More info\n30\n45\nUnlimited\nCommunication\nInbox Triage More info\nyes\nyes\nyes\nNotes On Timelines More info\nyes\nyes\nyes\nTeam Collaboration\n\n...\n\nGet started with Karbon today.\n\nBook a Demo\n4.8 G2 4.7 Capterra 4.7 Getapp\n\nFrequently Asked Questions\n\nHow does Karbon pricing work?\nKarbon offers three plans (Team, Business, Enterprise), which all include access to the essential Karbon practice management features. Additional features and functionality are included in the higher-priced plans to allow you to select the right option based on your accounting firm’s needs and budget.\nPricing is charged per user. Every team member will need to be invited as a user to your Karbon account if they require access, and your overall subscription will be based on the number of users you have invited.\nYou can choose to pay monthly or annually, which will give you a reduced rate. Can I pay in my local currency?\nDepending on your location, you can pay for Karbon in US dollars, Canadian dollars, Australian dollars, British pounds, euros, Brazilian real, Mexican pesos, or South African rand. What implementation support can Karbon help me with?\nTo ensure a smooth transition to Karbon for your accounting firm, Karbon provides a range of implementation services. These range from free group onboarding to guided implementation packages led by a dedicated expert. You can learn more here . What plan is best for my firm?\nThree pricing plans are made available to provide choice and flexibility to suit all accounting firms. To view all features and decide what is right for your firm, view the full feature list .\nThe most popular plan used by most customers is the Business plan. If you still can’t decide, reach out and a Karbon staff member will be able to assist. How does Karbon benefit my firm?\nBuilt with collaboration at its core, Karbon is a practice management platform for accounting firms ready to embrace a more connected future."
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/pricing",
+    "title": "Practice Management Plans to Suit Every Accounting Firm | Karbon",
+    "excerpts": [
+     "Practice Management Software for Accounting Firms\n\nPractice Management Plans to Suit Every Accounting Firm\n\n$39,191 saved per employee, per year for the average customer. It's no surprise Karbon is the #1-ranked accounting practice management software on G2.\n\nTeam\n\n$59/month, per user, paid annually\nOr $79/month per user, paid monthly Monthly subscription only available for teams of 4+\nThe essential workflow and collaboration tools for small accounting firms.\nIntegrated Email\nTeam Collaboration Tools\nWorkflow and To-Do Lists\nTime Tracking & Budget Reporting\nBilling\nPayments\nEngagements\nBook a Demo\nMost popular\n\nBusiness\n\n$89/month, per user, paid annually\nOr $99/month per user, paid monthly Monthly subscription only available for teams of 4+\nWorkflow automation and integrations to increase efficiency and visibility for growing practices.\nIncludes everything in Team, plus:\nAutomatic Client Reminders\nTask Automation\nIndustry Integrations\nBook a Demo\n\nEnterprise\n\nCustom pricing\nCollaboration, security and reporting tools for large accounting firms.\nIncludes everything in Team and Business, plus:\nEnterprise Platform\nDedicated Karbon Contact\nCustomization\nUnlimited Usage Limits\nExplore enterprise features\nCurrency AUD BRL CAD EUR GBP MXN NZD USD ZAR\n\nAll Plans Include\n\nEmail Triage\nShare, assign and comment on emails across your team.\nTeam Collaboration\nCollaborate in the context of work, email, tasks and clients.\nPowerful Workflow\nAssign tasks, create work from templates, schedule jobs, and view dashboards.\nClient Management\nShared contact profiles, activity timelines, and automated client requests.\n\n...\n\nEach eSignature request sent uses one credit. Each eSignature request with knowledge-based authentication uses two credits. Requests can be sent to multiple people, and can include multiple documents and signatures. Every Karbon eSignature bundle includes access to Karbon Approvals for one year. Proposals and engagement letters sent through Karbon Engagements do not use any eSignature credits.\n* Credits | 100 | 500 | 1,000 | 2,000 | 4,000 | 10,000+\n*  | $100 | $450 | $800 | $1,300 | $2,000 | Contact us\nShow All Features\n\n...\n\nGet started with Karbon today.\n\nNext step, pick a time\nBook a Demo\n4.8 G2 4.7 Capterra 4.7 Getapp\n\nFrequently Asked Questions\n\nHow is Karbon priced, and do client or document volumes increase the cost?\nKarbon is priced per user. Team, Business, and Enterprise plans include different features, with monthly or annual billing options subject to team size. Your client count and document volume do not determine the subscription price. See the pricing page for current rates and terms. Can I pay in my local currency?\nDepending on your location, you can pay for Karbon in US dollars, Canadian dollars, Australian dollars, British pounds, euros, Brazilian real, Mexican pesos, or South African rand. What implementation support does Karbon offer, and does it cost extra?"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/pricing.md",
+    "title": "Karbon Pricing",
+    "excerpts": [
+     "Plans at a glance\n\n* Plan | Best for | USD annual (billed yearly) | USD monthly (billed monthly)\n* Team | Essential workflow and collaboration tools for small accounting firms. | $59 / user / mo | $79 / user / mo\n* Business (most popular) | Workflow automation and integrations for growing practices. | $89 / user / mo | $99 / user / mo\n* Enterprise | Collaboration, security, and reporting for large firms. | Custom pricing | Custom pricing\nPlans are cumulative: Business includes everything in Team; Enterprise includes everything in Team and Business.\n\nPricing by currency (Team / Business, per user / month)\n\nEnterprise is custom-priced in every currency — contact sales@karbonhq.com.\n* Currency | Team annual | Team monthly | Business annual | Business monthly\n* USD | 59 | 79 | 89 | 99\n* CAD | 59 | 79 | 89 | 109\n* AUD | 59 | 79 | 89 | 109\n* NZD | 59 | 79 | 89 | 109\n* GBP | 34 | 44 | 49 | 59\n* EUR | 49 | 54 | 59 | 69\n* BRL | 399 | 499 | 599 | 699\n* MXN | 799 | 899 | 999 | 1199\n* ZAR | 549 | 649 | 699 | 799\nBilling currency depends on your location: US dollars, Canadian dollars, Australian dollars, New Zealand dollars, British pounds, euros, Brazilian real, Mexican pesos, or South African rand.\n\nIncluded in every plan\n\nEmail triage, team collaboration, powerful workflow, client management, client portal (Karbon for Clients), document management, billing, ecosystem-grade security (24/7 support, 99.9% uptime), and email support.\n\nFeature availability by plan\n\n✓ = included · — = not available · add-on = available as a paid add-on\n* Feature | Team | Business | Enterprise\n\n...\n\n* Limit | Team | Business | Enterprise\n* Workflow statuses | 35 | 50 | Unlimited\n* Work templates | 40 | 75 | Unlimited\n* Work types | 30 | 45 | Unlimited\n* Teams & sub-teams | 3 | 10 | Unlimited\n* Contact types | 10 | 25 | Unlimited\n* Placeholder job roles | 15 | 25 | Unlimited\n* @Mentions | Colleagues | Colleagues & Teams | Colleagues & Teams\n* Work insights | Basic | Advanced | Advanced\n* Reporting period | 6 months | 6 months | Custom\n* Data import | Self-service | Assisted | Fully managed\n* Data export | Standard | Standard | Custom\n\nAdd-on pricing (USD)\n\nPayments processing fees\n\n* Method | Fee\n* Standard Visa/Mastercard credit & debit cards | 2.6% + $0.30\n* Premium (corporate, specialty, international) Visa/Mastercard | 3.6% + $0.30\n* American Express | 3.9% + $0.30\n* ACH direct debit | 1% + $0.30 (max $5.00)\nFees are in USD and tax exclusive. Rates vary by country.\n\neSignature credit bundles"
+    ]
+   },
+   {
+    "url": "https://webmastry.com/resources/karbon-pricing",
+    "title": "Karbon Pricing 2026: What a Small CPA Firm Really Pays | WebMastry",
+    "excerpts": [
+     "Karbon Pricing in 2026: What a 5-20 Person Firm Actually Pays\n\nAuthor\nYassir Khalid\nDate Published\n11/09/2026\nLast checked: 9 November 2026. All prices are in US dollars, from Karbon's own pages.\nKarbon pricing is per user, per month. The Team plan is $59 and the Business plan is $89 when you pay annually, or $79 and $99 when you pay monthly ( Karbon pricing ). On top of the seats, Karbon sells setup services, training, reporting and eSignature credits separately. Below are the seat costs, the extras a small firm usually pays for, and the all-in totals for 5, 10 and 15 users.\n\nKarbon pricing at a glance\n\nSeat costs per year. Annual billing is the plan price × 12 × users.\n\n...\n\nWhat each plan includes\n\nBoth plans include the core of Karbon: shared email triage, team collaboration, workflow and to-do lists, time tracking and budgets, billing, payments, engagements, a client portal and document management ( Karbon pricing ).\nBusiness adds automatic client reminders, task automation (tasklist automators) and industry integrations. The comparison table also shows limits that matter for a small firm ( Karbon pricing, compare plans ):\n* Limit | Team | Business\n* Contacts | 1,000 | Unlimited\n* Teams and sub-teams | 3 | 10\n* Work templates | 40 | 75\n* Workflow statuses | 35 | 50\n* Client groups | No | Yes\n* Data import | Self-service | Assisted\nThe contact cap is the one to check first. A tax practice with a few hundred client households can have well over 1,000 people and businesses on file. If your list is near that line, budget for Business, not Team. Karbon also calls Business its most popular plan.\n\nThe extras: what Karbon charges for separately\n\nKarbon lists its services on one page, All Karbon Services . These are the items a 5-20 person firm is most likely to look at:\n* Extra | Price | Type\n* Detailed Contact Migration | $299 | One-time\n* Bulk Work Creation (import jobs and work) | $999 | One-time\n* Team Training, up to 12 people | $499 per team | Per session\n* Team Training Pack, up to 12 people, 3 sessions | $999 | One-time\n* Time, Budgets & Billing setup | From $1,999 | One-time\n* Workflow Optimization | $999 | One-time\n* White Glove Experience (full custom implementation) | From $9,999 | One-time\n* Guided and Guided Plus Implementation | Not published; Karbon prices these on a sales call ( Guided Plus ) | One-time\n* Custom Reporting | From $6,000 | Add-on\n* Email Insights | $10 per user / month | Recurring\n* Extended Email History (12 months) | $199 per user | Per 12 months of history\n* Annual Service Plan (account manager, quarterly reviews) | $1,499 / year | Recurring\n\n...\n\nSources\n\n1. karbonhq.com/pricing/ — Team and Business per-user prices (annual and monthly), Enterprise custom pricing, 4+ user rule for monthly billing, per-user FAQ, billing terms (monthly, annual, multi-year), plan comparison limits (contacts, teams, templates, statuses, client groups, data import), paid add-on markers, payment processing fees, eSignature credit bundles and rules."
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/pricing-c",
+    "title": "Practice Management Plans to Suit Every Accounting Firm | Karbon",
+    "excerpts": [
+     "Practice Management Software for Accounting Firms\n\nPractice Management Plans to Suit Every Accounting Firm\n\n$39,191 saved per employee, per year for the average customer. It's no surprise Karbon is the #1-ranked accounting practice management software on G2.\n\nTeam\n\nFor accounting firms just starting out.\nA shared home for email, tasks, time and billing while you set up your first system.\nIncludes:\nIntegrated email and inbox triage\nTeam comments and @mentions\nWorkflow, task lists and work scheduler\nClient requests, uploads and client portal\nTime tracking, budgets and capacity planning\nFlexible invoicing and recurring billing\nPayments with auto-pay\nEngagements with branded letters\nDocument management and file storage\nEmail and general ledger integrations\nWeb, iOS and Android apps\nContacts\n1000\nTeams\n3\nTemplates\n40\n$59\nper user / month, billed annually\n$79 billed monthly. Monthly billing for 4+ users.\nBook a Demo\nMost popular"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/",
+    "title": "Practice Management Software for Accounting Firms | Karbon",
+    "excerpts": [
+     "Practice Management Built for Growth\n\nBoost productivity, strengthen client relationships, and drive profit with the #1-ranked accounting practice management software.\nNext step, pick a time\nBook a Demo\nor Take a Tour\nWatch Video\n\nAccounting Practice Management Leader for 20 Consecutive Quarters\n\nKarbon has consistently ranked as the leader in Accounting Practice Management based on verified customer reviews. Learn more and download the G2 Report .\n4.8 G2 4.7 Capterra 4.7 Getapp\nFall 2026 Grid Leader on G2 Best Software — Top 50 Accounting and Finance Products on G2 Fall 2026 Momentum leader on G2"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/release-notes/aug-31-2026",
+    "title": "Karbon Release Notes – Engagement pricing summary, post invoices, and custom folder templates | Karbon",
+    "excerpts": [
+     "Release Notes / 2026\n\nAugust 31, 2026\n\nPresent engagement pricing your way, post invoices without emailing to your clients, and set custom folder templates by services.\nJump to section:\n* Engagements\n* Billing & Payments\n* Time & Budgets\n* Documents\n* Integrations & API\n* Platform\nEngagements\n\nChoose how to present engagement pricing"
+    ]
+   },
+   {
+    "url": "https://karbonhq.github.io/karbon-api-reference",
+    "title": "Karbon API Reference - v3",
+    "excerpts": [
+     "Karbon API Reference - v3\nThis document covers Karbon API endpoints and data formats. with a WorkItem, to manage integrated workflow tasks enabled\n\n## \n\nKarbon API Reference - v3\nReturned when the Work Item is completed, the rate change is blocked by the firm's WIP lock date, rate plans are not enabled for the firm,\n\n## \n\nKarbon API Reference - v3\nUse the GET method on this endpoint to receive the details of an Invoice specified using the InvoiceKey. pay the invoice through Karbon Payments,"
+    ]
+   },
+   {
+    "url": "https://www.karbon-x.com/",
+    "title": "Karbon-X",
+    "excerpts": [
+     "Karbon-X is built on the belief that everyone can drive change. We make it easy to support high-integrity, third-party verified projects that reduce or remove carbon from the atmosphere. Every contribution helps individuals and businesses meet their sustainability goals while funding real, lasting climate impact.\nAbout Us\nLogo Karbon-X\nUnited Kingdom\nNepal\nIndia\n\nTAILORED PLANS. BROAD IMPACT"
+    ]
+   },
+   {
+    "url": "https://karbonhq.com/pricing?rm_gid=195126950348",
+    "title": "Practice Management Plans to Suit Every Accounting Firm | Karbon",
+    "excerpts": [
+     "Enterprise\n\nCustom Pricing\nCollaboration, security and reporting tools for large accounting firms.\nIncludes everything in Team and Business, plus:\nEnterprise Platform\nDedicated Karbon Contact\nCustomization\nUnlimited Usage Limits\nExplore Enterprise\nCurrency AUD BRL CAD EUR GBP MXN NZD USD ZAR\n\nAll Plans Include\n\nEmail Triage\nShare, assign and comment on emails across your team.\nTeam Collaboration\nCollaborate in the context of work, email, tasks and clients.\nPowerful Workflow\nAssign tasks, create work from templates, schedule jobs, and view dashboards.\nClient Management\nShared contact profiles, activity timelines, and automated client requests.\n\n...\n\nGet started with Karbon today.\n\nBook a Demo\n4.8 G2 4.7 Capterra 4.7 Getapp\n\nFrequently Asked Questions\n\nHow does Karbon pricing work?\nKarbon offers three plans (Team, Business, Enterprise), which all include access to the essential Karbon practice management features. Additional features and functionality are included in the higher-priced plans to allow you to select the right option based on your accounting firm’s needs and budget.\nPricing is charged per user. Every team member will need to be invited as a user to your Karbon account if they require access, and your overall subscription will be based on the number of users you have invited.\nYou can choose to pay monthly or annually, which will give you a reduced rate. Can I pay in my local currency?\nDepending on your location, you can pay for Karbon in US dollars, Canadian dollars, Australian dollars, British pounds, euros, Brazilian real, Mexican pesos, or South African rand. What implementation support can Karbon help me with?\nTo ensure a smooth transition to Karbon for your accounting firm, Karbon provides a range of implementation services. These range from free group onboarding to guided implementation packages led by a dedicated expert. You can learn more here . What plan is best for my firm?\nThree pricing plans are made available to provide choice and flexibility to suit all accounting firms. To view all features and decide what is right for your firm, view the full feature list .\nThe most popular plan used by most customers is the Business plan. If you still can’t decide, reach out and a Karbon staff member will be able to assist. How does Karbon benefit my firm?\nBuilt with collaboration at its core, Karbon is a practice management platform for accounting firms ready to embrace a more connected future."
+    ]
+   }
+  ],
+  "decision_id": "decisions_280cc38ce455f18f1d04b368005ddfc0"
+ }
+}

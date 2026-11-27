@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Mohawk Global",
+  "website": "https://mohawkglobal.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Mohawk Global",
+   "website": "https://mohawkglobal.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.435,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.042774569449604186
+   }
+  },
+  "usage": {
+   "input_tokens": 2753,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://mohawkglobal.com/about-us",
+    "title": "About Us - Mohawk Global",
+    "excerpts": [
+     "About Us\n\nWe are supply chain solutions and trade experts dedicated to being your strategic business partner.\n1. Home Mohawk Global\n2. \n3. About Us\n\n...\n\nSince its foundation in 1993, Mohawk Global has grown beyond its headquarters in Syracuse, New York to nine offices in six states, with a worldwide reach. We strive to create an environment of growth, and as a family-owned and operated business, everything we do is guided by our core values – Enrich. Care. Deliver.\n\n...\n\nThrough a combination of data, technology and human expertise, we’re standing out in a complex industry – and ensuring a stronger, smarter supply chain for everyone.\nCorporate News\nCertificate\n\nQualifications\n\nAs a provider of supply chain solutions, we hold the following licenses and certificates.\n\n* Corporate Customs Brokerage License (U.S. Department of Treasury)\n* Canada Customs Broker License (CBSA)\n* Ocean Transportation Intermediary License (Federal Maritime Commission)\n* Brokerage Authority License (U.S. Department of Transportation)\n* Certificate of Endorsement (Cargo Network Services, an IATA company)\n* Tier 2 CTPAT validated"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/contact-us",
+    "title": "Contact Us - Mohawk Global",
+    "excerpts": [
+     "Contact Us\n\nWe are here and ready. There are several ways you can reach out to us.\n1. Home Mohawk Global\n2. \n3. Contact Us\n\nLooking for a specific office?\n\nWhere we are\n\nAre you a Carrier? Reach out.\n\nNew Carrier Inquiry\nName (Required)\nFirst Last\nCompany (Required)\nEmail (Required)\nPhone\nService (Required)\nCustoms Brokerage Services Export Services Import Services General Consulting FTZ Services CTPAT Services Duty Drawback Services HTS Classification Audit Seminar/Webinar Follow Up North American Transportation – FTL North American Transportation – LTL North American Transportation – Other\nMessage (Required)\nSubmit\n\nGet Global News in Your Inbox.\n\nSubscribe to Alerts\n\nRequesting a Media Interview?\n\nMedia Inquiry\n\nWord from the White House\n\nCanada Tariff Update: Section 338 Duties Modified for Certain Goods"
+    ]
+   },
+   {
+    "url": "http://mohawkglobal.com/",
+    "title": "Supply Chain Management - Mohawk Global",
+    "excerpts": [
+     "Empowering global supply chains with expert people, innovative technology, and personalized solutions that move businesses forward.\n\nBuilt for complexity. Trusted for clarity.\nInternational ## International\nDomestic ## North American Transportation\nTrade Advisors ## Trade Advisors\n\nLatest news in global trade\n\nCanada Global News\n\nCanada Announces New Retaliatory Tariffs on US Goods Effective September 8\n\nAugust 26, 2026\nCanada will impose new retaliatory tariffs on $27.6 billion of US goods beginning September 8, 2026, at 12:01 a.m. The…\nContinue Reading\nOne Platform. Smarter Shipments. $192K Saved.\nCase Studies\n\nOne Platform. Smarter Shipments. $192K Saved.\n\nOverview When you’re managing hundreds of brands and moving products through a complex global supply chain, spreadsheets and email can…\nContinue reading"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/where-we-are",
+    "title": "Where We Are - Mohawk Global",
+    "excerpts": [
+     "1. Home Mohawk Global\n2. \n3. Where We Are\n\nHeadquarters | Syracuse\n\nMailing Address\n\nPO Box 3065 Syracuse, NY 13220\n\nShipping Address\n\n123 Air Cargo Road Hancock Airport North Syracuse, NY 13212\nPhone (315) 455-3003 Fax (315) 455-3032\n\nRochester\n\nMailing Address\n\n120 Corporate Woods, Suite 250 Rochester, NY 14623\nPhone (585) 426-0340 Fax (585) 426-5249\n\nChicago\n\nMailing Address\n\n150 Pierce Road, Suite 120 Itasca, IL 60143\nPhone (630) 994-3030 Fax (630) 529-1830\n\nCleveland\n\nMailing Address\n\n7530 Lucerne Drive, Suite 410 Middleburg Heights, OH 44130\nPhone (440) 243-6940 Fax (440) 243-6945\n\nNewark\n\nMailing Address\n\n105 Fieldcrest Ave Suite 404 Edison, NJ 08837\nPhone (732) 603-1973\n\nAtlanta\n\nMailing Address\n\n...\n\nThrough a combination of data, technology and human expertise, we’re standing out in a complex industry – and ensuring a stronger, smarter supply chain for everyone.\nWho we are\n\nCorporate News\n\nMohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/north-american-transportation",
+    "title": "North American Shipping and Logistics - Mohawk Global",
+    "excerpts": [
+     "FTL\nFull Truckload\nLTFT\nLess Than Truckload\nExpedited\nExpedited Transportation\nSpecialized Equipment\nSpecialized Equipment\nInbound\nInbound\nIntermodal\nIntermodal\nWarehouse\nWarehouse Solutions\nSupply Chain Management\nSupply Chain Management\nGlobal Link\nGlobalLink & TMS\nContact our North American Transportation team\nFTL\n\nFull Truckload (FTL)\n\nSecure reliable capacity and competitive pricing for your truckload shipments.\nOur extensive carrier network spans North America, allowing us to match your freight with the right equipment, route, and carrier while providing end-to-end visibility and proactive communication.\n\nLess Than Truckload (LTL)\n\nGet more than just a freight quote.\nWe manage every aspect of your LTL shipment—from carrier selection and documentation to tracking and delivery—giving you a single point of contact and greater peace of mind."
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/new-carrier-inquiry/",
+    "title": "New Carrier Inquiry - Mohawk Global",
+    "excerpts": [
+     "New Carrier Inquiry\n\nInterested in becoming a carrier with us?\n1. Home Mohawk Global\n2. \n3. New Carrier Inquiry\nCompany Name\nContact Name\nMC Number\nPhone Number\nEmail\nMessage\nSubmit\n© 2026 Mohawk Global OTI No. 003952NF Terms of Use Privacy Policy\n\nThank you for your submission!\n\nOur carrier procurement team will review your application and contact you if we have any questions.\n\nNewsletter Signup\n\n×\n\nSubscribe\n\n* indicates required\nEmail Address *\nCompany\nEmail Lists\n* Global View Newsletter\n* Client Alerts\n* Webinars\n* Seminars (MA - Boston)\n* Seminars (IL - Chicago)\n* Seminars (NY - Buffalo)\n* Seminars (NY - Albany)\n* Seminars (NY - Syracuse)\n* Seminars (NY - Rochester)\n* Seminars (OH - Cleveland)\n* Seminars (NJ - Newark)\nClose"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/corporate-news/mohawk-global-ranks-no-8-on-2026-fortune-best-workplaces-in-transportation-list/",
+    "title": "Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List - Mohawk Global",
+    "excerpts": [
+     "Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\n\nOctober 20 , 2026 Corporate News\n1. Home Mohawk Global\n2. \n3. Corporate News\n4. \n5. Mohawk Global Ranks No. 8 on 2026 FORTUNE Best Workplaces in Transportation™ List\nMohawk Global, a family-owned supply chain services company, is proud to announce that it has ranked No. 8 among 20 companies on the 2026 FORTUNE Best Workplaces in Transportation™ list . This achievement recognizes the company’s commitment to its people and celebrates a workplace culture built on trust, meaningful relationships, and a shared dedication to caring for employees, clients, and communities.\nMohawk Global has been Great Place To Work® Certified™ for 13 consecutive years.\n\n...\n\nThe company’s ranking reflects the importance of employee feedback and the experiences employees share across the organization."
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/globallink",
+    "title": "Track Your Shipments with Global Link - Mohawk Global",
+    "excerpts": [
+     "GlobalLink\n\nTrack your shipments, generate reports, and much more.\n1. Home Mohawk Global\n2. \n3. GlobalLink\n\nThe visibility you need, at your fingertips.\n\nRedesigned and simplified for the ultimate ease of use, GlobalLink International has all the detail you need to track your shipments and review customs entries. Sign up today to take advantage of these features:\n* Tracking from PO to POD\n* View shipment details, including part and PO numbers\n* Review Customs entries and flag problem entries\n* Comment feature allows you to leave notes for our import staff on specific entries\n* PARS/PAPS Tracking\nInternational Login\n* Quick Track (PAPS/PARS) | \n*  | \n*  | \n* \nUnlock your domestic shipment data with GlobalLink Domestic TMS. Contact your Mohawk Global account representative to get started with:\n* Real-time tracking and tracing"
+    ]
+   },
+   {
+    "url": "https://mohawkglobal.com/services/international",
+    "title": "International Shipping and Logistics - Mohawk Global",
+    "excerpts": [
+     "With roots dating back to 1970, Mohawk Global has plenty of experience simplifying complex international logistics. We do it all with a global network of partners, while working closely with government and trade agencies to help you overcome common challenges — and those that aren’t so common.\nTransportation\nTransportation\nCalculator\nCustoms Brokerage\nExport Services\nBoat\nCargo Insurance\nIntermodal\nMohawk Global Container Exchange\nTransportation\n\nTransportation\n\nMany businesses struggle with the question of how to ship cargo internationally – and it’s a question that has many possible answers. At Mohawk Global, we help find the right one for you. With a global network of carriers and partners in major trade centers, we ensure that your cargo moves smoothly from point to point by air, sea or any combination of modes."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/mohawk-global",
+    "title": "Mohawk Global | LinkedIn",
+    "excerpts": [
+     "Our vision: By enriching the lives of our people, Mohawk Global is a leader in delivering world class, personalized logistics solutions.\nWebsite http://mohawkglobal.com\nExternal link for Mohawk Global\nIndustry Transportation, Logistics, Supply Chain and Storage\n\n...\n\nCBP Opens ACE Testing for December 2026 Section 232 Polysilicon Duties https://mohawkglobal.com\n3\nLike Comment Share\n* \nMohawk Global\n8,004 followers\n1w\n* Report this post\nThe Vincent Thomas Bridge is closed for approximately 16 months, potentially creating new challenges for trucking and drayage operations serving the Port of Los Angeles. From longer transit times to potential added costs, importers and exporters should plan ahead. Find out what the closure could mean for your shipments and how to prepare: https://lnkd.in/e2BAvPw4\n4\nLike Comment Share\n* \nMohawk Global\n8,004 followers\n1w\n* Report this post\nSome relief for US importers! The USTR has extended 178 Section 301 tariff exclusions on certain Chinese products through January 9, 2027."
+    ]
+   }
+  ],
+  "decision_id": "decisions_dd8b16aa1fade4985700070684ed9313"
+ }
+}

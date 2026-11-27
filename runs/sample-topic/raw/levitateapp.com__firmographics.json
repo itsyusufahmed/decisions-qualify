@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Levitate",
+  "website": "https://levitateapp.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Levitate",
+   "website": "https://levitateapp.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.498,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9867554891690525,
+     "canada": 0.011130347029169279,
+     "united_kingdom": 0.0001392484011538435,
+     "germany": 0.0001345688406778791,
+     "france": 7.369633807421144e-05,
+     "netherlands": 7.377115639956753e-05,
+     "israel": 0.00014541905811580626,
+     "india": 7.411068821731114e-05,
+     "australia": 7.252337844429059e-05,
+     "singapore": 5.429492005126323e-05,
+     "other": 0.00032965926498605187,
+     "unknown": 0.0010168717556579582
+    },
+    "confidence": 0.9855514427298755
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0005252833813962391,
+     "51_200": 0.016732082982441877,
+     "201_1000": 0.963364129275404,
+     "1001_plus": 0.0007129441686139914,
+     "unknown": 0.018665560192143753
+    },
+    "confidence": 0.9542051615942551
+   }
+  },
+  "usage": {
+   "input_tokens": 3000,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/11737049",
+    "title": "Levitate | LinkedIn",
+    "excerpts": [
+     "Raleigh, North Carolina 10,588 followers\n\nScalable, authentic communication tools that nurture your network with ease - all in one place.\n\nSee jobs Follow\n* View all 493 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nFounded in 2017 by ShareFile creator Jesse Lipson, Levitate was built with a passion for helping small and medium-sized businesses focus on what they do best: building relationships.\n\n...\n\nFor more information, visit www.levitate.ai. To view our privacy policy, visit https://www.levitate.ai/privacy-policy.\nWebsite http://www.levitate.ai\nExternal link for Levitate\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Raleigh, North Carolina\nType Privately Held\nFounded 2017\nSpecialties AI, Marketing, InsurTech, MarTech, Legal Tech, FinTech, Nonprofit Tech, Email Marketing, Social Media, and Google Reviews\n\nProducts\n\nLevitate\n\nLevitate\n\nEmail Marketing Software"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/llms.txt",
+    "title": "Levitate",
+    "excerpts": [
+     "Levitate\n\nLevitate uses AI to know who needs your attention, what to say and when to reach out, backed by a dedicated Success Specialist. Built for small businesses.\n* Founded in 2017 by Jesse Lipson, who earlier founded ShareFile.\n* Used by nearly 9,000 businesses across the US, with 400+ team members across the US and Canada.\n* Headquartered in Raleigh, North Carolina, and Toronto, Ontario, with an office in Tampa, Florida.\n* Every account has a dedicated Success Specialist.\n* SOC 2 Type II audited. Security details: https://trust.levitate.ai\n* Sales: https://www.levitate.ai/contact or 888-253-7050. Support: support@levitateapp.com. Press: press@levitateapp.com.\n\nFeatures\n\n* All features\n* Emails: Levitate sends from the email account you already use, so your message lands in the inbox instead of the promotions tab, and replies come straight back to you."
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/contact",
+    "title": "Contact Us | Levitate",
+    "excerpts": [
+     "About / Contact Us\n\nInterested in Levitate ?\n\nTell us a little about yourself and one of our team members will be in touch shortly.\n\nBook a demo\n\nFirst Name\nLast Name\nEmail Address\nPhone Number\nIndustry\nSelect Accounting Financial Health Home Services Insurance Legal Mortgage Nonprofit Real Estate Other\nHow did you hear about us?\n\n...\n\nWe typically respond within a couple of hours.\nsupport@levitateapp.com\n* \n\nPhone\n\nMonday-Friday, 8:30 AM - 5:00 PM EST\n888-253-7050\n* \n\nKnowledge base\n\nBrowse Levitate how-tos and chat with a live team member.\n\n...\n\nOur offices\n\n* Raleigh, NC\nHeadquarters\n2409 Crabtree Blvd, Suite 107 Raleigh, NC 27604 Get directions\n* Toronto, ON\nHeadquarters\n33 Yonge St, Suite 210 Toronto, ON M5E 1G4 Canada Get directions\n* Tampa, FL\nOffice\n615 Channelside Drive, Suite 207 Tampa, FL 33602 Get directions"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/levitate",
+    "title": "Levitate — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Levitate is a saas company in Raleigh, United States, founded in 2017. It has raised $59.0M across 5 rounds, most recently a $16.0M Growth Equity in March 2026.\nRelationship Marketing as Authentic as You Are\nFollow\nSave\nShare Claim or update this profile Report data issue\nSaaS\nHeadquarters Raleigh\nEmployees 201–500\nFounded 2017\nBusiness Model B2B\nWebsite levitate.ai\nTotal Funding $59.0M\nLast Round $16.0M Growth Equity Mar 2026\nRounds 5\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nLevitate (operating as Real Magic, Inc.) is a Raleigh, North Carolina-based AI-powered relationship marketing platform founded in 2017 by Jesse Lipson.\n\n...\n\nLevitate has raised $70M+ in total funding, including a $16M round led by Harbert Growth Partners in March 2026.\nSummary\nIt lists 201–500 employees. It has raised $59.0M in total across 5 rounds, most recently a $16.0M Growth Equity round in Mar 2026."
+    ]
+   },
+   {
+    "url": "https://jobvfx.com/studios/levitate",
+    "title": "Levitate — VFX Studio",
+    "excerpts": [
+     "Back to all studios\nLEV2\n\nLevitate\n\nOther\nView roles 0Visit website\nOpen roles\n0\nFounded\n2017\nEmployees\n201-500\nOffices\n3\nOverviewOffices 3ExpertiseOpen roles 0\n\nAbout Levitate\n\nLevitate is a relationship-marketing software company serving small and medium-sized businesses that rely on repeat clients, personal referrals and sustained customer relationships.\n\n...\n\nIts customers include professional practices, service businesses, nonprofits and associations across North America.\n\n...\n\nLeadership\n\nAs of November 2026, leadership includes Jesse Lipson, Founder & CEO; Grant Kitching, Chief Revenue Officer; Pete Harvey, CFO/COO; Nancy Slane, SVP of Product and GM of Websites; Robert Mills, SVP of Engineering; and Crystal Ricevuto, VP of Marketing.\n\n...\n\nVisit websitelevitate.aiContact by email888-253-7050\nLinkedInInstagramFacebook\n\nOffices\n\nWhere Levitate is based\n3 locations\n\nRaleigh office\n\nHeadquarters"
+    ]
+   },
+   {
+    "url": "https://topworkplaces.com/company/levitate-app/",
+    "title": "Working at Levitate | Top Workplaces",
+    "excerpts": [
+     "Explore Top Workplaces\n4. /\n5. Levitate\n6. Top Workplaces\n7. /\n8. /\n9. Levitate\n\nLevitate\n\nLevitate is a marketing platform designed to help relationship-based businesses grow through engaging and meaningful outreach. We enable you to send personalized, authentic emails at scale (content templates included!), post and schedule to multiple social media platforms, generate reviews, send client happiness surveys, remember key facts about your contacts, set up customized reminders to reach out, automate your marketing, mail handwritten cards, schedule meetings with a click, and more, helping you accomplish business goals with a personalized approach.\n\nMission\n\nTo make the world a happier place by building more authentic relationships.\n\nAdditional Culture Details\n\n...\n\nEverything we do is based on data so we can ensure we’re making the best decisions for our customers and team.\nRead more\n\nHeadquarters\n\nRaleigh, NC\n\nEmployees\n\n200 US Employees\n\nIndustry"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/?_rsc=VaEIccQKz8qnZipX",
+    "title": "Levitate | Relationship Intelligence for Small Businesses",
+    "excerpts": [
+     "* Capterra Shortlist 2026\n* G2 Momentum Leader, Email Deliverability, Spring 2026\n* Software Advice Front Runners 2026\n* USA Today Top Workplaces USA 2025\n\n...\n\n* The SaaS Awards, Best SaaS Product for Small Business, 2025\n* G2 Users Love Us\n5 out of 5 stars\n“You guys did more for us in the first three months than our old company did in a year.”\nPhil Maggard, Agent, Maggard Insurance Group\n\nYour business runs on relationships. We help you keep up with every one.\n\nRelationship Intelligence for any business that grows on repeat clients and referrals, powered by AI and your own Success Specialist.\n\nBook a Demo\nNearly 9,000 businesses · 4.8 stars from 679 reviews\n\n...\n\nBut software alone doesn't know your business. Every customer gets a Success Specialist who learns your goals, shapes your content, and fine-tunes how Levitate works for you, with award-winning support whenever you need it."
+    ]
+   },
+   {
+    "url": "https://www.levitate.com/",
+    "title": "Levitate",
+    "excerpts": [
+     "Levitate Logo\n* HOME | ABOUT US | PRODUCTS | PRESS | CONTACT\n|The demand for alternative energy sources is driven by increasing fuel costs and the exponentially increasing need for electricity. The world simply cannot build power plants quickly enough to meet the growing energy demands.\n* To meet this demand Levitate has created a revolutionary ultra high efficiency hybrid Wind and Solar solution that incorporates over 24 years of private research and development. This unique alternative energy product is designed and manufactured in the United States for use in municipalities, commercial rooftops, resort developments, college campuses, rural communities, wind farms, and emergency/disaster recovery situations.\nCopyright Levitate Inc. 2023. All rights reserved. Contact: sales@levitate.com"
+    ]
+   },
+   {
+    "url": "https://www.levitate.ai/story",
+    "title": "About Levitate: Our Story, Leadership and Investors",
+    "excerpts": [
+     "Jesse had already founded ShareFile, secure file-sharing software for small businesses that was later acquired by Citrix. Along the way, he noticed something about his own habits.\n\n...\n\nNothing was made for service-focused small businesses, where relationships are how you grow, or sometimes just survive.\nSo in 2017, Jesse designed a CRM-light system built for relationship-based businesses.\n\n...\n\nhas named Levitate to its 5000 list for four consecutive years, and Forbes has named us one of America's Best Startup Employersthree years in a row.\n\n...\n\nThe goal hasn't changed since 2017: help the businesses that grow on relationships keep those relationships strong, without it taking over their day. The tools are better now. And the magic doesn't stop there.\n\nLevitate by the numbers\n\n* 2017\nFounded\n* Nearly 9,000\nCustomers across the US\n\n...\n\nOur Leadership\n\n* Jesse Lipson Founder and CEO\n* Grant Kitching Chief Revenue Officer\n* Pete Harvey CFO/COO\n* Nancy Slane Senior VP of Product, GM of Websites"
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/levitate-named-among-americas-fastest-growing-companies-for-fourth-consecutive-year-showcasing-consistent--scaling-momentum-302848578.html",
+    "title": "Levitate Named Among America's Fastest-Growing Companies for Fourth Consecutive Year, Showcasing Consistent & Scaling Momentum",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nLevitate Named Among America's Fastest-Growing Companies for Fourth Consecutive Year, Showcasing Consistent & Scaling Momentum\n\nNews provided by\n\nLevitate\nAug 11, 2026, 11:02 ET\n\nShare this article\n\n     \nShare this article\n* * * * *\nThe relationship-first marketing platform extends its multi-year run on the prestigious list, supported by continued momentum in funding and company expansion\nRALEIGH, N.C. , Aug. 11, 2026 /PRNewswire/ -- Levitate , the relationship-first marketing platform combining powerful software with a dedicated team behind it, today"
+    ]
+   }
+  ],
+  "decision_id": "decisions_ed8013afc3ee9222398faba8592c0189"
+ }
+}

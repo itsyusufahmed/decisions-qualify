@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Sona",
+  "website": "https://getsona.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sona",
+   "website": "https://getsona.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.573,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 4.106830228197102e-05,
+     "canada": 5.078566542798757e-05,
+     "united_kingdom": 0.998596341750196,
+     "germany": 0.0002804775283658694,
+     "france": 4.721431608989766e-05,
+     "netherlands": 0.00015187276254688908,
+     "israel": 0.0002567963871740348,
+     "india": 4.67417512774265e-05,
+     "australia": 4.1010768915338886e-05,
+     "singapore": 2.7970382048617418e-05,
+     "other": 7.3744939488499e-05,
+     "unknown": 0.0003859754461875129
+    },
+    "confidence": 0.9984687364547592
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0007893776526303848,
+     "51_200": 0.9406030657801518,
+     "201_1000": 0.0014551133111493568,
+     "1001_plus": 0.0004984024552268879,
+     "unknown": 0.056654040800841465
+    },
+    "confidence": 0.9257538322251898
+   }
+  },
+  "usage": {
+   "input_tokens": 5465,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.linkedin.com/company/getsona",
+    "title": "Sona (getsona.com) | LinkedIn",
+    "excerpts": [
+     "Sona (getsona.com)\n\nSoftware Development\n\nThe next generation workforce management solution.\n\nSee jobs Follow\n* Discover all 164 employees\n* Report this company\n\nAbout us\n\nSona is the next-generation workforce management solution for large frontline operators, where consumer grade design is matched by AI-driven decision making. Combining end-to-end WFM functionality - including Scheduling, Time & Attendance, HR and Payroll - with truly intelligent AI capabilities, Sona enables real-time actionable insights geared towards driving revenue and increasing employee satisfaction.\nWebsite getsona.com\nExternal link for Sona (getsona.com)\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London\nType Privately Held\nFounded 2021\nSpecialties Employee apps, Employee empowerment, Workforce management, HR, Operations, Employee engagement, and Productivity\n\nProducts\n\nSona (getsona.com)\n\nSona (getsona.com)\n\nEmployee Scheduling Software\n\n...\n\nLocations\n\n* Primary\nLondon, GB\nGet directions\n\nEmployees at Sona (getsona.com)\n\n* ### Oli Slipper #### Chairman of Pitch International & Surrey CCC\n* ### Simon Comley #### Senior Software Engineer @ Sona\n* ### James McCarthy #### Senior Software Engineer at Sona\n* ### Ivor Paul\nSee all employees\n\nUpdates\n\n* \nSona (getsona.com)\n12,649 followers\n1w\n* Report this post\n🏠 \"𝗥𝗮𝗶𝘀𝗶𝗻𝗴 𝘁𝗵𝗲 𝗥𝗼𝗼𝗳: 𝗥𝗲𝗱𝗲𝗳𝗶𝗻𝗶𝗻𝗴 𝗥𝗲𝘀𝗶𝗱𝗲𝗻𝘁𝗶𝗮𝗹 𝗖𝗮𝗿𝗲 𝗮𝗻𝗱 𝗦𝘂𝗽𝗽𝗼𝗿𝘁\" Doors are about to open in Glasgow at Scottish Care 's National Care Home Conference and our team are ready to go! Pop by to see Max Goodman , Tom Folley , and Russ Kenyon , and discuss how next-gen workforce management can help your teams streamline operations, reduce costs, and boost employee satisfaction. See you there! 🏴󠁧󠁢󠁳󠁣󠁴󠁿 #Sona #CareHome25 #SocialCare #WorkforceManagement #DigitalTransformation #CareTech\n51 3 Comments\nLike Comment Share\n* \nSona (getsona.com)\n12,649 followers\n1w"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sona/__SoRYLc2fuJDSTLP3b2QbtMBSgIAoYNdxHCrMzzF_cnI",
+    "title": "Sona - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "Website getsona.com\nSocial X\nEmail ID *****@getsona.com\nKey Metrics\nFounded Year\n2017\nLocation\nLondon, United Kingdom\nStage\nUnfunded\nPost Money Valuation\n£***** as on May 26, 2022\nInvestors\nGradient Ventures & 32 more\nRanked\n18 th among 2606 active competitors\nEmployee Count\n187 as on Mar 31, 2026\nInvestment & Acquisitions\nYapster\nSimilar Companies\nWorkday & 3067 more\nView Sona's full profile\n\nLegal entities associated with Sona"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20250529175653/https://www.linkedin.com/company/getsona/",
+    "title": "Sona (getsona.com) | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Articles\n* People\n* Learning\n* Jobs\n* Games\nJoin now Sign in\nSona (getsona.com)’s cover photo\n\nSona (getsona.com)\n\nSoftware Development\n\nThe next generation workforce management solution.\n\nSee jobs Follow\n* View all 144 employees\n* Report this company\n\nAbout us\n\nSona is the next-generation workforce management solution for large frontline operators, where consumer grade design is matched by AI-driven decision making. Combining end-to-end WFM functionality - including Scheduling, Time & Attendance, HR and Payroll - with truly intelligent AI capabilities, Sona enables real-time actionable insights geared towards driving revenue and increasing employee satisfaction.\nWebsite getsona.com\nExternal link for Sona (getsona.com)\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London\nType Privately Held\nFounded 2021\nSpecialties Employee apps, Employee empowerment, Workforce management, HR, Operations, Employee engagement, and Productivity\n\nProducts\n\nSona (getsona.com)\n\nSona (getsona.com)\n\nEmployee Scheduling Software\n\n...\n\nLocations\n\n* Primary\nLondon, GB\nGet directions\n\nEmployees at Sona (getsona.com)\n\n* ### Oli Slipper #### Chairman of Pitch International & Surrey CCC\n* ### Simon Comley #### Senior Software Engineer @ Sona\n* ### James McCarthy #### Senior Software Engineer at Sona\n* ### Steffen Wulff Petersen #### Co-Founder & CEO at Sona | Backed by Google to build AI-driven WFM\nSee all employees\n\nUpdates\n\n* \nSona (getsona.com)\n10,590 followers\n2d\n* Report this post\n📣 Announcing a new partnership with Peoplebank ! Sona and PeopleBank are excited to announce their partnership, uniting truly intelligent, AI-driven workforce technology with the sector's premier restaurant reporting and forecasting tool. \"We are excited to partner with Sona because it means we're going to streamline recruitment, payroll, and workforce management."
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/sona-getsona-com-email-format",
+    "title": "Sona (getsona.com) Email Formats",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nSona (getsona.com)\n\nSona (getsona.com) Email Formats\n\nSoftware Development • Flag of GB London, England, United Kingdom • 101-200 Employees\nGet Verified Emails Of Sona (getsona.com) Employees\n\nSona (getsona.com) Email Formats\n\nSona (getsona.com) uses 3 email formats .The most common is {first name} (e.g., john@getsona.com ),used 77.6% of the time.\n* Format | Example | Percentage\n* {first name} | john@getsona.com | 77.6%\n* {first name}.{last name} | john.doe@getsona.com | 20.6%\n* {first initial}.{last name} | j.doe@getsona.com | 1.9%\nGet Verified Emails\nKey Contacts at Sona (getsona.com)\nFlag of GB\nHemal Joshi\nHead of Sales\nMobile @getsona.com\nView Details\nFlag of GB\nZac Da Rocha\nHead of Product\nMobile @getsona.com\nView Details\nView All Employees\nOverview About Employees Insights Funding Tech Stack Trending Companies FAQ\nCompany overview\n* Headquarters | London, England, United Kingdom\n* Website | getsona.com\n* Keywords | Productivity, HR, Operations, Employee Engagement, Workforce Management, Employee Empowerment, Employee Apps\n* Founded | 2021\n* Employees | 101-200\n* Socials | \n\nAbout Sona (getsona.com)\n\nSona is the next-generation workforce management solution for large frontline operators, where consumer grade design is matched by AI-driven decision making. Combining end-to-end WFM functionality - including Scheduling, Time & Attendance, HR and Payroll - with truly intelligent AI capabilities, Sona enables real-time actionable insights geared towards driving revenue and increasing employee satisfaction.\nView contact profiles from Sona (getsona.com)\n\nEmployees by Management Level\n\nTotal employees: 101-200\nSeniority\nEmployees\nEntry\n48\nSenior\n28\nManager\n25\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nSona (getsona.com) has 105 employees across 18 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n40\nSales\n19\nOperations\n10\nShow all departments\nSee all employees\n\nFunding Data\n\nSona (getsona.com) has never raised funding before.\n\n...\n\nFrequently asked questions\n\nWhat is the address of Sona (getsona.com)?\nSona (getsona.com) is located in London, England, GB.\nWhen was Sona (getsona.com) founded?\nSona (getsona.com) was founded in 2021 , making it 5 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Sona (getsona.com) have?\nSona (getsona.com) has approximately 101-200 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contacts at Sona (getsona.com)\nFlag of GB\nHemal Joshi\nHead of Sales\nMobile @getsona.com\nView Details\nFlag of GB\nZac Da Rocha\nHead of Product\nMobile @getsona.com\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://aeroleads.com/c/getsona",
+    "title": "Sona (getsona.com) Company Profile: Software Development, London",
+    "excerpts": [
+     "AeroLeads\nProduct\nB2B contact search Find people by role, company and location List enrichment Add emails and phones to your CSV or LinkedIn URLs Buy B2B data Request a custom dataset for your market Chrome extension Find contacts while you browse LinkedIn API & integrations Connect AeroLeads to your CRM and workflows Pricing Free tools\nLog in Start free\nMenu\nB2B contact search List enrichment Buy B2B data Chrome extension API & integrations Pricing Free tools Log in Start free with 10 credits\n1. Home\n2. Companies\n3. Sona (getsona.com)\nSG\n\nSona (getsona.com)\n\nSona (getsona.com) is a company in Software Development, headquartered in London, City of, United Kingdom, with about 156 employees.\n* Industry Software Development\n* HQ London\n* Employees 156\n* Founded 2021\nFind Sona (getsona.com) contacts\n\nAbout Sona (getsona.com)\n\nSona is the next-generation workforce management solution for large frontline operators, where consumer grade design is matched by AI-driven decision making. Combining end-to-end WFM functionality - including Scheduling, Time & Attendance, HR and Payroll - with truly intelligent AI capabilities, Sona enables real-time actionable insights geared towards driving revenue and increasing employee satisfaction.\n\nSona (getsona.com) at a glance\n\nWebsite getsona.com\nHeadquarters London, City of, United Kingdom\nIndustry Software Development\nEmployees 156\nFounded 2021\nNAICS Software Publishers\n\nCompanies similar to Sona (getsona.com)\n\n* Company | Industry | Employees | Email format\n\n...\n\nSona (getsona.com) FAQ\n\nWhat does Sona (getsona.com) do?\nSona (getsona.com) is a Software Development company. Its listed specialties include Employee apps, Employee empowerment, Workforce management, HR and Operations. Where is Sona (getsona.com) headquartered?\nSona (getsona.com) is headquartered in London, City of, United Kingdom. How many employees does Sona (getsona.com) have?\nSona (getsona.com) has about 156 employees, according to its company profile.\n\nGet Sona (getsona.com) contacts\n\nSearch Sona (getsona.com) employees by role, department and location, with emails and phone numbers where available.\nSearch employees\n\nOn this page\n\n* About\n* At a glance\n* Similar companies\n* FAQ\nAbout this data: company facts come from public company profiles; people and department figures come from AeroLeads profile data. Email addresses and phone numbers are never shown in full.\nAeroLeads Logo AeroLeads\nAeroLeads Email Verifier, LinkedIn Email Finder and Email Finder is used by hundreds of businesses, online marketers, sales teams, and recruiters to find business details and B2B data. Go ahead and try us for free!"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/sona-getsona-com-3718",
+    "title": "Sona (getsona.com) - Company Profile & Staff Directory",
+    "excerpts": [
+     "Download Sona (getsona.com) Employee Directory\nGet Sona (getsona.com) Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 142 Employees Found London, United Kingdom Founded 2021 10 Similar Companies\n142 Employees Found\n91% Email Coverage\n$1.1M Est Revenue\n1 Office HQ\n10 Similar Companies\nJul '26 Last Verified\nCompany Overview Email Format Employees Technology Stack\n\nSona (getsona.com) Email Format\n\nThe widely used Sona (getsona.com) email format is {first_initial}{last}@getsona.com (e.g. jsmith@getsona.com), which is used 75.00% of the time.\n* {first_initial}{last} | jsmith@getsona.com | 75.00%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nSona (getsona.com) – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2021 2021\nEmployees\n51-200 employees [View all View all Sona (getsona.com) employees]()\nHQ\nLondon, GB London, GB\nWebsite\n[getsona.com](getsona.com/) [getsona.com](getsona.com/)\nKeywords\nProductivity HR Operations Employee engagement Workforce management Employee empowerment Employee apps\n\nSona (getsona.com) Alternatives\n\nView all\nQualtrics Qualtrics Software Development • 5,001-10,000 employees • Paris, France Medallia Medallia Software Development • 1,001-5,000 employees • Pleasanton, United States Delighted Inc. Delighted Inc. Technology, Information and Internet • 11-50 employees • Provo, United States TitleVest TitleVest Real Estate • 51-200 employees • New York, United States Wootric Wootric Software Development • 2-10 employees • San Francisco, United States\nView all"
+    ]
+   },
+   {
+    "url": "https://getsona.com/about/",
+    "title": "About | Sona",
+    "excerpts": [
+     "About Sona\n\nSona is the leading AI workforce management platform for frontline organisations.\n\nFrom Hawksmoor, to Popeyes, Paul Bakeries and Voyage Care, Sona helps large frontline organisations save millions in labour costs while delivering better service at scale.\nWithin the first month, customers typically reduce labour costs by at least 1%. At enterprise scale, that translates to millions of pounds in annual savings — all while improving service quality.\nFrontline\n\nBuilt for complex operations\n\nHandle multi-site scheduling, variable demand patterns, and real-time adjustments with ease.\n\n...\n\nAnd when they leave, all that knowledge walks out the door with them.\nOur approach\n\nFounded in 2021 and backed by Google's AI fund, Sona was purpose-built from day one with AI at its core.\n\nWhile legacy platforms try to retrofit AI onto decades-old infrastructure, Sona was designed for this exact moment.\nWhat makes Sona transformational is our deep understanding of how frontline industries actually work. Our founders — Steffen, Ben and Oli — ran a frontline business with over 10,000 employees and experienced first-hand the workforce management challenges faced by complex enterprise organisations.\nWe understand what drives demand in your business: qualifications and care requirements in social care, covers and demand spikes in hospitality, footfall and peak periods in retail. This industry expertise, combined with AI intelligence, means Sona doesn't just tell you what's happening — it tells you what to do about it, and increasingly, does it for you.\nThe impact"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/",
+    "title": "Sona | AI for better workforce decisions",
+    "excerpts": [
+     "Introducing Sona ATS - taking a candidate from application to day one\nSona\nProducts\nForecasting AI-powered labour demand forecasting Scheduling Autonomous scheduling HR Core HR built for frontline teams Payroll Payroll that just works Raffy AI Assistant Your AI workforce assistant\nATS Applicant tracking and hiring LMS Learning and compliance training Reporting Real-time insights and analytics Integrations Connect with your existing tools Employee App The app your team will actually use\n\n...\n\nAI for better workforce decisions\n\nSona helps large organisations improve efficiency and performance by raising the quality of workforce decisions across every location.\nBook a demo Take a tour\nClient results\n\nBusiness impact is immediate and measurable\n\nLabor costs come down. Service quality goes up. Admin that once took hours now takes minutes – or happens automatically.\n1-2%\nLabor cost reduction in the first month\n25%+\nEBITDA improvement at enterprise scale\n8 hours\nPer manager, per week, saved on admin\nHow Sona Works\n\n...\n\nGreensleeves Care\nAria Care\nAdvinia\nArdent Care\nInsomnia Cookies\nTao Group\nPaul\nVoyage Care\nPizza Pilgrims\nCaring Homes\nThe Belfry\nAvery\nPopeyes\nHallmark\nSalutem\nDakota Hotels\nNational Care Group\nHawksmoor\nKisimul\nBeaumont\nAchieve together\nLoungers\nCommunity Integrated Care\nRandalls\nChoice Support\nOle & Steen\nLiaise\nFirmdale Hotels\nCartrefi Cymru\nSRSL Group\nSignature\nJRK Group\nYorkshire Care Group\nGreensleeves Care\nAria Care\nAdvinia\nArdent Care\nInsomnia Cookies\nSona\nAI workforce management that gives your managers superpowers. Built for enterprise complexity.\n Funded by the European Union\nBook a demo\n\nProduct\n\n* Raffy AI Assistant\n* Forecasting\n* Scheduling\n* HR\n* Payroll\n* Reporting\n* Integrations\n\nSolutions\n\n* Hospitality\n* Hotels\n* Care\n* Retail\n* Logistics\n\nResources\n\n* Customer Stories\n* Blog\n* Publications\n* Events\n* Trust Centre\n\nCompany\n\n* About Us\n* Careers\n* Pricing\n© Sona. All rights reserved.\nPrivacy Policy Cookie Policy"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/?from=AppAgg.com",
+    "title": "Sona | AI for better workforce decisions",
+    "excerpts": [
+     "AI Workforce Management\n\nAI for better workforce decisions\n\nSona helps large organisations improve efficiency and performance by raising the quality of workforce decisions across every location.\nBook a demo Take a tour\nWhy Sona\n\nClear decisions. Lower costs. Better performance.\n\nWorkforce efficiency\n\nReduce overstaffing by matching staffing to real demand."
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sona-905e",
+    "title": "Sona - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "Resources Advanced Search\nStart Free Trial Talk With Sales Pricing Log In\nLog In Sona Growth Score 76 CB Rank 7053 Heat Score 31\nSave Actions\nAI for better workforce decisions\nFounded obfuscated\nobfuscation Private Series B London , England , United Kingdom 51-100 sona.ai  \nApps Artificial Intelligence (AI) Enterprise Software Software\nSona\nSection: Overview Actions\nOverview\nSona\nTotal Funding obfuscated\nobfuscation\nGrowth Score 76 Heat Score 31 Unlock best-in-class private company insights with Crunchbase Pro\n\n...\n\nGrowth Score - The measure of growth based on company activity, operational metrics, and investments\nGrowth Trend - The change in the growth score over the given time period\nHeat Score - The measure of the market interest, media activity, and Crunchbase profile activity\nHeat Trend - The change in the heat score over the given time period\nLearn More >\n3M 1Y 2Y 5Y 10Y\nSee more interactive data and historical milestones on desktop for the best experience ## About Sona\nCB Rank 7053\nAI for better workforce decisions\nFounded obfuscated\nobfuscation Private Series B London , England , United Kingdom 51-100 sona.ai  \nApps Artificial Intelligence (AI) Enterprise Software Software ## Funding Rounds\nSeries B obfuscated\nOBF in obfuscated\nobfuscation\nSeries A obfuscated\nOBF in obfuscated\nobfuscation\nDebt Financing obfuscated\nOBF in obfuscated\nobfuscation\nView all 5 rounds ## Key People\n\n...\n\n* Search 7M+ private companies\nTry Pro Free People\nView Profiles & Contacts\nHeadcount 51-100 Employee Profiles 4 Board Members and Advisors 3 Contacts 35 ## Employee Profiles\n* Photo of Ben Dixon\nBen Dixon Co-Founder & CTO\n* Photo of Oli Johnson\nOli Johnson Co-Founder and CFO\n* Photo of Steffen Wulff Petersen\nSteffen Wulff Petersen Co-Founder\n* Photo of Anthony Danon\nAnthony Danon Investor\nView All ## Board Members and Advisors\n\n...\n\nSub-Organizations\n\nNumber of Sub-Orgs 1\nWhich industries do these Sub-Organization operate in? Show\nYapster Logo\nYapster Subsidiary Frequently Asked Questions\nWhere is Sona 's headquarters? Sona is located in London , England , United Kingdom . Who invested in Sona ? Sona has 20 investors including N47 and Gradient . When was the last funding round for Sona ? Sona closed its last funding round on obfuscated\nobfuscation from a Series B round. Who are Sona 's competitors? Alternatives and possible competitors to Sona may include Dayforce , Workday , and Deputy . How much funding has Sona raised to date? Sona has raised obfuscated\nobfuscation .\nWho We Are"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a344bb4dd87c2f97c5e15ebe615bf694"
+ }
+}

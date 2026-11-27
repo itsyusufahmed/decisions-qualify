@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Qubrid AI",
+  "website": "https://qubrid.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Qubrid AI",
+   "website": "https://qubrid.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.582,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.014465856382539737
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.6984497820926644
+   }
+  },
+  "usage": {
+   "input_tokens": 2745,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://qubrid.com/careers",
+    "title": "Careers at Qubrid AI - Build the Future of GPU Cloud & AI Infrastructure | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI brings together cutting-edge GPUs, orchestration software, and applied AI tooling so teams can deploy ambitious models faster. We're expanding across engineering, product, and go-to-market.\n\n...\n\nWhether you thrive building systems or guiding customers, you'll collaborate closely with founders and product teams.\n\nEngineering\n\nHiring\nGPU systems, orchestration, inference services, and developer platform experiences.\n* GPU infrastructure\n* Inference services\n* Distributed systems\n* Developer experience\n\nProduct & Design\n\nHiring\nTranslate customer workflows into intuitive experiences across console, APIs, and docs.\n* Product strategy\n* UX for technical teams\n* Technical writing\n\nGo-To-Market\n\nHiring\nPartner with customers deploying AI workloads at scale across regulated industries.\n* Enterprise sales"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/careers/jobs",
+    "title": "Careers | Qubrid AI",
+    "excerpts": [
+     "Qubrid Careers\nSign in\n\nCareers\n\nJoin our team building AI infrastructure — train, deploy, and scale models with people who care about craft and clarity.\nPosition Location Type\nGPU Kubernetes Cluster Engineer Remote Full time\nFull Stack AI Engineer Remote Full time\n© 2026 Qubrid"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/careers/jobs/255d4c74189343d586d9d9373499aa7b",
+    "title": "GPU Kubernetes Cluster Engineer",
+    "excerpts": [
+     "Qubrid Careers\nSign in\n← All roles\n\nGPU Kubernetes Cluster Engineer\n\nRemote · Full time · Remote\nCompany: Qubrid AI (McLean, Virginia, USA) Work Mode: Work from Home | Type: Full-time Experience: 2+ years of relevant experience\n\n...\n\nApplications that do not answer them correctly and satisfactorily will be automatically rejected .\n* Work from home.\n* Full-time role: this position requires complete commitment.\n\n...\n\nWe are looking for a hands-on GPU Kubernetes Cluster Engineer with deep Linux, Kubernetes, cluster automation, and Helm package development expertise to deploy, manage, automate, and optimize GPU clusters used for AI training and large-scale inference workloads.\nThis role is for someone who has operated real production Kubernetes clusters - not just run local demos or followed tutorials. You will build and run highly available Linux-based GPU clusters, write the Helm charts and automation that deploy them, and own reliability across the stack."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/careers/jobs/35a677912add483a96497023cb47e0f6",
+    "title": "Careers - Full Stack AI Engineer",
+    "excerpts": [
+     "Qubrid Careers\nSign in\n← All roles\n\nFull Stack AI Engineer\n\nRemote · Full time · Remote\nCompany: Qubrid AI (McLean, Virginia, USA) Work Mode: Work from Home | Type: Full-time Experience: 2–3 years of relevant experience\n\nImportant Notes Before Applying\n\n* Work from home.\n* Full-time role: this position requires complete commitment.\n\n...\n\nResponsibilities\n\n1. Full Stack Product Development\n\n* Design and develop end-to-end SaaS applications from scratch\n* Build responsive, scalable, and user-friendly frontend applications\n\n...\n\n* Develop dashboards, admin panels, and workflow management systems\n* Design scalable, multi-tenant application architectures\n\n2. Applied AI & AI Engineering\n\n* Design, develop, and integrate practical AI-powered features into SaaS products and business applications\n* Work with open-source AI models and deploy them in real-world production environments"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/",
+    "title": "More than a NeoCloud - The Unified Platform for GPUs & Open Models",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nMore than a NeoCloud The Unified Platform for GPUs & Open Models\n\nAny GPU. Any Model. Anywhere! GPUaaS and one API for inference on open models. Deploy on-demand in the cloud or reserve dedicated infrastructure on-premises for sovereign AI.\nLaunch GPUs Explore Models\n$1.38 /hr\nOn-Demand starts at\n< 60 sec\nGPU Provisioning\n65 +\nOpen Source Models\n$0.12 /1M\nInference, starting at\nLive Model Inference Sandbox\nZero Cold Start\nReasoning & Math Code Generation Multimodal Vision Enterprise RAG\nModel: DeepSeek V4 Pro\nSpeed: 142 tok/s TTFT: 12ms Cost: $0.00018\n\n...\n\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/about",
+    "title": "About Us | A Note From Our Founder | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "But today, the market is shifting radically toward production-scale inference. As enterprises move from building models to actually running them in real-world workflows, they face a massive wall.\nOn one side, developers are locked into expensive, proprietary ecosystems with unpredictable token costs for inference APIs.\n\n...\n\nThe Solution: Scalable Compute for Every Stage of the Lifecycle\n\nWe built the Qubrid AI platform to break down these walls.\n\n...\n\nWe provide the elite, industrial-grade compute horsepower needed to sustain massive pipelines, handle heavy traffic, and process enterprise-scale datasets.\nCluster Options\n\nOwn Your AI Stack\n\nFrom a $5 inference test to a $5B production architecture, this is AI infrastructure for everyone.\n\n...\n\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/contact",
+    "title": "Contact Us | Sales & Enterprise Support | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Whether you’re planning a new AI initiative, scaling GPU infrastructure, or evaluating hybrid deployment options, our specialists can help you design the right architecture, pricing model, and onboarding plan.\n\nEnterprise deployments\n\nDesign reserved clusters, dedicated bare metal, or on-prem appliances with managed services.\n\nAI platform onboarding\n\nGet help connecting workloads to Qubrid’s model catalog, orchestration APIs, and observability.\n\nPartnerships & resellers\n\nExplore integrations, OEM opportunities, and co-sell programs tailored to your market.\n\nSupport & success\n\nAlready a customer? Let us know how we can assist with operations, optimization, or training.\n703-570-7300\nTalk directly with our sales engineering team about your GPU needs.\ndigital@qubrid.com\nSend project details or partnership questions and we’ll respond within one business day."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/solutions/ai-powered-marketing-prospect-outreach",
+    "title": "AI-Powered Marketing & Prospect Outreach | Automated Growth | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Lead data is scattered and underused\n\nProspect signals across websites, documents, and profiles are rarely unified — reducing targeting accuracy and message relevance.\n03\n\nContent generation pipelines are inconsistent\n\nWithout structured AI workflows, outreach content quality varies across campaigns, channels, and team members.\nThe Solution\n\nRun High-Volume, Personalized Outreach with AI\n\n01\n\nAI Prospect Research\n\nAutomatically summarize complex profiles, company, and account info from public and internal data sources.\n02\n\nPersonalized Outreach\n\nGenerate tailored emails, LinkedIn messages, and sequences. Score content with marketing models.\n03\n\nMulti-Channel Content\n\nCreate outreach content for email, social, ads, and landing pages from one workflow.\n04\n\nWorkflow Automation"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/hosting",
+    "title": "Managed AI Inference & GPU Infrastructure Hosting | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "NVIDIA Certified Data Centers are available in our network. Not all facilities are certified.\nEnterprise AI infrastructure, fully managed and customer-owned\n\n...\n\nNo need to hire infrastructure engineers, negotiate with OEMs, or manage data center relationships.\n\n...\n\nEnterprise GPU data center aisle with dedicated server racks and environmental monitoring\nFacility\nTier III+ Colocation\nLive\nEnterprise hosting\nGPU-Ready Data Center\nPower\n17KW+\nPer rack power\nUptime\n\n...\n\nQubrid AI Controller dashboard with GPU utilization, node status, RAM and disk monitoring\nLive monitoring coverage\n* GPU utilization\n* CPU utilization\n* Memory consumption\n* Storage I/O\n\n...\n\n* 02\n\nLLM hosting & inference\n\nProduction-grade LLM serving with optimized batching, KV cache management, and autoscaling.\n* 03\n\nAPI deployment"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/pricing",
+    "title": "Pricing | Qubrid AI Platform | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nSimple, transparent pricing\n\nPay only for what you use. No hidden fees across AI models, GPU compute, and hardware.\nAI Models GPU Compute AI Appliances\nShow: 5 / page 10 / page 20 / page 50 / page\nGet API Key\n* Model | Input / 1M | Output / 1M\n* Qwen/Qwen4-Max | $1.62 | $4.88\n* thinkingmachines/Inkling-2-Small | $0.34 | $1.15\n* RekaAI/reka-edge-2603 | $0.11 | $0.11\n* RekaAI/reka-flash-3 | $0.11 | $0.23\n* Qwen/Qwen3.8-Max | $1.90 | $5.69\n* Qwen/Qwen3.8-Max-0902 | $1.90 | $5.69\n* Qwen/Qwen3.8-Flash | $0.13 | $0.44\n* Qwen/Qwen3.8-27B | $2.00 | $6.00\n* Qwen/Qwen3.7-Max | $2.50 | $7.50\n* Qwen/Qwen3.7-Plus | $0.40 | $1.60\n1–10 of 68 models\n1 2 3 4 5\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ffebdcfebcfe9fee5a2a1e9882ad6785"
+ }
+}

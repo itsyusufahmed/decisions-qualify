@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Ethos",
+  "website": "https://askethos.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Ethos",
+   "website": "https://askethos.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.599,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 0.00021859350514775815,
+     "canada": 0.00015398906663901746,
+     "united_kingdom": 0.9913622949954556,
+     "germany": 0.0001744768309073027,
+     "france": 0.0001868053957067177,
+     "netherlands": 0.00033023258700650766,
+     "israel": 0.00040486340273167677,
+     "india": 0.00016115154024570912,
+     "australia": 0.0001501244704498468,
+     "singapore": 7.452822314184357e-05,
+     "other": 0.00044136766671735463,
+     "unknown": 0.006341572315850825
+    },
+    "confidence": 0.9905770490859516
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.08262216845273283,
+     "51_200": 0.0482617060021769,
+     "201_1000": 0.6588636837545851,
+     "1001_plus": 0.012690582378886612,
+     "unknown": 0.1975618594116184
+    },
+    "confidence": 0.5735796046932314
+   }
+  },
+  "usage": {
+   "input_tokens": 5184,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/askethos",
+    "title": "Ethos | LinkedIn",
+    "excerpts": [
+     "Ethos’ cover photo\nEthos\n\nEthos\n\nTechnology, Information and Internet\n\nLet opportunities find you 👉 askethos.com\n\nSee jobs Follow\n* View all 670 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nEthos matches people to opportunities with AI. From AI search, warm outreach, expert interviews to actionable insights, we have automated the process of accessing human intelligence end-to-end. Leading organizations - investment funds, Fortune 500 enterprises, and frontier AI labs - partner with Ethos to source expertise in hours instead of weeks, powering critical decisions in due diligence, market research, and AI development. For professionals, Ethos is a single profile that unlocks infinite opportunities. Our AI maps your unique expertise across the economy, connecting you to paid consultations, advisory roles, and full-time positions that match your knowledge - all automatically. We leverage cutting-edge AI to fulfil our mission: to advance economic opportunities for all.\nWebsite askethos.com\nExternal link for Ethos\nIndustry Technology, Information and Internet\nCompany size 2-10 employees\nType Privately Held\nFounded 2024\n\nEmployees at Ethos\n\n* ### Jaco van der Bruggen\n* ### Kelly O'Neill\n* ### Cara Jurkowski\n* ### Dennis Geers\nSee all employees\n\nUpdates\n\n* \nEthos reposted this\nEthos\n95,305 followers\n3d\n* Report this post\nToday we’re excited to open a private beta of our Eval platform: run any frontier eval, on any model, including your own. For now, it's invite-only while we test it with a small group of teams.\n\n...\n\n→ See exactly where a model fails - Follow every step each agent took, with errors flagged, and compare models on the same task side by side. If you’d like access, send us a message or request an invite at evals.askethos.com 🚀\nEthos Evals: the easiest way to evaluate any model evals.askethos.com\n75 7 Comments\nLike Comment Share\n* \nEthos reposted this\nJames Lo\n1mo\n\n...\n\n* Ethos reposted this\nJames Lo\n6mo Edited\n* Report this post\nToday Ethos announces our $22.75M Series A led by Andreessen Horowitz , with participation from General Catalyst , XTX Ventures , Evantic Capital , and Common Magic . You are so much more than what AI can automate. Ethos is here to unlock your potential. The judgment you've built over your career. The instincts that come from having actually done something.\n\n...\n\n…more\nPlay Video\nVideo Player is loading.\nLoaded : 13.32%\n0:00\nPlay Back to start\nStream Type LIVE\nCurrent Time 0:00\n/\nDuration 1:19\n1x\nPlayback Rate\nShow Captions\nMute\nFullscreen\n2,169 296 Comments\nLike Comment Share\n* \nEthos\n95,305 followers\n7mo\n* Report this post\nThey're building AI to replace you. But what if AI works for you? Our industry created the most powerful technology in history - then pointed it at everything except the one thing that truly matters: Making sure you can earn a living doing what you love. That's why we built Ethos . Talk to your Ethos."
+    ]
+   },
+   {
+    "url": "https://agent.askethos.com/privacy",
+    "title": "Ethos Privacy Policy | Ethos",
+    "excerpts": [
+     "With your permission, we use analytics and performance cookies to improve your experience by helping us understand how the site is used, remember your preferences, and support our marketing. You can read more about cookies and how we process your data in our privacy policy .\nReject Accept\n← Back\nethos\n\nEthos Privacy Policy\n\nLast Updated: 14 August 2026\n\nIntroduction\n\nAt Ethos Artificial Intelligence Limited ( “Ethos” , “we” , “us” , or “our” ), we value your privacy and are committed to protecting your Personal Data, which is information that identifies or can, in combination with other information, reasonably identify you ( “Personal Data” ). This Privacy Policy explains how we collect, use, transfer, retain, disclose, and safeguard your Personal Data when you interact with us, whether through our website, mobile applications, the Ethos platform (including the Platform Agents and other AI Tools, as defined in our Expert Terms and Conditions ), products, or services (collectively, “Services” ), or if your Personal Data has been obtained through publicly available sources or other third parties.\nThis Privacy Policy applies to:\n* Visitors to our website located at askethos.com (including all subdomains thereunder), and any related websites operated by Ethos and any applications available on or through such websites (collectively, the “Website” ).\n\n...\n\n1. Who We Are\n\nWe are Ethos Artificial Intelligence Limited. Our registered office is located at Office 3.01, MYO, 42-50 York Way, Kings Cross, London, N1 9AB, United Kingdom.\nFor privacy-related matters, you can contact us at: Email: support@askethos.com\n\n2. What Personal Data We Collect\n\nWe may collect the following categories of Personal Data, including, but not limited to, the specific pieces of Personal Data described in each of them:\n\n...\n\nIf we make material changes to the Privacy Policy, Ethos will take commercially reasonable efforts to notify you and take additional steps as required by law. If you disagree with changes to this Privacy Policy, you should deactivate your account and discontinue your use of the Services. Contact us via email at support@askethos.com if you wish to request the removal of your Personal Data under our control.\n\n17. Contact Us\n\nIf you have questions about this Privacy Policy, or regarding your Personal Data, you can contact us via email at support@askethos.com .\n© 2026 Ethos. All rights reserved.\nPrivacy Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ethos/__DrGOEKoOb42jqEFTjcURnA22MjOu8iN0H-HyVM7mOOI",
+    "title": "Ethos - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "Website agent.askethos.com/\nEmail ID *****@askethos.com\nRegistered Address C/O COGENCY GLOBAL (UK) LIMITED 6 LLOYDS AVENUE, UNIT 4CL, LONDON, ENGLAND, EC3N 3AX\nKey Metrics\nFounded Year\n2024\nLocation\nLondon, United Kingdom\nStage\nSeries A\nTotal Funding\n$30M in 2 rounds\nLatest Funding Round\nSeries A, May 06, 2026, $*****\nInvestors\nAndreessen Horowitz & 9 more\nRanked\n3 rd among 32 active competitors\nEmployee Count\n670 as on Oct 31, 2026\nSimilar Companies\nGLG & 30 more\nView Ethos' full profile"
+    ]
+   },
+   {
+    "url": "https://graphiq.ai/dossier/ethos-askethos",
+    "title": "Ethos Headquarters & Office Locations | GraphIQ",
+    "excerpts": [
+     "Ethos Headquarters & Office Locations | GraphIQ\n\nEthos headquarters is in London, England, United Kingdom. Office locations, competitors and company facts from the GraphIQ.ai identity graph. Updated November 2026.\n* Entity ID: graphiq.ai/dossier/ethos-askethos#organization\n* Legal name: Ethos Artificial Intelligence Limited\n* Sector (inferred): Business Services\n* Headquarters: 6 Lloyd's Avenue, London England EV3V 3AX, United Kingdom\n* Website: askethos.com/\n* Founded: 2024\n* Employees: 7\n* Also listed at: linkedin.com/company/askethos\n* Last updated: 2026-11-14\nHeadquarters6 Lloyd's Avenue, London, England EV3V 3AX, United KingdomOpen in Google Maps ↗\nLegal name\nEthos Artificial Intelligence Limited\nIndustry\nSoftware\nFounded\n2024\nWebsite\naskethos.com ↗\nLinkedIn\nLinkedIn profile for Ethos ↗\n\nEthos office locations\n\n1 total\n* City | State / region | Country | Type\n* London | England | United Kingdom | Headquarters\nParent company\nNo parent company recorded in GraphIQ.ai.\nVerified November 2026 from public filings, company websites and news · Methodology\nOpen in GraphIQ.ai →\n\nMore Ethos data in GraphIQ.ai\n\nThis page shows the public record. Sign in with a work email to open the rest of the entity.\nContact us Try for free →\n*\n\n...\n\nSubsidiaries, people and lookalike companies.\n\nWho uses the Ethos entity\n\n* \n\nRevenue and GTM teams\n\nTerritories, enrichment and account expansion on one resolved account.\nRevOps →Sales & marketing →\n* \n\nDevelopers and AI agents\n\nThe entity and its relationships through the REST API and MCP server.\nDevelopers →\n* \n\nPrivate equity and investors\n\nCorporate family, comparable companies and deal sourcing.\nPrivate equity →\n*\n\n...\n\nSupplier vetting, ownership and jurisdiction checks against one verified entity.\nGovernment →\n\nAbout Ethos\n\nEthos is headquartered in London, England, United Kingdom. Founded in 2024, the company employs approximately 7 people worldwide.\n\nWhere is Ethos's main office?\n\nEthos's main headquarters office is located at 6 Lloyd's Avenue, London, England EV3V 3AX, United Kingdom. This is the company's primary corporate address.\n\nWhat does Ethos do?\n\nEthos is an AI-driven platform that matches individuals with opportunities. It uses AI to scan hundreds of millions of profiles and match clients with the most relevant experts for insight-driven calls. The platform streamlines the entire process from booking to communication and compensation, making it equitable for clients and experts. While currently focused on expert calls, Ethos is expanding to match advisors with startups, speakers with events, and talent with employers.\nOne entity, every stage\n\n...\n\n6. 6Expand Find the next buyer inside Follow subsidiaries and divisions to the next team that can buy. Account expansion →\nExpansion wins become seeds for the next lookalike list\nAbout the source\n\nWhat is GraphIQ.ai?\n\nA B2B identity graph. It resolves each organization into one verified entity and maps its parent and subsidiaries, employees, competitors and news signals. Revenue teams use it in the product; AI agents query it through the REST API and MCP server.\nPOST/api/v2/organizations/search\n* Identity graph →\n* API →\n* MCP server →\n* Comparisons →\n\nEthos: frequently asked questions\n\nWhere is Ethos headquarters?\n\n6 Lloyd's Avenue, London, England EV3V 3AX, United Kingdom.\n\nWhen was Ethos founded?\n\nHow many employees does Ethos have?\n\nAbout 7, as of November 2026 (GraphIQ.ai estimate)."
+    ]
+   },
+   {
+    "url": "https://agent.askethos.com/terms",
+    "title": "Terms of Use | Ethos",
+    "excerpts": [
+     "With your permission, we use analytics and performance cookies to improve your experience by helping us understand how the site is used, remember your preferences, and support our marketing. You can read more about cookies and how we process your data in our privacy policy .\nReject Accept\n← Back\nethos\n\nTerms of Use\n\nLast Updated : 8 July 2026\n\nIntroduction\n\nThese Terms of Use (“ Terms ”) constitute an agreement between you (“ you ”) and Ethos Artificial Intelligence Limited, a company incorporated in England and Wales with its registered office at Office 3.01, MYO, 42–50 York Way, Kings Cross, London N1 9AB, United Kingdom, and its affiliates or assigns (collectively, “ Ethos ,” “ we ,” “ us ” or “ our ”) and govern your use of the website located at askethos.com (including all subdomains thereunder), and any related websites operated by Ethos and any applications available on or through such websites (collectively, the “ Site ”). Please read these Terms carefully. You should print a copy of these Terms for your records.\nBY ACCESSING OR USING THE SITE, YOU ARE AGREEING TO BE BOUND BY ALL TERMS, CONDITIONS AND NOTICES CONTAINED OR REFERENCED IN THESE TERMS. IF YOU DO NOT AGREE TO THESE TERMS, PLEASE DO NOT USE THE SITE. FOR CLARITY, EACH PARTY EXPRESSLY AGREES THAT THESE TERMS ARE LEGALLY BINDING UPON IT.\n\n...\n\nEthos may assign its rights and duties under these Terms to any party at any time without notice to you. You may not assign your rights and duties under these Terms without Ethos’s express written consent.\nIf any provision of these Terms is held to be invalid or unenforceable, the remaining provisions will continue in full force.\n\nContact Us\n\nIf you have any questions regarding the Site, please feel free to send us an email at support@askethos.com .\n© 2026 Ethos. All rights reserved.\nPrivacy Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://askethos.com/",
+    "title": "Ethos",
+    "excerpts": [
+     "Cloud Infrastructure · Distributed Systems\n94\nExpert Score\n↑ 12\n12\nCompleted\nengagements\n4.9\nRating\n★\nRecent Activity\nInbound request from Series B AI startup\n2h ago\nPayment received: $800 advisory call\n1d ago\nProfile viewed by Sequoia Capital\n2d ago\nEarned this quarter\n$8,400\n\nYour next opportunity is waiting\n\nJoin thousands of experts earning from their knowledge.\nGet matched to opportunities\nEthos is always free to use.\n© 2026 Ethos. All rights reserved.\nHome Privacy Policy Terms of Use Expert Terms Cookie preferences\nFind people Find opportunities\nEthos - Human intelligence, on-demand"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/ethos_4",
+    "title": "Ethos company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Ethos\n\nSave\nAI expert network with voice onboarding for capability-based matching.\nHQ location\nLondon, United Kingdom\nWebsite\naskethos.com\nLaunch date\nSep 2023\nEmployees\n501-1000people\nEnterprise value\n$91—137m\nlinkedin.com/company/askethos/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* fintech\n* enterprise software\n* artificial intelligence\n* generative ai\n* genai applications\n* core ai\n* investment research\n* uk is8 digital and technologies\n* uk is8 financial services\nOverview Similar companies\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Mar 2025 * | * General Catalyst\n* 8VC\n* Interface Capital\n* Conviction\n* * Common Magic | €3.0m | Seed\n* May 2026 * | * General Catalyst\n* Andreessen Horowitz\n* XTX Ventures\n* Common Magic\n* * Evantic Capital | $22.8m | Series A\n* Total Funding |  | 000k | \nUpgrade to view funding data\nUpgrade plan\nSign in to unlock notes & more\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about Ethos\nMade with AI Edit\nEthos is a London AI expert-network company founded by James Lo (CEO; formerly McKinsey and SoftBank) and Dr Daniel Mankowitz (CTO; formerly Google DeepMind) that matches organisations with domain specialists using voice-based expert onboarding and richer capability signals than job titles alone. Clients—including hedge funds, private equity firms, AI labs and consultancies—query the network in natural language; Ethos also draws on public sources such as papers and blogs, and runs paid consultations with transcripts. The platform aims to improve both expert discovery and monetisation of specialised knowledge. After emerging from stealth with a $3.25 million seed in March 2025 led by General Catalyst (with 8VC, Conviction and others), Ethos raised a $22.75 million Series A in May 2026 led by Andreessen Horowitz, with General Catalyst, XTX Markets, Evantic Capital and Common Magic, to expand the network and product. Sources: TechCrunch 6 May 2026; Tech.eu March 2025.\nHeadcount\nThis is a premium feature\nUnlock Premium access to view detailed headcount data, with breakdowns by department and location.\nBook a Demo\nTraffic\nThis is a premium feature\nUnlock Premium access to view detailed information about web visits and app downloads.\nBook a Demo"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/599875-48",
+    "title": "Ethos (Media and Information Services (B2B)) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nEthos (Media and Information Services (B2B)) Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2023\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 9\nEmployees\n\n* Latest Deal Type\n\n* 2ndary - Private\n\n* Investors\n\n* 20\n\nEthos (Media and Information Services (B2B)) General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://agent.askethos.com/ethos-dpa",
+    "title": "Data Processing Agreement | Ethos",
+    "excerpts": [
+     "← Back\nethos\n\nData Processing Agreement\n\nLast Updated: 8 July 2026\n\nIntroduction\n\nThis Data Processing Agreement (“ DPA ”) is entered into by and between:\n1. Ethos Artificial Intelligence Limited (“ Ethos ” or the “ Processor ”), a company incorporated in England and Wales with its registered office at Office 3.01, MYO, 42–50 York Way, Kings Cross, London N1 9AB, United Kingdom; and\n2. the customer entity identified as “you” under the Ethos Terms of Use, as “you” or “Expert” under the Expert Terms and Conditions, and/or as “Client” on an Order Form executed under a master services agreement or other customer agreement entered into with Ethos, or any other entity that determines the purposes and means of Processing Personal Data for which Ethos acts as Processor or service provider/contractor (“ User ” or the “ Data Controller ”).\nThis DPA is entered into in connection with the Ethos Terms of Use, the Expert Terms and Conditions and/or the master services agreement or other customer agreement (as applicable) between User and Ethos, which govern User’s use of the platform made available by Ethos (the “ Agreement ”) but only to the extent such Agreement relates to Processing of Personal Data for which Ethos acts as Processor or service provider/contractor on behalf of User.\n\nRoles and Scope\n\n...\n\nin Attachment B; (x) Annex III is completed by reference to the Sub-processor Site, as updated in accordance with Section 7; and (xi) for the UK Addendum, the information required by Tables 1 to 3 is completed with the information set out in this DPA, Attachment A, Attachment B, and the Sub-processor Site, and Table 4 specifies that neither Party may end the UK Addendum under Section 19 except as permitted by the UK Addendum.\n© 2026 Ethos. All rights reserved.\nPrivacy Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://www.gaiiinstitute.com/atlas/ethos",
+    "title": "Ethos — Expert network built on AI voice interviews and skills mapping | GAII Atlas",
+    "excerpts": [
+     "GAII Atlas · Research & Intelligence · Expert networks & primary research\nEt\n\nEthos\n\nExpert network built on AI voice interviews and skills mapping\nEthos is a London expert network that profiles experts through AI-conducted voice interviews, letting hedge funds, private equity firms, consultancies and AI labs search for expertise in plain language. Its voice agents can also run client interviews, and it raised a $22.75M Series A in May 2026.\nGAII take Serves AI-lab data demand alongside investors; check expert compliance screening matches incumbent networks' standards.\nWebsite askethos.com Headquarters London, UK Company type Startup Funding $26M · Series A Latest round Series A · $22.75M · May 2026 Status Active Founders James Lo, Daniel J. Mankowitz Investors Andreessen Horowitz, General Catalyst, XTX Markets, Evantic Capital, Common Magic, 8VC Buyer Hedge funds Private equity Asset class Public equities Private equity Workflow Research & diligence Ai capability Voice & transcription Agents & automation Search & RAG Delivery SaaS application\nExplore similar companies in the Atlas Request GAII coverage\nGAII ID GAII-T0160 · Updated 2026-11-16 · Compiled from public sources for educational and informational purposes. Not investment advice.\nGAII Institute\nResearch, evaluation and convening on generative AI in investment management. New York.\n\nResearch\n\n* Perspectives\n* GAII Intelligence\n* Courses\n* The book\n\nEvents\n\n* GAIIM 2026 on demand\n* GAIIM 2025\n* The AI-Powered Investor\n* Upcoming events\n\nInstitute\n\n* About\n* Contact\n* LinkedIn\n* YouTube\nCopyright © 2026 – GAII Institute\n×\nGAII Insights\nResearch on AI in investing, in your inbox."
+    ]
+   }
+  ],
+  "decision_id": "decisions_c38fa1c3b5d2fda0e6d38ce425075c89"
+ }
+}

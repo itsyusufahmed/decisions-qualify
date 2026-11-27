@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Aikido",
+  "website": "https://aikido.dev",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aikido",
+   "website": "https://aikido.dev",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:24-05:00",
+ "http_status": 200,
+ "latency_s": 0.599,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.5301339085109944,
+     "canada": 0.0031217717950407136,
+     "united_kingdom": 0.0011509827113731818,
+     "germany": 0.0006896136098857531,
+     "france": 0.0015466976498786297,
+     "netherlands": 0.0017828435134954739,
+     "israel": 0.005518169144098767,
+     "india": 0.0008081984239181994,
+     "australia": 0.000949733761848216,
+     "singapore": 0.005122068914637097,
+     "other": 0.3247164947086928,
+     "unknown": 0.12445951725613691
+    },
+    "confidence": 0.4874188092847212
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0018845829291962769,
+     "51_200": 0.06989985716414115,
+     "201_1000": 0.8965178018234173,
+     "1001_plus": 0.008117925937505873,
+     "unknown": 0.02357983214573932
+    },
+    "confidence": 0.8706472522792715
+   }
+  },
+  "usage": {
+   "input_tokens": 3271,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://aikido.dev/company/about",
+    "title": "About | Aikido Security",
+    "excerpts": [
+     "San Francisco Office\nConnect\nLinkedIn\nYouTube\nX\nhello@aikido.dev\nCareers\nAbout Aikido\n\nGet Security Done, with Aikido.\n\nThe fastest European cybersecurity company to reach unicorn status.\nTry Aikido Now\n\n2022\n\nYear founded\n\n$85M\n\nFunding raised\n\n350+\n\nEmployee size\n\n+150k\n\nTeams protected\nWhy We're Here\nAll the security tools we used were slow, confusing, overpriced and noisy.\n\n...\n\nBy connecting code, cloud, and runtime data, our products work together to find the right issues and fix them faster.\nOur vision is self-securing software.\n\n...\n\nLouis Jonckheere\nGeneral Manager, USA\nElie Boonefaes\nCFO\nIan Riopel\nASD\n\nBacked by incredible investors\n\nOffices\n\nUS HQ\n95 Third St, 2nd Floor San Francisco, CA 94103 United States\nMore information\n\n...\n\nSingapore 179097\nDefense HQ\n100 Summer Street STE 1600 Boston, Ma 02110\n\nJoin the ride\n\nWe’re looking for lots of talent\nGhent\nMarketing\n\nMarketing Operations Associate\n\nPosted on: November 16, 2026"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/company/europe-office",
+    "title": "European Office - Aikido Security",
+    "excerpts": [
+     "title: European Office image: https://cdn.prod.website-files.com/642adcaf364024552e71df01/67dd2d58e4d9c2dd5013c625_domain%20opengraph%20image%201%20(1).png\n\nBuilt for devs. Born in Belgium.\n\nEuropean Headquarters\n\nWe're on a mission to build developer-first security tools to help teams ship fast and stay secure. And we're hiring!\n\nLocation\n\nKeizer Karelstraat 15, 9000 Gent, Belgium (Get directions)      (Right in the heart of Ghent’s tech district)\n\nWhat Happens Here\n\nCore engineering, product, and security teams\n\n...\n\nSelim Decamps Aikido Machine Lead Engineer\n Tiburce Gridello\n Mathias Deloof AI Pentest Sales Lead\n Oscar Sanchez Jr. Security researcher\n Chris Holman DevRel\n<Willem Delbare>\nopen-LinkedIn-link\nWillem Delbare\nCo-Founder / CTO & CEO\n<Roeland Delrue>\nopen-LinkedIn-link\nRoeland Delrue\nCo-Founder / COO\n<Felix Garriau>\nopen-LinkedIn-link\nFelix Garriau\nCo-Founder / CMO\n<Madeline Lawrence>"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/contact",
+    "title": "Contact | Aikido Security",
+    "excerpts": [
+     "description: Have questions or concerns about our Aikido's code & cloud security software? Reach out to our team and get the answers you need to protect your business.\n\n...\n\nWe’d love to talk about how we can work together.\nBook a Meeting\n\nProduct\n\nGet support from our product team.\nContact Product\n\nDocumentation\n\nReview Aikido's documentation\nView our Documentation\n\nPress\n\nContact our press team.\nContact Press\n\nChat now\n\nContact our team now.\nChat now\nUS HQ\n330 N. Wabash 23rd Floor Chicago, IL 60611\nUS Office\n95 Third St, 2nd Fl, San Francisco, CA 94103, US\n\n...\n\n109 North Bridge Road, 5th floor, Singapore 179097\nJapan HQ\n18F Midtown Tower, 9-7-1 Akasaka, Minato-ku, Tokyo, Japan\n\n...\n\n}\n    ],\n    \"address\": [\n      {\n        \"@type\": \"PostalAddress\",\n        \"name\": \"US HQ\",\n        \"streetAddress\": \"330 N. Wabash, 23rd Floor\",\n        \"addressLocality\": \"Chicago\","
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/about",
+    "title": "About - Aikido Security",
+    "excerpts": [
+     "Aikido\nEN\nEN FR JP DE PT ES\nLogin Start for Free No CC required\nAbout Aikido\n\nGet Security Done, with Aikido.\n\nThe fastest European cybersecurity company to reach unicorn status.\nTry Aikido Now No CC required\n\n2022\n\nYear founded\n\n$85M\n\nFunding raised\n\n180+\n\nEmployee size\n\n+100k\n\nTeams protected\nWhy We're Here\nAll the security tools we used were slow, confusing, overpriced and noisy.\nSo we built better ones.\nTools developers actually want to use, and security teams can trust.\n\n...\n\nBy connecting code, cloud, and runtime data, our products work together to find the right issues and fix them faster.\nOur vision is self-securing software.\n\n...\n\nCo-founder / CTO & CEO\nRoeland Delrue\nCo-founder / COO & CRO\nFelix Garriau\nCo-founder / CMO\nMadeline Lawrence\nCGO\nLouis Jonckheere\nGM, US\n\nBacked by incredible investors\n\nOffices\n\nUS HQ"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/aikido",
+    "title": "Aikido — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Secure everything, compromise nothing\nSave\nFollow\nAikido is an artificial intelligence company in Ghent, Belgium, founded in 2022. It has raised $101.5M across 5 rounds, most recently a $60.0M Series B in January 2026.\nArtificial Intelligence Cybersecurity DevOps Developer Tools\nShare Claim or update this profile Report data issue\nHeadquarters Ghent\nEmployees 51–200\nFounded 2022\nBusiness Model B2B\nWebsite aikido.dev\nTotal Funding $101.5M\nLast Round $60.0M Series B Jan 2026\n\n...\n\nAikido Security is a unified developer-first security platform that enables engineering teams to secure their code, cloud infrastructure, and runtime environment from a single system.\n\n...\n\nFounded in Ghent, Belgium in 2022, Aikido reached unicorn status in January 2026 with a $60M Series B at a $1B valuation led by DST Global.\nLinkedIn X (Twitter) GitHub\n\nFunding History"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/company/san-francisco-office",
+    "title": "San Francisco Office - Aikido Security",
+    "excerpts": [
+     "description: Aikido Security builds developer-first application security tools that help teams ship fast and stay secure.\n\n...\n\nNoon Security is available to everyone\n — Protect your workforce from AI-powered attacks.\nNoon Security is available to everyone\nLearn more\nBuilt for devs. Backed in SF.\n\nSan Francisco Headquarters\n\nWe're on a mission to build developer-first security tools to help teams ship fast and stay secure. And we're hiring!\n\nLocation\n\n95 Third St, 2nd Fl, San Francisco, CA 94103 (Get directions) (In the heart of SoMa, near Salesforce Park)\n\nWhat Happens Here\n\nSales, customer success, and solution engineering\n\nLocal support for U.S.-based customers & partners\n\n...\n\nOliver Smith Security Researcher\n Debarshi Researcher\n Philippe Dourassov AI Pentest Lead\n Dylen Vandewalle\n Selim Decamps Aikido Machine Lead Engineer\n Tiburce Gridello"
+    ]
+   },
+   {
+    "url": "https://it.aikido.dev/company/europe-office",
+    "title": "European Office",
+    "excerpts": [
+     "Login Start for Free No CC required\nBuilt for devs. Born in Belgium.\n\nEuropean Headquarters\n\nWe're on a mission to build developer-first security tools to help teams ship fast and stay secure. And we're hiring!\n\nLocation\n\nKeizer Karelstraat 15, 9000 Gent, Belgium (Get directions)      (Right in the heart of Ghent’s tech district)\n\nWhat Happens Here\n\n...\n\nMathias Deloof AI Pentest Sales Lead\n Oscar Sanchez Security researcher\n Chris Holman DevRel\n<Willem Delbare>\nopen-LinkedIn-link\nWillem Delbare\nCo-Founder / CTO & CEO\n<Roeland Delrue>\nopen-LinkedIn-link\nRoeland Delrue\nCo-Founder / COO\n<Felix Garriau>\nopen-LinkedIn-link\nFelix Garriau\nCo-Founder / CMO\n<Madeline Lawrence>\nopen-LinkedIn-link\nMadeline Lawrence\nCo-Founder / CGO\n\n...\n\nopen-LinkedIn-link\nElie Boonefaes\nCFO\n<Ian Riopel>\nopen-LinkedIn-link\nIan Riopel\nASD\n\nStop By or Join Us\n\nWant to visit the office or learn about working here?\nContact Our Belgian Team  See Careers\n{"
+    ]
+   },
+   {
+    "url": "https://de.aikido.dev/company/press-kit",
+    "title": "Press Kit | Aikido Security",
+    "excerpts": [
+     "Founded in Ghent, Belgium, Aikido Security builds developer-first security products, with a vision for self-securing software. Aikido's central security platform secures code, cloud and runtime, helping teams to reduce risk without slowing down development. Aikido is trusted by over 150,000 teams, with a global customer base including: Deel, Revolut, SoundCloud and Niantic.\n\nAwards & honorable mentions\n\n<down arrow>\n#1 fastest-growing company in the Sifted 100: France and Benelux Leaderboard\nEY Scale-Up of the Year 2025\n\n...\n\nAikido's central security platform secures code, cloud and runtime, helping teams to reduce risk without slowing down development.\",\n    \"foundingDate\": \"2022-01-01\",\n    \"address\": {\n      \"@type\": \"PostalAddress\",\n      \"addressLocality\": \"Ghent\",\n      \"addressCountry\": \"BE\"\n    },"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/aikido-security",
+    "title": "Aikido Security | LinkedIn",
+    "excerpts": [
+     "San Francisco, CA 48,634 followers\n\nSecure everything devs build, ship & run.\n\nSee jobs Follow\n* View all 351 employees\n* Report this company\n\nAbout us\n\nSoftware development has changed.\n\n...\n\n-> Aikido delivers continuous, autonomous security that gets developers back to building. Powering more than 50,000 organizations, from ambitious startups to major enterprises and Fortune 500 companies, including Revolut, Deel, n8n, the Premier League, Tines, SoundCloud, and more. Get devs back to building.\nWebsite https://www.aikido.dev\nExternal link for Aikido Security\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, CA\nType Privately Held\nFounded 2022\nSpecialties AppSec, Software Security, Web App Security, Application Security, Cloud Security, Cybersecurity, DevSecOps, Code Health, Code Quality, Developer Productivity, Pentesting, Supply Chain Security, Open Source Security, and Bug Bounty"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/",
+    "title": "Aikido Security | Secure everything your devs build, ship & run.",
+    "excerpts": [
+     "Device Protection Runtime Protection Bot Protection\nExplore Aikido Protect\n Watch video\n\nQuote\n\nFirst and last name\nJob title\nat\nCompany\n\nData\n\ndata expl\n\nData\n\ndata expl\n\nData\n\ndata expl\n\nHeading 1\n\n...\n\nNicolai Brogaard\nService Owner of SAST & SCA\nat\nVisma\n\n150+\n\nPortfolio companies\n\n2.7M\n\nCustomers\n\n1\n\nSCA & SAST solution\n\nAt the frontier of solving security’s biggest challenges. Our mission?\n\n...\n\n\"logo\": \"https://drive.google.com/uc?id=1DpG3mE12E3HDIC5sOFpjs0qdU9pUNVYQ&export=download\",\n        \"sameAs\": [\n          \"https://www.linkedin.com/company/aikido-security/\",\n          \"https://twitter.com/AikidoSecurity\",\n          \"https://www.youtube.com/@aikidosecurity\"\n        ],\n        \"address\": [\n\n...\n\n\"@id\": \"https://www.aikido.dev/#faq\",\n        \"mainEntity\": [\n          {\n            \"@type\": \"Question\",\n            \"name\": \"How does Aikido know which alerts are relevant?\",\n            \"acceptedAnswer\": {"
+    ]
+   }
+  ],
+  "decision_id": "decisions_49a05c17040b78f393dd5e80cc3abde3"
+ }
+}

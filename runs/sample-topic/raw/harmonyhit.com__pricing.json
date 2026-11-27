@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Harmony Healthcare IT",
+  "website": "https://harmonyhit.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Harmony Healthcare IT",
+   "website": "https://harmonyhit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.848,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9220407177890145
+   }
+  },
+  "usage": {
+   "input_tokens": 2341,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.harmonyhit.com/pricing",
+    "title": "Pricing",
+    "excerpts": [
+     "HealthData Platform ™ is offered in standard, enterprise and Software as a Service (SaaS) pricing models to accommodate the legacy data managements needs of any size healthcare delivery organization.\nTo provide accurate pricing for migration and data archiving projects up front, Harmony Healthcare IT asks questions about the data source, including source system name, version, database size\n\n...\n\nThe questions may vary based on the system type to inform a scope of work.\nThere are four basic components to HealthData Platform ™ pricing:\n\nProfessional Services\n\n...\n\nBest Places to Work in Indiana\nHarmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant\nHITRUST Certified\nProud Partner of the CHIME Foundation"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/about-us/",
+    "title": "About Us - Healthcare Data Management Software & ...",
+    "excerpts": [
+     "Without the right solutions, organizations face data silos, compliance risks, and rising costs. Harmony Healthcare IT ensures that data remains an asset, not a burden.\n\n...\n\nHealthData Locker ™ Tiers 1 & 2 minimize storage costs while ensuring access.\nLearn More\n#### Managed Care Oversight\nOur managed care oversight solution enables configurable workflows by state, integrations, and compliance oversight, with low IT lift.\nLearn More\n\nHarmony Ignite ™ Platform\n\n...\n\nOur healthcare data management expertise ensures it.\n\nHarmony Healthcare IT’s Repeatable, Scalable Approach to Healthcare Data Management\n\n...\n\nHarmony Healthcare IT helps healthcare organizations answer that question throughout their modernization journey, whether they’re migrating to new systems , retiring applications, scaling application rationalization efforts, or managing multiple initiatives simultaneously."
+    ]
+   },
+   {
+    "url": "https://harmonyhit.com/products/",
+    "title": "Products",
+    "excerpts": [
+     "Without the right solutions, organizations face data silos, compliance risks, and rising costs. Harmony Healthcare IT ensures that data remains an asset, not a burden.\nBy Topic By System By Role By Medical Facility/Specialty\n#### New System Implementation\nEnsure seamless system transitions with secure data extraction, migration, and archival.\nLearn More\n\n...\n\n#### Extraction\nEfficiently retrieve data from applications to ensure a seamless transition and uninterrupted access to critical information.\n\n...\n\nHealthData Locker ™ Tier 3 offers a limited interface for basic actions like upload, download, and delete, with metadata tagging and retention rules for organization.\nLearn More\n#### Cold Storage\n\n...\n\nHealthData Locker ™ Tiers 1 & 2 minimize storage costs while allowing a technical resource to receive access to data if needed.\nLearn More\n\nLive Data Solutions"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/contact",
+    "title": "Contact Harmony Healthcare IT | Get in Touch Today",
+    "excerpts": [
+     "Problems You Face\n\nScattered records, evolving regulations, and manual processes create inefficiencies that impact access, security, and care.\n\n...\n\nHealthData Locker ™ Tiers 1 & 2 minimize storage costs while ensuring access.\nLearn More\n#### Managed Care Oversight\nOur managed care oversight solution enables configurable workflows by state, integrations, and compliance oversight, with low IT lift.\nLearn More\n\nHarmony Ignite ™ Platform\n\n...\n\nWhether you're retiring legacy systems, planning a migration, or navigating compliance — we're here to help.\n\nComplete the form to connect with our team. We'll align with your goals and respond with the expertise you need to take the next step.\n\nSales 574.314.9302 Support 800.781.1044\ninfo@harmonyhit.com\n3454 Douglas Road South Bend, IN 46635"
+    ]
+   },
+   {
+    "url": "http://harmonyhit.com/services/data-services",
+    "title": "Healthcare Data Services | EHR Data Management Services | HHIT",
+    "excerpts": [
+     "* Security\n* Who We Serve\n* Who We Are\nWhat We Do\nServices\nData Management\n\nData Management\n\nSpecializing in healthcare data services for hospitals and health systems, physician practices, EHR vendors, and ACOs/HIEs\n\nExtraction, Conversion, Migration, Retention, Integration, Destruction\n\nGet full-service lifecycle data management services for electronic health records (EHR) or enterprise resource planning (ERP) systems.\nData Extraction Learn more Data Conversion Learn more Data Migration Learn more Data Retention Learn more Data Integration Learn more Data Destruction Learn more\nWant on-time results for multifaceted data management projects? Harmony Healthcare IT has the deep industry experience to deliver comprehensive health data services, collaborating with you to plan, develop, test, and implement the best approach for moving your organization’s data.\nManaging clinical, financial, and business data from hundreds of EHR software brands as well as from ERP, human resource, accounting and"
+    ]
+   },
+   {
+    "url": "https://harmonyhit.com/",
+    "title": "Healthcare Data Management Software | Harmony Healthcare IT",
+    "excerpts": [
+     "Without the right solutions, organizations face data silos, compliance risks, and rising costs. Harmony Healthcare IT ensures that data remains an asset, not a burden.\n\n...\n\nAutomated management for state agency programs.\nManaged Care Oversight\n\nHarmony Ignite ™ Platform\n\nThe Harmony Ignite ™ Platform is purpose-built to support AI and research with one of the largest longitudinal, de-identified healthcare datasets.\nWhether your focus is data contribution, AI development, or research and real-world data, find the information and resources most relevant to your work.\nDiscover Harmony Ignite ™ Platform\n Harmony Healthcare IT KLAS overall Vendor Score Harmony Healthcare IT Named as KLAS High Performer\nHIPAA Compliant\nHITRUST Certified\n\n...\n\n* About Us\n* Resources\n* Customer Support\n* Events\n* Contact Us\n\nCompany\n\n* Sales 574.314.9302\n* Info@harmonyhit.com\n* 3454 Douglas Road, South Bend, IN 46635"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/services/",
+    "title": "Services",
+    "excerpts": [
+     "Without the right solutions, organizations face data silos, compliance risks, and rising costs. Harmony Healthcare IT ensures that data remains an asset, not a burden.\nBy Topic By System By Role By Medical Facility/Specialty\n#### New System Implementation\nEnsure seamless system transitions with secure data extraction, migration, and archival.\nLearn More\n\n...\n\nWarm Storage is ideal for securely storing business-critical data that needs occasional access. HealthData Locker ™ Tier 3 offers a limited interface for basic actions like upload, download, and delete.\nLearn More\n#### Cold Storage\n\n...\n\nHealthData Locker ™ Tiers 1 & 2 minimize storage costs while ensuring access.\nLearn More\n#### Managed Care Oversight\nOur managed care oversight solution enables configurable workflows by state, integrations, and compliance oversight, with low IT lift.\nLearn More\n\nHarmony Ignite ™ Platform"
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/harmony-healthcare-it-and-carahsoft-partner-to-streamline-access-to-data-archiving-and-compliance-management-solutions-for-healthcare-organizations/",
+    "title": "Harmony Healthcare IT and Carahsoft Partner to Streamline Access to Data Archiving and Compliance Management Solutions for Healthcare Organizations ",
+    "excerpts": [
+     "Harmony Healthcare IT , a leading provider of healthcare data lifecycle management solutions, and Carahsoft Technology Corp ., The Trusted Government IT Solutions Provider ® , today announced a partnership. Under the agreement, Carahsoft will serve as Harmony Healthcare IT’s Master Government Aggregator ® , making the company’s migration, archiving and compliance management solutions available to the Public Sector through Carahsoft’s reseller partners and National Association of State Procurement Officials (NASPO) ValuePoint, The Interlocal Purchasing System (TIPS), OMNIA Partners, E&I Cooperative Services Contract and The Quilt contracts.\n\n...\n\nHarmony Healthcare IT’s solutions are available through Carahsoft’s NASPO ValuePoint Master Agreement #AR2472, TIPS\n\n...\n\nFor more information, contact the Carahsoft Team at (571) 590-6500 or HarmonyHIT@carahsoft.com . Learn more about Harmony Healthcare IT solutions here .\nJune 23, 2026 June 23, 2026\n\nReady to connect?"
+    ]
+   },
+   {
+    "url": "https://trust.harmonyhit.com/",
+    "title": "Trust Center - Harmony Healthcare IT",
+    "excerpts": [
+     "Harmony Healthcare IT logo Opens in new tab\n|\nHarmony Healthcare IT's Trust Center\nRequest access\n\nHarmony Healthcare IT\n\ninformationsecurity@harmonyhit.com\nPrivacy Policy Opens in new tab\nOverview Resources Controls FAQ\nHarmony Healthcare IT is a data management firm that moves and stores patient, employee and business records for healthcare organizations. To strengthen care delivery and improve lives, vital information is preserved and managed in a way that keeps it accessible, usable, interoperable, secure and compliant.\nWhatever the legacy data needs – we get it done. That includes offerings around the lifecycle of data, ranging from application portfolio rationalization to data extraction, migration, conversion, retention, integration and destruction.\n\n...\n\nOur customers’ legacy systems get inventoried and prioritized in an online application rationalization tool called HealthData Planner™."
+    ]
+   },
+   {
+    "url": "https://www.harmonyhit.com/harmony-healthcare-it-announces-ceo-transition",
+    "title": "Harmony Healthcare IT Announces CEO Transition ",
+    "excerpts": [
+     "## Health Data Management: Parkview Health aims to enhance efficiency with archiving solutions Learn More\n* Contact Us\nPress Release\n\nHarmony Healthcare IT Announces CEO Transition\n\nShare\n    \n\nSummary\n\nHarmony Healthcare IT has named Brian Liddell as Chief Executive Officer as part of a planned leadership transition. Founder Tom Liddell will continue to serve as Chairman of the Board, remaining actively engaged in guiding the organization’s long‑term strategy.\n\nJoin Fellow Healthcare IT Pros\n\n...\n\nTom will transition from the CEO role to serve as Chairman of the Board, remaining actively engaged in providing strategic guidance and supporting the company’s long‑term direction.\n\n...\n\nHaving previously served as President and Chief Financial Officer, he played a central role in advancing the company’s growth, operational strength, and strategy."
+    ]
+   }
+  ],
+  "decision_id": "decisions_57842a45e04f90c46c76ef1f875e9035"
+ }
+}

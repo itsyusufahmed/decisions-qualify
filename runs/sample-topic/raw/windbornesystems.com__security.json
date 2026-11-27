@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "WindBorne Systems",
+  "website": "https://windbornesystems.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "WindBorne Systems",
+   "website": "https://windbornesystems.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:06-05:00",
+ "http_status": 200,
+ "latency_s": 0.498,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.07176507388185523
+   }
+  },
+  "usage": {
+   "input_tokens": 2503,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://windbornesystems.com/faq",
+    "title": "FAQ | WindBorne",
+    "excerpts": [
+     "Contact\nSign In\n\nFrequently Asked Questions\n\n* Do WindBorne balloons pose a risk to airplanes?\n* What does it mean that WindBorne is airspace compliant?\n\n...\n\n* What makes WindBorne balloons so sustainable?\n\nDo WindBorne balloons pose a risk to airplanes?\n\nNo, our balloons are designed to avoid impact with aircrafts and are lightweight enough to be safe even in the unlikely event of a midair collision.\n\n...\n\n) Additionally, though not required, we frequently issue Notices to Airmen (NOTAMs) and coordinate with local air traffic control when conducting launches to keep relevant partners informed of our operations.\n\n...\n\nWhat are key safety and security features of WindBorne balloons?\n\nSince its founding in 2019, WindBorne has conducted more than 4,000 launches. We have been coordinating with the FAA for the entire history of the company and file NOTAMs (aviation alerts) for every balloon we launch and we exceed the safety and operational standards outlined in 14 CFR Part 101, which governs high-altitude balloon systems."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/ext/legal",
+    "title": "Terms of Service, Privacy & Cookie Policies | WindBorne Systems",
+    "excerpts": [
+     "Turn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\n...\n\n* Sign in\n* Contact us\n\nLegal\n\nOn this page\nTerms of Service Effective Sep. 4, 2026 Privacy Policy Effective Oct. 22, 2026 Cookie Policy Effective Oct. 22, 2026\n\nTerms of Service\n\n...\n\ndevice type, access times, requested pages or features, and performance or error information. The information collected depends on the Service and features you use.\n\n...\n\nWebsite form submissions include the submission page and, when available, referring-page and campaign information.\n\n...\n\nWe may use these technologies in communications to understand whether messages are opened, as described in our Privacy Policy. This does not mean that every email or marketing website page contains a beacon.\nWindBorne Systems is based in Redwood Shores, California. Our technology is invented, designed, and manufactured in the USA."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/platform/forecasts",
+    "title": "AI Weather Forecasts: WeatherMesh & MetaMesh | WindBorne Systems",
+    "excerpts": [
+     "* Platform\nOur platform\n\nClosing the atmospheric data gap\n\nProprietary global observations and AI forecasting models work together as one weather system.\n\nTechnology\n\n* Observations\n* Forecasts\n\n...\n\n* Sign in\n* Contact us\n\nProprietary data. Hourly refresh. Better forecasts.\n\nWindBorne’s model portfolio includes WeatherMesh-6 Global and WM-6 3km, our next-generation AI models, and MetaMesh, our blended point-forecast model.\nExplore the models Talk to our team\nOur models\n\nAI and blended. One forecast stack.\n\nWeatherMesh is our record-breaking AI model.\n\n...\n\nForecast time step 3-hour\nUpdate frequency Hourly\nOutput type 128-member ensemble\nVariables 163 total: 125 upper-air + 38 surface variables\nBacktest availability April 2025 to present\nAI model\n\nWeatherMesh‑6 3km\n\nResolution 3 km\nCoverage CONUS + Europe\nForecast horizon 72 hours (3 days)\nForecast time step Hourly\nUpdate frequency Every 15 minutes\nOutput type Deterministic"
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/",
+    "title": "AI Weather Forecasts & Atmospheric Data | WindBorne Systems",
+    "excerpts": [
+     "Resources\n\n* API Documentation\n* Benchmarks\n* FAQ\n* Solutions\nOur solutions\n\nMake the weather work for you\n\nTurn global forecasts into decisions, workflows, and automations built around your operating environment.\n\nExplore\n\n* Individuals\n* Enterprise\n* Company\nAbout WindBorne\n\nBuilding a planetary nervous system\n\nWe fuse unparalleled atmospheric observations with state-of-the-art AI forecasts to create weather certainty.\nSocial\n    \n\nCompany\n\n* Mission\n* Blog\n* Newsroom\n\n...\n\nWindBorne designs, builds, and operates the only technology that captures atmospheric profiles everywhere. Each balloon controls its altitude and flies autonomously for weeks.\n\n...\n\nWindBorne is proud of the breadth of our partnerships, which span from United States and international governments, to the private sector, to world-renowned philanthropic organizations."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/windborne",
+    "title": "WindBorne Systems | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nWindBorne Systems’ cover photo\n\nWindBorne Systems\n\nAviation & Aerospace\n\nRedwood City, California 9,675 followers\n\nBuilding a planetary nervous system\n\nSee jobs Follow\n* View all 95 employees\n* Report this company\n\nAbout us\n\nCreating weather certainty. WindBorne fuses unparalleled data from our constellation of smart, long-duration sensing balloons with state-of-the-art AI forecasts.\nWebsite https://windbornesystems.com\nExternal link for WindBorne Systems\nIndustry Aviation & Aerospace\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2019\n\nEmployees at WindBorne Systems\n\n* ### Mike Smith\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 95 employees at WindBorne Systems"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/19132352",
+    "title": "WindBorne Systems | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nWindBorne Systems’ cover photo\n\nWindBorne Systems\n\nAviation & Aerospace\n\nRedwood City, California 9,640 followers\n\nBuilding a planetary nervous system\n\nSee jobs Follow\n* View all 103 employees\n* Report this company\n\nAbout us\n\nCreating weather certainty. WindBorne fuses unparalleled data from our constellation of smart, long-duration sensing balloons with state-of-the-art AI forecasts.\nWebsite https://windbornesystems.com\nExternal link for WindBorne Systems\nIndustry Aviation & Aerospace\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2019\n\nLocations\n\n* Primary\n1600 Bridge Pkwy\nRedwood City, California 94065, US\nGet directions\n\nEmployees at WindBorne Systems\n\n* ### Mike Smith\n* ### Shik Sundar\n* ### Todd Hutchinson\n* ### Nikhil Basu Trivedi"
+    ]
+   },
+   {
+    "url": "https://www.digitalocean.com/customers/windborne-systems",
+    "title": "Customers - WindBorne Systems",
+    "excerpts": [
+     "<-Back to customer stories\n\nTable of contents\n\nTable of contents\nWindBorne Systems began as a college side project, when a group of students launched weather balloons for fun. “Eventually this became a company and we realized that it could make a pretty major impact in how weather forecasting works,” explained Joan Creus-Costa, one of WindBorne’s founders.\nThe company’s breakthrough idea was to create weather balloons that last weeks or even months, rather than just hours. This dramatically increases the volume and coverage of weather data, particularly over oceans and remote regions where traditional balloons can’t reach. Today, WindBorne operates the largest balloon constellation in the world while also developing state-of-the-art deep learning models for real-time forecasting.\n\nThe Challenge"
+    ]
+   },
+   {
+    "url": "https://www.windbornesystems.com/blog/windborne-systems-raises-37-million-to-build-the-worlds-weather-intelligence-infrastructure",
+    "title": "WindBorne Systems Raises $37 Million to Build the World's Weather Intelligence Infrastructure",
+    "excerpts": [
+     "Oversubscribed Series B co-led by Khosla Ventures and Galvanize as WindBorne triples revenue and its balloon constellation in a single year\nREDWOOD CITY, CA--( BUSINESS WIRE )--WindBorne Systems, the weather intelligence company building the world's largest atmospheric sensing network and the AI models it powers, today announced $37 million in Series B funding, bringing total funding to more than $62 million. The oversubscribed round was co-led by Khosla Ventures and Galvanize, with participation from Translink Capital, Biprogy, Lux Capital, and existing investors.\n\n...\n\nBecause the balloons collect new data in places where it wasn’t previously available, WindBorne can provide earlier insight into hurricanes, atmospheric rivers, and other severe weather events before they reach populated areas. The end result of AI models powered by real data is forecasts that are materially more accurate than those available today."
+    ]
+   },
+   {
+    "url": "https://webflow.windbornesystems.com/mission",
+    "title": "Mission | WindBorne",
+    "excerpts": [
+     "Contact\nSign In\n\nOur Mission\n\nWindBorne's mission is to build a planetary nervous system by scaling our constellation of long-duration weather balloons to cover 100% of the Earth.\nWe provide people, governments, and industries with unprecedented environmental data and insights through a global atmospheric sensing constellation and AI-powered predictions. We are building the tools humanity needs to mitigate and manage the most destructive aspects of weather uncertainty. By instrumenting the environment and advancing forecasts, our planetary nervous system will make the world safer and more sustainable for everyone.\nDown arrow icon\n\nPrevention\n\n...\n\n* Inform the actions of crisis responders, such as firefighters, who need to know where wildfires will burn hottest, or where winds will blow next\nWindBorne Systems is based in Redwood Shores, California."
+    ]
+   },
+   {
+    "url": "https://windbornesystems.com/mission",
+    "title": "Our Mission | WindBorne Systems",
+    "excerpts": [
+     "* Platform\nOur platform\n\nClosing the atmospheric data gap\n\nProprietary global observations and AI forecasting models work together as one weather system.\n\nTechnology\n\n* Observations\n* Forecasts\n\n...\n\n* Sign in\n* Contact us\nWindBorne's mission is to build a planetary nervous system : a constellation of thousands of long-duration balloons that distribute weather sensors over 100% of Earth.\n\nWhy build a Planetary Nervous System?\n\nThis nervous system advances humanity’s understanding of and ability to thrive on Earth, especially in the face of a changing climate.\nHuman civilization only has adequate sensing where it exists: which is just 15% of the planet. But the atmosphere is a global system, and in order to accurately know the weather a week in advance, you must know the current state of weather everywhere.\n\n...\n\nOur constellation of balloons, Atlas , is the most efficient solution for distributing sensors over the globe."
+    ]
+   }
+  ],
+  "decision_id": "decisions_14cfc74b1603149dd53c1ed7cbb8ec28"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Nanonets",
+  "website": "https://nanonets.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Nanonets",
+   "website": "https://nanonets.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.414,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9981019194654479
+   }
+  },
+  "usage": {
+   "input_tokens": 2146,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://nanonets.com/",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "New Meet Trail, the company brain for AI agents , from the team behind Nanonets . Explore Trail\nNanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nGet started for free Book a demo\n\nTurn your business processes into AI agents\n\nNanonets converts policies, procedures, systems, knowledge into AI agents that run your business. business processes.\nBook a demo\n\n...\n\nScan Fax · Delta Mfg\nPO_scan_004.tif\nSales order Held — price mismatch\n$3,150.00\nPO-52131 · 2 SKUs Cash Application / 04 Cash applied the day it lands Remittance\n$47,900.00\nNorthbrook Foods\nINV-70214\n\n...\n\nLedger · JE-5534\nOrder Management / 03 Orders in, from any format Email orders@brightco.com\nPO attached — need by Friday\nSales order Created\n$18,640.00\nPO-52114 · 3 SKUs\nPDF Meridian Supply\nPO-48192.pdf\nSales order Created\n$7,210.00\nPO-48192 · 5 SKUs\nEDI Northline Retail\n850 · 27 line items\nSales order Created\n$112,480.00\nPO-52130 · 27 SKUs\nScan Fax · Delta Mfg\nPO_scan_004.tif"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/pricing?sa=X",
+    "title": "Pricing | Nanonets",
+    "excerpts": [
+     "Pricing\n\nPay for what runs. Nothing else.\n\nNo platform fees. No seat licenses. Start free with $50 in credits and scale as your volume grows.\nStarter\nFree\n$50 in credits to start\n\n...\n\n* Cloud storage connectors\n* Up to 3 users\n* Community support\nGet started free\nGrowth\nVolume pricing\nContact us for a quote\nFor teams processing at scale.\n\n...\n\nSimple blocks cost less. Complex AI blocks cost more. Total cost = number of runs × block price.\nSimple operations\n$0.02 / run\nFormatting, routing, export\nStandard AI\n$0.10 / run\nClassification, validation\nComplex AI\n$0.30 / run\nData extraction, generative AI\nA typical invoice processing workflow runs 4–6 blocks per document.\n\n...\n\nYes, every account starts with $50 in free credits, no card required, so you can process documents before you spend a dollar. When you're ready, $100/month gets you 100 credits."
+    ]
+   },
+   {
+    "url": "https://www.nanonets.com/pricing",
+    "title": "Pricing | Nanonets",
+    "excerpts": [
+     "Nanonets Nanonets\nProducts\nSolutions\nCustomers\nPricing\nResources\nBook a demo Get Started\nPricing\n\nPay for what runs. Nothing else.\n\nNo platform fees. No seat licenses. Start free with $200 in credits and scale as your volume grows.\nStarter\nFree\n$200 in credits included\nStart automating immediately. No platform fees, no commitments. Pay only for what you use.\n\n...\n\nStandard AI\n$0.10 / run\nClassification, validation\nComplex AI\n$0.30 / run\nData extraction, generative AI\nA typical invoice processing workflow runs 4–6 blocks per document. Volume discounts apply on Credits Accelerate and Enterprise plans.\nFAQ\n\nCommon questions.\n\nWhat are credits?\nCredits are prepaid usage you can spend across any workflow blocks.\n\n...\n\nAt $0.30 per complex AI block, that's under $2 per invoice end-to-end.\nCan I switch plans?\nYes. You can upgrade to Growth or Enterprise at any time."
+    ]
+   },
+   {
+    "url": "https://www.statementtosheet.com/compare/nanonets",
+    "title": "Nanonets Pricing 2026: Plans, Free Tier & Alternative",
+    "excerpts": [
+     "Runs Us: Browser (desktop and mobile) Nanonets: Browser + API Free use Us: 5 pages every day with a free account Nanonets: $50 in free credits, no card required (Starter). Free bank statement to Excel converter page also offered (PDF, PNG, JPG up to 50MB). Entry paid plan Us: $12 / mo for 200 pages Nanonets: $100 / mo Export formats Us: Excel, CSV, QBO Nanonets: Excel, CSV, JSON, API Scanned PDFs (OCR) Us: Nanonets: Balance check Us: Nanonets: Not stated Your statements Us: Never stored: processed in memory and discarded Nanonets: Not stated on their site\nNanonets pricing Home / Compare / Nanonets vs Nanonets logo\nStatementToSheet vs Nanonets\nNanonets pricing, free tier and features for bank statements, side by side with ours. Nanonets facts are from Nanonets's own website, checked on"
+    ]
+   },
+   {
+    "url": "https://purchaseorders.io/blog/nanonets-pricing",
+    "title": "Nanonets Pricing and Nanonets API Cost per Purchase Order",
+    "excerpts": [
+     "documents and more | Purchase orders and order documents only\nSetup | Build a workflow from blocks | None, fields are predefined\nTrial | $50 in credits, no card | 25 pages once, no card Take the 500 POs a month example again, at two pages each. How much does Nanonets cost?\nFor a small team, Nanonets costs $100 a month on the Starter plan after the $50 signup credit is used up. That $100 buys 100 credits that you spend on block runs. For larger volumes, the Growth plan is priced by volume on a quote, with up to 40 percent off credit purchases, and Enterprise is custom. What you actually pay depends on how many documents you process and how many blocks each one passes through, not on a seat count. Nanonets states there are no platform fees and no seat licenses.\nNanonets pricing plans side by"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/?via=topaitools",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "What you might be wondering\nHow is a Nanonets agent different from a chatbot or copilot? − Chatbots and copilots assist a person. Agents complete the work end-to-end — reading inputs, applying your rules, and posting decisions into your systems of record. No human in the middle by default, with full review when you want one. Where do the agents actually run? + What stops an agent from doing the wrong thing? + What happens when the agent is not sure what to do? + How does the agent learn our business rules? + How long does it take to put an agent into production? + What systems do agents work across? + We already have an agent builder platform. Why do we need this? +\nSee it run on your process."
+    ]
+   },
+   {
+    "url": "https://www.itechguides.com/products/nanonets-accounts-payable-automation",
+    "title": "Nanonets Accounts Payable Automation Review (2026)",
+    "excerpts": [
+     "integrations. Ranked #12 of 32 in Accounts Payable Automation Software by our editors (8.2/10); pricing: Free plan; best for broad, flexible AP automation teams. 8.2 /10 ★★★★☆ Editor score Visit Nanonets Nanonets Accounts Payable Automation logo Nanonets Accounts Payable Automation 8.2\nOverview\nEditorial review\nPricing\nAlternatives Visit Nanonets ↗ Nanonets Accounts Payable Automation logo Nanonets Accounts Payable Automation 8.2 Visit Nanonets\nAt a glance Growth and Enterprise plans use quote-based pricing\nAdvanced enterprise controls require the Enterprise plan\nAccounting integrations on the cheapest paid plan are unclear For the maker Is Nanonets Accounts Payable Automation yours? Claim it free to correct its facts, add screenshots and answer reviews. Move up to #1 Nanonets"
+    ]
+   },
+   {
+    "url": "https://nanonets.com/?sa=X",
+    "title": "Nanonets: AI Agents for Enterprise Data Processing",
+    "excerpts": [
+     "Nanonets meets the highest industry standards for your security & compliance. We include all default controls that you'd expect, including SAML SSO, audit logs, IP allow-listing, data lifecycle management, and much more. SSO & SCIM SAML, OIDC, and SCIM user provisioning with Okta, Azure AD, Google Workspace. Role-based access Full RBAC and fine-grained access control across orgs, workspaces, agents. Audit logs Every agent run, approval, and data access is recorded, and streams to your SIEM. Private deployment VPC, single-tenant cloud, or on-prem. Choose your infra and network policies. Data residency Pin data processing to US, EU, APAC regions. Customer data never leaves your boundary."
+    ]
+   }
+  ],
+  "decision_id": "decisions_2522f59557b7fc7c3067a47c533f7d4e"
+ }
+}

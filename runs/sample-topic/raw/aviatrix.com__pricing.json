@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aviatrix",
+  "website": "https://aviatrix.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviatrix",
+   "website": "https://aviatrix.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.464,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.8833624084133578
+   }
+  },
+  "usage": {
+   "input_tokens": 2596,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://docs.aviatrix.com/docs/cloud/platform-administration/overview/subscription-plan-options",
+    "title": "Aviatrix PaaS Subscriptions - Aviatrix Documentation",
+    "excerpts": [
+     "Subscribe to Aviatrix PaaS\nYou can subscribe to Aviatrix Cloud Network Security Platform-as-a-Service (Aviatrix PaaS) as a 30-day free trial or a paid plan.\n\nSubscribe to a Free Trial Plan\n\nThe free trial version is full-featured and expires after 30 days. You receive notifications two weeks, one week, and one day prior to the expiration of the free trial plan.\nYou can subscribe to a paid plan any time during the trial period and retain all data accumulated during the trial.\n\nSubscribe to a Paid Plan\n\nYou can subscribe to an Aviatrix Cloud Network Security Platform-as-a-Service (Aviatrix PaaS) plan on Azure and AWS.\nOn Azure Marketplace, you can subscribe directly to a paid plan. You do not need to subscribe to a free trial plan first.\nOn AWS Marketplace, you must first subscribe to a free trial."
+    ]
+   },
+   {
+    "url": "https://aviatrix.ai/clearance/pricing",
+    "title": "Aviatrix Pricing: Free Until May 1, 2027, Then Per Workload",
+    "excerpts": [
+     "Pay by the month for the workloads you protect. Choose Outbound Containment, Lateral Containment or both.\nAvailable on AWS Marketplace\nEstimate your monthly bill\n$0\n\nFree until May 1, 2027, so you have time to patch.\n\nSubscribe on AWS Marketplace before May 1, 2027 and every workload is $0 until then. No form, no workload cap. After May 1 you pay the list prices below on your AWS bill, with nothing new to sign. We remind you before your first charge, and you can cancel in AWS Marketplace any time.\nSubscribe on AWS\nList prices per covered workload per month, from May 1, 2027. Your first 15 Outbound Containment workloads stay free. Both controls on one workload: $18.\nFree tier\n\nFree\n\n...\n\nA compromised workload reaches only what you've allowed, not the rest of your estate.\n$6 per covered workload per month\nBilled from the first workload\n* Policy between workloads by SmartGroup and tag"
+    ]
+   },
+   {
+    "url": "https://aviatrix.com/products/aviatrix-clearance/",
+    "title": "Aviatrix Clearance: Outbound and Lateral Containment for Cloud",
+    "excerpts": [
+     "Aviatrix Clearance gives every cloud workload a cleared list of what it may reach, Outbound Containment to egress internet traffic and Lateral Containment between workloads. Everything else is blocked, enforced in the network with nothing to install on the workload.\nSafe and more secure. 90 seconds\nEstimate · 60 seconds Estimate your Blast Radius Free through May 1, 2027\nBlast Radius Calculator · Free · 60 seconds\n\nHow much of your cloud can one compromised workload reach?\n\nStart with the shape of your estate and get a number.\n\n...\n\nAfter May 1, 2027, the Free Tier includes a free Containment Assessment and 15 workloads you can run in monitor or enforce mode, with no purchase and no time limit. Fifteen workloads cover a typical VPC or VNet. Contact Aviatrix for pricing beyond that.\nContact sales\n\nSee what every workload can reach, free, in 60 seconds"
+    ]
+   },
+   {
+    "url": "https://www.aviatrix.com/products",
+    "title": "Aviatrix Products – Unified Zero Trust Security Across All Clouds",
+    "excerpts": [
+     "aviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n1. Home\n2. Products\n\nSecure Workloads and Networks at Runtime\n\nUnified, full-path zero trust that extends into the cloud and scales across multiple clouds.\n\nZero Trust for Workloads\nZero Trust for Networking\nHero Image -Secure Workloads\n\nUtilize the Network Layer to Enforce Zero Trust Principles\n\nAviatrix Cloud Native Security Fabric™ (CNSF) embeds zero trust directly into your cloud network to broker identity-aware, one-to-one workload communication and block everything else—in line, in real time, at cloud scale.\nComprised of two products—Zero Trust for Networking and Zero Trust for Workloads—Aviatrix CNSF weaves unified enforcement into the cloud fabric, encrypting every connection and securing workloads with inline protection."
+    ]
+   },
+   {
+    "url": "https://aviatrix.ai/newsroom/press-release/aviatrix-launches-clearance",
+    "title": "Aviatrix Launches Clearance: Contain Breaches Without Outages",
+    "excerpts": [
+     "Aviatrix Launches Clearance to Limit What a Compromised Cloud Workload Can Reach, Without Breaking Production\n\nOct 26, 2026\nShare:\n   Copy Link\nNews\nNews\n\n...\n\nAll enterprises qualify. Teams can begin today with the free Containment Assessment at aviatrix.ai/containment-assessment , which is read-only, installs nothing, and can reserve AWS Marketplace enrollment, which opens November 1, 2026.\n\n...\n\nAviatrix Clearance includes a Containment Assessment and 15 workloads in monitor or enforce mode, with no time limit, enough to cover a typical VPC or VNet. Clearance is priced per workload and delivered on Aviatrix Cloud. Contact Aviatrix for pricing. The same two controls are available on Aviatrix Enterprise. Aviatrix Active Defense is available today in free early access for design partners."
+    ]
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/product/aviatrix-systems.aviatrix-enterprise-saas-contract?tab=overview",
+    "title": "Microsoft Marketplace | cloud solutions, AI apps, and agents",
+    "excerpts": [
+     "Aviatrix Enterprise Contract image\n\nAviatrix Enterprise Contract\n\nby Aviatrix Systems, Inc.\n\nSaaS\nFree Trial\nStarting at $7,300.00/year\nGet it now\nOverview Plans + Pricing Ratings + reviews Details + support\n\nAviatrix Enterprise provides advanced cloud networking solutions for enterprise environments.\n\nAviatrix: Regain Control of Your Network\n\nAviatrix Enterprise delivers advanced cloud networking and network security solutions that enable organizations to effectively connect and secure their hybrid and multi-cloud environments.\nThe Aviatrix Enterprise Contract listing grants you access to the full suite of Aviatrix Enterprise components, including:\n* Aviatrix Controller\n* Aviatrix CoPilot\n* Aviatrix Gateways\n* Aviatrix Edge\nWith Aviatrix Enterprise, organizations gain full control over their networks, deploying a control plane directly within their cloud environment.\nNote: Users must subscribe to the Aviatrix Cloud Network Controller (BYOL) and Aviatrix Cloud Network CoPilot (BYOL) marketplace listings to utilize the product."
+    ]
+   },
+   {
+    "url": "https://docs.aviatrix.com/docs/cloud/getting-started/aviatrix-paas-signup-waitlist",
+    "title": "Sign Up for Aviatrix Cloud Network Security PaaS on AWS",
+    "excerpts": [
+     "Sign Up for Aviatrix Cloud Network Security PaaS on AWS\n\nAviatrix Secure Cloud sign up\nYou can request a 30-day free trial subscription to the Aviatrix Cloud Network Security Platform-as-a-Service (Aviatrix PaaS) on AWS from aviatrix.com/aviatrix-paas.\n[!NOTE]\nTo subscribe to Aviatrix PaaS on Azure, see Azure Secure NAT Gateway Getting Started.\n\n...\n\nIf you are not a pre-approved customer, then when you submit your request for the free trial you will be put on a waitlist. An Aviatrix representative will contact you to determine if you meet the requirements for an Aviatrix free trial license.\nTo request a paid Aviatrix PaaS plan, contact Aviatrix Sales.\n\nSign Up from Aviatrix.com for a Free Trial\n\nCurrently, there are specific requirements that must be met to use Aviatrix PaaS with AWS."
+    ]
+   },
+   {
+    "url": "https://www.aviatrix.com/pricing",
+    "title": "Cloud Network Security | Runtime Protection for AI & Multicloud | Aviatrix® ",
+    "excerpts": [
+     "* Contact us\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nOverview Threat intelligence hub Command Center Visualize blast radius & threats\n\n...\n\nhalo\nContain cloud costs\n\nOne Policy, Every Cloud\n\nConsistent control across AWS, Azure, GCP, OCI, data center, and edge. Central intent adapts to each cloud, with IaC/GitOps support at scale.\nhalo\nTake advantage of AIs\n\nVisibility & Compliance\n\nBe audit-ready and ship faster with real-time flow maps, unified logs, and integrations that turn detection into in-line prevention.\nhalo\nThe Architectural Divide\n\n60 Pages. 5 Products. One Cloud.\n\nThat's what it takes to secure Azure with a centralized firewall architecture. Chokepoint Security routes every packet through an appliance — creating fragmentation, latency, and coverage gaps wherever the appliance can't reach."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-qzvzwigqw72ek?applicationId=AWSMPContessa&ref_=beagle&sr=0-3",
+    "title": "Aviatrix Cloud Network License Service | AWS Marketplace",
+    "excerpts": [
+     "View purchase options\nOverview\nFeatures\nPricing New\nLegal\nUsage\nSupport\nProduct comparison New\nReviews\n\nOverview\n\nTry agent mode\nCreate proposal\nAsk question\n\n...\n\nPricing\n* ABU $0.01/hr\n* VPC to VPC connections (Intra-Cloud Tunnel)*: $0.23/tunnel/hr\n* VPC to Remote Site connections (Inter-Cloud Tunnel)*: $0.70/tunnel/hr\n\n...\n\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\nAviatrix Cloud Network License Service\n\nInfo\nView purchase options\nPricing is based on actual usage, with charges varying according to how much you consume. Subscriptions have no end date and may be canceled any time.\nAdditional AWS infrastructure costs may apply.\n\n...\n\nThe exact resources that translate into units depend on your deployment. For a precise mapping to your gateways and traffic, contact the vendor.\nDoes this license work on its own, or do I need other subscriptions?"
+    ]
+   },
+   {
+    "url": "https://docs.aviatrix.com/docs/enterprise/10.0/guides/controlplane/aviatrix-licensing",
+    "title": "Aviatrix Licensing",
+    "excerpts": [
+     "Aviatrix offers licenses (unique customer IDs) to customers via Cloud Service Providers. A valid license is required to access and use Aviatrix Cloud Network Controller and Aviatrix Cloud Network CoPilot.\nAviatrix offers licenses (unique customer IDs) to customers via Cloud Service Providers. A valid license is required to access and use Aviatrix Cloud Network Controller and Aviatrix Cloud Network CoPilot.\n[!NOTE]\nYou must subscribe to the Aviatrix license listing to obtain a valid customer ID to activate any other Aviatrix offers.\n\nRequired Marketplace Offers\n\nTo deploy the Aviatrix cloud networking platform on AWS, Microsoft Azure, or GCP, three subscriptions are required from the CSP Marketplace.\n\n...\n\nThe required subscriptions per CSP are shown in the following table.\n* CSP | Offer | Description\n* AWS | Aviatrix Enterprise Contract | The Aviatrix Enterprise Contract listing provides the license (customer-id) required to active the Aviatrix Cloud Network Controller and Aviatrix Cloud Network CoPilot."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a9f202aaa4c4d071dcd57ce9b0ccf46e"
+ }
+}

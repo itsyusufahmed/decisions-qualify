@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Trusaic",
+  "website": "https://trusaic.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Trusaic",
+   "website": "https://trusaic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.495,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.5311376508472674
+   }
+  },
+  "usage": {
+   "input_tokens": 2491,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.trusaic.com/about",
+    "title": "About | Trusaic",
+    "excerpts": [
+     "Robert founded First Capitol Consulting, Inc. in 1999, serving over 5,000 global, national, and regional companies. In 2003, he founded, organized, and chartered US Metro Bank with an initial $19.6 million capital raise.\n\n...\n\nIn 2006, Robert developed TaxAdvantage® in partnership with Intuit, providing tax-centric data solutions for Intuit Employee Management Service’s 1.4 million customers. In 2019, First Capitol Consulting became Trusaic, and today is a leading software company focused on pay equity, DEI, and healthcare. Trusaic helps organizations build a better workforce so they can build a better business.\nRobert has served on the boards of MTV’s “Rock the Vote,” University of Southern California Pacific Asia Museum, Asian American Justice Center, and the Korean American Democratic Committee.\n\n...\n\neffectiveness and support the company’s goals and initiatives.\n\nFawn Rogers\n\nFounding Partner and Advisor"
+    ]
+   },
+   {
+    "url": "https://trusaic.com/wp-content/uploads/trusaic-tos-written-services-agreement-01.22.26.pdf",
+    "title": "Trusaic General Terms of Service - Written Service Agreements",
+    "excerpts": [
+     "If exempted, Client must provide documentation to Trusaic of such\nexemption. For Clients located in states requiring imposition of sales tax, Client’s state\n\n...\n\nauto renewal provision, including stand-alone Pay Parity ® , RAPTR, California Pay Data\nReporting, and EEO-1 reporting, shall renew for a new one year term unless notification is\nreceived at least 60 days prior to the expiration of the current term (“Subsequent Term”). All\nSubsequent Reporting Years or Subsequent terms are subject to a price increase based on\nthe consumer price index.\n1.4 CONFIDENTIALITY AND DATA SECURITY\n1.4.1 CLIENT USE OF TRUSAIC DOCUMENTS: Except as to the underlying content\nconsisting of Client Data, Trusaic shall retain ownership and a property interest (including"
+    ]
+   },
+   {
+    "url": "http://trusaic.com/contactus",
+    "title": "Contact Us | Trusaic",
+    "excerpts": [
+     "EU Pay Transparency Directive Cheat Sheet Read More\n\nEU Pay Transparency Directive Preparedness Guide\n\nA step-by-step guide of Trusaic’s approach to helping organizations comply with the EU Directive.\neuptd icon ###### Complete Solution Everything you need to comply in one, enterprise-ready platform Banner icon ###### Right to Information Automated RTI workflows to your HCM or within the platform\n\nResources\n\nEU Pay Transparency Directive_ Member State Transposition Monitor Read More\n\n...\n\n##### Get a Call Back Get in touch to discuss your needs and build toward a demo.\n\nCall Us\n\n[+1 (213) 382-1115](tel:+1 (213) 382-1115) Monday – Friday 8 am – 6 pm PT\nHave a quick question?  Reach out, and we’ll answer your call.\nTrusaic Logo - Pay Equity Perfected\n\nSolutions\n\n* PayParity®\n* Regulatory Pay Transparency Reporting™\n* Salary Range Finder®\n* TrueTransparency™"
+    ]
+   },
+   {
+    "url": "https://trusaic.com/contact-us",
+    "title": "Contact Us | Trusaic",
+    "excerpts": [
+     "Reach out to our team anytime we’d love to hear from you\n##### Schedule Demo Product walkthrough tailored to your needs that addresses your use cases.\n##### Get a Call Back Get in touch to discuss your needs and build toward a demo.\n\nCall Us\n\n[+1 (213) 382-1115](tel:+1 (213) 382-1115) Monday – Friday 8 am – 6 pm PT\nHave a quick question?  Reach out, and we’ll answer your call.\nTrusaic Logo - Pay Equity Perfected\n\nSolutions\n\n* PayParity®\n* Salary Range Finder®\n* Regulatory Pay Transparency Reporting™\n* TrueTransparency™\n* ACA Complete®\n* ACA Essential®\n* ACA State Filing\n* 1095-C Form Furnishing\n* IRS Penalty Letter Response\n* TaxAdvantage®\n\nAbout\n\n* Who We Are\n* Customer Advisory Board\n* Press Center\n* Careers\n\nResources\n\n* Events\n* Blog\n* Resource Center\n* Josh Bersin\n\nContact Us\n\n* Talk to Sales\n* Partner With Us\n* Sign In\n* Pay Equity\n* ACA Compliance\n* Schedule Demo\n* PayParity®\n* Salary Range Finder®"
+    ]
+   },
+   {
+    "url": "http://trusaic.com/terms-of-service",
+    "title": "Terms of Service | Trusaic",
+    "excerpts": [
+     "Any Workplace equity agreement with an auto renewal provision, including stand-alone Pay Parity ® , RAPTR, California Pay Data Reporting, and EEO-1 reporting, shall renew for a new one year term unless notification is received at least 60 days prior to the expiration of the current term (“Subsequent Term”). All Subsequent Reporting Years or Subsequent terms are subject to a price increase based on the consumer price index.\n1.4 CONFIDENTIALITY AND DATA SECURITY\n1.4.1 CLIENT USE OF TRUSAIC DOCUMENTS: Except as to the underlying content consisting of Client Data, Trusaic shall retain ownership and a property interest (including the right of reuse at the\n\n...\n\nReview these Terms thoroughly. The Terms is a legal agreement between you and Trusaic."
+    ]
+   },
+   {
+    "url": "https://trusaic.com/aca-compliance",
+    "title": "ACA Compliance Software Solutions and Services",
+    "excerpts": [
+     "Does ACA Complete® integrate with my HRIS or payroll platform?\n\nYes, ACA Complete integrates seamlessly with major HRIS, ERP, and payroll platforms, including Workday, SAP, UKG, and ADP — including bi-directional integrations with Workday and UKG.\n\n...\n\nthat have undergone mergers or acquisitions and are managing multiple EINs.\n5. \n\nWhat is the difference between ACA reporting and ACA compliance?\n\n...\n\n* ACA compliance (The Year-Round Strategy) : This is the monthly process of adhering to the Employer Mandate to avoid penalties. It involves tracking employee hours (using the Look-Back Measurement Method), extending offers of coverage to newly eligible staff, and calculating affordability every month to ensure your plan remains compliant.\n\n...\n\n7. \n\nHow is ACA affordability calculated?\n\nUnder the ACA, coverage is considered affordable if the employee’s required contribution for the lowest-cost, self-only plan (that provides Minimum Value) does not exceed a specific percentage of their household income."
+    ]
+   },
+   {
+    "url": "https://www.sap.com/partners/profile/trusaic",
+    "title": "Trusaic | SAP Partners",
+    "excerpts": [
+     "Trusaic\nwww.trusaic.com\nBUILD\nisSupportProficient:false\nOverview\n\nTrusaic Workplace Equity Software\n\nTrusaic's innovative software solutions guide you toward precise, compliant pay decisions to help organisations achieve pay equity for their global workforce. Partner with Trusaic and turn every pay decision into progress.\nlocation\nUnited States\nExpertise\n\nServices and specializations by product area\n\nTrusaic provides solutions to help organisations achieve pay equity and ensure compliance with global pay transparency regulations like the EU Directive. Our Workplace Equity Suite includes: PayParity to identify, understand, and resolve pay inequities with elite guidance and support, Salary Range Finder to prevent pay inequity by ensuring unbiased"
+    ]
+   },
+   {
+    "url": "https://apps.adp.com/en-US/apps/303771/trusaic/editions",
+    "title": "Editions & Pricing | ACA Complete | ADP Marketplace",
+    "excerpts": [
+     "Bestseller\nACA Complete\nStreamlined ACA Compliance Solution\nContact Us\nContact Us\n* Overview\n* Features\n* Reviews\n* Support & Terms\n* Overview\n* Features\n* Reviews\n* Support & Terms\nBestseller\nACA Complete\nContact Us\nContact Us\n* Overview\n* Features\n* Reviews\n* Support & Terms\n* Overview\n* Features\n* Reviews\n* Support & Terms\nBestseller\n\nACA Complete\n\nStreamlined ACA Compliance Solution\n4.9\n46 Reviews\nContact Us\nContact Us\n* Overview\n* Features\n* Reviews\n* Support & Terms\n* Overview\n* Features\n* Reviews\n* Support & Terms\n\nACA Complete\n\nPlan includes:\n* Secure Integration\n* Full Setup\n* Monthly Monitoring\n* On Demand Experts\n* IRS and State Filing\n* IRS and Exchange Defense\nPlan includes:\n* Secure Integration\n* Full Setup\n* Monthly Monitoring\n* On Demand Experts\n* IRS and State Filing\n* IRS and Exchange Defense\nShow More Info Hide\nLogin to view price\n\nACA Complete\n\nPlan includes:\n* Secure Integration\n* Full Setup\n* Monthly Monitoring\n* On Demand Experts"
+    ]
+   },
+   {
+    "url": "https://trusaic.com/payparity/",
+    "title": "Pay Equity Software | PayParity®",
+    "excerpts": [
+     "aca-complete ###### ACA Complete® Outsource ACA compliance and reporting to experts to minimize IRS penalty risk aca-essential ###### ACA Essential® Timely, accurate 1095-C forms preparation and\n\n...\n\n##### Enterprise-ready global compliance Designed to meet the complex pay equity needs of large multinational employers — Fortune 100 companies.\n\nFAQs\n\n1. \n\nWhat is pay equity software?\n\nPay equity software is used to help organizations analyze compensation data to identify, explain, and resolve unjustified pay disparities across gender, race, age, and other protected characteristics.\n\n...\n\n2. \n\nHow does PayParity help prevent pay inequities?\n\nPayParity provides a comprehensive pay equity analysis across gender, race, age, disability, and more – all in one advanced statistical model.\n\n...\n\nIn addition, we are SOC 2 Type II certified.\n6. \n\nHow does PayParity ensure attorney-client privilege?"
+    ]
+   },
+   {
+    "url": "https://trusaic.com/press-center/trusaic-launches-payparityavailable-on-workday-marketplace",
+    "title": "Trusaic Launches PayParity® Available on Workday Marketplace | Trusaic",
+    "excerpts": [
+     "EU Pay Transparency Directive Cheat Sheet Read More\n\nEU Pay Transparency Directive Preparedness Guide\n\n...\n\nTrusaic Launches PayParity® Available on Workday Marketplace\n\nTrusaic Launches PayParity® Available on Workday Marketplace\n\nTrusaic Launches PayParity® Available on Workday Marketplace\n\n...\n\nOur pay equity suite of products is augmented by Trusaic AI agents that simplify complex pay equity and transparency reporting tasks with precision. Organizations that partner with Trusaic turn every pay decision into progress. For more information about Trusaic, visit https://trusaic.com/\nTrusaic Logo - Pay Equity Perfected\n\nSolutions\n\n* PayParity®\n* Regulatory Pay Transparency Reporting™\n* Salary Range Finder®\n* TrueTransparency™\n* EU Pay Transparency Directive"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d1d201e5b95bff7a69f0a5e0906aea36"
+ }
+}

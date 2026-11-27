@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Qubrid AI",
+  "website": "https://qubrid.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Qubrid AI",
+   "website": "https://qubrid.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.499,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9571778056014081
+   }
+  },
+  "usage": {
+   "input_tokens": 4541,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://qubrid.com/hosting",
+    "title": "Managed AI Inference & GPU Infrastructure Hosting | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nManaged AI Inference & GPU Infrastructure Hosting\n\nYour GPUs. We run everything else.\nA dedicated NVIDIA GPU cluster, procured, deployed, and operated by Qubrid. You own the hardware—we handle hosting, operations, and the full AI software stack.\n* Dedicated rack hosting with up to 17KW+ per rack power. Your hardware, our facility.\n* Full NVIDIA stack management: drivers, CUDA, NCCL, Fabric Manager, firmware\n* End-to-end vendor coordination so you never deal with OEMs directly\n* AI platform support: model deployment, inference, fine-tuning, and RAG pipelines\nTalk to Infrastructure Team How it works\nPer rack power 17KW+ Per rack power\ndedicated capacity 100% dedicated capacity\noperations & monitoring 24/7 operations & monitoring\ninternal ops overhead Zero internal ops overhead\nDC\nNVIDIA Certified\nData Center Facility\nPreview\nNVIDIA Certified Data Center with dedicated GPU server racks and precision cooling\nTier\nIII+\nCompliance\nSOC Type 2\nSecurity\n24/7\nNVIDIA Partner\nOur partnership with NVIDIA enables us to deliver enterprise-grade GPU infrastructure hosting, full NVIDIA stack management, and AI platform support for customer-owned systems. NVIDIA Certified Data Centers are available in our network. Not all facilities are certified.\nEnterprise AI infrastructure, fully managed and customer-owned\n* 17KW+ Per rack power\n* Enterprise grade hosting\n* NVIDIA AI stack expertise\n* End-to-end operations\n* AI Platform support\n* 24/7 monitoring\n\n...\n\nManaged AI Infrastructure Without the Operational Complexity\n\nQubrid provides a complete managed hosting and operations solution for organizations that want to own their AI infrastructure without building internal infra teams.\nWhat this service is\nOwn your AI infrastructure without operating it yourself. Qubrid manages every operational layer, from facility hosting to software stack maintenance, so your teams can focus on building and deploying AI workloads.\n“Own your AI infrastructure without operating it yourself.”\n* 01\n\nYou own the hardware\n\nPurchase and retain full ownership of your GPU systems. CapEx on your balance sheet, with residual value at end of contract. Qubrid never resells your infrastructure.\n* 02\n\nQubrid operates everything\n\nFacility hosting, networking, security, 24/7 monitoring, firmware management, and day-to-day operations, all under a single managed service agreement.\n* 03\n\nZero internal ops overhead\n\nNo need to hire infrastructure engineers, negotiate with OEMs, or manage data center relationships. Qubrid is your single point of contact.\n* 04\n\n...\n\nBuild AI, Not Infrastructure Operations\n\nTell us your GPU count and timeline. Our infrastructure team will architect your cluster, coordinate procurement, and deliver a production-ready environment, fully managed by Qubrid.\nTalk to Infrastructure Team Schedule Consultation\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI.\nOfficial Partner\nNVIDIA Partner NVIDIA Partner\n     \n2026 Qubrid AI, All rights reserved.\n\n...\n\n* Pricing\n* Model Catalog\n* Returns & Refunds\n* Contact Us\n\nDevelopers\n\n* Documentation\n* Platform Updates\n* Model Updates\n* GitHub\n* Cookbook\n\nSolutions\n\n* Enterprise OCR & RAG\n* AI Automation & Workflows\n* Custom Built AI Agents for Production\n* Clinical & Research Analysis\n* AI-Powered Marketing & Prospect Outreach\n\nCompany\n\n* About Us\n* Partners"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/faq",
+    "title": "FAQ - Qubrid AI",
+    "excerpts": [
+     "NEW Experiment. Innovate — explore the newest AI models on the Qubrid Playground ! Learn more\nQubrid AI QUBRID AI\nFeatures Pricing Developers Partner Programs Docs\nLogin\n\nFrequently Asked Questions\n\nStill curious about how it works? Here's everything you might want to know before getting started.\nWe’ve got you covered\n\nFrequently Asked Questions\n\nquestion mark\nWhat is Qubrid AI and how can it benefit my team?\nQubrid AI is a comprehensive AI platform that provides GPU compute, model inference, fine-tuning, and RAG capabilities. It benefits teams by offering scalable infrastructure, cost-effective pricing, and seamless deployment of AI models without the complexity of managing hardware. How does the free trial work?\nSign up and get access to our platform with free credits to test GPU instances, model inference, and fine-tuning capabilities. No credit card required for the initial trial period. Can I change my plan later?\nYes, you can upgrade or downgrade your compute instances and billing plans anytime from your dashboard. Scale up during high-demand periods and scale down to save costs. Do you offer any discounts?\nWe offer reserved instance discounts for long-term commitments, startup/education programs, and volume discounts for enterprise customers. Contact our sales team for custom pricing. Is my data secure?\nYes, we use enterprise-grade encryption in transit and at rest, strict access controls, SOC 2 compliance, and undergo regular security audits. Your models and data remain private and secure. What AI models does Qubrid support?\nWe support 30+ open-source models including LLaMA, Mistral, CodeLlama, Stable Diffusion, and many others. You can also deploy your own custom models on our infrastructure. How fast can I spin up GPU instances?\nMost GPU instances are available in under 60 seconds. Our infrastructure is optimized for quick deployment, allowing you to start training or inference immediately. What GPU types are available?\nWe offer the latest NVIDIA GPUs including A100, H100, H200, B200, B300, L4, and RTX series. Choose the right GPU for your specific AI workload requirements. Does Qubrid integrate with popular ML frameworks?"
+    ]
+   },
+   {
+    "url": "http://qubrid.com/enterprise",
+    "title": "Enterprise - Qubrid AI",
+    "excerpts": [
+     "Enterprise\n\nQubrid supports enterprise customers deploying AI across departments, regions, and large-scale production systems.\nTALK TO SALES\nPartners\n\nEnterprise Features Scribble\n\nComprehensive infrastructure solutions tailored for high-stakes AI workloads and data-sensitive operations.\n\nDedicated GPU Clusters\n\nQubrid AI provides dedicated, high-performance GPU clusters optimized for large-scale AI training and inference. Scale seamlessly across multi-node workloads with reliable performance, fast interconnects, and efficient scheduling.\nDedicated GPU Clusters\n\nData Residency Controls\n\nMaintain strict control over where your data is stored and processed. Qubrid enables region-specific deployments to meet data sovereignty, privacy, and regulatory requirements across different geographies.\nData Residency Controls\n\nPrivate Deployments\n\nDeploy Qubrid within your own infrastructure-on-premises, in a private cloud, or within your VPC. Ensure complete isolation, enhanced security, and full control over your AI environment.\nPrivate Deployments\n\nCustom SLAs\n\nQubrid offers tailored service level agreements with guaranteed uptime, priority support, and defined response times-ensuring reliability for mission-critical AI workloads.\nCustom SLAs\n\nCompliance-ready Architecture\n\nQubrid AI’s GPU infrastructure is deployed in SOC 2 and HIPAA-compliant data centers, ensuring enterprise-grade security, privacy, and regulatory compliance for sensitive workloads.\nCompliance-ready Architecture\n\nSecurity Audits\n\nQubrid infrastructure undergoes regular third-party security audits, vulnerability assessments, and penetration testing to ensure continuous protection against evolving threats.\nSecurity Audits\n\nPriority Infrastructure Access\n\nGain priority access to dedicated compute resources with reserved capacity and scheduling, ensuring consistent performance and availability-even during peak demand.\nPriority Infrastructure Access\nIndustry coverage diagram showing Financial Services, AI-Native SaaS, Healthcare, Research Institutions, and Media & Entertainment\n\nBuilt for long-term AI transformation.\n\nTALK TO SALES\nQubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI.\n* X\n* LinkedIn\n* Reddit\n* GitHub\n* Discord\n* YouTube\n2026 Qubrid AI, All rights reserved."
+    ]
+   },
+   {
+    "url": "https://qubrid.com/",
+    "title": "More than a NeoCloud - The Unified Platform for GPUs & Open Models",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\n\nMore than a NeoCloud The Unified Platform for GPUs & Open Models\n\nAny GPU. Any Model. Anywhere! GPUaaS and one API for inference on open models. Deploy on-demand in the cloud or reserve dedicated infrastructure on-premises for sovereign AI.\nLaunch GPUs Explore Models\n$1.38 /hr\nOn-Demand starts at\n< 60 sec\nGPU Provisioning\n65 +\nOpen Source Models\n$0.12 /1M\nInference, starting at\nLive Model Inference Sandbox\nZero Cold Start\nReasoning & Math Code Generation Multimodal Vision Enterprise RAG\nModel: DeepSeek V4 Pro\nSpeed: 142 tok/s TTFT: 12ms Cost: $0.00018\nuser@qubrid:~$ Solve: How many prime numbers exist between 90 and 120?\n\n...\n\n} ] , temperature = 0.6 , stream = True ) for chunk in response : print ( chunk . choices [ 0 ] . delta . content or \"\" , end = \"\" )\nBase URL: qubrid.com/v1 Get API Key\n\nPowering teams at the world's best companies\n\nFrom enterprise research labs to fast-moving startups — they all chose Qubrid.\n0+ Active Users\n0 GPU Types\nTrillions of Tokens Processed\nUCSF NASA NASA Johns Hopkins US Navy US Navy UCLA Lockheed Martin Toyota Motorola Telus National Bank of Canada Nightwing Duke University Berkeley Lab UC Irvine UC Riverside\n“ Qubrid support, responsiveness and platform have helped us go to market faster than was previously possible with other Tier 1 HyperScalers. ”\n— Dan Japa , Chief Revenue Officer · Lern.Law\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI.\nOfficial Partner\nNVIDIA Partner NVIDIA Partner\n     \n2026 Qubrid AI, All rights reserved.\n\nNavigations"
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/privacy",
+    "title": "Privacy Policy | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nLegal & Privacy\n\nPrivacy Policy\n\nLast updated: September 25, 2026\nOn this page\nOverview Information We Collect How We Use Your Information Advertising and Analytics Data Hosting and Transfers Self-Hosted AI Model Processing Google Workspace Data Your Responsibilities Your Choices Contact Us\n\nOverview\n\n...\n\nData Hosting and Transfers\n\nQubrid hosts cloud services in the United States or other geographies using its own or partner datacenters, including those of public cloud providers. By using our Services, you agree to the hosting of your applications, algorithms, and data in the United States. Qubrid may transfer such data to other geographic regions or jurisdictions at its sole discretion.\n\n...\n\nSelf-Hosted AI Model Processing\n\nQubrid AI operates certain AI models in a strictly self-hosted configuration on dedicated hardware. Qubrid AI operates in the United States. When these models process your data, including any data received from Google Workspace APIs, that processing occurs within our own isolated infrastructure.\nYour data is never transmitted back to the original model provider, and is never used by us or by any model provider for training, fine-tuning, model improvement, or any secondary purpose."
+    ]
+   },
+   {
+    "url": "https://qubrid.com/data-retention",
+    "title": "Data Retention Policy | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nPrivacy & Security\n\nData Retention Policy\n\nLast updated: June 11, 2026\nOn this page\n1. Overview 2. Scope 3. Prompt & Completion Data 4. Operational Metadata 5. Account & Billing Information 6. Your Rights 7. Contact Information\n\n1. Overview\n\nQubrid AI provides GPU cloud infrastructure and AI inference services. This policy describes how we handle data submitted to our platform, including API prompts, completions, and customer account information. Our position is simple: your data is yours. We do not log, store, or use your prompts or model outputs beyond what is strictly required to serve your request.\n\n2. Scope\n\nThis policy applies to:\n* All API inference requests (prompts and completions)\n* Model fine-tuning and training jobs submitted by customers\n* Account and billing information\n* Data processed through Qubrid AI’s cloud GPU infrastructure\n* Products or services in testing, beta, or early access stages\n\n...\n\n7. Contact Information\n\nFor questions about this policy, data deletion requests, or security concerns, you may contact us at:\nQubrid, Inc.\nEmail: digital@qubrid.com\nWebsite: qubrid.com\nOr mail to: 1356 Beverly Rd Ste 250, McLean, VA 22101\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI.\nOfficial Partner\nNVIDIA Partner NVIDIA Partner\n     \n2026 Qubrid AI, All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/qubrid-ai-launches-startup-accelerator-program-with-up-to-100-000-in-gpu-cloud-credits-premium-aiml-tools-and-expert-mentorship-302549307.html",
+    "title": "Qubrid AI Launches Startup Accelerator Program with Up to $100,000 in GPU Cloud Credits, Premium AI/ML Tools, and Expert Mentorship",
+    "excerpts": [
+     "* Enterprise-Grade Infrastructure: Access to the latest GPUs deployed in SOC2 and ISO certified data centers , optimized for AI/ML jobs\n* Flexible Long-Term GPU Rentals: Startups can rent GPUs as bare metal servers or virtual machines at highly competitive rates for months or years. As technology evolves, startups can seamlessly upgrade to the latest GPUs without being locked into outdated hardware.\n* Development Tools: Premium access to Qubrid's full AI/ML toolkit , including pre-configured AI environments, deep learning frameworks, and turnkey deployment templates."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/safety-and-responsible-use",
+    "title": "AI Safety & Responsible Use | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nTrust & Governance\n\nAI Safety & Responsible Use\n\nLast updated: March 07, 2025\nOn this page\nOverview 1. Responsible AI Use 2. Prohibited AI Applications 3. Transparency 4. Safety Controls 5. Platform Safeguards 6. Enforcement 7. Continuous Improvement Contact Us\n\nOverview\n\nQubrid is committed to providing artificial intelligence infrastructure that is used responsibly and safely. This policy outlines expectations for how users should build and deploy AI applications using Qubrid services.\n\n1. Responsible AI Use\n\nUsers must ensure that AI systems built on Qubrid infrastructure are used responsibly and do not cause harm to individuals, communities, or society. Users are responsible for the applications they build using the Services.\n\n...\n\nIf Qubrid determines that a user or application violates this policy, we may take enforcement actions including:\n* suspending API access\n* terminating accounts\n* restricting specific capabilities\n* reporting illegal activity to appropriate authorities\n\n7. Continuous Improvement\n\nQubrid regularly reviews safety practices and may update this policy as technology and risks evolve.\n\nContact Us\n\nFor more information, contact us at:\nQubrid, Inc.\nEmail: digital@qubrid.com\nWebsite: qubrid.com\n1356 Beverly Rd Ste 250, McLean, VA 22101\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI.\nOfficial Partner\nNVIDIA Partner NVIDIA Partner\n     \n2026 Qubrid AI, All rights reserved.\n\nNavigations\n\n* AI Appliances"
+    ]
+   },
+   {
+    "url": "http://www.qubrid.com/about",
+    "title": "About Us | A Note From Our Founder | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nA note from our founder\n\nFrom $5 to $5B — AI Infrastructure for All\n\nPranay Prakash — Founder and CEO of Qubrid AI\nPranay Prakash\n- Founder & CEO, Qubrid AI\nTo our partners, developers, and the global enterprise community:\nWhen I launched Qubrid AI, I saw a severe flaw crippling the artificial intelligence landscape.\n\nThe Problem: The AI Infrastructure Gap\n\n...\n\nThe Solution: Scalable Compute for Every Stage of the Lifecycle\n\nWe built the Qubrid AI platform to break down these walls. We believe that the next era of technology shouldn't belong only to companies with billions of dollars. Our platform is engineered to eliminate the friction of both training and inference workloads, giving you total data governance and flexible compute that scales precisely with your needs.\nWhether you are a solo developer running your first inference test or a global enterprise handling billions of daily tokens, Qubrid meets you exactly where you are:\nThe $5 Entry Way\nTap directly into our unified serverless Model API. With just a $5 deposit, you can immediately start low-latency inference over dozens of leading open-source models without managing any underlying hardware."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/acceptable-use",
+    "title": "Acceptable Use Policy | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Qubrid AI\nModels AI Appliances GPU Cloud Pricing Blogs Docs\n \nSign In\nCompliance & Safety\n\nAcceptable Use Policy\n\nLast updated: September 25, 2026\nOn this page\n1. Lawful Use 2. Prohibited Content 3. Platform Abuse 4. Misuse of Artificial Intelligence 5. Google Workspace Data and Limited Use 6. Monitoring and Enforcement 7. Reporting Violations 8. Updates to This Policy\n\n...\n\n5. Google Workspace Data and Limited Use\n\nQubrid AI operates certain AI models in a strictly self-hosted configuration on dedicated hardware. Qubrid AI operates in the United States. When these models process your data, including any data received from Google Workspace APIs, that processing occurs within our own isolated infrastructure.\nYour data is never transmitted back to the original model provider, and is never used by us or by any model provider for training, fine-tuning, model improvement, or any secondary purpose. Google user data is processed locally and is never shared with the model provider for training or secondary purposes.\nThe use of raw or derived user data received from Google Workspace APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements.\n\n6. Monitoring and Enforcement\n\nQubrid may implement monitoring systems to detect abuse of the Services. If violations are detected, Qubrid may:\n* remove or block content\n* suspend accounts\n* terminate access to the Services\n* report unlawful activity to appropriate authorities where required by law\n\n7. Reporting Violations\n\nUsers may report violations of this policy by contacting:\nQubrid, Inc.\nEmail: digital@qubrid.com\nWebsite: qubrid.com\n1356 Beverly Rd Ste 250, McLean, VA 22101\n\n8. Updates to This Policy"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6a0131d1b7eabfe4cc42f0ce6196961b"
+ }
+}

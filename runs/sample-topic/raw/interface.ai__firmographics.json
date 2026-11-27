@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "interface.ai",
+  "website": "https://interface.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "interface.ai",
+   "website": "https://interface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.558,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.996397052704553,
+     "canada": 0.0003100416817181801,
+     "united_kingdom": 0.00016303113968823825,
+     "germany": 7.875731534628613e-05,
+     "france": 8.642452095221921e-05,
+     "netherlands": 8.0498299319044e-05,
+     "israel": 0.000646125353563307,
+     "india": 0.00021880965623861278,
+     "australia": 5.972748283583132e-05,
+     "singapore": 6.492879567212225e-05,
+     "other": 0.00016667788706422836,
+     "unknown": 0.0017279251630486399
+    },
+    "confidence": 0.9960695120413305
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0015140393968479586,
+     "51_200": 0.939616620702219,
+     "201_1000": 0.0498895984525426,
+     "1001_plus": 0.000984736433876498,
+     "unknown": 0.00799500501451405
+    },
+    "confidence": 0.9245207758777737
+   }
+  },
+  "usage": {
+   "input_tokens": 2811,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/interface-ai",
+    "title": "interface.ai | LinkedIn",
+    "excerpts": [
+     "San Francisco , California 162,916 followers\n\nAgentic AI for credit unions and community banks Turn every interaction into revenue, not just resolution.\n\nSee jobs Follow\n* View all 191 employees\n* Report this company\n\nAbout us\n\ninterface.ai is a leading provider of agentic AI solutions, specializing in serving community banks and credit unions. Its AI platform delivers a seamless, unified experience across voice, digital, and employee-assisted channels, all powered by a single AI brain that continuously learns and operates autonomously.\n\n...\n\nTrusted by hundreds of financial institutions, interface.ai is dedicated to helping them achieve their business goals while empowering their customers to achieve financial wellness through agentic AI.\nWebsite https://www.interface.ai\nExternal link for interface.ai\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco , California\nType Privately Held\nFounded 2019"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/7794997",
+    "title": "interface.ai | LinkedIn",
+    "excerpts": [
+     "Agentic AI for credit unions and community banks Turn every interaction into revenue, not just resolution.\n\nSee jobs Follow\n* View all 193 employees\n* Report this company\n\nAbout us\n\ninterface.ai is a leading provider of agentic AI solutions, specializing in serving community banks and credit unions. Its AI platform delivers a seamless, unified experience across voice, digital, and employee-assisted channels, all powered by a single AI brain that continuously learns and operates autonomously. Committed to driving automation, ensuring compliance, and enhancing customer satisfaction, interface.ai offers pre-trained AI solutions that are easy to integrate, scale, and manage.\n\n...\n\nWebsite https://www.interface.ai\nExternal link for interface.ai\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco , California\nType Privately Held\nFounded 2019"
+    ]
+   },
+   {
+    "url": "https://interface.ai/contact-us",
+    "title": "Contact Us | interface.ai",
+    "excerpts": [
+     "Live session: How to win younger generations without losing your older base\nDecember 1, 2026 11:00 am Register\nWhy interface.ai\nProducts\n* Agentic Voice AI AI phone banking that verifies, answers, and resolves.\n* Agentic Chat AI AI chat on your website & app, grounded in your knowledge.\n\n...\n\n* Partners Seamless implementation and swift value realization.\nCareers\nTalk to us\n\nLet's build a better banking experience.\n\nWe'd love to hear from you.\n\n...\n\nGot a question?\n\nwe would love to hear from you\nAddress – 3101 Park Blvd 1st Floor, Palo Alto, CA 94306, United States\n\nReady for an upgrade?\n\nBook A Demo\n\nFollow us\n\n  \n\nProducts\n\n* Agentic Voice AI\n* Agentic Chat AI\n* Agentic Employee AI\n* Assemble: the control center\n* Agentic Collections AI Beta"
+    ]
+   },
+   {
+    "url": "https://research.crustdata.com/company/interface-ai",
+    "title": "interface.ai: org chart, alumni mafia and talent flow | Crustdata Research",
+    "excerpts": [
+     "Crustdata Research\nCompanies Get more Insights\n\ninterface.ai\n\nSoftware Development San Francisco, California, United States Founded 2019 205 employees $30M raised\n\n...\n\nWith 205 employees, it has built a platform trusted by hundreds of financial institutions, though its exact customer count and growth rate are undisclosed.\n\nFounders and leadership\n\nEngineering is the largest function at Interface.ai, making up 29 of its 205 employees. The company is led by a team based in San Francisco, where it was founded in 2019.\n\n...\n\ninterface.ai has 205 employees as of September 2026.\nHow much has interface.ai raised?\ninterface.ai has raised $30M in total, most recently a Series A round in October 2024.\nWho founded interface.ai?\n\n...\n\ninterface.ai has about 27 people in Business Development, up 4% over the past year, as of September 2026.\nComputed from 115 current and 282 formerinterface.ai profiles, as of September 2026."
+    ]
+   },
+   {
+    "url": "https://craft.co/interface-ai",
+    "title": "interface.ai Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Overview interface.ai is a company providing intelligent virtual assistant solutions for banking. Its features include context-aware, multi-turn conversations, with the help of integrated dynamic world models, packages, and contextual FAQ builders.\nType Private\nStatus Active\nFounded 2019\nHQ Walnut, CA, US | view all locations\nWebsite https://interface.ai\nCybersecurity rating\nSectors * Technology\n* application software\n* artificial intelligence\n* virtualization\n* Homepage\n* Linkedin\n* facebook\n* youtube\n* twitter\n\nTable of Contents\n\n* Key People\n* Operating Metrics\n* Locations\n* Competitors\n\nKey People\n\n* Srinivas Njay\n\nSrinivas Njay, Founder and CEO\n\n* Linkedin\n* Bruce Kim\n\nBruce Kim, Founder and CTO\n\n* Linkedin\n\nOperating Metrics View all\n\nSolutions\n5\n\n...\n\n3 locations detected\n\n* \n\nWalnut, CA HQ\n\nUnited States\n340 S Lemon Ave #1548\n* \n\nHonolulu, HI\n\nUnited States\n1357 Kapiolani Blvd Suite 1115\n* \n\nBengaluru, KA\n\nIndia\n463, 2nd Floor Shri Krishna Temple Rd"
+    ]
+   },
+   {
+    "url": "https://www.enterpriseaitrends.com/companies/interface",
+    "title": "Interface.ai — Company Profile & Jobs",
+    "excerpts": [
+     "Companies\n\nInterface.ai\n\ninterface.ai\nInterface.ai builds specialized AI agents for credit unions and community banks across voice and digital channels.\nWebsite LinkedIn Careers\nHQ San Francisco, California, United States\nEmployees 201-1000\nFunding $20M\n29 active roles\nProfile 9mo ago Jobs checked 1mo ago\nSpecialization Speech\nBusiness Software Applications\nMarket Financial Services\nEcosystem Agents\nCustomers Enterprises\nMore details\nOrganization type Commercial Company\nEcosystem Agents\nBusiness Software Applications\nSpecialization Speech\n\n...\n\nReported funding amount $10M-$50M\n\nAbout\n\nInterface.ai builds specialized AI agents and its BankGPT platform for credit unions and community banks across voice and digital channels. Its banking-specific focus, auditable controls, compliance features, and human escalation capabilities differentiate it from generic AI or point solutions."
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/interface-ai",
+    "title": "Interface.ai funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "1. Companies\n2. Interface.ai\nInterface.ai logo\nUnited States · Seed\n\nWho invested in Interface.ai\n\nA Seed startup in the United States, working in AI and customer experience, backed by one investor.\nFollow Contact\n    Copy link Link copied\nFunding summary Updated 19 Nov 2026\n$30M raised across 1 round since 2024, from 2 sources\nLatest round Seed, $30M Oct 2024\nLed by Avataar Venture Partners\n\n...\n\nInterface.ai's investors include Avataar Venture Partners. Avataar Venture Partners led its latest round.\n\nQ How much has Interface.ai raised?\n\nInterface.ai has raised $30M across 1 round since 2024.\n\nQ When did Interface.ai last raise?\n\nInterface.ai's most recent round was a Seed of $30M in Oct 2024, led by Avataar Venture Partners.\n\nQ What was Interface.ai's biggest round?\n\n...\n\nQ What stage is Interface.ai at?\n\nInterface.ai's latest named round is a Seed, in Oct 2024.\n\nQ Where is Interface.ai based?\n\nInterface.ai is based in the United States."
+    ]
+   },
+   {
+    "url": "https://content.pitchbook.com/profiles/company/175596-31",
+    "title": "interface.ai",
+    "excerpts": [
+     "interface.ai\nName: interface.ai Legal name: Payjo, Inc. Headquarters: Covina, CA Website: www.interface.ai Founded: 2015 Primary industry: Information Technology > Software > Financial Software Industries: Financial Software Verticals: Artificial Intelligence & Machine Learning, FinTech, SaaS\nDeveloper of an AI-powered platform designed to transform the banking industry for credit unions and community banks. The company offers an integrated system that combines self-service channels like voice, chat, online, and mobile banking, enabling mid-size financial institutions to deliver exceptional"
+    ]
+   },
+   {
+    "url": "https://www.vcbacked.co/company/interfaceai",
+    "title": "interface.ai Funding & Investors - Series A - San Francisco | VCBacked",
+    "excerpts": [
+     "VCbacked\nSearch Jobs Digest YC Research\nLog in Get Started\n1. Home\n2. / Directory\n3. / Companies\n4. / interface.ai\nIN\n\ninterface.ai\n\n  \nSan Francisco, United States\nLast funding\n$20.0M\nSeries A Oct 2024\ninterface.ai is an award-winning out-of-the-box Intelligent Virtual Assistant(IVA) for Banks & Credit Unions.\nEnterprise Software FinTech\nBacked by Avataar Venture Partners\n\nAbout interface.ai\n\nHow much funding has interface.ai raised?\ninterface.ai has raised $20.0M in total funding. The most recent round was Series A. The last funding was announced in October 2024. Who are interface.ai's investors?\ninterface.ai's investors include Avataar Venture Partners. Where is interface.ai headquartered?\ninterface.ai is headquartered in San Francisco, United States. What does interface.ai do?\ninterface.ai is an award-winning out-of-the-box Intelligent Virtual Assistant(IVA) for Banks & Credit Unions. What stage is interface.ai at?"
+    ]
+   },
+   {
+    "url": "https://echoloc.ai/company/interface",
+    "title": "interface.ai Tech Stack (2026) — Technologies, Hiring Signals, Projects | echoloc",
+    "excerpts": [
+     "echoloc / Companies / interface.ai\nCompany profile\nI interface.ai logo\n\ninterface.ai Tech Stack\n\nAgentic AI platform for community banks and credit unions\nSoftware Development San Francisco , California 51–200 employees Founded 2019 Privately Held\ninterface.ai LinkedIn\ninterface.ai sells agentic AI for community banks and credit unions, running voice, digital and staff-assist channels on one shared AI layer. Its stack pairs Python, Go and Node.js on Kubernetes with GuardDuty, Security Hub, OPA and Sentinel, a policy-as-code security posture built for bank vendor diligence.\n\n...\n\nIts product work spans contact center automation, consumer banking experiences and fraud detection, with compliance a core part of the offering.\nHeadquarters San Francisco , California\nCompany Size 51–200 employees\nFounded 2019\nHiring Markets United States"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f1460ea835a18d9a289422a079d3811f"
+ }
+}

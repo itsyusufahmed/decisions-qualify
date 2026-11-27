@@ -1,0 +1,1212 @@
+{
+ "floor": 0.8,
+ "criteria": {
+  "employee_band": {
+   "cells": 120,
+   "with_truth": 119,
+   "asserted": 99,
+   "correct": 96,
+   "wrong": 3,
+   "abstained": 20,
+   "accuracy_on_asserted": 0.97,
+   "coverage": 0.832,
+   "accuracy_over_all_with_truth": 0.807,
+   "at_0_9": 78,
+   "wrong_at_0_9": 2,
+   "confident_on_no_truth": 0,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 56,
+     "asserted": 47,
+     "correct": 44,
+     "wrong": 3,
+     "abstained": 9,
+     "accuracy_on_asserted": 0.936,
+     "coverage": 0.839,
+     "accuracy_over_all_with_truth": 0.786,
+     "at_0_9": 35,
+     "wrong_at_0_9": 2,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 18,
+     "correct": 18,
+     "wrong": 0,
+     "abstained": 6,
+     "accuracy_on_asserted": 1.0,
+     "coverage": 0.75,
+     "accuracy_over_all_with_truth": 0.75,
+     "at_0_9": 16,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 39,
+     "asserted": 34,
+     "correct": 34,
+     "wrong": 0,
+     "abstained": 5,
+     "accuracy_on_asserted": 1.0,
+     "coverage": 0.872,
+     "accuracy_over_all_with_truth": 0.872,
+     "at_0_9": 27,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    }
+   }
+  },
+  "hiring_ai_ml_now": {
+   "cells": 120,
+   "with_truth": 114,
+   "asserted": 80,
+   "correct": 69,
+   "wrong": 11,
+   "abstained": 34,
+   "accuracy_on_asserted": 0.863,
+   "coverage": 0.702,
+   "accuracy_over_all_with_truth": 0.605,
+   "at_0_9": 57,
+   "wrong_at_0_9": 2,
+   "confident_on_no_truth": 3,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 55,
+     "asserted": 41,
+     "correct": 32,
+     "wrong": 9,
+     "abstained": 14,
+     "accuracy_on_asserted": 0.78,
+     "coverage": 0.745,
+     "accuracy_over_all_with_truth": 0.582,
+     "at_0_9": 28,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 15,
+     "correct": 14,
+     "wrong": 1,
+     "abstained": 9,
+     "accuracy_on_asserted": 0.933,
+     "coverage": 0.625,
+     "accuracy_over_all_with_truth": 0.583,
+     "at_0_9": 13,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 35,
+     "asserted": 24,
+     "correct": 23,
+     "wrong": 1,
+     "abstained": 11,
+     "accuracy_on_asserted": 0.958,
+     "coverage": 0.686,
+     "accuracy_over_all_with_truth": 0.657,
+     "at_0_9": 16,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 3
+    }
+   }
+  },
+  "hiring_sales_now": {
+   "cells": 120,
+   "with_truth": 118,
+   "asserted": 30,
+   "correct": 28,
+   "wrong": 2,
+   "abstained": 88,
+   "accuracy_on_asserted": 0.933,
+   "coverage": 0.254,
+   "accuracy_over_all_with_truth": 0.237,
+   "at_0_9": 19,
+   "wrong_at_0_9": 2,
+   "confident_on_no_truth": 0,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 56,
+     "asserted": 13,
+     "correct": 12,
+     "wrong": 1,
+     "abstained": 43,
+     "accuracy_on_asserted": 0.923,
+     "coverage": 0.232,
+     "accuracy_over_all_with_truth": 0.214,
+     "at_0_9": 7,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 9,
+     "correct": 9,
+     "wrong": 0,
+     "abstained": 15,
+     "accuracy_on_asserted": 1.0,
+     "coverage": 0.375,
+     "accuracy_over_all_with_truth": 0.375,
+     "at_0_9": 4,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 38,
+     "asserted": 8,
+     "correct": 7,
+     "wrong": 1,
+     "abstained": 30,
+     "accuracy_on_asserted": 0.875,
+     "coverage": 0.211,
+     "accuracy_over_all_with_truth": 0.184,
+     "at_0_9": 8,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 0
+    }
+   }
+  },
+  "hq_country": {
+   "cells": 120,
+   "with_truth": 119,
+   "asserted": 114,
+   "correct": 113,
+   "wrong": 1,
+   "abstained": 5,
+   "accuracy_on_asserted": 0.991,
+   "coverage": 0.958,
+   "accuracy_over_all_with_truth": 0.95,
+   "at_0_9": 108,
+   "wrong_at_0_9": 0,
+   "confident_on_no_truth": 0,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 56,
+     "asserted": 53,
+     "correct": 52,
+     "wrong": 1,
+     "abstained": 3,
+     "accuracy_on_asserted": 0.981,
+     "coverage": 0.946,
+     "accuracy_over_all_with_truth": 0.929,
+     "at_0_9": 51,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 23,
+     "correct": 23,
+     "wrong": 0,
+     "abstained": 1,
+     "accuracy_on_asserted": 1.0,
+     "coverage": 0.958,
+     "accuracy_over_all_with_truth": 0.958,
+     "at_0_9": 22,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 39,
+     "asserted": 38,
+     "correct": 38,
+     "wrong": 0,
+     "abstained": 1,
+     "accuracy_on_asserted": 1.0,
+     "coverage": 0.974,
+     "accuracy_over_all_with_truth": 0.974,
+     "at_0_9": 35,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    }
+   }
+  },
+  "public_pricing": {
+   "cells": 120,
+   "with_truth": 120,
+   "asserted": 89,
+   "correct": 85,
+   "wrong": 4,
+   "abstained": 31,
+   "accuracy_on_asserted": 0.955,
+   "coverage": 0.742,
+   "accuracy_over_all_with_truth": 0.708,
+   "at_0_9": 77,
+   "wrong_at_0_9": 1,
+   "confident_on_no_truth": 0,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 56,
+     "asserted": 37,
+     "correct": 35,
+     "wrong": 2,
+     "abstained": 19,
+     "accuracy_on_asserted": 0.946,
+     "coverage": 0.661,
+     "accuracy_over_all_with_truth": 0.625,
+     "at_0_9": 30,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 18,
+     "correct": 17,
+     "wrong": 1,
+     "abstained": 6,
+     "accuracy_on_asserted": 0.944,
+     "coverage": 0.75,
+     "accuracy_over_all_with_truth": 0.708,
+     "at_0_9": 16,
+     "wrong_at_0_9": 0,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 40,
+     "asserted": 34,
+     "correct": 33,
+     "wrong": 1,
+     "abstained": 6,
+     "accuracy_on_asserted": 0.971,
+     "coverage": 0.85,
+     "accuracy_over_all_with_truth": 0.825,
+     "at_0_9": 31,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 0
+    }
+   }
+  },
+  "raised_since": {
+   "cells": 120,
+   "with_truth": 118,
+   "asserted": 97,
+   "correct": 88,
+   "wrong": 9,
+   "abstained": 21,
+   "accuracy_on_asserted": 0.907,
+   "coverage": 0.822,
+   "accuracy_over_all_with_truth": 0.746,
+   "at_0_9": 92,
+   "wrong_at_0_9": 7,
+   "confident_on_no_truth": 2,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 55,
+     "asserted": 49,
+     "correct": 45,
+     "wrong": 4,
+     "abstained": 6,
+     "accuracy_on_asserted": 0.918,
+     "coverage": 0.891,
+     "accuracy_over_all_with_truth": 0.818,
+     "at_0_9": 47,
+     "wrong_at_0_9": 3,
+     "confident_on_no_truth": 1
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 19,
+     "correct": 17,
+     "wrong": 2,
+     "abstained": 5,
+     "accuracy_on_asserted": 0.895,
+     "coverage": 0.792,
+     "accuracy_over_all_with_truth": 0.708,
+     "at_0_9": 19,
+     "wrong_at_0_9": 2,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 39,
+     "asserted": 29,
+     "correct": 26,
+     "wrong": 3,
+     "abstained": 10,
+     "accuracy_on_asserted": 0.897,
+     "coverage": 0.744,
+     "accuracy_over_all_with_truth": 0.667,
+     "at_0_9": 26,
+     "wrong_at_0_9": 2,
+     "confident_on_no_truth": 1
+    }
+   }
+  },
+  "states_soc2": {
+   "cells": 120,
+   "with_truth": 118,
+   "asserted": 107,
+   "correct": 102,
+   "wrong": 5,
+   "abstained": 11,
+   "accuracy_on_asserted": 0.953,
+   "coverage": 0.907,
+   "accuracy_over_all_with_truth": 0.864,
+   "at_0_9": 101,
+   "wrong_at_0_9": 4,
+   "confident_on_no_truth": 2,
+   "by_band": {
+    "medium": {
+     "cells": 56,
+     "with_truth": 56,
+     "asserted": 50,
+     "correct": 48,
+     "wrong": 2,
+     "abstained": 6,
+     "accuracy_on_asserted": 0.96,
+     "coverage": 0.893,
+     "accuracy_over_all_with_truth": 0.857,
+     "at_0_9": 49,
+     "wrong_at_0_9": 2,
+     "confident_on_no_truth": 0
+    },
+    "rich": {
+     "cells": 24,
+     "with_truth": 24,
+     "asserted": 24,
+     "correct": 23,
+     "wrong": 1,
+     "abstained": 0,
+     "accuracy_on_asserted": 0.958,
+     "coverage": 1.0,
+     "accuracy_over_all_with_truth": 0.958,
+     "at_0_9": 24,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 0
+    },
+    "thin": {
+     "cells": 40,
+     "with_truth": 38,
+     "asserted": 33,
+     "correct": 31,
+     "wrong": 2,
+     "abstained": 5,
+     "accuracy_on_asserted": 0.939,
+     "coverage": 0.868,
+     "accuracy_over_all_with_truth": 0.816,
+     "at_0_9": 28,
+     "wrong_at_0_9": 1,
+     "confident_on_no_truth": 2
+    }
+   }
+  }
+ },
+ "overall": {
+  "cells": 840,
+  "with_truth": 826,
+  "asserted": 616,
+  "correct": 581,
+  "wrong": 35,
+  "abstained": 210,
+  "accuracy_on_asserted": 0.943,
+  "coverage": 0.746,
+  "accuracy_over_all_with_truth": 0.703,
+  "at_0_9": 532,
+  "wrong_at_0_9": 18,
+  "confident_on_no_truth": 7,
+  "by_band": {
+   "medium": {
+    "cells": 392,
+    "with_truth": 390,
+    "asserted": 290,
+    "correct": 268,
+    "wrong": 22,
+    "abstained": 100,
+    "accuracy_on_asserted": 0.924,
+    "coverage": 0.744,
+    "accuracy_over_all_with_truth": 0.687,
+    "at_0_9": 247,
+    "wrong_at_0_9": 9,
+    "confident_on_no_truth": 1
+   },
+   "rich": {
+    "cells": 168,
+    "with_truth": 168,
+    "asserted": 126,
+    "correct": 121,
+    "wrong": 5,
+    "abstained": 42,
+    "accuracy_on_asserted": 0.96,
+    "coverage": 0.75,
+    "accuracy_over_all_with_truth": 0.72,
+    "at_0_9": 114,
+    "wrong_at_0_9": 3,
+    "confident_on_no_truth": 0
+   },
+   "thin": {
+    "cells": 280,
+    "with_truth": 268,
+    "asserted": 200,
+    "correct": 192,
+    "wrong": 8,
+    "abstained": 68,
+    "accuracy_on_asserted": 0.96,
+    "coverage": 0.746,
+    "accuracy_over_all_with_truth": 0.716,
+    "at_0_9": 171,
+    "wrong_at_0_9": 6,
+    "confident_on_no_truth": 6
+   }
+  }
+ },
+ "decisions": {
+  "companies": 120,
+  "verifiable": 119,
+  "unverifiable": 1,
+  "truth_fit": 55,
+  "truth_not_fit": 64,
+  "fit": 37,
+  "fit_correct": 34,
+  "dropped": 49,
+  "dropped_correct": 48,
+  "dropped_but_truth_fit": 1,
+  "review": 33,
+  "review_truth_fit": 20,
+  "true_fit_found": 34,
+  "true_fit_dropped": 1,
+  "true_fit_in_review": 20,
+  "rows": [
+   {
+    "domain": "abacus.ai",
+    "decision": "review",
+    "reason": "unknown:employee_band",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "activefence.com",
+    "decision": "review",
+    "reason": "unknown:hq_country",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "advocate.app",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "aikido.dev",
+    "decision": "review",
+    "reason": "unknown:hq_country",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "amplifai.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "appspace.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "askethos.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "aurorasolar.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "auterion.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "authentic8.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "authenticate.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "aviatrix.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "aviso.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "axure.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "bit.ly",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "bizagi.com",
+    "decision": "dropped",
+    "reason": "no_trigger",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "bluetriangle.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "bombbomb.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "cast.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "cloudtalk.io",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "colabsoftware.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "companycam.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "complyadvantage.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "curvedental.com",
+    "decision": "review",
+    "reason": "unknown:raised_since",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "cybcube.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "datagrail.io",
+    "decision": "dropped",
+    "reason": "no_trigger",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "dengage.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "designarena.ai",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "disprz.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "druidai.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "edenmed.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "envoy.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "fluxco.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "fly.io",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "formalize.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "forwoodsafety.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "fundraiseup.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "funnel.io",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "getsona.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "getvim.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "gomomentus.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "unverifiable"
+   },
+   {
+    "domain": "gushwork.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "haasalert.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "haptiq.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "harmonyhit.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "heartlegacy.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "horizon3.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "hover.to",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "incorta.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "instabug.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "interface.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "ivoyant.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "jackandjill.ai",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "karbonhq.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "koppla.de",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "leena.ai",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "levitateapp.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "lob.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "lumilens.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "luminance.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "lyric.tech",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "malachyte.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "matillion.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "maximum.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "mimica.ai",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "mohawkglobal.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "multiplierholdings.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "nanonets.com",
+    "decision": "dropped",
+    "reason": "no_trigger",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "neostella.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "nudge-global.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "obsidiansecurity.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "octopus.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "on3works.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "opendental.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "orangelogic.com",
+    "decision": "dropped",
+    "reason": "no_trigger",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "ordwaylabs.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "owl.co",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "paddle.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "perceptyx.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "plannerly.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "poly.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "quantummetric.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "qubrid.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "rasayel.io",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "redteam.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "revealdata.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "rivofi.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "saucelabs.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "scandit.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "sergroup.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "sima.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "sitetracker.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "sitevue.ai",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "smallest.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "sms-magic.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "snaplogic.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "spacelift.io",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "speak.careers",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "spotdraft.com",
+    "decision": "review",
+    "reason": "unknown:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "sprinto.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "surveysparrow.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "syrencloud.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "talowiz.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "themarquee.ai",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "thepack.tech",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "together.ai",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "trackforce.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "trusaic.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "twelvelabs.io",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "typeface.ai",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now,raised_since",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "upstage.ai",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "usekojo.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "usenaive.ai",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "vectary.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "verifiable.com",
+    "decision": "review",
+    "reason": "unknown:hiring_sales_now",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "verticalinsure.com",
+    "decision": "review",
+    "reason": "unknown:employee_band",
+    "truth_decision": "fit"
+   },
+   {
+    "domain": "voize.de",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "wellinks.com",
+    "decision": "dropped",
+    "reason": "gate:employee_band",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "wellnessliving.com",
+    "decision": "dropped",
+    "reason": "gate:hq_country",
+    "truth_decision": "not_fit"
+   },
+   {
+    "domain": "windbornesystems.com",
+    "decision": "fit",
+    "reason": "",
+    "truth_decision": "fit"
+   }
+  ],
+  "precision_on_fit": 0.919,
+  "precision_on_dropped": 0.98,
+  "auto_decided_accuracy": 0.953,
+  "recall_of_true_fit_auto": 0.618
+ }
+}

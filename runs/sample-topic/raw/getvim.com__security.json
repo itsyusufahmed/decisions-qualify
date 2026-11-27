@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vim",
+  "website": "https://getvim.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vim",
+   "website": "https://getvim.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.468,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9992890854469817
+   }
+  },
+  "usage": {
+   "input_tokens": 2524,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://getvim.com/security",
+    "title": "Security - Vim",
+    "excerpts": [
+     "See how Vim’s story, mission, and team are shaping the future of healthcare.\nContact Us\n\nSecurity\n\nCulture of Security\nHITRUST CSF & SOC 2 Type II\nAICPA SOC 2 Type II and HITRUST CSF have become the standard of trust for Fortune 500 companies and the highest security standard for healthcare, respectively. Vim has successfully passed the rigorous external audit of HITRUST CSF and SOC 2 Type II, leveraging the collaboration between AICPA and HITRUST, resulting in the highest level of security and assurance in the healthcare industry.\nDedicated Security Team\nVim’s full-time, dedicated security team is led by our Chief Information Security Officer. Comprising seasoned information security professionals, the team has far-reaching control over all aspects of data and product security and is responsible for periodic security and privacy training for all Vim employees."
+    ]
+   },
+   {
+    "url": "https://www.getvim.ai/trust-center",
+    "title": "Security that earns your trust.",
+    "excerpts": [
+     "Source: https://www.getvim.ai/trust-center Security, compliance and data protection at Vim.\nTrust Center\n\nSecurity that earns your trust.\n\nVim meets healthcare’s security and privacy standards: HITRUST CSF certified, SOC 2 Type II audited and HIPAA-compliant, with every request audit-tracked end to end.\nSOC 2 TYPE II | HITRUST CSF | HIPAA\nCulture of Security\n\nSecurity is a team, not a checkbox.\n\nHITRUST CSF & SOC 2 Type II\n\nVim has passed external audits for both: HITRUST, the healthcare security standard, and SOC 2 Type II, the AICPA attestation for service organizations.\n\nDedicated security team\n\n...\n\nRequest compliance documents.\n\nAvailable to qualified customers and partners under NDA.\nRequest docs\nSOC 2 Type II report\nHITRUST CSF certification\nPenetration test summary"
+    ]
+   },
+   {
+    "url": "https://getvim.com/",
+    "title": "Vim: Healthcare Integration Solutions Platform",
+    "excerpts": [
+     "We've spent 12 years inside healthcare's systems. You get the adapters, the safeguards and the know-how on day one. Your solution logic stays yours.\nDeterministic Clinical and financial actions follow your rules.\nAuditable Every step logged. Every decision signed.\nSOC 2 Type II SOC 2 Type II\nHITRUST certified HITRUST certified\nHIPAA compliant HIPAA compliant\nIndependently audited Visit the Trust Center →\nIt all runs on one platform.\n\nVim Connect\n\nEvery system, API or not. EHRs, legacy systems and payer portals.\n\n...\n\nFull visibility. See every step agents and people take.\nBuilt for regulated care. Independently audited and certified.\nSOC 2 Type II SOC 2 Type II\nHITRUST certified HITRUST certified\n\n...\n\nBy submitting, you agree to Vim's Terms of Service and Privacy Policy. SOC 2 TYPE II · HITRUST · HIPAA\nVim\nAgentic AI for the healthcare enterprise.\n* HITRUST\n* SOC 2 Type II\n* HIPAA\n\nPlatform\n\n* Connect\n* Vocabulary\n* Data Store"
+    ]
+   },
+   {
+    "url": "https://getvim.com/news-and-events/vim-achieves-hitrust-risk-based-2-year-certification-demonstrating-the-highest-level-of-information-protection-assurance",
+    "title": "Vim Achieves HITRUST 2-Year Certification (2023) — Vim",
+    "excerpts": [
+     "Vim Achieves HITRUST Risk-Based, 2-Year Certification Demonstrating the Highest Level of Information Protection Assurance\n\nVim has earned certified status for information security by HITRUST for the second time, validating its commitment to the highest standards.\nNovember 7, 2023\nVim, the leading point-of-care connection platform in U.S. healthcare has earned certified status for information security by HITRUST for the second time, further validating its commitment to the highest compliance and information security standards.\nHITRUST Risk-based, 2-year (r2) Certified status demonstrates that the organization’s point-of-care connection platform and its underlying EHR connectivity technology have met demanding regulatory compliance and industry-defined requirements and the company is appropriately managing risk."
+    ]
+   },
+   {
+    "url": "https://getvim.com/news-and-events/vim-achieves-hitrust-risk-based-2-year-certification-to-further-validate-compliance-and-security-in-point-of-care-integration-platform",
+    "title": "Vim Achieves HITRUST Risk-based, 2-year Certification to Further Validate Compliance and Security in Point-of-Care Integration Platform - Vim",
+    "excerpts": [
+     "See how Vim’s story, mission, and team are shaping the future of healthcare.\nContact Us\n\nVim Achieves HITRUST Risk-based, 2-year Certification to Further Validate Compliance and Security in Point-of-Care Integration Platform\n\nFeb. 1, 2022 – Vim, a leading technology company building digital infrastructure for U.S. healthcare, has earned Certified status for information security by HITRUST. HITRUST Risk-based, 2-year (r2) Certified status demonstrates that key implemented systems within the organization are HITRUST certified and are appropriately managing risk.\nThis achievement places Vim in an elite group of organizations worldwide that have earned this certification.\n\n...\n\nIn addition to now being HITRUST CSF certified, Vim is also certified in SOC2 and SOC1. These certifications have become the standard of trust for Fortune 500 companies and the highest security standard for healthcare, respectively."
+    ]
+   },
+   {
+    "url": "https://getvim.com/contact-us",
+    "title": "Contact us · Request a demo — Vim",
+    "excerpts": [
+     "Trust Center Security, compliance and data protection. Contact us Talk to our team about your workflow.\nTalk to us Menu\nContact us\n\nGet in touch. Let’s build together.\n\nSee Vim running inside your EHR in 30 minutes. We’ll walk through your workflow, your data, and exactly what’s possible.\n* 30-minute live demo, in your EHR\n* Pricing tailored to your network\n* Implementation in under 60 days\nTrusted by industry leaders\nRequest a demo\n\nTell us a little about you.\n\nFirst name Last name\nWork email\nCompany Job title\nMessage (optional)\n\n...\n\nMost networks go live in under 60 days. Smaller practices can be on Vim in a single week. Is Vim HIPAA / HITRUST compliant?\nYes. Vim is HITRUST CSF certified, SOC 2 Type II, and HIPAA-compliant.\n\n...\n\nI’m an app developer — how do I get started?\nHead to the Vim Console. Sign up, install the SDK, and you can render inside any connected EHR in a day. Production deployments need a partnership conversation.\nVim\nAgentic AI for the healthcare enterprise."
+    ]
+   },
+   {
+    "url": "https://knowledgebase.getvim.com/home/frequently-asked-questions",
+    "title": "FAQs: Common Questions About Using Vim Connect",
+    "excerpts": [
+     "FAQs: Common Questions About Using Vim Connect\n\nQuick answers to Vim Connect User and Console Admin questions.\n\nGeneral Vim Connect\n\nWhat is Vim Connect? Vim Connect is a lightweight app that integrates with your EHR to enable access to clinical tools and insights, including core and third-party applications, directly in your workflow.\nDo I need to log into Vim separately? No. Vim uses seamless login via your EHR. If your EHR supports it, you won’t need additional credentials.\nIs Vim Connect secure? Yes. Vim is HITRUST Certified, HIPAA-compliant, and SOC 2 certified. Learn more here. \n\nOnboarding Your Practice\n\nHow do I install Vim Connect? Follow step-by-step guides for Windows or Mac. For large deployments, Vim supports GPO and scripted RMM installs.\nWhat is an Organization Key and where do I find it?"
+    ]
+   },
+   {
+    "url": "https://docs.getvim.com/platform/platform",
+    "title": "The Vim Canvas™️ Developer Platform | Vim Docs",
+    "excerpts": [
+     "Terminology\n\nLearn more\n\nLearn more\nOn this page\n\nThe Vim Canvas™️ Developer Platform ​\n\nVim is the middleware platform for healthcare.\n\n...\n\n* With Vim, you can build once and deploy everywhere , allowing you to focus your time on innovation. Gain land-and-expand access to the Vim Network (multiple EHRs, clinics, states, users, content) all digitally connected on the trusted and proven Vim Connect platform. Leverage Vim’s ever-expanding in-EHR intelligent workflows that are applicable and operate in the same way on any EHR, without modifications required from the app developer.\n\n...\n\nEnsure an optimal user experience before going live.\n* Bring your compliant application into Vim’s secure, SOC 2, HITRUST CSF, and HIPAA environment (see more here )."
+    ]
+   },
+   {
+    "url": "https://9056483.fs1.hubspotusercontent-na1.net/hubfs/9056483/Enablement/Vim%20Security%20and%20Compliance%20Overview.pdf",
+    "title": "[PDF] Security and Privacy at Vim",
+    "excerpts": [
+     "Security and Privacy at Vim\n\nVim was designed with privacy and security in mind, utilizing HIPAA, SOC 2, and HITRUST for its framework. Having these solid foundations from the beginning has evolved into a culture that puts customers’ privacy and data protection as a top priority.\n\nCulture of Security\n\nAICPA SOC 2 Type II and HITRUST CSF have become the standard of trust for Fortune 500\n\ncompanies and the highest security standard for healthcare, respectively. Vim has successfully\n\npassed the rigorous external audit of SOC 2 Type II + HITRUST, leveraging the collaboration\n\nbetween AICPA and HITRUST, resulting in the highest level of security and assurance in the\n\nhealthcare industry.\n\nVim’s full-time, dedicated security team is led by our Chief Information Security Officer. Comprising"
+    ]
+   },
+   {
+    "url": "https://developerportal.getvim.com/developer-portal/canvas-developer-platform-faqs",
+    "title": "Canvas™ Developer Platform - FAQs",
+    "excerpts": [
+     "* Built-In Distribution: Apps can be listed in the Vim’s Canvas Marketplace, allowing your app to scale across Vim’s network of connected practices.\n* Security & Compliance: HIPAA, SOC 2, and HITRUST certified.\n\nHow do I get started?\n\nYou can explore the SDK documentation here and submit interest at getvim.com.\n\n...\n\nDoes Canvas support APIs or FHIR?\n\nApps are iframe-based and communicate through our JavaScript SDK. Some backend APIs are available. \n\nSecurity & Compliance\n\nHow is PHI handled?\n\n...\n\nWe are HIPAA, SOC2, and HITRUST certified.\n\nDoes Vim carry cybersecurity insurance?\n\nYes, and we can provide documentation such as SOC2/HITRUST reports, insurance certs, etc. upon request (under MNDA).\n\n...\n\nApps must be HIPAA compliant and pass a security and legal review before production release.\n\nIs a Business Associates Agreement (BAA) required?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_749d4b86231ba88ea79c95086770d670"
+ }
+}

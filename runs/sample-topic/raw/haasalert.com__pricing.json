@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "HAAS Alert",
+  "website": "https://haasalert.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "HAAS Alert",
+   "website": "https://haasalert.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.438,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9973548585921
+   }
+  },
+  "usage": {
+   "input_tokens": 2505,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://haasalert.com/pricing-public-safety",
+    "title": "Public Safety Fleet Pricing | HAAS Alert Safety Cloud®",
+    "excerpts": [
+     "Safety Cloud® for Public Safety\n\nSAFETY CLOUD\nResponder Pro\n$399\nper year, per vehicle\nHA-7 or HA-DIRECT\nConnected Vehicle Alerting\nNavigation App Alerting\nVehicle Tracking\nIncident Tracking\nHA-7: Connect any vehicle with HAAS Alert’s reliable, road-proven device, sold separately ($399)\nHA-Direct Integration: Connect with your existing telematics or fleet GPS solution (one-time activation fee)\n* Not all options available with some integration partners. Consult a HAAS Alert representative for more information.\nBOOK A DEMO\n\nEquipping Your Fleet\n\nHA-7 Transponder: integration with existing warning lights\n\nThe HA-7 transponder can be installed on any fleet, vehicle, or equipment. HA-7 connects directly and synchronizes with your flashing lights.\nSafer Responses Graphic\n\nHA-Direct Integration: activate on leading telematics platforms"
+    ]
+   },
+   {
+    "url": "http://haasalert.com/pricing-roads",
+    "title": "Road Crew & Workzone Pricing | HAAS Alert Safety Cloud®",
+    "excerpts": [
+     "Safety Cloud® for Roads\n\nSAFETY CLOUD\nRoad Pro\n$399\nper year, per vehicle\nHA-7 or HA-DIRECT\nConnected Vehicle Alerting\nNavigation App Alerting\nVehicle Tracking\nLane Closure Alerts\nHA-7: Connect any vehicle with HAAS Alert’s reliable, road-proven device, sold separately ($399)\nHA-Direct Integration: Connect with your existing telematics or fleet GPS solution (one-time activation fee)\n* Not all options available with some integration partners. Consult a HAAS Alert representative for more information.\nBOOK A DEMO\n\nEquipping Your Fleet\n\nHA-7 Transponder: integration with existing warning lights\n\nThe HA-7 transponder can be installed on any fleet, vehicle, or equipment. HA-7 connects directly and synchronizes with your flashing lights.\nSafer Responses Graphic\n\nHA-Direct Integration: activate on leading telematics platforms"
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/pricing",
+    "title": "Safety Cloud® Pricing | HAAS Alert",
+    "excerpts": [
+     "Get equipped with Safety Cloud®\n\nPublic Safety Towing Construction & Utility\nHA-7: Connect any vehicle with HAAS Alert’s reliable, road-proven device, sold separately ($399)\nHA-Direct Integration: Connect with your existing telematics or fleet GPS solution (one-time activation fee)\n* Not all options available with some integration partners. Consult a HAAS Alert representative for more information.\nBOOK A DEMO\n\nTimely Hazard Alerts\n\nWhat is Digital Alerting?\n\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert"
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/pricing-tow",
+    "title": "Safety Cloud® Digital Alerting for Towing Fleets",
+    "excerpts": [
+     "Safety Cloud® for Towing\n\nSAFETY CLOUD\nTow Pro\n$399\nper year, per vehicle\nHA-7 or HA-DIRECT\nConnected Vehicle Alerting\nNavigation App Alerting\nVehicle Tracking\nHA-7: Connect any vehicle with HAAS Alert’s reliable, road-proven device, sold separately ($399)\nHA-Direct Integration: Connect with your existing telematics or fleet GPS solution (one-time activation fee)\n*Mutual Aid Sharing : Communicate directly with first responders * Not all options available with some integration partners. Consult a HAAS Alert representative for more information.\nBOOK A DEMO\n\nEquipping Your Fleet\n\nHA-7 Transponder: integration with existing warning lights\n\nThe HA-7 transponder can be installed on any fleet, vehicle, or equipment. HA-7 connects directly and synchronizes with your flashing lights.\nSafer Responses Graphic\n\nHA-Direct Integration: activate on leading telematics platforms"
+    ]
+   },
+   {
+    "url": "https://support.haasalert.com/help/how-much-does-safety-cloud-cost",
+    "title": "How Much Does Safety Cloud® Cost? | Pricing FAQ",
+    "excerpts": [
+     "HAAS Alert Logo Toggle navigation\n* Home\n* Safety Cloud®\n* Finance\n\nHow much does Safety Cloud® cost?  \n\n06/08/2026 1:05 pm CDT\nSeveral factors can affect the cost of equipping your fleet or assets with digital alerts for collision prevention. For tailored pricing, please click on your industry below.\nPublic Safety (fire, EMS, law enforcement)\nTowing & Recovery (towing, recovery, and roadside assistance)\nRoads (DOT, maintenance, utility, construction, and work zone)\n*  |  | \n✉️ Can't find what you're looking for? Contact Us\nWas this article helpful?\n \nThank you for your feedback!\n\nRelated Articles\n\n* How long does it take to install Safety Cloud®?\n* How do I reset my Safety Cloud® Dashboard password?\n* How do I access the Safety Cloud® Dashboard?\n* How do I let my community know we've implemented Safety Cloud®?\nContact Us\nHAAS Alert Logo"
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/solutions",
+    "title": "HAAS Alert Safety Cloud® | Digital Alerting for Connected Roads",
+    "excerpts": [
+     "CONNECTED SAFETY AT SCALE\n\nConnect and protect your fleet\n\nSafety Cloud® by HAAS Alert turns roadside events into real-time digital alerts drivers can trust.\nBOOK A DEMO CONTACT SALES\n\n369\n\nM\n\nDRIVERS ALERTED IN 2025\n\n309\n\nM\n\nFLEET-DRIVEN MILES IN 2025\n\n25\n\nM\n\nINCIDENTS PROTECTED IN 2025\n\nDELIVERING ALERTS TO MILLIONS OF MOTORISTS WORLDWIDE\n\nRewind 10s Pause Play Forward 10s\n% buffered 00:00\n00:00\n02:14\nExit fullscreen Enter fullscreen\nPlay\n\nDesigned and Built in the Midwest\n\nBuilt in America for first responders and roadside workers so everyone gets home safely.\n\nDigital alerting with Safety Cloud®\n\nRoadside incidents happen too quickly – and drivers often don’t have enough time to react.\n\n...\n\nFleets can activate Safety Cloud through three primary methods, depending on their existing setup:\n* Telematics Integration: If a fleet already uses platforms like Geotab, Samsara, or Ericsson, Safety Cloud can often be activated via software integration without new hardware."
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/digital-alerting",
+    "title": "HAAS Alert Safety Cloud® | Digital Alerting",
+    "excerpts": [
+     "work that keeps roads moving Construction + Work Zone Keep roadway workers safe in the road Maintenance + Utility Keep line crews safe in the road Automotive Alerts drivers directly in vehicles for smarter and safer roads School Bus Smart solutions for safer transportation\nLatest news from HAAS Alert\nMonthly Roundup, September 2026 Oct 19, 2026\nMonthly Roundup, August 2026 Sep 17, 2026\nWJ Group Integrates Safety Cloud® into AVERA Sep 16, 2026\nPricing\nPRICING\nPublic Safety Fire, EMS, and law enforcement Roads DOT, maintenance, utility, construction, and work zone Towing + Recovery Towing, recovery, and roadside assistance Refer a Fleet Earn credits toward your service for referring fleets\n\n...\n\nSafety Cloud service comes preinstalled and prepaid on new vehicles and apparatus from manufacturers such as Pierce, Frazer, and Rosenbauer. You can also spec HAAS Alert on any new custom build with any manufacturer.\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING"
+    ]
+   },
+   {
+    "url": "https://haasalert.com/dot",
+    "title": "Safety Cloud® for DOT | HAAS Alert",
+    "excerpts": [
+     "SAFETY CLOUD\n\nHA-7 Transponder\n\nSAFETY CLOUD\n\nHA-Direct\n\nSAFETY CLOUD\n\nDashboard\n\nHA-7 Transponder\n\nThe HA-7 wires to your vehicle’s emergency lights and performs entirely on its own with no user interaction necessary. Installation is typically 30 minutes or less, minimizing downtime for your fleet. No additional data plans required.\n\nHA-Direct\n\nActivate Safety Cloud service with your existing telematics or fleet GPS solution.\nReal-time awareness for command and crews\nEvery Safety Cloud-connected agency gets access to a powerful, mobile-friendly dashboard that brings visibility and intelligence to your fleet."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/about",
+    "title": "About Us | HAAS Alert",
+    "excerpts": [
+     "Making vehicles and roads safer and smarter\n\nSafety Cloud® by HAAS Alert is the largest vehicle-to-everything (V2X) platform in the world. Our digital alerting solution is the biggest data provider to navigation apps like Waze and available on millions of passenger vehicles, connecting thousands of emergency and roadway fleets directly to the motoring public every day.\nContact us CONNECT WITH US\n\nFor the road ahead\n\nHAAS Alert's mission is to build lifesaving mobility solutions to make vehicles and roads safer and smarter. Our vision is a connected, collision-free world where everyone gets home safely.\n\nReducing collisions and saving lives\n\n...\n\nAlerting between responding emergency vehicles to prevent potential collisions\nLEARN MORE\ntransforming public safety and public roadways"
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/",
+    "title": "HAAS Alert Safety Cloud® | Digital Alerting for Connected Roads",
+    "excerpts": [
+     "work that keeps roads moving Construction + Work Zone Keep roadway workers safe in the road Maintenance + Utility Keep line crews safe in the road Automotive Alerts drivers directly in vehicles for smarter and safer roads School Bus Smart solutions for safer transportation\nLatest news from HAAS Alert\nMonthly Roundup, September 2026 Oct 19, 2026\nMonthly Roundup, August 2026 Sep 17, 2026\nWJ Group Integrates Safety Cloud® into AVERA Sep 16, 2026\nPricing\nPRICING\nPublic Safety Fire, EMS, and law enforcement Roads DOT, maintenance, utility, construction, and work zone Towing + Recovery Towing, recovery, and roadside assistance Refer a Fleet Earn credits toward your service for referring fleets\nLatest news from HAAS Alert\nMonthly Roundup, September 2026 Oct 19, 2026\n\n...\n\nWhich fleets and vehicles are compatible with the system?\nSafety Cloud was developed for all roadside workers, including:\n* Emergency Responders: Fire apparatus, ambulances, and police cruisers."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ccd4e5264ca972fa030d382b4aae6edd"
+ }
+}

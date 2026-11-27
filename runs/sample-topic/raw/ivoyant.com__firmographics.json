@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "iVoyant",
+  "website": "https://ivoyant.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "iVoyant",
+   "website": "https://ivoyant.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.457,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9989394816602603,
+     "canada": 0.00011076385343312786,
+     "united_kingdom": 4.3106136529698466e-05,
+     "germany": 2.6803115172448504e-05,
+     "france": 2.2808625623318812e-05,
+     "netherlands": 2.2336877420093786e-05,
+     "israel": 6.806807212948056e-05,
+     "india": 0.00045836997034831264,
+     "australia": 2.1420152294953576e-05,
+     "singapore": 1.832767378463498e-05,
+     "other": 0.00010020154653324922,
+     "unknown": 0.0001683123164702867
+    },
+    "confidence": 0.9988430709021021
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.006714566925843886,
+     "51_200": 0.22396335315003632,
+     "201_1000": 0.6241897436046481,
+     "1001_plus": 0.0011527067060059946,
+     "unknown": 0.14397962961346583
+    },
+    "confidence": 0.5302371795058101
+   }
+  },
+  "usage": {
+   "input_tokens": 2922,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.ivoyant.com/about-us",
+    "title": "About ivoyant | Software Development Experts",
+    "excerpts": [
+     "About ivoyant — Empowering Ideas, Driving Growth!\n\nivoyant is a solutions and services provider for technology-led enterprise business transformation. We help enterprises leverage data and digital solutions to grow revenues, strengthen customer relationships, improve operational performance, manage risks, navigate disruptions and capitalize on new market opportunities.\nDashboard mockup\n\nPeople at ivoyant\n\nWe are an elite and seasoned team of technologists, strategists and business leaders with collective vision, expertise and experience to shape enterprises of the future. Our co-founders collectively possess over 70 years of experience in leveraging state-of-the-art technologies to engineer business transformation.\n\nOur Work Culture\n\n...\n\nOur dedicated team is ready to assist you in any way we can.\nContact Now\nivoyant\n\nContact\n\nMail info@ivoyant.com\nAddress 1155 Perimeter Center West, Atlanta, GA 30338\nPhone +1 (770) 274 4336"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/27041701",
+    "title": "iVoyant | LinkedIn",
+    "excerpts": [
+     "Empowering the World of Digital Transformation\n\nSee jobs Follow\n* View all 85 employees\n* Report this company\n\nAbout us\n\niVoyant is a technology and digital solutions company helping enterprises re-imagine and transform their business to thrive in the current digital era. iVoyant is a team of consultants and software engineers who blend the concepts of human-centric design, user experience and modern engineering capabilities to help enterprises innovate and realize business value. iVoyant is headquartered in one of the largest technology hubs in Atlanta, Georgia. In addition, iVoyant has offices in Bangalore, India, and Davanagere, India.\n\n...\n\nWebsite https://www.ivoyant.com\nExternal link for iVoyant\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Atlanta, Georgia\nType Partnership\nFounded 2014"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/ivoyant-llc",
+    "title": "iVoyant | LinkedIn",
+    "excerpts": [
+     "See jobs Follow\n* View all 85 employees\n* Report this company\n\nAbout us\n\niVoyant is a technology and digital solutions company helping enterprises re-imagine and transform their business to thrive in the current digital era.\n\n...\n\niVoyant is headquartered in one of the largest technology hubs in Atlanta, Georgia.\n\n...\n\nTo sum up, iVoyant is a result-driven digital technology partner that delivers end-to-end solutions in a rapidly changing technology space with unmatched speed, agility, and accuracy.\nWebsite https://www.ivoyant.com\nExternal link for iVoyant\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Atlanta, Georgia\nType Partnership\nFounded 2014\nSpecialties IT services, Product Development, IT consulting, and AI\n\nProducts\n\nNo more previous content"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/capability-statement",
+    "title": "Capability Statement | ivoyant",
+    "excerpts": [
+     "Capability Statement\n\nEmpowering organizations with strategic & technology-driven solutions that deliver measurable outcomes.\nFor questions regarding quotes and orders:\nSonya Beredimas\nChief Operating Officer\nPhone : +1(770) 274 4336 Email: operations@ivoyant.com\nUEI:\nMKT6DN3QC5Y5\nCage:\n9KNB8\nDUNS:\n08-035-8150\nDownload Capability Statement\n\nAbout Us\n\nivoyant delivers innovative technology solutions that drive organizational transformation & improve operational efficiency. With a combined leadership experience of over 80+ years, our team has successfully implemented solutions across various domains spanning public and private sectors across the United States.\n\n...\n\n* Developed Analytics platform to analyze customer behavior & delivery trends.\nNAPA Auto Parts | Inventory & Pricing Engine\n* Designed Centralized Inventory system for 500K+ SKUs across 6K stores."
+    ]
+   },
+   {
+    "url": "https://telescoped.com/company/ivoyant",
+    "title": "iVoyant | Telescoped",
+    "excerpts": [
+     "Telescoped The Network for Software Engineers\nFor engineers For companies\nSign in\nPost a Job Engineer Sign Up\n\niVoyant\n\n201-500 employees\n\nAbout\n\niVoyant is a solutions and services provider for technology-led enterprise business transformation, headquartered in Atlanta, Georgia, with an office in Bengaluru, India. It helps enterprises use data and digital solutions to grow revenues, strengthen customer relationships, improve operational performance and manage risks.\nThe company describes itself as a team of consultants and software engineers who combine human-centric design, user experience and modern engineering.\n\n...\n\nThe home page says it was named to the 2026 Technology Association of Georgia Top 40 list.\n\nCompany Info\n\nSize\n201-500 employees (LinkedIn)\nFounded\n2014\nLocation\nAtlanta, Georgia\nWebsite\nivoyant.com\n\nEngineering team"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ivoyant-co/414059145",
+    "title": "iVoyant - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for iVoyant\n\niVoyant\n\nBusiness Services · Georgia, United States · 51-200 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n1155 Perimeter Ctr Ste 600, Sandy Spring...\n\nPhone Number\n\n(770) 274-4336\n\nWebsite\n\nwww.ivoyant.com\n\nRevenue\n\n<$5 Million\n\nIndustry\n\nBusiness Services Software Testing\n* About\n* Org Chart\n* Similar Companies ## About iVoyant\n\n...\n\niVoyant's NAICS: 54,541 How many employees does iVoyant have? iVoyant has 51-200 employees What industry does iVoyant belong to? iVoyant is in the industry of: Business Services"
+    ]
+   },
+   {
+    "url": "https://clutch.co/profile/ivoyant",
+    "title": "iVoyant - Services & Company Info - Clutch",
+    "excerpts": [
+     "Empowering the World of Digital Transformation iVoyant is a technology and digital solutions company helping enterprises re-imagine and transform their business to thrive in the current digital era. iVoyant is a team of consultants and software engineers who blend the concepts of human-centric design, user experience and modern engineering capabilities to help enterprises innovate and realize business value.\niVoyant is headquartered in one of the largest technology hubs in Atlanta, Georgia. In addition, iVoyant has offices in Bangalore, India and Nairobi, Kenya.\n\n...\n\nCompany Information\n\n* Number of employees: 50 - 249\n* 2 Locations:\n* Atlanta, GA (Headquarters)\n* Bengaluru, India\n* Founded in 2014\n\nServices, Focus Areas, Industries, and Clients\n\nService Lines\n\n* 20% Custom Software Development\n* 20% IT Managed Services\n* 20% IT Strategy Consulting\n* 20% Mobile App Development"
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/contact",
+    "title": "Contact ivoyant | Schedule a Free Consultation",
+    "excerpts": [
+     "Contact us\n\nMake your vision a reality!\n\nContact us\n\nWe're here to help - let's start a conversation and explore how we can support your goals\nUnited States\ninfo@ivoyant.com\n+1 (770) 274 4336\nivoyant LLC 1155 Perimeter Center West Atlanta, Georgia 30338 1000 Brickell Ave Ste 715 #1960 Miami, FL 33131\nIndia\ninfo@ivoyant.com\n+91 7399780734\nivoyant Systems Private Limited No. 12, 24th Main, JP Nagar 2nd Phase, Bengaluru (Bangalore) Urban, Karnataka, 560078\nFirst name *\nLast name *\nEmail *\nPhone number *\nCompany name\nHow can we help? *\nYou agree to our friendly privacy policy . *\nSend message\nivoyant\n\nContact\n\nMail info@ivoyant.com\nAddress 1155 Perimeter Center West, Atlanta, GA 30338\nPhone +1 (770) 274 4336\nStay Connected\n   \nSubscribe to our Content Hub\nEmail Subscribe\nCopyright © 2026 ivoyant\nPrivacy Policy Cookie Policy Terms and Conditions"
+    ]
+   },
+   {
+    "url": "https://www.signalhire.com/companies/ivoyant-llc",
+    "title": "iVoyant: Detailed Company Information & Corporate Profile",
+    "excerpts": [
+     "iVoyant Information\n\nContact top employees from iVoyant\n\nSummary\n\niVoyant is a technology and digital solutions company helping enterprises re-imagine and transform their business to thrive in the current digital era. iVoyant is a team of consultants and software en... Show more\n\nIndustries\n\nInformation Technology and Services\n\nHeadquarters Location\n\n1155 Perimeter Center W, Atlanta, Georgia, 30338 US\n\nEmployees Size\n\n200-500 employees\n\nSpecialties\n\nIT services, Product Development, IT consulting\n\nFounded\n\n2014\n\nContact iVoyant\n\nOrganization Website\n\nivoyant.com\n\nEmployees Turnover 3 quarter 2025\n\nNumber of employees switched from or switched to\n\narrow\nTotal number all of employee turnover\n\n...\n\niVoyant operates in the Information Technology and Services industries. More details can be found on the official website: ivoyant.com.\nWhere is iVoyant's headquarters?\nThe headquarters of iVoyant are located in Atlanta, United States."
+    ]
+   },
+   {
+    "url": "https://www.ivoyant.com/documents/ivoyant-sewp-vi-ordering-guide.pdf",
+    "title": "ivoyant LLC — NASA SEWP VI Ordering Guide IVOYANT LLC CATEGORY C NASA SEWP VI Ordering Guide Solutions for Enterprise-Wide",
+    "excerpts": [
+     "SEWP Program Site www.sewp.nasa.gov\n\n1. Overview\n\n1.1 About ivoyant LLC\n\nivoyant LLC is an Atlanta, GA-based Small Business. ivoyant holds the GSA Multiple Award Schedule (MAS) Contract 47QTCA24D0085 and Texas DIR DBITS (TX-DBITS) Contract DIR-CPO-6075, and is now a NASA SEWP VI Category C Contract Holder.\n\nAs a technology and digital solutions company, we help public sector agencies and organizations modernize and transform mission-critical operations, blending human-centric design, user experience, and modern engineering to build secure, cloud-based, multi-tier, low-latency platforms using distributed computing, enterprise integration, big data, and machine learning/AI.\n\n...\n\nCreated in 1993, SEWP I was the first Government-Wide Acquisition Contract (GWAC) in the federal acquisition space. Originally, the contract vehicle provided only technology products for NASA and all other agencies. SEWP has continually evolved over the past 30 years, expanding its scope to meet the requests of its customers."
+    ]
+   }
+  ],
+  "decision_id": "decisions_4e8d398bdfb81cf0e36c31abc643b5fe"
+ }
+}

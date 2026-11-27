@@ -1,0 +1,112 @@
+{
+ "company": {
+  "name": "Upstage",
+  "website": "https://upstage.ai",
+  "band": "rich"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Upstage",
+   "website": "https://upstage.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.56,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9994611278223576
+   }
+  },
+  "usage": {
+   "input_tokens": 2366,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.upstage.ai/news/upstage-cohere-partnership",
+    "title": "Upstage Announces Strategic Partnership with Cohere",
+    "excerpts": [
+     "Solar Mini 4.5 Preview is now live on Console Learn more → Solar Mini 4.5 Preview is now live on Console\nLearn more →\n\nUpstage Announces Strategic Partnership with Cohere\n\nUpstage PR Team\nUpstage PR Team\n•\nNovember 17, 2026\nUpstage Announces Strategic Partnership with Cohere\nUpstage today announced a strategic partnership with Cohere, a leading provider of sovereign AI for regulated industries and governments. The two companies will collaborate on model development to enable sovereign AI globally and will work together to serve the Korean and global enterprise AI markets.\nThe partnership was formalized at a signing ceremony held at Upstage’s office in Gangnam-gu, Seoul.\n\n...\n\nUnder the partnership, the two companies will integrate Upstage’s proprietary large language models, Solar Pro and Solar Mini, and its document processing AI, Document Parse, into North, Cohere’s agentic AI platform for enterprises, and offer the combined solution to customers."
+    ]
+   },
+   {
+    "url": "https://upstage.ai/news/upstage-series-b-bridge",
+    "title": "Upstage Completes $45M Series B Bridge to Accelerate Enterprise-Grade GenAI and Global Expansion",
+    "excerpts": [
+     "Upstage Completes $45M Series B Bridge to Accelerate Enterprise-Grade GenAI and Global Expansion\nSeries B bridge brings total funding to over $150M to scale Document Intelligence, drive adoption in regulated industries, and expand globally, with backing from KDB, Amazon, and AMD\nSAN JOSE, Calif., Aug. 20, 2025 /PRNewswire/ -- Upstage , a key AI company specializing in enterprise-grade generative AI solutions, today announced a $45 million Series B bridge round backed by Korea Development Bank (KDB), Amazon, and AMD. The raise brings total capital to $157 million and will accelerate development of its next-generation Solar language model, advance document AI products, and go-to-market expansion in the U.S. and APAC."
+    ]
+   },
+   {
+    "url": "https://www.bloomberg.com/news/articles/2026-09-10/amd-backed-korean-ai-startup-upstage-considers-pre-ipo-round",
+    "title": "AMD-Backed Korean AI Startup Upstage Considers Pre-IPO Round - Bloomberg",
+    "excerpts": [
+     "Contact us: Provide news feedback or report an error\nConfidential tip? Send a tip to our reporters\nSite feedback: Take our Survey\nBy Yoolim Lee and Stephen Engle\nSeptember 10, 2026 at 3:50 AM UTC\nSave\n\nTakeaways by Bloomberg AI\n\nSouth Korean artificial intelligence startup Upstage is considering a pre-listing funding round as one of several capital-market options, according to its co-founder.\nThe Seoul-based company closed a 560 billion won ($420 million) Series C financing this year, bringing its funding to date to 730 billion won. It’s secured a partnership and strategic investment from"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/news",
+    "title": "Newsroom | Upstage AI",
+    "excerpts": [
+     "Newsroom\n\nStay updated with the latest news, achievements, and insights from Upstage.\nUpstage Announces Strategic Partnership with Cohere November 17, 2026 ### Upstage Announces Strategic Partnership with Cohere\nUpstage Launches Studio, Advancing Intelligent Document Processing from Data Extraction to Business Action October 6, 2026 ### Upstage Launches Studio, Advancing Intelligent Document\n\n...\n\nAMD and Upstage Expand Strategic Collaboration to Advance Sovereign AI Infrastructure in Korea March 19, 2026 ### AMD and Upstage Expand Strategic Collaboration to Advance Sovereign AI Infrastructure in Korea\n2025 in Review: South Korea’s Leading AI Innovator Marks Breakout Year After U.S. Launch December 17, 2025 ### 2025 in Review: South Korea’s Leading AI Innovator Marks Breakout Year After U.S. Launch\n\n...\n\nUpstage Raises $72 Million in Series B Funding April 16, 2024 ### Upstage Raises $72 Million in Series B Funding The AI startup has raised over $100 million in cumulative investment through Series A and B funding rounds, making it the most-funded AI software company in South Korea."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/454835-53",
+    "title": "Upstage 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 12. IPO | 02-Dec-2025 |  |  |  | Announced | Generating Revenue\n* 11. Later Stage VC (Series C) | 01-Sep-2026 |  |  |  | Completed | Generating Revenue\n* 10. Later Stage VC (Series C) | 15-Apr-2026 |  |  |  | Completed | Generating Revenue\n* 9. Later Stage VC (Series B) | 19-Aug-2025 |  |  |  | Completed | Generating Revenue\n* 8.\n\n...\n\nUpstage\n\nAcquisitions (2)\nUpstage’s most recent deal was a Merger/Acquisition with Timely AI . The deal was made on 09-Jun-2026."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/news/upstage-series-b-funding",
+    "title": "Upstage Raises $72 Million in Series B Funding",
+    "excerpts": [
+     "Solar Mini 4.5 Preview is now live on Console Learn more → Solar Mini 4.5 Preview is now live on Console\nLearn more →\n\nUpstage Raises $72 Million in Series B Funding\n\nThe AI startup has raised over $100 million in cumulative investment through Series A and B funding rounds, making it the most-funded AI software company in South Korea.\nUpstage PR Team\nUpstage PR Team\n•\nApril 16, 2024\nUpstage Raises $72 Million in Series B Funding\nSAN JOSE, California, Apr. 16, 2024 – Upstage, a pioneering AI company specializing in large language models (LLMs) and Document AI, today announced that it has raised $72 million in a Series B. With this latest investment, Upstage has now raised over $100 million since its founding in October 2020, making it the most-funded South Korean AI software company in history."
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/upstage-completes-45m-series-b-bridge-to-accelerate-enterprise-grade-genai-and-global-expansion-302534044.html",
+    "title": "Upstage Completes $45M Series B Bridge to Accelerate Enterprise-Grade GenAI and Global Expansion",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nUpstage Completes $45M Series B Bridge to Accelerate Enterprise-Grade GenAI and Global Expansion\n\nNews provided by\n\nUpstage AI\nAug 20, 2025, 08:53 ET\n\nShare this article\n\n     \nShare this article\n* * * * *\nSeries B bridge brings total funding to over $150M to scale Document Intelligence, drive adoption in regulated industries, and expand globally, with backing from KDB, Amazon, and AMD\nSAN JOSE, Calif. , Aug. 20, 2025 /PRNewswire/ -- Upstage , a key AI company specializing in enterprise-grade generative AI solutions, today announced a $45 million Series"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/news/170807-nvidia-to-back-korea-s-upstage-in-series-c-extension-at-1b-valuation/",
+    "title": "NVIDIA to back Korea's Upstage in Series C extension at $1B valuation | Dealroom News",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nNews › NVIDIA to back Korea's Upstage in Series C extension at $1B …\nFundraise Nov 9, 2026, 13:40 UTC\n\nNVIDIA to back Korea's Upstage in Series C extension at $1B valuation\n\nWhat's the deal? South Korean AI startup Upstage is set to receive an equity investment from NVIDIA as part of an extension to its Series C round, which values the company at US$838.4M. The size of NVIDIA's investment has not been disclosed. NVIDIA joins existing backers Amazon and AMD , who are not confirmed to be putting in new capital alongside NVIDIA in this round.\nWhat does Upstage do?\n\n...\n\nWhere the money goes: Funds are earmarked for model iteration, talent recruitment, and expansion in the US and Japan."
+    ]
+   },
+   {
+    "url": "https://fundraisebase.com/company/upstage",
+    "title": "Upstage funding and investors: $122M Series C (Apr 2026)",
+    "excerpts": [
+     "Upstage\n\nRaised $122M in a Series C round, announced 15 April 2026.\nTotal raised $122M\nLatest round Series C Country 🇰🇷 South Korea Sector AI\n\n...\n\nSponsor The Labs Company Reserve your .labs domain → .labs, the new domain for the people who build what comes next.\nSponsor? Get your ad here →\n\nRound\n\n$122M Series C, 15 April 2026\n\nFirst close of its Series C lifts valuation above 1 trillion won, making it Korea's first generative AI unicorn.\nAmount $122M Stage Series C Announced 15 April 2026 Lead Sazze Partners Other investors Hyundai\n\n...\n\nUpstage raised $122M in a Series C round, announced on 15 April 2026. Who invested in Upstage?\nSazze Partners led."
+    ]
+   }
+  ],
+  "decision_id": "decisions_19c4da673b265c038f798d24fb173339"
+ }
+}

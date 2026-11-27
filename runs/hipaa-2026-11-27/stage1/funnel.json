@@ -1,0 +1,149 @@
+{
+ "icp": "hipaa-gap-stage1-security",
+ "floor": 0.8,
+ "run_date": "2026-11-27",
+ "companies_in": 17801,
+ "requests_ok": 17801,
+ "companies_with_request_errors": 0,
+ "fit": 1742,
+ "review": 10989,
+ "dropped": 5070,
+ "auto_decided": 6812,
+ "auto_decided_share": 0.383,
+ "dropped_at_gate_first_failing": {
+  "states_soc2": 2682,
+  "states_hipaa": 2388
+ },
+ "gate_failed_any": {
+  "states_soc2": 2682,
+  "states_hipaa": 2764
+ },
+ "dropped_no_trigger": 0,
+ "gate_unknown": {
+  "states_soc2": 10913,
+  "states_hipaa": 10930
+ },
+ "trigger_unknown": {},
+ "trigger_fired": {},
+ "review_reasons": {
+  "unknown:states_soc2,states_hipaa": 9468,
+  "unknown:states_soc2": 788,
+  "unknown:states_hipaa": 733
+ },
+ "cost_usd": 17.801,
+ "cost_per_1000_companies_usd": 1.0,
+ "wall_clock_s": 1846.8,
+ "latency_per_company_s": {
+  "median": 0.53,
+  "p95": 0.76
+ },
+ "citations_per_company": {
+  "median": 10,
+  "min": 0,
+  "max": 10
+ },
+ "input_tokens_per_company_mean": 3499,
+ "gates": [
+  "states_soc2",
+  "states_hipaa"
+ ],
+ "triggers": [],
+ "soft": [
+  "states_iso27001",
+  "has_trust_center",
+  "handles_health_data"
+ ],
+ "soft_score_among_fit": {
+  "mean": 0.531,
+  "min": 0.059,
+  "max": 0.996
+ },
+ "by": {
+  "pull_employee_band": [
+   {
+    "value": "201-350",
+    "companies_in": 6705,
+    "dropped_at_gate_first_failing": {
+     "states_soc2": 866,
+     "states_hipaa": 900
+    },
+    "dropped_no_trigger": 0,
+    "review": 4269,
+    "fit": 670,
+    "dropped": 1766,
+    "auto_decided_share": 0.363,
+    "gate_failed_any": {
+     "states_soc2": 866,
+     "states_hipaa": 1047
+    },
+    "gate_unknown": {
+     "states_soc2": 4237,
+     "states_hipaa": 4176
+    }
+   },
+   {
+    "value": "351-500",
+    "companies_in": 2649,
+    "dropped_at_gate_first_failing": {
+     "states_soc2": 343,
+     "states_hipaa": 327
+    },
+    "dropped_no_trigger": 0,
+    "review": 1687,
+    "fit": 292,
+    "dropped": 670,
+    "auto_decided_share": 0.363,
+    "gate_failed_any": {
+     "states_soc2": 343,
+     "states_hipaa": 384
+    },
+    "gate_unknown": {
+     "states_soc2": 1679,
+     "states_hipaa": 1636
+    }
+   },
+   {
+    "value": "501-1000",
+    "companies_in": 4285,
+    "dropped_at_gate_first_failing": {
+     "states_soc2": 676,
+     "states_hipaa": 564
+    },
+    "dropped_no_trigger": 0,
+    "review": 2647,
+    "fit": 398,
+    "dropped": 1240,
+    "auto_decided_share": 0.382,
+    "gate_failed_any": {
+     "states_soc2": 676,
+     "states_hipaa": 651
+    },
+    "gate_unknown": {
+     "states_soc2": 2619,
+     "states_hipaa": 2650
+    }
+   },
+   {
+    "value": "1001-5000",
+    "companies_in": 4162,
+    "dropped_at_gate_first_failing": {
+     "states_soc2": 797,
+     "states_hipaa": 597
+    },
+    "dropped_no_trigger": 0,
+    "review": 2386,
+    "fit": 382,
+    "dropped": 1394,
+    "auto_decided_share": 0.427,
+    "gate_failed_any": {
+     "states_soc2": 797,
+     "states_hipaa": 682
+    },
+    "gate_unknown": {
+     "states_soc2": 2378,
+     "states_hipaa": 2468
+    }
+   }
+  ]
+ }
+}

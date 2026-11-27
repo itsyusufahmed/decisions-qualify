@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Maximum",
+  "website": "https://maximum.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Maximum",
+   "website": "https://maximum.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:47-05:00",
+ "http_status": 200,
+ "latency_s": 0.698,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.573798056052777
+   }
+  },
+  "usage": {
+   "input_tokens": 2679,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.max.com/information",
+    "title": "https://www.max.com/information",
+    "excerpts": [
+     "Plan Information | Max\nChoose your language ENGLISH\nEnglish Español\n\nMax Plans: Basic With Ads, Standard, and Premium\n\nNo matter how you stream, Max has a plan that fits you.\n* Basic with Ads - $9.99/month or $99.99/year (16% savings)\n* Standard - $16.99/month or $169.99/year (16% savings)\n* Premium - $20.99/month or $209.99/year (16% savings)\n* Prices don't include applicable taxes.\nPuerto Rico residents: As of July 1, 2024, your Max subscription charge includes the Puerto Rico sales and use tax (IVU).\nB/R Sports Add-On: Watch select sports on us for a limited time. After the promotional period, you can add the B/R Sports Add-On starting at $9.99/month. Base subscription will be required.\n\nMax Plans FAQs\n\nWhat's included with each plan?\nAll Max plans include the same content and are available on all supported devices.\nWhat are the plan features?\nBasic with Ads"
+    ]
+   },
+   {
+    "url": "https://www.capterra.ca/software/1065680/maximum",
+    "title": "\n      Maximum Pricing, Reviews & Features - Capterra Canada 2026\n    ",
+    "excerpts": [
+     "Learn more\n1. \n2. Enterprise Resource Planning Software\n3. Maximum\nCanada flag Local product\nMaximum logo\n\nMaximum\n\nCanada flag Local product\nGet Price\n* Overview\n* Alternatives\n* Reviews\n\nMaximum Overview:\n\nWhat Is Maximum?\n\nMaximum is an enterprise resource planning (ERP) software solution tailored to enhance business management.\n\n...\n\nThis integration facilitates informed decision-making and improves productivity and profitability, positioning companies for competitive success in their industries.\n\nWhere can Maximum be deployed?\n\nCloud-based\nOn-premise\nRead more Read less\n\nOverall rating\n\nSee all reviews\nBased on 1 review\n5.0 Show more details\nWrite a Review!\n\nStarting Price\n\nNot provided by vendor\nGet Price Quote\nFree trial\n\nAbout the vendor\n\n* Maximum Softwares\n\nCountries available Show more details\n\nCanada\n\nLanguages Show more details"
+    ]
+   },
+   {
+    "url": "https://www.capterra.com/p/10020189/Maximum/",
+    "title": "Maximum Pricing, Alternatives & More 2025 | Capterra",
+    "excerpts": [
+     "Maximum Software Review 2025: Features, Reviews, Integrations, Pros & Cons\n\n5.0 (1)\nGet Price\n\nWhat is Maximum?\n\nMaximum is an enterprise resource planning (ERP) software solution tailored to enhance business management. It provides core accounting and payroll functions, essential for financial oversight.\n\n...\n\nDesigned to adapt to specific business needs and workflows, Maximum integrates various operations into a single platform. This integration facilitates informed decision-making and improves productivity and profitability, positioning companies for competitive success in their industries.\n\n...\n\nCapterra selects software alternatives based on relevant features, verified user reviews and user interactions. Placement may be influenced by client status.\n\nMaximum\n\n5.0 (1)\nVS.\n\nAsana\n\n4.5 (13447)\nMost reviewed\nVisit website\n$10.99\nper user , per month\nStarting Price\nFree Version\nFree Trial\nFree Version\nFree Trial\nPricing Options\n5.0 (1)\n100%\n4.4 (13447)\n88%\nEase Of Use\n5.0 (1)\n100%"
+    ]
+   },
+   {
+    "url": "https://www.capterra.co.uk/software/1065680/maximum",
+    "title": "\n      Maximum Pricing, Cost & Reviews - Capterra UK 2026\n    ",
+    "excerpts": [
+     "Capterra lists all providers across its website—not just those that pay us—so that users can make informed purchase decisions. Capterra is free for users.\n\n...\n\nMaximum is an enterprise resource planning (ERP) software solution tailored to enhance business management. It provides core accounting and payroll functions, essential for financial oversight.\n\n...\n\nSales modules offer insights for demand forecasting and customer relationship management.\nDesigned to adapt to specific business needs and workflows, Maximum integrates various operations into a single platform.\n\n...\n\nWhere can Maximum be deployed?\n\nCloud-based\nOn-premise\nRead more Read less\n\nOverall rating\n\nSee all reviews\nBased on 1 review\n5.0 Show more details\nWrite a Review!\n\nStarting Price\n\nNot provided by vendor"
+    ]
+   },
+   {
+    "url": "https://support.anthropic.com/en/articles/11049744-how-much-does-the-max-plan-cost",
+    "title": "How much does the Max plan cost? | Anthropic Help Center",
+    "excerpts": [
+     "Billing Information\nAll Collections Max Plan\nHow much does the Max plan cost?\n\nHow much does the Max plan cost?\n\nUpdated over a week ago\nTable of contents\nPricing Tiers\nBilling Information\n\nPricing Tiers\n\nThe Max plan is available in multiple tiers to match your usage needs:\n* Max 5x : $100 per month\n* Provides 5 times more usage than the Pro plan\n* Max 20x : $200 per month\n* Provides 20 times more usage than the Pro plan\nNote: These prices are for web subscriptions only. Mobile pricing may vary depending on your app platform.\n\nBilling Information\n\n* The Max plan is currently available as a monthly subscription only.\n* When upgrading from a lower to a higher tier, your account will be charged on a prorated basis for the remainder of your billing cycle."
+    ]
+   },
+   {
+    "url": "https://pricetape.co/pricing/maxio",
+    "title": "Maxio pricing — history and government contracts | PriceTape",
+    "excerpts": [
+     "Pricing › Fintech and payments › Maxio · maxio.com\n\nMaxio pricing\n\nFintech and payments · Last captured Nov 21, 2026 · Latest change Oct 12, 2024\nWatch Maxio publishes pricing\nPricing Changes Sources\nAs published\n\nPricing\n\n* Plan | Price, as stated | Unit | Billing | Conditions\n* Grow | $599 | — | monthly | Starting at · /month · Most popular · Up to $100k in monthly billings\nThe figures are the page's own words; the plan names, units and billing terms are PriceTape's reading of the page.\nSource: maxio.com/pricing\nDated changes\n\nWhat changed\n\nOne pricing change observed since Sep 26, 2023\nLatest change: Oct 12, 2024 — packaging\nWatch Maxio for the next change\nOne change, in full\n\nAdds Free 'Build' Tier; Renames $599 Plan 'Grow'"
+    ]
+   },
+   {
+    "url": "http://getmaxim.ai/pricing",
+    "title": "Pricing | Maxim AI",
+    "excerpts": [
+     "For indie developers, small teams\nFree\nForever\nHighlights:\nUpto 3 seats\n1 workspace\nUpto 10k logs per month\n3-day data retention\nEmail support\nGet started\n\nProfessional\n\nFor growing, collaborative teams\n$29\n/seat /month\nBilled monthly\nHighlights:\nEverything in Professional, plus:\nUnlimited seats\nUpto 3 workspaces\nUpto 100k logs per month\n7-day data retention\nSimulation runs\nOnline evals\nEmail support\nGet started free\n14-day free trial\n\nBusiness\n\nFor businesses who need more control\n$49\n/seat /month\nBilled monthly\nHighlights:\n\n...\n\nGet started free\n\nProfessional\n\n$29 /seat /month\nGet started free\n\nBusiness\n\n$49 /seat /month\nGet started free\n\nEnterprise\n\nContact us\nBook a demo\n\nAdmin & security\n\n# of workspaces\n1 workspace\n\n...\n\n\"description\": \"Explore Maxim AI's pricing plans, including Developer, Professional, Business, and Enterprise tiers designed to support your AI experimentation, evaluation, and observability workflows.\","
+    ]
+   },
+   {
+    "url": "https://dev.saasworthy.com/product/maxim-ai/pricing",
+    "title": "Maxim Pricing: Cost and Pricing plans",
+    "excerpts": [
+     "Streamlining AI workflows with precision, speed, and confidence\nCOMPARE\n* Free Trial Available\n* Starts at $29.0. Offers Custom plan.\n! Unclaimed\nThis product profile is currently unclaimed.\n\n...\n\n* Schedule a demo Start Free Trial\nMaxim Pricing\nFree Trial\nAvailable\nNo Credit Card Required, Get Started for Free\nPricing Options\nPremium Plans ( Subscription / Quotation Based )\n\n...\n\nHow much does Maxim cost?\nThe pricing for Maxim starts at $29.0 per month. Maxim has 2 different plans:\n* Professional at $29.00 per month.\n* Business at $49.00 per month. Maxim also offers a custom plan based on the customer's request.\nLearn more about Maxim pricing .\nDoes Maxim offer a free plan?\nNo, Maxim does not offer a free plan.\nLearn more about Maxim pricing .\n\nCompare Maxim Pricing Against Competitors\n\n* Product Name | Starting Price ($) | Billed | Unit | Free Trial | Learn More\n* Maxim Maxim | 29 | per month | - |  | Maxim Pricing"
+    ]
+   },
+   {
+    "url": "https://subpilot.tech/cost/max",
+    "title": "Max Cost: Plans, Billing and Renewal | Subpilot",
+    "excerpts": [
+     "Prices, plan names, taxes, promotions, features, eligibility, availability, and renewal terms are controlled by Max and can change or vary by account and location.\n\n...\n\nSubpilot is not affiliated with Max unless expressly stated. This guide is not legal or financial advice. See Subpilot Terms for the terms governing use of Subpilot services.\n\nPlans & Pricing\n\nBasic with Ads\n\n$10.99/month\n\n...\n\nCharges that may apply beyond the advertised plan price. Final amounts can depend on the selected plan, billing period, location, taxes, and current offer.\n* Item | Amount\n\n...\n\nReview my subscriptions How subscription tracking works →\n\nFrequently Asked Questions\n\nIs a monthly equivalent the same as monthly billing for Max?\n\nNo. An annual price divided by twelve is only a comparison.\n\n...\n\nBasic with Ads at $10.99/month, Standard at $18.49/month, Premium at $22.99/month ### Can Max prices or offers change?\nYes."
+    ]
+   },
+   {
+    "url": "https://llms.ninja/minimax/plans",
+    "title": "MiniMax Plans: Pricing, Features, Models, and Limits",
+    "excerpts": [
+     "The plan has lower capacity than Pro and Ultra, and account access is intended for the subscribing individual rather than account sharing.\nPricing notes\nThe United States App Store price is reported as USD 19 per month. Regional prices vary. Annual Basic subscriptions are also offered, but the annual price was not reliably verifiable from an authoritative current public pricing page.\nView official plan\nprofessional current\n\nPlus\n\n...\n\nThe current MiniMax Code product page lists Plus at $22 per month, billed monthly. The page also displays an earlier $20 price, but $22 is the current advertised price.\nView official plan\n\n...\n\nMiniMax's Token Plan page separately lists Ultra at $120 per month, so official pages currently show conflicting pricing; the $70 figure is taken from the plan-specific MiniMax Code page.\n\n...\n\nCancellation takes effect at the next billing cycle and payments already made are nonrefundable.\nPricing notes\nThe official subscription terms list Max at $199.99 per month."
+    ]
+   }
+  ],
+  "decision_id": "decisions_99565a0f5d554a4ff22fc339bc494176"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Malachyte",
+  "website": "https://malachyte.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Malachyte",
+   "website": "https://malachyte.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.65,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.004737068176690171
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.029664195670869392
+   }
+  },
+  "usage": {
+   "input_tokens": 3740,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.malachyte.com/careers",
+    "title": "Careers | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nCareers\n\nBuild the Future of Intelligent Commerce\n\nMalachyte is building a frontier personalization engine that adapts the internet in real- time -making every visitor feel understood from their very first click. Our founding team brings decades of deep expertise from roles at Spotify, Priceline, BCG, Google and more.\nMalachyte’s journey starts with e-commerce companies who rely on their websites to help consumers discover and satisfy their intent. Our innovative solutions are a blend of advanced infrastructure, deep learning, and next-gen user experience to deliver value within weeks.\nCome help us build e-commerce's real-time brain.\n\nBenefits & Perks\n\nBenefits & Perks\n\nJoin Us\n\nOpen Positions\n\nThere are no open positions right now. Check back soon.\nOpen application\n\nDon't see a role that fits?\n\nWe're always looking for exceptional people. Send us your resume and tell us why you'd be a great fit.\nGet in touch\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/careers/data-backend-engineer",
+    "title": "Careers | Malachyte",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\n\nSenior Data / Backend Engineer\n\nEngineering | New York City - Hybrid (3-4 days/week) | Full-Time\n\nJob Summary\n\nWe are looking for a Senior Data / Backend Engineer to work as a member of our core development team as we scale to 1k+ integrated clients. You have experience constructing large scale data pipelines, orchestrating workflows for production and analytics, and using event-driven techniques for near real-time processing. You love working across systems, account for the ramifications of design choices, and identify efficiency improvements.\n\nAbout Us\n\nMalachyte is building a frontier personalization engine that adapts the internet in real time — making every visitor feel understood from their very first click. Our founding team brings decades of deep expertise from roles at Spotify, Priceline, BCG, Google and more.\nMalachyte's journey starts with e-commerce companies who rely on their websites to help consumers discover and satisfy their intent. Our innovative solutions are a blend of advanced infrastructure, deep learning, and next-gen user experience to deliver value within weeks.\nOnce set-up, our technology instantly personalizes every experience in real-time, making browsing and searching more relevant for every visitor from their first interaction (no login or history required!).\nWe're still in the early stages of company building — this is for you if you want to drive impact and define what the next stage of your career will look like.\n\nKey Responsibilities\n\n* Evolve our engine to support new types of data ingress (e.g. third-party platforms, agentic protocols, etc)\n* Build, operate, and monitor data pipelines on this platform for cost and quality\n* Engage with clients for initial integration and support\n* Collaborating across domains — ML, frontend, etc — to ensure near real-time experiences\n\nRequirements\n\nMust-Haves\n\nStrong Differentiators\n\n5+ years of data engineering experience in production environments of batch and streaming pipelines at scale (e.g. millions to billions of rows, high throughput)\nExpertise with Shopify and/or Commerce Cloud data platforms\n3+ years of experience with workflow orchestration tools (e.g. Airflow)\nExpertise within Google Cloud Platform, preference for experience with multiple cloud providers (e.g. AWS & Azure)\n2+ years of experience deploying microservice architecture using Kubernetes orchestration\nFamiliarity with best practices on data governance\nStrong Python background and familiarity with Google Cloud Platform\nFamiliarity with basic ML / AI concepts (i.e. embeddings, inference, etc)\nStrong communication and engagement skills to work with non-technical people\nPast experience mentoring and/or managing more junior engineers\n\nMust-Haves\n\n...\n\n* 401K with 4% employer match\n* Transit benefit: up to $200 / month\n* 20 days paid leave + 5 days sick leave\n\nPerks\n\n* Company on-sites and team events\n* Remote flexibility — minimum 3 days / week\nApply in under a minute — just your name and resume.\nApply Now\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/",
+    "title": "Malachyte — Continuous personalization based on shopper intent and preference",
+    "excerpts": [
+     "Malachyte raises $10M seed round backed by Bessemer Venture Partners Gradient Ventures Harpoon Ventures Read more here\nProduct\nPilot Program\nCompany\nResources\nProduct\nAbout Us\nBlog\nEvents\nCase studies\nMalachyte\nBook a Demo\nMalachyte\nAbstract shape\nAbstract shape\nAbstract shape\n\nProactive personalization before the first click\n\nImprove revenue per visitor with behavior intelligence that continuously adapts to shopper intent. No sign-in, no cookies required.\n\n...\n\nUnlike tools that reset every visit, Malachyte compounds value over time. Each interaction improves understanding across similar shoppers — accelerating ROI month after month.\n1\nMore engagement\nVisitors interact with more relevant experiences\n2\nDeeper understanding\nAdaptive User Profiles learn across users\n3\nBetter recommendations\nAccuracy improves conversion\n4\nCompounding value\nRPV rises while CAC stays flat\nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved.\n* Terms of Use"
+    ]
+   },
+   {
+    "url": "https://www.fastaijobs.com/companies/malachyte",
+    "title": "Malachyte — Company Profile, Funding & Careers | Fast AI Jobs",
+    "excerpts": [
+     "Companies / Malachyte\n\nMalachyte jobs, careers, and hiring context\n\nExplore Malachyte careers and hiring status. Find jobs at Malachyte and official application links when roles are open. Funding stage: Seed. Headcount: 1-10. Malachyte builds real-time behavior intelligence and personalization AI for e-commerce sites, constructing a live behavioral profile for every visitor including anonymous first-time shoppers. Its two-headed vector architecture models shopper intent and product preference simultaneously to reorder products and adapt recommendations across the storefront. The founding team previously built the behavioral intelligence infrastructure behind most of Spotify's recommendation system.\n\n...\n\nBrowse all jobs Back to companies\nOpen roles\n0\nFunding stage\nSeed\nTotal funding\n$10M\n\nKey facts\n\nMalachyte is a Seed stage AI startup, founded in 2024, with $10M in total disclosed funding. Its most recent round was a $10M Seed in Aug 2026. It has no open roles listed at the moment; new Malachyte openings are tracked daily. Source: Fast AI Jobs company dataset, updated Sep 2026.\n\nRelated topic tags\n\nE-commerce Machine Learning Marketing Tech Analytics\n\nMore Seed AI startups hiring\n\nPerle (70) Genesis AI (56) Periodic Labs (31) Retell AI (30) Edison Scientific (30) Aghanim (25)\nCompany profile last updated on Aug 12, 2026."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/malachyte",
+    "title": "Malachyte | LinkedIn",
+    "excerpts": [
+     "Malachyte\n\nSoftware Development\n\nNew York, NY 1,522 followers\n\nMalachyte is the first Ecommerce AI Platform that adapts in real time, responding to consumer behavior instantly\n\nFollow\n* View all 19 employees\n* Report this company\n\nAbout us\n\nMalachyte is a transformational personalization solution designed to proactively adapt every online experience to shoppers in real time, leveraging instant and continuous learning to hit the optimal engagement sweet spot, while future-proofing brands for the attention economy. Built by former Spotify and Google experts, Malachyte’s Modular Intelligence Engine is trailblazing the next era of AI tools to help brands identify, understand, and engage their customers with unprecedented precision. Our goal is to make the latest AI technologies accessible to everyone, regardless of industry or organization. We strive to simplify how AI tools are adopted, to empower businesses to easily adapt to market changes and anticipate customer needs. By helping organizations use AI to improve how they handle data and interact with customers, we support them in boosting efficiency and driving growth and innovation. Launch - Fall 2025 Specialties: Personalization, AI Search, Product Discovery, SaaS, Customer Experience, Guided Selling, Product Discovery and Recommendations.\nWebsite malachyte.com\nExternal link for Malachyte\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters New York, NY\nType Privately Held\n\nLocations\n\n* Primary\n42-51 Hunter St\nNew York, NY 11101, US\nGet directions\n\nEmployees at Malachyte\n\n* ### Alexander Khan\n* ### Vicki Boykis\n* ### Elizabeth Reid\n* ### Vivek Mehra\nSee all employees\n\nUpdates\n\n...\n\nI'm excited to scale this out as a Founding Solutions Engineer.\" Outside of the day job, she writes Diary of a Sales Engineer, a weekly LinkedIn series on what it's actually like to be an SE at a startup. As our first Solutions Engineer, Muskan will be building the playbook for how Malachyte shows up in front of customers: technical evaluations and the bridge between what our behavior intelligence platform can do and what retailers need it to solve. Welcome to the team, Muskan. #Malachyte #FoundingTeam #SolutionsEngineering #NewHire #EcommerceAI\n117 27 Comments\nLike Comment Share\n\nJoin now to see what you are missing\n\n* Find people you know at Malachyte\n* Browse recommended jobs for you\n* View all updates, news, and articles\nJoin now\n\n...\n\n* ### Naked Energy Ltd Renewables & Environment Crawley, West Sussex\n* ### Attention Software Development New York, New York\n* ### Novellia Software Development New York City, NY\n* ### Siena AI Technology, Information and Internet New York, NY\nShow more similar pages Show fewer similar pages\n\nBrowse jobs\n\n* ### Quantitative Researcher jobs 11,570 open jobs\n* ### Engineer jobs 555,845 open jobs\n* LinkedIn © 2026"
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/ex-spotify-team-raises-10m-for-malachyte-to-bring-behavior-intelligence-to-consumer-commerce-302844962.html",
+    "title": "Ex-Spotify Team Raises $10M for Malachyte to Bring Behavior Intelligence to Consumer Commerce",
+    "excerpts": [
+     "* HalloweenCostumes.com (Fun.com): +31% revenue per visitor\n* Brunt Workwear: 80% lift in add-to-cart click-through rate\n* Jordan Craig: 17% lift in new-visitor revenue per visit — significant given 80% of their traffic is first-time visitors with no purchase history\nFunds from the seed round will be deployed across two priorities: scaling distribution of the existing infrastructure and hiring senior commercial and product leadership."
+    ]
+   },
+   {
+    "url": "https://cloud.google.com/blog/products/data-analytics/solving-retails-cold-start-problem-malachytes-recommendation-reinvention",
+    "title": "Solving retail’s cold-start problem: Malachyte's recommendation reinvention | Google Cloud Blog",
+    "excerpts": [
+     "Data Analytics\n\nHow Malachyte solves retail’s cold-start problem with managed real-time AI\n\nAugust 10, 2026\n* \n* \n* \n* \n\nSidd Motwani\n\nCEO, Malachyte\n\nVicki Boykis\n\nStaff Machine Learning Engineer, Malachyte\n\nTry Gemini today\n\nThe front door to AI in the workplace\nTry now\nWhat’s the best way to recommend products to little-known users?\nWe’ve spent our careers trying to solve this problem for major companies like Spotify and Priceline, and it’s why Sidd founded Malachyte , an AI-powered ecommerce recommendation platform."
+    ]
+   },
+   {
+    "url": "https://list.agilebrandguide.com/companies/malachyte-inc",
+    "title": "Malachyte Inc. | The Agile Brand Guide List | MarTech AI CX Platforms Companies",
+    "excerpts": [
+     "Malachyte Inc.\n\nMalachyte Inc. is a marketing technology company that offers the Malachyte platform, which focuses on optimizing digital marketing campaigns through advanced analytics and data-driven insights. Based in the United States, the company serves various industries looking to enhance their marketing effectiveness.\nWebsite: malachyte.com/\n\nMalachyte Inc. Product Demo Video\n\n* Watch What if each of your #ecommerce customers saw exactly what they needed on your site? on YouTube What if each of your #ecommerce customers saw exactly what they needed on your site? thumbnail Source: Platform Malachyte\nVideos are provided for reference by the listed profile sources and hosted on YouTube. See more on One Amazing Thing with Greg Kihlström .\n\nProducts\n\nPlatforms\n\n* Malachyte\n\nMilestones\n\n* 2026-08-06: Malachyte raises $10M seed co-led by Bessemer and Gradient"
+    ]
+   },
+   {
+    "url": "https://list.agilebrandguide.com/platforms/malachyte",
+    "title": "Malachyte | The Agile Brand Guide List | MarTech AI CX Platforms",
+    "excerpts": [
+     "Malachyte\n\nCategory: E-Commerce: Specialty\nCompany: Malachyte Inc.\nExplore alternatives to Malachyte\nLearn more about our scoring methodology\n\nWhat is Malachyte?\n\nMalachyte is an e-commerce platform tailored for B2C businesses, offering specialized tools for inventory management and dynamic pricing. It enables retailers to optimize product listings and enhance customer experiences across various sales channels.\n\n...\n\n* Dynamic, rule-driven pricing engine optimized for retail margin and velocity\n* Channel-optimized product listing and customer experience personalization tools\nTarget Market: B2C\n\nKey Features\n\n...\n\nSeamless Integration Capability\n\nEasily integrates with existing tech stacks through comprehensive APIs and plugins.\nWebsite: malachyte.com/\n\nMalachyte Inc. Product Demo Video"
+    ]
+   },
+   {
+    "url": "https://www.malachyte.com/blog/behavior-intelligence-for-cold-start-retail",
+    "title": "Behavior Intelligence for \"Cold Start\" Retail | Malachyte Blog",
+    "excerpts": [
+     "Product\nPilot Program\nCompany\nResources\nMalachyte\nBack\n\nBehavior Intelligence for \"Cold Start\" Retail\n\nAugust 6, 2026  •  Sidd Motwani\nBehavior Intelligence for \"Cold Start\" Retail\nBefore Malachyte, my co-founder Ian Anderson and I spent the last decade at Spotify working on the challenge of personalization. At Spotify we built the systems behind its recommendations and made Discover Weekly feel like it knew you, before moving on to tackling search and discovery app-wide and creating dynamic merchandising at scale. There we encountered a unique challenge.\n\n...\n\nEvery week, we're signing new and visionary brands and retailers who understand the full potential of reimagining personalization and product discovery to drastically improve the shopping experience from the ground up.\nIf you lead digital, marketing, or customer experience at a brand or retailer, I invite you to join us on this journey.\nBook a demo\nSidd Motwani\nSidd Motwani\nCo-founder & CEO, Malachyte\n   \nMalachyte\n\nDon't just personalize.\n\nIndividualize.\nBook a demo\n© 2026 Malachyte, Inc. All rights reserved."
+    ]
+   }
+  ],
+  "decision_id": "decisions_bd5db1f99516162d9167699f445bbab5"
+ }
+}

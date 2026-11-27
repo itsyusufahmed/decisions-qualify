@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Sauce Labs",
+  "website": "https://saucelabs.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sauce Labs",
+   "website": "https://saucelabs.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.547,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9996307113249829
+   }
+  },
+  "usage": {
+   "input_tokens": 2776,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://saucelabs.com/company/news/sauce-labs-completes-soc-2-type-2-certification-for-organization-wide-security-controls",
+    "title": "Sauce Labs Completes SOC 2 Type 2 Certification for Organization-wide Security Controls",
+    "excerpts": [
+     ", the leading provider of continuous testing solutions that deliver digital confidence, today announced that it has completed its Service Organization Control (SOC) 2 Type 2 certification.\n\n...\n\n“From top to bottom, our entire team is committed to providing a trusted and secure experience to customers large and small. Today’s announcement that we have achieved SOC 2 compliance is just the latest evidence of that commitment.”\nThe company’s SOC 2 examination was executed in accordance with the Statement on Standards for Attestation Engagements No.\n\n...\n\nIt included controls related to the security of the TSP Section 100A—Trust Services Principles and Criteria for Security."
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/company/security",
+    "title": "Trust Center - Sauce Labs",
+    "excerpts": [
+     "The Sauce Labs Trust Center provides transparency into our security and compliance posture, giving customers direct access to our certifications, audit reports, and documentation. Use the navigation tabs to explore resources by category.\n* Scope | SOC 2 Type II | ISO 27001 | ISO 27701 | ISO 42001 | Pen Testing | CSA Star Level 1\n* Real Device Cloud | ✅ | ✅ | ✅ | N/A** | ✅ | ✅\n\n...\n\nDo you have a bug bounty request? Or did you find a critical security vulnerability on a Sauce Labs Service? Report it here: bug-bounty@saucelabs.com\n\nCompliance\n\nSOC 2 Type II\nISO/IEC 42001: 2023\nISO/IEC 27001: 2022\nISO/IEC 27701: 2019\nDigital Operational Resilience Act\nGDPR\nCCPA\nCSA STAR Level 1\nKY3P - Know Your Third Party\nEcovadis Sustainability Rating 2025\nIAPP Bronze Membership\nFSQS\n\n...\n\nSOC 2 - Auditor Peer Review Letter\nSOC 2 Bridge Letter - August 2026\n\nISO Certificates\n\nISO 27001: 2022 Certificate\nISO 27701: 2019 Certificate\nISO 27001 & 27701: Statement of Applicability"
+    ]
+   },
+   {
+    "url": "https://trust.saucelabs.com/compliance",
+    "title": "Trust Center - Sauce Labs",
+    "excerpts": [
+     "The Sauce Labs Trust Center provides transparency into our security and compliance posture, giving customers direct access to our certifications, audit reports, and documentation. Use the navigation tabs to explore resources by category.\n* Scope | SOC 2 Type II | ISO 27001 | ISO 27701 | ISO 42001 | Pen Testing | CSA Star Level 1\n* Real Device Cloud | ✅ | ✅ | ✅ | N/A** | ✅ | ✅\n\n...\n\nDo you have a bug bounty request? Or did you find a critical security vulnerability on a Sauce Labs Service? Report it here: bug-bounty@saucelabs.com\n\nCompliance\n\nSOC 2 Type II\nISO/IEC 42001: 2023\n\n...\n\nISO 42001: 2023 Certificate\nISO 42001: Statement of Applicability\nSauce AI Data & Security FAQ\nSauce AI Architecture - 2026\nView 9 more\n\nSOC 2 Type II\n\nSauce Labs SOC 2 Type II Report\nSauce Labs SOC 3\nSOC 2 - Auditor Peer Review Letter\nSOC 2 Bridge Letter - August 2026\n\nISO Certificates\n\nISO 27001: 2022 Certificate\nISO 27701: 2019 Certificate\nISO 27001 & 27701: Statement of Applicability"
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/security",
+    "title": "Trust Center - Sauce Labs",
+    "excerpts": [
+     "Overview Resources Subprocessors Controls Updates\nThe Sauce Labs Trust Center provides transparency into our security and compliance posture, giving customers direct access to our certifications, audit reports, and documentation. Use the navigation tabs to explore resources by category.\n* Scope | SOC 2 Type II | ISO 27001 | ISO 27701 | ISO 42001 | Pen Testing | CSA Star Level 1\n* Real Device Cloud | ✅ | ✅ | ✅ | N/A** | ✅ | ✅\n* Virtual Device Cloud | ✅ | ✅ | ✅ | N/A** | ✅ | ✅\n* Sauce AI for Insights* | ETA Q4 2026 | ETA Q4 2026 | ETA Q4 2026 | ✅ | ✅ | ✅\n\n...\n\nISO 42001: 2023 Certificate\nISO 42001: Statement of Applicability\nSauce AI Data & Security FAQ\nSauce AI Architecture - 2026\nView 7 more\n\nSOC 2 Type II\n\nSauce Labs SOC 2 Type II Report\nSauce Labs SOC 3"
+    ]
+   },
+   {
+    "url": "https://certreports.com/vendors/sauce-labs/security",
+    "title": "Sauce Labs security and trust center: SOC 2, ISO 27001, HIPAA, GDPR evidence",
+    "excerpts": [
+     "Nov 2026 SOC 3 Verified EU-US Data Privacy Framework mark, CertReports state Verified as of 16 Nov 2026 DPF Verified CCPA / CPRA mark, CertReports state Vendor-stated as of 30 Sep 2026 CCPA Vendor-stated\n\n...\n\nThe strongest row is SOC 2 : Evidenced by the public SOC 3 report for the same examination period. This page is independent of the vendor’s own trust centre: dates, sources and caveats come from CertReports captures.\n\nReviewer brief\n\nSauce Labs has a SOC 2 Type II report evidenced by its public SOC 3 report for the period ending 30 Nov 2025, issued 12 Dec 2025, as of 28 Sep 2026.\n\n...\n\nSauce Labs states on its trust centre that it holds ISO/IEC 27001:2022, ISO/IEC 27701:2019 and ISO/IEC 42001:2023, as of 28 Sep 2026. Sauce Labs states on its trust centre that it meets GDPR and CCPA/CPRA, as of 28 Sep 2026.\n* SOC 2 / SOC 3: has a SOC 2 Type II report evidenced by its public SOC 3 report, period ending 30 Nov 2025, issued 12 Dec 2025, as of 28 Sep 2026"
+    ]
+   },
+   {
+    "url": "https://trust.saucelabs.com/updates",
+    "title": "Trust Center - Sauce Labs",
+    "excerpts": [
+     "|General\n\nSauce Labs Achieves ISO/IEC 42001 Certification for AI\n\nPublished July 21, 2026\nSauce Labs has achieved ISO/IEC 42001 certification, the international standard for the responsible management of artificial intelligence. This makes Sauce Labs the first dedicated software quality platform to bring its AI capabilities under a fully certified AI Management System.\nThe certification applies to the AI Management System (AIMS) supporting the development, deployment, and maintenance of the Sauce AI product line.\nCustomers and prospects can review the full certificate and supporting compliance documentation on the Sauce Labs Trust Center at trust.saucelabs.com/resources Opens in new tab\nSee our full press release here. Opens in new tab\n* Read more Read more about Sauce Labs Achieves ISO/IEC 42001 Certification for AI\n* General"
+    ]
+   },
+   {
+    "url": "http://trust.saucelabs.com/faq",
+    "title": "Trust Center - Sauce Labs",
+    "excerpts": [
+     "Overview Resources Controls Subprocessors Updates\n\nFAQ\n\nCollapse all Expand all\nfa-chevron-down alpaca-fa-regular fa-chevron-up alpaca-fa-regular\n\nI found a security bug.\n\n...\n\nfa-chevron-down alpaca-fa-regular fa-chevron-up alpaca-fa-regular\n\nIs Sauce Labs SOC 2 Type II certified? Copy link for FAQ: Is Sauce Labs SOC 2 Type II certified?\n\nAll FAQs\nI found a security bug. Do you have an established bug bounty program?\nYes! If you believe you've found a potential security issue, we want to ensure the members of our team are alerted as soon as possible.\n\n...\n\nhttps://trust.saucelabs.com/faq?s=r15jvsmmghjfcttetbb79\nDo you encrypt data at rest?\nYes! Sauce Labs ensures data at rest is encrypted using industry best practices in alignment with SOC 2 and ISO 27001/27701 standards.\nhttps://trust.saucelabs.com/faq?s=99p7ggxu8h01mu52bqpha1\nIs Sauce Labs SOC 2 Type II certified?\nYes. Sauce Labs is SOC 2 Type II certified."
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/",
+    "title": "Sauce Labs: Cross Browser, Mobile & AI Test Automation",
+    "excerpts": [
+     "Turn intent into test cases in minutes with Sauce AI for Authoring.\nTry Sauce AI FOR FREE\nX\nFrom BUSINESS Intent to Production Confidence\n\nVerify AI-generated code at the pace it's written.\n\nAURA is the only closed-loop agentic AI platform for enterprise test automation and release assurance. It writes, runs, analyzes and heals your tests. 90% fewer production incidents. 47% faster releases. Built by the company behind Selenium and Appium.\nSAUCE LABS: THE UNIFIED TEST AUTOMATION PLATFORM ENTERPRISES TRUST\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\nBrand Logo\n\n...\n\nSauce Labs is ISO/IEC 42001 certified — the first international standard for responsible AI management — alongside ISO 27001, ISO 27701, SOC 2 Type II, and alignment with GDPR/CCPA.\nEnterprise customers can request a full security review through our Trust Center. Our founders created Selenium and Appium, the frameworks that much of enterprise testing still runs on today."
+    ]
+   },
+   {
+    "url": "https://saucelabs.com/company/news/data-privacy-iso-27701-certification",
+    "title": "Sauce Labs Offers Best in Class Data Privacy and Data Security for Testing Solutions with ISO 27701 Certification",
+    "excerpts": [
+     "Stay Ahead with iOS 27 Day Zero Testing.\nSee what's new\nX\nPress Release\nNEWSROOM\n/\nPress Release\n\nSauce Labs Offers Best in Class Data Privacy and Data Security for Testing Solutions with ISO 27701 Certification\n\nSAN FRANCISCO, CA\n—\nJuly 18, 2022\nSauce Labs Now Holds ISO 27701, ISO 27001 and SOC 2 Type 2 certifications\nSAN FRANCISCO – July 18, 2022 – Sauce Labs Inc. , the leading provider of continuous testing and error reporting solutions, has earned the certification for ISO 27701 across its entire portfolio of products. ISO 27701 certifies compliance with data protection requirements that satisfy the California Consumer Privacy Act (CCPA), EU GDPR (General Data Protection Regulation), and other data privacy legislation that are critical for worldwide privacy assurance.\n\n...\n\nrequired technical controls and formalized IT Security policies and procedures required of SOC 2 Type 2 (December 2021) and ISO 27001 (January 2022) standards."
+    ]
+   }
+  ],
+  "decision_id": "decisions_bd270418ce585b793bae6c48c364ed5d"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Funnel",
+  "website": "https://funnel.io",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Funnel",
+   "website": "https://funnel.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.63,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.20533603877609516
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.40255563809725897
+   }
+  },
+  "usage": {
+   "input_tokens": 2680,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://jobs.funnel.io/jobs",
+    "title": "\n      Jobs list - Funnel\n    ",
+    "excerpts": [
+     "Employee Log in as employee Candidate Log in to Connect Homepage funnel.io\nFunnel career site Funnel career site\nShare page\nFacebook X LinkedIn\n\nJob openings at Funnel\n\nWe build products that help marketers to work smarter. Want to help us?\nSearch\nJob filters\nDepartments All Account Management EMEA Account Management US Business Operations Customer Experience\n\n...\n\nLocations All Boston, Massachusetts, United States Dublin, Ireland Hamburg, Germany Stockholm, Sweden Sydney, Australia Locations\n\n3 jobs\n\n* Senior Software Engineer - Data Platform Infrastructure Development, Product & Design · Stockholm, Sweden\n* Product Engineer - AI Product Experience Stockholm, Sweden\n* Integration Engineering - Boston Integration Engineering US · Boston, Massachusetts, United States\n\nAbout Funnel\n\nFunnel is the marketing data foundation for organizations that need dependable marketing data everywhere decisions are made."
+    ]
+   },
+   {
+    "url": "http://jobs.techstars.com/companies/funnel-leasing-2/jobs/99135810-sales-development-representative",
+    "title": "Sales Development Representative @ Funnel Leasing | Techstars Job Board",
+    "excerpts": [
+     "hero\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSales Development Representative\n\nFunnel Leasing\nFunnel Leasing\nSales & Business Development\nUnited States\nUSD 28.85-33.66 / hour\nPostedon Nov 6, 2026\nApply now\nFunnel Leasing Inc. is hiring for a Sales Development Representative. As a Sales Development Representative, you'll drive Funnel's new account acquisition engine by hunting for property management companies (50–200+ units) ripe for change, building multi-threaded relationships across operations, property management, and marketing leaders, and booking qualified discovery meetings with decision-makers. You'll own your territory, develop deep expertise in the multifamily buyer, work in close partnership with the Account Executives closing your deals, and have a clear path to move into a closing role as you grow."
+    ]
+   },
+   {
+    "url": "https://remote.io/remote-jobs/sales-partnerships/sales-development-representative-at-funnel-leasing-909537",
+    "title": "Sales Development Representative at Funnel Leasing | Position Closed | Remote.io",
+    "excerpts": [
+     "is hiring for a Sales Development Representative. As a Sales Development Representative, you'll drive Funnel's new account acquisition engine by hunting for property management companies (50–200+\n\n...\n\nYou'll own your territory, develop deep expertise in the multifamily buyer, work in close partnership with the Account Executives closing your deals, and have a clear path to move into a closing role as you grow.\n\n...\n\n* Create a culture of continuous improvement and learning\n* Foster collaboration within team and across the company\n* Performs other duties as assigned and modified at manager's discretion\n* Travel: <5%\n\nEducation, Work Experience, and Certifications\n\n* Prior success in outbound prospecting, new account acquisition, or hunter-based sales (SDR, BDR, field sales, account management with hunting responsibility, or equivalent)\n* Strong written and verbal communication; comfortable with cold outreach via email and phone"
+    ]
+   },
+   {
+    "url": "https://funnel.io/product-overview",
+    "title": "Funnel Platform Overview | The Marketing Data Foundation",
+    "excerpts": [
+     "img_orbit\n\nOne robust foundation for all your marketing data Funnel gives companies a governed foundation for all their marketing data. Funnel's Data Hub collects and prepares your data for any use case. Funnel Measure turns that data into insights you can act on. G2 badges, Spring 2026\n\nGet a demo\n\nMarketing intelligence, powered by agentic AI Funnel is the first AI-native platform that automates your data aggregation, measurement, and reporting. Specialized agents handle the complexity of data collection and modeling under the hood, so your team can focus on driving results. g2_bagdes_26\n\nGet a demo\n\n...\n\nIt sits between your fragmented sources and your business decisions, providing a pre-built base and semantic layer that ensures all teams operate on the same truth.\nfunnel DATA HUB ## A single source of truth for your marketing data Collect, store, and model all your marketing data in one governed layer."
+    ]
+   },
+   {
+    "url": "https://funnel.io/product-overview?sa=X",
+    "title": "Funnel Platform Overview | The Marketing Data Foundation",
+    "excerpts": [
+     "Funnel provides the governed marketing data layer that modern companies have been missing. It sits between your fragmented sources and your business decisions, providing a pre-built base and semantic layer that ensures all teams operate on the same truth."
+    ]
+   },
+   {
+    "url": "https://funnel.io/data-hub",
+    "title": "Funnel Data Hub — One Source of Truth for Marketing Data",
+    "excerpts": [
+     "FUNNEL DATA HUB # The one source of truth for marketing data Marketing data you can actually trust. Funnel’s Data Hub collects, stores, and models all your marketing data in one place, so every attribution model, every report, and every decision runs on the same numbers.\nGet a demo\nhero_image-1\n\n...\n\nimg_04-Oct-28-2026-09-54-31-6602-AM\nDATA COLLECTION ### Connect everything 600+ connectors across paid media, analytics, CRM, ecommerce, and more. Funnel guarantees connector coverage, if a source isn't available yet, we’ll build it. Bring in offline data, spreadsheets, and databases alongside your digital channels. No gaps, no workarounds.\nimg_05-Oct-28-2026-09-54-31-5637-AM\nSEMANTIC LAYER ### Data that speaks one language A built-in data model that understands marketing data makes it easy to compare results across different channels."
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/funnel-leasing/",
+    "title": "Funnel Leasing Careers: 3 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Funnel Leasing\nCompany\nF\n\nJobs at Funnel Leasing\n\nFunnel Leasing has 3 open roles right now, 3 of them remote. Most are in Sales & Business Development. Every role here is read from Funnel Leasing’s own careers page and was checked on Nov 21.\nFollow Funnel Leasing Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Funnel Leasing publishes these jobs on apply.workable.com (its hiring system, Workable). Every job below opens its posting there; you apply on that site.\nOpen roles 3\nRemote 3\nThis week · steady +0 / −1\nJobs 3 Tech stack Locations Similar companies Closed 1\n* F Sales Development Representative Funnel Leasing · 🇺🇸 United States — Remote MEDDIC CRM Prospecting 2w\n* F Director, Account Management Funnel Leasing · 🇺🇸 United States $100K - $125K Remote Lead and above Pipeline management MEDDIC Contract negotiation 2w"
+    ]
+   },
+   {
+    "url": "https://funnel.io/build-with-funnel",
+    "title": "Build with Funnel - Funnel partners",
+    "excerpts": [
+     "Funnel gives you the clean, connected marketing data foundation to build client-ready solutions your way, through the interface, as code, via MCP, or with trusted marketing data delivered directly into your stack.\nRequest access\n* Ic_checkmark-Apr-23-2026-01-26-32-5442-PM\n99.9% Uptime\n* 600+ Connectors\n\n...\n\nMultimodal The foundation for creative intelligence no single platform can match, with both structured and unstructured data.\n\nProven foundation\n\nBattle-tested at 11% of global digital ad spend. Not experimental - the same foundation Funnel's own products run on. * AI ready & MCP native\n\n* Stack agnostic\n* Enterprise grade security\n\nWhat you can build . From reporting to AI agents, the products and workflows teams are shipping on Funnel's foundation.\n\n* Cross-channel reporting\n* AI workflows and solutions\n* MMM-ready data\n\n...\n\nFlexible ways to manage and access Funnel Use Funnel through the interface, configure it programmatically, query it with AI, or deliver clean marketing data into the products, workflows, and client experiences you build."
+    ]
+   },
+   {
+    "url": "https://funnel.io/?r=cmo-bpmp",
+    "title": "Funnel | The leading marketing intelligence platform",
+    "excerpts": [
+     "* More than 600 connectors * Standardize every channel * Store complete historical data * Send data anywhere * Use in-app or via MCP Learn more\nAutomate reporting Fast, accurate, repeatable reports and dashboards from one trusted source. Learn more Enable measurement Clean, connected data so modeling and budget optimization aren't held back. Learn more Power agentic workflows Trusted, contextualized data for reliable AI answers. Learn more Deliver data to a warehouse Marketing-specific ingestion and exports your warehouse can depend on. Learn more Build data products Repeatable data products, built on a dependable foundation. Learn more\n\n600+ connectors available\n\n500,000+ active data sources\n\n$80 billion annual ad spend processed\n\n26% average increase in ROAS\n\nPRODUCTS ## Trust the data. Then act on it. One connected way to manage your data, measure impact and make better decisions.\nCentralize marketing data 2 ### Funnel Data Hub Every source, prepared and contextualized, so the numbers are the same everywhere they land."
+    ]
+   },
+   {
+    "url": "https://page.funnel.io/data-made-easy-ai-agents?utm_source=reddit&utm_medium=paid",
+    "title": "The marketing data foundation for your AI agents | Funnel",
+    "excerpts": [
+     "Talk to sales Get a demo\n\nThe marketing data foundation for your AI agents. Funnel brings in your ad, analytics and CRM data and defines it the same way every time. Connect Claude, ChatGPT or your own agents and analyze the data where you work.\n\nGet a demo\nCam Brands\n“Once I started pulling data straight via the Funnel MCP, the numbers matched. Now I keep everything tied to that source.”\nCam Brands, Founder & Director, Brands Media Brands Media logo\nUnlocking marketing intelligence for over 3000 customers\n* ic_uber\n* logo_adidas\n* havas\n\n...\n\nCombine data, view everything in one place and build custom connectors.\"\ng2 person\n\nBenjamin E.\n\nFull Star\nFull Star\nFull Star\nFull Star\nHalf Star\n\n...\n\nLearn more Power agentic workflows Trusted, contextualized data for reliable AI answers. Learn more Deliver data to a warehouse Marketing-specific ingestion and exports your warehouse can depend on."
+    ]
+   }
+  ],
+  "decision_id": "decisions_f5c4ed6ece937931fc1c58f5e3df8801"
+ }
+}

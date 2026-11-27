@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "TwelveLabs",
+  "website": "https://twelvelabs.io",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "TwelveLabs",
+   "website": "https://twelvelabs.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.556,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9994067033650551
+   }
+  },
+  "usage": {
+   "input_tokens": 2124,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.twelvelabs.io/",
+    "title": "Trust Center - Twelve Labs",
+    "excerpts": [
+     "Twelve Labs logo Opens in new tab\n|\nTrust Center\nRequest access\n\nSecurity at Twelve Labs\n\n...\n\nSecurity and reliability are paramount at Twelve Labs. We prioritize the protection of our users' data and systems by implementing robust security measures and adhering to industry best practices.\nsecurity@twelvelabs.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nCompliance\n\nSOC 2\nTPN Verified\n\nResources\n\nView all\n\nCompliance\n\nSOC2 Type II (2026)\nSOC2 Type II (2025)\nSOC2 Type II (2024)\n\nSecurity Assessments\n\nExternal & Internal Network Assessment\nWeb Application Assessment\nAPI Assessment\n\nOther resources\n\nTwelveLabs SIG\nFAQ\n\nControls\n\nUpdated 2 minutes ago\nView all\n### Infrastructure security"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/blog/our-soc-2-type-2-certification",
+    "title": "Our SOC 2 Type 2 Certification",
+    "excerpts": [
+     "title: Our SOC 2 Type 2 Certification description: Twelve Labs has successfully completed its SOC 2 Type 2 audit, marking a significant milestone in our commitment to data security and privacy.\n\n...\n\nTwelve Labs has completed its SOC 2 Type 2 audit, confirming that its video processing platform meets rigorous standards for security, availability, confidentiality, and privacy over an extended period of continuous evaluation rather than a one-time assessment.\nUlises Cardenas, Sep 25, 2024, 3 min, Copy link to article\nWe are thrilled to announce that Twelve Labs has successfully completed its SOC 2 Type 2 audit, marking a significant milestone in our commitment to data security and privacy.\n\n...\n\nThe SOC 2 Type 2 certification verifies that Twelve Labs' systems and processes meet rigorous standards across five trust principles: security, availability, processing integrity, confidentiality, and privacy."
+    ]
+   },
+   {
+    "url": "https://trust.twelvelabs.io/sig",
+    "title": "Trust Center - Twelve Labs",
+    "excerpts": [
+     "Security and reliability are paramount at Twelve Labs. We prioritize the protection of our users' data and systems by implementing robust security measures and adhering to industry best practices.\nsecurity@twelvelabs.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nCompliance\n\nSOC 2\nTPN Verified\n\nResources\n\nView all\n\nCompliance\n\nSOC2 Type II (2026)\nSOC2 Type II (2025)\nSOC2 Type II (2024)\n\nSecurity Assessments\n\nExternal & Internal Network Assessment\nWeb Application Assessment\nAPI Assessment\n\nOther resources\n\nTwelveLabs SIG\nFAQ\n\nControls\n\nUpdated 1 minute ago\nView all\n### Infrastructure security\n\n...\n\n### Internal security procedures\n* Cybersecurity insurance maintained\n* Configuration management system established\n* SOC 2 - System Description\nView 15 more Internal security procedures controls"
+    ]
+   },
+   {
+    "url": "https://trust.twelvelabs.io/resources",
+    "title": "Trust Center - Twelve Labs",
+    "excerpts": [
+     "Security and reliability are paramount at Twelve Labs. We prioritize the protection of our users' data and systems by implementing robust security measures and adhering to industry best practices.\nsecurity@twelvelabs.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nResources\n\nBulk download Opens in new tab\n* Compliance\n* Security Assessments\n* [Other resources](https://trust.twelvelabs.io/resources#Other resources)\n\nCompliance\n\n|#### SOC2 Type II (2026)\nCopy link for SOC2 Type II (2026)\n* Request access SOC2 Type II (2026)\n* #### SOC2 Type II (2025)\nCopy link for SOC2 Type II (2025)\n* Request access SOC2 Type II (2025)\n* #### SOC2 Type II (2024)\nCopy link for SOC2 Type II (2024)\nSOC2 Type II Report\nRequest access SOC2 Type II (2024) |\n\nSecurity Assessments"
+    ]
+   },
+   {
+    "url": "https://trust.twelvelabs.io/controls",
+    "title": "Trust Center - Twelve Labs",
+    "excerpts": [
+     "Twelve Labs logo Opens in new tab\n|\nTrust Center\nRequest access\n\nSecurity at Twelve Labs\n\n...\n\n* Network firewalls reviewed The company reviews its firewall rulesets at least annually. Required changes are tracked to completion.\n\n...\n\n| \n\nProduct security\n\n* Control | Status\n* Data encryption utilized The company's datastores housing sensitive customer data are encrypted at rest. | \n* Control self-assessments conducted The company performs control self-assessments at least annually to gain assurance that controls are in place and operating effectively.\n\n...\n\n| \n* SOC 2 - System Description Complete a description of your system for Section III of the audit report |"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/security",
+    "title": "TwelveLabs Security and Compliance",
+    "excerpts": [
+     "We’re committed to ensuring TwelveLabs technology remains the safest in the industry.\nOUR promise\n\nOur technology is moving fast. Our security is right on track.\n\nAt TwelveLabs, we’re ensuring our technology remains safe even as we break new ground. We’re continuously improving our safeguards, meeting or exceeding industry standards, and monitoring our security posture to ensure that our models, our data and our customers are protected to the fullest extent.\n\n...\n\nTwelveLabs leverages Amazon Web Services (AWS) and we utilize hardening practices from the Center for Internet Security (CIS) Benchmarks for the platform configuration.\nMore info\n\n...\n\nGovernance\n\nTwelveLabs establishes policies and controls, monitors compliance with those controls, and proves our security and compliance to third-party auditors.\n\n...\n\n* Code vulnerability scanning\n* Penetration testing\n* System, network, application log analysis, reporting, and retention"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/legal/dpa",
+    "title": "Data Processing Addendum (DPA) - TwelveLabs",
+    "excerpts": [
+     "title: Data Processing Addendum (DPA) - TwelveLabs description: Review the TwelveLabs Data Processing Addendum covering data protection obligations, subprocessors, security measures, and global privacy compliance. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\n\nData processing addendum\n\nEffective: June 30, 2025\nThis Data Processing Addendum (“DPA”) is an Attachment to the Twelve Labs Enterprise Terms of Service. Capitalized terms not defined in this DPA are defined therein.\n1.\n\n...\n\nWhere required by Data Protection Laws, Provider agrees to provide reasonable assistance and information to Customer where, in Customer’s judgement, the type of Processing performed by Provider requires a data protection assessment, data protection impact assessment, and/or prior consultation with the relevant data protection authorities.\n\n...\n\nEconomic Area, Switzerland, and/or the United Kingdom to the United States. 6.2. EEA, Swiss, and UK Standard Contractual Clauses."
+    ]
+   },
+   {
+    "url": "https://trust.twelvelabs.io/subprocessors",
+    "title": "Trust Center - Twelve Labs",
+    "excerpts": [
+     "Twelve Labs logo Opens in new tab\n|\nTrust Center\nRequest access\n\nSecurity at Twelve Labs\n\nTwelve Labs is a pioneering research and product company dedicated to revolutionizing video understanding. Our mission is to empower developers with the most advanced multimodal foundation models, providing them with the ultimate video understanding platform.\nSecurity and reliability are paramount at Twelve Labs. We prioritize the protection of our users' data and systems by implementing robust security measures and adhering to industry best practices.\nsecurity@twelvelabs.io\nPrivacy Policy Opens in new tab\nOverview Resources Controls Subprocessors\n\nSubprocessors\n\n* Amazon Web Services • Cloud Services United States of America Cloud infrastructure"
+    ]
+   },
+   {
+    "url": "https://www.twelvelabs.io/about-us",
+    "title": "About TwelveLabs: Video-Native AI Company",
+    "excerpts": [
+     "title: \"About TwelveLabs: Video-Native AI Company\" description: TwelveLabs is pioneering video-native multimodal AI, building foundation models that help machines see, hear, and understand the world. published: \"Nov 19, 2026, 6:09 PM UTC\"\n\n[Platform], [Pricing], [Solutions], [Build], [Resources], [Company]\nLogin\nTry Free\nTalk to Sales\n\nSeeing is understanding\n\nWe’re pioneering the first multimodal, video-native AI that sees and understands like humans do – setting a new standard and unlocking the full potential of video for the world.\nA Foundation of Expertise\n\nOur team began with twelve members, each bringing a diverse blend of research expertise spanning language, video, machine learning, and perception.\n\nTransforming the Landscape\n\nToday, powered by the TwelveLabs AI video platform,  we help people navigate the growing content landscape, unlocking new possibilities for creation and discovery."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a6f2a175771e89ea2c2ea907c622e941"
+ }
+}

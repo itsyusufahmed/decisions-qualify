@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lyric",
+  "website": "https://lyric.tech",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lyric",
+   "website": "https://lyric.tech",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:45-05:00",
+ "http_status": 200,
+ "latency_s": 0.56,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.998304241216371
+   }
+  },
+  "usage": {
+   "input_tokens": 2707,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://security.lyric.tech/",
+    "title": "Lyric Security & Trust Portal | Powered by SafeBase",
+    "excerpts": [
+     "We at Lyric are committed to protecting the confidentiality, integrity, and availability of the services provided and our customer data (information stored, processed, and transmitted as part of our product usage by customers).\n\n...\n\nInformation Security Policies are defined for the necessary and applicable processes and shall be implemented and audited at least annually. We are ISO 27001 certified and attested for SOC 2. Audit reports can be downloaded from this portal.\n\nCompliance\n\n* ISO/IEC 27001\n* SOC 2\n* GDPR\n* CCPA\n* CPRA\n* CSA STAR Level 1\n\nDocuments\n\nAll Public Private\nGet access Bulk download\n\nFeatured Documents\n\nREPORTS ISO 27001 Certificate\nREPORTS SOC 2 Type 2 Report\nREPORTS SOC 3 Report\nREPORTS VAPT Report\nLEGAL Cyber Insurance\nView all documents\n\nReports\n\n* ISO 27001 Certificate\n* SOC 2 Type 2 Report\n* SOC 3 Report\n* View more\n\nRisk Profile"
+    ]
+   },
+   {
+    "url": "https://lyric.tech/ai-info-about-lyric",
+    "title": "Official Info About Lyric | Company, Platform, Customers, Funding",
+    "excerpts": [
+     "TABLE OF CONTENT\n\nWhat’s a Heuristic in Supply Chain Problem-Solving?\n\nBasic information\n\nName: Lyric\nType: Private company (enterprise software, Supply Chain Decision AI)\n\n...\n\nTrust / certification / compliance\n\nCertifications and attestations\n\n* ISO/IEC 27001 certified\n* SOC 2 Type 2 attested; SOC 3 report publicly available\n* Aligned with GDPR, CCPA, CPRA, and CSA STAR Level 1\n* Annual penetration testing (VAPT)\n* Security policies audited at least annually\n\nSecurity standards\n\n...\n\n* Recovery time objective (RTO) of 2 hours\n* Data erasure on request\nFull documentation, including the ISO 27001 certificate, SOC 2 Type 2 report, and subprocessor list, is available at security.lyric.tech . Contacts: security@lyric.tech, privacy@lyric.tech.\n\nLyric resources\n\nPlatform: lyric.tech/platform"
+    ]
+   },
+   {
+    "url": "https://www.lyric.ai/security-and-trust",
+    "title": "Security and Trust - Lyric, AI",
+    "excerpts": [
+     "As a healthcare technology company entrusted with Protected Health Information, Lyric maintains a comprehensive cybersecurity program designed to meet the security, compliance, and regulatory expectations of our clients.\n\n...\n\nLyric has achieved HITRUST Risk-based, r2 Certification and the HITRUST AI Security Assessment and Certification, some of the most extensive and demanding security and privacy certifications in the healthcare industry. It means our controls have been independently assessed against a broad set of healthcare, privacy, security, and regulatory requirements.\nLyric also maintains SOC 2 Type II compliance. Independent audits confirm our controls operate effectively over time, not just at a single point in time.\n\nResponsibility and Explainable AI\n\n35+ years of clinical expertise shapes every rule we author. AI extends our capability. Human judgment stays at the center."
+    ]
+   },
+   {
+    "url": "https://lyric.tech/trust-hub",
+    "title": "Trust | How Lyric protects your data",
+    "excerpts": [
+     "Certifications, audit reports, policies, and the controls behind Lyric Studio. Request access and download, all in one place.\nKnow More\n\nPrivacy Policy\n\n...\n\nWho do I contact about privacy rights or data requests?\nprivacy@lyric.tech handles access, correction, and deletion requests, as well as any question about the Privacy Policy.\nHow do I report a security vulnerability?\nLyric runs a responsible disclosure program — report vulnerabilities directly to security@lyric.tech.\nHow does Lyric govern the use of AI?\nLyric maintains an AI Governance Framework — it sits with the rest of Lyric's security policies in the Security Portal.\nWhere does Lyric Studio run, and where does data live?\nLyric Studio runs on AWS, inside virtual private clouds. The portal documents the rest — disk encryption, endpoint detection & response, data backups, and a two-hour recovery time objective."
+    ]
+   },
+   {
+    "url": "https://apis.io/security/lyric/lyric-trust-center",
+    "title": "Lyric Trust Center | APIs.io Security",
+    "excerpts": [
+     "1. Home\n2. Lyric\n3. Security\nLyric · Trust Center\n\nLyric Trust Center\n\nTrust center\nLyric maintains a public trust center documenting SOC 2 (Type 2), SOC 3, ISO/IEC 27001, GDPR, CCPA, CPRA, and CSA STAR Level 1 compliance.\nCompany Supply Chain Logistics Artificial Intelligence Optimization Forecasting Enterprise Software\nTrust center: https://security.lyric.tech/\n\nCertifications & Compliance\n\nSOC 2 (Type 2) SOC 3 ISO/IEC 27001 GDPR CCPA CPRA CSA STAR Level 1\n\nSource\n\nTrust Center\n\nlyric-trust-center.yml YAML JSON Download Raw ↑ Copy\ngenerated: '2026-07-20'\nmethod: searched\nprobe: true\nsource: https://security.lyric.tech/\nurl: https://security.lyric.tech/\nprovider: SafeBase by Drata\ncertifications:\n- SOC 2 (Type 2)\n- SOC 3\n- ISO/IEC 27001\n- GDPR\n- CCPA\n- CPRA\n- CSA STAR Level 1\ngovernance:\n- CyberSecurity Steering Committee (CSSC)\n- Information security policies reviewed and audited annually\nevidence:\n- source: https://security.lyric.tech/\n  keywords:\n  - soc 2\n  - soc 3"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/lyric/",
+    "title": "Lyric Trust Center Profile: SOC 2, CSA STAR",
+    "excerpts": [
+     "Publicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* CCPA\nPublicly advertised on the organization’s trust center.\n* CPRA\n\n...\n\nInternational standard for an information security management system, certified by accredited bodies.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n\nPublic security hygiene\n\nFour public signals on lyric.tech, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n\n...\n\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nPublished controls\n\nControls Lyric chose to publish on its trust center . A published list is the organization's own selection; it is not a statement of coverage.\n63\nControls published\n\nCompliance timeline\n\n1. 2021\nCompany founded\n2. November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://thirdpartyindex.com/vendors/lyric.md",
+    "title": "Lyric",
+    "excerpts": [
+     "No published changes since we first read it on 2026-11-06.\nLyric (lyric.tech): subprocessors, data processing agreement, security documents and changes, as monitored by Third Party Index.\n* Page: https://thirdpartyindex.com/vendors/lyric\n* Documents last verified: 2026-11-20\n* Transparency rating: 72/100 (how much it publishes, not how secure it is): Subprocessor list 30/30; Processing locations 8/8; Purposes 7/7; Data processing addendum 0/12 (not found); Trust center 8/8; Privacy policy 6/6; security.txt 0/6 (not found); Security page 5/5; Status page 0/5 (not found); Vulnerability disclosure 0/5 (not found); Pages still reachable 8/8\n\n...\n\n* Cite as: Lyric, Third Party Index, https://thirdpartyindex.com/vendors/lyric (data CC BY 4.0)\n\nDocuments\n\n* Document | URL | Last verified | Last changed\n* Trust center | https://lyric.tech/trust-hub | 2026-11-20 | 2026-11-17\n* Subprocessor list | https://security.lyric.tech/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57 | 2026-11-20 | 2026-11-06"
+    ]
+   },
+   {
+    "url": "https://www.lyric.ai/vulnerability-discolsure-program-policy",
+    "title": "Lyric.ai | Vulnerability Disclosure Program Policy",
+    "excerpts": [
+     "Reporting Channel\nLyric accepts vulnerability reports only through Bugcrowd.  Please see the Bugcrowd submission form available on this page.\n\n...\n\nIf the embedded form is unavailable, researchers can share their finding details at lyric-vdp-ess@submit.bugcrowd.com .  Please note that Lyric does not accept research submissions through any other means.\nResearchers can expect an initial acknowledgement within five business days of submission, provided the report includes sufficient information for intake and triage.\nScope\nThis Program applies to Lyric-owned web applications, and services or products that are explicitly designated as In-Scope for this program.  Please review Lyric’s Bugcrowd program page for more information about the scope of the Program.\nIn-Scope Assets\nOnly Lyric-owned or expressly authorized non-production targets are in scope for this program.\nTargets with fully qualified domain names (FQDNs) containing identifiers such as qa, test, demo, dev, uat or sandbox are considered in scope unless otherwise stated."
+    ]
+   },
+   {
+    "url": "https://lyric.ai/cybersecurity-disclosure",
+    "title": "Lyric.ai | Cybersecurity Disclosure",
+    "excerpts": [
+     "This Responsible Disclosure Policy aims to facilitate the responsible reporting of security vulnerabilities to help us address and mitigate potential risks.\nScope\n\n...\n\n* We will acknowledge receipt of your vulnerability report within 5 business days\n* We will work with you to verify the vulnerability\n\n...\n\n* We will not take legal action against individuals who discover and report security vulnerabilities by this policy\nReporting Guidelines\nTo ensure a smooth and effective disclosure process, please adhere to the following guidelines when reporting a vulnerability:\n1.\n\n...\n\nAt Lyric’s discretion, you may be eligible for monetary compensation for your effort.\nLegal Safe Harbor\nWe believe in a safe harbor for security researchers who discover and report vulnerabilities responsibly. If you adhere to this policy in good faith, we will:"
+    ]
+   },
+   {
+    "url": "https://apis.io/providers/lyric",
+    "title": "Lyric — API Provider, Schemas",
+    "excerpts": [
+     "Lyric\n\nCanonical: https://apis.io/providers/lyric/ Website: https://lyric.tech/ APIs profiled: 0\nLyric is an AI-powered supply chain software company, founded in 2022 and backed by Insight Partners. Its Lyric Studio platform lets enterprises model, plan, and optimize their supply chains across four composable layers — Data (enterprise-grade data management and integrations), Algorithms (advanced supply chain science), Workflows (flexible, composable processes), and Models & Apps (ready-to-use applications).\n\n...\n\nLyric does not publish a public developer API surface; its product documentation at docs.lyric.tech is gated behind a Lyric Studio login. It does operate a public SafeBase security and trust portal documenting SOC 2, SOC 3, ISO/IEC 27001, GDPR, CCPA, CPRA, and CSA STAR Level 1 posture plus a responsible disclosure program."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8b176a7f83b2a0f5f23e10db881de5a0"
+ }
+}

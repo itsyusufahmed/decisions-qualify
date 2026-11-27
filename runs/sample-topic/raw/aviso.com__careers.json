@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Aviso AI",
+  "website": "https://aviso.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviso AI",
+   "website": "https://aviso.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.591,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.9593651949143743
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.0946116740062319
+   }
+  },
+  "usage": {
+   "input_tokens": 2667,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.aviso.com/careers",
+    "title": "Careers at Aviso AI | Open Roles US & India",
+    "excerpts": [
+     "title: \"Careers at Aviso AI | Open Roles US & India\" description: \"Careers at Aviso AI — join the team building the #1 AI revenue platform. Open roles in the US and India across engineering, GTM, and product.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nCAREERS\n\nBuild the Future of Revenue Intelligence\n\nJoin Our Vibrant, Remote-First Team\nOpen Positions\nBenefits\n\nOur Values\n\nCustomers >> Team >> Self\n\n01\n\nBring your best science and art to every interaction\n\n...\n\nPatents filed since 2020\n\n50+\n\nTop data scientists\n\n2\n\nIntern programs (US, IN)\n\nOpen Positions\n\nUSA\n\nAccount Executive\nDirector of Customer Success\nDemand Gen Marketing Lead\nCustomer Success Manager\nSoftware Engineer - Professional Services\n\nIndia\n\nServer-side developer\nSenior Front-end Developer\nSales Engineer\nData Engineer\nImplementation Manager\n\nBenefits for Employees in USA"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/careers/us/software-engineer",
+    "title": "Software Engineer (US) | Aviso Careers",
+    "excerpts": [
+     "title: \"Software Engineer (US) | Aviso Careers\" description: \"Open role at Aviso AI: Software Engineer, US. Build the #1 end-to-end AI revenue platform with us.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to Careers\n\nSoftware Engineer / Sr. Software Engineer - Professional Services\n\nLocation: Remote, USA\n\nAbout Aviso\n\nAviso is the leading AI revenue operating system. We act as a compass to guide sales teams to maximize growth and minimize risk. Aviso’s predictive AI delivers revenue intelligence, drives team-wide actions and course corrections and gives precise guidance so sellers and teams don’t get lost in the fog of CRM and other point tools.\n\n...\n\nAbout the Role\n\nThe ideal candidates will be responsible for onboarding new customers on Aviso and supporting a set of live customers, while delivering a superior customer experience."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/careers/us/demand-generation-marketing-lead",
+    "title": "Demand Gen Marketing Leader (US) - Careers - Aviso AI",
+    "excerpts": [
+     "title: \"Demand Gen Marketing Leader (US) | Aviso Careers\" description: \"Demand Generation Marketing LeadER. Aviso AI — the #1 AI revenue platform. Aviso AI — the #1 end-to-end AI revenue platform for forecasting, CI, and agentic.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to Careers\n\nDemand Generation Marketing LeadER\n\nLocation: Remote - Anywhere in the USA\nAviso is seeking an experienced and strategic Demand Generation Marketing Leader to own the strategy, execution, and optimization of all demand generation initiatives. This role is critical in driving qualified leads, pipeline growth, and revenue for the company. The ideal candidate is a hands-on leader who can define a comprehensive demand generation strategy with an opportunity to manage a team, and collaborate effectively with Sales, Customer Success and Adoption teams."
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/careers/us/sales-enablement-director",
+    "title": "Sales Enablement Director (US) | Aviso Careers",
+    "excerpts": [
+     "title: \"Sales Enablement Director (US) | Aviso Careers\" description: Sales Enablement Director. Aviso is the AI compass that guides sales and go-to-market teams to close more deals, accelerate growth, and find their Revenue True. published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to Careers\n\nSales Enablement Director\n\nLocation: Remote - Anywhere in the USA\n\nAbout Aviso\n\nAviso is the AI compass that guides sales and go-to-market teams to close more deals, accelerate growth, and find their Revenue True North.\n\n...\n\nJob Description\n\nAs the Sales Enablement Director at Aviso, you will be a strategic leader responsible for the design, development, and execution of world-class enablement programs for our Sales, Customer Success, and Adoption teams.\n\n...\n\nKey Responsibilities\n\n* Program Strategy & Development: Design and manage the end-to-end enablement roadmap, including new hire"
+    ]
+   },
+   {
+    "url": "https://www.aviso.com/careers/us/account-executive-1",
+    "title": "Account Executive (US) | Aviso Careers",
+    "excerpts": [
+     "title: \"Account Executive (US) | Aviso Careers\" description: \"Open role at Aviso AI: Account Executive 1, US. Build the #1 end-to-end AI revenue platform with us.\" published: \"Nov 18, 2026, 4:58 PM UTC\"\n\n[Agentic AI], [Products], [Solutions], [Resources], [Company]\nPricing\nBook A Demo\nBack to Careers\n\n**Account Executive **\n\nLocation: Remote USA and Canada\n\nAbout Aviso\n\nAviso is the AI compass that guides sales and go-to-market teams to close more deals, accelerate growth, and find their Revenue True North.\n\n...\n\nBy using Aviso’s guided-selling tools instead of conventional CRM systems, sales teams close 20% more deals with 98%+ accuracy, and reduce spending on non-core CRM licenses by 30%.\n\nJob description\n\nWe have a lot of drive, smarts, and a ton of passion for what we do. The Account Executive (AE) is responsible for building client relationships with enterprise businesses within a specified region."
+    ]
+   },
+   {
+    "url": "https://careers.smartrecruiters.com/AvisoAI?oga=true",
+    "title": "Careers at Aviso AI",
+    "excerpts": [
+     "Skip header section\n\nAviso AI\n\nAviso AI\nMENU\n* Home Page\n* Get in touch!\nSkip hero section\n\nCareers at Aviso AI\n\n* Google Chrome\n* Microsoft Edge\n* Apple Safari\n* Mozilla Firefox\nSkip openings section Search job openings, e.g. \"manager\" Search job openings, e.g. \"manager\" Clear search results\n\nJobs at Aviso AI\n\n* Browse by:\n* Location\n* \n\nHyderabad, India\n\n* 4 jobs\n* #### SDR / Sr SDR Full-time\n* #### Implementation Engineer - Python Full-time\n* #### Backend Developer - Python/Django Full-time\n* #### Account Executive - SaaS Full-time\nGo back to top\npowered by \nCookies Settings"
+    ]
+   },
+   {
+    "url": "https://careers.smartrecruiters.com/AvisoAI",
+    "title": "Careers at Aviso AI",
+    "excerpts": [
+     "Skip header section\n\nAviso AI\n\nAviso AI\nMENU\n* Home Page\n* Get in touch!\nSkip hero section\n\nCareers at Aviso AI\n\nSorry, Internet Explorer 11 is no longer supported by SmartRecruiters\n\nPlease update to one of the following browsers:\n* Google Chrome\n* Microsoft Edge\n* Apple Safari\n* Mozilla Firefox\nYou can find details about supported web browsers here .\nSkip openings section Search job openings, e.g. \"manager\" Search job openings, e.g. \"manager\" Clear search results\n\nJobs at Aviso AI\n\n* Browse by:\n* Location\n* \n\nHyderabad, India\n\n* 4 jobs\n* #### SDR / Sr SDR Full-time\n* #### Implementation Engineer - Python Full-time\n* #### Backend Developer - Python/Django Full-time\n* #### Account Executive - SaaS Full-time\nGo back to top\npowered by \nCookies Settings"
+    ]
+   },
+   {
+    "url": "https://saywise.com/o/aviso",
+    "title": "https://saywise.com/o/aviso",
+    "excerpts": [
+     "* Jobs\n* Explore\n* Hire\nLogin Sign up\n\nAviso\n\nOpen roles (5)\n\n* Aviso logo Demand Gen Marketing Lead Aviso + United States + On-site · Senior aviso.com\n* Aviso logo Director of Customer Success Aviso + United States + On-site · Director / Executive aviso.com\n* Aviso logo Software Engineer - Professional Services Aviso + United States + On-site aviso.com\n* Aviso logo Customer Success Manager Aviso + United States + On-site aviso.com\n* Aviso logo Account Executive Aviso + United States + On-site aviso.com\n\nAbout\n\nAviso logo\n\nAviso\n\nAviso is the only AI-driven platform on the market purpose-built to drive accurate sales forecasting and improve pipeline management. With Aviso Sales Vision, sales executives and CFOs deliver accurate forecasts, sales managers move deals through the pipeline faster, and reps close more deals with AI-driven smart selling signals."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/aviso_inc_",
+    "title": "Aviso, Inc. company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Consolidate underperforming sales apps with an integrated AI platform to better predict and drive revenue, optimize rep performance, and prioritize GTM activities.\nHQ location\nRedwood City, United States\nWebsite\naviso.com\nLaunch date\nMar 2012\nEmployees\n201-500people\nEnterprise value\n$32—48m\nJobs\nView job openings\n\n...\n\nThe company leverages advanced AI and computational algorithms to deliver actionable insights, helping sales teams predict outcomes, navigate obstacles, and achieve their revenue goals. Aviso's platform serves enterprise clients, particularly those with large sales operations, by offering a single pane of glass for sales, revenue operations, and GTM teams.\n\n...\n\nAviso generates revenue by offering subscription-based access to its AI-guided selling tools, which enhance sales velocity and reduce CRM spend."
+    ]
+   },
+   {
+    "url": "https://coldiq.com/tools/aviso",
+    "title": "Aviso Review: Features, Pricing & Alternatives (2026)",
+    "excerpts": [
+     "Starting at $42.3 Learn More\n\nWhat is Aviso\n\nAviso AI is a revenue operations platform designed to help GTM (Go-To-Market) teams forecast revenue accurately and streamline sales processes.\n\n...\n\nHowever, it’s focused on revenue forecasting and sales acceleration, so it’s not designed to replace core CRM platforms or handle non-sales functions. It complements existing sales tech without adding complexity.\n\nIdeal Customer Profile\n\nAviso AI is recommended for GTM teams at companies like Honeywell and RingCentral who want to predict, guide, and simplify every revenue action with 98%+ accurate forecasts and AI-powered workflows to close more deals and save time.\nMid-market Enterprise\n\nKey Features\n\nPredict\nguide\nsimplify revenue actions"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e9add92d6f17d3696886898de79caba9"
+ }
+}

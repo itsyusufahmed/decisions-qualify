@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Kojo",
+  "website": "https://usekojo.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Kojo",
+   "website": "https://usekojo.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.575,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.20295118560639216
+   }
+  },
+  "usage": {
+   "input_tokens": 4754,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.usekojo.com/pricing",
+    "title": "Pricing | Kojo Construction Material Management Software",
+    "excerpts": [
+     "solutions\nSolutions\narrow icon\nOne solution to plan, purchase, track, receive, and pay for your materials.\nPrefab\nPurchasing\nAccounting\nField\nWarehouse\nTool Tracking\nOperations\nSuppliers\nintegrations\nIntegrations\narrow icon\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\nKojo IntegratIONS\nVIew all\nSuppliers\nWesco\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nresources icon\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n\n...\n\nPricing\n\nUnlimited users and data. No hidden fees\nGet a Custom Quote\n\nRequest a Quote\n\nClose Modal ×\nKojo Pricing\nPremier service company logo DP electric logo Owl logo Syserco logo BCH mechanical logo Tharco Inc logo Tutor Electrical Service Logo Gallo mechanical logo Hardy corporation logo JT electric logo\n\nPricing that fits exactly what you need\n\n* Unlimited users\n* Unlimited data\n* Tailored onboarding\n* Ongoing support\nKojo includes purchasing, field, inventory, tools, prefab, finance\n\nKojo Products\n\nWarehouse\n\n* Inventory management\n* Multiple warehouse locations\n* Material & tool scanning\n* Material return\n* Tool tracking\n* Tool maintenance records\n* Tool service reminders\n* Prefab\n* Kitting\n* Prioritized prefab queues\n* Prefab status tracking\nGet a quote\n\nProcurement\n\n* Mobile Field App\n* BOM/Material List\n* Field requisitions\n* Automated RFQs\n* Digital POs\n* Smart sourcing\n* Custom catalogs\n* Material tracking\n* Delivery\n* Hold for release\n* Rental POs\n* Service & Maintenance\n* Subcontracts\n* Supplier integrations\nGet a quote\n\nFinance\n\n* Reporting & analytics\n* Automated invoice scanning\n* Accounting system integrations\n* Customized approval process\n* 3-way automated invoice matching\n* Project spend analytics\n* Job costing reports\n* Material tracking\n* LIFO/FIFO\nGet a quote\n\nPlus, you get\n\nWorld-class onboarding & support\n\nWorld-class onboarding & support\n\nLearn more\nSecurity & customized admin features\n\nSecurity & customized admin features\n\nLearn more\nAPI-EDI integrations with your tech stack\n\nAPI-EDI integrations with your tech stack\n\nLearn more\nquotes icon\n\nI consider Kojo a partner. We find solutions together and everyone has been responsive to our feedback or questions. They not only want to fix it for us, but for everyone else, too.\n\nJason Kiscadon, Controller, Zuni Electric\nZuni Electric logo\n\nGet a custom quote\n\nTell us which services or departments you’re interested in and we’ll get back to you with your custom quote\nProcurement Tool Tracking Service Prefab Warehouse Materials Accounts Payable\nYour full name*\nYour Email*\nYour phone\nThank you. We’re preparing your custom quote and will send it shortly.\nOops! Something went wrong while submitting the form."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/pricing?sa=X&ved=2ahUKEwjRp8C90aOOAxWPPUQIHUaVExkQqyQoAHoECBkQDQ",
+    "title": "Pricing | Kojo Construction Material Management Software",
+    "excerpts": [
+     "solutions\nSolutions\nOne solution to plan, purchase, track, receive, and pay for your materials.\nPrefab\nPurchasing\nAccounting\nField\nWarehouse\nTool Tracking\nOperations\nVendor\nintegrations\nIntegrations\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\nKojo IntegratIONS\nVIew all\n\nSuppliers\n\nProfessional Contractor Supply\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n* Blog\n* Customer stories\n* Partners\n* Webinars\n* Guides\n* Support\nFeatured Content: 7 Steps to Better Procurement\nabout\nAbout\nOur mission is to make it faster, easier, and more sustainable to build the world around us.\nWho we are\n* About\n* Careers\n* Security\n* How We Support Customers\n* News and Press\nLOG IN get a demo\nGet a demo\nLOG IN\n\nPricing\n\nUnlimited users and data. No hidden fees\nGet a Custom Quote\n\nRequest a Quote\n\nClose Modal ×\n\nPricing that fits exactly what you need\n\n* Unlimited users\n* Unlimited data\n* Tailored onboarding\n* Ongoing support\n\nKojo Products\n\nWarehouse\n\n* Inventory management\n* Multiple warehouse locations\n* Material & tool scanning\n* Material return\n* Tool tracking\n* Tool maintenance records\n* Tool service reminders\n* Prefab\n* Kitting\n* Prioritized prefab queues\n* Prefab status tracking\nGet a quote\n\nProcurement\n\n* Mobile Field App\n* BOM/Material List\n* Field requisitions\n* Automated RFQs\n* Digital POs\n* Smart sourcing\n* Custom catalogs\n* Material tracking\n* Delivery\n* Hold for release\n* Rental POs\n* Service & Maintenance\n* Subcontracts\n* Supplier integrations\nGet a quote\n\nFinance\n\n* Reporting & analytics\n* Automated invoice scanning\n* Accounting system integrations\n* Customized approval process\n* 3-way automated invoice matching\n* Project spend analytics\n* Job costing reports\n* Material tracking\n* LIFO/FIFO\nGet a quote\n\nPlus, you get\n\nWorld-class onboarding & support\n\nLearn more\n\nSecurity & customized admin features\n\nLearn more\n\nAPI-EDI integrations with your tech stack\n\nLearn more\n\nI consider Kojo a partner. We find solutions together and everyone has been responsive to our feedback or questions. They not only want to fix it for us, but for everyone else, too.\n\nJason Kiscadon, Controller, Zuni Electric\n\nGet a custom quote\n\nTell us which services or departments you’re interested in and we’ll get back to you with your custom quote\nProcurement Tool Tracking Service Prefab Warehouse Materials Accounts Payable\nYour full name*\nYour Email*\nYour phone\nThank you. We’re preparing your custom quote and will send it shortly.\nOops! Something went wrong while submitting the form."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/pricing-a",
+    "title": "Pricing | Kojo Construction Material Management Software",
+    "excerpts": [
+     "* Blog\n* Customer stories\n* Partners\n* Webinars\n* Guides\n* Support\nFeatured Content: 7 Steps to Better Procurement\nabout\nAbout\nOur mission is to make it faster, easier, and more sustainable to build the world around us.\nWho we are\n* About\n* Careers\n* Security\n* How We Support Customers\n* News and Press\nLOG IN get a demo\nGet a demo\nLOG IN\n\nPricing\n\nUnlimited users and data. No hidden fees\nGet a Custom Quote\n\nRequest a Quote\n\nGet A Demo First Name *\n\nLast Name * Business Name * Business Email *\nPhone Number * What is your trade? *\nPlease Select Electrical Mechanical Drywalling Concrete Flooring Other Approximately how many foremen do you have?\nPlease Select 1-5 5-75 >75\nClose Modal ×\n\nPricing that fits exactly what you need\n\n* Buy what you need\n* Unlimited users\n* Unlimited data\n* Tailored onboarding\n* Ongoing support\n* No surprises\n\nKojo Products\n\nSimple & scalable solutions\n\nProcurement\n\n* Mobile Field App\n* BOM/Material List\n* Field requisitions\n* Automated RFQs\n* Digital POs\n* Smart sourcing\n* Custom catalogs\n* Material tracking\n* Delivery\n* Hold for release\n* Rental POs\n* Service & Maintenance\n* Subcontracts\n* Supplier integrations\nGet a demo\n\nWarehouse\n\n* Inventory management\n* Multiple warehouse locations\n* Material & tool scanning\n* Material return\n* Tool tracking\n* Tool maintenance records\n* Tool service reminders\n* Prefab\n* Kitting\n* Prioritized prefab queues\n* Prefab status tracking\nGet a demo\n\nFinance\n\n* Reporting & analytics\n\n...\n\nLearn more\n\nSecurity & customized admin features\n\nLearn more\n\nAPI-EDI integrations with your tech stack\n\nLearn more\n\nI consider Kojo a partner. We find solutions together and everyone has been responsive to our feedback or questions. They not only want to fix it for us, but for everyone else, too.\n\nJason Kiscadon, Controller, Zuni Electric\n\nGet a custom quote\n\nTell us which services or departments you’re interested in and we’ll get back to you with your custsom quote\nProcurement Tool Tracking Service Prefab Warehouse Materials Accounts Payable\nYour full name*\nYour Email*\nYour phone\nThank you. We’re preparing your custom quote and will send it shortly.\nOops! Something went wrong while submitting the form.\n\nSubscribe\n\nContact Us\n\nFirst Name *\nLast Name *\nBusiness Email *\nCompany name\nClose Modal ×\nPrivacy Policy terms & conditions\n2025 © Kojo Technologies, Inc."
+    ]
+   },
+   {
+    "url": "https://www.constructionindustry.ai/tools/procurement/kojo",
+    "title": "Kojo: what it does, who it's for, pricing and AI · Construction Industry AI",
+    "excerpts": [
+     "Construction Industry AI\nFriday, November 20, 2026 Get the newsletter\n* All tools\n* By business type\n* Build your stack\n* Pricing\n* AI tools\n* Buyer’s guides\n* Compare\n* Glossary\n* A–Z\n← Procurement & materials\n\nKojo\n\nusekojo.com\nMaterials management platform for MEP trade contractors covering field ordering, purchase orders, warehouse inventory, tool tracking, prefab workflows and accounts payable, with ERP integrations.\nOverview Who it's for Pricing The AI angle Before you buy\n\nOverview\n\n...\n\nPricing\n\nQuote on request\nKojo doesn't publish prices on its website; its Warehouse, Procurement and Finance modules each carry a 'Get a quote' button. The pricing page says custom pricing includes unlimited users and data, tailored onboarding and ongoing support.\nAs listed on Kojo's website in October 2026. Prices change; check with the company for a current quote.\n\nThe AI angle\n\nKojo says its AI scanning pulls line items from uploaded quotes, order acknowledgements and invoices, including trade shorthand. On the request side, the company describes Quick Lists, which turn a text, voice memo or photo of a crew's list into a formal material request, and a clarification agent that matches those items to the catalog and asks follow-up questions when it is unsure.\n\n...\n\nBefore you buy\n\nQuestions worth putting to Kojo, or any procurement & materials vendor, on a demo call:\n* Which suppliers and distributors in my area can I order from through it, and how do they receive and confirm orders?\n* Can it import material lists from my takeoff or estimate, and do units and cost codes come across correctly?\n* How are supplier quotes compared, including substitutions and partial quotes, and can I keep my negotiated pricing?\n* Is the pricing shown live, negotiated or list pricing, and how do I know when it is out of date?\nGeneral questions from our Procurement & materials buyer’s guide , not claims about Kojo."
+    ]
+   },
+   {
+    "url": "https://learn.usekojo.com/contact-us",
+    "title": "Contact Us - Kojo",
+    "excerpts": [
+     "title: Contact Us description: Question about Kojo? Fill out the form or contact us at our number below to let us know how we can best support you. Our team will be in touch shortly. \n\nusekojo.com\nsolutions\nSolutions\nOne solution to plan, purchase, track, receive, and pay for your materials.\nPurchasing\nAccounting\nField\nWarehouse\nOperations\nVendor\nintegrations\nIntegrations\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\nKojo IntegratIONS\nVIew all\nAutodesk\nCOINS\nComputerEase\nFoundation\nProcore\nQuickbooks\nSage 100\nSage 300 CRE\nSage Intacct\nSpectrum\nVista\nPricing\nresources\nResources\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n* Blog\n* Customer stories\n* Partners\n* Webinars\n* Guides\n* Support\nabout\nAbout\nOur mission is to make it faster, easier, and more sustainable to build the world around us.\nWho we are\n* About\n* Careers\nLOG IN\nget a demo\n\nRequest a Demo\n\nClose Modal ×\nLOG IN\nget a demo\n\nContact Us\n\nQuestion? Fill out the form or contact us at our number below to let us know how we can best support you. Our team will be in touch shortly.\n\nSend Us a Message\n\nNeed Support?\n\nReach us on Chat or Email (support@usekojo.com) Support Hours: 8:30am - 6:00pm Eastern Time\nOr visit our Help Center any time to find answers to common Kojo questions.\nHelp Center\n\nContact Sales\n\nPhone: 909-276-7347 sales@usekojo.com\n\nCompany Information\n\nTelephone and Hours\nPhone: 909-276-7347 Monday - Friday 8:00 AM - 5:00 PM PT info@usekojo.com\nAddress\n440 N Barranca Ave #5302 Covina, CA 91723\nSubscribe\n\nSubscribe\n\nClose Modal×\nSolutions\nTrade\nConcrete\nDrywall\nElectrical\nFlooring\nMechanical\nRoofing\nRole\nVendor\nOperations\nWarehouse\nField\nPurchasing\nAccounting\nResources"
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/enterprise",
+    "title": "Kojo | Construction Procurement Software for Contractors",
+    "excerpts": [
+     "solutions\nSolutions\narrow icon\nOne solution to plan, purchase, track, receive, and pay for your materials.\nPrefab\nPurchasing\nAccounting\nField\nWarehouse\nTool Tracking\nOperations\nSuppliers\nintegrations\nIntegrations\narrow icon\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\nKojo IntegratIONS\nVIew all\nSuppliers\nWesco\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nresources icon\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n\n...\n\nDave Postal, Purchasing Manager, Triangle Electric Co.\nDave Postal, Purchasing Manager, Triangle Electric Co.\n\nFeatures built for leading contractors\n\nGet a custom quote\n\nProcurement\n\n* Change Orders\n* Smart Sourcing\n* Custom approval routing for POs & Requisitions\n* Pre-planned procurement with calendar, scheduled, and planned carts\n* Service, Subcontracts, Hub & Fixture, & Rental Purchase Orders\n* Bill of Material, Hold For Release, Approved material lists, catalog configurations\n* Customized organization with tags for Requisitions, inventory and POs\nLearn More\n\nAdmin"
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/?sa=X",
+    "title": "Kojo Construction Material Management Software",
+    "excerpts": [
+     "Where Trade Contractors Take Control\n\nHow Kojo Works\nProcurement\nTools\nPrefab\nInvoices\n75% Less\nManual Data Entry\n\nControl Spend. Source Smarter. Requisition Faster — All in One Platform.\n\nKojo gets the right materials to the right place at the right time — without the back-and-forth. The Field can order from their phone, just like online shopping. And every team stays in sync with real-time visibility."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/ai-procurement",
+    "title": "AI Procurement for Trade Contractors | Kojo",
+    "excerpts": [
+     "Prefab\nPurchasing\nAccounting\nField\nWarehouse\nTool Tracking\nOperations\nSuppliers\nintegrations\nIntegrations\narrow icon\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\nKojo IntegratIONS\nVIew all\nSuppliers\nWesco\nMayer\nRexel\nHajoca\nGraybar\nBorder States\nPricing\nEnterprise\nresources\nResources\nresources icon\nKojo is committed to bringing positive change to contractors and communities alike. Through our guides, articles, and events, we aim to provide meaningful resources for the construction industry.\nLearn and scale with Kojo\n\n...\n\nGet a demo\nA day with Kojo AI\nTime saved today\n0 min\n7:15 AM +45 min saved\nQuote Comparison\nVendor A $4,120\nVendor B $3,860\nVendor C $4,410\nPicked lowest bid 12% below highest\n10:20 AM +50 min saved\nSpec 26 24 16 · Pg 42\nApproved: Square D or equal\n1:45 PM +40 min saved\nDelivery Check · PO #470\nPacking Slip\nPO #470\n4:30 PM +45 min saved\n3-Way Match\nInvoice\nPO\nDelivery\nMatched · Clean\nEvery day with Kojo AI\n3 hrs\nhanded back today\n8–12%\nsaved on materials spend\nTrusted by 700+ leading contractors across electrical, mechanical, plumbing, and more.\ntutor logo k2electric logo KEC logo universal electric logo edge electric logo\nIntegrated with the distributors you already buy from.\nwesco logo graybar logo mayer logo border states logo\n\n...\n\n* Invoice Scanning + Mapping\nKojo reads each invoice, maps it to the PO and what showed up, and flags anything that doesn't match before you pay.\nAP\nKojo importing invoices, quotes, order acknowledgements, and packing slips to map delivery and invoice details automatically.\nSEE IT IN ACTION\n$270/yr\nRecovered\nK2 Electric\n$68 → $6\nCost per PO\nTutor Electric\n8–9%\nRevenue growth\nUniversal Electric\n90%\nFaster material ordering\nSt. Andrews Construction\n\nFAQs\n\n...\n\nNothing gets ordered or paid without your team's sign-off. Kojo AI flags what needs a look. Your team makes the call.\n\nOur distributor already handles our pricing.\n\nKojo AI checks that price against what you've paid before and what other vendors charge, so you know if this order is actually a good price.\n\nWhat systems and distributors does it work with?\n\nKojo connects to the accounting systems and major distributors electrical contractors already use."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/support",
+    "title": "Kojo | Support",
+    "excerpts": [
+     "Submit a Support Ticket\nKojo Training & Support grid background\nicon Kojo Training Courses ## Kojo Training Courses arrow Step-by-step interactive courses for every type of user to learn Kojo. icon Help Center ## Help Center arrow The latest user guides and videos on Kojo features, updates and new releases. Your self-serve resource for fast and easy solutions. icon Webinars ## Webinars arrow Recorded videos on past trainings for each module of Kojo.\nicon lock\n\nHave a support issue or feature request?\n\nSubmit a Support Ticket\nicon user ## Login Issues arrow Use these steps to resolve issues logging into to Kojo. icon tool ## Troubleshoot integrations arrow Support for linking to your ERP or accounting software."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/solutions/purchasing",
+    "title": "Purchasing | Kojo Technologies",
+    "excerpts": [
+     "Kojo's Sourcing Grid uses your current and historical pricing data to deliver a clear, side-by-side comparison across your suppliers, warehouse, and buyouts. Quickly identify the most cost-effective options and make smarter purchasing decisions with confidence.\nLearn more about Kojo’s Sourcing Grid\nThe one place for all of your spend\n\nThe one place for all of your spend\n\nKojo goes beyond commodities, offering one platform to manage every aspect of job site spending. Submit Standard, Rental, Service or Subcontract POs with seamless accounting integration, eliminating manual data entry- even for PO edits.\nLearn more about Purchase orders\nField and Procurement stay in sync\n\nField and Procurement stay in sync\n\nKojo's mobile app lets the field team quickly submit clear, complete requests to purchasing, cutting out the back-and-forth and keeping your projects on track.\nLearn more about Kojo’s Field experience\nProcurement teams get  more done"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a2728e3860780fc21d4548af272857df"
+ }
+}

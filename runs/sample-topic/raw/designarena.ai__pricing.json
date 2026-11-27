@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Design Arena",
+  "website": "https://designarena.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Design Arena",
+   "website": "https://designarena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.497,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.12191680828779114
+   }
+  },
+  "usage": {
+   "input_tokens": 2982,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.designarena.ai/changelog",
+    "title": "Changelog - Design Arena",
+    "excerpts": [
+     "A historical log of AI model additions, updates, and removals on the DesignArena leaderboard.\n\nNovember 22, 2026\n\n* Leaderboard scores now stay comparable over time\n\n...\n\nScores on Website, Image, Logo, Graphic Design, SVG, Fullstack, Video, Image to Video, Image Editing, Overall HTML and Overall Agentic moved up by a fixed amount once; rankings and the gaps between models don't change.\n* removed qwen-image\nRetired Qwen Image: the endpoint is deprecated.\nqwen-image\n* removed qwen-image-edit\nRetired Qwen Image Edit: the endpoint is deprecated.\nqwen-image-edit\n\n...\n\nRetired Speech 2.6: the public TTS endpoint rejects its only voice as offline-only.\nhithink-speech-2-6\n\nNovember 17, 2026\n\n* added gpt-6.2-astra\ngpt-6.2-astra\n* added gpt-6.2-sol\ngpt-6.2-sol\n* added mai-image-2.7\nmai-image-2.7\n* added mai-image-2.7-flash\nmai-image-2.7-flash\n\nNovember 16, 2026\n\n* added hy4-flash\nhy4-flash\n\nNovember 12, 2026\n\n* added gemini-4-hydrogen\ngemini-4-hydrogen"
+    ]
+   },
+   {
+    "url": "https://www.designarena.ai/models",
+    "title": "Models — DesignArena",
+    "excerpts": [
+     "New project\nSearch\nLibrary\nLeaderboards\nModels\nBlog\nMethodology\nDesignArena by Intelligence\nLeaderboards Models Blog Methodology\nen\n\nModels\n\nSearch and compare the best AI models in every kind of arena.\nCompare Models\n\nFilters\n\nInput-to-Output\nText (236)\nImage to Webapp (54)\nImage to Website (134)\nText to 3D (208)\nText to Agentic Game (42)\nText to Android App (53)\nText to Ascii (184)\nText to Dataviz (206)\nText to Fullstack (57)\nText to Fullstack Game (35)\nText to Game (210)\nText to HTML (4)\nText to Mobile App (59)\nText to SVG (202)\nText to UI Component (207)\nText to Webapp (64)\nText to Website (228)\nVideo to Website (37)\nImage (136)\nImage to Image (64)\nText to Graphic Design (91)\nText to Image (98)\nText to Logo (91)\nVideo (111)\nCode to Video (35)\nImage to Video (49)\nMulti to Video (33)\nMultimodal to Video (21)\nText to Video (53)\nVideo to Video (24)\nSlides (57)"
+    ]
+   },
+   {
+    "url": "https://docs.designarena.ai/introduction",
+    "title": "Design Arena: Introduction",
+    "excerpts": [
+     "Programmatic access to the Design Arena leaderboard data\n\nDesign Arena API\n\nDesign Arena is a crowdsourced benchmarking platform for generative AI. We run continuous ELO-based tournaments where users vote on outputs from different models across various categories.\nThis API gives you direct, real-time access to our leaderboard data.\n\nThe Data\n\nWe track three distinct arenas:\n* Arena | Description\n* Models | Foundation models (LLMs) competing on generation tasks—website, image, video, etc.\n* Builders | AI-powered developer tools and IDEs\n* Agents | Autonomous agents building complete web applications\n\nGetting Access\n\nAPI access requires an API key. To get one:\n1. Apply\nFill out the application at designarena.ai/developers/apply\n2.\n\n...\n\nReceive Your Key\nOnce approved, you'll receive your API key via email\n\nLicense & Attribution\n\nData from the Design Arena API is free to use for personal and commercial projects.\n[!WARNING]"
+    ]
+   },
+   {
+    "url": "https://docs.designarena.ai/quickstart",
+    "title": "Quickstart - Design Arena",
+    "excerpts": [
+     "Get API access and fetch live leaderboard data\n\nQuickstart\n\nThe Design Arena API provides programmatic access to real-time AI model rankings from our human-evaluated arena battles.\n\nStep 1: Get an API Key\n\nAPI access requires an API key. To get one:\n1. Go to designarena.ai/developers/apply\n2. Fill out the application form describing your use case\n3. We'll review your application (usually 1-2 business days)\n4. Once approved, you'll receive your API key via email\n[!NOTE]\nAPI keys start with sk_live_ and should be kept secret. Never expose them in client-side code or public repositories.\n\nStep 2: Discover Arenas\n\nFirst, find out what arenas and categories are available:\n\n...\n\ncats = ', '.join(c['id'] for c in arena['categories'])\n    print(f\"{arena['name']}: {cats}\")\n\nStep 3: Fetch a Leaderboard\n\nPick an arena and category, then fetch rankings:"
+    ]
+   },
+   {
+    "url": "https://sacra.com/c/design-arena/",
+    "title": "Design Arena revenue & analysis | Sacra",
+    "excerpts": [
+     "Design Arena logo\nDesign Arena\nFollow\nSave\nCrowdsourced benchmark platform that compares AI models by presenting their design outputs side-by-side for human voting\n#ai #ai-models\nRevenue\n\n$60.00M\n\n2026\nView PDF Embed PDF View Model\nDetails\nHeadquarters\nSan Francisco, United States\nCEO\nGrace Li\nWebsite\ndesignarena.ai\nMilestones\nFOUNDING YEAR\n2025\nListed In\n#ai #ai-models\nDesign Arena\nOverview Metrics\nHighlight\nUnhighlight\n\nRevenue\n\nSacra estimates that Design Arena hit $60M in annualized revenue in July 2026.\n\n...\n\nThe company launched its first product in July 2025 with eight models and around 3,000 users, began enterprise outreach in September 2025, and closed its first major lab deal shortly thereafter.\n\n...\n\nAdobe, Canva , Figma , Framer , Gamma , and Vercel control high-intent creative workflows and can generate proprietary preference and usage data without operating a public leaderboard."
+    ]
+   },
+   {
+    "url": "https://techcrunch.com/2026/08/03/designarena-creators-raise-7-9-million-to-bring-taste-to-ai-models",
+    "title": "Design Arena creators raise $7.9 million to bring taste to AI models | TechCrunch",
+    "excerpts": [
+     "The result became Design Arena , an AI tool now used by 5.3 million people around the world. As it turned out, there were lots of AI companies looking for scalable user feedback — and many of them were willing to pay for it.\n\n...\n\nOn Monday, the company behind Design Arena — dubbed Intelligence — announced a $7.9 million seed round led by Index Ventures with participation from Conviction (Sarah Guo and Mike Vernal), A*, Valkyrie, and others.\nFor non-enterprise users, using Design Arena is a lot like using a sophisticated model router. There’s a ChatGPT-style window for prompts, with separate dropdowns for websites, images, and a dozen other visual formats. Once you put in the request, format, and style, you’ll be presented with a series of “A vs.\n\n...\n\nThe users tend to be indifferent to which models they’re ranking — as Li puts it, they just want the best output they can get — so their rankings can give critical input to what users really want.\nFor frontier labs, that’s a service worth paying for, Li says, adding the site is currently generating $60 million in ARR, solidifying its position as a key source of human-led evaluation data for the AI industry."
+    ]
+   },
+   {
+    "url": "https://justbeingresourceful.com/2026/09/08/design-arena-review-the-free-ai-model-battle-royale-and-the-fine-print-on-who-owns-what-you-build",
+    "title": "Design Arena Review: The Free AI Model Battle Royale (And the Fine Print on Who Owns What You Build) – Just Being Resourceful!",
+    "excerpts": [
+     "Budget an extra minute for that if you’re testing it for the first time.\n\nDesign Arena vs. a Single-Model AI Builder\n\n* Design Arena | A Single-Model Builder (Lovable, v0, Bolt)\n* Cost to try | Free, no account needed to vote | Free tier, paid plans from ~$20-25/month\n* What you get | A blind comparison across 4 models | One working, editable build\n\n...\n\nRepeat with two or three of your real briefs before trusting a single result. One battle is an anecdote. A pattern across several of your own prompts is closer to a decision.\n\nPricing\n\nDesign Arena is free for individual use, full stop. There is no consumer subscription tier to unlock more generations or faster access. The company monetizes on the enterprise side, selling structured evaluation data and private benchmarking access to AI labs that want to know how their models actually perform against real human taste, not just automated scoring.\n\n...\n\nThe Honest Limitations\n\n* Read the terms before you build anything you plan to keep. As of its June 2026 terms of service, using the platform “for any commercial purpose” is explicitly"
+    ]
+   },
+   {
+    "url": "http://www.designarena.ai/methodology/agentic-harness",
+    "title": "http://www.designarena.ai/methodology/agentic-harness",
+    "excerpts": [
+     "Every agentic evaluation runs a model inside a sandboxed harness where it builds a real, working project by calling tools. This page covers how that tool loop works and which tools each arena exposes.\nOn this page\n01 Overview 02 How Tools Work 03 Tools at a Glance 04 Tools by Arena 05 Model-specific Configs\n01\n\nOverview\n\nFor our agentic evaluations, each model works inside a harness: a sandboxed environment with a project workspace, a shell, and a set of tools. It gets a real user prompt and builds the project itself, writing and running the code.\nEvery action the model takes is a tool call: editing files, running shell commands, searching the web, deploying.\n\n...\n\n* • Two models build from the same prompt, real people vote on the results, and each model earns an Elo rating from those votes.\n02\n\nHow Tools Work"
+    ]
+   },
+   {
+    "url": "https://aisotools.com/pricing/design-arena",
+    "title": "Design Arena Pricing 2026: Plans, Costs & Free Options | AISO Tools",
+    "excerpts": [
+     "Free Free to use Updated November 18, 2026\n\n💰 Design Arena Pricing Overview\n\nDesign Arena uses a free pricing model.Completely free to use with no paid plans.Current pricing: Free to vote, browse leaderboards, and build. No pricing page or paid tier is published as of July 2026.Design Arena is adesign & ui/ux tool known forcrowdsourced blind benchmark for ai-generated design with per-category leaderboards across 25+ output types.Design Arena is free to use, with no paid plans.\n\nDoes ChatGPT recommend your AI tool?\n\n...\n\nDesign Arena is completely free to use. There are no hidden costs, no premium tiers, and no paywalls.\n\n...\n\nHow much does Design Arena cost in 2026?\n\nAs of 2026, Design Arena pricing is: Free to vote, browse leaderboards, and build. No pricing page or paid tier is published as of July 2026."
+    ]
+   },
+   {
+    "url": "https://docs.designarena.ai/api-reference/overview",
+    "title": "API Overview - Design Arena",
+    "excerpts": [
+     "Authentication, endpoints, and rate limits\n\nAPI Overview\n\nBase URL\n\nAll requests use the following base URL:\nhttps://www.designarena.ai/api/v1\n\nAuthentication\n\nAll API requests require authentication using a Bearer token.\ncurl -H \"Authorization: Bearer sk_live_your_api_key_here\" \\\n  https://www.designarena.ai/api/v1/leaderboard/models/website\n\n...\n\nNever expose it in client-side code, public repositories, or share it publicly.\n\nEndpoints\n\n* Method | Path | Description\n* GET | /arenas | List all arenas and categories\n* GET | /models | All models with rankings across every arena/category\n* GET | /leaderboard/{arena}/{category} | Get leaderboard for a specific arena and category\n\nRate Limits\n\n...\n\nWebsite, Models Arena) in responses, but the leaderboard endpoint accepts both display names and internal slugs as path parameters.\n* Arena | Display Name | Categories (slug → display name)\n* models | Models Arena | codecategories → Code Categories, website → Website, gamedev → Game Dev, 3d → 3D Design,"
+    ]
+   }
+  ],
+  "decision_id": "decisions_ceae487e822c341e1161d6aa9b4a1cf5"
+ }
+}

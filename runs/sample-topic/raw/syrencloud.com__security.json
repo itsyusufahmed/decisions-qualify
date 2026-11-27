@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Syren",
+  "website": "https://syrencloud.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Syren",
+   "website": "https://syrencloud.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:00-05:00",
+ "http_status": 200,
+ "latency_s": 0.513,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9783098370746047
+   }
+  },
+  "usage": {
+   "input_tokens": 2073,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://syrencloud.com/who-we-are",
+    "title": "About Syren - Leading Supply Chain Optimization Solution",
+    "excerpts": [
+     "We’re committed to the transformation of supply chains and commercial operations with AI-powered insights to drive efficiency, collaboration, and resilience for businesses worldwide.\n\nOur Vision\n\nTo empower enterprises with data-driven commercial intelligence and seamless supply chain operations, fully optimized for efficiency, collaboration, and resilience.\n\nOur Mission\n\nTo leverage advanced AI-driven technologies to deliver data-driven commercial intelligence and seamless supply chain processes at every tier, enhancing efficiency, collaboration, and resilience to drive superior business performance.\n\nShape the future of supply chain and commercial innovation with us\n\nTalk to our team\n\nMeet Our Leaders\n\nFounder\nKiran Meduri\nFOUNDER & CEO\nCoFounder\nVasim M\nCO-FOUNDER & COO\nSyren Logo\n\nSmarter Decisions\n\nPowered By AI Agents\nISO 27001:2013 Service Organization GDPR Health Insurance Portability & Accountability"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/syrencloud",
+    "title": "Syren | LinkedIn",
+    "excerpts": [
+     "See jobs Follow\n* View all 392 employees\n* Report this company\n\nAbout us\n\nSyren is a data & AI solutions provider focused on closing the last-mile gap between enterprise data and business outcomes. Headquartered in Bellevue, Washington, Syren takes an industry-first, outcome-driven approach, helping clients across BFSI, manufacturing, technology, media, CPG, and retail modernize their data foundations and move from AI experimentation to enterprise-scale execution. Syren is a Databricks partner across North America, APAC, and India, and holds ISO 27001, SOC 2, and GDPR/HIPAA certifications, with development centers across the US and India serving Fortune 100 clients across these industries. Syren's capabilities span data engineering and cloud modernization, data science and analytics, and agentic"
+    ]
+   },
+   {
+    "url": "https://compliance.syrencloud.com/",
+    "title": "Syren Cloud: Trust Vault",
+    "excerpts": [
+     "Logo\n\nSyren\n\nGet Access\n\nSyren Cloud\n\nSyrenCloud is a specialist data engineering and supply chain solutions company. With over 400 employees, development centers in the USA and India within 3 years of starting operations, SyrenCloud serves F500 or high-technology clients such as Johnson & Johnson, eBay, Microsoft, GitHub among others.\nLeveraging its specialist capabilities in supply chain, data consulting and software design and engineering, SyrenCloud help clients realize their goals and build 21st century businesses.\nSyrenClou...\n\nView More\n\nCompliance\nDocuments\nControls\n\nCompliance\n\nhipaa\n\nHIPAA\n\nsoc 2\n\nSOC 2\n\ngdpr\n\nGDPR\n\niso 27001:2022\n\nISO 27001:2022\n\nDocuments\n\nAll\n\nPublic\n\nPrivate\n\nPolicies\n\nPassword Policy\n\n1 document\n\nPolicies\n\nData Classification ...\n\n1 document\n\nPolicies\n\nBusiness Continuity ...\n\n1 document\n\nPolicies\n\nRisk Management Poli...\n\n1 document\n\nPolicies"
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/privacy-policy",
+    "title": "Privacy policy | Syren Cloud",
+    "excerpts": [
+     "\nPrivacy Policy\n\nThis Privacy Policy describes the policies of SyrenCloud Inc, 2018, 156th Ave, Building F Suite 100, Bellevue, WA, Washington 98007, United States of America (the), email: DPO@SyrenCloud.com, on the collection, use and disclosure of your information that we collect when you use our website ( syrencloud.com ). (the “Service”).\n\n...\n\nWe therefore recommend that you periodically review this page.\n\nInformation We Collect\n\nWe will collect and process the following personal information about you:\n1. Name\n2. Email\n3. Mobile\n\nHow We Use Your Information\n\nWe will use the information that we collect about you for the following purposes:\n1. Marketing/ Promotional\n2. Testimonals\n3. Customer feedback collection\n4. Enforce T&C\n5. Support\n6."
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/wp-content/uploads/2025/01/Syrencloud_DPA.pdf",
+    "title": "DATA PROTECTION ADDENDUM This Data Protection Addendum (\"Addendum\"), dated April 11, 2023, and effective as of the Addendum Effect Date",
+    "excerpts": [
+     "Either Party may make reasonable amendments to Annex 1 by written notice to the other Party and as reasonably necessary to meet those requirements. Annex 1 does not create any obligation or rights for any Party.\n5. Data Processing Terms\n5.1\nClient shall comply with all applicable Data Protection Laws in connection with the performance of this Addendum.\n\n...\n\n5.2.3\nimplement and maintain the technical and organizational measures set out in the Terms and, taking into account the state of the art, the costs of implementation and the nature,\n\n...\n\nAppendix 2 to the Controller to Processor SCCs shall be deemed to be prepopulated with the following \"Taking into account the state of the art, the costs of implementation and the"
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/software-engineering",
+    "title": "AI-Powered Software Engineering Solutions - Syren",
+    "excerpts": [
+     "\nAccelerate Business Impact with Syren’s Software Engineering\n\nFrom cloud-native systems to AI-powered apps, Syren’s expert teams help you move faster, scale smarter, and deliver real impact.\nLay the foundation for flawless software development and deployment.\nBook a Consultation\n\nOur Capabilities\n\nScalable and secure cloud native applications using modern frameworks\n\nWeb & Cloud App Development\n\nWe design scalable, secure, and high-performing cloud-native applications using modern frameworks & architectures.\n\n...\n\nOur engineers design for AWS, Azure, and Google Cloud from the start, ensuring elasticity, resilience, and cost-efficiency.\n\nSecurity & Compliance First\n\nWe embed data security, GXP, SOX, GDPR, and HIPAA compliance into every solution we deliver.\n\nCertified Talent, Proven Delivery"
+    ]
+   },
+   {
+    "url": "https://syrencloud.com/healthcare-lifesciences",
+    "title": "Healthcare & Life Sciences Data and AI Solutions | Syren",
+    "excerpts": [
+     "### GenieBoost A Databricks Cross-Industry Genie partner Solution built on autonomous AI agents that answer natural-language questions against your governed data estate.\n\n...\n\nOTIF-D is a Syren and Databricks GenAI partner solution that gives life sciences supply chains real-time traceability and decision-ready insights.\n\n...\n\nSyren operates under ISO 27001:2013, SOC 2, GDPR, and HIPAA-aligned practices, with a Data Governance AI agent built to align operations with global regulatory requirements.\nWhat does Syren do for healthcare and life sciences companies?\nSyren builds AI agents for pharmaceutical, medical device, and healthcare organizations, spanning clinical trial operations, supply chain visibility, cold chain integrity, compliance, and traceability, from clinical trials to patient delivery.\n\n...\n\nLife sciences companies using Syren's Agentic AI services have seen"
+    ]
+   },
+   {
+    "url": "http://syrencloud.com/data-engineering/data-governance",
+    "title": "Data Governance Services | Syren",
+    "excerpts": [
+     "\nGovernance That Powers Compliance & Security\n\nWhen working with data, you must ensure it is accessible, accurate, protected, and aligned with global regulations. Syren's data governance and security solutions build a trusted, scalable, and compliant data ecosystem for businesses.\n\nWhat We Offer\n\nSyren data cataloguing and metadata management services\n\nCataloguing and Metadata Management\n\nWe structure metadata and build comprehensive data dictionaries that streamline cataloging, offering clarity on what each table and column represents.\nSyren Data security and access control solutions\n\nData Security and Access\n\nWe implement enterprise-grade encryption, data masking, and access control policies (role- & attribute-based) with automated logging and notifications.\nCompliance with data regulations\n\nCompliance and Regulatory Adherence"
+    ]
+   },
+   {
+    "url": "https://www.syrencloud.com/",
+    "title": "Agentic AI & Data Engineering Solutions | Syren",
+    "excerpts": [
+     "## Make every Supply Chain decision faster, smarter, and fully explainable Explore Supply Chain\n## Best-in-class AI Native Retail and CPG solutions that turn data into revenue Explore Commercial Intelligence\n## Syren's Agentic AI runs your toughest workflows Discover Data & AI\n\n...\n\nSyren's optima Control Tower\n\nEnd-to-End Intelligent Supply Chain Control Tower\n\nReal-time, AI-driven Control Tower to unify planning, execution, and monitoring across procurement, manufacturing, warehousing, logistics, and last-mile delivery.\n\n...\n\nControl Towers • CryoTrace • ATP • Risk Visibility • Real-Time Monitoring\nAI powered supply chain accelerators for real-time insights - Syren\n\nAI-Powered Planning & Decision Intelligence\n\n...\n\nDemand Planning • Inventory Optimization • Pricing Intelligence • Forecasting • Decision Support\n\nData Foundations Built for Modern Enterprises"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5fd297f9b2ec71c8de0c26fe4f32eefb"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sitetracker",
+  "website": "https://sitetracker.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sitetracker",
+   "website": "https://sitetracker.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.881,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.337104428716328
+   }
+  },
+  "usage": {
+   "input_tokens": 2575,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://sitetracker.com/platform/pricing",
+    "title": "Enterprise Project Management Software | Sitetracker",
+    "excerpts": [
+     "Products\n\nEnterprise Project Management\n\nStandardize processes, improve visibility, and manage projects with a tool that’s purpose-built for the needs of your industry.\nGet a Live Demo\na mockup of Sitetracker's project management software\nOverview\n\nManage Projects & Deployments, All In One Place\n\nFrom planning to maintenance, organizations managing high-volume deployment operations projects are constantly confronted with a multitude of logistical and organizational obstacles. Across every project’s lifecycle, the baselines, goals, vendors, and risks can vary. Sitetracker helps you easily forecast and schedule a high volume of repeatable projects—from optimizing project capacity to expediting closeout packages.\nSee Sitetracker in Action.\nRequest a Demo\nBenefits\n\nEnd-to-End Project Management\n\nIcon - two arrows circling a gear\n\nStandardize Processes"
+    ]
+   },
+   {
+    "url": "https://www.g2.com/products/sitetracker/pricing",
+    "title": "Sitetracker Pricing",
+    "excerpts": [
+     "See all 31 Sitetracker reviews\nAI Enabled\nSitetra... Reviews\nSitetra... Reviews\n\nSitetracker Pricing Overview\n\nedit\n\nSitetracker Pricing Key Insights\n\nLast updated on Jul 28, 2026\nInformation about Sitetracker pricing, plan availability, and costs is not listed on G2 by the vendor. Buyers typically need to engage directly with the vendor to understand pricing options. Final cost negotiations to purchase Sitetracker must be conducted with the seller.\nRated 4.3 / 5\n*Pricing information is supplied by the software provider or retrieved from publicly accessible pricing materials.\n\n...\n\nIs Sitetracker free, or does it offer a free trial?\n\nNo. According to G2 data, Sitetracker does not offer a free plan or free trial. Users need to purchase a paid plan to access the product. Visit the seller's official pricing page for current pricing details and plan options.\n\nWho is Sitetracker pricing best suited for?"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2026/09/Product-Terms_final-September-2026.pdf",
+    "title": "Product Terms_final (September 2026)",
+    "excerpts": [
+     "Customer agrees to pay to Sitetracker, within thirty (30) days of the notice, the difference between the price charged by Sitetracker to Customer for the Connect Portal Login subscription and Sitetracker’s then-current price for the Platform Enterprise User subscription for all of the subscriptions in the same Org showing unauthorized use (taken as a group), beginning with the date of the first violation through the end of the then-current subscription term (the “True-Up Fees”).\n\n...\n\nLast updated September 1, 2026\nProduct Terms\nwithin thirty (30) days of the notice, the difference between the price charged by Sitetracker to Customer for the Connect Portal Named User subscription and Sitetracker’s then-current price for the Platform Enterprise User subscription for all of the subscriptions in the\n\n...\n\nnotice, Customer agrees to pay to Sitetracker, within thirty (30) days of the notice, the difference between the price charged by Sitetracker to Customer for the Read Only User subscription and"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2026/08/Scout-Pricing-Terms-Appendix_clean-082526.pdf",
+    "title": "Scout-Pricing-Terms-Appendix_clean (082426) - sitetracker.com",
+    "excerpts": [
+     "Customer acknowledges that each Scout Platform subscription includes a one-time storage allocation of ten terabytes (10 TB) throughout the entire subscription term. The included storage may be shared and used among Customer’s Scout Users, but may not be transferred, assigned, or otherwise made available to any third party.\n\nScout User\n\nCustomer acknowledges that each Scout User subscription includes (i) a one-time storage allocation of fifty gigabytes (50 GB) throughout the entire subscription term and (ii) ten thousand (10,000) Scout AI credits per month during each subscription year.\n\n...\n\nThe included storage and credits may be shared and used among Customer’s Scout Users, but may not be transferred, assigned, or otherwise made available to any third party.\n\n...\n\nCustomer acknowledges that each Scout Credit Pack subscription (the ‘Credit Pack’) entitles Customer to a fixed, maximum allocation of Scout AI credits as specified on the applicable Order Form, which may be used only until the applicable expiration date set forth below."
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2026/05/Sitetracker-MSA-March-2026_web-term-version-finalv3.pdf",
+    "title": "MASTER SUBSCRIPTION AGREEMENT This Master Subscription Agreement (this “Agreement”) governs your access to and use of services provided by Sitetracker,",
+    "excerpts": [
+     "“ Salesforce TOUs ” or “ TOUs ” means the pass-through terms found in the “SFDC Terms of Use (*Applies to OEM Partners)” link located at\nhttps://www.salesforce.com/company/legal/agreements, or such successor URL as may be published by Salesforce from time to time.\n\n...\n\n9. CONFIDENTIALITY\n9.1. “ Confidential Information ” means non-public or proprietary information in any form\n\n...\n\nExcept as otherwise specified in an Order Form, all subscriptions will automatically renew for additional periods equal to the expiring subscription term specified on the applicable Order Form, unless either party gives the other written notice (email acceptable) at least thirty (30) days before the end of the relevant subscription term.\n\n...\n\n13.3. Termination. Either party may terminate this Agreement for cause (a) upon thirty (30) days written notice to the other party of a material"
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2026/04/Scout-Pricing-Terms-Appendixv2_clean-041726.pdf",
+    "title": "Scout Pricing Terms Appendixv2_clean (041726) - sitetracker.com",
+    "excerpts": [
+     "the applicable subscription tier(s) to reflect the total number of Internal Users and pay fees for such applicable tier(s), pro-rated for the remainder of such subscription term.\n\nScout Core Add-On Pack (200 Users)\n\n...\n\nThe Scout Core Add-On Pack may only be purchased and used in conjunction with an active Scout Core (51–200 Users) subscription.\n\nScout Credit Pack\n\nCustomer acknowledges that each Scout Credit Pack subscription (the ‘Credit Pack’) entitles Customer to a fixed, maximum allocation of Scout AI credits as specified on the applicable Order Form, which may be used only until the applicable expiration date set forth below."
+    ]
+   },
+   {
+    "url": "https://sytex.io/post/sitetracker-vs-sytex",
+    "title": "Sitetracker vs Sytex: a Sitetracker alternative without Salesforce",
+    "excerpts": [
+     "All articles\nComparison Nov 11, 2026\n\nSitetracker vs Sytex: the same telecom build, without Salesforce underneath\n\nSitetracker vs Sytex\nSitetracker and Sytex both take a telecom build from plan to closeout. Where they differ is in what it takes to get there, and in who can change the process once it is running.\nSitetracker is a managed package that installs inside Salesforce. Before the first site you need a Salesforce org on an eligible edition, Sitetracker licenses listed from US$150 per user per month, service hours to configure it and admins who know the platform.\n\n...\n\nBased on Sitetracker's public pages and its Salesforce AppExchange listing as of November 11, 2026.\n\nSitetracker and Sytex side by side\n\n*  | Sitetracker | Sytex\n\n...\n\nHow much does Sitetracker cost?\nIts Salesforce AppExchange listing shows a price from US$150 per user per month. That is on top of the Salesforce org it runs in and the service hours to configure it."
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/products-services/services-overview",
+    "title": "Services Overview - Sitetracker",
+    "excerpts": [
+     "Services\n\nSitetracker Enhancements & Services\n\nA TRUE Partner in Your Success.\nGet a Live Demo\nOverview\n\nSitetracker Enhancements & Services\n\nYour work doesn’t end after implementation, so neither should ours. Get support when you need it, experts to help meet new challenges, and a community to connect with other users just like you. Success is a journey. Sitetracker is your TRUE partner every step of the way.\nSee Sitetracker in Action.\nRequest a Demo\nBenefits\n\nSitetracker Enhancements & Services\n\nT\n\nTraining &\n\nCertification\nBecome an expert with our in-depth knowledge base Sitetracker EDU, access to Salesforce Trailheads, and multi-day Sitetracker Certification courses.\nR\n\nResponsive\n\nCommunity\n\n...\n\nSitetracker offers premium services, support, and an engaged community of users that go beyond what many small, project-based or industry systems providers can offer."
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/company",
+    "title": "About Us - Sitetracker",
+    "excerpts": [
+     "Explore Open Roles Build mission-critical software for critical infrastructure.\nScout icon Scout\nLogin\nEng\nEspañol Français Italiano Deutsch Português\nGet A Live Demo\nAbout Us\n\nMeet Sitetracker\n\nA global software company committed to helping organizations plan, build, operate, and maintain the next generation of critical infrastructure faster and more profitably.\nOur Mission\n\nMission\n\nAccelerate the transition to a fully connected and sustainable future\nOur Reach\n\nReach\n\nSitetracker helps innovative companies like British Telecom, KPN, Ericsson, and Chargepoint manage millions of sites and assets representing over $150 billion in portfolio holdings.\nOur Plan\n\nManage What's Critical\n\nSitetracker helps companies accelerate growth by empowering teams to operate more efficiently. Our unmatched usability and intelligent forecasting capabilities help you manage numerous projects and assets with precision."
+    ]
+   },
+   {
+    "url": "https://www.sitetracker.com/wp-content/uploads/2026/05/Sitetracker-Customer-Support-Addendum-incl.-of-SLA-Exhibit-May-2026.docx.pdf",
+    "title": "Customer Support Addendum",
+    "excerpts": [
+     "1.3 CASE LEVEL; TARGET RESPONSE TIME; TARGET LEVEL OF EFFORT\nClass Level\nDefinition Target Response Times Target Level of Effort\nCL1 Complete Subscription Services failure, data corruption, or major functionality defects in which the Subscription Services are rendered inoperable, disabled and inaccessible without any workaround.\n60 minutes\nUpdates every 4 hours, 7 days per week\nSITETRACKER CONFIDENTIAL Page 1 of 5\nImpacting majority of/all users.\nCL2 Defects where the operation of Subscription Services is not functionally correct with respect to specifications but the Subscription Services allow the User to complete job functions.\n\n...\n\nSITETRACKER CONFIDENTIAL Page 3 of 5\nSERVICE LEVEL AGREEMENT (“SLA”)\nLast Updated : May 19, 2026\n1. Service Commitment . During the Term of the Agreement, the Monthly Uptime Percentage of"
+    ]
+   }
+  ],
+  "decision_id": "decisions_22c11a8e54a859f611d57290f94a83f0"
+ }
+}

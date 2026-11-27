@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Formalize",
+  "website": "https://formalize.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Formalize",
+   "website": "https://formalize.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.619,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.7943628400982623
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.009783986890375407
+   }
+  },
+  "usage": {
+   "input_tokens": 4861,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://career.formalize.com/jobs",
+    "title": "\n      Current job openings - Formalize\n    ",
+    "excerpts": [
+     "* Start\n* Jobs\n* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site Formalize career site\nShare page\nFacebook X LinkedIn\nSearch\nJob filters\nDepartments All Customer Success Finance Marketing Operations People Product and Development Product Enablement Sales Departments\nLocations All Aarhus Office Copenhagen Office Madrid Office Milan Office Munich Office Oslo Office Paris Office Stockholm Office Locations\nUse my location Show map above jobs\n\n10 jobs\n\n* Head of Employee Experience\nPeople · Copenhagen Office · Onsite\n* People Operations Partner\nPeople · Aarhus Office, Copenhagen Office · Onsite\n* Office Caretaker (Aarhus)\nPeople · Aarhus Office · Onsite\n* Office Coordinator (Aarhus)\nPeople · Aarhus Office · Onsite\n* Director of Legal (Copenhagen)\nFinance · Copenhagen Office · Onsite\n* Sales Development Representative - Norway\nSales · Oslo Office\n* Partner Manager - Norway\nSales · Oslo Office\n* Senior Partner Manager - Denmark\nSales · Copenhagen Office\n* Staff Software Engineer - Marketplace\nProduct and Development · Copenhagen Office · Onsite\n* Senior Account Executive - German speaking (Munich)\nSales · Munich Office\n\nAbout Formalize\n\nFounded in 2021\nCo-workers 200\n\nAlready working at Formalize?"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/jobs?geobound_coordinates%5Bbottom_right_lat%5D=-2.240286072066355&geobound_coordinates%5Bbottom_right_lon%5D=100.86376695936906&geobound_coordinates%5Btop_left_lat%5D=69.94477384449823&geobound_coordinates%5Btop_left_lon%5D=-26.09229740547164&query&split_view=true",
+    "title": "\n      Current job openings - Formalize\n    ",
+    "excerpts": [
+     "* Start\n* Jobs\n* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site\nShare page\nFacebook X LinkedIn\nSearch\nJob filters\nDepartments All Customer Success Finance Marketing Operations People Product and Development Product Enablement Sales Departments\nLocations All Aarhus Office Copenhagen Office Madrid Office Milan Office Munich Office Oslo Office Paris Office Stockholm Office Locations\nUse my location Show map above jobs\n\n10 jobs (out of 10)\n\n* Technical Solutions Representative Student Assistant (Spanish)\nCustomer Success · Aarhus Office\n* Sales Development Representative - Norway\nSales · Oslo Office\n* Partner Manager - Norway\nSales · Oslo Office\n* IT Support (Copenhagen)\nPeople · Copenhagen Office · Onsite\n* Compliance Product Enablement Student Assistant (Spanish)\nProduct Enablement · Aarhus Office · Onsite\n* Compliance Product Enablement Student Assistant (French)\nProduct Enablement · Aarhus Office · Onsite\n* Country Manager - Sweden\nSales · Stockholm Office\n* Country Manager - France\nSales · Paris Office\n* Senior Partner Manager - Denmark\nSales · Copenhagen Office\n* Staff Software Engineer - Marketplace\nProduct and Development · Copenhagen Office · Onsite\n\nAbout Formalize\n\nFounded in 2021\nCo-workers 200\n\nAlready working at Formalize?\n\nLet’s recruit together and find your next colleague.\nwhistleblowersoftware.com @ whistleblowersoftware.com\nwhistleblowersoftware.com formalize.com\nLog in\nApplicant tracking system by Teamtailor"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/jobs/8625503-sales-development-representative-norway",
+    "title": "\n      Sales Development Representative - Norway - Formalize\n    ",
+    "excerpts": [
+     "* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site Formalize career site\nShare page\nFacebook X LinkedIn Mail\nSales · Oslo Office\n\nSales Development Representative - Norway\n\nApply for this job 🚀\nIn this Sales Development Representative role, you’ll be…\n* Accountable for driving revenue growth and generating new sales opportunities primarily through outbound efforts in the Norwegian market, focusing on the Formalize product.\n\n...\n\n* A key contributor to our pipeline accuracy, maintaining high data quality and logging all customer interactions seamlessly in our CRM system (HubSpot).\nWho is the Sales Team?\nThe Sales Team drives our strategic mission to expand Formalize’s footprint across key European markets. Based in Oslo, you’ll join a supportive, high-performing environment where collaboration and results go hand in hand.\n\n...\n\n* 60 minutes in-person case presentation interview with our Hiring Manager & other relevant stakeholders.\nAbout Formalize:\nFormalize is a tech company founded in 2021 with offices in Aarhus, Copenhagen, Milan, Munich, Madrid and Paris. Currently, we are a team of +200 people from +30 nationalities operating in multiple European markets and are one of the fastest growing SaaS scale-ups.\n\n...\n\nOur platform adapts to regulatory changes, continuously adapting to meet and foresee the evolving needs of our users, ensuring businesses remain compliant and confident in their operations.\nStill curious? Read more about us here: About Formalize .\nReady to apply?\nWe will hold interviews and hire on an ongoing basis. For more information or questions, please contact the responsible recruiter in the Talent Acquisition team. Apply now with your resume and other relevant information in English through our Career Page . We look forward to seeing your application!\nDepartment Sales Role Sales Development Location Oslo Office\nContact Francesca Biasella Talent Acquisition Partner – People\n\nAbout Formalize\n\nFounded in 2021\nCo-workers 200\nApply for this job 🚀\nSales · Oslo Office\n\nSales Development Representative - Norway"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/",
+    "title": "\n      Join our mission to make it easier for companies to do the right things - Formalize\n    ",
+    "excerpts": [
+     "Career menu\n* Start\n* Jobs\n* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site Formalize career site\nShare page\nFacebook X LinkedIn\n\nJoin our mission to make it easier for companies to do the right things\n\nConnect Job openings\nScroll to content\n\nJOB OPENINGS\n\n* Head of Employee Experience People · Copenhagen Office · Onsite\n* People Operations Partner People · Aarhus Office, Copenhagen Office · Onsite\n* Office Caretaker (Aarhus) People · Aarhus Office · Onsite\n* Office Coordinator (Aarhus) People · Aarhus Office · Onsite\n* Director of Legal (Copenhagen) Finance · Copenhagen Office · Onsite\n* Sales Development Representative - Norway Sales · Oslo Office\n* Partner Manager - Norway Sales · Oslo Office\n* IT Support (Copenhagen) People · Copenhagen Office · Onsite\n* Senior Partner Manager - Denmark Sales · Copenhagen Office\nAll jobs\n\nConnect with us to find the right match\n\nIf you didn't find the right match for you, don't worry - you can stay connected with us.\nYou simply choose \"connect\" at the top of the page to follow the departments that interest you, and we’ll notify you by email as soon as a relevant role opens.\n\n...\n\nWHO WE ARE\n\nFormalize is a tech company founded in 2021 and one of the fastest-growing SaaS scale-ups.\nWe started the company with our Whistleblower Software, but have since expanded our portfolio with our GRC (Governance, Risk, and Compliance) software, called Formalize.\nWe are highly dedicated, passionate, and always ready to learn from each other. We foster an international and dynamic workplace, where diverse perspectives pave the way for great ideas. We are a team of 200+ people from 30+ different nationalities operating in multiple European markets. We believe that an exceptional workplace comes from a team of exceptional colleagues.\nRead more about us here: About Formalize\n\nGet in touch with our Talent Team!\n\nYou are always welcome to reach out by e-mail, if you have any questions at all! All applications must be sent through the career site.\nJonas Hollenbo Talent Acquisition Partner Francesca Biasella Talent Acquisition Partner"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/jobs/8186517-sales-development-representative-swedish-speaking-copenhagen",
+    "title": "\n      Sales Development Representative - Swedish speaking (Copenhagen) - Formalize\n    ",
+    "excerpts": [
+     "* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site\nShare page\nFacebook X LinkedIn Mail\nSales · Copenhagen Office\n\nSales Development Representative - Swedish speaking (Copenhagen)\n\nLike talking to people and driving results? As an SDR, you’ll be on the front lines of our sales process by identifying prospects, creating opportunities, and helping us grow faster every day!\n\nApply for this job 🚀\nAbout the Role & Team\nOur Copenhagen office is a vibrant, international office gathering 60+ colleagues. We’ve built a unique setup that brings together a diverse mix of departments, including People, Sales, Finance, Marketing, and Product & Development, all working side-by-side.\nOur Nordic sales team currently consists of four dedicated members based in Aarhus, while our Sales Director Nordics is located in Copenhagen.\nYou’ll become part of a driven and supportive environment where collaboration and results go hand in hand, working closely across markets and functions. As our new Sales Development Representative, your main objective will be to drive revenue growth while contributing to the team’s continued success and future expansion.\nWhat you will do\n\n...\n\n* Our annual Global Summit, where the whole company meets and connects\nOur recruitment process\n* Send your application and upload relevant information\n* 15-30 minutes online interview with our Talent Acquisition team\n* 30-minute online interview with our SDR Team Lead\n* Completion of Personality Assessment & Case Presentation\n* 60 minutes case interview with our SDR Team Lead & Head of Sales Development\nAbout Formalize\nFormalize is a tech company founded in 2021 with offices in Aarhus, Copenhagen, Milan, Munich and Madrid. Currently, we are a team of +200 people from +30 nationalities operating in multiple European markets and are one of the fastest growing SaaS scale-ups.\n\n...\n\nOur platform adapts to regulatory changes, continuously adapting to meet and foresee the evolving needs of our users, ensuring businesses remain compliant and confident in their operations.\nStill curious? Read more about us here: About Formalize .\nReady to apply?\nWe will hold interviews and hire on an ongoing basis. For more information or questions, please contact the responsible recruiter in the Talent Acquisition team. Apply now with your resume and other relevant information through our Career Page . We look forward to seeing your application!\nDepartment Sales Locations Copenhagen Office\nContact Francesca Biasella Talent Acquisition Partner – People\n\nAbout Formalize\n\nFounded in 2021\nCo-workers 200\nApply for this job 🚀\nSales · Copenhagen Office"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/jobs/7828142-sales-development-representative-german-speaking-madrid",
+    "title": "\n      Sales Development Representative - German speaking (Madrid) - Formalize\n    ",
+    "excerpts": [
+     "* About Formalize\nEmployee Log in as employee Candidate Log in to Connect Homepage formalize.com\nFormalize career site\nShare page\nFacebook X LinkedIn Mail\nSales · Madrid Office\n\nSales Development Representative - German speaking (Madrid)\n\nLike talking to people and driving results? As an SDR, you’ll be on the front lines of our sales process by identifying prospects, creating opportunities, and helping us grow faster every day!\n\nApply for this job 🚀\nAbout the Role & Team\nWe are looking for a Sales Development Represenative to join our Sales team, focusing on the DACH market. In this role, you’ll take full ownership of the sales process, from prospecting to closing, driving customer growth through solution-oriented selling and strategic account development.\nOur Madrid office brings together 35+ colleagues, including our German, French/Benelux, and Spanish sales teams, along with several support roles. You’ll be working alongside our local sales teams while being part of an ambitious SDR DACH team of 6 colleagues based in our Madrid office and will be collaborating closely with our wider cross-border DACH team, including Account Executives and Sales Management based in Aarhus and Munich.\nWhat you will do\n\n...\n\n* Carefully design your prospecting strategies and reach out to set up meetings for our Account Executives\n* Maintain accurate records of all interactions in our CRM system, HubSpot\nWhat you bring\n* Native proficiency in German and professional proficiency in English\n* Excellent communication skills and confidence engaging prospects via phone, email, and LinkedIn\n\n...\n\nFor more information or questions, please contact the responsible recruiter in the Talent Acquisition team. Apply now with your resume and other relevant information through our Career Page . We look forward to seeing your application!\nDepartment Sales Locations Madrid Office\nContact Camilla Kejser Talent and Organisational Partner – People\n\nAbout Formalize\n\nFounded in 2021\nCo-workers 200\nApply for this job 🚀\nSales · Madrid Office"
+    ]
+   },
+   {
+    "url": "https://career.formalize.com/jobs.rss",
+    "title": "Formalize",
+    "excerpts": [
+     "Formalize\n\nJOB OPENINGS\n\nDirector of Legal (Copenhagen)\n\nPublished: Thu, 05 Nov 2026 12:12:06 +0100  ·  Link: career.formalize.com/jobs/8671785-director-of-legal-copenhagen\nIn this Director of Legal role, you’ll be… Serving as the legal partner to Sales by driving commercial SaaS contracting, handling T&Cs, MSAs, and DPAs, negotiating deviations, and maintaining fallback negotiation playbooks.\n\n...\n\nSales Development Representative - Norway\n\nPublished: Tue, 27 Oct 2026 15:35:23 +0100  ·  Link: career.formalize.com/jobs/8625503-sales-development-representative-norway\nIn this Sales Development Representative role, you’ll be… Accountable for driving revenue growth and generating new sales opportunities primarily through outbound efforts in the Norwegian market, focusing on the Formalize product."
+    ]
+   },
+   {
+    "url": "https://startupmap.one/startup/formalize_dk",
+    "title": "Formalize — Copenhagen startup hiring | StartupMap",
+    "excerpts": [
+     "Formalize\n\nSeries B · Legal & Compliance Tech · Copenhagen, Denmark · Founded 2021 · 170–170 employees\nFormalize is a Copenhagen-based compliance software company that helps businesses navigate complex regulatory requirements through automated workflows. Founded in 2021, the company started with whistleblowing software and has expanded into a comprehensive GRC platform covering GDPR, NIS2, DORA, and ISO27001. They recently raised €30 million in Series B funding and serve over 8,000 customers including major brands like Starbucks, McDonald's, and Burger King. The company has been chosen as Spain's national whistleblowing authority and operates across multiple European markets with offices in Copenhagen, Aarhus, Madrid, and Milan.\n\nOpen roles at Formalize (10)\n\n* Head of Employee Experience — Copenhagen\n* People Operations Partner — Aarhus\n* Office Caretaker (Aarhus) — Aarhus\n* Office Coordinator (Aarhus) — Aarhus\n* Director of Legal (Copenhagen) — Copenhagen\n* Sales Development Representative - Norway — Oslo\n* Partner Manager - Norway — Oslo\n* Senior Partner Manager - Denmark — Copenhagen\n* Staff Software Engineer - Marketplace — Copenhagen\n* Senior Account Executive - German speaking (Munich) — Munich\nExplore: All startups in Copenhagen · Series B startups in Copenhagen\nVisit Formalize →"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written.\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\n* Sales Development Representative, Outbound (Hybrid - NYC) Hybrid | New York, NY | Salary not listed | Posted 3y ago | View →\n\nFrequently asked questions\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\nSales Development Representative jobs at every company, by place"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5fe4b92a9742d7caca5677e862f9e040"
+ }
+}

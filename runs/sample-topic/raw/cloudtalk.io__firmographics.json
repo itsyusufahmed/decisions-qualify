@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "CloudTalk",
+  "website": "https://cloudtalk.io",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CloudTalk",
+   "website": "https://cloudtalk.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.577,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "canada",
+    "probabilities": {
+     "united_states": 0.01893036631656355,
+     "canada": 0.8638781441288059,
+     "united_kingdom": 0.000553892837568623,
+     "germany": 0.0004031985650850642,
+     "france": 0.00019756867647592068,
+     "netherlands": 0.0002538065565234284,
+     "israel": 0.0004588518394475514,
+     "india": 0.0003849780978644508,
+     "australia": 0.000265320558081465,
+     "singapore": 0.0002542256465617148,
+     "other": 0.09461429079510572,
+     "unknown": 0.019805355981916455
+    },
+    "confidence": 0.8515034299586973
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0009991239279284446,
+     "51_200": 0.17961555428544512,
+     "201_1000": 0.8071111481226074,
+     "1001_plus": 0.000918938476557264,
+     "unknown": 0.011355235187461742
+    },
+    "confidence": 0.7588889351532593
+   }
+  },
+  "usage": {
+   "input_tokens": 3092,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/cloudtalk.io",
+    "title": "CloudTalk | LinkedIn",
+    "excerpts": [
+     "🥇 AI Business Calling Software - G2 Leader across 20+ categories\n\nSee jobs Follow\n* View all 235 employees\n* Report this company\n\nAbout us\n\nAt CloudTalk, we're transforming how small and growing businesses manage business calls. As a leading provider of global AI-powered calling software, we help over 5,000 businesses connect with their customers in 160+ countries with clear and reliable communication.\n\n...\n\nservice channels, or replacing traditional phone systems, CloudTalk is here to help you grow and succeed on a global scale.\nWebsite https://www.cloudtalk.io\nExternal link for CloudTalk\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Toronto, Ontario\nType Privately Held\nFounded 2016\n\nProducts\n\nCloudTalk\n\nCloudTalk\n\nCall Center Software\n\nCloudTalk is an AI-powered, cloud-based business phone system built for small & mid-size sales and support teams that need a calling solution that scales."
+    ]
+   },
+   {
+    "url": "http://cloudtalk.io/contact",
+    "title": "Contact Us - CloudTalk",
+    "excerpts": [
+     "Contact Us\n\nAll contacts\n\non one place\nGet in touch and ask us anything. The difference between bookkeeping and accounting, can you start a company from Madagascar, which business literature our CEO prefers – we answer it all.\nSend us a message\n\nOffices\n\n& Representatives\n* Toronto, Canada\nCanada 26 Wellington St E Suite 900, Toronto, ON M5E 1S2, Canada +1 647 724 4714\n* New York, USA\nUnited States CloudTalk.io Inc., 1401 Pennsylvania Ave. STE 105 Wilmington, DE 19806 USA +1 888-487-1675\n* London, UK\nUK 5 Merchant Sq, London W2 1AY, United Kingdom +44 20 3868 0167\n* Mexico City, Mexico\nMexico Anillo Perif. 3720, Jardines del Pedregal, Álvaro Obregón, 01900 Ciudad de México, CDMX, Mexico +52 55 4170 3698\n* München, Germany\n\n...\n\nOffices & Representatives\nToronto, Canada\n26 Wellington St E Suite 900,\nToronto, ON M5E 1S2, Canada\n* US Office\nUS Office 150 West, 25th Street, RM 403 10001, New York City,  New York, United States"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/cloudtalk",
+    "title": "CloudTalk — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "CloudTalk's business model is based on a subscription-based model, with a number of different pricing plans to choose from. The company also offers a free trial, so that businesses can try out the software before they commit to a paid plan.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 225\nOpen positions None listed\nDealroom signal 86.5 /100\nIndustry Marketing, Enterprise Software\nSub-industry CRM & Sales\nSector PR\nTechnology Mobile app\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $100–250M Last recorded · 2024\nHeadcount 100–500 Current team size\nTotal funding $10–50M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for CloudTalk and the history behind them.\nWorkforce by country 25 countries\n* 🇸🇰 Slovakia 31%\n* 🇪🇸 Spain 21%"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/433544-77",
+    "title": "CloudTalk 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "CloudTalk Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2016\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 140\nEmployees\n\n* Latest Deal Type\n\n* Series B\n\n* Latest Deal Amount\n\n* $28.3M\n\n* Investors\n\n* 7\n\nCloudTalk General Information\n\nDescription\n\nDeveloper of a cloud-based platform designed to optimize business communication.\n\n...\n\nWebsite\n\nwww.cloudtalk.io\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 150 West 25th Street\n* Room 403\n* New York, NY 10001\n* United States\n+1 (888)\n\n\n\nPrimary Industry\nBusiness/Productivity"
+    ]
+   },
+   {
+    "url": "http://www.cloudtalk.io/our-story",
+    "title": "CloudTalk Company Overview: Story, Evolution & Product",
+    "excerpts": [
+     "Customers\nPricing\nContact sales\n\nCloudTalk Company Overview\n\nCloudTalk is an AI-powered business phone system and AI voice agent platform for small and mid-sized sales and support teams.\n\n...\n\nToday, CloudTalk is an AI-powered calling platform for modern sales and support teams. The company solves challenges for over 5,500 businesses across 100+ countries.\n\n...\n\nWe make sure extraordinary service is a part of our daily routine.\n\nCloudTalkers are an\n\ninternational team\n200+\nEmployees\n40+\nNationalities\n65+\nWorking fully remotely\n\n...\n\nWhat is CloudTalk used for?\n\nThree main jobs. Running the whole company's phone system operation in the cloud instead of on-premise hardware.\n\n...\n\nCloudTalk is a privately held company. It is owned by its founders, Martin Malych and Viktor Vanek, together with its employees and venture investors, including KPN Ventures and Lead Ventures, who co-led the 2024 Series B, plus Point Nine, henQ, Presto Ventures and Orbit Capital."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/17944841",
+    "title": "CloudTalk | LinkedIn",
+    "excerpts": [
+     "Toronto, Ontario 55,189 followers\n\n🥇 AI Business Calling Software - G2 Leader across 20+ categories\n\nSee jobs Follow\n* View all 231 employees\n* Report this company\n\nAbout us\n\n...\n\n* Bottova 7939/2A, 811 09 Bratislava\nThe Spot\nBratislava, Slovakia 81109, SK\nGet directions\n* Lomnickeho 9\nPrague, 140 00, CZ\nGet directions\n* Ronda de Sant Pere, 52\nBarcelona, Catalonia 08010, ES"
+    ]
+   },
+   {
+    "url": "https://companyview.io/company/cloudtalk",
+    "title": "CloudTalk - Company Profile | CompanyView",
+    "excerpts": [
+     "CloudTalk is an AI-powered cloud call center and business phone software company founded in 2016 in Bratislava, Slovakia. It provides AI Voice Agents, an AI Business Phone System, an AI Sales Dialer, and AI Conversation Intelligence to more than 5,500 businesses across 160+ countries, with over 100 CRM and helpdesk integrations.\n  \n\nFocus Areas\n\n34% 33% 33%\nCall Center 34% VoIP 33% Auto Dialer 33%\n\nCompany Details\n\nHeadquarters\nBratislava, Slovakia\nYear Founded\n2016\nEmployees\n140\nWebsite www.cloudtalk.io\nSource: cloudtalk.io\n\nAbout This Company\n\nIntroduction\n\nCloudTalk is a cloud-based call center and business phone software platform built around AI-driven voice communication. Headquartered in Bratislava, Slovakia, the company offers a suite of products spanning autonomous AI voice agents, a cloud PBX system with global number coverage, multi-mode outbound sales dialers, and real-time conversation intelligence.\n\n...\n\nThe Series B provided capital to accelerate product development, particularly in AI features, and to extend the company’s commercial reach internationally.\nAs of the time of this profile, CloudTalk employs more than 140 people drawn from over 20 nationalities, reflecting a deliberately international hiring strategy at its Bratislava headquarters and across distributed teams."
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/?source=himalayas.app",
+    "title": "CloudTalk - AI Call Center Software",
+    "excerpts": [
+     "Text your customers, worldwide.\nWhatsApp Send and receive messages.\nInternational SMS Business texting in 160+ countries.\nNumber Management\nNumber Management overview Learn more\n\n...\n\nUnited Arab Emirates United States Australia United Kingdom Singapore\nIntegrations\nAll integrations Learn more\nSync calls to your systems of record.\nHubSpot Certified Log every call in HubSpot.\n\n...\n\nPoint a number at your team, at an AI agent, or at both — and rotate them automatically so you don't get flagged as spam.\nCountry United States\nChoose a market\nUnited States United Kingdom Germany Spain Mexico Brazil\nBook a Demo See all 160+ countries\nYour number in the United States\nShows as a New York number\n+1 (212) 000-0000\nYour team\n3 reps in Austin · 2 in Manila\nJM RC DP AL TS\nOne queue across both, 9 a.m.–3 a.m. CT\nAI agent\nAva · English (US)\nHi, Nordwind here. How can I help?\nAnswers 24/7\nYour number in the United Kingdom"
+    ]
+   },
+   {
+    "url": "https://www.cloudtalk.io/",
+    "title": "CloudTalk - AI Call Center Software",
+    "excerpts": [
+     "Messaging overview Learn more\nText your customers, worldwide.\nWhatsApp Send and receive messages.\nInternational SMS Business texting in 160+ countries.\nNumber Management\nNumber Management overview Learn more\nLocal and toll-free numbers, worldwide.\nNumber Porting Bring your existing numbers. Branded Caller ID Put your name and logo on calls.\n\n...\n\nPoint a number at your team, at an AI agent, or at both — and rotate them automatically so you don't get flagged as spam.\nCountry United States\nChoose a market\n\n...\n\n3 reps in Austin · 2 in Manila\nJM RC DP AL TS\nOne queue across both, 9 a.m.–3 a.m. CT\nAI agent\nAva · English (US)\nHi, Nordwind here. How can I help?\nAnswers 24/7\nYour number in the United Kingdom\n\n...\n\nSuzann Blankenburg Global Operations and Support Lead, Pactum\nBook a Demo Read All Stories\n↑ Improved call quality\nConsolidated Calling across regions"
+    ]
+   },
+   {
+    "url": "http://fundraisingfox.com/companies/cloudtalk",
+    "title": "Cloudtalk — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "/ Companies\n3. / Cloudtalk\nCL\n\nCloudtalk\n\nNew York, US · Founded 2013 · Delaware corporation · 230 employees on LinkedIn · 10 known investors\n\nFind your way into Cloudtalk\n\n...\n\nFounders & leadership\n\nCloudtalk was founded in 2013 by Martin Malych and Viktor Vanek .\nMM Martin Malych\nMartin Malych  Founder\nVV Viktor Vanek\n\n...\n\nIts cloud-based voice infrastructure supports numbers in over 160 countries for teams handling high volumes of customer conversations.\nWho founded Cloudtalk? Cloudtalk was founded by Martin Malych, Viktor Vanek in 2013.\n\n...\n\nHow much funding has Cloudtalk raised? Cloudtalk has disclosed $36.5M raised across 3 of its 4 known rounds.\nWhere is Cloudtalk headquartered? Cloudtalk is headquartered in New York, US.\nWebsite & social Cloudtalk website preview cloudtalk.io ↗\n/cloudtalk.io /CloudTalkCallCenter\nCompany facts\nFounded 2013\nHQ New York, US\nIncorporated Delaware corporation\nDisclosed funding\n$36.5M"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9380792ac616cc39109a91bad4b3e0e0"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Eden",
+  "website": "https://edenmed.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Eden",
+   "website": "https://edenmed.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.469,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9507039285906105,
+     "canada": 0.0007919922043753593,
+     "united_kingdom": 0.00044295418451057144,
+     "germany": 0.00035179080479673906,
+     "france": 0.00026755942797306113,
+     "netherlands": 0.00024809450516129,
+     "israel": 0.00796035453793002,
+     "india": 0.0004085607173192283,
+     "australia": 0.0002139272349759284,
+     "singapore": 0.00028233023597219503,
+     "other": 0.02571335196699536,
+     "unknown": 0.012615155589379548
+    },
+    "confidence": 0.9462224675533932
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0012100440912071319,
+     "51_200": 0.06697619488464938,
+     "201_1000": 0.9142734219513566,
+     "1001_plus": 0.0009157685888306011,
+     "unknown": 0.016624570483956366
+    },
+    "confidence": 0.8928417774391958
+   }
+  },
+  "usage": {
+   "input_tokens": 2621,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/edenmedicalglobal",
+    "title": "Eden | LinkedIn",
+    "excerpts": [
+     "Palo Alto, California 16,117 followers\n\nBuilding the infrastructure and frontier AI that transform diagnostic data into precise clinical answers.\n\nFollow\n* View all 541 employees\n* Report this company\n\nAbout us\n\nEden is building Clinical Superintelligence. We create the infrastructure and frontier AI that turn diagnostic data into precise clinical answers. Our Diagnostic OS supports the care of more than one patient every two seconds across 2,800+ healthcare systems in 20 countries.\n\n...\n\nCompany size 201-500 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2016\nSpecialties Innovación tecnológica, Tecnología de la salud, Medicina, Tecnología, Mapeo en tres dimensiones, PACS, RIS, Radiología, and Healthtech\n\nLocations\n\n* Primary\n94301 Homer Ave\nPalo Alto, California 94301, US\nGet directions\n* Mountain View Ave"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/edenmed-ai",
+    "title": "Eden | LinkedIn",
+    "excerpts": [
+     "Building the infrastructure and frontier AI that transform diagnostic data into precise clinical answers.\n\nFollow\n* View all 541 employees\n* Report this company\n\nAbout us\n\nEden is building Clinical Superintelligence. We create the infrastructure and frontier AI that turn diagnostic data into precise clinical answers.\n\n...\n\nCompany size 201-500 employees\nHeadquarters Palo Alto, California\nType Privately Held\nFounded 2016\nSpecialties Innovación tecnológica, Tecnología de la salud, Medicina, Tecnología, Mapeo en tres dimensiones, PACS, RIS, Radiología, and Healthtech\n\nEmployees at Eden\n\n* ### Mark Fernandes\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 541 employees at Eden"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/",
+    "title": "Eden — Clinical Superintelligence for Medical Imaging",
+    "excerpts": [
+     "Frontier AI\n\nCutting-edge research and state-of-the-art architectures that turn imaging into precise clinical answers, at work across thousands of facilities.\nLearn More\n\nThe diagnostic backbone of leading health systems\n\n6.5\nmedical images processed each year\n2800\nimaging departments deployed\n20\ncountries\nISO 27001 certification badge ISO 9001 certification badge ISO 13485 certification badge INVIMA logo ANVISA logo HIPAA logo FDA logo AWS logo\nPROA logo\n\n...\n\nDeleted and merged studies metrics in the Eden Intelligence Uploaded Studies dashboard \nWhen the worklist empties, the Garden of Eden opens\nNew in Eden PACS: when you sign your last study, your screen opens onto a landscape that follows your local time and weather."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/eden/employees",
+    "title": "Eden Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "1. Companies\n3. Eden, Inc. Bhd.\n5. Employees\nMalaysia Stock Exchange: 7471\n\nHow many employees does Eden have?\n\nEden, Inc. Bhd. (7471) has approximately163 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Eden’s total headcount has grown7.1% from 153 employees in 2023 to 163 in 2026.\n\n...\n\nEden had35 active job postings in 2026, a 33.3% decline from 2025— see job openings & hiring trends .\n\nAbout Eden’s Workforce\n\nEden, Inc. Bhd. ( 7471 ) is a Real Estate and Development company that employs 163 people worldwide as of March 2026. It is the 11th-largest by headcount among its peers . Founded in 1964, the company is headquartered in Petaling Jaya, Malaysia and trades on the Malaysia Stock Exchange."
+    ]
+   },
+   {
+    "url": "http://biobase.whitefordresearch.com/companies/edenmed",
+    "title": "Edenmed — Whiteford Research Biobase",
+    "excerpts": [
+     "Login Sign Up\nCompany DB\n← Company DB\nRequest Update/Expanded Info\n\nEdenmed\n\nOverview\n\nEdenmed appears to correspond to Eden Medical/Eden, a healthtech company that builds AI- and cloud-native software for diagnostic imaging. The company describes its platform as a Diagnostic OS for accurate and timely medical imaging, serving more than 2,600 medical institutions across 18 countries and impacting millions of patients annually [1] . Eden says it began from founder Julian Rios's personal motivation to improve breast-cancer diagnosis in Mexico, and later expanded into a broader mission to improve medical imaging and patient access [2] .\n\n...\n\nIts Management product centralizes radiology and imaging processes, supports DICOM Worklist integration, digital patient communication, scheduling, referring-physician access, business intelligence, voice dictation, and AI features [3] .\n\n...\n\nLinkedIn lists Eden as privately held, founded in 2016, with 201-500 employees and headquarters in Palo Alto, California, while Eden's own site describes the company as Mexican and focused on improving healthcare in Latin America [8] ."
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/eden-2",
+    "title": "Eden: Developing AI to unleash diagnostic abundance. | Y Combinator",
+    "excerpts": [
+     "Eden\nBuilding Clinical Superintelligence.\nSummer 2018\nActive\nArtificial Intelligence Digital Health Healthcare San Francisco\nCompany\nJobs 1\nNews\nhttps://edenmed.com\n\nBuilding Clinical Superintelligence.\n\nWe create the infrastructure and frontier AI that turn diagnostic data into precise clinical answers. Our Diagnostic OS supports the care of more than one patient every two seconds across 2,800+ healthcare systems in 20 countries. We believe medicine is humanity’s most sacred work and we build the tools it deserves: Tools for Miracles.\nActive Founders\nJulián Cantú\nJulián Cantú\nFounder/Co-Fundador, CEO\n\n...\n\nCurrently, he is the CEO and Co-founder of Eden (edenmed.com), the leading radiology and imaging platform in Latinamerica. Eden creates tools that make radiology and imaging based diagnosis extremely precise and significantly more productive."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/evacenter",
+    "title": "Eden — Founded 2015 | Indexed.vc",
+    "excerpts": [
+     "Workplace software for people-centric companies.\nSave\nFollow\nEden is a digital health company in San Francisco, United States, founded in 2015. It has 2 recorded funding rounds, most recently a Series A in October 2025.\nDigital Health Healthcare\nYC S18\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 51–200\nFounded 2015\nWebsite edenmed.com\nLast Round Series A Oct 2025\nRounds 2\nIndexed holds 2 funding rounds and 2 investors for this company. The full record is free with an account or through the API .\n\nAbout\n\nEden provides workplace software for modern companies. Our suite includes tools such as Desk Booking, Room Scheduling, Visitor Management, and more.\nSummary\nIt lists 51–200 employees. Its most recent funding was a Series A round in Oct 2025."
+    ]
+   },
+   {
+    "url": "https://edenmed.com/about-us",
+    "title": "About Us — Eden",
+    "excerpts": [
+     "Imaging workstation displaying medical scans in a dimly lit space\nThe most important decision in medicine is the diagnosis. Everything else is downstream. A child’s treatment, a mother’s prognosis, the trajectory of a life. The quality of the tools available at that fateful moment is therefore a moral question.\n\n...\n\nWe chose to begin with medical imaging, the cornerstone of modern disease detection and management, with a single mission: to build Clinical Superintelligence and enable accurate and timely clinical answers for all of humanity.\n\n...\n\nThe Medical Intelligence Summit is where Eden unveils the technologies, research, and ideas that will shape the next era of clinical intelligence.\nAudience at the Medical Intelligence Summit Two speakers in conversation on stage at the Medical Intelligence Summit Speaker presenting at the Medical Intelligence\n\n...\n\nBut research can only take us so far. Real impact happens when these advances reach the physicians caring for patients. For me, Eden is where radiology AI moves from research into the real world."
+    ]
+   },
+   {
+    "url": "https://edenmed.com/impact",
+    "title": "Impact — Customer Stories and Deployments - edenmed.com",
+    "excerpts": [
+     "We serve more than 2,800 institutions across 20 countries\n\nFrom leading hospitals to remote diagnostic units, every deployment advances one mission: bringing precise diagnostics closer to every patient.\nRadiologist reviewing medical images on a laptop during a flight\n\nRemote\n\nSubspecialist radiologists reading studies for patients hundreds of miles away. Distance is no longer a clinical variable.\nMobile medical unit with an imaging workstation inside\n\nIn motion\n\nMobile units. Trains. Patient portals. Care goes to the patient, not the other way around.\n\n...\n\nCommunities\n\nPrecise diagnostics reaching populations that have never had access to specialist care. In time.\n\nReal results from real world\n\nPatients receiving care through Eden every year\n20\nPatient portal interactions every day\n80000\nStudies read beyond the hospital walls\n40\n\nLatest deployments\n\nBuilding a Centralized Architecture for Hospitals and Teleradiology at Dasa and Lumiax"
+    ]
+   },
+   {
+    "url": "https://edenmed.com/en",
+    "title": "Eden — Clinical Superintelligence for Medical Imaging",
+    "excerpts": [
+     "Deleted and merged studies metrics in the Eden Intelligence Uploaded Studies dashboard \nWhen the worklist empties, the Garden of Eden opens\n\n...\n\nA single platform supporting enterprise hospital operations and distributed teleradiology, with more than 55,000 monthly studies."
+    ]
+   }
+  ],
+  "decision_id": "decisions_7151f1741f298d8db3d3f9ae4e44a139"
+ }
+}

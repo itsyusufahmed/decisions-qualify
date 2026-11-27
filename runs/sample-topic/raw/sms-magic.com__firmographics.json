@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SMS-Magic",
+  "website": "https://sms-magic.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SMS-Magic",
+   "website": "https://sms-magic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.56,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9627026787019484,
+     "canada": 0.000593376836100135,
+     "united_kingdom": 0.0003602004918984889,
+     "germany": 0.00016681006733656675,
+     "france": 0.00017672597107161277,
+     "netherlands": 0.00016707777911592159,
+     "israel": 0.0003219974118792763,
+     "india": 0.02981507468832557,
+     "australia": 0.00021556616080128458,
+     "singapore": 0.00015461757533800625,
+     "other": 0.0016449571925127235,
+     "unknown": 0.003680917123672252
+    },
+    "confidence": 0.9593120131293982
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0012675699197846218,
+     "51_200": 0.0884378765072213,
+     "201_1000": 0.8025378454784129,
+     "1001_plus": 0.0010953219127289584,
+     "unknown": 0.10666138618185225
+    },
+    "confidence": 0.7531723068480162
+   }
+  },
+  "usage": {
+   "input_tokens": 5819,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.sms-magic.com/contact-us",
+    "title": "Reach Out To Us - Contact Us - SMS-Magic",
+    "excerpts": [
+     "Contact Us\n\nBusiness Inquiries\n\nSend email: sales@sms-magic.com\nCall us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCustomer Support\n\nSend email: care@sms-magic.com\nCall us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCareer/HR Department\n\nSend email: talent@sms-magic.com\nCall us: 1-727-601-9463\n\nComplete the form below and we'll get right back to you!\n\nLocations\n\nGlobal/USA Headquarters\n\n2831 St. Rose Parkway, Suite 200, Henderson, NV – 89052\n\nEMEA/APAC Development Center\n\n5th Floor, Baner One, Pan Card Club Rd, Baner, Pune, Maharashtra 411045\n\nJoin the SMS-Magic Revolution\n\nTry it for Free\nBook Demo\nSMS-Magic Logo\nsms-magic\nsms-magic\ndownload-on-the-app-store-apple\nGet it on google play.\n\nIndustry\n\nContact Center\nStaffing\nFinancial Services\nHealthcare & Wellness\nProduct Sales\nHigher Education\n\nConverse Now\n\nText MAGIC for Demo to\nUSA: 36343\nAUS: (61)409564682\nUK & ROW: +44 7860017509\n\nMessaging Cloud\n\nGlobal Messaging\nOmnichannel\nMessage Delivery\nCompliance\nAnalytics\n\nBusiness Enquiries\n\nUS: 1-888-568-1315\nUK: 0-808-189-1305\nAUS: 1-800-823-175\nEmail: sales@sms-magic.com\n\nCompany\n\nAbout Us\nPartners\nCareers\nEvents\nContact Us\n\nCustomer Support\n\nEmail: care@sms-magic.com\n\nSocial Connect\n\nFacebook Twitter Youtube Linkedin\nSitemap Privacy Policy Cookie Policy Terms & Conditions Security & Certifications System Status Trust Site Refund & Cancellation\nCopyright © 2022, Screen-Magic Mobile Media Pvt. Ltd. All Rights Reserved.\nWe use cookies to personalize content and advertisements, provide social media features, and analyze our traffic."
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.com/contact/",
+    "title": "Reach Out To Us - Contact Us - SMS-Magic",
+    "excerpts": [
+     "Contact Us\n\nBusiness Inquiries\n\nSend email: sales@screen-magic.com Call us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCustomer Support\n\nSend email: care@screen-magic.com Call us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCareer/HR Department\n\nSend email: talent@screen-magic.com. Call us: 1-727-601-9463\nData Protection Officer (DPO): data-protection-officer@screen-magic.com Contact the Security Team: security@screen-magic.com\n\nComplete the form below and we'll get right back to you!\n\nLocations\n\nGlobal/USA Headquarters\n\n2831 St. Rose Parkway, Suite 200, Henderson, NV – 89052\n\nEMEA/APAC Development Center\n\n5th Floor, Baner One, Pan Card Club Rd, Baner, Pune, Maharashtra 411045\n\nJoin the SMS-Magic Revolution\n\nTry it for Free\nBook Demo\nSMS-Magic Logo\nsms-magic\nsms-magic\nsms-magic\nGet it on google play.\n\nIndustry\n\nContact Center\nStaffing\nFinancial Services\nHealthcare & Wellness\nProduct Sales\nHigher Education\n\nConverse Now\n\nText MAGIC for Demo to\nUSA: 36343\nAUS: (61)409564682\nUK & ROW: +44 7860017509\n\nMessaging Cloud\n\nGlobal Messaging\nOmnichannel\nMessage Delivery\nCompliance\nAnalytics\n\nBusiness Enquiries\n\nUS: 1-888-568-1315\nUK: 0-808-189-1305\nAUS: 1-800-823-175\nEmail: sales@sms-magic.com\n\nCompany\n\nAbout Us\nPartners\nCareers\nEvents\nContact Us\n\nCustomer Support\n\nEmail: care@screen-magic.com\n\nSocial Connect\n\nFacebook Twitter Youtube Linkedin\nSitemap Privacy Policy Cookie Policy Terms & Conditions Security & Certifications System Status Trust Site Refund & Cancellation\nCopyright © 2022, Screen-Magic Mobile Media Pvt. Ltd. All Rights Reserved.\nHi there 👋 Looking to learn more about us? Just select the channel and send us a message now to get assistance.\nWeb Chat\nSend SMS to\nOR Scan the QR code with your mobile device\nOpen WhatsApp Web\nOR Scan the QR code with your mobile device\nOR\nSend a message to\nPowered by\nHi there 👋 How can I help you today?"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/screen-magic-media",
+    "title": "SMS-Magic | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nSMS-Magic’s cover photo\n\nSMS-Magic\n\nSoftware Development\n\nHenderson, Nevada 105,391 followers\n\nConversational Business Text Messaging specially crafted for Salesforce Ecosystem Customers\n\nSee jobs Follow\n* View all 305 employees\n* Report this company\n\nAbout us\n\nConversive is the world’s first Intelligent & Empathetic Conversations AI Platform, redefining how businesses engage customers in life-changing decisions with trust, care, and compliance. With 18 years of expertise, we empower fast-growing startups and global organizations across Healthcare, Financial Services, Real Estate, Education, Staffing and Wellness to deliver AI-orchestrated, compliant conversations across SMS, WhatsApp, Social Media, RCS and Voice. We help leaders transform customer experience, improve operational efficiency and accelerate digital transformation from first inquiry to long-term loyalty. Trusted by 5,000+ organizations globally, Conversive integrates seamlessly with leading CRMs like Salesforce and Zoho and is built on ISO 27001:2013–certified, enterprise-grade infrastructure, empowering teams to deliver measurable impact through conversations that drive growth, efficiency, and trust.\nWebsite conversive.ai/\nExternal link for SMS-Magic\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Henderson, Nevada\nType Privately Held\nFounded 2008\nSpecialties Customer Relationship Management, Enterprise Mobile Communication, Mobile Messaging, Global SMS connectivity, CRM, Salesforce, Zoho, Marketing Cloud, Service Cloud, Sales Cloud, experience cloud, marketing automation, customer support, RCS, and Whatsapp\n\nProducts\n\nSMS-Magic Converse\n\nSMS-Magic Converse\n\nConversational Marketing Platforms\n\nIt is a CRM-integrated conversational messaging solution for professional service providers and institutions that thrive on trustful and timely engagement such as healthcare and wellness, higher education, legal services, real estate, staffing, mortgage, finance and insurance.\n\nLocations\n\n* Primary\nSt. Rose Parkway Suite 200\nHenderson, Nevada 89052, US\nGet directions\n* Pan Card Club Road\n5th Floor, Baner One\nPune, Maharashtra 411045, IN\nGet directions\n\nEmployees at SMS-Magic\n\n* ### Puru Chiplunkar\n* ### Vinaya Jain\n* ### Vikas Narang\n* ### Jerald Antony\nSee all employees\n\nUpdates\n\n* SMS-Magic reposted this\nConversive\n1,700 followers\n1mo\n* Report this post\nAt Dreamforce 2026, we hosted a closed roundtable: \"From CRM to Cognition: The Headless 360 Blueprint for Agentic Solutions.\"\n\n...\n\nJoin now to see what you are missing\n\n* Find people you know at SMS-Magic\n* Browse recommended jobs for you\n* View all updates, news, and articles\nJoin now\n\nAffiliated pages\n\n* ### SMS Magic Interact - Best-In-Class on AppExchange\n\nSimilar pages\n\n* ### Conversive Software Development Pune, Maharashtra (MH)\n* ### Avalara Software Development Durham, NC"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/screen-magic-mobile-media-pvt--ltd",
+    "title": "SMS-Magic | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nSMS-Magic’s cover photo\n\nSMS-Magic\n\nSoftware Development\n\nHenderson, Nevada 105,370 followers\n\nConversational Business Text Messaging specially crafted for Salesforce Ecosystem Customers\n\nSee jobs Follow\n* View all 315 employees\n* Report this company\n\nAbout us\n\nConversive is the world’s first Intelligent & Empathetic Conversations AI Platform, redefining how businesses engage customers in life-changing decisions with trust, care, and compliance. With 18 years of expertise, we empower fast-growing startups and global organizations across Healthcare, Financial Services, Real Estate, Education, Staffing and Wellness to deliver AI-orchestrated, compliant conversations across SMS, WhatsApp, Social Media, RCS and Voice. We help leaders transform customer experience, improve operational efficiency and accelerate digital transformation from first inquiry to long-term loyalty. Trusted by 5,000+ organizations globally, Conversive integrates seamlessly with leading CRMs like Salesforce and Zoho and is built on ISO 27001:2013–certified, enterprise-grade infrastructure, empowering teams to deliver measurable impact through conversations that drive growth, efficiency, and trust.\nWebsite conversive.ai/\nExternal link for SMS-Magic\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Henderson, Nevada\nType Privately Held\nFounded 2008\nSpecialties Customer Relationship Management, Enterprise Mobile Communication, Mobile Messaging, Global SMS connectivity, CRM, Salesforce, Zoho, Marketing Cloud, Service Cloud, Sales Cloud, experience cloud, marketing automation, customer support, RCS, and Whatsapp\n\nProducts\n\nSMS-Magic Converse\n\nSMS-Magic Converse\n\nConversational Marketing Platforms\n\nIt is a CRM-integrated conversational messaging solution for professional service providers and institutions that thrive on trustful and timely engagement such as healthcare and wellness, higher education, legal services, real estate, staffing, mortgage, finance and insurance.\n\nEmployees at SMS-Magic\n\n* ### Puru Chiplunkar\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 315 employees at SMS-Magic\n\n...\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nSt. Rose Parkway Suite 200\nHenderson, Nevada 89052, US\nGet directions\n* Pan Card Club Road\n5th Floor, Baner One\nPune, Maharashtra 411045, IN\nGet directions\n\nUpdates\n\n* SMS-Magic reposted this\nConversive\n1,737 followers\n1mo"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/smsmagic/__0qMYDPUNZVLCEDpJbirbmIIz5GgrEw4pEQphoXwcajw",
+    "title": "SMS-Magic - 2026 Company Profile, Team, Competitors & Financials - Tracxn",
+    "excerpts": [
+     "FAQs about SMS-Magic\n\nWhen was SMS-Magic founded?\nSMS-Magic was founded in 2008.\nWhere is SMS-Magic located?\nSMS-Magic is headquartered in Chicago, United States . It is registered at Office No. 501, 5th Floor, Baner One, S. No. 23(pt) Pancard Club Road, Baner Gaon, Pune, Pune City, Maharashtra, India, 411045.\nHow many employees does SMS-Magic have?\nAs of May 31, 2026, the latest employee count at SMS-Magic is 312."
+    ]
+   },
+   {
+    "url": "https://loice.ai/company-search/software-development/sms-magic",
+    "title": "SMS-Magic - Revenue, Funding, Valuation, Employees, Emails, Phones",
+    "excerpts": [
+     "Company Search / Software Development / SMS-Magic\nS\n\nSMS-Magic\n\nSoftware Development\n305 employees 🇺🇸 United States\nFind verified contacts at SMS-Magic\n\nCompany overview\n\n* Headquarters | St. Rose Parkway Suite 200, Henderson, Nevada 89052, United States\n* Phone number | +1800823175\n* Website | sms-magic.com\n* Founded | 2008\n* Keywords | Mobile Messaging, Customer Relationship Management, Zoho, Salesforce, CRM, Marketing Automation, Marketing Cloud, Sales Cloud, Service Cloud, Customer Support, Whatsapp, RCS, Enterprise Mobile Communication, Global Sms Connectivity, Experience Cloud\n* Employees | 305\n* Social | f t yt cb\n\nAbout SMS-Magic\n\nSMS-Magic is a proven, global messaging platform for popular CRM platforms, supporting small, mid-market and enterprise clients across 190 countries. SMS-Magic enables CRM users to engage buyers and win and retain more new customer revenue, while creating strong customer relationships that drive sustainable competitive advantage.\n\n...\n\n* {first initial}.{last name} | j.doe@sms-magic.com | 3.6%\n* {first initial}.{last name} | j.doe@screen-magic.com | 1.4%\n\nRevenue & funding\n\nEstimated revenue\n$37,500,000\nRevenue / employee\n$123,000\nFunding rounds\nNone raised\n\nKey Contacts at SMS-Magic\n\nTH\nTodd Hovey\nChief Marketing Officer\n🇺🇸 in\n******@sms-magic.com Reveal\nView All Employees\n\nEmployee breakdown\n\nBy seniority\n\nEntry 139\nManager 55\nSenior 20\nDirector 10\nIntern 6\nFounder/Owner 2\nC-Suite 2\nVice President 2\nPartner 2\n\nBy department\n\nEngineering & Technical 68\nSales 62\nInformation Technology 10\nGeneral management 10\nMarketing 9\nConsulting 7\nOperations 7\nHuman Resources 7\nGet Verified Emails\n\nTech stack\n\n12 of 49 technologies detected\nCloudflare Bot Management HubSpot CMS Hub Site Kit Goober Swiper Hotjar Elementor Wistia jQuery Migrate Cloudflare Apache HTTP Server Salesforce Marketing Cloud Account Engagement\nFAQ\n\nFrequently asked questions about SMS-Magic"
+    ]
+   },
+   {
+    "url": "https://go.sms-magic.com/SMS-Magic_Overview",
+    "title": "Messaging: Your Customers' Favorite Way to Connect",
+    "excerpts": [
+     "When you switch to SMS-Magic from traditional\nphone outreach, each of your reps can easily handle 6x more contacts than\nbefore!\nPut Our Dedicated Team To\nWork For You\nSMS-Magic’s backbone is our\nglobal team of 200+ dedicated\nprofessionals. We proudly provide\nthe best service in our industry,\ndelivering the most widely used and\nrecommended managed messaging\nplatform provider to customers in\n190 countries worldwide.\nsms-magic.com\nsales@sms-magic.com\nFollow us on\nBusiness Inquiries\nUS: 1-888-568-1315\nUK: 0-808-189-1305\nAUS: 1-800-823-175\nsms-magic.com\nsales@sms-magic.com\nFollow us on\nBusiness Inquiries\nUS: 1-888-568-1315\nUK: 0-808-189-1305\nAUS: 1-800-823-175\nAbout SMS-Magic\nSMS-Magic powers conversational messaging for businesses around the world."
+    ]
+   },
+   {
+    "url": "https://builtin.com/company/sms-magic",
+    "title": "SMS-Magic Careers, Perks + Culture | Built In",
+    "excerpts": [
+     "Companies SMS-Magic\n\nSMS-Magic\n\nSave Saved\nHQ\nPune\nTotal Offices: 4\n208 Total Employees\nYear Founded: 2008\nView Website\n* Overview\n* Jobs\n* Offices\n* Perks + Benefits\n* Is This Your Company? Manage Jobs\nSoftware Conversational AI\nSMS-Magic is a proven, global messaging platform for popular CRM platforms, supporting small, mid-market and enterprise clients across 190 countries. SMS-Magic enables CRM users to engage buyers and win and retain more new customer revenue, while creating strong customer relationships that drive sustainable competitive advantage. SMS-Magic helps Marketers drive 6x more responses through automated campaigns, assists Sales and Account teams to increase engagement and win more deals, faster. Customer Support teams are able to handle 10x more cases with faster-than-ever resolution times. All through the power of seamlessly integrated and customizable conversational messaging. SMS-Magic is a popular messaging application found on the Salesforce AppExchange and Zoho Marketplace. Want to see it in action? Text keyword Demo: USA: 36343 AUS: +61 4095 64682 UK & ROW: +44 7860 017509\n\nSMS-Magic Offices\n\nOnSite Workspace\nEmployees work from physical offices.\nTypical time on-site: None\nHQ Pune, Maharashtra, IND\nChicago, Illinois, USA\nHenderson, Nevada, USA\nNew Delhi, Delhi, IND\n\nPerks + Benefits\n\nView All\nCompensation + Total Rewards\nOffers performance bonuses\nOffers employee discounts\nFamily + Childcare Benefits\nOffers generous parental leave\nJob Training + Talent Development\nOffers apprenticeship programs\nOffice Perks + Extras\nProvides free snacks and drinks\nTime Off\nOffers generous PTO\nProvides paid sick days\nProvides bereavement leave\n+1\nWork Hours Policies\nOffers a remote work program\nView all benefits"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/sms-magic-email-format",
+    "title": "SMS-Magic Email Formats",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nSMS-Magic\n\nSMS-Magic Email Formats\n\nSoftware Development • Flag of US Henderson, Nevada, United States • 201-500 Employees\nGet Verified Emails Of SMS-Magic Employees\n\nSMS-Magic Email Formats\n\nSMS-Magic uses 4 email formats .The most common is {first name}.{last name} (e.g., john.doe@sms-magic.com ),used 81.4% of the time.\n* Format | Example | Percentage\n* {first name}.{last name} | john.doe@sms-magic.com | 81.4%\n* {first name} | john@screen-magic.com | 12.1%\n* {first initial}.{last name} | j.doe@sms-magic.com | 5%\nGet Verified Emails\nKey Contact at SMS-Magic\nFlag of US\nTodd Hovey\nChief Marketing Officer\nMobile @sms-magic.com\nView Details\nView All Employees\nOverview About Employees Insights Funding Tech Stack Trending Companies FAQ\nCompany overview\n* Headquarters | St. Rose Parkway Suite 200, Henderson, Nevada 89052, US\n* Phone number | +1800823175\n* Website | sms-magic.com\n* SIC | 737\n* Keywords | Mobile Messaging, Customer Relationship Management, Zoho, Salesforce, CRM, Marketing Automation, Marketing Cloud, Sales Cloud, Service Cloud, Customer Support, Whatsapp, RCS, Enterprise Mobile Communication, Global Sms Connectivity, Experience Cloud\n* Founded | 2008\n* Employees | 201-500\n* Socials |\n\n...\n\nEmployees by Management Level\n\nTotal employees: 201-500\nSeniority\nEmployees\nEntry\n139\nManager\n55\nSenior\n20\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nSMS-Magic has 195 employees across 17 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n67\nSales\n62\nInformation Technology\n10\nShow all departments\nSee all employees\n\nFunding Data\n\nSMS-Magic has never raised funding before.\n\n...\n\nFrequently asked questions\n\nWhat is the address of SMS-Magic?\nSMS-Magic is located in Henderson, Nevada, US.\nWhat is the phone number of SMS-Magic?\nYou can reach SMS-Magic at +1800823175 .\nWhen was SMS-Magic founded?\nSMS-Magic was founded in 2008 , making it 18 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does SMS-Magic have?\nSMS-Magic has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.\nKey Contact at SMS-Magic\nFlag of US\nTodd Hovey\nChief Marketing Officer\nMobile @sms-magic.com\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/sms-magic-5339810",
+    "title": "SMS-Magic - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "Text keyword Demo: USA: 36343 AUS: +61 4095 64682 UK & ROW: +44 7860 017509\nDownload SMS-Magic Employee Directory\nGet SMS-Magic Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 312 Employees Found Henderson, United States Founded 2008 10 Similar Companies\n312 Employees Found\n95% Email Coverage\n$33.3M Est Revenue\n2 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format Employees Technology Stack\n\nSMS-Magic Email Format\n\nThe widely used SMS-Magic email format is {first_initial}{last}@sms-magic.com (e.g. jsmith@sms-magic.com), which is used 75.00% of the time.\n* {first_initial}{last} | jsmith@sms-magic.com | 75.00%\n* Other formats | — | 25%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nSMS-Magic – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2008 2008\nEmployees\n201-500 employees [View all View all SMS-Magic employees]()\nHQ\nSt. Rose Parkway Suite 200, Henderson, Nevada, 89052, US St. Rose Parkway Suite 200, Henderson, Nevada, 89052, US\nContact Number\n[1-888-568-1315](tel:18885681315) [1-888-568-1315](tel:18885681315)\nWebsite\n[conversive.ai](conversive.ai/) [conversive.ai](conversive.ai/)\nKeywords\nMobile Messaging Customer Relationship Management Zoho Salesforce CRM Marketing Cloud Sales Cloud Service Cloud Enterprise Mobile Communication Center Of Excellence Global SMS connectivity"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9407fd265a65291a8b93baaf1deaeb6e"
+ }
+}

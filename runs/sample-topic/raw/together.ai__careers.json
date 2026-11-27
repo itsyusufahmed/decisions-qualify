@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Together AI",
+  "website": "https://together.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Together AI",
+   "website": "https://together.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:01-05:00",
+ "http_status": 200,
+ "latency_s": 0.633,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.30834031921929655
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.8114489415562166
+   }
+  },
+  "usage": {
+   "input_tokens": 5517,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://aicareeratlas.com/companies/together-ai/",
+    "title": "Together AI jobs: what it hires for · AI Career Atlas",
+    "excerpts": [
+     "AI Career Atlas Index Companies Learning map Open roles Methodology\nFeedback\nSign in\nCompany · AI infrastructure · board on Greenhouse, verified2026-11-24\n\nWhat Together AI hires for\n\nAs of 24 November 2026, Together AI lists 81 open roles; 57% of them are technical, and the largest family is Infra / Hardware (21). Its technical postings most often ask for Kubernetes (74%), and its median posted base pay is $195K–$280K. The November 2026 Index counted 11 more openings than October 2026, among companies measured in both months.\nOpen roles\n81\n+11\nTechnical (AI engineering)\n57%\n46 roles\nPosted base (median range)\n$195K–$280K\n59% publish pay\nBay Area · remote\n75% · 14%\nMedian days open\n99\n\n...\n\nMost recent Together AI postings\n\n* Partner Solutions Architect\nSan Francisco · FDE / Applied · first seen 2026-11-24\n* Forward Deployed Engineer (Applied AI)\nSan Francisco · FDE / Applied · $270K–$300K base · first seen 2026-11-24\n* Program Manager, Compute Delivery\nSan Francisco · Program / Ops · $180K–$220K base · first seen 2026-11-24\n* Assistant Controller\nSan Francisco · G&A · $270K–$330K base · first seen 2026-11-24\n* Head of Sales Enablement\nSan Francisco · GTM · $250K–$280K base · first seen 2026-11-24\n* Senior University Recruiter\nSan Francisco · G&A · $160K–$180K base · first seen 2026-11-24"
+    ]
+   },
+   {
+    "url": "https://entry.fyi/jobs/companies/together-ai",
+    "title": "Jobs at Together AI - entry.fyi",
+    "excerpts": [
+     "1. Jobs\n2. /\n3. Together AI\nT\nTogether AI together.ai\nJobs · For Entry members\n\nJobs at Together AI .\n\nOpen roles from Together AI’s own job board, checked every 6 hours. Browse every title here; read a role and apply with a free Entry account.\nBy team\n* Engineering 28\n* Customer Success 12\n* Marketing 10\n* People 5\n* Finance 4\n* Research 4\n* Sales 4\n* Product 3\n* Infra Strategy 2\n* Legal 2\n* Revenue Operations 2\nBy place\n* San Francisco 52\n* Amsterdam 7\n* London 4\n* Pune or Bangalore, India 3\n* India 2\n* Remote 2\n* Bangalore, India 1\n* New York 1\n* New York, NY 1\n* San Francisco or NYC 1\n* San Francisco, New York City 1\n* Singapore 1\nOpen now 76 open roles at Together AI\nAs of 22 Nov 2026, 12:20 UTC From Together AI’s Greenhouse board Pay Listed on none of its roles\n\nTogether AI’s roles are open to Entry members\n\nEvery title is here. Each role’s description and its application link are inside a free account, along with a shortlist matched to what you want.\nCreate a free account Sign in\n\nOpen roles\n\nNewest first, by the day Entry first found each role on Together AI’s board.\nShowing 25 of 76\n* Technical Support Engineer (Inference) Customer Success\nPune or Bangalore, India Pay not listed\nAdded 20 hours ago\nView role\n* Solutions Architect Customer Success\nNew York, NY Pay not listed\nAdded 20 hours ago\nView role\n* Manager, Solutions Architect Sales\nSan Francisco Pay not listed\nAdded 20 hours ago\nView role\n* Solutions Architect (Inference) Customer Success\nLondon Pay not listed\nAdded 5 days ago\nView role\n* AI Infrastructure System Engineer Engineering\nBangalore, India Pay not listed\nAdded 5 days ago\nView role\n* Senior Digital Marketing Manager Marketing\nSan Francisco Pay not listed\nAdded 6 days ago\nView role"
+    ]
+   },
+   {
+    "url": "https://devhunt.org/jobs/company/together-ai",
+    "title": "Together AI Jobs: 35 Engineering Roles Open | DevHunt",
+    "excerpts": [
+     "* Submit\nJobs / Together AI\nTogether AI careers\n\nTogether AI engineering jobs\n\nTogether AI: Open-model inference and training cloud.35 engineering roles are open right now.\nAll Together AI jobs on its careers board ↗\nAI / ML engineering 26 · Infrastructure / DevOps / SRE 6 · Engineering management 1 · DevRel / docs 1 · Full stack 1\nAll roles AI / ML engineering Full stack Infrastructure / DevOps / SRE DevRel / docs Engineering management Remote only\n35 jobs\n* Forward Deployed Engineer (Applied AI)\nSan Francisco\nAI / ML engineering 23 Nov 2026\n* Engineering Manager, Kubernetes Bare Metal Infrastructure\nSan Francisco\nEngineering management 10 Nov 2026\n* (Senior/Junior AI Inference Reliability Engineer, Compute Infra\nSan Francisco\nAI / ML engineering 27 Oct 2026\n* Technical Writer Intern, Developer Experience (Summer 2027)\nSan Francisco\nDevRel / docs 26 Oct 2026\n* Forward Deployed Engineer, Post-Training\nSan Francisco\nAI / ML engineering 24 Oct 2026\n* (Staff / Senior Staff) AI Inference Reliability Engineer, Compute Infra\nSan Francisco\nAI / ML engineering 20 Oct 2026\n* Staff Software Engineer - AI Compute, Together Cloud\nAmsterdam\nAI / ML engineering 16 Oct 2026\n* Staff Software Engineer - AI Compute, Together Cloud\nSan Francisco\nAI / ML engineering 23 Sep 2026\n* Staff Engineer, Distributed Storage and HPC & AI Infrastructure\nAmsterdam\nAI / ML engineering 11 Sep 2026\n* Senior Software Engineer — Infra Agent Systems\nSan Francisco\nAI / ML engineering 10 Sep 2026\n* Senior Software Engineer — Infra Agent Systems\nAmsterdam\nAI / ML engineering 6 Sep 2026\n* Senior Software Engineer — Infra Agent Systems UK\nLondon\nAI / ML engineering 1 Sep 2026\n* Senior Software Engineer — Infra Agent Systems Remote India\nIndia\nAI / ML engineering 25 Aug 2026\n* Forward Deployed Engineer (Inference & Post-Training) - Mandarin Speaking\nSingapore\nAI / ML engineering 4 Aug 2026\n* Research Engineer, Large-Scale Training\nSan Francisco\nAI / ML engineering 30 Jul 2026\n* Senior Product Engineer, Fullstack\nSan Francisco\nFull stack 27 Jul 2026\n* [Junior / Senior / Staff] Software Engineer, Inference / Compute Infrastructure Engineering\nSan Francisco\nAI / ML engineering 16 Jul 2026\n* AI Infrastructure System Engineer\nBangalore, India\nAI / ML engineering 13 Jul 2026\n* Staff Platform Infrastructure Engineer\nSan Francisco\nInfrastructure / DevOps / SRE 10 Jul 2026\n* Senior Network Engineer\nSan Francisco\nInfrastructure / DevOps / SRE 7 Jul 2026\n* Staff Engineer, Distributed Storage & AI Infrastructure\nSan Francisco\nAI / ML engineering 4 Jun 2026\n* AI Infrastructure Systems Engineer\nSan Francisco\nAI / ML engineering 15 May 2026\n* Forward Deployed Engineer, Strategic Inference\nSan Francisco\nAI / ML engineering 7 May 2026\n\n...\n\n* AI Infrastructure Systems Engineer\nAmsterdam\nAI / ML engineering 28 Apr 2025\n* Machine Learning Engineer - Inference\nSan Francisco\nAI / ML engineering 6 Jun 2024\n* Systems Research Engineer, GPU Programming\nSan Francisco\nAI / ML engineering 16 Jan 2024\nFrom the public job boards of 100 companies (Greenhouse, Lever and Ashby), refreshed every 6 hours; last refresh 2026-11-23 20:46 UTC. Apply links go to each company’s own posting.\n\nFAQ\n\nIs Together AI hiring engineers? +\nYes: 35 engineering roles are open on Together AI’s job board, mostly ai / ml engineering (26), infrastructure / devops / sre (6), engineering management (1). Does Together AI hire remote developers? +\nNone of its open engineering roles are listed as remote right now. How do I apply to Together AI? +\nOpen a job below; it links to the posting on Together AI’s own careers site, where you apply. This list is read from that board every 6 hours."
+    ]
+   },
+   {
+    "url": "https://fable12.com/companies/together-ai",
+    "title": "Together AI jobs · fable12",
+    "excerpts": [
+     "fable 12\nJobs Companies Market How we know Blog\nTheme: follows your system\n← Companies\n\nTogether AI\n\nAI · board hosted on Greenhouse · Snapshot: 22 Nov 2026, 00:41 UTC\n76 Open listings\n100d Median age\n2y 10m Longest open\n4 Listings in the last 7 days\n\nOpen roles, newest first\n\nAll 76 listings →\n* <1d\nManager, Solutions Architect\nSales · San Francisco\nDates & source\nTogether AI (Greenhouse). Reported publication: 21 November 2026. First observed 21 November 2026; last seen listed 22 November 2026.\nApply ↗ Manager, Solutions Architect at Together AI — opens Together AI’s own board\n\n...\n\n* 6mo\nSenior Technical Recruiter, AI/ML Research\nPeople · San Francisco\nDates & source\nTogether AI (Greenhouse). Reported publication: 28 May 2026. First observed 18 August 2026; last seen listed 22 November 2026.\nApply ↗ Senior Technical Recruiter, AI/ML Research at Together AI — opens Together AI’s own board\n* 6mo\nAI Infrastructure Systems Engineer\nEngineering · San Francisco · +1 more listing · oldest listing: 572 days\nDates & source\nTogether AI (Greenhouse). Reported publication: 15 May 2026. First observed 18 August 2026; last seen listed 22 November 2026.\nApply ↗ AI Infrastructure Systems Engineer at Together AI — opens Together AI’s own board\n\n...\n\n* 378d\nSenior Software Engineer, Observability\nEngineering · San Francisco\nDates & source\nTogether AI (Greenhouse). Reported publication: 8 November 2025. First observed 18 August 2026; last seen listed 22 November 2026.\nApply ↗ Senior Software Engineer, Observability at Together AI — opens Together AI’s own board\n* 382d\nSales Development Engineer\nRevenue Operations · San Francisco\nDates & source\nTogether AI (Greenhouse). Reported publication: 4 November 2025. First observed 2 September 2026; last seen listed 22 November 2026.\nApply ↗ Sales Development Engineer at Together AI — opens Together AI’s own board"
+    ]
+   },
+   {
+    "url": "https://jobs.generalcatalyst.com/companies/together-ai-2/jobs/100519944-manager-solutions-architect",
+    "title": "Manager, Solutions Architect @ Together AI | General Catalyst Job Board",
+    "excerpts": [
+     "Manager, Solutions Architect\n\nTogether AI\nTogether AI\nIT·Full-time\nSan Francisco, CA, USA\nUSD 300k-325k / year + Equity\nPostedon Nov 22, 2026\nApply now\n\nAbout the role\n\nAs Manager of Solutions Architecture at Together AI, you will lead the team of Solutions Architects who help our customers build and scale Generative AI applications on open-source models. You will hire, develop and coach a team of deeply technical, customer-facing engineers while staying hands-on with the most complex deals and deployments.\n\n...\n\nWhen a deal or deployment gets hard, you roll up your sleeves: engaging alongside your team on POCs, tuning performance, bringing in our researchers on custom inference systems and post-training work, and debugging next to your engineers.\n\nResponsibilities\n\n* Hire, onboard and develop a high-performing team of Solutions Architects, building a culture of technical excellence, ownership and customer obsession\n* Align team members to accounts and opportunities, balancing strategic customers, POCs and new business\n\n...\n\nRequirements\n\n* 8+ years in customer-facing technical roles, including 4+ years in pre-sales and 2+ years managing pre-sales or field engineering teams\n* Track record of hiring strong engineers and helping them advance in their careers\n* Proven success partnering with Sales to close digital native and AI-native deals\n* Hands-on builder who is comfortable working in python and leveraging/building AI agents to get work done."
+    ]
+   },
+   {
+    "url": "https://jobs.generalcatalyst.com/companies/together-ai-2/jobs/100519945-solutions-architect",
+    "title": "Solutions Architect @ Together AI | General Catalyst Job Board",
+    "excerpts": [
+     "Solutions Architect\n\nTogether AI\nTogether AI\nIT·Full-time\nNew York, NY, USA\nUSD 250k-300k / year + Equity\nPostedon Nov 22, 2026\nApply now\n\nAbout the Role\n\nAs a Solutions Architect at Together AI, you will work with customers and prospects to create business value through Generative AI applications. Solutions Architects at Together are trusted advisors to our customers that evaluate, identify and demonstrate how Together can solve their AI needs. As key contributors to our sales organization, Solution Engineers add tremendous value to the customer journey and directly impact company growth and revenue. This is an exciting opportunity for a deeply technical professional passionate about AI and customer success to make a significant impact in a fast-paced, innovative environment.\n\nResponsibilities"
+    ]
+   },
+   {
+    "url": "https://www.remoet.dev/listings/together",
+    "title": "Together AI Careers: Open Jobs & Tech Stack | remoet.dev",
+    "excerpts": [
+     "* Technical Support Engineer (Inference) Together AI · Pune, Bangalore · Remote (Restricted)\n* Solutions Architect Together AI · New York, NY · Hybrid · $250,000 - $300,000/year\n* Manager, Solutions Architect Together AI · San Francisco · Hybrid · $300,000 - $325,000/year\n* AI Infrastructure System Engineer Together AI · Bangalore · Remote (Restricted)\n* Lead Product Designer Together AI · San Francisco · On-site · $200,000 - $240,000/year\n* Infrastructure Security Lead Together AI · San Francisco · On-site · $200,000 - $300,000/year\n* Solutions Architect (Inference) Together AI · London · On-site\n\n...\n\n* Senior Software Engineer — Infra Agent Systems Remote India Together AI · India · Remote (Restricted)\nNext Page 1 of 5\n\nTogether AI hiring facts\n\nHow many open roles does Together AI have?\n\n45 open roles on file.\n\nHow long have Together AI's open roles been listed?\n\nA median of 132 days so far, across the 44 whose start we know, counted from each posting date, and from the repost for a role back after more than 30 days off.\n\nWhat does Together AI pay?\n\n34 of the 45 roles we publish state pay. As posted, in the employer's currency: $160,000 to $350,000 a year (12 roles) and from $41.00 an hour (1 role).\n\nWhere does Together AI hire?\n\nOf 45 open roles: 6 remote within set regions, 17 hybrid, 22 on-site. Places named most: United States (33), India (6), Netherlands (6), United Kingdom (2).\nUpdated November 24, 2026.\n\nHiring activity\n\nNew roles, 30 days 5\nNew roles, 90 days 33\nClosed, 90 days 39\nNew roles Closed\n21\nJul July 2026: 9 new, 12 closed\nAug August 2026: 12 new, 5 closed\nSep September 2026: 16 new, 6 closed\nOct October 2026: 13 new, 12 closed\nNov November 2026 so far: 3 new, 21 closed\n\nPay\n\nAll levels n = 34\n$160K to$300K typical (p25-p75),$200K to $280K median\nMid n = 14\n$160K to$293.8K typical (p25-p75),$200K to $280K median\nSenior n = 18\n$167.5K to$300K typical (p25-p75),$200K to $280K median"
+    ]
+   },
+   {
+    "url": "https://remoteboard.com/companies/together-ai",
+    "title": "Together AI Remote Jobs and Open Roles | RemoteBoard",
+    "excerpts": [
+     "5. Together AI\nTA\n\nTogether AI remote jobs\n\ntogether.ai\nTogether AI is hiring for 10 fully remote roles on RemoteBoard. Listings come from the company's own career board and refresh every hour.\n\nOpen remote roles 10\n\n* T Strategic Account Executive Inference India Together AI · Sales APAC · UTC+5.5 · Machine Learning · Salesforce APAC Shift not stated 1w\n* T Sr. Field Marketing & Community Manager Together AI · Marketing US · UTC-10 to UTC-5 · Salesforce States not stated Shift not stated $190k to $225k 2w\n* T Senior Software Engineer - Infra Agent Systems Remote India Together AI · Developer APAC · UTC+5.5 · Python · TypeScript · Rust APAC Shift not stated 2mos\n* T Forward Deployed Engineer (Inference & Post-Training) - Mandarin Speaking Together AI · Developer APAC · UTC+8 · Python · LLMs · Salesforce APAC Shift not stated 3mos\n* T Technical Support Engineer (GPU Clusters) - US Weekends Together AI · Customer Service US · UTC-10 to UTC-5 · Node.js · Swift · Kubernetes States not stated Shift not stated $160k to $230k 3mos\n* T AI Infrastructure System Engineer Together AI · DevOps APAC · UTC+5.5 · Python · Rust · Kubernetes APAC Shift not stated 4mos\n* T Technical Support Engineer (Inference) - India Weekends Together AI · Customer Service APAC · UTC+5.5 · Python · JavaScript · TypeScript APAC Shift not stated 8mos"
+    ]
+   },
+   {
+    "url": "https://artificialintelligencejobs.co/jobs/together-ai-strategic-account-executive-inference-emea-ca826457",
+    "title": "Strategic Account Executive Inference EMEA at Together AI | Artificial Intelligence Jobs",
+    "excerpts": [
+     "Strategic Account Executive Inference EMEA\n\nTogether AI logo Together AI · London\nNo salary listed. Estimated from 911 salary-disclosed Sales & GTM roles on this board: $162K–$280K (interquartile range; estimate, not the employer's figure).\nApply at Together AI Find your warm intro on LinkedIn\nAbout the role\n\nAbout the Role\n\nWe’re hiring a Strategic Account Executive (Inference) to own a portfolio of high-priority AI-native and enterprise accounts selling\nYou’ll be responsible for generating pipeline, closing new business, and expanding customers across Together’s platform. You’ll work with technical teams, business leaders, and executives to understand their AI strategy and identify where Together can support production workloads, and also partner closely with Solutions, Engineering, and Research to run POC evaluations and move customers from initial use cases to broader deployments.\nThis role requires experience managing complex sales cycles, technical fluency, and a track record of building pipeline and closing large deals.\n\nResponsibilities\n\n* Close deals and drive revenue: own the full sales cycle for strategic AI-native and enterprise accounts, from prospecting through close and expansion.\n* Manage and prioritize across multiple complex sales cycles simultaneously. Be able to keep scope defined, while also being flexible in dealing with new challenges and priorities.\n* Generate a strong pipeline, identifying high value customer segments/use cases and strategically positioning Together’s offerings.\n* Partner with Solutions Architecture, Research, and Engineering to design solutions/POCs and prove value across inference and post-training engagements.\n* Inform product needs by conveying customer needs, using these insights to enhance Together’s offering and market positioning.\n* Help improve Together’s sales process, positioning, and overall best practices."
+    ]
+   },
+   {
+    "url": "https://jobs-radar.com/en/job/forward-deployed-engineer-applied-ai-at-together-ai-470d00",
+    "title": "Forward Deployed Engineer (Applied AI) at Together AI · San Francisco · JobsRadar",
+    "excerpts": [
+     "Jobs › Companies › Together AI › Forward Deployed Engineer (Applied AI)\nTA\nTogether AI\nView company page on JobsRadar\n\nForward Deployed Engineer (Applied AI) at Together AI · San Francisco\n\n⚡ Apply early\nApply early\nPosted 47m ago · be among the first\nWorkplace type Onsite\nEmployment type Full-time\nSkills Python · LLM\nLocation San Francisco\nOffices San Francisco\nTeam Customer Success\nPosted Nov 23, 2026 · updated 47m ago\nShare\nReport a problem\nWhat's wrong with this job?\nWorkplace type is wrong Employment type is wrong Skills are wrong Job is closed or the apply link is broken Spam or scam\n\nAbout this Forward Deployed Engineer (Applied AI) role at Together AI\n\nTogether AI · Onsite · San Francisco\n\nAbout the role\n\n...\n\nYou’ll turn what you learn on each deployment into reusable playbooks, tooling, reference architectures and product feedback so each new deployment is faster and needs less manual work than the last.\nYou’ll work across teams constantly. You’ll work alongside Solutions Architects, Sales, Engineering, Product, and Research.\nAs one of the early members on this team, you’ll also help define how the function runs, including its playbooks, tooling and hiring. Your work will directly affect customer retention, platform adoption and company growth.\n\nResponsibilities\n\n...\n\nRequirements\n\n* Experience: 4+ years in a technical, customer-facing engineering role such as forward deployed engineering, solutions engineering, applied AI engineering or ML infrastructure, ideally at a fast-growing company. You can own these accounts from day one.\n* Agent Design: You’ve built agents with tool use and run them in production, and you can tell which harness or framework fits a given workload."
+    ]
+   }
+  ],
+  "decision_id": "decisions_9e80be18f41654e2ccaefe6688b2c9a9"
+ }
+}

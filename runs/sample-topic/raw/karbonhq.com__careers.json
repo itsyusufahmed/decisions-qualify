@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Karbon",
+  "website": "https://karbonhq.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Karbon",
+   "website": "https://karbonhq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.548,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8268715844955057
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.5124864837292216
+   }
+  },
+  "usage": {
+   "input_tokens": 3064,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/karbon",
+    "title": "Karbon careers: 7 open roles, 71% remote | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Karbon\nKarbon\n\nKarbon careers\n\nOfficial careers page: job-boards.greenhouse.io/karbon ↗\nKarbon is hiring: 7 open roles as of November 21, 2026, 71% remote, 71% of them mid level. The roles ask most for outbound sales, Salesforce and observability.\n7 open roles · updated 21 Nov 2026\nSales & business development 2 open\nAccount Executive, SMB Remote Account Executive - Mid Market Remote\nSoftware engineering 2 open\n\n...\n\nData engineering 1 open\nEngineering Manager, Data & Analytics Sydney\nSales & business development 2 Software engineering 2 Finance & accounting 2 Data engineering 1\n\n...\n\nHeadcount\n201-500\nRemote roles\n71%\nOpen roles Remote jobs FAQ\n7 open\n\nOpen roles at Karbon\n\nChecked on Karbon’s careers page Nov 21, 2026"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/karbon/",
+    "title": "Karbon Careers: 6 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Karbon\nCompany\nK\n\nJobs at Karbon\n\nKarbon has 6 open roles right now, 6 of them remote. Most are in Sales & Business Development, Finance & Trading and Operations. Every role here is read from Karbon’s own careers page and was checked on Nov 22.\nFollow Karbon Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Karbon publishes these jobs on job-boards.greenhouse.io (its hiring system, Greenhouse). Every job below opens its posting there; you apply on that site.\nOpen roles 6\nRemote 6\n\n...\n\nHow many jobs at Karbon are open right now? There are 6 open jobs at Karbon on Jobs Every Hour as of Nov 22, 2026. 1 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Karbon hiring right now? Yes: 6 open jobs on its own careers page as of Nov 22, 2026; 1 were added in the last seven days and 3 closed."
+    ]
+   },
+   {
+    "url": "https://jobiba.com/company/karbon-careers",
+    "title": "Karbon careers and jobs",
+    "excerpts": [
+     "Karbon careers and jobs\n\nKarbon is hiring: 8 open jobs on Jobiba as of 22 November 2026, including 3 in the United Kingdom and 3 in Australia.\nAs of: 22 November 2026 · Source: live jobs on Jobiba · Page: https://jobiba.com/company/karbon-careers\n\nIn short\n\n* Karbon has 8 live jobs on Jobiba as of 22 November 2026.\n* Of these, 3 are in the United Kingdom, 3 in Australia and 2 in the Philippines.\n* Jobiba picked up 14 new postings from Karbon in the last 30 days.\n* The most posted roles are Account Executive, Engineering Manager and Accountant.\n* 75% of the live jobs are remote.\n\nCompany facts\n\n* Live jobs on Jobiba: 8\n* Hiring in: 3 countries\n* Remote jobs: 75%\n* Website: karbonhq.com\n\nNewest open jobs\n\n1. Account Executive - Mid Market (Evergreen) — United Kingdom · added 14 November 2026\n2."
+    ]
+   },
+   {
+    "url": "https://careers.fiveelms.com/companies/karbon/jobs/100456368-senior-manager-revenue-operations-systems",
+    "title": "Senior Manager, Revenue Operations Systems @ Karbon | Five Elms Capital Job Board",
+    "excerpts": [
+     "Explore job openings in our portfolio.\n\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSenior Manager, Revenue Operations Systems\n\nKarbon\nKarbon\nOperations\nPhilippines · Remote\nPostedon Nov 21, 2026\nApply now\nAbout Karbon\nKarbon is the global leader in AI-powered practice management software for accounting firms.\n\n...\n\n* Own the sales technology stack, including sales engagement, conversation intelligence, data enrichment, and quoting tools, along with the integrations that connect them to Salesforce.\n\n...\n\nConnect symptoms to root causes across systems, and frame findings in terms of revenue impact and a proposed action\n\nTeam Leadership & Workload Management\n\n* Lead and develop a team of three Revenue Operations Analysts: two focused on Salesforce and connected tools, and one supporting the Customer organization (customer success, service delivery, and support).\n\n...\n\nTranslate their questions into the systems and data changes that answer them, and communicate in business terms\n* Own the roadmap for Salesforce and the sales technology stack, and sequence it against the GTM plan. Present priorities and progress to GTM leadership monthly"
+    ]
+   },
+   {
+    "url": "https://scoutify.com/companies/karbon-digital/",
+    "title": "Karbon Digital Careers: 10 Open Jobs (Nov 2026) | Scoutify",
+    "excerpts": [
+     "GET 3 FREE APPLICATIONS Or browse every Karbon Digital job on Scoutify karbondigital.com\nPosted (90d) 10\n1. Home\n2. /\n3. Companies\n4. /\n5. Karbon Digital\n[01] HIRING NOW\n\nSee Karbon Digital's current openings.\n\nWe update these listings as we find new roles and learn that others have closed.\nOpen roles\n10\nPosted (90d)\n10\nPosted range\n—\nRoles with the most current openings\nMachine Learning Engineer\n2 roles\nSales\n2 roles\nAccount Executive\n1 role\nAI / LLM Engineer\n1 role\nAI / ML Research\n1 role\n[02] OPEN ROLES\n\nApply to Karbon Digital now.\n\nLive roles pulled from Karbon Digital's career page. Open one to see the full description, location, and pay, then apply on Karbon Digital's site.\nType\nAll full-time internship\nWork mode\nRemote\n10 open roles"
+    ]
+   },
+   {
+    "url": "https://careers.fiveelms.com/companies/karbon/jobs/99815601-account-executive-mid-market-evergreen",
+    "title": "Account Executive - Mid Market (Evergreen) @ Karbon | Five Elms Capital Job Board",
+    "excerpts": [
+     "Explore job openings in our portfolio.\n\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nAccount Executive - Mid Market (Evergreen)\n\nKarbon\nKarbon\nSales & Business Development\nUnited Kingdom · Remote\nGBP 130k-130k / year\nPostedon Nov 14, 2026\nApply now\nAbout Karbon\nKarbon is the global leader in AI-powered practice management software for accounting firms. We provide an award-winning cloud platform that helps tens of thousands of accounting professionals work more efficiently and collaboratively every day.\n\n...\n\nAre you a sales professional looking for an opportunity to make an impact in a rapidly growing, award winning and well-funded SaaS business that is disrupting a multibillion-dollar industry?\nWe are always looking to connect with top-performing, self-starter sales executives who have the experience and drive to manage all aspects of the sales cycle — from prospecting and lead qualification to demand creation and closing new business."
+    ]
+   },
+   {
+    "url": "https://jobrango.com/company/karbon",
+    "title": "Karbon jobs: 5 open roles | Jobrango",
+    "excerpts": [
+     "Jobrango\nSearch jobs Jobs by city Companies Salary calculator Learn\nJobrango › Companies › Karbon\n\nKarbon jobs\n\n5 open roles listed on Karbon's own careers site, checked by Jobrango every hour. Hiring in Remote.\n5 open roles\n2 new this week\n6 closed in the last 30 days\n22 days a role typically stays open\nFrom Karbon's own applicant tracking system. \"Closed\" means the employer took the posting down; it does not say whether the role was filled.\nFollow Karbon for new roles Filter and match these jobs\n\nOpen roles at Karbon\n\n1. Senior Manager, Revenue Operations Systems Remote, Philippines · 2d ago\n2. Account Executive - Mid Market Remote, United Kingdom · 4d ago\n3. Account Executive, SMB Remote, United Kingdom · 9d ago\n4. Billing Analyst Remote, Philippines · 19d ago\n5. Senior Staff Accountant Remote, Philippines · 24d ago\n\nPreparing for an interview at Karbon\n\nSkills named most often across 5 of their live postings:"
+    ]
+   },
+   {
+    "url": "https://careers.fiveelms.com/companies/karbon/jobs/94873901-ai-operations-lead",
+    "title": "AI Operations Lead @ Karbon | Five Elms Capital Job Board",
+    "excerpts": [
+     "Explore job openings in our portfolio.\n\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nAI Operations Lead\n\nKarbon\nKarbon\nSoftware Engineering, Operations, Data Science\nUnited States · Remote\nUSD 180k-190k / year + Equity\nPostedon Sep 26, 2026\nApply now\nAbout Karbon\nKarbon is the global leader in AI-powered practice management software for accounting firms. We provide an award-winning cloud platform that helps tens of thousands of accounting professionals work more efficiently and collaboratively every day.\n\n...\n\n* Ship internal automations and agents that remove repeated manual work across Sales, CS, Implementation, Support, and Operations.\n\n...\n\nPartner with Finance on budget accountability.\n* Run the AI champions program. Fourteen department champions, organized into pods, own peer enablement and skill submissions within their teams."
+    ]
+   },
+   {
+    "url": "https://www.remoet.dev/listings/karbon",
+    "title": "Karbon Careers: Open Jobs & Tech Stack | remoet.dev",
+    "excerpts": [
+     "remoet .dev Jobs Companies MCP Market Blog\n2\n\nKarbon careers\n\nAccounting practice management platform with workflow automation, client engagement, billing, and AI Agents for accounting firms.\n\n...\n\nOpen roles at Karbon\n\n* Senior Manager, Revenue Operations Systems Karbon · Philippines · Remote (Restricted)\n* Engineering Manager, Data & Analytics Karbon · Sydney · Hybrid\n* Engineering Manager, Engagement to Payments Karbon · Sydney · Hybrid\n\nKarbon hiring facts\n\nHow many open roles does Karbon have?\n\n3 open roles on file.\n\nHow long have Karbon's open roles been listed?\n\nA median of 39 days so far, across all 3, counted from each posting date, and from the repost for a role back after more than 30 days off.\n\n...\n\nOf 3 open roles: 1 remote within set regions, 2 hybrid. Places named most: Australia (2), Philippines (1).\nUpdated November 24, 2026.\n\nHiring activity\n\nNew roles, 30 days 1\nNew roles, 90 days 6\nClosed, 90 days 14"
+    ]
+   },
+   {
+    "url": "https://karbondigital.zohorecruit.ca/jobs/Careers",
+    "title": "Open Jobs Opportunities at Karbon Digital  - Global Technology & Applied Research Corporation",
+    "excerpts": [
+     "Start your journey with us by applying to the below available roles and someone from our team will get in touch on the next steps. Apply Forward.\nView All Open Opportunities\nFilters\n\nSmart Filters\n\nJob Type\n\nContract (1)\nFull time (5)\nPermanent (1)\nTemporary (3)\n\nIndustry\n\nAccounting (1)\nEngineering (1)\nHuman Resources (1)\nTechnology (7)\n\nCity\n\nToronto (10)\n\nCountry\n\nCanada (10)\nApply Filters\n\nJoin us\n\nCurrent Openings\n×\nFilters\nWhat\nWhere\nSearch\nLoading...\n\nProduct Management Intern\n\nToronto, Ontario, Canada\nKey Responsibilities Product Planning & Development Assist in defining product vision, strategy, and roadmaps for AI-driven applications Conduct marke...\n\n...\n\nAccount Executive - Enterprise Sales\n\nToronto, Ontario, Canada\nRole Overview As an Enterprise Sales Account Executive, you will be responsible for winning new enterprise customers directly across multiple industri..."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8f6e311638237a45f2f163be5f2e1d64"
+ }
+}

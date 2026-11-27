@@ -1,0 +1,96 @@
+{
+ "company": {
+  "name": "Gushwork",
+  "website": "https://gushwork.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Gushwork",
+   "website": "https://gushwork.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.422,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9982424976132167
+   }
+  },
+  "usage": {
+   "input_tokens": 1978,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.gushwork.ai/pricing",
+    "title": "Pricing | Get Inbound Leads from AI Search - Gushwork",
+    "excerpts": [
+     "<Source Equipment><Fraxtional><Respect Manufacturing><Softrol><Sedona><Powell Systems><Narco><ePortID><MD Plastics><Fannon Products><Sedona Technologies>\nPricing starts at\n\n$900 /month\n\nBilled monthly. Cancel anytime.\n* Done-for-you setup. Everything from onboarding to launch.\n* Pages go live in days, not months.\n* All Gushwork Agents. Every plan includes the full system. Book a demo\n\nFeatures you get with every plan\n\n* \n\nAI Feed\n\n100+ high-quality pages published in 6 months.\n* \n\nSpam protection\n\nJunk gets filtered before it reaches your team.\n*\n\n...\n\n$900 is the starting point, with every agent and feature switched on. The plan includes setup, page creation, optimization, tracking, and support to help your business generate qualified inbound leads.\n\nWhat changes the final price?\n\nFinal pricing depends on how many pages you want published, how fast you want to grow, and how much paid support you add."
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/pricing?sa=X&ved=2ahUKEwjzjOOezNmNAxV10AIHHdO6JJcQwgUoAnoECBAQDw",
+    "title": "Pricing | Gushwork",
+    "excerpts": [
+     "£999 /m\nBook a Call\nFree consultation. No sales pitch.\nWhat’s Included\n15 content pages created including blogs, service pages, backlinks\nIncludes Keyword Research, Content Strategy, Performance Tracking\n\n...\n\nNo sales pitch.\nWhat’s Included\n25 content pages created including blogs, service pages, backlinks\nIncludes Keyword Research, Content Strategy, Performance Tracking\n2 x Content Writers\n\nPro\n\n...\n\nIncludes Keyword Research, Content Strategy, Performance Tracking\n3 x Content Writers\nNeed help in deciding?\nTake a Short Quiz\nView All Plan Features Hide All Plan Features\nFeatures\nStarter\nGrowth\nPro\nPages created per month\n15\n25\n50\nPlans available\n3 months\n3, 6 and 12 months\n3, 6 and 12 months\nTime to impact\nSlow\nFast\nFastest\nIdeal for\nBusinesses exploring SEO for the first time and wanting to test the waters without a major commitment."
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/service/enterprise-search-engine-optimization-marketing-company",
+    "title": "Enterprise SEO Services for Modern Search Marketing",
+    "excerpts": [
+     "page creation, and outcome-focused analytics to help modern teams grow without expanding headcount.\nBook a Demo\n<Enterprise SEO strategy dashboard>\n\nOur Enterprise SEO Services\n\n...\n\nGushwork identifies keyword gaps, buyer-intent opportunities, market priorities, and competitive patterns across Google and AI search. This creates a roadmap focused on scalable visibility, not isolated pages or disconnected SEO tasks.\n\nBuild Scalable Content Assets\n\nThe system turns research into structured landing pages, articles, regional pages, and contextual assets.\n\n...\n\n4.9/5Rated by 100+ consulting professionals\n$800+Monthly pricing designed to lower SEO costs\n3+ RegionsServing clients across the USA and India\n\n...\n\nGushwork offers affordable pricing starting at $800 per month, while traditional SEO agencies often range from $5,000 to $20,000 monthly. The right investment should include strategy, content, publishing, authority building, analytics, and ongoing optimization."
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/service/inbound-marketing-pricing",
+    "title": "Inbound Marketing Pricing Plans for B2B SMBs",
+    "excerpts": [
+     "description: Compare inbound marketing pricing plans for B2B SMBs with Gushwork's AI-powered SEO, AEO, content publishing, lead capture, analytics, and paid boost options today.\n\nInbound Marketing Pricing Plans for B2B SMBs\n\nChoose an inbound marketing plan built for lean B2B SMB teams that need qualified pipeline without hiring a full marketing department.\n\n...\n\nBook a Demo\n<B2B team comparing inbound marketing pricing plans>\n\nOur Inbound Marketing Services\n\n...\n\nContent Publishing\n\nHands-free research, content generation, and publishing directly into an AI-first CMS, replacing the scattered tools and part-time support many SMBs depend on.\n\n...\n\nWhat is included in Gushwork's inbound marketing plans?"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/pricing-test",
+    "title": "Pricing Test",
+    "excerpts": [
+     "$999 $799 /mo\n25 blogs per month\n1 x SEO Manager\n2 x Human Writers\nGet Started →\nPro\nIdeal for businesses looking to dominate their market.\n$1999 $1599 /mo\n50 blogs per month\n1 x SEO Manager\n3 x Human Writers\nGet Started →\nNeed help in deciding? Take a short quiz +1 (740) 764 7759\n\nWhat else do you get with every plan?\n\nGet Started →\nContent Strategy & Keyword Planning\n\n...\n\nHere’s a detailed comparison between Gushwork vs Others.\nIn House Teams\nTraditional Agencies\nFreelancers\n\nItems\n\nIn House Teams [USA]\n\nIn House Teams [India]\n\nGushwork\n\nContent Writer\n\n$25/hr\n\nINR 50,000/m\n\nIncluded in plan\n\nSEO Manager\n\n$36/hr\n\nINR 85,000/m\n\nIncluded in plan\n\n...\n\n$22/hr\n\nINR 25,000/m\n\nIncluded in plan\n\nNo of blogs\n\n8 blogs per month\n\n8 blogs per month\n\n25 blogs per month\n\nSoftware Subscriptions\n\n$200/m\n\n$200/m\n\nIncluded in plan\n\nNo of Content Writers\n\n3\n\n-"
+    ]
+   },
+   {
+    "url": "https://stack99.com/2026/11/10/gushwork-features-what-each-agent-does/",
+    "title": "Gushwork Features: What Each Agent Does - Stack99",
+    "excerpts": [
+     "Pricing starts at $900 a month, billed monthly, with no feature tiering to decide between.\nDisclosure: Stack99 earns a commission if you buy through links on this page.\n\n...\n\nGushwork removes that exercise. Its pricing page states that every plan includes the full system, and the only published figure is a starting price of $900 a month billed monthly, cancel anytime.\n\n...\n\nGushwork pricing page showing $900 a month billed monthly One published price, and the full agent suite on every plan. Gushwork Features: What Each Agent Does\nCaptured from Gushwork’s pricing page on 5 November 2026. Unlike most vendors, there is no billing toggle or feature ladder, so the only variable the public page shows is where you land above the floor.\n\n...\n\nGushwork states that every plan includes the full system, so the agent suite does not vary by tier. Pricing starts at $900 a month and is billed monthly.\n\nHow many pages does Gushwork publish?"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/service/digital-agency-usa",
+    "title": "Digital Agency USA for B2B SMB Growth",
+    "excerpts": [
+     "Capture and Route Qualified Leads\n\nWebsite optimization, trust-building pages, forms, and automated follow-up workflows help prevent high-intent inquiries from going cold.\n\n...\n\n$800+/moAffordable starting pricing compared with traditional SEO agencies.\n100+ PagesLocalized and regional landing pages built for buyer intent.\n\n...\n\nSEO, AEO, publishing, paid boost, conversion, and analytics run through one platform.\n\nCost Efficient\n\nAffordable plans start at $800 per month, reducing reliance on expensive traditional agencies.\n\n...\n\nHow much does Gushwork’s digital agency service cost?\n\nGushwork pricing starts at $800 per month, according to the company’s stated positioning, compared with typical SEO agency costs of $5,000 to $20,000 per month. The exact plan depends on the scope of work, such as SEO, AEO, localized page creation, content publishing, lead generation, analytics, or the full AI growth system."
+    ]
+   }
+  ],
+  "decision_id": "decisions_5af831dde7fa7424d571730cce043a24"
+ }
+}

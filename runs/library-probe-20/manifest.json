@@ -1,0 +1,963 @@
+{
+ "icp": {
+  "name": "library-probe",
+  "description": "Every criterion in the library asked once per company, as a gate (choice with unknown) or, for scales, a soft score, to measure abstention and refusals.",
+  "floor": 0.8,
+  "params": {
+   "since": "2025-05-10",
+   "industry": "healthcare",
+   "tool": "Salesforce",
+   "country": "United States"
+  },
+  "state": {},
+  "use_after_date": true,
+  "location": null,
+  "layout": "topic",
+  "soft_predicate_as": "noul",
+  "trigger_as": "noul",
+  "gates": [
+   {
+    "role": "gate",
+    "criterion": "hq_country",
+    "id": "hq_country",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "united_states"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "employee_band",
+    "id": "employee_band",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "1_50"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "company_type",
+    "id": "company_type",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "independent_private"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "funding_stage",
+    "id": "funding_stage",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "none_or_bootstrapped"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "primary_offering",
+    "id": "primary_offering",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "software"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "raised_since",
+    "id": "raised_since",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "independent_operating",
+    "id": "independent_operating",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "hiring_sales_now",
+    "id": "hiring_sales_now",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "hiring_ai_ml_now",
+    "id": "hiring_ai_ml_now",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "hiring_engineers_now",
+    "id": "hiring_engineers_now",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "hiring_in_country_now",
+    "id": "hiring_in_country_now",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "states_soc2",
+    "id": "states_soc2",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "states_iso27001",
+    "id": "states_iso27001",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "states_hipaa",
+    "id": "states_hipaa",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_trust_center",
+    "id": "has_trust_center",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "public_pricing",
+    "id": "public_pricing",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_free_tier_or_trial",
+    "id": "has_free_tier_or_trial",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_enterprise_plan",
+    "id": "has_enterprise_plan",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_public_api",
+    "id": "has_public_api",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_public_docs",
+    "id": "has_public_docs",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "lists_integration_with",
+    "id": "lists_integration_with",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "sells_to_industry",
+    "id": "sells_to_industry",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "names_customers_publicly",
+    "id": "names_customers_publicly",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "names_enterprise_customers",
+    "id": "names_enterprise_customers",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "offers_self_hosted",
+    "id": "offers_self_hosted",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_partner_program",
+    "id": "has_partner_program",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_mobile_app",
+    "id": "has_mobile_app",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "names_model_provider",
+    "id": "names_model_provider",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "launched_since",
+    "id": "launched_since",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "leadership_change_since",
+    "id": "leadership_change_since",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   },
+   {
+    "role": "gate",
+    "criterion": "has_engineering_blog",
+    "id": "has_engineering_blog",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "accept": [
+     "yes"
+    ]
+   }
+  ],
+  "triggers": [],
+  "soft": [
+   {
+    "role": "soft",
+    "criterion": "pricing_transparency",
+    "id": "pricing_transparency",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "weight": 1.0
+   },
+   {
+    "role": "soft",
+    "criterion": "ai_centrality",
+    "id": "ai_centrality",
+    "params": {
+     "since": "2025-05-10",
+     "industry": "healthcare",
+     "tool": "Salesforce",
+     "country": "United States",
+     "today": "2026-11-25"
+    },
+    "weight": 1.0
+   }
+  ]
+ },
+ "icp_file": "icps/library_probe.yaml",
+ "library_file": "criteria/library.yaml",
+ "companies_file": "sample/companies.csv",
+ "run_date": "2026-11-25",
+ "groups": [
+  {
+   "id": "firmographics",
+   "advanced_settings": null,
+   "questions": {
+    "hq_country": {
+     "type": "choice",
+     "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "united_states": "Headquarters in the United States.",
+      "canada": "Headquarters in Canada.",
+      "united_kingdom": "Headquarters in the United Kingdom.",
+      "germany": "Headquarters in Germany.",
+      "france": "Headquarters in France.",
+      "netherlands": "Headquarters in the Netherlands.",
+      "israel": "Headquarters in Israel.",
+      "india": "Headquarters in India.",
+      "australia": "Headquarters in Australia.",
+      "singapore": "Headquarters in Singapore.",
+      "other": "Headquarters in a country not listed above.",
+      "unknown": "The evidence does not establish the headquarters country."
+     }
+    },
+    "employee_band": {
+     "type": "choice",
+     "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "1_50": "1 to 50 employees.",
+      "51_200": "51 to 200 employees.",
+      "201_1000": "201 to 1,000 employees.",
+      "1001_plus": "More than 1,000 employees.",
+      "unknown": "The evidence does not establish the employee count."
+     }
+    },
+    "company_type": {
+     "type": "choice",
+     "instructions": "What is the company's ownership status today? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "independent_private": "An independent, privately held company (venture-backed or bootstrapped).",
+      "public": "Publicly listed on a stock exchange.",
+      "subsidiary": "Acquired by or operating as a subsidiary or division of another company.",
+      "nonprofit_or_public_sector": "A nonprofit, foundation, university or government body.",
+      "unknown": "The evidence does not establish the ownership status."
+     }
+    },
+    "primary_offering": {
+     "type": "choice",
+     "instructions": "What does the company primarily sell, by its own description of its product or service? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "software": "Software delivered as a product or subscription (SaaS, platform, API, app).",
+      "services": "Consulting, agency, outsourcing, staffing or other professional services as the main offering.",
+      "marketplace": "A marketplace or network that matches two sides and earns on transactions.",
+      "hardware_or_devices": "Physical products, devices or equipment, with or without software.",
+      "other": "Something not covered by the options above.",
+      "unknown": "The evidence does not establish what the company sells."
+     }
+    },
+    "independent_operating": {
+     "type": "choice",
+     "instructions": "Is the company an independent, operating business today: not acquired or merged into another company, not shut down, and not dormant? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company operates under its own name with no announced acquisition, merger or shutdown.",
+      "no": "The company has announced it was acquired, merged, shut down, or its site says it has ceased operating.",
+      "unknown": "The evidence does not establish the company's current status."
+     }
+    }
+   },
+   "question_ids": [
+    "hq_country",
+    "employee_band",
+    "company_type",
+    "primary_offering",
+    "independent_operating"
+   ]
+  },
+  {
+   "id": "funding",
+   "advanced_settings": null,
+   "questions": {
+    "funding_stage": {
+     "type": "choice",
+     "instructions": "What is the stage of the company's most recent announced funding round, per a dated announcement, press report or funding-database entry? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "none_or_bootstrapped": "No outside funding is on record, or the company describes itself as bootstrapped.",
+      "pre_seed_or_seed": "The most recent round was pre-seed, seed or an angel round.",
+      "series_a": "The most recent round was a Series A.",
+      "series_b": "The most recent round was a Series B.",
+      "series_c_or_later": "The most recent round was Series C or later, growth equity, or private equity.",
+      "unknown": "The evidence does not establish the funding history."
+     }
+    }
+   },
+   "question_ids": [
+    "funding_stage"
+   ]
+  },
+  {
+   "id": "funding_after_2025-05-10",
+   "advanced_settings": {
+    "after_date": "2025-05-10"
+   },
+   "questions": {
+    "raised_since": {
+     "type": "choice",
+     "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+      "no": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding.",
+      "unknown": "No funding history can be found either way."
+     }
+    }
+   },
+   "question_ids": [
+    "raised_since"
+   ]
+  },
+  {
+   "id": "careers",
+   "advanced_settings": null,
+   "questions": {
+    "hiring_sales_now": {
+     "type": "choice",
+     "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's own careers page or job board lists a live posting with one of those titles.",
+      "no": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings.",
+      "unknown": "No careers page or job board can be found, or it cannot be read."
+     }
+    },
+    "hiring_ai_ml_now": {
+     "type": "choice",
+     "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+      "no": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings.",
+      "unknown": "No careers page or job board can be found, or it cannot be read."
+     }
+    },
+    "hiring_engineers_now": {
+     "type": "choice",
+     "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board for a software engineering role (Software Engineer, Backend, Frontend, Full Stack, Platform, Infrastructure, DevOps, SRE)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's own careers page or job board lists a live software engineering posting.",
+      "no": "The careers page or job board is open and lists roles but none is a software engineering role, or it says there are no openings.",
+      "unknown": "No careers page or job board can be found, or it cannot be read."
+     }
+    },
+    "hiring_in_country_now": {
+     "type": "choice",
+     "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board for a role located in United States (including remote roles restricted to United States)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's own careers page or job board lists a live posting located in United States.",
+      "no": "The careers page or job board is open and lists roles but none is located in United States, or it says there are no openings.",
+      "unknown": "No careers page or job board can be found, or it cannot be read."
+     }
+    }
+   },
+   "question_ids": [
+    "hiring_sales_now",
+    "hiring_ai_ml_now",
+    "hiring_engineers_now",
+    "hiring_in_country_now"
+   ]
+  },
+  {
+   "id": "security",
+   "advanced_settings": null,
+   "questions": {
+    "states_soc2": {
+     "type": "choice",
+     "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+      "no": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress.",
+      "unknown": "No security, trust or compliance page can be found."
+     }
+    },
+    "states_iso27001": {
+     "type": "choice",
+     "instructions": "Does the company state on its website, trust center or security page that it is ISO/IEC 27001 certified? \"In progress\" does not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page states it holds ISO/IEC 27001 certification.",
+      "no": "The company's security, trust or compliance pages exist and make no ISO 27001 claim, or say it is in progress.",
+      "unknown": "No security, trust or compliance page can be found."
+     }
+    },
+    "states_hipaa": {
+     "type": "choice",
+     "instructions": "Does the company state on its website, trust center or security page that its product is HIPAA compliant or that it signs Business Associate Agreements (BAAs)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page states HIPAA compliance or offers a BAA.",
+      "no": "The company's security, trust or compliance pages exist and make no HIPAA claim.",
+      "unknown": "No security, trust or compliance page can be found."
+     }
+    },
+    "has_trust_center": {
+     "type": "choice",
+     "instructions": "Does the company publish a trust center or a dedicated security page (its own page or a hosted trust portal such as Vanta, Drata, SafeBase or Conveyor)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A trust center or dedicated security page exists and is linked from the company's site.",
+      "no": "The site has no security or trust page beyond a privacy policy and terms.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    }
+   },
+   "question_ids": [
+    "states_soc2",
+    "states_iso27001",
+    "states_hipaa",
+    "has_trust_center"
+   ]
+  },
+  {
+   "id": "pricing",
+   "advanced_settings": null,
+   "questions": {
+    "public_pricing": {
+     "type": "choice",
+     "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+      "no": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "has_free_tier_or_trial": {
+     "type": "choice",
+     "instructions": "Does the company offer a free plan, free tier or free trial of its product, as stated on its website? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The site offers a free plan, free tier or free trial (a \"start free\" or \"try free\" path).",
+      "no": "The site offers no free plan or trial; access starts with a paid plan or a sales conversation.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "has_enterprise_plan": {
+     "type": "choice",
+     "instructions": "Does the company's website list an Enterprise plan, tier or edition (named as such, or as a custom contact-sales tier alongside self-serve plans)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "An Enterprise plan, tier or edition is named on the pricing page or product pages.",
+      "no": "The pricing or product pages exist and name no enterprise plan or tier.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "pricing_transparency": {
+     "type": "score",
+     "instructions": "How much pricing does the company publish on its website?",
+     "criteria": [
+      "No pricing or plans page; pricing only by contacting sales.",
+      "A plans page lists tiers or editions but shows no prices.",
+      "A plans page lists tiers with prices for at least one tier."
+     ]
+    }
+   },
+   "question_ids": [
+    "public_pricing",
+    "has_free_tier_or_trial",
+    "has_enterprise_plan",
+    "pricing_transparency"
+   ]
+  },
+  {
+   "id": "product",
+   "advanced_settings": null,
+   "questions": {
+    "has_public_api": {
+     "type": "choice",
+     "instructions": "Does the company offer a public API for its product, documented on a public developer or docs page? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A public API reference or developer documentation for the product exists.",
+      "no": "The product pages and docs exist and describe no public API, or state the API is private or partner-only.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "has_public_docs": {
+     "type": "choice",
+     "instructions": "Does the company publish product documentation, a help center or a developer portal with several articles, reachable without logging in? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A public docs site, help center or developer portal with several articles exists.",
+      "no": "No docs or help link exists beyond a single FAQ or contact page.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "lists_integration_with": {
+     "type": "choice",
+     "instructions": "Does the company list a native integration with Salesforce on its website (an integrations page, marketplace listing, product page or docs)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page names Salesforce as an integration or lists it in an integrations directory.",
+      "no": "The company's integrations page or docs exist and do not name Salesforce.",
+      "unknown": "No integrations page or docs can be found."
+     }
+    },
+    "offers_self_hosted": {
+     "type": "choice",
+     "instructions": "Does the company offer a self-hosted, on-premises or private-cloud deployment of its product, as stated on its website or docs? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The site or docs offer self-hosted, on-premises, VPC or private-cloud deployment.",
+      "no": "The site or docs describe the product as cloud-hosted only.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "has_mobile_app": {
+     "type": "choice",
+     "instructions": "Does the company offer a mobile app for its product on the Apple App Store or Google Play, linked from its website or listed in the stores? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A mobile app for the product exists on the App Store or Google Play.",
+      "no": "The product is web or desktop only, with no mobile app.",
+      "unknown": "The evidence does not establish whether a mobile app exists."
+     }
+    },
+    "names_model_provider": {
+     "type": "choice",
+     "instructions": "Does the company publicly name the AI model or model provider its product uses (in docs, an AI FAQ, a security page, a subprocessor list or a blog post)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A company-controlled page names a specific model or model provider used by the product.",
+      "no": "The company's product docs, AI FAQ, trust page and subprocessor list exist and name no model provider.",
+      "unknown": "No product docs, AI FAQ, trust page or subprocessor list can be found."
+     }
+    },
+    "ai_centrality": {
+     "type": "score",
+     "instructions": "How central is AI to the company's product, by the product pages on its website?",
+     "criteria": [
+      "The product pages do not market AI or machine-learning features.",
+      "AI or machine-learning features are marketed as part of a broader product.",
+      "AI is the core of the product; the company describes itself as an AI company or the product as AI-native."
+     ]
+    }
+   },
+   "question_ids": [
+    "has_public_api",
+    "has_public_docs",
+    "lists_integration_with",
+    "offers_self_hosted",
+    "has_mobile_app",
+    "names_model_provider",
+    "ai_centrality"
+   ]
+  },
+  {
+   "id": "customers",
+   "advanced_settings": null,
+   "questions": {
+    "sells_to_industry": {
+     "type": "choice",
+     "instructions": "Does the company market its product to the healthcare industry, by a dedicated industry or solutions page, named healthcare customers, or an explicit statement that it serves healthcare? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The company's site has a healthcare solutions page, names healthcare customers, or states it serves healthcare.",
+      "no": "The site describes its customers and target industries and healthcare is not among them.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "names_customers_publicly": {
+     "type": "choice",
+     "instructions": "Does the company name at least two customers on its website (logo wall, case studies, testimonials)? Partners and investors do not count as customers. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "At least two customer names appear on the company's site as customers.",
+      "no": "The site has a customers or case-studies section that names fewer than two customers, or none at all.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "names_enterprise_customers": {
+     "type": "choice",
+     "instructions": "Does the company name at least one large-enterprise customer on its website (a Fortune 500 or Global 2000 company, or a company with more than 5,000 employees)? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "At least one named customer on the site is a large enterprise.",
+      "no": "The site names customers and none is a large enterprise, or it names no customers.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    },
+    "has_partner_program": {
+     "type": "choice",
+     "instructions": "Does the company run a partner, reseller, agency or affiliate program, as described on its website? Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "The site has a partner, reseller, agency or affiliate program page or sign-up.",
+      "no": "The site has no partner program page or mention.",
+      "unknown": "The site cannot be read well enough to tell."
+     }
+    }
+   },
+   "question_ids": [
+    "sells_to_industry",
+    "names_customers_publicly",
+    "names_enterprise_customers",
+    "has_partner_program"
+   ]
+  },
+  {
+   "id": "news_after_2025-05-10",
+   "advanced_settings": {
+    "after_date": "2025-05-10"
+   },
+   "questions": {
+    "launched_since": {
+     "type": "choice",
+     "instructions": "Has the company announced a product launch or major feature release dated on or after 2025-05-10, per a dated blog post, press release, changelog entry or launch page? Bug fixes and minor UI changes do not count. Today is 2026-11-25. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A dated announcement on or after 2025-05-10 presents a new product or major feature.",
+      "no": "The blog, changelog or press page is readable and its newest launch-type item is dated before 2025-05-10.",
+      "unknown": "No blog, changelog, press page or post history can be found."
+     }
+    },
+    "leadership_change_since": {
+     "type": "choice",
+     "instructions": "Has a C-level or VP-level executive joined or left the company on or after 2025-05-10, per a dated announcement, press report or profile? Today is 2026-11-25. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A dated announcement, press report or profile shows a C-level or VP joining or leaving on or after 2025-05-10.",
+      "no": "The team page or announcements are readable and show no C-level or VP change on or after 2025-05-10.",
+      "unknown": "The team page is absent or too large to check and nothing else can be verified."
+     }
+    }
+   },
+   "question_ids": [
+    "launched_since",
+    "leadership_change_since"
+   ]
+  },
+  {
+   "id": "blog",
+   "advanced_settings": null,
+   "questions": {
+    "has_engineering_blog": {
+     "type": "choice",
+     "instructions": "Does the company publish an engineering or technical blog: at least two posts about how the product is built (architecture, infrastructure, ML, data, incidents, open source), written by engineers? Marketing and product announcement posts do not count. Select unknown when the evidence is insufficient.",
+     "criteria": {
+      "yes": "A blog or engineering section has at least two technical posts about how the product is built.",
+      "no": "The blog exists and shows only product, marketing or hiring posts, a changelog, or a single technical post.",
+      "unknown": "No blog can be found."
+     }
+    }
+   },
+   "question_ids": [
+    "has_engineering_blog"
+   ]
+  }
+ ],
+ "companies": 20,
+ "requests_planned": 200,
+ "price_per_request_usd": 0.001,
+ "started_at": "2026-11-24T23:19:55-05:00",
+ "finished_at": "2026-11-24T23:20:15-05:00",
+ "wall_clock_s": 19.3,
+ "requests_ok": 200,
+ "requests_failed_last_pass": 0,
+ "stopped_on_402": false
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sprinto",
+  "website": "https://sprinto.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sprinto",
+   "website": "https://sprinto.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.571,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9951704616001714
+   }
+  },
+  "usage": {
+   "input_tokens": 2705,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.sprinto.com/",
+    "title": "Sprinto - Trust Center - Security & Privacy",
+    "excerpts": [
+     "This Security Posture provides a detailed overview of our data security and privacy measures, including our commitment to risk management, best practices, and continuous improvement.\nFounded in 2020\nRequest access\nSubscribe to updates\nPrivacy Policy |\nTerms of service |\nContact us\nPrivacy Policy |\nTerms of service |\nContact us\n\nCompliances\n\nDetails\nCompliance Logo\n\nISO 27001\n\nCompliant\nCompliance Logo\n\nSOC 2\n\nCompliant\nCompliance Logo\n\nGDPR\n\nCompliant\nCompliance Logo\n\nISO 42001 v2023\n\nCompliant\nCompliance Logo\n\nHIPAA\n\nCompliant\n\nTrusted by\n\nDetails\nTrusted By Company Logo\n\nBilltrust\n\nTrusted By Company Logo\n\nJuspay\n\n...\n\nOct 22, 2026\nWe reviewed CVE-2026-109618 and CVE-2026-109619 against the Sprinto application and the systems used to process or store customer data.\nThe Sprinto application does not use PHP."
+    ]
+   },
+   {
+    "url": "https://sprinto.com/soc-2/",
+    "title": "SOC 2 Compliance Guide: Requirements, Audit & Cost - Sprinto",
+    "excerpts": [
+     "You’ll also learn what you can share with buyers while you work toward your first report.\nBook a demo\nSOC-2\nOn this page\n* What is SOC 2?\n* What are the five Trust Services Criteria?\n* Why does SOC 2 compliance matter in 2026?\n* What are the SOC 2 requirements?\n* What are SOC 2 controls?\n* What's the difference between SOC 2 Type 1 and Type 2?\n* What's in a SOC 2 report?\n\n...\n\nNium , a cross-border payments company, ran its SOC 2 program on Sprinto’s integrations and continuous monitoring and received its Type 2 report in under eight months, following six months of observation.\nBook a demo\n\nSOC 2 library: Every guide by stage\n\n...\n\nWhat can I show a customer while my SOC 2 is still in progress?\nYou have a few options before the final report exists. A Type 1 report serves as an early signal while your Type 2 window is open.\n\n...\n\nAnd a trust center lets you share your current controls and progress with a prospect under access controls."
+    ]
+   },
+   {
+    "url": "https://trust.sprinto.com/resources",
+    "title": "Security Policies & Docs | Sprinto Trust Center",
+    "excerpts": [
+     "Here are the important security policies and documents which are a part of Sprinto’s compliance program.\nAll\nPolicies\nDocuments\nInformation Security Roles and Responsibilities\nPolicy\nRequest access\nData Protection Policy\nPolicy\nRequest access\nCommunications & Network Security Policy\nPolicy\nRequest access\nDisaster Recovery Policy\nPolicy\nRequest access\nAsset Management Policy\nPolicy\n\n...\n\nStatement of Applicability (SOA)-ISO 42001_v2025\nPolicy\nRequest access\nSOC 2 Type 2\nDocument\nRequest access\nPrivacy Policy\nDocument\nView document\nList of Subprocessors\nDocument\nView document\n\n...\n\nNetwork Diagram/DFD\nDocument\nRequest access\nISO/ICE 42001:2023\nDocument\nRequest access\nISMS Certificate - Sprinto\nDocument\nRequest access\nHIPAA Report\nDocument\nRequest access\nVulnerability Assessment & Penetration Testing Report\nDocument\nRequest access\nSOC 2 Type I (Privacy & PI)\nDocument\nRequest access\nDPA\nDocument\nView document"
+    ]
+   },
+   {
+    "url": "http://trust.sprinto.com/compliance",
+    "title": "Compliance frameworks followed by Sprinto",
+    "excerpts": [
+     "Our rigorous security posture is underpinned by Sprinto technology, industry-leading best practices, and adherence to globally-regarded security and privacy frameworks.\nAs a practice, we go beyond compliance to proactively identify and mitigate risks, continuously enhancing our security measures.\n\n...\n\nThis Security Posture provides a detailed overview of our data security and privacy measures, including our commitment to risk management, best practices, and continuous improvement.\nFounded in 2020\n\n...\n\nHere are the compliance frameworks that Sprinto follows which showcases our adherence to industry-standard security guidelines and practices.\nCompliance Logo\nISO 27001\nCompliant\nCompliance Logo\nSOC 2\nCompliant\nCompliance Logo\nGDPR\nCompliant\nCompliance Logo\nISO 42001 v2023\nCompliant\nAI certification\nCompliance Logo\nHIPAA\nCompliant\nThe Health Insurance Portability and Accountability Act, a U.S."
+    ]
+   },
+   {
+    "url": "https://sprinto.com/blog/sprinto-is-soc-2-compliant",
+    "title": "Sprinto Is SOC 2 Compliant",
+    "excerpts": [
+     "We’re excited to share that Sprinto is officially SOC 2 compliant. This certification reinforces our commitment to upholding the highest standards for data security, availability, and confidentiality.\nAs a company that empowers others to meet the requirements of SOC 2 with confidence and efficiency, achieving SOC 2 was both a responsibility and a natural progression for us.\n\nWhat is SOC 2 compliance?\n\nSOC 2 (System and Organization Controls 2) is a security framework developed by the American Institute of Certified Public Accountants (AICPA) that assesses how organizations manage customer data.\n\n...\n\nContinuous Compliance\nMaintain always-on, audit-ready compliance\ntarget-arrow-icon\nRisk Intelligence\nStay ahead of threats with AI-powered insights\nclip-board-icon\nAudit Readiness\n\n...\n\nTrusted compliance for healthcare companies\nsoc2-starter-guide\n[Hub] SOC-2 Starter Guide, Checklists and Templates\nDecember 2025\nAccess Hub\nISO27001-starter-guide"
+    ]
+   },
+   {
+    "url": "https://sprinto.com/soc-2/attestation",
+    "title": "SOC 2 Attestation: What It Is, Report Types and Cost",
+    "excerpts": [
+     "What is SOC 2 attestation?\n\nA SOC 2 attestation is a valid third-party assessment of a company’s controls against the five Trust Service Criteria—Security, Availability, Processing Integrity, Privacy, and Confidentiality.\n\n...\n\nTell us who is asking and we will tell you which report satisfies them.\nTalk to an expert\n\nSOC 2 Type 1 vs Type 2 attestation reports\n\nTwo primary categories of SOC 2 compliance are Type 1 and Type 2. Let’s take a closer look at each:\n* Type 1 Compliance : Type 1 attestation validates an organization’s use of compliant systems and processes at a specific point in time. It provides an assessment of the controls and their suitability for addressing the criteria. This type of compliance serves as a snapshot of a company’s adherence to security standards.\n* Type 2 Compliance: SOC 2 Type 2 attestation involves attesting an organization’s compliance over a defined period, usually 12 months."
+    ]
+   },
+   {
+    "url": "https://sprinto.com/soc-2/report/",
+    "title": "SOC 2 Report: Sections, Types and What's Inside",
+    "excerpts": [
+     "And so, companies are often tasked with proving the effectiveness of their security controls.\nA SOC 2 report isn’t just a goldmine of information on how a company secures its sensitive data and information.\n\n...\n\nA SOC 2 Type 2 report is an independent auditor’s evaluation of both the design and operating effectiveness of an organization’s internal controls over a defined period ( 3–12 months). Unlike a Type 1 report, which is only a snapshot at a single point in time, a Type 2 provides evidence that controls consistently function as intended, making it more comprehensive and widely trusted by customers and partners.\n\n...\n\nRead how Ripl achieved audit readiness in 25 days and completed the audit in 14 days after moving to SOC 2.\nHere’s what Dassana has to say about getting SOC 2 Type 2 with Sprinto:\n\n...\n\nSOC 2 reports as a sales and procurement advantage\n\nDisplaying a SOC 2 report on your company website can demonstrate your commitment to data security and enhance public perception."
+    ]
+   },
+   {
+    "url": "https://trust.sprinto.com/?selectedSection=CERTIFICATIONS",
+    "title": "Sprinto - Trust Center - Security & Privacy",
+    "excerpts": [
+     "This Security Posture provides a detailed overview of our data security and privacy measures, including our commitment to risk management, best practices, and continuous improvement.\nFounded in 2020\n\n...\n\nHow do you protect customer data?\n\nCompliances\n\nDetails\nCompliance Logo\n\nISO 27001\n\nCompliant\nCompliance Logo\n\nSOC 2\n\nCompliant\nCompliance Logo\n\nGDPR\n\nCompliant\nCompliance Logo\n\nISO 42001 v2023\n\nCompliant\nCompliance Logo\n\nHIPAA\n\nCompliant\n\nTrusted by\n\nDetails\nTrusted By Company Logo\n\nBilltrust\n\nTrusted By Company Logo\n\nJuspay\n\nTrusted By Company Logo\n\nThe Princeton Review\n\nTrusted By Company Logo\n\nXoxoday\n\nTrusted By Company Logo\n\nPaytm\n\nTrusted By Company Logo\n\nPracto\n\n+59 more\nAI Security Posture\nCost model\nHybrid\nHuman-in-loop\nYes\nTraining on customer data\nNo training\nData retention\nContract-based\nPowered by\nSprinto AI"
+    ]
+   },
+   {
+    "url": "https://sprinto.com/soc-2/requirements/",
+    "title": "SOC 2 Compliance Requirements (Must know in 2026) - Sprinto",
+    "excerpts": [
+     "* Set up recurring controls such as access reviews, onboarding and offboarding, and security training, each with a named owner, because each cycle needs its own evidence.\n* For a Type 2, agree the observation window with your auditor, then collect evidence as controls run.\n\n...\n\nEach request came from a particular audit, and some reflect the company’s own policy rather than the criteria, as noted below.\n\n...\n\n* Who owns each requirement on your team?\n* SOC 2 Type 2 requirements: What changes from Type 1\n* SOC 2 requirements checklist: Eight tasks\n* Common evidence gaps auditors flag\n* How long does it take to meet the requirements?\n* How could the criteria change in 2027?\n* How Sprinto keeps your controls and evidence current\n* FAQs\nGet your SOC 2 type 2 estimate"
+    ]
+   },
+   {
+    "url": "https://trust.sprinto.com/?selectedSection=AI",
+    "title": "Sprinto - Trust Center - Security & Privacy",
+    "excerpts": [
+     "This Security Posture provides a detailed overview of our data security and privacy measures, including our commitment to risk management, best practices, and continuous improvement.\nFounded in 2020\n\n...\n\nISO 27001\n\nCompliant\nCompliance Logo\n\nSOC 2\n\nCompliant\nCompliance Logo\n\nGDPR\n\nCompliant\nCompliance Logo\n\nISO 42001 v2023\n\nCompliant\nCompliance Logo\n\nHIPAA\n\nCompliant\n\nTrusted by\n\nDetails\nTrusted By Company Logo\n\nBilltrust\n\nTrusted By Company Logo\n\nJuspay\n\nTrusted By Company Logo\n\nThe Princeton Review\n\nTrusted By Company Logo\n\nXoxoday\n\nTrusted By Company Logo\n\nPaytm\n\nTrusted By Company Logo\n\nPracto\n\n+59 more\nAI Security Posture\nCost model\nHybrid\nHuman-in-loop\nYes\nTraining on customer data\nNo training\nData retention\nContract-based\nPowered by\nSprinto AI\nView AI Trust Center\n\nControls\n\nDetails\n\nProduct security\n\nAudit Logging\nSingle Sign On\nService Level Agreement\nView 3 more controls\n\nData security\n\nInventory of Infrastructure Assets"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e47f32de36b1cb2f9b11014b6b1edbaf"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Neostella",
+  "website": "https://neostella.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Neostella",
+   "website": "https://neostella.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:48-05:00",
+ "http_status": 200,
+ "latency_s": 0.584,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.03501723492043668
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.015998116140333352
+   }
+  },
+  "usage": {
+   "input_tokens": 2937,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://neostella.com/careers/",
+    "title": "Careers at Neostella | Explore Job Opportunities",
+    "excerpts": [
+     "Neostella\n* Platform\n\nplatform\n\nEverything you need to beat complexity.\nSee platform\n\nlatest blog\n\n* the legal productivity puzzle: why data matters more than ever.\n  ARTICLE\n  \n  ## [the legal productivity puzzle: why data matters more than ever.](https://neostella.com/blogs/the-legal-productivity-puzzle-why-data-matters-more-than-ever/)\n  \n  September 18, 2025\n* Practice Areas\n\npractice\n\nEverything you need to beat complexity.\nSee practice\n\nareas\n\n* Personal Injury\n* Mass Tort\n* Veterans Affairs\n* Social Security\n* Family Law\n* In House Legal Teams\n\n...\n\n* Careers\n* Request a Demo\n* Contact\n\nin the news\n\n* neostella named a 2025 best software award winner by G2.\nARTICLE\n\nneostella named a 2025 best software award winner by G2.\n\nFebruary 18, 2025\n\n...\n\nNeostella follows eight values shaped around work ethic, customer experience, and company culture:\nCOMPANY VALUES\n\nthink like a customer.\n\nNeostella builds for the real world of legal operations."
+    ]
+   },
+   {
+    "url": "https://neostella.com/",
+    "title": "Enterprise Legal Case Management Software | Neostella",
+    "excerpts": [
+     "* the legal productivity puzzle: why data matters more than ever.\nARTICLE\n\nthe legal productivity puzzle: why data matters more than ever.\n\nSeptember 18, 2025\n* Pricing\n* Company\n\nabout us\n\nMeet the vision, values, and team behind us.\nGet to know us\n\ncompany\n\n* About us\n* Careers\n* Request a Demo\n* Contact\n\nin the news\n\n* neostella named a 2025 best software award winner by G2.\nARTICLE\n\n...\n\nLEGAL LEADERSHIP & USER CONFERENCE\n\nneosummit 2027.\n\ndefine tomorrow.\n\nThree days of bold ideas, practical learning, and meaningful connections for legal leaders.\nAPRIL 27-29, 2027\n\n...\n\nYour team needs a place where communication lives with the work.\n* Keep emails, SMS, notes, and calendar updates tied directly to cases.\n* Ask AI questions and get summaries about the case."
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/neostella",
+    "title": "Neostella careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Neostella\n\nJobs at Neostella\n\nNeostella builds enterprise legal case management software for law firms and legal teams.\n\n...\n\nIndustry SaaS & Enterprise Software, Legal & Professional Services\nCompany size 201–500 employees\nStage Seed\nOpen roles 4\nGet Neostella job alerts\nAll 4 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Product Support Specialist Medellín, Colombia Full-time · Remote, Hybrid — 1 month ago\n2. Marketing Generalist Milwaukee, IL + 1 more Full-time · On-site — 1 month ago\n3. Implementation Support Specialist Guadalajara, Mexico Full-time · Remote, Hybrid — 1 month ago\n4. Implementation Support Specialist Medellín, Colombia Full-time · Remote, Hybrid — 1 month ago\n\nSee all 4 Neostella roles\n\nFree account. Get new Neostella roles by email or push the minute they post."
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/neostella?location=remote",
+    "title": "Neostella careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Neostella\n\nJobs at Neostella\n\nNeostella builds enterprise legal case management software for law firms and legal teams. Its platform connects case data, documents, workflows, communications, reporting, time tracking, document generation, AI solutions, and integrations.\nIndustry SaaS & Enterprise Software, Legal & Professional Services\nCompany size 201–500 employees\nStage Seed\nOpen roles 4\nGet Neostella job alerts\nAll 4 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Product Support Specialist Medellín, Colombia Full-time · Remote, Hybrid — 1 month ago\n2. Implementation Support Specialist Guadalajara, Mexico Full-time · Remote, Hybrid — 1 month ago\n3. Implementation Support Specialist Medellín, Colombia Full-time · Remote, Hybrid — 1 month ago"
+    ]
+   },
+   {
+    "url": "https://neostella.com/about",
+    "title": "About us - Neostella",
+    "excerpts": [
+     "who we are.\n\nWe are a legal technology company. We serve legal pros who want clarity, control, and time back. We know the pace and pressure of this work because we’ve lived it.\n\nwe’re built differently because you are.\n\nleadership cascade.\n\nMatt Lautz\n\nCEO – Milwaukee, WI\n\nLead with vision, build with principle, always put the customer first.\n\n...\n\nTranslating customer needs into products that perform.\n\nRob Busch\n\nVP, Sales – Milwaukee, WI\n\nWorld-class sales acumen, and customer satisfaction\n\nJosie Slaughter\n\nVP, Marketing & GTM – Chicago, IL\n\n...\n\nMar Caspio 2022 Piso 2\nCountry Club, 44610\nGuadalajara, Mexico\n+57-604-5906612\n\ncareers\n\nWe’re building a team that leads with curiosity, care, and a drive to solve real problems. If you want to grow and make an impact, you’ll fit right in.\nExplore openings\n\ncontact us\n\nsay hello\n\nsales@neostella.com\n\nemail us\n\n[sales@neostella.com](mailto: sales@neostella.com)"
+    ]
+   },
+   {
+    "url": "https://www.liftmycv.com/job/partner-development-manager-neostella-c66ffb81/",
+    "title": "Partner Development Manager at Neostella in Milwaukee, WI",
+    "excerpts": [
+     "LiftmyCV LiftmyCV\nProduct Jobs Resume Blog English\nLogin / Sign Up Try free\nNE\n\nPartner Development Manager\n\nNeostella Hybrid Milwaukee, US\nShare this job\nAuto-Apply with AI Apply on employer site\nAI job summary\nNeostella is looking for a Partner Development Manager to join its team as it expands its partner ecosystem. The ideal candidate will identify, recruit, and nurture relationships with technology vendors and other organizations to enhance Neostella's network.\n\n...\n\n* Assist with partner enablement initiatives, resource development, and ecosystem growth programs\n* Perform other partnership, business development, and strategic growth initiatives as assigned\n\nJob details\n\nPublished July 2, 2026\nJob source jworkable\nWorkplace Hybrid · Milwaukee, US\nFirst seen July 2, 2026\nAI match explained\n??%\nSee how well you match this job"
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/neostella?location=chicago",
+    "title": "Neostella careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › Neostella\n\nJobs at Neostella\n\nNeostella builds enterprise legal case management software for law firms and legal teams.\n\n...\n\nIndustry SaaS & Enterprise Software, Legal & Professional Services\nCompany size 201–500 employees\nStage Seed\nOpen roles 4\nGet Neostella job alerts\nAll 4 roles Internships New grad Full-time Remote Chicago ×\nNewest first\nRole Location Type Pay Found\n1. Marketing Generalist Milwaukee, IL + 1 more Full-time · On-site — 1 month ago\n\nSee all 4 Neostella roles\n\nFree account. Get new Neostella roles by email or push the minute they post.\nCreate a free account Sign in\nEmploive job alerts on the web and on iPhone\n\nNeostella jobs by role\n\n* Marketing at Neostella\n\nNeostella jobs by location\n\n* Neostella jobs in Chicago\n* Remote Neostella jobs\n\nNeostella jobs by type"
+    ]
+   },
+   {
+    "url": "https://neostella.com/platform/ai-solutions/",
+    "title": "AI for Law Firms | AI Search, Case Insights & MCP | Neostella",
+    "excerpts": [
+     "* Support\n* Login\n\nupcoming events\n\n* \nNEOSTELLA EVENTS\n\nview the calendar\n\nLogin\nRequest a demo\nAI FOR LAW FIRMS\n\nthe freedom to choose your ai.\n\nPut AI to work with your case data.\n\n...\n\nAI is changing how legal teams work. But no single tool can do everything, and the right solution today may not be the right one tomorrow.\n\nget answers where the work happens.\n\nFind answers, understand case activity, and get the information you need without leaving Neostella.\n\nuse the ai tools your team prefers.\n\nConnect external AI applications to Neostella through Model Context Protocol (MCP) and open API.\n\nbuilt-in ai solutions for legal teams\n\nRequest a demo\nAI CHAT ABOUT CASE\n\nget the case context you need.\n\nAsk questions about a case and get answers based on its records, contacts, and activity. Follow citations back to the source to verify the details."
+    ]
+   },
+   {
+    "url": "http://neostella.com/about-us",
+    "title": "About us - Neostella",
+    "excerpts": [
+     "* neostella launches go-to-market headquarters in chicago.\nARTICLE\n\nneostella launches go-to-market headquarters in chicago.\n\nOctober 30, 2025\n* Resources\n\nlearn\n\n...\n\nwhy we exist .\n\nCourage. The courage to question what’s always been and the determination to build what the world needs next.\nNeostella legal technology company office in Medellín, Colombia.\n\nwho we are.\n\nWe are a legal technology company. We serve legal pros who want clarity, control, and time back. We know the pace and pressure of this work because we’ve lived it.\n\n...\n\nTranslating customer needs into products that perform.\n\nRob Busch\n\nVP, Sales – Milwaukee, WI\n\nWorld-class sales acumen, and customer satisfaction\n\nJosie Slaughter\n\nVP, Marketing & GTM – Chicago, IL\n\n...\n\nsales@neostella.com\n\nemail us\n\n[sales@neostella.com](mailto: sales@neostella.com)\n\ncustomer support\n\n[help@neostella.com](mailto: help@neostella.com)\n\nmedia inquiries\n\npr@neostella.com"
+    ]
+   },
+   {
+    "url": "https://neostella.com/pricing",
+    "title": "Neostella Pricing | Legal Case Management Software",
+    "excerpts": [
+     "Neostella\n* Platform\n\nplatform\n\nEverything you need to beat complexity.\nSee platform\n\nlatest blog\n\n* the legal productivity puzzle: why data matters more than ever.\n  ARTICLE\n  \n  ## [the legal productivity puzzle: why data matters more than ever.](https://neostella.com/blogs/the-legal-productivity-puzzle-why-data-matters-more-than-ever/)\n  \n  September 18, 2025\n\n...\n\nWe never retroactively bill for webhook overages. how do AI chat & summary limits work?\nAI chats and summaries are pooled across your team. Each user license includes 20 AI chats and 5 AI summaries per month, which combines into one shared total your firm can use.\nExample: 10 users = 200 chats + 50 summaries/month pooled.\nIf you need additional usage, you can add $20/user/month for 5,000 chats + 1,000 additional summaries per user license.\nAI search remains unlimited and included.\nOUR SUCCESSES\n\n“their team is not only highly skilled and well-trained, but also incredibly engaged, responsive, and invested in our success.”"
+    ]
+   }
+  ],
+  "decision_id": "decisions_e9429b07ffc38ec65c626ea2a6cba8f0"
+ }
+}

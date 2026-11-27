@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Fluxco",
+  "website": "https://fluxco.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fluxco",
+   "website": "https://fluxco.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.04436495373648973
+   }
+  },
+  "usage": {
+   "input_tokens": 2148,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fluxco.com/get-quote",
+    "title": "Request a Transformer Quote | RFQ - Fluxco",
+    "excerpts": [
+     "Fluxco\n* About\n* Products\n* Solutions\n* Resources\n* Careers\n* Contact\nHome / Get Quote\n\nRequest a Transformer Quote\n\nOne RFQ. 150+ suppliers. Tell us what you need and we'll find the right transformer at the best price with the fastest delivery.\n\nWhy Source Through Fluxco?\n\n1\n\nOne Call, Global Access\n\nInstead of contacting 5+ suppliers individually, we search our entire network to find the best match for your specs, timeline, and budget.\n2\n\nIn-Stock Inventory\n\nMany standard configurations available for immediate delivery — 1-2 weeks from our stockyard network vs. months for new builds.\n3\n\nProcurement + Lifecycle Support\n\nEngineering, procurement, logistics, leasing, service and warranty — all through a single partner for the life of your equipment.\n4\n\nCompliance Ready"
+    ]
+   },
+   {
+    "url": "https://fluxco.com/solutions/data-centers",
+    "title": "Data Center Transformers | Fluxco",
+    "excerpts": [
+     "Complete Solution\n\nFull-service support from site assessment through commissioning and testing.\n\nTransformer Solutions by Application\n\nEvery layer of data center power infrastructure requires different transformer specifications. We provide solutions for each stage.\n\nUtility Service Entrance\n\n...\n\n* Extended lead times impacting project schedules\n* Finding matched units for redundant configurations\n* Coordinating multiple vendors for complete solutions\n* Meeting efficiency requirements for PUE targets\n* Space constraints in existing facilities\n\nWhy Fluxco for Data Centers\n\n1. 1\nSingle Source\nOne partner for all transformer types across your facility.\n2. 2\nSpeed to Site"
+    ]
+   },
+   {
+    "url": "https://fluxco.com/terms",
+    "title": "Terms of Service | Fluxco",
+    "excerpts": [
+     "These Terms of Service (\"Terms\") govern your use of the Fluxco Platform: our website, customer and supplier accounts, and the tools for specifying, quoting, approving, and tracking transformer projects (the \"Platform\"), operated by Fluxco (\"Fluxco,\" \"we,\" \"us\") of Austin, Texas.\n\n...\n\nThe Platform is for businesses buying, selling, or supporting transformers and related equipment. You must be at least 18 and able to form a binding contract to use it.\n\n...\n\nThe Platform helps customers define project requirements, request and compare quotes, and track work with manufacturers and suppliers. Specifications, estimates, and AI-assisted outputs on the Platform are provided for planning and are not engineering approval; you are responsible for confirming that equipment meets your requirements and applicable codes.\n\n...\n\nA purchase becomes binding only when the parties sign a purchase order or other written agreement, and that agreement controls pricing, delivery, warranty, and payment if it conflicts with these Terms."
+    ]
+   },
+   {
+    "url": "https://fluxco.com/marketplace",
+    "title": "Transformer Marketplace | Fluxco",
+    "excerpts": [
+     "Fluxco FLUX C\n* How it works\n* For buyers\n* For OEMs\n* FAQ\n* Products\n* Solutions\n* Resources\n* Careers\nStart your project\nTransformer Marketplace\n\nHOW WOULD YOU LIKE TO START?\n\nBuy padmount, substation, dry-type, and power transformers from 25 kVA to 500+ MVA. Upload a spec, build one with the Spec Designer, or talk to our team. Every path gets you competitive bids from 150+ vetted OEMs.\nEvery project goes through our vetted supplier network. 150+ OEMs across 30+ countries, all standards-compliant.\nFLUX C One call. Global power. 3660 Stoneridge Rd J-102 Austin, TX 78746 sales@fluxco.com (512) 859-3335\nBacked by Congruent Ventures and 8VC.\n\nBuyers\n\nHow it works Start your project Spec Designer Buyer portal\n\nManufacturers\n\nFor OEMs Apply to join\n\nProducts\n\nAll Transformers Padmount Substation Distribution Dry-Type\n\nSolutions\n\nData Centers Renewable Energy EV Infrastructure Industrial\n\nCompany"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/111473900",
+    "title": "Fluxco | LinkedIn",
+    "excerpts": [
+     "Fluxco is your complete transformer partner—offering full engineering, procurement, and construction services through a single trusted source. Headquartered in Austin, Texas, we've built a global network of 100+ vetted manufacturing partners to solve the transformer industry's biggest problems: opaque pricing, unpredictable lead times, and fragmented supply chains. WHAT WE DO: • Source transformers across all types: Padmount, Substation, Distribution, and Dry-Type • Provide full EPC services from specification\n\n...\n\nWe fix that. One call to Fluxco means access to 50+ suppliers instead of sending RFPs to 5. We handle the complexity so you can focus on your project. One Call. Global Power.\nWebsite www.fluxco.com\nExternal link for Fluxco\nIndustry Electrical Equipment Manufacturing\nCompany size 11-50 employees\nHeadquarters Austin, Texas\nType Privately Held"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/fluxco",
+    "title": "FluxCo company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Marketplace for transformer procurement and full EPC services.\nHQ location\nAustin, United States\nWebsite\nfluxco.com\nLaunch date\nNov 2025\nEmployees\n11-50people\nEnterprise value\n$104—156m\n\n...\n\nFluxCo operates a digital marketplace and provides end-to-end services aimed at resolving critical bottlenecks in the electrical transformer supply chain. Founded in 2025 by Casey Wu, Benji Miller, and Brian Tochman, the Austin-based company was established to address the widespread project delays caused by transformer shortages, an issue Tochman repeatedly encountered as an investor. FluxCo targets a market characterized by opaque pricing, fragmented global supply, and unpredictable lead times that can stall major infrastructure projects. FluxCo's business model centers on a platform that connects transformer buyers with a global network of over 150 vetted manufacturing partners."
+    ]
+   },
+   {
+    "url": "https://www.teardown.ai/companies/fluxco",
+    "title": "Fluxco: business model, traction, and outlook — Teardown",
+    "excerpts": [
+     "the pad through a full EPC offering, and provides warranty and service on the delivered unit. Product coverage today spans Padmount, Substation, Distribution and Dry-Type per fluxco.com, and the company's own resources page emphasises DOE 2027 compliance and true made-in-USA verification for buyers who need it.\n\n...\n\nFluxco's offering sits inside three named product buckets. Procurement — the sourcing, RFQ, matching, negotiation and purchase execution of new transformers from OEMs, sold to utilities, developers, hyperscaler contractors, IPPs and industrial buyers.\n\n...\n\nBusiness model and pricing\n\nPublic disclosures do not include a rate card. The economics are almost certainly a hybrid of three flows.\n\n...\n\nEPC services margin — engineering, procurement and construction contracts for install add a services layer that typical utility EPCs price at 8-15% margin on labour plus a mark-up on materials."
+    ]
+   },
+   {
+    "url": "https://www.congruentvc.com/portfolio/fluxco",
+    "title": "FluxCo Marketplace for power distribution equipment",
+    "excerpts": [
+     "We also share information about your use of our site with analytics partners who may combine it with other information that you've provided to them or that they've collected from your use of their services.\nShow more\nConsent Selection\nNecessary\nPreferences\nStatistics\nMarketing\nShow details\nDetails\n* Necessary 3\nNecessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies.\n\n...\n\nFluxCo\nMarketplace for power distribution equipment\nFluxCo is building a marketplace for power distribution equipment, using AI-forward strategic sourcing, design, and data analytics to address meeting the needs of critical infrastructure equipment for its customers.\n\n...\n\nThe result will be better value, availability of equipment, and lead time for customers.\nTEAM\nBrian Tochman\nCONGRUENT\nJoshua Posamentier\nWebsite\nhttps://fluxco.com/"
+    ]
+   },
+   {
+    "url": "https://fluxco.com/resources/amorphous-steel-core-transformers",
+    "title": "Amorphous Steel Core Transformers vs. Silicon Steel | Fluxco",
+    "excerpts": [
+     "Lightly loaded transformers: The lower the average load, the bigger the advantage. Residential distribution, rural feeders, and standby/backup applications benefit most.\n24/7 energized equipment: Transformers that are always on (even at low load) accumulate no-load losses continuously.\nHigh electricity costs: The higher your $/kWh, the faster amorphous pays back.\nLong service life: Transformers that will operate for 25-40 years capture decades of savings.\nUtility and renewable energy: Where total cost of ownership matters more than upfront price.\n\nLess Ideal Applications\n\nHeavily loaded transformers: If a transformer consistently runs at 70%+ load, the slightly higher load losses of amorphous cores offset some of the no-load savings.\nTight space constraints: Amorphous cores are physically larger than equivalent GOES cores."
+    ]
+   }
+  ],
+  "decision_id": "decisions_9d6cc22b65bbcb8ea11c9d5cf64e80c6"
+ }
+}

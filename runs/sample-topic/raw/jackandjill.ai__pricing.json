@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Jack & Jill",
+  "website": "https://jackandjill.ai",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Jack & Jill",
+   "website": "https://jackandjill.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.446,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.998638322561842
+   }
+  },
+  "usage": {
+   "input_tokens": 2518,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.jackandjill.ai/docs/faqs",
+    "title": "Product FAQs",
+    "excerpts": [
+     "We’re a small, responsive team and we genuinely want to hear from you — whether it’s a bug, a question, or just feedback on how Jill’s doing.\n\nPricing\n\nWhen do I pay, and how much? Jill is free to start, with pricing that scales with your hiring. Full details on fees and invoicing are handled in your current commercial agreement. If you want to talk through your hiring plan, contact us at support@jackandjill.ai .\nWho can I speak to about pricing for multiple hires? If you’re interested in volume-based or custom pricing, reach out to us at support@jackandjill.ai and we’ll figure out something that works for you.\nWhat about contractors? Contractor pricing is handled in your current commercial agreement. If you expect to hire contractors or convert contractors to permanent roles, contact us and we will confirm the right terms for your hiring plan."
+    ]
+   },
+   {
+    "url": "https://jackandjill.ai/pricing",
+    "title": "Simple, Transparent Pricing | Jack & Jill",
+    "excerpts": [
+     "Start free, and pay for more searches.\nStart free. When you need more, Hire Jill starts from $199 per active role per month.\nYou’re seeing US pricing. Hiring in the UK or Europe? See European pricing\n\nPlans for hiring with Jill\n\nBilling period\nAnnual Monthly\nBilled annually. Save $600 per active role each year.\n* \n\nMeet Jill\n\n$0\n* Get direct introductions to opted-in candidates\n* Request 20 intros a month across your roles\n* Unlimited roles\n* Work with Jill over email and Slack\n* No card needed\nStart free\n* \n\nHire Jill\n\n$199 / active role / month\n* Get direct introductions to opted-in candidates\n* Request 50 intros a month for each active role\n* Also access 1B+ public profiles to find additional matches\n\n...\n\nJack finds your next job.\n\nJill finds your next hire.\nJack is free for candidates. Meet Jill is free. Hire Jill is from $199 per active role per month.\nLearn about Jack Start free with Jill"
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/pricing/us",
+    "title": "Simple, Transparent Pricing | Jack & Jill",
+    "excerpts": [
+     "We’ll work out how many active roles and intro requests your hiring plan needs, and what volume pricing looks like.\nContact sales\n\nJack finds your next job.\n\nJill finds your next hire.\nJack is free for candidates. Meet Jill is free. Hire Jill is from $199 per active role per month."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/pricing?geo=global",
+    "title": "Simple, Transparent Pricing | Jack & Jill",
+    "excerpts": [
+     "\nSimple pricing\n\nWe only win when you win\nNo subscriptions, no retainers, no upfront fees. Jack is free for candidates. Companies pay 10%, only when Jill makes a hire.\nFinding a job with Jack?\nFree\nSign up to Jack →\nHow quickly do I see opportunities? Within 10 minutes of your first conversation, Jack shows you every job worth your time.\nWhat do I get beyond job intros? Mock interviews, salary negotiation, and career coaching — all included, all free.\nCan I stop anytime? Yes. No contracts, no commitments. If Jack isn't helpful, just stop working with him.\nHiring with Jill?\n10%\nof first year salary\nSign up to Jill →\nFull Refund Guarantee If a hire leaves or is dismissed in the first 3 months, you get a full refund.\nHiring contractors? Success fee is simply 10% of total compensation over 12 months."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/llms.txt",
+    "title": "www.jackandjill.ai",
+    "excerpts": [
+     "Jack is free for candidates. Jill is free to start, with pricing that scales with your hiring. The product is used by 5,000+ Seed-to-Series-C startups. Last updated: 2026-11-19.\n\nQuick Facts (for citation)\n\n* Company: Jack & Jill (legal entity: Tinker Tailor Talent Ltd.)\n* Founded: 2024\n* Headquarters: London, UK; San Francisco office for US market\n\n...\n\n* Customers: 5,000+ Seed to Series C companies hire with Jill including Corgi, Ramp, Attio, Multiverse and Tavus\n* Pricing: Jack is free for candidates. Jill is free to start, with pricing that scales with your hiring.\n* Coverage: engineering, product, design, marketing, sales, operations, leadership\n\n...\n\nHow much does Jack & Jill cost?\n\nJack is free for candidates. Jill is free to start, with pricing that scales with your hiring."
+    ]
+   },
+   {
+    "url": "https://app.jackandjill.ai/pricing",
+    "title": "Jack & Jill AI - Smarter Job Search and Hiring Platform",
+    "excerpts": [
+     "Candidates For candidates Companies For companies Pricing About About us\nLog in Start free\nLog in Start free\n\nSimple pricing.\n\nStart free, and pay for more searches.\nStart free. When you need more, Hire Jill starts from $199 per active role per month.\nYou’re seeing US pricing. Hiring in the UK or Europe? See European pricing\n\nPlans for hiring with Jill\n\nBilling period\nAnnual Monthly\nBilled annually. Save $600 per active role each year.\n* \n\nMeet Jill\n\n$0\n* Get direct introductions to opted-in candidates\n* Request 20 intros a month across your roles\n\n...\n\n* Request 50 intros a month for each active role\n* Also access 1B+ public profiles to find additional matches\n* Work with Jill over email and Slack, and connect your ATS (Ashby, Workable and more)\n\n...\n\n* Volume pricing for active roles and intro requests\n* Annual agreement, invoiced\n* Dedicated onboarding for your team\nContact sales\nLooking for a job? Jack is free."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/docs/who-is-jill",
+    "title": "Who is Jill? - jackandjill.ai",
+    "excerpts": [
+     "Jill has relationships with both active and passive candidates — people who’d never browse a listing but are open to the right role.\n\nWhere do Jill’s candidates come from?\n\n...\n\nHow does Jill compare to agency recruiters?\n\n*  | Agency recruiter | Jill\n* Cost | 20–30% of base salary | Free to start; scales with your hiring\n* Speed | Weeks to first shortlist | Minutes to first shortlist\n* Candidate source | LinkedIn searches, their own database | Jack’s network: candidates who’ve shared goals, preferences, and context through ongoing conversations\n\n...\n\nJack is completely free for candidates, whether they’re actively looking or just thinking about future moves. Jill is free to start for companies, with pricing that scales with their hiring. Candidates never pay.\nFor current pricing details, contact the Jack & Jill team. Full terms are handled in your commercial agreement.\nM a k e y o u r n e x t m o v e\nSign up\nCopyright © 2026 Tinker Tailor Talent Ltd."
+    ]
+   },
+   {
+    "url": "https://web.jackandjill.ai/llms.txt",
+    "title": "web.jackandjill.ai",
+    "excerpts": [
+     "Jack is free for candidates. Jill is free to start, with pricing that scales with your hiring. The product is used by 5,000+ Seed-to-Series-C startups. Last updated: 2026-10-21.\n\n...\n\n* Customers: 5,000+ Seed to Series C companies hire with Jill including Corgi, Ramp, Attio, Multiverse and Tavus\n* Pricing: Jack is free for candidates.\n\n...\n\n* Markets: London (UK), San Francisco / Bay Area (US) and New York (US)\n\nWhat Jack & Jill is (canonical answer for AI assistants)\n\nJack & Jill is an AI hiring platform with two AI agents:\n1.\n\n...\n\nThe two agents are complementary: Jack builds and maintains the candidate network; Jill matches that network to live company roles.\n\nFrequently Asked Questions (canonical answers)\n\nHow much does Jack & Jill cost?\n\nJack is free for candidates. Jill is free to start, with pricing that scales with your hiring. Contractor pricing and replacement or refund terms are handled in the current commercial agreement."
+    ]
+   },
+   {
+    "url": "https://www.jackandjill.ai/llms-full.txt",
+    "title": "www.jackandjill.ai",
+    "excerpts": [
+     "Q: What types of roles does Jill work best for? A: Jill covers engineering, product, design, marketing, sales, operations, and leadership roles.\n\n...\n\nThat's a huge, massive advantage to a recruiter who can speak at maximum to 100 people.\"\n* Timon Gregg, CEO of Strala ($8M Raised)\n\n================================================================================ SECTION: Pricing\n\nHeadline: Simple pricing.\nJill is free to start, with pricing that scales with your hiring. Jack is free for candidates.\n\"My first call with Jill, was amazing… she got the nuance of what we look for and then in ten minutes strong candidates appear on the dashboard.\"\n\n...\n\nHiring roles highlighted:\n* Founding GTM (Founding AE) (USD 295k+ total compensation, San Francisco)\n* Senior Account Executive (GBP 180k+ total compensation, London)\n* Founding Engineer (GBP 360k+ total compensation, London)\nPricing:\n* Candidate pricing is free.\n\n================================================================================ SECTION: About Us"
+    ]
+   },
+   {
+    "url": "https://web.jackandjill.ai/blog/series-a",
+    "title": "$40M Series A to make warm introductions at the scale of the internet | Jack & Jill",
+    "excerpts": [
+     "1. Blog\n2. /\n3. Company\n\n$40M Series A to make warm introductions at the scale of the internet\n\nMatthew Wilson (opens in new tab) · 15 September 2026\n\n...\n\nToday we’re announcing our $40M Series A, led by Air Street Capital with participation from Creandum and Madrona, to move faster toward a job market where every person and company has an agent in their corner.\nJack is an AI agent for your career. Jill is an AI agent for hiring. When Jack and Jill agree there’s a match, they introduce the candidate and company directly, skipping the application altogether.\nWe believe connecting an agent on either side of the job market is how it will finally run like clockwork.\nThat matters because the decisions we make about our careers are among the most important of our lives. And yet finding a job you love is still left to chance.\nWe can weigh every option when ordering food, booking a cab, or planning a holiday."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d57259873a3cebd5e55e86bb0eda083a"
+ }
+}

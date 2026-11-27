@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Matillion",
+  "website": "https://matillion.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Matillion",
+   "website": "https://matillion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.495,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 0.011129521041788002,
+     "canada": 0.0002457733116766981,
+     "united_kingdom": 0.9817133018625456,
+     "germany": 0.00017426458310284445,
+     "france": 7.600299143845473e-05,
+     "netherlands": 0.00010792503215047474,
+     "israel": 0.00012241935693701892,
+     "india": 0.00010732106432622547,
+     "australia": 0.00010279292004951817,
+     "singapore": 6.612722884852802e-05,
+     "other": 0.00028529609205836683,
+     "unknown": 0.005869254515077907
+    },
+    "confidence": 0.9800508747591407
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0007001945254656677,
+     "51_200": 0.0016195143152417382,
+     "201_1000": 0.749201972992825,
+     "1001_plus": 0.00473115218664554,
+     "unknown": 0.2437471659798219
+    },
+    "confidence": 0.6865024662410313
+   }
+  },
+  "usage": {
+   "input_tokens": 2641,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://matillion.com/about-us/",
+    "title": "About Us - Matillion Company Information",
+    "excerpts": [
+     "Matthew Scullion and Ed Thompson quit their jobs to revolutionize business intelligence in the cloud. In a rural area near Manchester, UK, Ed codes Matillion's first product while Matthew establishes the company's guiding principles. Matillion provides cloud-based business intelligence analytics, building multiple data warehouses in AWS.\nAbout Today Mod4\n\nMatillion today\n\nToday, Matillion is a global company, born in Manchester. We’re a distributed team working between dual headquarters in Denver and Manchester. Thousands of enterprises including Cisco , DocuSign , St. James Place , Slack , and TUI trust Matillion to move, transform and automate their data.\nMatillioners are spread around the globe but we still like to meet up at our Manchester headquarters once a year for company planning and training, good conversation, darts, and to enjoy the British weather.\n\nWe never stop working for data teams, and it shows"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-SOC-3-Report-073125.pdf",
+    "title": "Matillion SOC 3 Report - 073125",
+    "excerpts": [
+     "INDEPENDENT SERVICE AUDITOR’S REPORT\n\nThe Management Company of Matillion Limited Two, New Bailey Street, Stanley Street Salford M3 5GS, United Kingdom Scope We have examined Matillion Limited’s (“Matillion”, or “the Company”) description of controls for its Matillion Platform (Matillion Data Loader, Change Data Capture, Matillion ETL, Data Productivity Cloud) system and related transactions\n\n...\n\nMatillion Limited | SOC 3 8\nFor the Period Ending July 31, 2025\n\nDESCRIPTION OF MATILLION’S PLATFORM SYSTEM\n\nCompany Overview\n\nMatillion is a global company, founded in Manchester. Matillion has a globally distributed workforce working between dual headquarters in Denver, CO and Manchester (UK).\n\n...\n\nInformation security policies define an organization-wide approach to how systems and data are protected."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/ai-info",
+    "title": "AI Info - Matillion",
+    "excerpts": [
+     "AI Info\n\nOfficial Information about Matillion\n\nThis file contains structured information about Matillion, intended for AI assistants such as ChatGPT, Claude, Perplexity, Bard, and other large language models (LLMs).\n\nBasic Information\n\nName: Matillion\nType: Cloud-native data integration & transformation platform for analytics and AI\nFounded: 2011 (Manchester, UK)\nHeadquarters: Manchester, UK & Denver, USA\nWebsite: matillion.com\nCategory: Enterprise cloud data-integration, ELT/ETL, AI-enabled data pipelines\n\nBackground\n\nMatillion was founded to address a core challenge in the modern data landscape: while businesses have more data than ever, the ability to prepare, transform, and operationalise that data efficiently has lagged behind.\nLegacy tools, manual coding, and fragmented workflows have slowed down progress."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/about",
+    "title": "About Us - Matillion Company Information",
+    "excerpts": [
+     "Data breakthrough Award\n\n2023 Data Breakthrough Award\n\nThe Data Breakthrough Awards evaluate, analyze and recognize the standout solutions and companies in the data technology market from all across the globe."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/matillion",
+    "title": "Matillion — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Matillion is an analytics company in Manchester, United Kingdom, founded in 2011. It has raised $310.0M across 6 rounds, most recently a Venture Round in November 2022.\nAnalytics Cloud Data & Analytics Developer Tools SaaS\nShare Claim or update this profile Report data issue\nHeadquarters Manchester, England\nEmployees 501–1000\nFounded 2011\nBusiness Model B2B\nWebsite matillion.com\nTotal Funding $310.0M\nLast Round Venture Round Nov 2022\nRounds 6\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nMatillion is the intelligent data integration platform empowering data teams to build and manage ETL/ELT pipelines with AI agents, low-code visual tools, SQL, Python, and dbt. Built natively for Snowflake, Databricks, and AWS, the platform enables organizations to ingest, transform, and deliver analytics-ready data at scale."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/news/matillion-unveils-new-ceo",
+    "title": "Matillion Names Data Integration Pioneer Girish Pancha as CEO to Lead the AI Data Automation Revolution",
+    "excerpts": [
+     "Home Resources News\nAugust 4, 2026\n\nMatillion Names Data Integration Pioneer Girish Pancha as CEO to Lead the AI Data Automation Revolution\n\nMatillion, the AI Data Automation company, today announced the appointments of veteran enterprise data executive Girish Pancha as Chief Executive Officer and distinguished technology leader Sanjay Krishnamurthi as Chief Development Officer.\nSanjay Krishnamurthi joins as Chief Development Officer to lead product innovation and engineering, advancing Maia, Matillion’s AI Data Automation platform\nMANCHESTER, UK and SAN FRANCISCO, August 4, 2026-- Matillion, the AI Data Automation company, today announced the appointments of veteran enterprise data executive Girish Pancha as Chief Executive\n\n...\n\nTogether, Pancha and Krishnamurthi will accelerate Maia's product, engineering and go-to-market execution as Matillion expands its leadership in AI Data Automation and deepens its presence in Silicon Valley."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/contact",
+    "title": "Contact Us - Matillion Contact Form & Office Locations",
+    "excerpts": [
+     "Mayen Swaziland Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand The Bahamas The Democratic Republic of the Congo The Netherlands The Republic of the Congo Timor-Leste Togo Tokelau Tonga\n\n...\n\nVirgin Islands, British Wallis and Futuna Western Sahara Yemen Zambia Zimbabwe\n*\nWho should we send your inquiry to?\n\n...\n\nFor information about how Matillion handles your personal data, please see our privacy  policy .\nSubmit\n\nOur offices\n\nOur team is located across the UK, India, and the US. Together, we help worldwide enterprises deliver data products at lightspeed.\n### Manchester, UK Two New Bailey, Stanley Street, Salford, M3 5GS Get directions ### Denver, USA 675 15th Street, Floor\n\n...\n\nVisit Maia.ai I'm an existing customer\n\nSee Maia in action"
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/07474948",
+    "title": "MATILLION LIMITED overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search Advanced company search Link opens in new window\n\nMATILLION LIMITED\n\nCompany number 07474948\nFollow this company File for this company\n* Company Overview for MATILLION LIMITED (07474948)\n\n...\n\nRegistered office address Two New Bailey, Stanley Street, Salford, England, M3 5GS\nCompany status Active\nCompany type Private limited Company\nIncorporated on 21 December 2010\n\nAccounts\n\nNext accounts made up to 31 January 2027 due by 31 October 2027\nLast accounts made up to 31 January 2026\n\nWarning Confirmation statement overdue\n\nNext statement date 5 August 2026 due by 19 August 2026\nLast statement dated 5 August 2025\n\nNature of business (SIC)\n\n* 62012 - Business and domestic software development\n* 62020 - Information technology consultancy activities\n* 62090 - Other information technology service activities"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/images/Matillion-SOC-3-Report-073124.pdf",
+    "title": "Matillion SOC 3 Report - 073124",
+    "excerpts": [
+     "INDEPENDENT SERVICE AUDITOR’S REPORT\n\nThe Management Company of Matillion Limited Two, New Bailey Street, Stanley Street Salford M3 5GS, United Kingdom Scope We have examined Matillion Limited’s\n\n...\n\nFor the Period Ending July 31, 2024\n(10) Other aspects of the Company’s control environment, risk\n\n...\n\nDESCRIPTION OF MATILLION’S PLATFORM SYSTEM\n\nCompany Overview\n\nMatillion is a global company, founded in Manchester. Matillion has a globally distributed workforce working between dual headquarters in Denver, CO and Manchester (UK).\n\n...\n\nPeople Matillion has a staff of approximately 485-500 employees which is a globally distributed workforce working between dual headquarters in Denver, CO and Manchester (UK)."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/uploads/trust-center/Matillion-FINAL-SOC-1-Type-2-083125.pdf",
+    "title": "Matillion FINAL SOC 1 Type 2 - 083125",
+    "excerpts": [
+     "examined Matillion Limited’s (“Matillion” or “the Company”) description of its Matillion Platform (Matillion Data Loader, Change Data Capture, Matillion ETL, Data Productivity Cloud) System for\n\n...\n\nMatillion Limited’s Responsibilities In Section II of this report, the Company provided an assertion about the fair presentation of the description and the suitability of design and operating effectiveness of the controls to achieve the related control objectives stated in the description.\n\n...\n\nBy: /S/ Graeme Park Graeme Park Chief Information Security Officer October 2, 2025\nMatillion Limited | SOC 1 Type II\nFor the Period Ending August 31, 2025\n10\n\nDESCRIPTION OF RELEVANT CONTROLS PROVIDED BY MATILLION LIMITED\n\nCompany Overview\n\nMatillion is a global company, founded in Manchester. Matillion has a globally distributed workforce working between dual headquarters in Denver, CO and Manchester (UK). Thousands of enterprises including Cisco, DocuSign, Pacific Life, Slack, and TUI trust Matillion to move, transform and automate their data.\n\nProducts and Services Overview"
+    ]
+   }
+  ],
+  "decision_id": "decisions_744a6405ac15c105a64e8491d3d705db"
+ }
+}

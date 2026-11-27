@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SiMa.ai",
+  "website": "https://sima.ai",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiMa.ai",
+   "website": "https://sima.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.538,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.08175620644023501
+   }
+  },
+  "usage": {
+   "input_tokens": 3736,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://sima.ai/privacy-policy",
+    "title": "Privacy Policy - SiMa AI",
+    "excerpts": [
+     "SiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\nNatural, Multimodal interaction running fully on-device\nLearn more\n* Products\nSoftware\n* Palette\nHardware\n* Modalix MLSoC Family\n* Boards and Devkits\n* About\nAbout Us\n* Our Story\n* Careers\nMedia\n* Newsroom\n\n...\n\n* Buy\nSiMa.ai Privacy Policy\nLast Updated: November 10, 2025\nThis Privacy Policy is designed to help you understand how SiMa Technologies, Inc. (“SiMa.ai,” “we,” “us,” or “our”) collects, uses, processes, and shares your personal information, and to help you understand and exercise your privacy rights. We receive personal information when you use or access the SiMa.ai website or utilize our Services.  We may also collect personal information as further described in the Section below entitled “PERSONAL INFORMATION WE COLLECT”. This Privacy Policy does not apply to any third-party websites, services, or applications, even if they are accessible through our Services.\nTABLE OF CONTENTS:\n\n...\n\nEEA Data Protection Authorities (DPAs)\nSwiss Federal Data Protection and Information Commissioner (FDPIC)\nUK Information Commissioner’s Office (ICO)\nCONTACT US\nSiMa.ai is the controller of the personal information we process under this Privacy Policy. If you have any questions about our privacy practices or this Privacy Policy, or to exercise your rights as detailed in this Privacy Policy, please contact us at:\nSiMa Technologies, Inc\n333 W San Carlos, Suite 1100\nSan Jose, CA 95110\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "https://sima.ai/our-story/",
+    "title": "Our Story - SiMa AI",
+    "excerpts": [
+     "SiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\nNatural, Multimodal interaction running fully on-device\nLearn more\n* Products\nSoftware\n* Palette\nHardware\n* Modalix MLSoC Family\n* Boards and Devkits\n* About\nAbout Us\n* Our Story\n* Careers\nMedia\n* Newsroom\n* Blogs\n* Events\n* Partners\n* Resources\nResources\n* Developer Center\n* Model Browser\n* Contact Us\n* Buy\nOur Story\n\nLeading in the Era of Physical AI\n\nScaling Physical AI across robotics, drones, automotive, and beyond.\n“We believe Physical AI will define the next decade of computing.”\nKrishna Rangasayee — CEO and Founder, SiMa.ai\nCompany One Pager\nSiMa.ai — The Future of Physical AI\nWe started SiMa.ai with a conviction: that the next era of AI wouldn't be won in the cloud, but at the edge — in the machines that see, move, and act in the physical world. That belief has driven every decision we've made since 2018.\nToday, from our headquarters in San Jose to offices across eight countries, a team of silicon architects, ML researchers, and systems engineers is turning that conviction into the platform physical AI is built on.\nOur Journey\n\nFrom Thesis to Industry Leader\n\nGovernance\n\nBoard of Directors\n\nMoshe Gavrielov\n\nMoshe Gavrielov\n\nChairman\nKrishna Rangasayee\n\nKrishna Rangasayee\n\nFOUNDER & CEO, SiMa.ai\nHarry Kroeger\n\n...\n\nBoard Member\nAndrew Homan\n\nAndrew Homan\n\nBoard Member\nLip-Bu Tan\n\nLip-Bu Tan\n\nBoard Member\nWhere We Are\n\nGlobal Offices\n\nUnited States\n\n333 W. San Carlos St., Suite 1100 San Jose, CA 95110\n\nGermany\n\n70184 Stuttgart Germany\n\nIndia\n\nBagmane Tech Park, Unit 02, 2nd Floor, B Wing CV Raman Nagar, Bengaluru – 560093\n\nIsrael\n\n12 Haharat St Modiin Industrial Zone\n\nJapan\n\nLevel 20, Marunouchi Trust Tower 1-8-3 Marunouchi, Chiyoda-ku Tokyo 100-0005\n\nKorea\n\nB105-E247ho, 196 World Cup-ro, Mapo-gu Seoul, Republic of Korea\n\nPoland\n\nAleksander Banach and Tomasz Sekreck 80-001 Gdańsk\n\nTaiwan\n\n221, New Taipei City Xizhi District, Section 1 Xintaiwu Rd, 75號\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "http://sima.ai/",
+    "title": "Home – SiMa.ai: Scaling Physical AI",
+    "excerpts": [
+     "Learn about Palette Neat, the agentic software environment that abstracts heterogeneous compute complexity — so you go from model assets to working applications in days, not months.\nGet the Tech Brief\nPalette Neat\nAgentic Environment\nPalette Neat — Agentic Environment\n1 of 3\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "https://sima.ai/government",
+    "title": "Government - SiMa AI",
+    "excerpts": [
+     "SiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\nNatural, Multimodal interaction running fully on-device\nLearn more\n* Products\nSoftware\n* Palette\nHardware\n* Modalix MLSoC Family\n* Boards and Devkits\n* About\nAbout Us\n* Our Story\n* Careers\nMedia\n* Newsroom\n\n...\n\n* Buy\nSiMa.ai in Government\n\nMission-Critical AI .\n\nDeployed at the Edge .\nSiMa.ai powers secure, high-performance intelligence for mission-critical government operations — from public safety and border security to vehicle analytics and UAV-based surveillance, all processed on-device with no cloud dependency.\nGet Started Today\n\nApplications\n\nAerospace and Defense\n\nAerospace and Defense\n\nAerospace and Defense\n\nWe Enable\n\n...\n\nVehicle Analytics\n\nHow It Works\nSiMa.ai runs type-of-vehicle classification, licence plate recognition, and anomaly detection models simultaneously on-device — delivering multi-stream vehicle intelligence and real-time alerts for lane crossing, tailgating, and wrong-way driving across traffic networks without cloud infrastructure.\nKey Benefits\n* Type-of-vehicle classification across all lanes simultaneously\n\n...\n\n* Lane Crossing, Tailgating, Driving in Opposite Direction\nDemo\n\nWhy Agencies Choose SiMa.ai\n\nPurpose-built silicon and software for mission-critical Physical AI — from public safety to UAV-based perimeter defense.\n\nOn-Device and Data Privacy\n\nAll inference runs on-device — sensitive government data never leaves the secured perimeter. SiMa.ai’s MLSoC delivers high-density multi-stream analytics within strict size, weight, and power constraints for deployment anywhere.\n\n...\n\nDelivers industry-leading performance per watt, enabling high-density multi-stream analytics in power- and thermally-constrained deployments — from drones and surveillance towers to vehicles and portable field systems.\n\nFlexibility and Scalability\n\nCustomers choose levels of accuracy and resolution. Scales across AI model families without breaking power budget. Palette Software expedites transition from incumbent solutions or building end-to-end applications within days/hours.\n\nBroad Support\n\nSoM and SoC delivering SWaP* requirements on a single chip with a 10-year lifetime. Direct technical, AI, and Chip Down Design support; vibration-resistant single-board designs. Operates reliably in temperatures from -40°C through 85°C.\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "https://sima.ai/wp-content/uploads/2026/10/SiMa.ai-One-Pager-Brochure-v2.pdf",
+    "title": "Why SiMa.ai Palette Agentic Software Suite for Physical AI Industry-Leading Hardware with Modalix MLSoC, Boards and DevKits",
+    "excerpts": [
+     "© 2026 SiMa Technologies, Inc. All rights reserved. SiMa.ai is a trademark of SiMa Technologies, Inc. All specifications are subject to change without notice. Rev. 2026.8\nSiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency, and ease of use to Physical AI applications. The company is focused on scaling Physical AI across robotics, automotive, drones, industrial automation, aerospace and defense, smart vision, and healthcare.\nOur silicon and software is co-optimized for complex physical AI applications, including computer vision and GenAI, delivering unmatched power efficiency (<10W), fast bootup time, industrial grade operation, privacy and security, and the highest performance per watt per dollar in the industry.\nSiMa.ai’s Palette Software Suite accelerates AI development cycles and simplifies complex workflows, so customers can successfully deploy their applications into production quickly. The integrated Palette Neat™ agentic development environment automatically configures model requirements and orchestrates SiMa.ai’s hardware in the background, slashing application development from weeks or months to days. It automates complex compute processes and ensures a seamless transition from other vendors’ solutions to SiMa.ai.\n\nPalette Agentic Software Suite for Physical AI\n\nSiMa.ai’s hardware delivers low-power, high-performance Physical AI through the Modalix™ MLSoC - a 50 TOPS chip with integrated vision, ML, and multi-core Arm processing for full vision and GenAI execution on-device. Modalix comes in several formats: MLSoC, PCIe HHHL, DevKit 3.0, as well as a pin and form-factor compatible drop-in replacement SoM, for systems using leading GPU-based SoMs, enabling rapid development and deployment across verticals.\n\nIndustry-Leading Hardware with Modalix MLSoC, Boards and DevKits\n\nLearn more at sima.ai\n\nWhy SiMa.ai"
+    ]
+   },
+   {
+    "url": "https://sima.ai/smart-vision/",
+    "title": "Smart Vision - SiMa AI",
+    "excerpts": [
+     "SiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\nNatural, Multimodal interaction running fully on-device\nLearn more\n* Products\nSoftware\n* Palette\nHardware\n* Modalix MLSoC Family\n* Boards and Devkits\n* About\nAbout Us\n* Our Story\n* Careers\nMedia\n* Newsroom\n* Blogs\n* Events\n* Partners\n* Resources\nResources\n* Developer Center\n* Model Browser\n* Contact Us\n* Buy\nSiMa.ai in Smart Vision\n\nReal-time Intelligence.\n\nZero Cloud Latency.\nFrom pixels to real actionable insights. SiMa.ai transforms video feeds into multimodal, decisionmaking intelligence capabilities.\nGet Started Today\nPartner Highlight\nWobot AI\nAutomated Retail Intelligence\nCustomer/Partner Story\n\nApplications\n\nSmart Retail\n\nSmart Retail\n\nSmart Retail\n\nWe Enable\n* Smart shelf monitoring and automated inventory management\n* Behavioral analytics for store layout optimization\n* Real-time loss prevention and suspicious activity detection\nWhy SiMa.ai\nLow-latency edge inference enables real-time store decisions without cloud round-trips.\nIntelligent Video Security\n\nIntelligent Video Security\n\nIntelligent Video Security\n\nWe Enable\n\n...\n\nIntelligent Video Systems\n\nHow It Works\nSiMa.ai analyzes up to 80 concurrent video streams on-device, detecting people, objects, and events in real time without cloud round-trips.\nKey Benefits\n* High-density 16- and 80-channel video analytics on a single low-power platform\n* Real-time alerts for security, safety, and operational events\n* Sensitive video remains on-premises for privacy and resilience\nBrief |\nUse Cases and Demos\n\n...\n\nPalette Software Suite enables complicated pipeline development in days or hours rather than months or weeks. Seamlessly compile, profile, and deploy complex multi-model pipelines.\n\nOn-Device Security and Latency\n\nEliminate cloud round-trips for zero-latency inference. Keep sensitive visual data strictly on-premises, drastically reducing bandwidth costs and ensuring complete privacy.\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "https://sima.ai/mlsoc",
+    "title": "MLSoC Family - SiMa AI",
+    "excerpts": [
+     "Modalix MLSoC.\n\nOne architecture, endless scale.\n50 TOPS of multimodal AI at sub-10W.\nInside the Modalix MLSoC\nSingle chip, multimodal AI applications under 10W\nModalix MLSoC Block Diagram\nPrecision BF16 / INT8 / INT16\nInterfaces MIPI, USB, PCIe Gen5 RC, SPI\nWorkloads CNN, ViT, LLM, LMM\nSecurity TrustZone, Encryption, eKeys\nProduct Brief\nThe Modalix Advantage\n\n...\n\nLearn about Palette Neat, the agentic software environment that abstracts heterogeneous compute complexity — so you go from model assets to working applications in days, not months.\nGet the Tech Brief\nPalette Neat\nAgentic Environment\nPalette Neat — Agentic Environment\n1 of 3\n  \n© 2026 SiMa Technologies, Inc. All rights reserved.\nPrivacy Policy Quality Policy Terms & Conditions\n×"
+    ]
+   },
+   {
+    "url": "https://sima.ai/our-technology/",
+    "title": "Our Technology - SiMa",
+    "excerpts": [
+     "OUR TECHNOLOGY\n\nMachine Learning. Effortless.\nSo you need to add ML to your product. Simple, right? Wrong. ML solutions weren’t purpose built for the embedded edge — everything you find is adapted for it. It’s like putting a square peg in a round hole. At SiMa.ai, we are simplifying the process of adding ML to your products by delivering the first software-centric purpose-built MLSoC™ platform with push-button performance for Effortless ML deployment and scaling at the embedded edge so you can get your products to market faster.\nRun any computer vision application, any network, any model, any framework, any sensor, any resolution."
+    ]
+   },
+   {
+    "url": "https://sima.ai/wp-content/uploads/2025/09/SiMa.ai-Company-Description.pdf",
+    "title": "About SiMa: SiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency,",
+    "excerpts": [
+     "Company Description Ver dated Sep 3, 2025\nAbout SiMa: SiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency, and ease of use to Physical AI applications. Focused on scaling Physical AI across robotics, automotive, industrial automation, aerospace & defense, smart vision, and healthcare, SiMa.ai is led by seasoned technologists and backed by top-tier investors. Headquartered in San Jose, California. Learn more at sima.ai."
+    ]
+   },
+   {
+    "url": "https://docs.sima.ai/",
+    "title": "Welcome to SiMa.ai Developer Guide! — Documentation  documentation",
+    "excerpts": [
+     "SiMa Software has moved to Palette Neat, the new AI agentic-driven application development framework. For the latest documentation, please visit developer.sima.ai .\nDocumentation\n* \n* Welcome to SiMa.ai Developer Guide!\n* View page source\n\nWelcome to SiMa.ai Developer Guide! \n\nSiMa’s software development offering centers around a GStreamer pipeline that can be defined, packaged, and deployed to the SiMa MLA for accelerated inferencing.\nSoftware Ecosystem Diagram\nAt the heart of this ecosystem is Palette , a containerized development environment that serves as the backbone of the SDK.\n\n...\n\nTogether, Palette , ModelExecutor , and Edgematic deliver a flexible and scalable development experience, enabling developers to choose between comprehensive workflows or rapid on-device inferencing, regardless of the target system architecture .\nNext\n© Copyright 2025, SiMa Technologies.\nBuilt with Sphinx using a theme provided by Read the Docs .\nOther Versions v: latest\nBuild Info\n738461d\nlatest\nTags v2.0.0 v1.7.0 v2.1.1 v2.1.2 v2.1.0"
+    ]
+   }
+  ],
+  "decision_id": "decisions_a4bab1990ab21f06e8bb0922d510c87a"
+ }
+}

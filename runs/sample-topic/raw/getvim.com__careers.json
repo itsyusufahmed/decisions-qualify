@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Vim",
+  "website": "https://getvim.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vim",
+   "website": "https://getvim.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.486,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.06240258647021683
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.07108409057457477
+   }
+  },
+  "usage": {
+   "input_tokens": 2743,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://getvim.com/",
+    "title": "Vim: Healthcare Integration Solutions Platform",
+    "excerpts": [
+     "Introducing AgentFlow : where agents, code and your people run the work together.\nVim\nPlatform How we work Use cases\nCompany\nAbout Vim Who we are, and what we stand for.\n\n...\n\nContact us Talk to our team about your workflow.\nTalk to us Menu\n\nThe AI operating system for healthcare.\n\nVim’s platform and forward deployed engineers put AI agents to work on your real workflows. Live in weeks, inside your EHRs and legacy systems.\nBring us one workflow How we work\nWork email Get started\nWalter H. Day 4 of 21\n\nTrusted by industry leaders\n\nUse cases across the care journey.\n\n...\n\nA yes on the phone often never becomes an appointment.\nWith Vim Vim aggregates payer gap reports, EHR data and clinical data from HIEs into one accurate list.\n\n...\n\nLee's patients Example\nPayer A list · 3 weeks old One list · ranked by need 0 booked 1 booked 2 booked 3 booked\nPayer A Payer B EHR HIE"
+    ]
+   },
+   {
+    "url": "https://www.getvim.ai/careers/technical-support-team-lead",
+    "title": "Technical Support Team Lead",
+    "excerpts": [
+     "For Developers\nResources\nCompany\nRequest a demo\nAll open rolesCareers at Vim\n\nTechnical Support Team Lead\n\nCommercialNew York, New York, United StatesPosted August 12, 2026\nApply for this role\n\nTHE PROBLEM YOU'LL SOLVE\n\nVim embeds clinical intelligence directly into EHR workflows, powering value-based care (VBC) at the point of care. The technical support team is the critical bridge between what the platform promises and what providers experience. As the VBC business grows, so does complexity.\n\n...\n\nYou've done this before, and done it well\n* You have 3 to 5 years as a technical support engineer inside a fast-paced SaaS company.\n\n...\n\nRole at a glance\n\nTeam\nCommercial\nLocation\nNew York, New York, United States\nPosted\nAugust 12, 2026"
+    ]
+   },
+   {
+    "url": "https://data-docs.getvim.com/general-information.html",
+    "title": "Vim Overview | Vim Data Source Documentation",
+    "excerpts": [
+     "Table of Contents for current page\n\nVim Overview ​\n\nWhat is Vim? ​\n\nVim connects healthcare organizations to providers at the point of care by embedding actionable clinical insights directly into supported electronic health record (EHR) workflows. Our goal is to help providers take informed action during the encounter—without leaving the EHR.\nThis document explains how you can send your data to Vim, via file or API, so it can be surfaced meaningfully inside the EHR outlining the key concepts, requirements and configurations to support integration.\n\n...\n\nNew EHRs are added based on partner demand. If you don’t see your EHR listed, please contact us.\n\nVim Applications Overview ​\n\nCare Insights ​\n\nCare Insights is Vim’s core application that helps providers make informed, real-time decisions by surfacing relevant clinical and operational information directly within the EHR."
+    ]
+   },
+   {
+    "url": "https://www.getvim.ai/careers",
+    "title": "Build the next chapter of",
+    "excerpts": [
+     "Source: https://www.getvim.ai/careers Join the team building the future of healthcare.\n\n...\n\nCareers at Vim\n\nBuild the next chapter of\n\nhealthcare with us.\nVim is a small team holding a very large lever — quietly rebuilding the connective tissue of healthcare. If that sounds like your kind of work, you'll feel right at home.\nHow we work\n\nValues & principles.\n\nThe operating system behind every team at Vim.\n\n#vimandvigor\n\n...\n\nHybrid or remote, whichever lets you do your best work.\n\nUnlimited PTO\n\nTake the time you need; we trust you to balance it.\n\nFull benefits\n\nMedical, dental, vision, 401(k), parental leave, and more.\n\n...\n\nHonest goals, honest feedback, no theater.\nOpen roles\n\nFind your seat at\n\nthe table.\nSee open roles\n(image: Vim)\nAgentic AI for the healthcare enterprise."
+    ]
+   },
+   {
+    "url": "https://www.getvim.com/careers",
+    "title": "Careers — Vim",
+    "excerpts": [
+     "Trust Center Security, compliance and data protection. Contact us Talk to our team about your workflow.\nTalk to us Menu\nCareers at Vim\n\nBuild the next chapter of\n\nhealthcare with us.\nVim is a small team holding a very large lever — quietly rebuilding the connective tissue of healthcare. If that sounds like your kind of work, you'll feel right at home.\nHow we work\n\nValues & principles.\n\nThe operating system behind every team at Vim.\n\n#vimandvigor\n\nWe have a fiery soul — positivity, optimism, and outstanding energy.\n\n...\n\nHybrid or remote, whichever lets you do your best work.\n\nUnlimited PTO\n\nTake the time you need; we trust you to balance it.\n\nFull benefits\n\nMedical, dental, vision, 401(k), parental leave, and more.\n\n...\n\nTransparency\n\nHonest goals, honest feedback, no theater.\nOpen roles\n\nFind your seat at\n\nthe table.\nSee open roles\nVim\nAgentic AI for the healthcare enterprise.\n* HITRUST\n* SOC 2 Type II\n* HIPAA\n\nPlatform"
+    ]
+   },
+   {
+    "url": "https://www.getvim.ai/Careers.html",
+    "title": "Careers — Vim",
+    "excerpts": [
+     "Platform\nSolutions\nFor Providers\nFor Developers\nResources\nCompany\nRequest a demo\nCareers at Vim\n\nBuild the next chapter of\n\nhealthcare with us.\nVim is a small team holding a very large lever — quietly rebuilding the connective tissue of healthcare. If that sounds like your kind of work, you'll feel right at home.\nHow we work\n\nValues & principles.\n\nThe operating system behind every team at Vim.\n\n#vimandvigor\n\nWe have a fiery soul — positivity, optimism, and outstanding energy.\n\n...\n\nHybrid or remote, whichever lets you do your best work.\n\nUnlimited PTO\n\nTake the time you need; we trust you to balance it.\n\nFull benefits\n\nMedical, dental, vision, 401(k), parental leave, and more.\n\n...\n\nHonest goals, honest feedback, no theater.\nOpen roles\n\nFind your seat at\n\nthe table.\n* Commercial Director Strategic Accounts New York, New York, United States View role"
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/viam",
+    "title": "Viam careers: 7 open roles, 17% remote, pay from $190k - landed.jobs",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Viam\nViam\n\nViam careers\n\nOfficial careers page: job-boards.greenhouse.io/viamrobotics ↗\nViam is hiring: 9 open roles as of November 21, 2026, 14% remote, 63% of them senior level. Posted pay runs $180k–$250k. The roles ask most for MongoDB, Python and Go.\n9 open roles · updated 21 Nov 2026\nSoftware engineering 4 open\nSoftware Engineering Intern (Summer 2027) New York Director, Forward Deployed Engineering New York Lead Software Engineer, Data Platform New York\n\n...\n\n* Director, Forward Deployed Engineering New York\nSee which fit you 10 free applications · No card\nViam is an engineering platform for data, AI, and automation in the physical world.\n\n...\n\nChecked on Viam’s careers page Nov 21, 2026\nViam Product Marketing Manager, Developer Platform Viam New York, NY Product Marketing Manager, Developer Platform New York, NY Pay not posted 1d ago Viam"
+    ]
+   },
+   {
+    "url": "https://data-docs.getvim.com/",
+    "title": "Vim Data Source Documentation",
+    "excerpts": [
+     "Vim Data Source Documentation\nSearch documentation K\nMain Navigation Home General Information File Integration API Integration\nAppearance\n\nData Source Integration Technical Documentation\n\nBegin to surface your data and insights to enhance value-based care where provider care teams are already working – within EHR workflows.\nData Source Integration Demo Video\n## Vim Overview See how Vim connects your data to EHR workflows and delivers insights at the point of care. Learn more\n## File Integration Follow a step-by-step guide to sending structured files to Vim for ingestion and display within supported EHRs. Learn more\n## API Integration Review the technical requirements and payload structure to support real-time integration with Vim via API. Learn more\nReleased under Vim's Terms of Service\nCopyright © Vim, Inc"
+    ]
+   },
+   {
+    "url": "https://knowledgebase.getvim.com/home/vim-canvas",
+    "title": "Using the Vim Canvas™ Marketplace",
+    "excerpts": [
+     "What You Can Do in the Marketplace\n\n* Browse available third-party applications\n* Watch demo videos for select tools\n\n...\n\nIf your organization’s Marketplace settings are set to allow a user to directly add applications then:\n* The app will be automatically added\n\n...\n\n* Vim will notify the organization’s Console Account Owner of the request .\n* For individual application requests - if the request is approved by the Console Account Owner, then the user will receive a notification that the app is ready—along with a follow-up email confirming activation or outlining any next steps.\n* For applications that require an organization-level subscription , Vim will ask the Console Account Owner for permission to share their contact information with the app developer, who will contact them to discuss next steps."
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   }
+  ],
+  "decision_id": "decisions_288db844ed48f4d79f9def1c9be60dc0"
+ }
+}

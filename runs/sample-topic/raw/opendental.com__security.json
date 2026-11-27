@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Open Dental Software",
+  "website": "https://opendental.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Open Dental Software",
+   "website": "https://opendental.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.04037831407028629
+   }
+  },
+  "usage": {
+   "input_tokens": 3970,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.opendental.com/site/hipaaopendental.html",
+    "title": "Open Dental Software - HIPAA at Open Dental Software, Inc.",
+    "excerpts": [
+     "Table of Contents\nHelp\nHome\nSearch\nHIPAA at Open Dental Software, Inc.\nSee United States Regulatory Information .\nBelow is a summary of how Open Dental Software, Inc addresses HIPAA guidelines and standards.\nOpen Dental Software, Inc. follows HIPAA guidelines and standards for security and privacy, implementing physical and electronic safeguards, including encryption. Open Dental software is a tool to help you become HIPAA compliant. It is up to you to make sure your practice is secure. See HIPAA and Your Practice .\nOpen Dental Software, Inc. performs risk assessments Open Dental Software, Inc. follows the NIST SP800-30 rev.1 protocol for risk assessments. This is the current, required protocol for analyzing potential PHI security risks. Following this protocol, we evaluate each risk's likelihood and impact, and implement security measures to address them. Open Dental actively reviews and edits a remediation checklist to document vulnerabilities and track the resolutions.\nOur last Risk Assessment was completed on 08/28/2025. All risks (if any) were evaluated and addressed."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/manual/security.html",
+    "title": "Open Dental Software - Security",
+    "excerpts": [
+     "Table of Contents\nManual\nHome\nManual v24.4 + v24.3 v24.2 v24.1 v23.3 v23.2 v23.1 v22.4 v22.3 v22.2 v22.1 v21.4 v21.3 v21.2 v21.1 v20.5 v20.4 v20.3 v20.2 v20.1 v19.4 v19.3 v19.2 v19.1 v18.4 v18.3 v18.2 v18.1 v17.4\nManual Search\nSecurity\nIn the Main Menu , click Setup, Security .\nSetting up security for the Open Dental program will help protect patient data and track user access. This is an important component of a security plan as well as a requirement for HIPAA compliance.\n* Only users with the Security Admin security permission can access the Security area.\n* Every person who uses Open Dental should have a unique user name and password for logging on.\n* Other options, such as automatic log-off and lock dates, can also be set.\nSee our video: Security and User Permissions Webinar .\nAlso see: Permissions .\nTracking authorized use of Open Dental: Every time a user logs in, logs off or closes Open Dental, an entry is created in the Audit Trail . Another option is to use the Windows audit feature."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/vendorssupplementalservices.html",
+    "title": "Open Dental Software - Vendors - Supplemental Services and Products",
+    "excerpts": [
+     "Table of Contents\nHelp\nHome\nSearch\nVendors - Supplemental Services and Products\n* The vendors listed below offer supplemental services and products to Open Dental customers. We do not necessarily endorse any of these companies, nor do we provide technical support for their products. If you have a negative experience with a third-party, please email service@opendental.com . Descriptions below are provided directly by the third-party vendor. For additional vendors, see: Third-Party Vendors . | Open Dental does not share your information for marketing purposes. Also see: Clearinghouses Native Payment Integrations Computer Networking Consulting Equipment & Supply Dealers Open Dental has issued warnings about some third-party companies. See Third-Party Warnings for details.\n\n...\n\n*  | CERTIFY CARE is a secure, cloud-based platform designed to streamline patient intake, improve workflows, optimize revenue cycle and enhance patient experience. Key features include: FaceCheck biometric authentication, Workflow automation, Manage Waitlist with analysis, Patient journey insights, Automated payments, Ensures compliance (HITRUST, SOC II, PCI-DSS), and Offers flexible integration. CERTIFY CARE enhances operations, security, and care delivery through automation and seamless communication.\n\n...\n\n*  | Subscribili offers a fully integrated and customizable subscription platform that drives recurring revenue and increases patient loyalty. Patients on a subscription plan are 25% more likely to return for care and 3 times more likely to accept treatment compared to uninsured patients. A subscription plan program attracts new patients, retains them longer, and significantly increases your bottom line. DMPO and TPA licensed as well as SOC2 certified, we take compliance and security seriously. Our Ascend integration simplifies your workflows and ensures plan benefits are provided and tracked seamlessly.\n\n...\n\n*  | VoiceCare AI uses state-of-the-art generative voice AI technology to handle millions of inbound and outbound calls each year. Our HIPAA-compliant, SOC 2 Type II attested platform is deeply integrated with Open Dental to automate 95% of routine calls, including benefit breakdowns, estimates, claims follow-ups, appeals, denials, appointment scheduling, FAQs, and more. By minimizing call wait times and easing administrative workloads, we supercharge your staff to focus on high-touch patient interactions. Built for accuracy, efficiency, and scalability, VoiceCare AI ensures your practice delivers reliable, multilingual patient and payer communication-day or night, delivering effective patient care."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/hipaa.html",
+    "title": "Open Dental Software - HIPAA",
+    "excerpts": [
+     "Table of Contents\nHelp\nHome\nSearch\nHIPAA\nSee United States Regulatory Information .\nThe responsibility for HIPAA compliance falls to each dental office. It is up to you to make sure your practice is secure. Open Dental software is a tool to help you become HIPAA compliant. See HIPAA at Open Dental Software, Inc. .\nHIPAA is an acronym for the Health Insurance Portability and Accountability Act, a federal law to protect Protected Health Information (PHI).\n* The HIPAA Privacy Rule regulates the use and disclosure of all PHI."
+    ]
+   },
+   {
+    "url": "https://denture-id.com/product/open-dental",
+    "title": "Open Dental Pricing 2026: from $199/mo, 4.5★ & Alternatives",
+    "excerpts": [
+     "Home / Practice Management / Server-based PMS / Open Dental\nServer-based PMS\n\nOpen Dental\n\nby Open Dental · opendental.com ↗\nThe most transparent and most widely integrated dental PMS: $199/mo then $149, every fee public. You run the server yourself.\nCompare with Dentrix\n8.1 #1/16\nDenture-ID Data Index #1 of 16 in server-based PMS · method di-0.3\n★ 4.5 /5 · 136 public reviews\nData completeness 88%\nhigh confidence 25 cited sources verified Nov 17, 2026 next review Dec 29, 2026\nReview Profile Features Integrations Pricing Ratings Fit Compliance Company Markets Alternatives\nReview\n\nOpen Dental review: our verdict\n\nBy the Denture-ID Research Desk · updated Sep 30, 2026 · based on vendor documentation, published pricing and public user reviews; not hands-on tested\nReviewed by Prof. Tanya Villalpando Mitchell, RDH, MS , Professor of Dental Hygiene & Academic Researcher · Editorial Board\nOpen Dental is the best value in dental practice management if you can look after a server.\n\n...\n\n* Cloud hosting is a separate package from $250 a month on top of support\n\nWhat Open Dental is\n\nOpen Dental is practice management software for dental offices of any size, installed on a server in the practice with a MySQL or MariaDB database. It covers scheduling, charting and perio charting, treatment planning, insurance and claims, ledger, imaging, reporting and custom queries.\nThe name causes confusion. It is not free, and it is not open source in the usual sense: the vendor says source code is sometimes shared with certain large customers under a non-disclosure agreement. “Open” is better read as open data and open integration. You own and host the database, you can write your own queries against it, and there is a documented API.\n\nPricing: everything is published\n\nWe read the vendor's fee schedule on September 30, 2026.\n\n...\n\n* Offices that want the vendor to handle hosting, security and backups by default\n* Teams that judge software on a modern-looking interface\n* Practices with no IT support at all\n\nPractice size\n\n✓ Solo ✓ 2–5 operatories ✓ 6–15 operatories ✓ 16+ operatories Multi-location ✓ DSO\nSpecialties — Deployment On-premise server Platforms windows Local server Required Open API ✓ API docs ↗ Support phone, chat, email\n\nCompliance & security\n\n✓ HIPAA Claimed by vendor\n? BAA available Not verified\n? SOC 2 Type II Not verified\n? HITRUST Not verified\n? GDPR Not verified\n? PIPEDA (Canada) Not verified\n“Claimed by vendor” means a public statement we could cite; it is not an audit. Ask for the SOC 2 report or signed BAA before you share patient data.\n\nCompany\n\nVendor Open Dental Employees 201–500\n\nMarkets\n\nCA\nUK\nEU\nUS\nMENA\nAPAC\nLATAM\nAU\nNZ\nMarkets the vendor actively sells into: United States, Canada.\n\n...\n\nDenture-ID is an independent review site and cannot access or reset Open Dental accounts — use the vendor's own login and password-reset pages. How do I contact Open Dental support?\nSupport is provided by Open Dental via phone, chat, and email. Contact details are on opendental.com.\nSources 25 cited · 28 field-level citations\n1. Open Dental Cloud Integrations · opendental.com · vendor site\n2. Open Dental Native Integrations · opendental.com · vendor site\n3. Open Dental Integration Types · opendental.com · vendor site\n4. Open Dental Supplemental Services · opendental.com · vendor site\n5. Open Dental Reviews (French) · capterra.fr · review platform\n6. Open Dental Software Reviews & Pricing - 2024 · capterra.com · review platform\n7. Clearinghouses - Open Dental · opendental.com · vendor site\n8. Open Dental Software · opendental.com · vendor site\n9. Open Dental Reviews 2024 · g2.com · review platform\n10. Open Dental Reviews - Capterra · capterra.com · review platform\n11. Open Dental Software Opiniones & Precios 2024 · capterra.pe · review platform\n\n...\n\n23. Version Information - Open Dental · opendental.com · vendor site\n24. Open Dental Software fees · opendental.com · pricing page\n25. Open Dental conversion services and fees · opendental.com · pricing page\nSpotted something outdated? Report a correction .\ndenture ·id\nIndependent, data-first dental software intelligence. We track 513 products across 56 categories with 6,308 cited sources. Scores are computed from data, never sold.\nTools & research\n\n...\n\n* Compatibility finder\n* Compare products\n* Dental Software Index\n* Buyer guides\n* Glossary\nTrust\n* How we score\n* Editorial Board\n* Editorial policy\n* Affiliate disclosure\n* All vendors\n* About\n* Report a correction\n© 2026 Denture-ID. Product names and trademarks belong to their owners. Data last verified 2026-11-17. Nothing here is medical, legal or financial advice."
+    ]
+   },
+   {
+    "url": "https://opendental.com/",
+    "title": "Open Dental Software - Practice Management Software",
+    "excerpts": [
+     "Quality Software for Dental Offices\n\nComprehensive, highly customizable dental practice management software at an affordable price for practices of any size.\nOrder Open Dental\n\nBoost Efficiency with eServices\n\n* Patient Portal\n* Payment Portal\n* Web Forms\n* Web Sched\n* Secure Email\n* Integrated Texting\n* Automated Messaging\n* ODMobile\n* ODTouch\n* eClipboard\n\n...\n\nCustomer Announcements\n\n11/23/2026 1:05 PM PST - We are currently investigating a potential issue with eClipboard 25. If your office is experiencing an infinite loading wheel when submitting forms via eClipboard 25, please contact us for assistance.\n\n11/09/2026 - The 2027 CDT Codes are available in versions 26.1.73 or 26.2.34 or greater.\n\nArchived Customer Announcements\n\nOpen Dental Blog\n\nSee our Google Privacy Policy\n\nDevelopers | Contact Us | Employment\n\nOpen Dental Software\n\n503-363-5432\n\nservice@opendental.com"
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/privacypolicyodmobile.html",
+    "title": "Open Dental Software - Open Dental / ODMobile Privacy Policy",
+    "excerpts": [
+     "Table of Contents\nHelp\nHome\nSearch\nOpen Dental / ODMobile Privacy Policy\nLast updated 09/20/2023\n\nOpen Dental General Privacy Policy\n\nOpen Dental Software distributes multiple applications, but primarily 'OpenDental.exe'. This policy applies to all Open Dental software applications. The primary application, OpenDental.exe is a client side application that communicates with a database hosted by the customer or as designated by the customer when cloud hosted.\n\n...\n\nODMobile additional details\n\nODMobile (formerly Open Dental Mobile) is a commercial application for use in dental offices that are also using Open Dental Software, a dental practice management software. Staff and patients of the dental office (hereafter the 'Customer') interact with the ODMobile application, and data is securely transmitted to the office's database by Open Dental servers. Signup for the paid ODMobile service can be completed from inside Open Dental Software, and is separate from the free ODMobile application. This section informs Customers about how we collect, use, and disclose personal information with exclusive regard to this application.\nPatient data is collected but not retained in the application. It is transmitted in live time, in encrypted form, from the device to the Customer database. This data is not collected or used by us. The Customer verifies each device once, using office level credentials previously created during the signup process. Upon each use, the Customer provides user level information verified against that Customer's database.\n'We' or 'Us' in this policy refers to Open Dental Software, Inc., 3275 Marietta St SE Salem, OR 97317, United States."
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/manual/securitysettings.html",
+    "title": "Open Dental Software - Global Security Settings",
+    "excerpts": [
+     "Table of Contents\nManual\nHome\nManual v24.4 + v24.3 v24.2 v24.1 v23.3 v23.2 v23.1 v22.4 v22.3 v22.2 v22.1 v21.4 v21.3 v21.2 v21.1 v20.5 v20.4 v20.3 v20.2 v20.1 v19.4 v19.3 v19.2 v19.1 v18.4 v18.3 v18.2 v18.1 v17.4\nManual Search\nGlobal Security Settings\nSet security settings to affect all users in Global Security Settings.\nIn the Security window, at the upper left, click Global Security Settings .\nTime Card Security Enabled:"
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/?ref_id=podcast",
+    "title": "Open Dental Software - Practice Management Software",
+    "excerpts": [
+     "New preference to automatically switch recall types.\n\nRead the latest Open Dental User Newsletter to learn more about new feature highlights.\n\nWebinars\n\nPre-recorded webinars and tutorials\n\nCustomer Announcements\n\nArchived Customer Announcements\n\nOpen Dental Blog\n\nSee our Google Privacy Policy\n\nDevelopers | Contact Us | Employment\n\nOpen Dental Software\n\n503-363-5432\n\nservice@opendental.com"
+    ]
+   },
+   {
+    "url": "https://www.opendental.com/site/vendorsthirdparty.html",
+    "title": "Open Dental Software - Third-Party Vendors",
+    "excerpts": [
+     "Table of Contents\nHelp\nHome\nSearch\nThird-Party Vendors\nThis page explains the types of third-party vendors who interact with the Open Dental database and their current known status. Also see Integration Types for additional details.\n* Native Integrations\n* Program Bridges\n* Clearinghouses\n* Vendors - Supplemental Services and Products\nThe vendors listed on this page offer supplemental products to Open Dental customers. We do not necessarily recommend any of these companies, nor do we provide technical support for their products or services.\nOpen Dental does not sell or share your information to third-party vendors. See Frequently Asked Questions on this page for more information.\nWhen Open Dental receives negative reports about third-party companies, we sometimes must issue a warning. See the Reported Concerns and Warnings section on this page for specific warnings.\n\n...\n\nReported Concerns and Warnings\n\n06/05/2026 - NexHealth We have received reports of NexHealth representatives claiming to work with or for Open Dental. NexHealth is not partnered with or associated with Open Dental in any way. If you receive a call from a NexHealth representative using any of these deceptive sales techniques, please report it to us.\n10/24/2024 - Modento Modento concerns have been addressed and resolved."
+    ]
+   }
+  ],
+  "decision_id": "decisions_2dee6d71c4ee88ea6c158207e7c1ec45"
+ }
+}

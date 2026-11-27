@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Fly.io",
+  "website": "https://fly.io",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fly.io",
+   "website": "https://fly.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.505,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9991108583587025
+   }
+  },
+  "usage": {
+   "input_tokens": 2654,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://fly.io/legal/security-questionnaire/",
+    "title": "Fly.io Security & Compliance Questionnaire",
+    "excerpts": [
+     "CORPSEC-1: Which third party audits and attestations has Fly.io obtained?\n\nSOC2. Fly.io is compliant with SOC2, via a SOC2 Type 2 audit conducted by Aprio.\n\n...\n\nCOMPLIANCE-16: Which certifications and reports can you provide (SOC 2, ISO 27001, PCI DSS, HIPAA, penetration test)?\n\nSOC 2 Type 2 (Sept 2026), HIPAA BAA. SOC 2 Type 2: our current report was issued on September 3, 2026 by Aprio LLP and covers August 1, 2025 to July 31, 2026 (Security and Confidentiality criteria). It is available under NDA from the Trust Center to every organization, at no charge. The report describes the Fly.io platform; it does not name individual products such as Sprites, which run on the platform it covers, and Tigris is not a subservice organization in it.\n\n...\n\nWe do not distribute penetration test reports (see SOFTWARE-1); we provide an attestation letter and the SOC 2 report instead.\n\nCOMPLIANCE-17: Which products does the BAA cover?"
+    ]
+   },
+   {
+    "url": "https://docs.fly.io/security/security-at-fly-io",
+    "title": "Fly.io security practices and compliance - Fly.io - docs.fly.io",
+    "excerpts": [
+     "Fly.io security practices and compliance\n\nSee how Fly.io handles corporate, infrastructure, and application security, its vulnerability remediation timeframes, SOC2 Type 2, and how to report issues.\n<Illustration by Annie Ruygt of a dark magic book with headline Fly Security>\n[!NOTE]\nReport an issue: If you have a security concern, or believe you’ve found a vulnerability in any part of our infrastructure, please contact us. You can reach us at security@fly.io, and we can provide you with a Signal number if needed to convey sensitive information.\n\nCorporate Security (“CorpSec”)\n\n...\n\nCorpSec controls are the primary concern of standards like SOC2.\n* Access to our services and applications is gated on an SSO Identity Provider.\n\n...\n\nAdditionally, we've detailed a number of controls for folks exploring running HIPAA-compliant applications on our platform.\n\nQuestions?\n\nFor SOC2 reports, BAAs, DPAs and security questionnaires, email compliance@fly.io. The SOC2 report and BAA are free on every plan, from the Trust Center in your dashboard."
+    ]
+   },
+   {
+    "url": "https://fly.io/changelog/ending-the-compliance-package-baas-and-soc2-freely-available",
+    "title": "Ending the Compliance Package / BAAs and SOC2 freely available",
+    "excerpts": [
+     "title: \"Ending the Compliance Package / BAAs and SOC2 freely available\" date: \"2026-11-18\" author: \"Matt Braun\" url:\n\n...\n\nEnding the Compliance Package / BAAs and SOC2 freely available\n\nTL;DR - our SOC2 report, BAA, and Vanta integration are now free on all plans (DPA and the prefilled-questionnaire remain free). Existing BAAs are unaffected.\nWe've long held that because SOC2 is quite spendy to obtain and maintain, and that each signed BAA potentially increases liability, so  it made sense to gate both those docs behind a paid SKU.\n\n...\n\nSo, the Compliance package is no more and our SOC2 report and BAA are available under all plans (the SOC2 report is still only available under NDA, that is unchanged). An org admin has to request and sign the original docs but after that, any org member can view them, including new SOC2 reports down the line."
+    ]
+   },
+   {
+    "url": "https://fly.io/compliance",
+    "title": "Compliance",
+    "excerpts": [
+     "title: \"Compliance\" description: \"Fly.io is SOC 2 Type 2 audited and our hardware runs in ISO 27001 datacenters. Request a copy of our report or sign a BAA with a digital signature.\"\n\nCompliance Made Easy\n\nWe don't mess around when it comes to paperwork (but don’t worry, we use digital signatures).\nGet Started\n\nSOC2 Type2 Report\n\nFly.io is independently audited, certified, and our hardware runs in ISO 27001 datacenters. Get a copy of our report and rest easy.\n\nBusiness Associate Agreement\n\nWhen you’re ready to start deploying HIPAA apps, you’ll need a BAA. Ours is pre-signed by Fly.io and will become active when you sign it. We also offer a BAA for Tigris Data directly.\n\nData Processing Agreement\n\nUsers who need to comply with the EU's General Data Privacy Regulation (GDPR) will need a Data Processing Agreement."
+    ]
+   },
+   {
+    "url": "https://fly.io/docs/security/security-at-fly-io",
+    "title": "Fly.io security practices and compliance · Fly Docs",
+    "excerpts": [
+     "Report an issue : If you have a security concern, or believe you’ve found a vulnerability in any part of our infrastructure, please contact us.\n\n...\n\nCorpSec controls are the primary concern of standards like SOC2.\n* Access to our services and applications is gated on an SSO Identity Provider.\n* We require strong, phishing-resistant 2FA in all enrolled IdP accounts.\n* We rely on IdP-backed WireGuard with strict, default-deny, role-based access controls to access internal applications.\n\n...\n\nSOC2 and HIPAA\n\nWe have our SOC2 Type 2 where we’ve documented a bunch of these controls. Additionally, we’ve detailed a number of controls for folks exploring running HIPAA-compliant applications on our platform .\n\n Questions?\n\nEmail us!\nCopy page as markdown or Open in ChatGPT"
+    ]
+   },
+   {
+    "url": "https://certreports.com/vendors/fly-io",
+    "title": "Fly.io compliance evidence: SOC 2, ISO 27001, HIPAA, GDPR, FedRAMP, PCI DSS | CertReports",
+    "excerpts": [
+     "Fly.io logo\n\nFly.io\n\nCompliance evidence\nRun full stack apps close to your users.\nfly.io Cloud and hosting Last verified 23 Nov 2026\nRequest the report Are you Fly.io?\n* Security overview\n* HIPAA\n* SOC 2\n* GDPR\n* FedRAMP\n* PCI DSS\n* ISO 27001\n* CSA STAR\n* Cyber Essentials\n* ISO 27701\n* ISO 42001\n* Regulations\n* Alternatives\n\nCompliance grid\n\n* HIPAA mark, CertReports state Vendor-stated as of 23 Nov 2026 HIPAA Vendor-stated Vendor displays a HIPAA badge on its trust centre (claim; BAA availability not yet captured) as of 23 Nov 2026 9 sources\n* SOC 2 mark, CertReports state Vendor-stated as of 23 Nov 2026 SOC 2 Vendor-stated Vendor states SOC 2 Type II on its trust centre as of 23 Nov 2026 18 sources\n\n...\n\nNo public evidence yet for GDPR , FedRAMP , PCI DSS , ISO 27001 , CSA STAR , Cyber Essentials , ISO 27701 , ISO 42001 . This does not mean the vendor lacks them; it means nothing public was found at the last check."
+    ]
+   },
+   {
+    "url": "https://docs.fly.io/security",
+    "title": "Security",
+    "excerpts": [
+     "Fly.io security docs: org roles, SSO, member offboarding, TLS termination, Arcjet, access tokens, OpenID Connect, and shared responsibility.\nSecuring a public cloud platform like Fly.io is a hard problem, and we take it seriously. The Fly.io platform comes with built-in security like hardware isolation, private networking over WireGuard, and TLS termination.\n<Illustration by Annie Ruygt of a phoenix jumping with a motor bike>\n\nOrganization and app security\n\nSecurity for customer organizations and apps.\n\n...\n\nIf you believe you have found a vulnerability in any part of Fly.io, email security@fly.io. If you need an encrypted channel, ask and we will set one up.\n\n...\n\nFor SOC2 reports, BAAs, DPAs and security questionnaires, email compliance@fly.io instead."
+    ]
+   },
+   {
+    "url": "https://fly.io/security",
+    "title": "Security",
+    "excerpts": [
+     "It's called Fly.io, and it's no-footguns secure. Here's how we did it.\nStart Now [Talk to the Team](mailto:security@fly.io?subject=I have a security question)\n\nIt All Starts With Hardware Isolation\n\nOur tenants never share kernels. Fly.io runs containers by transmogrifying them into lightweight virtual machines running, under memory-safe hypervisors, on our own hardware around the world.\n\n...\n\nOur network dial-tone is Jason Donenfeld's WireGuard protocol: once traffic hits our network, every hop on the path to its destination is encrypted. Apps on Fly.io get A-grade TLS with LetsEncrypt out of the box, built on the impeccable Rustls crate.\n\nYeah, We’re SOC 2 Type 2\n\nWe're certified, our hardware runs in ISO 27001 datacenters, we do BAAs, and we answer security questionnaires: our standing answers are public.\n<An illustrated globe littered with hot air balloons flying above.>\n\nAnd Aggressively Pentested\n\nOur third party pentests are delivered by the best and smartest firms in the business."
+    ]
+   },
+   {
+    "url": "http://fly.io/docs/security",
+    "title": "Security · Fly Docs",
+    "excerpts": [
+     "Docs Security\n\nSecurity\n\nSecuring a public cloud platform like Fly.io is a hard problem, and we take it seriously. The Fly.io platform comes with built-in security like hardware isolation, private networking over WireGuard, and TLS termination .\nIllustration by Annie Ruygt of a phoenix jumping with a motor bike\n\n Organization and app security\n\nSecurity for customer organizations and apps.\n* Organization Roles and Permissions : Understand what Members and Admins can do in a Fly.io organization, and how to manage access safely.\n* Use SSO for organizations : Set up org-wide Single Sign-on with Google or GitHub.\n\n...\n\nIf you have a security question, concern, or believe you’ve found a vulnerability in any part of our infrastructure, please contact us."
+    ]
+   },
+   {
+    "url": "https://fly.io/changelog/ending-the-compliance-package-baas-and-soc2-freely-available.md",
+    "title": "Ending the Compliance Package / BAAs and SOC2 freely available",
+    "excerpts": [
+     "title: \"Ending the Compliance Package / BAAs and SOC2 freely available\" date: \"2026-11-18\" author: \"Matt Braun\" url:\n\n...\n\nEnding the Compliance Package / BAAs and SOC2 freely available\n\nTL;DR - our SOC2 report, BAA, and Vanta integration are now free on all plans (DPA and the prefilled-questionnaire remain free). Existing BAAs are unaffected.\nWe've long held that because SOC2 is quite spendy to obtain and maintain, and that each signed BAA potentially increases liability, so  it made sense to gate both those docs behind a paid SKU. It costs us, so we should share the cost! Logical at the time, but the times: they are a changin' and so are we.\n\n...\n\nSo, the Compliance package is no more and our SOC2 report and BAA are available under all plans (the SOC2 report is still only available under NDA, that is unchanged)."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b4138f924ed8e6de8ce2cef5ba079a31"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Haptiq",
+  "website": "https://haptiq.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Haptiq",
+   "website": "https://haptiq.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.547,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.010686939518182842
+   }
+  },
+  "usage": {
+   "input_tokens": 4227,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.haptiq.com/contact",
+    "title": "Contact Us | Haptiq Enterprise Solutions",
+    "excerpts": [
+     "We want to hear from you\n\nPlease fill out the form below, and we will get back to you as soon as possible.\n\nLet's talk\n\nFull name *\nCompany name *\nJob title *\nEmail *\nPhone number *\nPlease verify your request. *\nHaptiq needs the contact information you provide to us to contact you about our products and services. To learn more, review our Privacy Policy .\nSubmit\nFull name* Company name* Job title* Email* Phone number*\nPlease enter a valid Number!\nHaptiq needs the contact information you provide to us to contact you about our products and services. To learn more, review our Privacy Policy.\nSubmit\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://haptiq.com/",
+    "title": "AI Native Platform for Driving Value Creation",
+    "excerpts": [
+     "Haptiq is an AI-powered enterprise solution driving decisions, delivering answers. Built for public and private companies, asset management, governments, institutions, and family offices.\nLet’s talk\nPlay Video\nENTERPRISE SOLUTIONS\nASSET MANAGEMENT SOLUTIONS\nThe only cloud-based data integrator to run your enterprise systems.\nDiscover Orion\nBUILT FOR...\n* Private Companies\n* Public Companies\n* Governments\n* Institutions\nThe only cloud-based data integrator to run your enterprise systems.\nDiscover Orion\nBuilt for\nPrivate Companies\nPublic Companies\nGovernments\nInstitutions\nThe only platform built for the full investment cycle.\nDiscover Olympus\nBUILT FOR...\n\n...\n\nLet’s talk\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nLeadership Leadership\nCareers Careers\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/?page_id=1359",
+    "title": "Haptiq",
+    "excerpts": [
+     "“Let me get back to you.” The six most expensive words in business.\n\nHaptiq is an AI-powered enterprise solution driving decisions, delivering answers. Built for public and private companies, asset management, governments, institutions, and family offices.\nHaptiq is an AI-powered enterprise solution driving decisions, delivering answers. Built for public and private companies, asset management, governments, institutions, and family offices.\nLet’s talk\nPlay Video Man looking concerned while working at a laptop across from a colleague\n\n...\n\nWhat’s new\n\nHaptiq Team June 12, 2026 — 12 min ### Telehealth Operations: Orchestrating Patient Handoffs in Digital Healthcare\nHaptiq Team June 11, 2026 — 10 min ### Operational Challenges After M&A: Why Integration Stalls and How to Fix It\nHaptiq Team June 10, 2026 — 12 min ### Why PE Digital Transformation Fails — And What Works Instead\nHaptiq Team June 8, 2026 — 12 min ### The Manufacturing Operations Platform: Why Real-Time Intelligence Beats ERP Reporting\n\n...\n\nReady to end the waiting?\n\nNot sure if Haptiq is right for you or which solution fits best? Get in touch — we’d be happy to talk it through.\nLet’s talk\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/company/about-us",
+    "title": "About Us | Haptiq Enterprise Operations & Asset Management",
+    "excerpts": [
+     "Haptiq is for\n\nAsset Managers\nInstitutions\nGovernments\nPrivate Companies\nFamily Offices\nPublic Companies\nAt Haptiq, we are committed to crafting digital solutions that drive value, enhance efficiency, and transform businesses.\nTwo colleagues in business dress working at desks in an office\nBar chart overlaid on an office scene\nColleague showing a chart on a laptop to another person\nAlert panel flagging food cost variance and labour overrun\nWoman pausing in thought at a laptop beside a window\nTwo colleagues in business dress working at desks in an office\nBar chart overlaid on an office scene\nColleague showing a chart on a laptop to another person\nAlert panel flagging food cost variance and labour overrun\nWoman pausing in thought at a laptop beside a window\nTwo colleagues in business dress working at desks in an office\nBar chart overlaid on an office scene\nColleague showing a chart on a laptop to another person\nAlert panel flagging food cost variance and labour overrun\nWoman pausing in thought at a laptop beside a window\nOUR STORY\n\nBuilt on years inside mission-critical operations.\n\nWe began as a bespoke service\n\nBuilding custom enterprise solutions for clients navigating fragmented systems and opaque data environments.\n\nWe kept seeing the same challenges\n\nEvery engagement revealed the same problems: siloed data, reactive reporting, and execution dependent on people, not systems.\n\nThat’s why we built Haptiq\n\nAn AI-native platform that unifies data, automates execution, and creates predictive visibility—built from real operational complexity.\n\nWe began as a bespoke service\n\n...\n\nCross-division visibility with regulatory-grade reporting.\nAsset Managers\nFull investment lifecycle visibility—from sourcing to exit.\nLearn more\nInstitutions\nConnect departments and give leadership real-time clarity.\nLearn more\nGovernments\nDeliver faster public services—without replacing existing systems.\nLearn more\nPrivate Companies\nUnified operations across every department.\nLearn more\nFamily Offices\nMulti-asset consolidation with principal-level oversight.\nLearn more\nPublic Companies\nCross-division visibility with regulatory-grade reporting.\nLearn more\nOUR OFFICES\n\nGlobal presence. One team.\n\nOur offices are located in the USA, Canada, India, and Poland.\nWorld map showing Haptiq office locations\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nNew York City, USA\nToronto, Canada\nPune, India\nWarszaw, Poland\nRiyadh, Saudi Arabia\nloc\n\nStop waiting for answers. Start making decisions.\n\nBook a call and we'll show you how Haptiq works for your business.\nLet’s Talk\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/faqs/what-is-hatiqs-product-offering-suite",
+    "title": "What is Hatiq's product offering suite? - Haptiq",
+    "excerpts": [
+     "Products\n\nWhat is Hatiq’s product offering suite?\n\nHaptiq offers three core solutions: Olympus—a cloud platform for financial and operational performance; Pantheon—technology-enabled playbooks and expertise for optimizing value creation with AI and data; and Core—an AI Enterprise Operations Platform that unifies data and workflows to accelerate value creation and generate alpha.\n← Back to the sorted list of FAQ items"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/faqs/technical",
+    "title": "Haptiq",
+    "excerpts": [
+     "Technical\n\nAre Haptiq’s cloud based solutions customizable?\n\nYes. Haptiq's cloud-based solutions are designed for significant customization, far beyond off-the-shelf products. Implementations are tailored to each firm's operating model and strategy, unifying operational data and workflows to drive smarter, firm-specific decisions and accelerate alpha generation.\n← Back to the sorted list of FAQ items"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/clients/private-companies-client",
+    "title": "Private Companies | Haptiq Enterprise Operations Platform",
+    "excerpts": [
+     "Haptiq for Private Companies\n\nYour business is dynamic.\n\nSo why aren’t your systems?\nHaptiq helps private companies move faster, run leaner, and make decisions based on what’s happening now—not what the last report said.\nBook a call\nThe PROBLEM\n\nComplexity is compounding faster than you can keep up.\n\nYour business generates data everywhere, yet most teams are still stuck with disconnected systems, and spreadsheets that are stale before they're even finished.\n\n...\n\nThe Platform\n\nEverything your leadership team needs to run a tighter, smarter operation.\n\nA modular platform that connects your data, automates execution, and surfaces the signals that matter—so decisions happen faster and with confidence.\n\nAI Assistant\n\nDetects signals across your operation and tells you what's happening and what to do next.\n\nPerformance\n\nStandardizes KPIs and enables real-time operational performance tracking.\n\nExecutive Reporting\n\nDelivers consolidated dashboards for leadership visibility and decision-making.\n\nAutomation Agent\n\nExecutes workflows and tracks action plans triggered by performance signals.\n\nCompliance Portal\n\nCentralizes policy, audit, and compliance monitoring across the organization.\n\nSupply Chain\n\nProvides end-to-end visibility into procurement, inventory, and fulfillment performance.\nIn practice\n\nOne view across your entire portfolio. Live, not last quarter.\n\nA modular, end-to-end solution for monitoring performance, controlling costs, and making faster decisions.\nWhy Haptiq\n\nWe create tangible change across your business.\n\n50%\n\nReduction in time spent preparing recurring operating reports\n\n20%\n\nImprovement in control over input costs and margin variance\n\n60%\n\nShorter financial reporting cycles\n\n3%\n\nGross margin improvement through pricing & procurement alignment\nCASE STUDY\n\nA Multi-Unit Restaurant & Hospitality Group\n\nFood costs were swinging, labor was running over, and by the time the P&L landed, the damage was done.\nHaptiq unified every site’s data, flagged margin compression as it happened, and automated the fixes across locations.\nTwo colleagues talking beside a reception desk\nBefore Haptiq\n\nCost volatility with no visibility until it was too late\n\nData siloed across POS, inventory, and finance—by the time margin erosion hit the P&L, the damage was already done.\nAfter Haptiq\n\nAutomated margin protection, across every location\n\nAI flags compression, recommends pricing and purchasing adjustments, and executes them—no handoffs, no lag.\nTESTIMONIALS\n\nTrusted by enterprises like yours.\n\nNo items found.\n\nReady to run a tighter operation?\n\nConnect with our team to see how Haptiq unifies your operational data, automates reporting, and gives your leadership team the real-time intelligence to drive performance.\nSchedule a Strategy Session\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/capabilities/data-technology/data-technology",
+    "title": "Data & Technology. Powering Smarter Decisions. - Haptiq",
+    "excerpts": [
+     "Let's talk First name *\n\nLast name * Company name * Job title * Email * Phone number *\n* Afghanistan (‫افغانستان‬‎) Albania (Shqipëri) Algeria (‫الجزائر‬‎) American Samoa Andorra Angola Anguilla Antigua and Barbuda Argentina Armenia (Հայաստան) Aruba Australia Austria (Österreich) Azerbaijan (Azərbaycan) Bahamas Bahrain (‫البحرين‬‎) Bangladesh (বাংলাদেশ) Barbados Belarus (Беларусь) Belgium (België) Belize Benin (Bénin) Bermuda Bhutan (འབྲུག) Bolivia Bosnia and Herzegovina (Босна и\n\n...\n\nVirgin Islands Uganda Ukraine (Україна) United Arab Emirates (‫الإمارات العربية المتحدة‬‎) United Kingdom United States Uruguay Uzbekistan (Oʻzbekiston) Vanuatu Vatican City (Città del Vaticano) Venezuela Vietnam (Việt Nam) Wallis and Futuna Yemen (‫اليمن‬‎) Zambia Zimbabwe Haptiq needs the contact information you provide to us to contact you about our products and services. To learn more, review our Privacy Policy .\n\nData & Technology.\n\nPowering Smarter Decisions.\nLeverage advanced technology and data capabilities to optimize operations, enhance security, and unlock growth opportunities.\nBook a Demo\nAt Haptiq, we empower businesses to leverage data and technology for smarter decisions and improved efficiency, helping you stay ahead in competitive markets. Our solutions, ranging from cutting-edge AI to robust IT system management, address the unique challenges of modern organizations. Discover our key capabilities below and explore our tailored solutions.\n\nAI, Data Science, & Analytics\n\nTransform data into actionable insights with AI-powered solutions.\n\nWe help businesses unlock the potential of their data with advanced analytics, machine learning, and predictive modeling. Improve decision-making, optimize operations, and deliver personalized experiences with our AI-driven tools.\nExplore AI & Data Solutions\n\nCloud\n\nScale your infrastructure for flexibility and reliability.\n\nOur cloud solutions enable businesses to migrate, manage, and optimize their infrastructure with scalable, secure, and cost-efficient platforms. Improve uptime, enhance scalability, and ensure seamless performance during peak demand.\nLearn More About Cloud Solutions\n\nCustomer Data Platforms\n\nCentralize and unify customer data for seamless personalization.\n\nWe help you implement and optimize CDP solutions to create 360-degree customer profiles. Enable cross-channel consistency, enhance customer engagement, and meet compliance requirements with ease.\nDiscover Our CDP Capabilities\n\n...\n\nWe provide proactive monitoring, incident management, and system optimization to keep your IT infrastructure running smoothly. Eliminate downtime, boost productivity, and focus on innovation while we handle the technical details.\nLearn More About IT System Management\nOUR CLIENTS\n\nExplore Haptiq's \n\nIndustry Solutions\nHaptiq's Revenue Growth Capabilities are designed specifically for the unique needs of every industry we support. Discover how our CRM, marketing automation, customer journey solutions, and other growth-driven strategies can deliver real results for your sector.\n##### Alternative Investments Optimize investment strategies with data insights.\n##### Media, Sports & Entertainment Enhance engagement with real-time analytics.\n##### eCommerce Boost sales with automated marketing tools.\n##### Gaming Maximize user engagement and monetization.\n##### Technology Scale software with cloud and performance tools.\n##### Healthcare Enhance care with AI-powered solutions.\n##### Hospitality Improve guest experiences with data automation.\n##### Financial Services Streamline operations with secure solutions.\n\nReady to Transform Your Operations?"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/clients/asset-managers-client",
+    "title": "Asset Managers | Portfolio Intelligence Platform | Haptiq",
+    "excerpts": [
+     "Haptiq for Asset Mangers\n\nSee risk earlier. Create value faster.\n\nFrom diligence to exit, Haptiq gives PE, credit, and real assets teams a unified platform for performance visibility and proactive value creation.\nBook a call\nThe Challenge\n\nOperational complexity is outpacing your portfolio.\n\nMillions of data points across ERPs, vendor reports, and covenants — yet most firms still reconcile it all by hand.\n\n...\n\nThe signal gets buried in the noise. By the time you see it, it's already a problem.\nThe shift\n\nWinning isn’t just about strategy. It is about having the intelligence to execute on it.\n\nThe Platform\n\nEverything your investment team needs to stop operating in the dark.\n\nOne platform connecting deal flow, portfolio data, and investor relationships — giving you the full picture, without the manual grind.\n\nCredit AI\n\nSpot covenant risk before it becomes a problem.\n\nDeal Management\n\nSee every deal, at every stage, without chasing updates.\n\nDocument Processing\n\nFind any document, from any company, in seconds.\n\nPortfolio Management\n\nEvery portfolio company. One live view.\n\nExecutive Reporting\n\nBoard-ready reports without the weekend sprint.\n\nInvestor Relations\n\nLP reports that go out on time, every time.\nIn Practice\n\nOne view across your entire portfolio. Live, not last quarter.\n\nA modular, end-to-end solution giving you real-time visibility into performance, risk, and opportunity.\nWhy Haptiq\n\nWe create tangible change across your portfolio.\n\n2x faster\n\nIdentification of portfolio companies trending below plan.\n\n30%\n\nImprovement in on-time submission rates for portfolio KPI packages.\n\nMonthly\n\nReporting cadence — upgraded from quarterly to rolling portfolio dashboards.\n\nReal-time\n\n...\n\nSee how Haptiq gives your firm full portfolio visibility and equips your team to act faster.\nSchedule a Strategy Session\nProducts\nOrion Orion\nOlympus™ Olympus™\nServices\nPantheon Pantheon\nClients\nPrivate Companies Private Companies\nPublic Companies Public Companies\nGovernments Governments\nInstitutions Institutions\nAsset Managers Asset Managers\nFamily Offices Family Offices\nCompany\nAbout Us About Us\nResources\nBlog Blog\nFAQ FAQ\nTerms & Conditions Terms & Conditions\nPrivacy Policy Privacy Policy\nData Processing Agreement Data Processing Agreement\n©\n2013\n-\n2026\nHaptiq, LLC"
+    ]
+   },
+   {
+    "url": "https://www.haptiq.com/faqs/general-information",
+    "title": "Haptiq",
+    "excerpts": [
+     "General Information\n\nWhat is Haptiq?\n\nHaptiq is a next-generation technology company that helps organizations drive value creation and unlock operational efficiency through a modular, AI-powered platform and expert tech enablement.\n← Back to the sorted list of FAQ items"
+    ]
+   }
+  ],
+  "decision_id": "decisions_ad20b6e062a77b9d3f63be912a11aabe"
+ }
+}

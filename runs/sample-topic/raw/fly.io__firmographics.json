@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Fly.io",
+  "website": "https://fly.io",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fly.io",
+   "website": "https://fly.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:35-05:00",
+ "http_status": 200,
+ "latency_s": 0.613,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9976732246513689,
+     "canada": 0.00016240431414467146,
+     "united_kingdom": 0.00010442111708877099,
+     "germany": 5.3598203759624723e-05,
+     "france": 7.848234556510705e-05,
+     "netherlands": 0.00010049021534438521,
+     "israel": 0.00011818777133022533,
+     "india": 3.740817496121212e-05,
+     "australia": 3.936415084967892e-05,
+     "singapore": 3.919961744157386e-05,
+     "other": 0.00017266223629943295,
+     "unknown": 0.0014205572018463797
+    },
+    "confidence": 0.9974616996196751
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.027890425455080074,
+     "51_200": 0.950163700774809,
+     "201_1000": 0.0004788083733057999,
+     "1001_plus": 0.0003640342081678603,
+     "unknown": 0.021103031188637312
+    },
+    "confidence": 0.9377046259685112
+   }
+  },
+  "usage": {
+   "input_tokens": 5373,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/fly-io",
+    "title": "Fly.io | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nFly.io’s cover photo\n\nFly.io\n\nTechnology, Information and Internet\n\nChicago, Illinois 11,033 followers\n\nComputers for agents.\n\nFollow\n* View all 56 employees\n* Report this company\n\nAbout us\n\nFly.io builds computers for agents: connected infrastructure designed for AI agents and the applications they build.\nWebsite fly.io/\nExternal link for Fly.io\nIndustry Technology, Information and Internet\nCompany size 51-200 employees\nHeadquarters Chicago, Illinois\nType Privately Held\nSpecialties JavaScript, Serverless, Edge Computing, and CDN\n\nLocations\n\n* Primary\n321 N Clark St\nChicago, Illinois, US\nGet directions\n\nEmployees at Fly.io\n\n* ### Scott Johnston\n* ### Kevin Willer\n* ### Thomas Ptacek\n* ### London B.\nSee all employees\n\nUpdates\n\n* \nFly.io\n11,033 followers\n2w"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/flydotio",
+    "title": "Fly.io | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nFly.io’s cover photo\n\nFly.io\n\nTechnology, Information and Internet\n\nChicago, Illinois 11,033 followers\n\nComputers for agents.\n\nFollow\n* View all 56 employees\n* Report this company\n\nAbout us\n\nFly.io builds computers for agents: connected infrastructure designed for AI agents and the applications they build.\nWebsite fly.io/\nExternal link for Fly.io\nIndustry Technology, Information and Internet\nCompany size 51-200 employees\nHeadquarters Chicago, Illinois\nType Privately Held\nSpecialties JavaScript, Serverless, Edge Computing, and CDN\n\nEmployees at Fly.io\n\n* ### Scott Johnston\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 56 employees at Fly.io\n\nSign in\n\n...\n\nLocations\n\n* Primary\n321 N Clark St\nChicago, Illinois, US\nGet directions\n\nUpdates\n\n* \nFly.io\n11,033 followers\n2w\n* Report this post\nAgents are now Fly.io ’s most common customer, and they’re building things that deserve to run in production. Our new MCP server lets your agent prototype on a Sprite and move the finished app to Fly Machines in the same conversation. You can connect your agent today: lnkd.in/gqi49cYD\nFeng Shui for Robots: The Fly MCP Server fly.io\n22 2 Comments\nLike Comment Share\n* \nFly.io\n11,033 followers\n2w Edited"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/fly-io",
+    "title": "Fly.io — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nFly.io Overview Funding Growth signals Open positions Similar companies Investors Talent Market sentiment\nProfiles / Companies / Fly.io\nFly.io logo F\nCOMPANY PROFILE\n\nFly.io\n\nRequest full access →\nCloud infrastructure for applications and AI agents\nChicago, United States Founded 2016 Other B2B Software\n\nAbout Fly.io\n\nFly.io operates a public cloud for developers. Its services include application VMs, agent sandboxes, managed PostgreSQL, object storage and private networking. Developers can deploy web applications and APIs, or provide cloud workspaces for coding agents. The service charges for compute runtime, storage and network egress.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 49\nOpen positions None listed\nDealroom signal 65.1 /100\nIndustry Enterprise Software\nSector YC W20\nBusiness model SaaS\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $100–250M Last recorded · 2026\nRevenue $1–10M Latest reported FY\nHeadcount <100 Current team size\nTotal funding $100–500M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Fly.io and the history behind them.\nRevenue Revenue 2022–2023\nSee revenue and margins Book a demo\nWorkforce by country 12 countries\n* 🇺🇸 United States 58%\n* 🇮🇳 India 6.7%\n* 🇿🇦 South Africa 6.7%\n* 🇨🇦 Canada 6.7%\n* Other 22%\nSimilar companies\n\n...\n\nOpen positions\n\nOpenings linked to this company in Dealroom\nInfrastructure Operations Engineer 321, North Clark Street, 60654 Chicago, United States · Backend Development · Sep 4, 2026 ↗\n1 distinct opening shown Explore hiring signals →\n\nSimilar companies\n\nClosest operating peers by Dealroom taxonomy\nCompany identity and context are open; selected comparison metrics preview what is available on the platform.\n* Company | Headquarters | Status | Employees | Total funding | Valuation\n* Enveloop Effective communication across multiple platforms and formats is complicated, frustrating, time-consuming to get right | Birmingham, United States | Closed | 2 | $125K | $500K"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/fly-io-san-francisco-ca-us/employees",
+    "title": "https://aventure.vc/companies/fly-io-san-francisco-ca-us/employees",
+    "excerpts": [
+     "Companies Investors People\n Start free Create free account\nStart free Create free account\nResearch\nDrop to look up\nHome /\nCompanies /\nFly.io /\nEmployees\nUpdated Nov 20, 2026\n\nFly.io\n\nDeploy apps globally with Fly.io - simple, scalable full stack & CDN solutions.\nEmployees 30\nFounded 2016\nHQ San Francisco, CA, US United States\nAccelerator Y Combinator W20\n     \nOverview\nMetrics\nResearch\nFundraising\nEmployees\nNews\nLibrary\n\nLeadership\n\nKurt Mackey Founder / Co-Founder / Advisor \nFounder Founder San Francisco, CA, US\nJerome Gravel-Niquet Founder / Co-Founder \nFounder Founder San Francisco, CA, US\nScott Johnston Executive Officer, Director \nSan Francisco, CA, US\nChris McCord Developer\nSan Francisco, CA, US\nMatthew Cunningham Executive Officer \nSan Francisco, CA, US\nDaniel Docter Director \nSan Francisco, CA, US\nMartin Casado Director \nSan Francisco, CA, US\nBen Johnson VP of Product \nSan Francisco, CA, US\n\nAddresses & Locations\n\nContact Information\n\nLocations\nSelect Location\nSan Francisco, CA\nAddress HQ\n2261 Market Street\nSan Francisco, CA, 94114\nUS United States\nWebsite\nfly.io\nCurrent Employees\n30\n58.3% (over the past year)\nExpanded View\naVenture is in Beta: research coverage is expanding as we build, so please independently verify key details before making investment decisions.\n   \naVenture is in Beta: research coverage is expanding as we build, so please independently verify key details before making investment decisions.\naVenture is an AI-native agentic deep research tool for researching and finding companies and people, and is a high-quality alternative to AlphaSense , CB Insights , Crunchbase , Dealroom , Harmonic , Owler , Perplexity Finance , PitchBook , Preqin , PrivCo , Synaptic , and Tracxn .\nLook up a page, screenshot, or PDF\nMember\nBacked by\nAsk AI about aVenture"
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/fly",
+    "title": "Fly.io — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "Fundraising Fox Full portfolio data\nSign up\nSign up\n / Companies Search funds, people, docs ⌘K\nSign in\nHome Investor DB Saved investors Your network Fox Link\nTeam API keys Settings\n1. Home\n2. / Companies\n3. / Fly.io\nFL\n\nFly.io YC W20\n\nChicago, US · Founded 2017 · Delaware corporation · 48 employees · 23 known investors\n\nFind your way into Fly.io\n\nSign up to see every warm intro you have to Fly.io\n\n...\n\nWhat does Fly.io do? Fly.io runs hardware-isolated Linux VMs and persistent \"Sprite\" environments for AI agents and globally distributed apps.\nWho founded Fly.io? Fly.io was founded by Michael Dwan, Jerome Gravel-Niquet, Kurt Mackey in 2017.\nWho are Fly.io's investors? Fly.io's investors include Abstract Ventures, Andreessen Horowitz, Dell Technologies Capital, Elysium Ventures, Friale, Geodesic Capital, Humans Of The Internet, Initialized Capital and 14 more.\nHow much funding has Fly.io raised? Fly.io has disclosed $25M raised across 1 of its 6 known rounds.\nWhere is Fly.io headquartered? Fly.io is headquartered in Chicago, US.\nWebsite & social Fly.io website preview fly.io ↗\n@flydotio /superfly YC profile\nCompany facts\nFounded 2017\nHQ Chicago, US\nTeam size 48 employees\nStatus active\nYC batch Winter 2020\nYC stage Growth\nIncorporated Delaware corporation\nDisclosed funding\n$25M\nacross 1 of6 known rounds\nData from public sources and the companies' own websites. Methodology · Request a correction\n© 2026Fundraising Fox. Free, open investor data."
+    ]
+   },
+   {
+    "url": "https://companyview.io/company/fly-io",
+    "title": "Fly.io - Company Profile | CompanyView",
+    "excerpts": [
+     "* Language English\nF\n\nFly.io\n\nClaim\nFly.io is a US developer-focused public cloud that runs apps, databases and AI workloads close to users worldwide. Built on Fly Machines, hardware-isolated Firecracker micro-VMs, it adds Anycast networking, Managed Postgres, persistent volumes and Sprites sandboxes for safely running AI-generated code, all billed on transparent usage-based pricing.\n  \n\nFocus Areas\n\n100%\nPlatform as a Service (PaaS) 100%\n\nCompany Details\n\nHeadquarters\nChicago, Illinois, America\nYear Founded\n2017\nEmployees\n60\nWebsite fly.io\nSource: fly.io\n\nAbout This Company\n\nIntroduction\n\nFly.io is a developer-focused public cloud that runs full-stack applications, databases and AI workloads close to the people who use them. Its core building block is the Fly Machine: a hardware-virtualized micro-VM built on Firecracker that boots in seconds, runs only when needed, and scales from a single instance into tens of thousands. Rather than asking developers to assemble networking, regions and orchestration by hand, Fly.io deploys code straight from the command line and places it across roughly 18 regions worldwide. The platform is operated by Fly.io, Inc., a company headquartered in Chicago, Illinois.\n\nHistory & background\n\nFly.io has been building its platform since 2017, founded by Kurt Mackey, Jerome Gravel-Niquet, Michael Dwan and Thomas Ptacek. Kurt Mackey serves as chief executive and Jerome Gravel-Niquet as chief technology officer. The company began with a focus on running applications at the edge and has since grown into a broader public cloud spanning compute, storage, managed databases, Kubernetes and, more recently, sandboxes built for AI agents. Fly.io operates with a globally distributed team and has raised roughly USD 110.5 million across four funding rounds, with backers that include Intel Capital and Andreessen Horowitz.\n\nMission & vision\n\n...\n\nMarket presence & achievements\n\nFly.io competes in the developer-cloud and platform-as-a-service space alongside application-hosting and serverless providers. Third-party trackers report roughly USD 11.2 million in annual recurring revenue for 2024 and a valuation near USD 397 million, with around 60 employees. The company is widely referenced in developer communities, particularly within the Elixir and Phoenix ecosystem given Phoenix creator Chris McCord’s work on Phoenix.new. Its customer logos span infrastructure and developer-tooling companies that run latency-sensitive or globally distributed workloads on the platform.\n\n...\n\nConclusion\n\nFly.io offers developers a public cloud organized around fast, hardware-isolated micro-VMs that run apps, databases and AI code close to users worldwide. With roots dating to 2017, a Chicago headquarters, transparent usage-based pricing and a clear pivot toward agentic and AI workloads through Sprites and Phoenix.new, it is positioned for teams that value isolation, global reach and a deploy-from-the-terminal experience over the breadth and configurability of a hyperscale cloud.\n\nListings (1)"
+    ]
+   },
+   {
+    "url": "https://www.signalhire.com/companies/fly-io",
+    "title": "Fly.io: Detailed Company Information & Corporate Profile",
+    "excerpts": [
+     "Companies\n* Companies\n* People\nsearch\n1. Information\n2. Email Formats\n3. Employees\nFly.io\nFly.io\n\nFly.io Information\n\nContact top employees from Fly.io\n\nSummary\n\nFly.io is a private company. The company currently specializes in the Computer Software area. The Fly.io annual revenue is estimated at < 1M. To connect with Fly.io employee register on SignalHire.\n* ### Organization Website | fly.io\n* ### Social Links | linkedIn twitter\n* ### Industries | Software Development\n* ### Headquarters Location | 321 N Clark St, Chicago, Illinois, US\n* ### Employees Size | 100-200 employees\n* ### Specialties | JavaScript, Serverless, Edge Computing, CDN\n* ### Founded | 2016\n* ### Operating Status | Independent Company\n\n...\n\nSimilar Companies\n\nFLY-R FLY-R\nFly. At Goodyear Fly. At Goodyear\nfly.cool fly.cool\nFly.io Fly.io\nFly.photos Fly.photos\nFly.tj Fly.tj\n\nFAQ\n\nWhat does Fly.io do?\nFly.io operates in the Software Development industries. More details can be found on the official website: fly.io.\nWhere is Fly.io's headquarters?\nThe headquarters of Fly.io are located in Chicago, United States.\nHow many employees does Fly.io have?\nFly.io currently employs 100-200 people.\nWhat is Fly.io's revenue?\nFly.io's revenue is approximately < 1M.\nWho are Fly.io's competitors?\nWell-known competitors of Fly.io include alwaysAI , Qmerit , Status and InEvent ."
+    ]
+   },
+   {
+    "url": "https://bouncewatch.com/company/flyio",
+    "title": "Fly.io (IT, Internet) — Funding, Investors & Signals 2026",
+    "excerpts": [
+     "description: Run web, AI, & app servers close to your users on CPUs and GPUs. Deploy and scale your app in minutes at fly.io/ — Based in Chicago, United States title: Fly.io (IT, Internet) — Funding, Investors & Signals 2026 image: space.bouncewatch.com/images/336058/Fly.io-logo.\n\n<Fly.io logo — Run web, AI, & app servers close to your users on CPUs and G...>\n\nFly.io\n\nRun web, AI, & app servers close to your users on CPUs and GPUs. Deploy and scale your app in minutes at fly.io/\nFounded 2017 <United States> Chicago, United States  53 employees  Series C  Total: $110.50M  IT, Internet\n\nGeneral Information\n\nCompany Name Fly.io\nFounded Year 2017\nLocation <United States> Chicago, United States +1\nEmployees 53\nIndustries IT, Internet\nFunding Stage Series C\nSocial\nWebsite LinkedIn X\nAre you from this company? Manage this listing\nGet notified when Fly.io moves\nFunding, new markets, leadership changes, hiring surges — one e-mail, only when something happens.\nWebsite\nWatch Fly.io Adding…\nFree · no account needed\n\nTrack Fly.io\n\nGet real-time alerts for funding, hiring, news, and 40+ signal types.\nSee how it works\n\nDiscover More\n\nUnited States Market\nMarket Signals  All Companies \nIT\nIndustry Signals  All Companies  in United States \nFly.io Alternatives \nAll Signals  Trend Reports \n\nAbout Fly.io\n\n...\n\nFAQ About Fly.io\n\nWhat does Fly.io do?\nRun web, AI, & app servers close to your users on CPUs and GPUs. Deploy and scale your app in minutes at fly.io/\nWhen was Fly.io founded?\nFly.io was founded in 2017.\nWhere is Fly.io located?\nFly.io is headquartered in Chicago, United States.\nWhat industry is Fly.io in?\nFly.io operates in the following industries: IT, Internet.\nHow many employees does Fly.io have?\nFly.io has approximately 53 employees.\nHow much funding has Fly.io raised?\nFly.io has completed 5 funding rounds, raising a total of $110.50M. The latest funding stage is Series C.\nWhat services does Fly.io offer?\nFly.io offers: Fly Machines, Managed Postgres, Phoenix.new, Private Networking, Autoscaling, Zero Downtime Deploys, Granular Routing, Monitoring.\nWho are Fly.io's competitors?\n\n...\n\n\"logo\": {\n          \"@type\": \"ImageObject\",\n          \"url\": \"bouncewatch.com/assets-brand/bouncewatch-logo.png\",\n          \"width\": 200,\n          \"height\": 60\n        },\n        \"foundingDate\": \"2023\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"streetAddress\": \"Singel 542\",\n          \"postalCode\": \"1017 AZ\",\n          \"addressLocality\": \"Amsterdam\",\n          \"addressCountry\": \"NL\"\n        },\n        \"sameAs\": [\n          \"linkedin.com/company/bounce-watch\"\n        ],\n        \"description\": \"Bounce Watch is a company monitoring service.\n\n...\n\nDeploy and scale your app in minutes at fly.io/\",\n    \"foundingDate\": \"2017\",\n    \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Chicago\",\n        \"addressCountry\": \"United States\"\n    },\n    \"numberOfEmployees\": {\n        \"@type\": \"QuantitativeValue\",\n        \"value\": 53\n    },\n    \"sameAs\": [\n        \"linkedin.com/company/fly-io\",\n        \"twitter.com/flydotio\"\n    ],\n    \"keywords\": \"IT, Internet\",\n    \"dateModified\": \"2026-03-05T15:03:40+00:00\",\n    \"hasOfferCatalog\": {\n        \"@type\": \"OfferCatalog\",\n        \"name\": \"Services\",\n        \"itemListElement\": [\n            {\n                \"@type\": \"Offer\",\n                \"itemOffered\": {\n                    \"@type\": \"Service\",\n                    \"name\": \"Fly Machines\"\n                }\n            },"
+    ]
+   },
+   {
+    "url": "https://settervc.com/company/fly-io",
+    "title": "Fly.io | SetterVC",
+    "excerpts": [
+     "Buyers Sellers Signals\nSetter 30 Subscribe\nRecently Viewed\nClear All Login Sign Up\nRecently Viewed\nClear All Home / Companies / Fly.io\nFly.io logo\n\nFly.io\n\nChicago, Illinois, United States Cloud Infrastructure Private\nFly.io is a developer-centric edge app cloud platform that enables developers to deploy full-stack applications, servers, and databases globally close to end users. The platform uses Anycast networking to run containerized applications at the edge, offering a distributed alternative to traditional cloud deployments. Founded by Kurt Mackey, Jerome Gravel-Niquet, Michael Dwan, and Thomas Ptacek, Fly.io graduated from Y Combinator (W20) and has established itself as a leading platform for global application deployment.\nWebsite LinkedIn\n\nOverview\n\nSuggest an edit\nCompany data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nFounded\n2016\nEmployees\n60–74\nTotal Funding\n$135.5M\n5 rounds\nLatest Valuation\n$0.47B\nJun 28, 2023\n\n...\n\n* FAQ\nBuy Fly.io Shares\nSign Up to Buy\nSell Fly.io Shares\nSign Up to Sell\nData last updated 09-02-2026\nIs this profile accurate?\nHelp us keep Fly.io's data right. Corrections are checked against a source.\nYes No, fix it\nQuick Facts\nSector Cloud Infrastructure\nFounded 2016\nHQ Chicago, Illinois, United States\nEmployees 60–74\nValuation $0.47B\nLast Round Jul 24, 2026\nTotal Funding $135.5M\nExit Signals private\nWebsite Link\nData collected with AI, which can make mistakes. Please double-check this information. Browse Companies Privacy Policy Business Continuity Plan Terms And Conditions\nMember of FINRA - SIPC - brokercheck.finra.org\n© 2026 SetterVC. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/fly_io",
+    "title": "Fly.io company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Fly.io\n\nSave\nCloud infrastructure for applications and AI agents.\nHQ location\nChicago, United States\nWebsite\nfly.io\nLaunch date\n2016\nEmployees\n51-200people\nEnterprise value\n$100—150m\nJobs\nView job openings\ntwitter.com/flydotio linkedin.com/company/flydotio/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* enterprise software\n* yc w20\nOverview Similar companies\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Mar 2020 | * Y Combinator\n* Prototype Capital\n* * Ritual Capital | $3.5m | Seed\n* Mar 2020 | * Y Combinator | $125k | Seed\n* Aug 2021 * | * Intel Capital\n* * Andreas Klinger | $12.0m | Series A\n* Jun 2022 * | * Andreessen Horowitz\n* Initialized Capital\n* Dell Technologies Capital\n* * Sam Lambert | $25.0m | Series B\n* Jun 2023 * | * EQT Ventures | $70.0m | Series C\n* Jul 2026 * | * Intel Capital"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d7b6b5dccfed9f612d6e7baf54f9bedb"
+ }
+}

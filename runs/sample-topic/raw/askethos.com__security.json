@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Ethos",
+  "website": "https://askethos.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Ethos",
+   "website": "https://askethos.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.447,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.5941396898233119
+   }
+  },
+  "usage": {
+   "input_tokens": 2054,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.facebook.com/askethos/posts/in-case-you-missed-it-ethos-support-has-completed-its-soc-2-type-1-examination-t/939116862416443",
+    "title": "Ethos Support - In case you missed it: Ethos Support has... | Facebook",
+    "excerpts": [
+     "Log In\nLog In\nForgot Account?\n\nEthos Support's Post\n\nEthos Support\n\nJune 15 ·\nIn case you missed it: Ethos Support has completed its SOC 2 Type 1 examination this year!\nWhy is this milestone significant? 🧐\nIt reflects work we've been building toward for some time: putting the right processes, controls, and accountability in place to protect client data and support strong operations.\nWe've always believed that great customer experience starts with disciplined internal operations. This examination validates our efforts to deliver the highest standard of service to our clients.\nThis wouldn’t have been possible without our team and their hard work. Kudos to the Ethos team! 👏\nNo photo description available.\nAll reactions:\n5\n1 comment\n2 shares\nLike\nComment\nMost relevant ﻿\nJanil Sayson Bayabao\nCongratulations, Ethos Support !!! 💙 🥳\n* 18w\n1\nSee more from Ethos Support"
+    ]
+   },
+   {
+    "url": "https://app.askethos.com/ethos-dpa",
+    "title": "Data Processing Agreement | Ethos",
+    "excerpts": [
+     "← Back\nethos\n\nData Processing Agreement\n\nLast Updated: 8 July 2026\n\nIntroduction\n\nThis Data Processing Agreement (“ DPA ”) is entered into by and between:\n1. Ethos Artificial Intelligence Limited (“ Ethos ” or the “ Processor ”), a company incorporated in England and Wales with its registered office at Office 3.01, MYO, 42–50 York Way, Kings Cross, London N1 9AB, United Kingdom; and\n2. the customer entity identified as “you” under the Ethos Terms of Use, as “you” or “Expert” under the Expert Terms and Conditions, and/or as “Client” on an Order Form\n\n...\n\n“ CCPA/CPRA ”); and the other data protection laws and regulations of the European Union, the European Economic Area and their member states, the United Kingdom, Switzerland, and the United States, in each case as applicable to the Processing of Personal Data under this DPA.\n\n...\n\n(d) In lieu of an on-site audit, User will accept Ethos’s then-current third-party audit reports (e.g., SOC 2 Type II or ISO 27001 certifications) where these reasonably address the matters User wishes to assess."
+    ]
+   },
+   {
+    "url": "https://agent.askethos.com/opportunities/soc-2-iso-27001-compliance-lead",
+    "title": "SOC 2 & ISO 27001 Compliance Lead",
+    "excerpts": [
+     "ethos\nFeatured opportunities Log in Try Ethos\n\nSOC 2 & ISO 27001 Compliance Lead\n\nEthos\nClosed\nThis opportunity is closed and is no longer accepting applications.\nRole\nEthos\nStatus\nNo longer accepting applications\n\nAbout this opportunity\n\nEthos is growing fast, and our clients, including leading AI labs and investment firms, increasingly expect independent proof that we protect their data. We need an experienced compliance lead to own our SOC 2 and ISO 27001 programme and take us from early setup to certification as quickly as is realistic. Vanta is already in place.\nYou won't be doing it alone. Engineering will make the technical changes, and leadership and operations will own their parts.\n\n...\n\nGreat looks like a clear plan within your first two weeks, a team that always knows what's next and why, and a smooth audit.\nWhat you'll do:\n* Own SOC 2 and ISO 27001 from start to finish: set the plan, keep it moving and hold us to it"
+    ]
+   },
+   {
+    "url": "https://askethos.com/dpa",
+    "title": "Legal - Scalable",
+    "excerpts": [
+     "Data Processing Agreement\nData Processing Agreement\nLast Updated: 16 December, 2024\nThis Data Processing Agreement (\"DPA\") is entered into by and between:\n1. Ethos Artificial Intelligence Limited (“Ethos UK”) , a company registered in the United Kingdom with its registered office at Ethos Artificial Intelligence Limited  c/o Cogency Global, 6 Lloyd's Avenue, London, EV3V 3AX, United Kingdom (“Processor\"), and\n2. User (\"Data Controller\").\nThis DPA is entered into in connection with the agreement between User and Somo Labs Inc.\n\n...\n\nAs part of the provision of those services, Ethos has designated its subsidiary, the Processor, to perform certain processing activities on behalf of the Data Controller, as described below.\n\n...\n\nUser as Data Controller : The User is the Data Controller under applicable data protection laws, determining the purposes and means of processing the personal data covered by this DPA.\n2."
+    ]
+   },
+   {
+    "url": "https://app.askethos.com/ethos-subprocessors",
+    "title": "Subprocessor List | Ethos",
+    "excerpts": [
+     "← Back\nethos\n\nEthos Subprocessor List\n\nLast Updated: 9 July 2026\nThis page lists the Subprocessors engaged by Ethos to provide processing of Customer Data, as defined in the Ethos Data Processing Agreement available at askethos.com/ethos-dpa . This list is regularly updated to reflect current information about our Subprocessors. Please regularly check this page for updates.\nIf you have any questions regarding our Subprocessors or privacy practices, please reach out to support@askethos.com .\n* Subprocessor Name | Purpose | Location\n* Amazon Web Services (AWS) | Cloud infrastructure and hosting | Worldwide\n* Anthropic | Artificial intelligence and language processing services | Worldwide\n* Apollo | B2B sales intelligence and lead generation | Worldwide\n* Auth0 (Okta) | Identity, authentication and user management | Worldwide"
+    ]
+   },
+   {
+    "url": "https://www.ethosesg.com/legal/data-security",
+    "title": "Ethos terms of use",
+    "excerpts": [
+     "Current highlights of our information security program include:\n\nSecurity Assessments and Compliance\n\nData Centers\n\nHeroku’s (and Ethos’) physical infrastructure is hosted and managed within Amazon’s secure data centers and utilize the Amazon Web Service (AWS) technology. Amazon continually manages risk and undergoes recurring assessments to ensure compliance with industry standards. Amazon’s data center operations have been accredited under:\n* ISO 27001\n* SOC 1 and SOC 2/SSAE 16/ISAE 3402 (Previously SAS 70 Type II)\n* PCI Level 1\n* FISMA Moderate\n* Sarbanes-Oxley (SOX)\n\nPCI\n\nWe use PCI compliant payment processor Stripe for encrypting and processing credit card payments."
+    ]
+   },
+   {
+    "url": "https://qehsethos.com/trust",
+    "title": "Trust Center - QEHS Ethos",
+    "excerpts": [
+     "What we build, what we publish, what we plan. Every claim on this page reflects actual shipped controls or documented in-progress work, nothing is overstated.\nSubprocessors Data residency Status\nSection 1\n\nControls live today\n\nThese are shipped capabilities, not roadmap items. Each is verifiable in product or code.\n* ✓ Encryption at rest, AES-256 with KMS-backed envelope keys\n\n...\n\n* SOC 2 Type I Audit planned Q3 2026. Security policies published; controls implementation in progress.\n* ISO 27001 (audit planned) ISMS documentation in progress. Certification to follow SOC 2 Type I completion.\n* Penetration test Third-party penetration test engagement planned before SOC 2 fieldwork.\n* HIPAA Not currently in scope."
+    ]
+   },
+   {
+    "url": "https://www.ethos.com/life/data-security-at-ethos/",
+    "title": "Data Security at Ethos | Ethos Life",
+    "excerpts": [
+     "Ethos leverages encryption technologies designed to protect your data. We leverage TLS V1.2 over our websites, an encryption protocol intended to keep data secure when being transferred over a network. Ethos’ website has been rated A by Qualys’ SSL Labs, a leading assessor of website encryption capabilities.\nMulti-factor authentication\n\n...\n\nWe also leverage security controls such as device posture verification, a secure enterprise browser, and zero-trust technologies to minimize the risk of unauthorized access.\nOversight\nEthos engages 3rd parties to evaluate and audit its data security program. These audits assess the effectiveness of cybersecurity controls across the organization.\n\n...\n\nPlease reach out to us at security.talk@getethos.com .\nTo report potential security vulnerabilities to the Ethos Information Security team, please see our Public Vulnerability Disclosure Policy."
+    ]
+   }
+  ],
+  "decision_id": "decisions_42553e674aeea0e58dea7de44b27c399"
+ }
+}

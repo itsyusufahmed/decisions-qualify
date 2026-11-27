@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Druid Ai",
+  "website": "https://druidai.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Druid Ai",
+   "website": "https://druidai.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.518,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.5744579501843201
+   }
+  },
+  "usage": {
+   "input_tokens": 2614,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.druidai.com/pricing",
+    "title": "Agentic AI Pricing | Tailored Pricing | Global Partners - Druid AI",
+    "excerpts": [
+     "Get a Druid AI pricing plan built for your use case\n\nJoin 300+ enterprises using Druid AI to automate 1.2B+ conversations. Talk to a Druid AI expert to get a quote tailored to your needs.\nYou get:\n* AI Pricing plan you can explain and control.\n* A pricing model tailored to your use case and deployment requirements.\n* An ROI discussion built around your current process volumes and costs.\n* Recommendations for integrations, rollout approach, and support level.\n* A clear next step (demo or deeper technical workshop).\nChosen by teams who handle important interactions\n\nEnterprise AI built for your business\n\nCustom pricing, flexible integrations, and dedicated support. Enterprise AI that adapts to your goals and delivers value from day one.\n* coins-hand-1\n\nPricing that fits your business\n\nCustom pricing plans designed around your specific goals and scale. No one-size-fits-all, no paying for features you don't need.\n* lock\n\nNo vendor lock-in"
+    ]
+   },
+   {
+    "url": "https://www.druid.ai/pricing",
+    "title": "Pricing – Druid.Ai",
+    "excerpts": [
+     "© 2022 Brailava Ltd.\n\nDruid.ai Pricing\n\nStart your free 7 day trial now\n\nEssentials\n\n$ 950 monthly + $1000 onboarding\n* Website content tools\n* Blog tools\n* Product Descriptions\n* Multi-projects\nStart free 7-day trial\n\nPro\n\n$ 2500 monthly + $3500 onboarding\n* All in Essentials, plus\n* Photos and visual tools\n* Advanced workspaces\n* Over 100 models\n* Fair Use daily limits per user\n* 1 browser extension integration\nStart free 7-day trial\nPopular\n\nEnterprise\n\n$ 5500 starting price per month + custom onboarding\n* All in Pro, plus\n* API access for high volume tasks\n* 10 custom models\n* Custom styles\n* SLA\n* Custom DPA and handling of personal data\nBook a demo\nBrailava Ltd. Helsinki, Finland."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/",
+    "title": "Agentic AI orchestration with AI agents and intelligent apps - Druid AI",
+    "excerpts": [
+     "Cut claims costs and optimize customer buying journey.\nExplore AI agents for Insurance\nRetail\nScale customer support to handle peak demands by resolving routine questions autonomously.\nExplore AI agents for Retail\nhealthcare\nDruid Agent\nDruid Agent\nWhich one would you prefer?\nDruid Agent\nDruid Agent\nDr. Patel has an opening tomorrow at 10 AM or Thursday at 2 PM.\nOrchestrating AI Agents...\nDoctor Finder EHR Availability\ndiana\nDiana\nI need to see a cardiologist, my doctor referred me.\nhigher-ed\nDruid Agent\nDruid Agent\nWant to start with the deposit?\nDruid AI Agent\nDruid Agent\nCongrats, Marcus! You have 3 steps left:\n\n...\n\nKnowledge Base Warranty Lookup Salesforce\nanna\nAnna\nMy washing machine stopped mid-cycle. Error code E3. I need this fixed ASAP.\n\n85% first-contact resolution rate for common inquiries in healthcare\n\n0%\nfirst-contact resolution rate for common inquiries in healthcare\n\n75% time saved for contact center agents at a global bank\n\n0%\ntime saved for contact center agents at a global bank"
+    ]
+   },
+   {
+    "url": "https://agenticindex.io/vendors/druid-ai",
+    "title": "Druid AI Features & Pricing: 12.5/14 Score | Agentic Index",
+    "excerpts": [
+     "Back to vendors\nD\n\nDruid AI\n\nAlso known as: Druid AI Platform, Druid Conductor\nVisit site\nAgent builder independent Verified 2026-11-23\nSomething changed? Send us the source\nEntry price Quote only, custom enterprise plans Full pricing detail\nDruid AI builds conversational agents that answer customers and employees over chat and voice and carry out the request in the systems behind them.\n\n...\n\nIt is an enterprise purchase made through sales, with no self serve plan or published price. Its agents act through connectors and RPA robots rather than operating a browser or desktop themselves.\n\n...\n\nQuote only, custom enterprise plans\nCustom plan by use case, scale and deployment\nContact only ? Medium variable cost ?\nWhat is public\n\n...\n\nPlans include dedicated customer success, and the support level is set during the sales process.\nMissing data\nRates, plan names and usage units come only with a quote.\nAgentic Index verified 2026-11-23 Pricing changed?"
+    ]
+   },
+   {
+    "url": "https://www.getmacha.com/blog/druid-ai-complete-guide",
+    "title": "What Is DRUID AI? Pricing, Gartner Rank and Alternatives (2026)",
+    "excerpts": [
+     "How much does DRUID AI cost?\n\nDRUID AI does not publish pricing. Its pricing page states the company works with \"300+ enterprises\" automating \"1.2B+ conversations\" and asks you to \"talk to a Druid AI expert to get a quote tailored to your needs\" or request a demo. No plan, rate or free trial is listed ( druidai.com/pricing , checked 24 September 2026).\nWe have no reliable published number or third-party estimate to cite for DRUID specifically. Given the scale of its customer base (large banks, insurers, universities and retailers) and the\n\n...\n\nFor more on how enterprise orchestration platforms compare to help-desk-native agents, see our guide to AI agents for customer service .\n\nHow we researched this\n\nWe fetched DRUID AI's homepage, pricing page, platform overview, and its Southeast Georgia and Liberty Global case studies directly on 2026-09-17, using its sitemap to find real case-study URLs, and re-checked the homepage, pricing page and Gartner placement on 2026-09-24."
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/1385954/Content/1_Druid%20AI%20Platform/Druid%20Platform.htm",
+    "title": "Druid AI Platform",
+    "excerpts": [
+     "The Druid AI Platform is an enterprise Conversational AI platform used to build, deploy, and operate industry-specific AI Agents . The platform separates agent intelligence, conversation logic, and enterprise integrations, allowing organizations to scale AI solutions across departments and use cases.\n\nWhat the Platform Does\n\nThe Druid AI Platform enables you to:\n* Create AI Agents that go beyond conversational replies to execute business tasks and automate multi-step processes.\n\n...\n\n* Build knowledge-grounded responses with vector search and RAG (retrieval-augmented generation) so agents use accurate, enterprise data in reasoning and decisions.\n* Monitor and govern AI performance with dashboards that track KPIs, execution traces, and analytics for continuous improvement."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/about-us",
+    "title": "Contact Us - Druid AI",
+    "excerpts": [
+     "* georgia-southern-white\nHigher Education\n\n$2.4M in additional enrollment revenue\n\nin additional enrollment revenue\n\n...\n\n96% accuracy of answers delivered by AI agents\n\naccuracy of answers delivered by AI agents\n“With Druid AI we’ve not only improved response times but also increased efficiency.”\nMatrixCare\n\n...\n\nWe’re one of the fastest-growing conversational AI scale-ups\n\nFounded in 2018 by a team of AI PhDs, enterprise software engineers, and business consultants, Druid has proven to be one of the most successful global providers focused on enterprise conversational and agentic AI.\naward-03-1\n\nDeloitte Technology Fast 50\n\n...\n\nDruid AI recognized in the Gartner® Magic Quadrant™  for Conversational AI Platforms\n\nDruid AI has been recognized as a Challenger in the 2025 Gartner® Magic Quadrant™ for Conversational AI Platforms."
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/platform/agentic-ai-solution-library",
+    "title": "Agentic AI Solution Library - Druid AI Platform",
+    "excerpts": [
+     "Prebuilt AI Agents, Workflows, And Data Models\n\nInstant Agents, Enterprise-Ready From Day One\n\nThe Druid Solution Library delivers preconfigured AI agents, process blueprints, business data models, and integrations, so you can automate fast without starting from scratch. 10× faster time-to-value with enterprise governance built in.\nRequest a Demo\ndruid-ai-solution-library\nVisual (1)\nTime-To-Value Without Compromise\n\nLaunch Faster And Prove ROI Sooner\n\nDeploy task-specific agents and intelligent applications with ready-made agentic AI orchestrations, flows, connectors, and guardrails.\n\n...\n\nOut-of-the-box connectors for ERP, CRM, ITSM, HRIS, and RPA systems—plus REST/SOAP/SQL support—to plug into your stack quickly and securely.\nIcon Container (10)\n\nBusiness Data Models And Workspaces\n\nCustomizable business objects, data services, and digital workspaces (views and forms) to assemble complete business apps with dashboards on top.\nQuestions & Answers\n\nFrequently asked questions"
+    ]
+   },
+   {
+    "url": "https://www.druidai.com/platform/enterprise-agentic-platform",
+    "title": "Agentic AI Platform Overview - Druid AI",
+    "excerpts": [
+     "Orchestrate AI Agents into one goal-driven system\nDruid Conductor coordinates Knowledge Agents, Process Agents, AI assistants, and business logic so that every moving part works as one.\nRun a complete enterprise AI stack\nCombine NLU, generative AI, knowledge retrieval, agentic workflows, analytics, and observability with no stitching required.\nIntegrate your full enterprise ecosystem without replatforming\nConnect every system and data source securely and at scale with prebuilt integrations, open APIs, and event-driven triggers that go live in days without disrupting existing infrastructure.\nai-agent-platform-channel-systems\n\nEnterprise-grade from the ground up\n\n...\n\nRun in cloud, hybrid, or fully on-premises with air-gapped Druid Becus LLM. Same codebase, same security controls, every topology. Your data stays where your policy requires it."
+    ]
+   },
+   {
+    "url": "https://docs.druidai.com/",
+    "title": "Druid AI Documentation",
+    "excerpts": [
+     "Druid AI Documentation\n\nGet the Guide\nRecent Highlights\nDruid Voice\nSynonyms Dictionary\nDruid Portal Access Control via IP Whitelisting\nMS Teams- RBAC Control\nEnforce SSO Login for All Portal Users\nLLM Response Streaming\nRecent Agentic Solutions\nHigherEd Agentic Advisor\nHealthcare Agentic Solution\nRetail Agentic Solution\nConversation Toolkit 2\nAI Knowledge Base Builder\nView more\nReleases\n(release in PROD date)\nDruid 9.21 - May 07, 2026\nDruid 9.20 - May 07, 2026\nDruid 9.19 - April 14, 2026\nDruid 9.18 - April 14, 2026\nGet the Release Notes\n\nDruid Deployments\n\nLearn how to deploy Druid either in the most secure cloud, on-premise or in a hybrid model.\nDruid-hosted\nTechnical details on architecture and Druid solution components hosted in Microsoft Azure and managed by Druid .\nOnline guide Get the Guide\nHybrid - Windows"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5f265d7ecb5d4d3ccd0cbd480099fc52"
+ }
+}

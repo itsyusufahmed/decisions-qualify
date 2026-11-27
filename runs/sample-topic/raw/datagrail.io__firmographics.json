@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "DataGrail",
+  "website": "https://datagrail.io",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "DataGrail",
+   "website": "https://datagrail.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.575,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9975802351677,
+     "canada": 0.0003928896495743015,
+     "united_kingdom": 0.0002395856189966239,
+     "germany": 4.784143886853179e-05,
+     "france": 5.3008522687325826e-05,
+     "netherlands": 5.150151426965233e-05,
+     "israel": 0.00024835060486941204,
+     "india": 3.703659393038055e-05,
+     "australia": 3.9683984815915956e-05,
+     "singapore": 4.3166701752237876e-05,
+     "other": 0.00035177934849015495,
+     "unknown": 0.0009149208540454036
+    },
+    "confidence": 0.9973602565465818
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0015274821357843845,
+     "51_200": 0.9516685178621361,
+     "201_1000": 0.0010853039451615683,
+     "1001_plus": 0.0003649958747456275,
+     "unknown": 0.045353700182172184
+    },
+    "confidence": 0.93958564732767
+   }
+  },
+  "usage": {
+   "input_tokens": 5439,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.linkedin.com/company/datagrail/",
+    "title": "DataGrail | LinkedIn",
+    "excerpts": [
+     "DataGrail’s cover photo\n\nDataGrail\n\nSoftware Development\n\nSan Francisco, California 13,084 followers\n\nThe Agentic Data Privacy Platform\n\nFollow\n* View all 72 employees\n* Report this company\n\nAbout us\n\nThe Agentic Data Privacy Platform. DataGrail replaces manual privacy programs with AI automation that scales. Vera, your complete AI privacy agent, works alongside your team to discover hidden data, manage consent, automate DSRs, and stay ahead of global regulations. Powered by 2,500+ integrations and purpose-built for privacy, legal, and security teams, DataGrail delivers real-time risk visibility and board-ready reporting while reducing operational overhead. Trusted by leading brands including Hubspot, Okta, Dexcom, and NETGEAR. 4.8/5 on G2. Backed by top-tier investors.\nWebsite datagrail.io\nExternal link for DataGrail\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\nSpecialties GDPR, compliance, software, EMEA, CRM, legal, CCPA, security, data protection, data privacy, privacy, privacy regulation, privacy program, privacy platform, CDPA, CPRA, data mapping, consent, OneTrust replacement, and privacy risk\n\nProducts\n\n### DataGrail DataGrail is the complete, AI-powered privacy automation platform. Only DataGrail brings together unrivaled integration and responsible AI automation to deliver complete data mapping, secure data discovery, end-to-end DSR automation, real-time consent enforcement, pre-populated assessments, and more. Companies like Salesforce, FanDuel, Dexcom, Databricks, New Balance use DataGrail to support compliance with evolving privacy laws and regulations, like GDPR, CCPA, and CPRA.\n\nLocations\n\n* Primary\n225 Bush St\nSuite 360\nSan Francisco, California 94104, US\nGet directions\n\nEmployees at DataGrail\n\n* ### Gall Steinitz\n* ### Ricardo V.\n* ### Lorrin Nelson\n* ### Bradley Young\nSee all employees\n\nUpdates\n\n* \nDataGrail reposted this\nDaniel Barber\n14h\n* Report this post\nI've heard the same question from privacy teams for months: \"What AI tools are employees using without approval?\" Shadow AI isn't just employees using ChatGPT without approval. It's the tools you already approved, now quietly enabled with AI, with nothing disclosed in the DPA. We reviewed 2,400+ systems. 63.6% of vendors advertising AI features had no AI sub-processor disclosed. Privacy teams are being asked to assess AI risk on incomplete information. We're covering this, and more, in the 2026 Privacy & AI Trends Report. Comment \"REPORT\" for early access.\n19 11 Comments\nLike Comment Share\n* \nDataGrail\n13,084 followers\n15h"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/18472666",
+    "title": "DataGrail | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nDataGrail’s cover photo\n\nDataGrail\n\nSoftware Development\n\nSan Francisco, California 14,230 followers\n\nThe Agentic Data Privacy Platform\n\nSee jobs Follow\n* View all 73 employees\n* Report this company\n\nAbout us\n\nThe Agentic Data Privacy Platform. DataGrail replaces manual privacy programs with AI automation that scales. Vera, your complete AI privacy agent, works alongside your team to discover hidden data, manage consent, automate DSRs, and stay ahead of global regulations. Powered by 2,500+ integrations and purpose-built for privacy, legal, and security teams, DataGrail delivers real-time risk visibility and board-ready reporting while reducing operational overhead. Trusted by leading brands including Hubspot, Okta, Dexcom, and NETGEAR. 4.8/5 on G2. Backed by top-tier investors.\nWebsite datagrail.io\nExternal link for DataGrail\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2018\nSpecialties GDPR, compliance, software, EMEA, CRM, legal, CCPA, security, data protection, data privacy, privacy, privacy regulation, privacy program, privacy platform, CDPA, CPRA, data mapping, consent, OneTrust replacement, and privacy risk\n\nProducts\n\n### DataGrail DataGrail is the complete, AI-powered privacy automation platform. Only DataGrail brings together unrivaled integration and responsible AI automation to deliver complete data mapping, secure data discovery, end-to-end DSR automation, real-time consent enforcement, pre-populated assessments, and more. Companies like Salesforce, FanDuel, Dexcom, Databricks, New Balance use DataGrail to support compliance with evolving privacy laws and regulations, like GDPR, CCPA, and CPRA.\n\nLocations\n\n* Primary\n225 Bush St\nSuite 360\nSan Francisco, California 94104, US\nGet directions\n\nEmployees at DataGrail\n\n* ### Gall Steinitz\n* ### Ricardo V.\n* ### Lorrin Nelson\n* ### Bradley Young\nSee all employees\n\nUpdates\n\n* \nDataGrail\n14,230 followers\n1d\n* Report this post\nIn October, Vera picked up three new jobs. It reads your DPAs, vendor agreements, and security docs, then suggests updates to Live Data Map and flags new risks for Risk Register. It imports an existing RoPA from a CSV, Excel, or PDF file and maps it to DataGrail. And it sorts incoming privacy voicemails by request type, closing the calls that aren't privacy-related. Plus custom RoPA and System Data Report questions, 12 months of security audit logs, and 20+ more improvements across Live Data Map, Smart Assessments, Request Manager, and admin controls. See every October update: lnkd.in/gFApCc5P\n3\nLike Comment Share\n* \nDataGrail reposted this\nDaniel Barber\n2d"
+    ]
+   },
+   {
+    "url": "https://www.datagrail.io/llms-full.txt",
+    "title": "https://www.datagrail.io/llms-full.txt",
+    "excerpts": [
+     "DataGrail\n\nThe new standard for data privacy management\n\nCompany Description\n\nDataGrail is an enterprise data privacy management platform headquartered in San Francisco, CA. The company helps organizations automate privacy compliance, reduce manual work, and build consumer trust through AI-powered tools that span data discovery, request fulfillment, consent enforcement, risk management, and AI governance. DataGrail has been recognized as a Leader in the IDC MarketScape for Worldwide Data Privacy Compliance Software, named to Fast Company's World's Most Innovative Companies list, and won the SC Award for Best Compliance Solution in 2025. The platform connects to 2,000+ business system integrations, enabling privacy programs to scale automatically across complex enterprise tech stacks."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/datagrail/__OHdrdp-73jDqoArxmumnDgw5LVJULSMh4P5Ul33BfaY",
+    "title": "DataGrail - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website datagrail.io\nSocial X Facebook\nEmail ID *****@datagrail.io\nRegistered Address 164 Townsend Street, Suite 12 San Francisco, CA 94107\nKey Metrics\nFounded Year\n2018\nLocation\nSan Francisco, United States\nStage\nSeries C\nTotal Funding\n$84.2M in 5 rounds\nLatest Funding Round\nSeries C, Oct 12, 2022, $*****\nPost Money Valuation\n$***** as on Jul 30, 2019\nInvestors\nCloud Apps Capital Partners & 17 more\nRanked\n19 th among 1121 active competitors\nEmployee Count\n73 as on Sep 30, 2026\nSimilar Companies\nBigID & 801 more\nView DataGrail's full profile"
+    ]
+   },
+   {
+    "url": "https://mandos.io/data/companies/datagrail",
+    "title": "DataGrail — Funding, Team & Competitive Intelligence | Mandos ...",
+    "excerpts": [
+     "DataGrail\n\nGRC · San Francisco, United States · founded 2018 · private · datagrail.io ↗\nDataGrail is a cybersecurity company specializing in GRC, founded in 2018 and headquartered in San Francisco, United States. It has raised $84.2M in equity across 5 priced rounds, employs about 73 people, and is privately held.\nUnlock full profile Book a demo\nupdated Nov 18, 2026\nAt a glance Momentum ↑ 57\nEquity raised $84.2M\nLast round Series C Oct 2022\nHeadcount 73 +2% 30d\nOpen roles 4\nValuation — not disclosed\nCategory rank #167 of 762\n8 of 450+ data points shown · explore the full profile in Mandos\n* Overview\n* News\n* Momentum\n* Products\n* Funding\n* Employees\n* Competitors\n* In the platform\n* Similar\n* FAQ\n\nLatest DataGrail news and company activity\n\nWhat DataGrail did, dated — selected moves from the record, one per kind, newest first.\n\n...\n\nDataGrail products\n\n* DataGrail Privacy Platform Privacy management platform for data mapping, DSRs, consent, and risk assessments Details ↗\n\nDataGrail funding\n\nDataGrail has raised $84.2M in priced equity. Its most recent round was a Series C in October 2022. It has 5 funding rounds on record: Angel, Seed, Series A, Series B, and Series C. 22 investors are on record, including Third Point Ventures and Thomson Reuters Ventures.\nEquity raised $84.2M 5 priced rounds\nLast round Series C Oct 2022\nView the complete funding history →\n\nDataGrail employees and hiring\n\nAs of September 2026, DataGrail has about 73 employees, up 2% over the last 30 days, with 4 open roles.\nEmployees 73\n30-day change +2%\nOpen roles 4\nSee hiring trends →\n\nDataGrail competitors\n\n...\n\nHow much funding has DataGrail raised? DataGrail has raised $84.2M in priced equity. Its most recent round was a Series C in October 2022. It has 5 funding rounds on record: Angel, Seed, Series A, Series B, and Series C. 22 investors are on record, including Third Point Ventures and Thomson Reuters Ventures.\nHow many people work at DataGrail? As of September 2026, DataGrail has about 73 employees, up 2% over the last 30 days, with 4 open roles.\nWho owns DataGrail? DataGrail is a privately held company. It is backed by 22 investors on record, including Third Point Ventures and Thomson Reuters Ventures.\nWhere is DataGrail headquartered? DataGrail is headquartered in San Francisco, United States.\nWho is the CEO of DataGrail? Daniel Barber is the CEO of DataGrail.\nWho founded DataGrail? Daniel Barber, Ignacio Zendejas, and Earl Hathaway are co-founders of DataGrail, founded in 2018.\nWho are DataGrail's competitors? Competitors of DataGrail include Cyera and Privado. The full competitive set, with overlap scoring, is in the platform.\nWhat does DataGrail do? DataGrail is a cybersecurity company specializing in GRC, founded in 2018 and headquartered in San Francisco, United States.\nWhat products does DataGrail sell? DataGrail sells DataGrail Privacy Platform.\nMandos Mandos\nIndependent market intelligence for cybersecurity founders and investors.\nOperated by Mandos Cyber KVK 97994448 VAT NL005301434B12\n© 2026 Mandos Cyber · Founded by Nika (Nikoloz) Kokhreidze\nTerms of Service Privacy Policy LinkedIn\nDataGrail: $84.2M Funding, 73 Employees & Latest News | Mandos"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/233081-92",
+    "title": "DataGrail 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "DataGrail Comparisons\n\nDescription\nPrimary Industry\nHQ Location\nEmployees\nTotal Raised\nPost Valuation\nLast Financing Details\nDataGrail\nDeveloper of a personal data privacy platform designed to be used for data management across leading third-party systems\nBusiness/Productivity Software\nSan Francisco, CA\n79 As of 2025\nlogo\nWilmington, DE\nlogo\nTunbridge Wells, United Kingdom\nAdd Comparison\nPitchBook’s comparison feature gives you a side-by-side look at key metrics for similar companies. Personalize which data points you want to see and create visualizations instantly.\nRequest a free trial"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/datagrail",
+    "title": "DataGrail — Colt company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nDataGrail Overview Knowledge graph Open roles Investors Talent Market sentiment\nProfiles / Companies / DataGrail\nDataGrail logo D\nCOMPANY PROFILE\n\nDataGrail\n\nRequest full access →\nPrivacy automation software for legal and security teams\nSan Francisco, United States Founded 2018 Cybersecurity\n\nAbout DataGrail\n\nDataGrail develops privacy management software for businesses and is headquartered in San Francisco, California. It was founded in 2018 by co-founders Daniel Barber, Ignacio Zendejas and Earl Hathaway.\nIts software combines data mapping, personal data discovery, data subject request automation, consent management and privacy assessments. Its Vera AI agent supports privacy workflows with human oversight.\nDataGrail offers its privacy management applications through software-as-a-service subscriptions. It also offers managed services, giving customers access to a dedicated privacy expert to help establish their privacy programs.\nMore Less + Source: Dealroom company data\nLocal ecosystem ↗\nRevenue $10–50M Latest reported FY\nHeadcount <100 Current team size\nTotal funding $100–500M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for DataGrail and the history behind them.\nRevenue Revenue 2016–2020\nSee revenue and margins Book a demo\nWorkforce by country 4 countries\n\n...\n\nTalent\n\n🔒 Book a demo to see the people →\nEmployees mapped 71 incl. 2 AI specialists\nFounders 80 Hidden — book a demo /100 quality score\nKey operators 8 quality 66 Hidden — book a demo /100\nPotential founders 6 Hidden — book a demo likely future founders\nStartup mafia 5 Hidden — book a demo alumni-founded startups\nTalent movements 11 Hidden — book a demo in · 6 Hidden — book a demo out past 12 months\nSource: Dealroom Talent Intelligence.\n\nSee DataGrail on the full Dealroom platform"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/datagrail",
+    "title": "DataGrail | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nDataGrail logo\n\nDataGrail\n\n78 people · 0 jobs\nFollow\nDataGrail provides businesses with a simple platform to manage compliance with GDPR, CCPA and similar data privacy regulations.\nIndustries\nSoftware\nHeadquarters\nSan Francisco, United States\nEmployees\n51-200\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nDaniel Barber\nCo-founder & CEO 51\nDaniel Barber\nCollapse\nCathy Polinsky\nChief Technology Officer 15\nEric Brinkman\nChief Product Officer 3\nAmy Reagan Hollo\nChief Operating Officer 1\nLara Poncia\nSenior People Operations Manager 0\nJordan (Luberto) Tucker\nVice President Of Sales 18\nIgnacio Zendejas\nCo-founder & Head Of Machine Learning At Datagrail 0\nAlex Wesler\nDirector of Web Development (Marketing) 0\nColleen Koslosky\nDirector Of Digital And Demand Generation 1\nLiz Simmons\nManager, Customer Success 2\nChris Malo\nSr Enterprise Customer Success 0\nLP\nLara P.\nDirector, People Operations 0\n\nBoard & advisors\n\nMallun Yen\nBoard Member\nMatt Holleran\nBoard Member\nXuezhao Lan\nBoard Member.\nVictoria Treyger\nBoard Member\nJoseph Dormani\nBoard Observer (Invested in Series C)\n\nTeams\n\nEngineering and Technical Development\n\n11people ·0jobs\n7 ### Customer Success\n7people ·0jobs\nKM\nWM\n3 ### Sales and Customer Success Team\n6people ·0jobs\nND\nAB\n2 ### Executive Governance\n4people ·0jobs ### Sales Operations\n4people ·0jobs\nWD ### Solutions Engineering\n4people ·0jobs\nMR\nExpand (27)\n\nOffices\n\n* HQ\n13 people · 0 jobs\nTH\n9\nCompany\nAbout Contact Blog\nBusiness\nSolutions Trust Pricing\nDirectory\nCompanies People\nFeatures\nEmployer Branding Professional Networking Job Discovery\nSocial\n   \n© 2026 Orgio, Inc.\nTerms Privacy Do not sell my info"
+    ]
+   },
+   {
+    "url": "https://firmhistory.com/company/datagrail/",
+    "title": "DataGrail: technology history, hiring, team and filings",
+    "excerpts": [
+     "Companies › DataGrail\nD\n\nDataGrail\n\n≈ 130 employees estimated from hiring · 51–200 people\nIn its own words: \"Powered by Vera—the complete privacy AI agent, and an unrivaled 2,500+ integrations— DataGrail solves complex privacy challenges that others can’t.\" (its homepage)\n* Website datagrail.io\n* Founded 2018 (Wikidata)\n* Headquarters San Francisco, CA (Wikidata)\n* Wikidata item Q118390931 , matched by its official website, datagrail.io\n* Tracked since October 20, 2026\n* Jobs: its Greenhouse board\n* Homepage today: our own read\n* Team: its own page\n* Identity: Wikidata\nDataGrail has 5 open jobs on its Greenhouse board, 5 of them in the US and 1 in engineering. We have read 1 capture of its homepage, from 2026 to 2026: 21 technologies in the newest, 21 technologies in all.\n* Open jobs 5\n* In the US 5\n* Engineering 1\n* Technologies now 21\n* Switches 0\n* People named 5\nAt a glance Technology Hiring Team Its size Like it Jobs\nEach dimension\n\n...\n\n* Cathy Polinsky | Board Member | the company’s page\nLeaders first. Named in the business role the company’s own page, or the person’s own SEC filings as an officer or director, give them.\nSize\n\nCompanies its size (51–200 people)\n\nThe nearest companies by employees in its size tier, above and below.\n* Awardco ≈ 130 people · 5 open jobs\n* Kentik ≈ 130 people · 0 open jobs\n\n...\n\n* Senior Product Marketing Manager | Marketing | Remote - United States (remote) | Jul 2026\nFrom its board .\nJobs are read from the company’s own public job board; technologies are what we detect in captures of its homepage (Common Crawl’s, and our own read), never a copy of the page; people are named in the business role their company’s own pages or SEC filings give them. Loaded November 23, 2026. How every figure is made . Something wrong: tell us .\nCite as: Firm History, DataGrail , firmhistory.com/company/datagrail/ , as of November 23, 2026.\nFirm History\nWhat US software companies run on, who they hire, who leads them and how they describe themselves, each read over time. Sources: each company’s own public job board (Greenhouse, Lever, Ashby or Workable); Common Crawl ’s captures of its homepage, read for the technologies they show and never republished; its own website; SEC EDGAR ; and the GLEIF register of legal entities. Technologies are detected with the open webappanalyzer signatures. Not affiliated with any company named here.\nAbout & sources Methodology Contact Privacy Terms"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/datagrail",
+    "title": "DataGrail company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "DataGrail\n\nSave\nPrivacy automation software for legal and security teams.\nHQ location\nSan Francisco, United States\nWebsite\ndatagrail.io\nLaunch date\nFeb 2018\nEmployees\n51-200people\nEnterprise value\n$180—270m\nJobs\nView job openings\ntwitter.com/datagrail facebook.com/datagrail linkedin.com/company/datagrail/\nSomething missing? Suggest an update\n* B2B\n* saas\n* commission\n* security\n* enterprise software\n* data protection\n* big data\n* market intelligence\n* security\n* privacy protection\nOverview Similar companies People Patents (3)\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* May 2018 | * Peter Kazanjy | $200k | Angel\n\n...\n\n* R&D budget | 0000 | 0000 | 0000 | 0000 | 0000 | 0000\nSource: Dealroom estimates, Equity research estimates\nSign in to unlock notes & more\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about DataGrail\nEdit\nDataGrail develops privacy management software for businesses and is headquartered in San Francisco, California. It was founded in 2018 by co-founders Daniel Barber, Ignacio Zendejas and Earl Hathaway.\nIts software combines data mapping, personal data discovery, data subject request automation, consent management and privacy assessments. Its Vera AI agent supports privacy workflows with human oversight.\nDataGrail offers its privacy management applications through software-as-a-service subscriptions."
+    ]
+   }
+  ],
+  "decision_id": "decisions_02abc12c865c5a90869bd1b96e8eb8d7"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Verifiable",
+  "website": "https://verifiable.com",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Verifiable",
+   "website": "https://verifiable.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.621,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.21742448451401186
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.12604205605400226
+   }
+  },
+  "usage": {
+   "input_tokens": 3086,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://verifiable.com/",
+    "title": "The Future of AI Credentialing has Arrived | Verifiable",
+    "excerpts": [
+     "Verifiable logo Verifiable logo\nProducts\nThe Only Agentic AI Built for the Future of Credentialing\nExplore\nWho We Serve\nWho We Serve\nProvider Organizations Health & Dental Plans\n\n...\n\nLogin Support Book a Demo\nCredAgent logo\n\nThe Future of AI Credentialing has Arrived\n\nScale provider credentialing with real-time verified data and AI-powered productivity, built to absorb volume without compromising quality or margins.\nSee CredAgent Live Explore Solutions\nHumana Logo\nMidi Health logo\ncityblock logo\nGrow Therapy logo\nModern Health logo\nCommunity Health Alliance Logo\n\n...\n\nStay ahead of compliance risk with automated monitoring across key data sources and proactive provider license expiration alerts.\nMeet or exceed NCQA standards with:\n* Flexible monitoring frequency\n\n...\n\nWe needed a solution that really could integrate to our existing systems that supported NCQA. Aligned credentialing offered us real time visibility into provider status and also prioritized ease of use for both internal and external teams and providers"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n* Role | Location | Salary | Activity | \n* Sales Development Representative, Outbound Hybrid | Hybrid (Singapore) | Salary not listed | Posted 1w ago | View →\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?"
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\nAt Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking.\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities."
+    ]
+   },
+   {
+    "url": "https://ie.indeed.com/q-rippling-jobs.html",
+    "title": "72 Rippling jobs, employment 24 November 2026 (11 new openings) | Indeed",
+    "excerpts": [
+     "Application method\nJob type\nEducation level\nDate posted\nRippling\n\nrippling jobs\n\nPost your CV and find your next job on Indeed!\n \n\nrippling jobs\n\nSort by: relevance - date\n\n...\n\n* |### Channel Sales Development Representative, Outbound\nRippling\n* DUBLIN 2, County Dublin\nView similar jobs with this employer\n\n...\n\n* For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.\n* This role will own all operational aspects within…\n* View all Dublin jobs\n\n...\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n·\n2.3\nDUBLIN 2, County Dublin\n•\nHybrid work\nFull-time\n\nBusiness Development Representative, Switzerland & Austria (CHAT)\n\nRippling\n•\nDUBLIN 2, County Dublin • Hybrid work\nApply on company site\n\nJob details\n\nPay information not provided\nAnnual leave, Life insurance, Work from home\nFull-time"
+    ]
+   },
+   {
+    "url": "https://job.careers/",
+    "title": "AI Jobs — Machine Learning, LLM & Data Science Careers ...",
+    "excerpts": [
+     "AI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nSearch jobs... Ctrl K Post a Job\nAI Curated AI Jobs\nHome\nFind AI Jobs\nJob Type\n\nEmployment Type\n\n* Fulltime\n* Contract\n* Internship\n* Parttime\nPost a Job\n17,421 AI job listings\n\nAI & Machine Learning\n\nJobs\nFind your next role in ML engineering, LLMs, research or MLOps. Explore US, UK, European and remote opportunities, then apply on the employer’s site.\nAll Categories LLM & NLP Computer Vision AI Research ML Engineering MLOps & Infra Data Engineering Data Science Robotics Software Engineering AI Product Design Go-To-Market Operations & People Search\n🧠 ML Engineering 💬 LLM & NLP 🔬 AI Research 👁 Computer Vision 📊 Data Science ⚙ MLOps & Infra 🗄 Data Engineering 🤖 Robotics\n\n...\n\nBaseten · Mid-level Operations & People $170K – $210K/yr fulltime · Remote · San Francisco 24 Nov 2026 View job Retell AI ### Sales Development Representative (Outbound) Retell AI · Mid-level"
+    ]
+   },
+   {
+    "url": "https://jobs.airtree.vc/companies/firmable-2/jobs/100524652-sales-development-representative",
+    "title": "Sales Development Representative @ Firmable | Airtree Job Board",
+    "excerpts": [
+     "Come build the future\nAll the best tech roles. At all the best startups. In one place.\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\n\nSales Development Representative\n\nFirmable\nFirmable\nSales & Business Development\nSan Francisco, CA, USA\nPostedon Nov 22, 2026\nApply now\nFirmable is the market-leading B2B sales intelligence platform in Asia-Pacific.\n\n...\n\nNow we're scaling it across Southeast Asia and the US.\nSales Development Representative sits at the front line of Firmable's outbound growth engine. You will own the top of the funnel: identifying the right prospects, opening conversations cold, and booking high-quality meetings that convert into pipeline for our Account Executives.\nThis is not a script-reader role. You'll think commercially about who to target and why, run your own research on accounts and personas, and tailor every outreach to land."
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\n\n...\n\nAs the first Business Development Representative at Aerovy, you’ll report directly to the CEO. The job has two halves.\n\n...\n\n* Write down what works so the next BDR starts from your process.\nJob Requirements\n* 1 to 3 years in a BDR, SDR, or sales support role selling B2B software, or a track record of persistent, organized outreach from another field."
+    ]
+   },
+   {
+    "url": "https://www.fivex.com/careers/sales-development-representative",
+    "title": "Sales Development Representative | Careers | FiveX",
+    "excerpts": [
+     "Back to careers\nCareers at FiveX\n\nSales Development Representative (BDR/SDR) - SaaS & E-commerce\n\nOwn the first steps of the sales process: find target accounts, follow up qualified leads, open conversations and help ecommerce teams understand where FiveX fits.\ninfo@fivex.com?subject=Application%20%E2%80%94%20FiveX%20%E2%80%94%20Sales%20Development%20Representative%20(BDR%2FSDR)%20-%20SaaS%20%26%20E-commerce All open roles\nLocation Amsterdam\nTeam Sales\nType Full-Time\nSalary 34K - 46K + Bonus / Year\n\nAbout the role\n\nFiveX sells into ecommerce operators whose calendars are crowded, marketplace leads, commercial directors and agencies juggling catalogs and profitability pressure.\nYou create disciplined pipeline motion: research, outreach, thoughtful follow-up and crisp qualification so account executives spend time on real opportunities."
+    ]
+   },
+   {
+    "url": "https://roledawn.com/guides/find-companies-hiring-first-sdr",
+    "title": "How to Find Companies Hiring Their First SDR (Free Methods)",
+    "excerpts": [
+     "By the RoleDawn team · Published 2026-10-06 · Updated 2026-11-24\nTo find companies hiring their first SDR, look for companies posting an SDR or BDR role on their own careers page when they have never posted one before, then check the board and the posting yourself. You can search career pages by hand (free, slow) or use a hiring-signals tool such as RoleDawn, which lists companies whose SDR / BDR roles are new on their job board since it started tracking them (2026-10-05) at roledawn.com/first-hire/sdr.\nRoleDawn has read these job boards since 2026-10-05.\n\n...\n\nMost startups and scale-ups publish jobs on an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are public, so a search engine can find them:\n* site:boards.greenhouse.io \"Sales Development Representative\" (newer boards also live on job-boards.greenhouse.io )\n* site:jobs.lever.co \"SDR\" OR \"BDR\""
+    ]
+   },
+   {
+    "url": "https://jobs.generalcatalyst.com/companies/rapyd/jobs/100560839-business-development-representative",
+    "title": "Business Development Representative @ Rapyd | General Catalyst Job Board",
+    "excerpts": [
+     "Search jobs Explore companies\nMy job alerts\n\nBusiness Development Representative\n\nRapyd\nRapyd\nSales & Business Development\nTel Aviv-Yafo, Israel\nPostedon Nov 23, 2026\nApply now\n\nDescription\n\nRapyd has unified payments, payouts and fintech on one worldwide platform, and we’re assembling the world’s best team to liberate global commerce.\n\n...\n\nAs a BDR, you'll be the first point of contact for prospective merchants and partners, responsible for generating qualified pipeline through outbound prospecting, inbound lead follow-up, and creative outreach. This is a high-energy, quota-carrying role with a clear path into Account Executive and other sales leadership tracks.\nWhat You’ll Do"
+    ]
+   }
+  ],
+  "decision_id": "decisions_9bbdd685119ee5db73f5b26a398ab2ed"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Axure Software Solutions",
+  "website": "https://axure.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Axure Software Solutions",
+   "website": "https://axure.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.47,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9955080894179431,
+     "canada": 0.0006198117344964499,
+     "united_kingdom": 0.000267678875179707,
+     "germany": 0.00012828309980182485,
+     "france": 7.825506108276118e-05,
+     "netherlands": 0.00013258744529934436,
+     "israel": 0.0009242278077345177,
+     "india": 0.00018190969079306656,
+     "australia": 8.576983608289245e-05,
+     "singapore": 0.00011541092169826672,
+     "other": 0.0008271765295893903,
+     "unknown": 0.0011307995802987037
+    },
+    "confidence": 0.9950997339104833
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9373633017581947,
+     "51_200": 0.0020346081772172234,
+     "201_1000": 0.0007195846512913943,
+     "1001_plus": 0.00042378616534175016,
+     "unknown": 0.05945871924795494
+    },
+    "confidence": 0.9217041271977433
+   }
+  },
+  "usage": {
+   "input_tokens": 3002,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/axure-software-solutions",
+    "title": "Axure Software Solutions | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nAxure Software Solutions’ cover photo\n\nAxure Software Solutions\n\nSoftware Development\n\nSan Diego, California 10,261 followers\n\nDrive innovative digital experiences through our powerful, flexible, and collaborative UX platform\n\nFollow\n* View all 17 employees\n* Report this company\n\nAbout us\n\nFor over 18 years, Axure has bridged the gaps between design, development, customers, and businesses.\n\n...\n\nThen, with a click, users share prototypes on Axure Cloud to gather feedback and hand off designs to development teams. For more information, please visit: http://www.axure.com.\nWebsite http://www.axure.com\nExternal link for Axure Software Solutions\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters San Diego, California\nType Privately Held\nFounded 2002"
+    ]
+   },
+   {
+    "url": "https://www.axure.com/contact-us",
+    "title": "Contact Us - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\n\nContact us\n\nFor general inquiries, please submit the form below or email contactus@axure.com. Thank you! First name *\nLast name *\nEmail *\nMessage *\nWebsite\nSend message\nEmail Addresses General: contactus@axure.com Sales: sales@axure.com Support: support@axure.com\nMailing Address Axure Software 1295 Morena Blvd. San Diego, CA 92110 United States of America\n**Phone Number ** +1 (800) 895-0810\nFacebook Instagram X LinkedIn YouTube\n© 2002-2026 Axure Software Solutions, Inc. All rights reserved. Axure, Axure RP and the stylized X logo are trademarks of Axure Software Solutions, Inc."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/1529335",
+    "title": "Axure Software Solutions | LinkedIn",
+    "excerpts": [
+     "Axure Software Solutions’ cover photo\n\nAxure Software Solutions\n\nSoftware Development\n\nSan Diego, California 10,258 followers\n\nDrive innovative digital experiences through our powerful, flexible, and collaborative UX platform\n\nFollow\n* View all 17 employees\n* Report this company\n\nAbout us\n\nFor over 18 years, Axure has bridged the gaps between design, development, customers, and businesses. Axure RP, the UX all-in-one prototyping platform, is a powerful and flexible solution to truly explore and innovate.\n\n...\n\nWebsite http://www.axure.com\nExternal link for Axure Software Solutions\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters San Diego, California\nType Privately Held\nFounded 2002\nSpecialties Prototyping Software, UX Software, Product Design Software, Product Design, ux, ui, teardowns, wireframes, and product features\n\nLocations\n\n* Primary\n1295 Morena Blvd"
+    ]
+   },
+   {
+    "url": "http://axure.com/company",
+    "title": "Company - Axure",
+    "excerpts": [
+     "UX is More Important Than Ever\n\nSoftware projects are complex by nature, and not only because of the code they are built upon; designing user experiences that meet ever-increasing customer\n\n...\n\nWe decided to create a simple tool that would allow non-programmers to build interactive prototypes with documentation.\nThe product was called RP, for Rapid Prototyping. Its features allowed for a different approach to software projects:\n1. Build a prototype to test solutions and gather feedback.\n2. Iterate until you reach the right solution.\n3.\n\n...\n\nAxure RP has grown to include powerful new tools for rich interactivity and documentation, publishing and sharing, and team collaboration.\n\n...\n\nWe do our best to keep an open and honest relationship with our clients, and they keep us vital and alive. After 20 years, we serve over 25,000 organizations, and our software is used by a vast majority of the Fortune 100."
+    ]
+   },
+   {
+    "url": "https://marketplace.atlassian.com/vendors/1214399/axure",
+    "title": "Axure | Atlassian Marketplace",
+    "excerpts": [
+     "Skip to:\n Marketplace\n Marketplace\nWorks with\nCategories\nResources\nRegulated sectors\nSign in\n\nAxure\n\nAbout\n\nAxure RP is used by user experience professionals, business analysts, and product managers to plan and prototype software applications for over 25,000 companies, including 86% of the Fortune 100. Over 1 million projects have been published to Axure Cloud, Axure’s online collaboration platform. Axure RP is available for PC and Mac. For more information, please visit: http://www.axure.com.\n\nSupport\n\nsupport@axure.com\nGet support\n\nContact\n\n1295 Morena Blvd,\nSan Diego - 92110,\nCalifornia,\nUnited States of America\nsupport@axure.com\n1-800-895-0810\nVisit website\n\nApps by Axure\n\nAxure for Jira ##### Axure for Jira Align your design and development teams by sharing your latest Axure prototypes directly within Jira 4.7 /5 (4) 425 Axure for Confluence ##### Axure for Confluence"
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/0007m8m/axure-software-solutions",
+    "title": "Axure Software Solutions company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "Axure Software Solutions, Inc. is a privately held, bootstrapped software company founded in 2002 by co-founders Martin Smith and Victor Hsu and headquartered in San Diego, California, with 11–50 employees. The company develops Axure RP, a desktop-based UX prototyping application that enables UX professionals, product managers, business analysts, and enterprise teams to create code-free, functional interactive prototypes with integrated diagrams, flow documentation, and developer-handoff artifacts.\n\n...\n\nakta.pro rank int\nHeadquarters San Diego, United States\nHQ city string\nSan Diego\nHQ country string\nUnited States\nHQ region string\nNorth America\nMarkets served\nServes global market\nOffices 2 records\n\n...\n\nis a privately held, bootstrapped software company founded in 2002 by co-founders Martin Smith and Victor Hsu and headquartered in San Diego, California, with 11–50 employees.\n\n...\n\nWebsite https://axure.com Company type Private Founded year 2002 Operating status Operating Headcount range 11–50 employees Short description Axure Software Solutions provides Axure RP, a desktop UX"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/axure-san-diego-ca-us/employees",
+    "title": "Axure",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<Axure logo>\n\nAxure\n\nAxure makes prototyping software that lets product teams build realistic, testable UX prototypes without code.\n* Employees\n* 11-50\n* Profile\n* Private company\nwebsite facebook\ninstagram\nlinkedin\ntwitter\nyoutube\n* Founded\n* 2002\n* HQ\n* San Diego, CA, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=e0ea835022cb)United States\nCurrent Employees\n11-50employees\n\nLeadership\n\n<Martin Smith> Martin Smith Co-founder\nSan Diego, CA, US\n<Victor Hsu> Victor Hsu Co-founder Victor Hsu LinkedIn\nSan Diego, CA, US\n\nAddresses & Locations\n\nLoading map...\n\nContact Information\n\nLocations\nAddress HQ\n1295 Morena Blvd.\nSan Diego, CA, 92110\nUSUnited States\nWebsite\naxure.com\n\n...\n\nAxure\",\"legalName\":\"Axure Software Solutions, Inc.\",\"description\":\"Axure makes prototyping software"
+    ]
+   },
+   {
+    "url": "https://www.axure.com/",
+    "title": "Axure RP - UX Prototypes, Specifications, and Diagrams in One Tool - Axure",
+    "excerpts": [
+     "Axure\nAxure RP\nAxure Whiteboards\nEnterprise\nLearn and support\nPricing\nTry Axure RP Sign in\nAxure RP 11\n\nInfinite interactions,\n\nunlimited power\nAxure RP is the only UX tool that gives UX professionals the power to build realistic, functional prototypes.\nDownload your free 30-day trial\n\nTrusted by the most successful companies to improve the way they design digital products\n\nUnlimited\nInteractive possibilities\nCreate UX prototypes with unlimited combinations of event triggers, conditions, and actions to truly explore digital experiences.\n\nInteraction events\n\nUse mouse, touch, and keyboard events to trigger interactions\n\nConditional logic\n\nAdd conditions and variables to take your prototypes to the next level\nDynamic content for realistic UX prototypes"
+    ]
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/axure-software-solutions-united-states",
+    "title": "Axure Software Solutions Technographics, Software Purchases, AI and Digital Transformation Initiatives",
+    "excerpts": [
+     "1295 Morena Blvd, San Diego, 92110, CA, United States\n<Website>\nhttps://www.axure.com/\n<Phone>\n1 800-895-0810\n<Artw industry>\nProfessional Services\n<Employee>\n<Lock>\n<Revenue>\n<Lock>\nUnlock Profile\n\nAxure Software Solutions Technographics\n\nUnlock Profile\n\nPersonal Information\n\nFull Name*\nAddress*\nAddress 2*\nCity*\nPostal Code*\nState/Province*\nCountry*\nTitle*\nCompany*\nEmail*\nPhone*\n\n...\n\nDiscover the latest software purchases and digital transformation initiatives being undertaken by Axure Software Solutions and its business and technology executives. Each quarter our research team identifies on-prem and cloud applications that are being used by the 40 Axure Software Solutions employees from\n\n...\n\nAxure Software Solutions is a Professional Services organization based in United States, with around 40 employees and annual revenues of $4.0 million.\n\nQ2.\n\n...\n\n\"text\": \"Axure Software Solutions is a Professional Services organization based in United States, with around 40 employees and annual revenues of $4.0 million.\"\n      }\n    }\n    ,\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What enterprise applications does Axure Software Solutions use?\","
+    ]
+   },
+   {
+    "url": "https://enterpriseleague.com/company/axure-software-solutions",
+    "title": "Axure Software Solutions | San Diego, United States (US) | Enterprise League",
+    "excerpts": [
+     "San Diego, United States (US) · Information Technology\nSave Contact\nAbout Products\n\nDo you work at Axure Software Solutions?\n\nClaim this profile to manage your company.\nClaim Profile\n\n...\n\nAxure Software Solutions is a Information Technology company based in San Diego, United States (US), founded in 2002, with 20-30 employees. Axure Software Solutions's profile is verified on Enterprise League.\n\nOverview\n\nFor over 18 years, Axure has bridged the gaps between design, development, customers, and businesses.\n\n...\n\nWhether designing for web, mobile, dashboards, or devices, Axure RP lets users create UX prototypes that look and act like the real thing, without writing a single line of code.\n\n...\n\nVisit Official Website\nMost teams do this before shortlisting\n\nContact Details\n\ninfo@axure.com\nSan Diego, United States (US)\nFounded\n2002 Employees\n20-30\n\nCategories\n\nSoftware Social\n\nKeywords"
+    ]
+   }
+  ],
+  "decision_id": "decisions_03d04ad252e756a488d9ca21ebb69567"
+ }
+}

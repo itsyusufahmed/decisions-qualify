@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Abacus.AI",
+  "website": "https://abacus.ai",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Abacus.AI",
+   "website": "https://abacus.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:23-05:00",
+ "http_status": 200,
+ "latency_s": 0.721,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9995566581669565
+   }
+  },
+  "usage": {
+   "input_tokens": 5260,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://abacus.ai/pricing",
+    "title": "ChatLLM Pricing | Basic $10, Pro $20 per user a month | Abacus.AI",
+    "excerpts": [
+     "Abacus.AI\nUpgrade And Access The Most Powerful AI In The World\nGet more access to ChatLLM and unlock powerful AI Agent capabilities\nBasic\n$7 $10\n1st Month Discount $10 from the second month\nGet Started\nAll top LLMs including Sonnet and Opus 5.5, GPT 6.2 Astra, GPT 6.2 Sol, Gemini 4 Carbon etc.\nAll top video and image generators including Nano Banana Pro and Sora 2\n3 AI Agent conversations per month\nState-of-the-art coding IDE and desktop listener\n20,000 credits/month\nLearn More\nPOPULAR\nPro\n$20\nper month\nGet Started\nEverything in Basic\nUnrestricted use of AI Agent\nUnrestricted use of Coding Agent and CLI\nComplex Tasks\n30,000 credits / month\nLearn More\nLearn more about ChatLLM and AI Agent • FAQ\nAn AI Super Assistant For Enterprises And Professionals\nX/Twitter LinkedIn\nCopyright © 2026 Abacus.AI."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/help/howTo/chatllm/faqs/billing",
+    "title": "Billing",
+    "excerpts": [
+     "🚀 DeepAgent is now Abacus AI Agent\n* \n* FAQS\n* Billing\nOn this page\n\nBilling\n\nHow much is the ChatLLM subscription? ​\n\nA ChatLLM subscription is $10 per user per month. You will be billed $10 when you sign up. You can cancel anytime, and your subscription will stay active for the month.\nYou can also upgrade to the Pro tier for an additional $10 a month. The Pro tier gives you unrestricted access to Abacus AI Agent and Abacus AI Studio. You can use Abacus AI Agent for however many tasks you like, as long as you have active credits in the account.\n\nWhat is the difference between the Basic and Pro tier? ​\n\nBasic Tier\n* $10/month\n* 20K credits\n* Limited Abacus AI Agent access (3 tasks of limited complexity)\n* Limited Abacus AI Studio access (max 3 conversations; max 2.5K credits per conversation — upgrade required beyond these limits)\nPro Tier\n* $20 total/month (Basic + Pro)\n* 30K credits (includes +10K from Pro)\n* Unrestricted Abacus AI Agent access with active credits\n* Unrestricted Abacus AI Studio access with active credits (no conversation cap, no per-conversation credit cap)\n* Stronger AI models for richer results\n\n...\n\nHow does billing work for Abacus AI SuperComputer? ​\n\nAbacus AI SuperComputer is available to Pro Tier users and above and costs 1 credit per 5 minutes while it is running. You only pay for active runtime, so you can start it when needed and stop it when you are done. To help optimize credit usage, SuperComputer also auto-shuts down when nothing is running.\nUsage of the Abacus AI agent or Abacus AI CLI inside the SuperComputer is billed separately. For details on Pro Tier pricing, credits, and plan limits, check the FAQs here .\n\n...\n\nHow much does it cost to host apps on Abacus AI? ​\n\nAbacus.AI provides a generous free tier for database, file hosting, and app server management (up to 25,000 credits per month) until your app starts receiving significant traffic. Beyond that, charges apply. For more detailed information, click here .\n\nWhy don't you have exact credits published per model? ​\n\n...\n\nHow do I delete my credit card from my account? ​\n\nTo delete your credit card, you need to delete your account—email support@abacus.ai for assistance.\n\nHow do I delete my account? ​\n\nIn order to delete your account, please contact us at support@abacus.ai and we will handle it for you.\n\nI would like to access certain Enterprise features. What is the price point of the enterprise plan? ​\n\nThe starting price point for Abacus.AI Enterprise is $5000. If you are interested, email support@abacus.ai or sales@abacus.ai to be properly connected to the right person.\n\nThere’s been a mistake in my billing. How do I get this fixed? ​\n\nIf you think your billing is incorrect, email support@abacus.ai and someone will investigate."
+    ]
+   },
+   {
+    "url": "https://cloud.abacus.ai/pricing",
+    "title": "Pricing | Abacus AI Cloud",
+    "excerpts": [
+     "Two plans. Everything included.\n\nAn always-on cloud for your agents from $10 a month. First month only $7 on both plans. Cancel any time.\n\nBasic\n\n$10 per month\nFor one builder and the side projects that have to stay up.\nFirst month only $7. Cancel any time.\nGet started\n* Always-on cloud computer\n* Free custom domain\n* Scheduled tasks and workflow management\n* Connectors\n* Deployments\n* One-click database\n* 5 GPU hours a month\n* 2,000 credits a month for the built-in agent\n\nPro\n\n2× the GPU\n$20 per month\nFor agents that train, render and ship all day.\nFirst month only $7. Cancel any time.\nGet started\n* Always-on cloud computer\n* Free custom domain\n* Scheduled tasks and workflow management\n* Connectors\n* Deployments\n* One-click database\n* 10 GPU hours a month\n* 2,000 credits a month for the built-in agent\nCompare\n\nThe same always-on machine, elsewhere\n\nPublished list prices, October 2026, for a comparable always-on machine where one exists.\nAbacus AI Cloud $10 a month\nAlways on, public URL, free domain, scheduler, one-click database, 5 GPU hours, 2,000 agent credits. First month only $7.\nRailway about $120 a month\nThe $5 plan plus metered usage: $20 per vCPU and $10 per GB of RAM, every month.\nRender $110 a month\nA $25 Pro workspace plus an $85 instance with half the memory. The free tier sleeps after 15 minutes.\nDigitalOcean $63 a month\nA General Purpose droplet. A bare VM: no agents, no console, no scheduler, no database.\nFly.io about $49 a month\nA shared-CPU machine with memory added by the GB. Volumes, IPs and egress on top.\nReplit $35 to $150 a month\nThe $20 Core plan plus a $15 to $130 reserved VM to stay on. Credits expire monthly.\nVercel $20 per seat a month\nServerless functions only. No machine, no SSH, no disk, nothing that runs for hours.\n\nWhat is included\n\n...\n\nBilling\n\nWhat is included?\nEverything in the list above, on both plans, plus 2,000 credits a month for the built-in agent. Basic includes 5 GPU hours a month, Pro includes 10. Basic or Pro?\nThe same machine and the same features; Pro has twice the GPU time. Start on Basic and upgrade to Pro from your account page whenever you need more; the difference for the rest of the month is charged right away. What does the first month cost?\n$7 on either plan, charged when you subscribe. After that it is $10 a month on Basic or $20 on Pro. The $7 month is for new subscribers, once per person. Can I cancel?\nAny time, from your account page. The machine runs to the end of the paid period and your disk is kept for 30 days after that.\nAll billing questions\n\nGive your agents a cloud that never sleeps.\n\nFirst month only $7, then from $10 a month. Cancel any time.\nGet started\nAbacus AI Cloud\nYour entire agentic infrastructure in one place.\n  \n\nProduct\n\nAgents Infrastructure Pricing FAQ\n\nCompany\n\nAbout Abacus.AI Careers Contact\n\nLegal\n\nTerms Privacy\n© 2026 Abacus.AI. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/llms-full.txt",
+    "title": "https://abacus.ai/llms-full.txt",
+    "excerpts": [
+     "Abacus.AI\n\n...\n\nPricing (per user, per month)\n\nChatLLM Basic is $10 per user a month: every top AI model, image and video generation, 3 AI Agent conversations and 20,000 credits a month. Pro is $20: unrestricted AI Agent and coding agent, complex tasks and 30,000 credits a month. Cancel anytime.\n\nBasic — $10\n\n* All top LLMs including Sonnet and Opus 5.5, GPT 6 Astra, GPT 6.1 Sol, Gemini 4 Argon etc.\n* All top video and image generators including Nano Banana Pro and Sora 2\n* 3 AI Agent conversations per month\n* State-of-the-art coding IDE and desktop listener\n* 20,000 credits/month\n\nPro — $20\n\n* Everything in Basic\n* Unrestricted use of AI Agent\n* Unrestricted use of Coding Agent and CLI\n* Complex Tasks\n* 30,000 credits / month\n\nEnterprise — contact sales\n\n* Automate applied AI use cases with our end to end AI platform\n* Enterprise grade security and permissions\n* Build complex agentic workflows on your own data\nStop paying for three AI subscriptions: ChatGPT Plus $20, Claude Pro $20, Google AI Pro $20 add up to $60 a month (list prices, September 2026); ChatLLM gives you all of their top models in one app for $10.\n\nYour data stays yours\n\n* Never used to train our models or anyone else's\n* Encrypted at all times; SOC 2 Type 2 and HIPAA\n* Admin settings for chat history and deletion\n\n...\n\n* Enterprise agents, Enterprise AI brain, Shared workspaces, Human-AI collaboration, Enterprise Gen AI, AI workflows and automation, Vibe-coded enterprise apps, Fine-tuning LLMs, Vector stores and RAG, Data connectors, Governance, Compliance, SSO and permissions, In-VPC deployment\n\nFAQ\n\nWhat do I get for $10 a month? Every top AI model, image and video generators, 3 AI Agent conversations a month and 20,000 credits. What does Pro add? For $20 per user a month, Pro makes the AI Agent and the coding agent unrestricted and handles complex, long-running tasks. How is this different from ChatGPT? ChatGPT gives you OpenAI's models.\n\n...\n\nLinks\n\n* Pricing: ChatLLM Basic and Pro plans, Enterprise."
+    ]
+   },
+   {
+    "url": "https://cloud.abacus.ai/faq?src=blog",
+    "title": "FAQ | Abacus AI Cloud",
+    "excerpts": [
+     "Billing\n\nWhat does it cost?\nBasic is $10 a month and Pro is $20 a month. The first month is only $7 on both. Cancel any time. What is the difference between Basic and Pro?\nGPU time. Basic includes 5 GPU hours a month, Pro includes 10. The machine, the features and the built-in agent credits are the same. What is included in the subscription?\nThe subscription includes:\n\n...\n\n* Built-in agent | 2,000 credits a month. | What is GPU time for?\nTraining 3D apps and simple AI models, fine-tuning small open models, rendering. Your agent uses it when a task needs it; the hours count only while a GPU is attached. What does the first month cost?\n$7 on either plan, charged when you subscribe. After that it is $10 a month on Basic or $20 on Pro.\n\n...\n\nWhat is on your cloud is yours; see the Abacus.AI privacy policy for how account data is handled. What happens to my disk if I leave?\nIt is kept for 30 days after cancellation so you can come back or copy things out, then deleted. You can delete it immediately from the console.\n\nGive your agents a cloud that never sleeps.\n\nFirst month only $7, then from $10 a month. Cancel any time.\nGet started\nAbacus AI Cloud\nYour entire agentic infrastructure in one place.\n  \n\nProduct\n\nAgents Infrastructure Pricing FAQ\n\nCompany\n\nAbout Abacus.AI Careers Contact\n\nLegal\n\nTerms Privacy\n© 2026 Abacus.AI. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://abacus.ai/teams/desktop/faq?token=desktop",
+    "title": "Abacus.AI - Desktop FAQ",
+    "excerpts": [
+     "* Chrome Extension(Coming Soon): Assists with browser automation and gives contextual help on any website you visit.\n* Affordable Pricing: All of this is available for just $20 a month.\nWhat are the benefits of the combined - Abacus AI Desktop, Abacus AI Agent and ChatLLM package?\nAbacus AI Desktop is our AI-powered editor and will help 10x your developer productivity. In addition, with Abacus AI Agent and ChatLLM you can:\n\n...\n\n* CoWork operates within a secure, isolated environment on your machine. File access requires explicit user permission, and destructive actions (e.g., file deletion) require confirmation before execution.\nHow much is the Abacus AI Desktop subscription?\nAbacus AI Desktop access is included in the Pro tier subscription, priced at $20 per user per month (full access to Abacus AI Agent, Desktop, and CoWork).\nThe Basic tier ($10 per user per month) provides access to ChatLLM Teams along with limited use of Abacus AI Agent , Abacus AI Desktop , and CoWork (up to 3 tasks of limited complexity).\nUpgrading to the Pro tier for an additional $10 per month unlocks unrestricted access to the full capabilities of Abacus AI Agent , Abacus AI Desktop , and unrestricted CoWork .\nYou can cancel anytime, and your subscription will remain active for the rest of the billing month.\nSome users may be offered a promotional discount for the first month. After the first month, standard pricing applies.\n\n...\n\nReach out anytime at support@abacus.ai—our team is here to help with setup, troubleshooting, or to hear your feedback.\nHave more questions about Abacus AI Desktop?\nIf you have any questions or feedback about Abacus AI Desktop, please don't hesitate to reach out to us at support@abacus.ai. Our team is ready to assist you with anything you need, and are always working to improve your experience.\nGet Started with Abacus AI Desktop ~~$10~~ $7 for the first month, then $10 billed monthly\nFAQ\nAn AI Super Assistant For Enterprises And Professionals\nX/Twitter LinkedIn Facebook Instagram YouTube\nCopyright © 2026 Abacus.AI. All Rights Reserved\nTerms of Service\nPrivacy\nSecurity"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/chat_llm",
+    "title": "ChatLLM | Every top AI model. One assistant. | Abacus.AI",
+    "excerpts": [
+     "Abacus.AI\nSign In\n\nChatLLM Teams\n\nAI super assistant with 100+ top AI models. Build apps, create slides, videos and always-on AI bots.\nGet Started\n~~$10~~ $7 for the first month, then $10 billed monthly ( Learn more )\n\nKey Features\n\nTop AI, image and video models\nCreate apps by chatting with AI\nPowerful agent with computer\nCreate videos, slides and docs\n\nAccess to All The Best AI\n\nGPT\nGPT 6.2 Sol, GPT 6.2 Astra, GPT 6 Luna\nClaude\nFable 5.2, Sonnet 5.5 + Opus 5.5\nGemini\nGemini 4 Neon + Carbon\nDeepSeek + Kimi + GLM\nDeepSeek + Kimi + GLM\nGrok\nGrok-4.7\nMuse\nMuse Wonder + Spark 1.3\n100+ Top AI Models Including Fable 5.2 and GPT 6.2 Astra (learn more)\nVibe Code Create Full Stack And Mobile Apps No Coding Required\nExperience The Fundamentals\n\n...\n\nYou Have Full Control Over Your Data!!\n\nData Control\nYour data is your own. We won't use your data for training our and others' LLMs\nAdmin Settings\nAdmin settings to help you control your chat history and delete conversations\nAn AI Brain That Connects All Your Tools\nAccess all the state-of-the-art in one AI Assistant! Integrate with slack or teams, create custom chatbots and AI agents\nMore powerful and accessible than ChatGPT\nGet Started\n~~$10~~ $7 for the first month, then $10 billed monthly Learn more\nHave Questions?\nIf you have any questions or feedback, please don't hesitate to reach out to us at support@abacus.ai. Our team is ready to assist you with anything you need, and are always working to improve your experience.\nChatLLM FAQ\nFAQ\n\n...\n\nGet more access to ChatLLM and unlock powerful AI Agent capabilities\nGPT GPT 6.2 Sol, GPT 6.2 Astra, GPT 6 Luna Fable Opus Fable 5.2, Sonnet 5.5 + Opus 5.5 Gemini Gemini 4 Neon + Carbon Kimi DeepSeek v4.1 + Kimi K3.1 Pro Seedance 2.5 + Kling 3.0 Seedance 2.5 + Kling 3.0 Grok Grok-4.7\nAccess to 100+ AI models including Fable 5.2, GPT 6.2 Astra and Seedream 2.0\nGet Started\n~~$10~~ $7\n1st Month Discount First month then, $10/month\nModels\n100+ AI & Image Models\nVibe Code\nVibe Code Apps\nGeneral Purpose Agent\nGeneral Purpose Agent\nCLI + CoWork\nCLI + CoWork\nSuperComputer\nSuperComputer\nLearn more\nAlready a user? Log in here\nAn AI Super Assistant For Enterprises And Professionals\nX/Twitter LinkedIn Facebook Instagram YouTube\nCopyright © 2026 Abacus.AI. All Rights Reserved\nTerms of Service\nPrivacy\nSecurity"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/teams/agent/faq?token=agent",
+    "title": "Abacus.AI - Abacus AI Agent FAQ",
+    "excerpts": [
+     "* Connect to Gmail, Google Workspace, Jira, and other accounts to automate work\n* Short Videos & AI-Generated Images — Video generation is powered through Abacus AI Studio, included with your subscription. Users can create platform-ready short videos (Reels, Shorts, Explainers) with scripts, scenes, visuals, sound, and lip-sync through Abacus AI Studio. Basic tier: max 3 conversations, max 2,500 credits per conversation. Upgrade to Pro for unrestricted access.\nCan I use Abacus AI Agent for vibe coding?\nYes, you can use Abacus AI Agent to vibe code different apps and websites. You can also use it for any other task.\nHow do I sign up?\nJust click \"Get started\" from the Abacus AI Agent or ChatLLM page. Abacus AI Agent comes with ChatLLM, which has many AI features and tools. Your one-stop shop for all things AI\nHow is my data protected?\n\n...\n\n* Check out ChatLLM and Abacus AI Desktop\nHow much does it cost?\nThe subscription costs $10 per user per month. It includes access to Abacus AI Agent, ChatLLM, and Abacus AI Desktop.\nYou can also upgrade to the Pro tier for an additional $10. In the Pro Tier, you get unrestricted access to a more powerful version of Abacus AI Agent.\nSome users may be offered a promotional discount for the first month. After the first month, standard pricing applies.\nWhat is included in the subscription?\nYou can access Abacus AI Agent, Abacus AI Desktop, and ChatLLM for $10/month.\nHow can I cancel my subscription?\nYou can cancel the subscription anytime using the ChatLLM interface.\n\n...\n\nOur team is ready to assist you with anything you need, and are always working to improve your experience.\nGet Started with Abacus AI Agent ~~$10~~ $7 for the first month, then $10 billed monthly\nFAQ\nAn AI Super Assistant For Enterprises And Professionals\nX/Twitter LinkedIn Facebook Instagram YouTube\nCopyright © 2026 Abacus.AI. All Rights Reserved\nTerms of Service\nPrivacy\nSecurity"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/?requestaccess=1",
+    "title": "Abacus.AI — The AI super assistant for professionals and enterprises",
+    "excerpts": [
+     "Get more access to ChatLLM and unlock powerful AI Agent capabilities\nGPT GPT 6.1 Sol, GPT 6 Astra, Luna + GPT 5.6 Terra Fable Opus Fable 5.1, Sonnet 5.5 + Opus 5.5 Gemini Gemini 4 Argon Kimi DeepSeek v4.1 + Kimi K3 Seedance 2.5 + Kling 3.0 Seedance 2.5 + Kling 3.0 Grok Grok-4.7\nAccess to 100+ AI models including Fable 5.1, GPT 6 Astra and Seedream 2.0\nGet Started\n~~$10~~ $7\n1st Month Discount First month then, $10/month\nModels\n100+ AI & Image Models\nVibe Code\nVibe Code Apps\nGeneral Purpose Agent\nGeneral Purpose Agent\nCLI + CoWork\nCLI + CoWork\nSuperComputer\nSuperComputer\nLearn more\nAlready a user? Log in here\n\nThe AI Super Assistant To Automate All Work\n\nChatLLM Teams\nChatLLM Teams\nFor Professionals and small teams\nAccess State of the art LLMs, image and video generators\nUse AI Agent to automate pretty much any task\nConnect to SaaS apps, build custom bots and agents\nGet Started\nAbacus.AI Enterprise\nAbacus.AI Enterprise\nFor larger organizations\nAutomate applied AI use cases with our end to end AI platform\nEnterprise grade security and permissions\nBuild complex agentic workflows on your own data\nRequest Demo\n\nFeatured on"
+    ]
+   },
+   {
+    "url": "https://abacus.ai/?via=aiinsighthub",
+    "title": "Abacus.AI — The AI super assistant for professionals and enterprises",
+    "excerpts": [
+     "Get more access to ChatLLM and unlock powerful AI Agent capabilities\nGPT GPT 6.1 Sol, GPT 6 Astra + Luna Fable Opus Fable 5.1, Sonnet 5.5 + Opus 5.5 Gemini Gemini 4 Argon + Flash 3.8 Kimi DeepSeek v4.1 + Kimi K3.1 Pro Seedance 2.5 + Kling 3.0 Seedance 2.5 + Kling 3.0 Grok Grok-4.7\nAccess to 100+ AI models including Fable 5.1, GPT 6 Astra and Seedream 2.0\nGet Started\n~~$10~~ $7\n1st Month Discount First month then, $10/month\nModels\n100+ AI & Image Models\nVibe Code\nVibe Code Apps\nGeneral Purpose Agent\nGeneral Purpose Agent\nCLI + CoWork\nCLI + CoWork\nSuperComputer\nSuperComputer\nLearn more\nAlready a user? Log in here"
+    ]
+   }
+  ],
+  "decision_id": "decisions_db0b2c192f8083fa4081d14fd51b0b8a"
+ }
+}

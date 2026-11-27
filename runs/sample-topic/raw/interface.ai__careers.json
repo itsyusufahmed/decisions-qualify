@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "interface.ai",
+  "website": "https://interface.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "interface.ai",
+   "website": "https://interface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:42-05:00",
+ "http_status": 200,
+ "latency_s": 0.62,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.7555917354982892
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.18058301056878912
+   }
+  },
+  "usage": {
+   "input_tokens": 3168,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://datasignalslab.com/hiring/interface-ai.html",
+    "title": "What Interface.ai is hiring right now - DataSignals Lab",
+    "excerpts": [
+     "\nWhat Interface.ai is hiring right now\n\nOpen roles read straight from the applicant tracking system on Interface.ai's own career page, not from a job board. Counted daily, so the direction is visible as well as the number.\n*  | \n* Open roles | 12\n* Departments | 5\n* Countries | 1\n* Flagged remote by the employer | 1 (8%)\n* Posted in the last 30 days | 2\n\n...\n\nWhere the hiring sits: Sales & Marketing (6), G&A (3), IT (1), Engineering (1), Customer Success (1).\nWhere the roles sit, as the employer lists them: San Francisco (11), Bangalore (1).\nCountries with the most openings, where the listing resolves to a country: India (1).\n\nThe roles posted most recently\n\n* Role | Where | Posted\n* VP of Engineering | San Francisco | 2026-11-17\n* Partner Sales Manager | San Francisco | 2026-11-14\n* VP of Finance | San Francisco | 2026-10-15\n* Senior Account Manager | San Francisco | 2026-10-14"
+    ]
+   },
+   {
+    "url": "https://opening.live/companies/interface-ai",
+    "title": "https://opening.live/companies/interface-ai",
+    "excerpts": [
+     "opening . live\nHome / Interface Ai jobs\n\nInterface Ai Jobs & Careers\n\nInterface Ai has 12 open roles as of November 18, 2026, 2 posted in the last 7 days. Hiring is spread across Sales (4), Finance & Legal (2), Customer Success (2), Marketing (2), Engineering (1), People & HR (1) and a median posted base pay of $210k.\nopening.live Research · Updated November 18, 2026 · Synced from career pages every 10 minutes\nKey takeaways\n* 12 open roles, 2 posted in the last 7 days.\n* Hiring most in Sales (4), Finance & Legal (2), Customer Success (2).\n* 8% are remote; top locations: San Francisco, Bangalore.\n* Median posted base pay is $210k (11 listings publish salary).\n\n...\n\nInterface Ai has 12 open roles as of November 18, 2026, and 2 were posted in the last 7 days.\n\nWhich teams are hiring at Interface Ai?\n\nSales (4), Finance & Legal (2), Customer Success (2), Marketing (2), Engineering (1), People & HR (1)"
+    ]
+   },
+   {
+    "url": "https://api.ashbyhq.com/posting-api/job-board/interface-ai",
+    "title": "api.ashbyhq.com",
+    "excerpts": [
+     "{\"jobs\":[{\"id\":\"07ebd56f-91ad-40e9-abee-7742acbef5de\",\"title\":\"Account Executive\",\"department\":\"Sales & Marketing\",\"team\":\"Account Executive\",\"employmentType\":\"FullTime\",\"location\":\"San Francisco\",\"secondaryLocations\":[],\"publishedAt\":\"2026-09-22T20:04:09.947+00:00\",\"isListed\":true,\"isRemote\":false,\"workplaceType\":\"OnSite\",\"address\":{\"postalAddress\":{\"addressRegion\":\"California\",\"addressCountry\n\n...\n\nWe celebrate diversity and are committed to creating an inclusive environment for all employees\\n\\n \\n \"},{\"id\":\"54192667-df6a-4a7e-80f6-1476d89091f4\",\"title\":\"Partner Sales\n\n...\n\nFrancisco\",\"secondaryLocations\":[],\"publishedAt\":\"2026-11-14T00:03:23.270+00:00\",\"isListed\":true,\"isRemote\":false,\"workplaceType\":\"OnSite\",\"address\":{\"postalAddress\":{\"addressRegion\":\"California\",\"addressCountry\n\n...\n\nMake it easier for product teams to reuse these capabilities and ship independently.<p style=\"min-height:1.5em\">interface.ai Labs. Lead our applied research team as it builds the core technology for our next bets in autonomous banking."
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/interface-ai/",
+    "title": "Interface Ai Careers: 12 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Interface Ai\nCompany\nI\n\nJobs at Interface Ai\n\nInterface Ai has 12 open roles right now, 1 of them remote. Most are in Sales & Business Development, Engineering and Marketing & Community. Every role here is read from Interface Ai’s own careers page and was checked on Nov 22.\nFollow Interface Ai Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Interface Ai publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby).\n\n...\n\nHow many jobs at Interface Ai are open right now? There are 12 open jobs at Interface Ai on Jobs Every Hour as of Nov 22, 2026. 1 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Interface Ai hiring right now? Yes: 12 open jobs on its own careers page as of Nov 22, 2026; 1 were added in the last seven days and 2 closed."
+    ]
+   },
+   {
+    "url": "https://skiptheboards.com/jobs/0ccb92eeda73-sales-development-representative-interface-ai",
+    "title": "Sales Development Representative at Interface AI — Skip The Boards",
+    "excerpts": [
+     "◆ Skip The Boards\nHome About FAQ Contact Request a company\n← Back to search\n\nSales Development Representative\n\nInterface AI · Austin\nAshby Sales Full-time ✓ Confirmed 6 hours ago\ntl;dr: Interface is looking for a founding Sales Development Representative who is scrappy, competitive, and obsessed with winning.\nApply on Interface AI's site ↗ ← Back to search\nThis posting is pulled directly from Interface AI's own Ashby page and applying happens on their site, not here. Posted 2026-01-06; Skip The Boards re-checks every company's board regularly and removes listings that disappear from the source.\nReport a problem with this listing Link doesn't work Listing looks closed/filled Wrong info Other\nSubmit\n\nMore at Interface AI\n\n* Forward Deployed Engineer\n* Founding Engineer"
+    ]
+   },
+   {
+    "url": "https://careersitesearch.com/company/interface-ai",
+    "title": "interface.ai jobs: 12 open positions | Career Site Search",
+    "excerpts": [
+     "Career Site Search\nJobs Companies About\n\ninterface.ai jobs\n\n12 open positions, from interface.ai's own career site · their career site ↗ . Refreshed daily.\n* Where United States 11 · India 1\n* Workplace 1 remote\n* Teams Sales & Marketing 6 · G&A 3 · Engineering 1 · IT 1 · Customer Success 1\n* Pay shown on 11 of 12 jobs\n* New 1 posted in the last 7 days\n\nSales Engineer\n\nSan Francisco On-site Full-time Customer Success $150k–200k a year posted on 2026-06-22\nApply on the company's site ↗\n\nVP of Engineering\n\nSan Francisco On-site Full-time Engineering $400k–500k a year posted 3 days ago\nApply on the company's site ↗\n\nDirector People, Operations & HRBP\n\nSan Francisco On-site Full-time G&A $200k–220k a year posted on 2026-04-29\nApply on the company's site ↗\n\nHead of Legal\n\nSan Francisco On-site Full-time G&A $307k–383k a year posted on 2026-06-09"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/partner-sales-manager-interface-ai-2161617",
+    "title": "Partner Sales Manager at interface.ai · TalentApply",
+    "excerpts": [
+     "All jobs\nI\n\nPartner Sales Manager\n\ninterface.ai\nSan Francisco Posted Nov 14, 2026\nFull-time On-site\nApply on TalentApply\n\nAbout this role\n\nAbout Interface.ai\n\n...\n\nReporting directly to Head of Partnerships, Pervez Alam, you will own and drive revenue growth through our strategic partnership with Allied Solutions—one of the largest providers of insurance, lending, and risk management solutions serving over 6,000 financial institutions.\nYou will execute resell partnerships and co-sell motions, working closely with Allied Solutions’ sales organization\n\n...\n\n* Contribute to partner negotiations, deal structuring, and long-term strategic alignment\n* with cross-functional leadership.\n\nRequirements\n\n* 5+ years of experience in business development, channel sales, or partner sales, with\n* 2+ years selling through or working closely with Allied Solutions or a similar relationship-"
+    ]
+   },
+   {
+    "url": "https://emploive.com/companies/interface-ai",
+    "title": "interface.ai careers: 4 open roles | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Companies › interface.ai\n\nJobs at interface.ai\n\nai provides agentic AI software for credit unions and community banks.\n\n...\n\nIndustry AI & Machine Learning, Banking & Insurance, SaaS & Enterprise Software\nCompany size 51–200 employees\nStage Series A\nOpen roles 4\nGet interface.ai job alerts\nAll 4 roles Internships New grad Full-time Remote\nNewest first\nRole Location Type Pay Found\n1. Partner Sales Manager San Francisco, CA Full-time · On-site $190,000–220,000 5 days ago\n2. VP of Engineering San Francisco, CA Full-time · On-site $400,000–500,000 6 days ago\n3. VP of Finance San Francisco, CA Full-time · On-site $240,000–280,000 1 month ago\n4. Senior Account Manager San Francisco, CA Full-time · On-site $130,000–170,000 1 month ago\n\nSee all 4 interface.ai roles\n\nFree account. Get new interface.ai roles by email or push the minute they post."
+    ]
+   },
+   {
+    "url": "https://interface.ai/career",
+    "title": "Seeking Career in AI? We are Hiring Now! | interface.ai| interface.ai",
+    "excerpts": [
+     "We empower organizations to scale efficiently, serve customers smarter, and create connected, human experiences powered by AI.\nApply Now\n\n...\n\nRaise the bar, every time\nAI-First Mindset\nThink automation, intelligence, and scale-first in every solution\nDon’t Assume - Seek to Understand\nStart with questions,  not conclusions\n\nCulture at interface.ai\n\n...\n\nThe opportunity to grow and develop has been amazing at interface.ai. There are no barriers to learning or moving into new roles – what you put in you get out of it.\nKate\nDemand Gen, Marketing\nOne thing I appreciate about working here is the flexibility to grow in my sales career from the comfort of my own home, while also traveling occasionally. I’ve learned a lot here at interface.ai, and I’m hungry to keep learning!\nChris Davis\nBDR/Sales\nI realized early on that interface.ai really operates as a true meritocracy — your effort and results genuinely define your growth."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/interface-ai",
+    "title": "interface.ai careers: 12 open roles, 9% remote | landed",
+    "excerpts": [
+     "10 free auto-applies, no card.\nGet 5x interviews\n\nFrequently asked\n\nIs interface.ai hiring right now?\nYes. interface.ai has 12 open roles live on its own careers page today, and the list above refreshes daily. Does interface.ai hire remote?\nAbout 1 of interface.ai’s 12 open roles (9%) are remote. The rest are based in its offices, including San Francisco, US. Does interface.ai hire freshers?\nNot right now: none of interface.ai’s 12 open roles is marked entry level or internship. landed checks its careers page every day and can apply the day one opens. What does interface.ai pay?\nAcross the interface.ai postings that list pay, the middle of the range runs $164k–$320k.\n\n...\n\nThat is 11 of the 12 newest roles; the others do not list pay. Figures come from postings live on 19 Nov 2026. Pay is shown in US dollars.\n\nCan you work remotely at interface.ai?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_dbb6e908b99382bfdef8e3986c68d2a6"
+ }
+}

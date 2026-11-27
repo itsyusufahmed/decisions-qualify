@@ -1,0 +1,110 @@
+{
+ "company": {
+  "name": "Formalize",
+  "website": "https://formalize.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Formalize",
+   "website": "https://formalize.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:36-05:00",
+ "http_status": 200,
+ "latency_s": 0.541,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9904270922492826
+   }
+  },
+  "usage": {
+   "input_tokens": 2192,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://formalize.com/en/terms-and-conditions",
+    "title": "Customer terms and conditions - Formalize",
+    "excerpts": [
+     "1.3 The Quote, in its current form and without requiring a signature from the Provider, shall constitute a unilateral, binding offer made by the Provider,\n\n...\n\n5.2 The Customer may forward wishes to change the scope or content of the Services. The Provider is, however, not obliged to change the Services to accommodate the wishes of the Customer.\n\n6. Prices and Payments\n\n6.1 The Customer shall pay the agreed prices set out in the Quote. The prices can be adjusted annually in accordance with applicable prices as set out in the Quote. The adjustment of prices may, however, not exceed 10 per cent.\n6.2 The payment is made for a Term, cf."
+    ]
+   },
+   {
+    "url": "https://support.formalize.com/en/articles/859155-formalize-iq-introduction",
+    "title": "Formalize IQ - Introduction | Formalize Help Center",
+    "excerpts": [
+     "Side Panel: Click the Formalize IQ icon in the persistent right-hand toolbar to open the assistant without navigating away from your active page.\n\nHow IQ works\n\nHuman approval required\n\nFormalize IQ operates on a human-in-the-loop model:\n* No automatic data changes: Formalize IQ can suggest updates, draft text, and identify missing evidence, but it cannot make permanent modifications to your account without explicit approval.\n\n...\n\n* To check your organization's resolution allowance or upgrade your subscription, contact your Customer Success Manager (CSM).\n\nUser Permission Boundaries\n\nFormalize IQ adheres strictly to your user profile's access permissions:\n* Formalize IQ can only view, query, and modify records you are authorized to access.\n\n...\n\nIQ can do a wide range of actions on your account. From adding or updating a new supplier, to listing overdue tasks. Here are a few examples of how you can use IQ:\nImport data"
+    ]
+   },
+   {
+    "url": "https://formalize.com/",
+    "title": "Formalize: The Complete GRC and Compliance Platform",
+    "excerpts": [
+     "Third party management Mitigate vendor and supply chain risks\nData governance Ensure data integrity, privacy, and control\nBusiness continuity &  resilience Safeguard operations against disruptions\nAudit module Plan, run, and close audits on your existing controls and evidence\nGrow faster with Formalize Start free trial\nPlatform\nPlatform\nThe Formalize Platform The connected compliance & GRC platform Risk management Get an end-to-end risk overview Policy management Streamline policy lifecycles and compliance Third party management\n\n...\n\nFAQs\n\nEverything you need to know about the product and billing. Can't find the answer you're looking for? Please chat to our friendly team.\nIs there a free trial available?\nYes!\n\n...\n\nHowever, the platform is user-friendly and easy to use even without our help.\nWhich standards and regulations does Formalize support?"
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/pricing?sa=X&ved=2ahUKEwjV47Lfz-6SAxWrVKQEHXnILtgQwgUoCXoECCgQGA",
+    "title": "Price and Plans - Fomalize",
+    "excerpts": [
+     "* Manage and automate everything around your compliance processes\n* All core features included\n* Limited policies and templates\n* Bonus access to guided setup such as DORA, NIS 2 or ISO 27001 Frameworks\n\nFor Free\n\nTry for free\n\nFormalize Compliance Platform\n\nTailored Compliance for your company\n* Solve one single or multiple frameworks using our guided solutions, including DORA, NIS 2 and more\n\n...\n\nAutomated Supplier Audits\n\nOptimize your supplier audit workflows and simplify the processes. It is highly configurable, so you can improve and update your automations continuously.\n\nPolicy Management\n\nShare and manage internal company policies with employees and relevant stakeholders."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en?sa=X",
+    "title": "Formalize: The Complete GRC and Compliance Platform",
+    "excerpts": [
+     "Formalize transforms overwhelming compliance demands into actionable compliance workflows. No chaos, just clarity. Helping you master DORA, NIS2, and whatever comes next.\nBook a demo Submitting...\n\n...\n\n### Custom Customize your compliance program with ease. Formalize adapts to your exact requirements, letting you tailor controls, workflows, and documentation to any regulation or framework.\n\n...\n\nCan't find the answer you're looking for? Please chat to our friendly team.\nIs there a free trial available?\nYes! You can, of course, try our software for free for 14 days without providing any credit card information. Try out an account by pressing the \"Try for free\" button or by scheduling a demo.\n\n...\n\nFormalize supports ISO 27001, NIS2, DORA, GDPR (including RoPA, Data Subject Requests, TIAs, DPIAs), ISMS, and broader GRC programs."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/pricing?%3F%3F%3F%3F%3F",
+    "title": "Price and Plans - Fomalize",
+    "excerpts": [
+     "* icons Manage and automate everything around your compliance processes\n* icons All core features included\n* icons Limited policies and templates\n* icons Bonus access to guided setup such as DORA, NIS 2 or ISO 27001 Frameworks\n\nFor Free\n\nTry for free\n\nFormalize Compliance Platform\n\nTailored Compliance for your company\n* icons Solve one single or multiple frameworks using our guided solutions, including DORA, NIS 2 and more\n\n...\n\nOptimize your supplier audit workflows and simplify the processes. It is highly configurable, so you can improve and update your automations continuously.\nimage\n\nPolicy Management\n\nShare and manage internal company policies with employees and relevant stakeholders. You can set controls that are automatically linked to tasks and content."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/",
+    "title": "Formalize - Compliance System",
+    "excerpts": [
+     "Formalize transforms overwhelming compliance demands into actionable compliance workflows. No chaos, just clarity. Helping you master DORA, NIS2, and whatever comes next.\nBook a demo Submitting...\n\n...\n\n### Custom Customize your compliance program with ease. Formalize adapts to your exact requirements, letting you tailor controls, workflows, and documentation to any regulation or framework.\n\n...\n\nFormalize simplifies NIS2, DORA, risk, and audit management, and our Whistleblower Software helps organizations handle whistleblowing cases.\n\n...\n\nSee more Submitting...\nSupport\n\nFAQs\n\nEverything you need to know about the product and billing. Can't find the answer you're looking for? Please chat to our friendly team.\nIs there a free trial available?\nYes! You can, of course, try our software for free for 14 days without providing any credit card information."
+    ]
+   },
+   {
+    "url": "https://formalize.com/de/preisgestaltung?sa=X&ved=2ahUKEwiX-IfkuJeTAxWvgf0HHQ8QG1oQwgUoBXoECBwQIQ",
+    "title": "Preise und Pakete – Formalize",
+    "excerpts": [
+     "* Bonuszugang zu geführten Einrichtungen für DORA, NIS-2 oder ISO 27001 Frameworks\n\nFor Free\n\nKostenlos testen\n\nFormalize Compliance-Plattform\n\nMaßgeschneiderte Compliance für Ihr Unternehmen\n\n...\n\nin den Bereichen Lieferantenmanagement, Berichterstattung, Risiken, Vorfälle oder mehr\n* Verwalten und automatisieren Sie alle Ihre Compliance-Prozesse\n* Abgestimmt auf die Größe und Komplexität Ihres gewünschten Compliance-Setups\n\nAngebot anfragen\n\n...\n\nErweitern Sie die Lösung und verbinden Sie verschiedene Elemente, Kontrollen, Zertifizierungen und mehr im System, um die Interkonnektivität von Formalize zu erleben.\n\nVerbinden und automatisieren\n\nEine umfassende und dennoch benutzerfreundliche Plattform, die alles enthält, was Sie für effiziente Compliance-Abläufe benötigen.\nWir verbinden alle Ihre relevanten Compliance-Richtlinien und Daten und ermöglichen Ihnen eine effiziente Verwaltung durch Automatisierungen, optimale Übersichten und exzellentes Aufgabenmanagement.\n\n...\n\nFormalize bietet eine umfassende Lösung für das Compliance-Management: vom Risiko- und Vorfallsmanagement bis hin zum Compliance-Datenmanagement in einer einzigen, integrierten Plattform."
+    ]
+   },
+   {
+    "url": "https://formalize.com/en/pricing",
+    "title": "Price and Plans - Fomalize - Formalize",
+    "excerpts": [
+     "Show more\nConsent Selection\nNecessary\nPreferences\nStatistics\nMarketing\nShow details\nDetails\n* Necessary 37\nNecessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies.\n\n...\n\n_hjSessionUser_# Collects statistics on the visitor's visits to the website, such as the number of visits, average time spent on the website and what pages have been read.\n\n...\n\nhs-cta-interactions#cta Collects statistics on the visitor's visits to the website, such as the number of visits, average time spent on the website and what pages have been read.\nMaximum Storage Duration : Persistent Type : IndexedDB\n* Marketing 37\nMarketing cookies are used to track visitors across websites.\n\n...\n\n* Amazon 3 Learn more about this provider opens in a new window\n_lfa Used in context with Account-Based-Marketing (ABM). The cookie registers data such as IP-addresses, time spent on the website and page requests for the visit."
+    ]
+   }
+  ],
+  "decision_id": "decisions_4a94d428f869adbc3ddf3b07e3ad78fc"
+ }
+}

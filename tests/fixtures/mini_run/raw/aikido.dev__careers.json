@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Aikido",
+  "website": "https://aikido.dev",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aikido",
+   "website": "https://aikido.dev",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.633,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.8855476016225658
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.6152996218671138
+   }
+  },
+  "usage": {
+   "input_tokens": 5539,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.aikido.dev/company/careers",
+    "title": "Careers | Aikido Security",
+    "excerpts": [
+     "description: Help us shape the future of software security. Apply to join the team at Aikido. title: Careers | Aikido Security image: cdn.prod.website-files.com/642adcaf364024552e71df01/6a9028c900855778cbf9fe3c_opengraph-aikido.jpg\n\nHelp us build security that actually works.\n\nFrom the fastest-growing European cybersecurity company to reach unicorn status.\nSee open roles\nX openings at Aikido\n<Exhibition booth with a large sign that reads 'No bullsh*t security' and two men talking, one wearing a yellow shirt with 'ANTI MAGIC QUADRA CLUB' text.><Man and woman standing back to camera wearing black and white t-shirts with 'ANTI MAGIC QUADRANT CLUB' text, posing in an unfinished indoor space.><Modern office lounge with green plants, green cushioned chairs, round ottomans, wooden tables, and a red bar in the background.>\nSwipe left\nTrusted by\nShowpad,\nOfficient.io,\nCake.app\n\nWe’re building category-leading security products that solve real problems today and move us toward a future of self-securing software.\n\nLeadership\n\n...\n\nMario Popescu Product Marketing Manager\n Hunter Schwartz Security Engineer\n John Amaral CSTO\n Elie Boonefaes CFO\n Ian Riopel ASD\n Robbe Van Roey Security Researcher\n Oliver Smith Security Researcher\n Debarshi Researcher\n Philippe Dourassov AI Pentest Lead\n Dylen Vandewalle\n Selim Decamps Aikido Machine Lead Engineer\n Tiburce Gridello\n Mathias Deloof AI Pentest Sales Lead\n Oscar Sanchez Jr. Security researcher\n Chris Holman DevRel\n<Willem Delbare>\nopen-LinkedIn-link\nWillem Delbare\nCo-Founder / CTO & CEO\n<Roeland Delrue>\nopen-LinkedIn-link\nRoeland Delrue\nCo-Founder / COO\n<Felix Garriau>\nopen-LinkedIn-link\nFelix Garriau\nCo-Founder / CMO\n<Madeline Lawrence>\nopen-LinkedIn-link\nMadeline Lawrence\nCo-Founder / CGO\n<John Amaral>\nopen-LinkedIn-link\nJohn Amaral\nCSTO\n<Maarten De Schuymer>\nopen-LinkedIn-link\nMaarten De Schuymer\nVP Product\n<Thijs Janse>\nopen-LinkedIn-link\nThijs Janse\nCRO\n<Louis Jonckheere>\nopen-LinkedIn-link\nLouis Jonckheere\nGeneral Manager, USA\n<Elie Boonefaes>\nopen-LinkedIn-link\nElie Boonefaes\nCFO\n<Ian Riopel>\nopen-LinkedIn-link\nIan Riopel\nASD\n\nJobs at Aikido Security\n\nChoose the right position for your skillset.\nAll locations All Departments Customer Success Finance & Operations Marketing People Product & Development Sales Partnerships Security Research\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nUnited States\nHead of Analyst Relations\nChicago\nMarketing\nUnited Arab Emirates\nAccount Manager Middle East\nDubai\nSales\nUnited States\nStaff PMM, Enterprise\nChicago\nMarketing\nIsrael\nAI Engineer\nTel Aviv\nProduct & Development\nBelgium\nUnited Kingdom\nAccount Executive (Noon)\nGhent, London\nSales\nBelgium\nRuby Developer\nGhent\nProduct & Development\nBelgium\nUnited Kingdom\nUnited States\nContent Engineer\nGhent, Chicago, London\nMarketing\nBelgium\nFull Stack Developer - AI Pentest\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Aikido Machine\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Core\nGhent\nProduct & Development\nUnited States\nUnited Kingdom\nBelgium\nMicrosoft Alliance Manager\nGhent, London, Chicago\nPartnerships\nBelgium\nPoland\nUnited States\nFull stack developer (Noon)\n\n...\n\nUnited States\nProduct Marketing Lead\nSan Francisco\nMarketing\nBelgium\nBusiness Development Representative\nGhent\nSales\nUnited States\nBusiness Development Representative US\nChicago\nSales\nBelgium\nOffice Cat 🐱\nGhent\nPeople\nBelgium\nAccount Manager\nGhent\nSales\nBelgium\nAccount Executive\nGhent\nSales\nNo items found.\nSpontaneous Application\nNo items found.\n{\n  \"@context\": \"schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"Careers | Aikido Security\",\n  \"description\": \"Help us shape the future of software security."
+    ]
+   },
+   {
+    "url": "https://de.aikido.dev/company/careers",
+    "title": "Careers | Aikido Security",
+    "excerpts": [
+     "See open roles\nX openings at Aikido\n<Exhibition booth with a large sign that reads 'No bullsh*t security' and two men talking, one wearing a yellow shirt with 'ANTI MAGIC QUADRA CLUB' text.><Man and woman standing back to camera wearing black and white t-shirts with 'ANTI MAGIC QUADRANT CLUB' text, posing in an unfinished indoor space.><Modern office lounge with green plants, green cushioned chairs, round ottomans, wooden tables, and a red bar in the background.>\nSwipe left\nTrusted by\nShowpad,\nOfficient.io,\nCake.app\n\nWe’re building category-leading security products that solve real problems today and move us toward a future of self-securing software.\n\nLeadership\n\n...\n\nJobs at Aikido Security\n\nChoose the right position for your skillset.\nAll locations All Departments Customer Success Finance & Operations Marketing People Product & Development Sales Partnerships Security Research\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nBelgium\nUnited Kingdom\nUnited States\nContent Engineer\nGhent, Chicago, London\nMarketing\nBelgium\nFull Stack Developer - AI Pentest\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Aikido Machine\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Core\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Autofix\nGhent\nProduct & Development\nTel Aviv\nOffice Manager\nTel Aviv\nPeople\nUnited States\nUnited Kingdom\nBelgium\nMicrosoft Alliance Manager\nGhent, London, Chicago\nPartnerships\nBelgium\nPoland\nUnited States\nFull stack developer (Noon)\nGhent, Warsaw, Chicago\nProduct & Development\nUnited States\nPartner Enablement Manager US\nChicago\nPartnerships\nUnited States\nNew Product Account Executive (Founding AE)\nChicago\nSales\nBelgium\nPeople Operations Specialist\nGhent\nPeople\n\n...\n\nSales\nBelgium\nCustomer Success Engineer\nGhent\nCustomer Success\nGermany\nAccount Executive DACH\nBerlin, Munich\nSales\nUnited States\nProduct Marketing Lead\nSan Francisco\nMarketing\nBelgium\nBusiness Development Representative\nGhent\nSales\nUnited States\nBusiness Development Representative US\nChicago\nSales\nBelgium\nOffice Cat 🐱\nGhent\nPeople\nBelgium\nAccount Manager\nGhent\nSales\nBelgium\nAccount Executive\nGhent\nSales\nNo items found.\nSpontaneous Application\nNo items found.\n{\n  \"@context\": \"schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"Careers | Aikido Security\",\n  \"description\": \"Help us shape the future of software security."
+    ]
+   },
+   {
+    "url": "https://pt.aikido.dev/company/careers",
+    "title": "Carreiras | Aikido Security",
+    "excerpts": [
+     "See open roles\nX openings at Aikido\n<Exhibition booth with a large sign that reads 'No bullsh*t security' and two men talking, one wearing a yellow shirt with 'ANTI MAGIC QUADRA CLUB' text.><Man and woman standing back to camera wearing black and white t-shirts with 'ANTI MAGIC QUADRANT CLUB' text, posing in an unfinished indoor space.><Modern office lounge with green plants, green cushioned chairs, round ottomans, wooden tables, and a red bar in the background.>\nSwipe left\nTrusted by\nShowpad,\nOfficient.io,\nCake.app\n\nWe’re building category-leading security products that solve real problems today and move us toward a future of self-securing software.\n\nLeadership\n\n...\n\nChoose the right position for your skillset.\nAll locations All Departments Customer Success Finance & Operations Marketing People Product & Development Sales Partnerships Security Research\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nBelgium\nUnited Kingdom\nUnited States\nContent Engineer\nGhent, Chicago, London\nMarketing\nBelgium\nFull Stack Developer - AI Pentest\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Aikido Machine\nGhent\nProduct & Development\nBelgium\nFull Stack Developer - Core\nGhent\nProduct & Development\nTel Aviv\nOffice Manager\nTel Aviv\nPeople\nUnited States\nUnited Kingdom\nBelgium\nMicrosoft Alliance Manager\nGhent, London, Chicago\nPartnerships\nBelgium\nPoland\nUnited States\nFull stack developer (Noon)\nGhent, Warsaw, Chicago\nProduct & Development\nUnited States\nPartner Enablement Manager US\nChicago\nPartnerships\nUnited States\nNew Product Account Executive (Founding AE)\nChicago\nSales\nBelgium\nPeople Operations Specialist\nGhent\nPeople\nUnited States\nAccount Executive, Mid-Market\nAustin\nSales\nUnited States\nAccount Executive, Mid-Market\nNew York\nSales\nUnited States\nAccount Executive, Mid-Market\nAtlanta\nSales\nUnited States\nAccount Executive, Mid-Market\nSan Francisco\nSales\nUnited States\nAccountant\nChicago\nFinance & Operations\nBelgium\nUnited Kingdom\nAccount Executive (AI Pentest)\nGhent, London\nSales\nUnited States\nCloud Product Marketing\nUnited States\nMarketing\nBelgium\nSolutions Engineer (Pre-Sales) Ghent"
+    ]
+   },
+   {
+    "url": "https://www.thejobsmap.com/company/aikido-security",
+    "title": "Aikido Security Jobs & Careers (71 Open Roles) | TheJobsMap",
+    "excerpts": [
+     "Aikido Security jobs and careers\n\nGent. Jobs in Gent\nAs of November 24, 2026, Aikido Security has 71 open roles in 16 cities.\naikido.dev LinkedIn @AikidoSecurity\nSee 71 open roles\nHeadquartered in Gent, hiring in 16 cities\n71 Open roles\n7 Posted in the last 7 days\n$150k Highest listed base pay\n\nAbout Aikido Security\n\nAikido Security is a developer-first software security platform. We scan your source code & cloud to show you which vulnerabilities are actually important to solve. Triaging is sped up by massively reducing false-positives and making CVEs human-readable. Aikido makes it simple to keep your product secure and gives you back time to do what youdo best: writing code.\nFounded in 2022 by Felix Garriau, Roeland Delrue and Willem Delbare.\nCloud Security Cyber Security Software\nFounded 2022\nEmployees 11 to 50\nTotal funding $24.6M\nHeadquarters Gent\nHiring in 16 cities\n\n...\n\nChief of Staff\nWD Photo of Wout Debaenst\nWout Debaenst\nAi Pentest Lead\nNH\nNadir El H.\nSenior Software Security Engineer\n6 reports\nPD Photo of Philippe Dourassov\nPhilippe Dourassov\nAI Pentest Lead\nRM\nRez Moss\nHead of VM scanning\nShow all 19 leaders\n\nOpen roles at Aikido Security 71\n\nAll 71 Gent 22 Chicago 19 Boston 4 London 4\nNewest Any workplace\nAny type Any level\n* Staff PMM, Enterprise Chicago, United States 14 hours ago\n\n...\n\nIs Aikido Security hiring right now? Yes. Aikido Security has 71 open roles listed as of November 24, 2026.\nWhere is Aikido Security hiring? Aikido Security is hiring in 16 cities. The most open roles are in Gent (22), Chicago (19) and Boston (4).\nWhere is Aikido Security headquartered? Aikido Security is headquartered in Gent and was founded in 2022.\nWho leads Aikido Security? Felix Garriau, CMO & Co-Founder, is at the top of Aikido Security's org chart.\nHow do I apply for a job at Aikido Security? Pick a role on Aikido Security's TheJobsMap page and select Apply. Every listing links to the original posting on Aikido Security's own careers site, so you apply directly with the employer.\nHiring at Aikido Security?\nPost a role on TheJobsMap for a flat $99. It goes live on the map for 30 days.\nPost a job\nTheJobsMap\nA map of open jobs at tens of thousands of companies, pulled from their careers pages every day.\nSan Francisco New York London Bengaluru Berlin Toronto"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/company/europe-office",
+    "title": "European Office - Aikido Security",
+    "excerpts": [
+     "description: Aikido Security builds developer-first application security tools that help teams ship fast and stay secure. title: European Office image: cdn.prod.website-files.com/642adcaf364024552e71df01/67dd2d58e4d9c2dd5013c625_domain%20opengraph%20image%201%20(1).png\n\nBuilt for devs. Born in Belgium.\n\nEuropean Headquarters\n\nWe're on a mission to build developer-first security tools to help teams ship fast and stay secure. And we're hiring!\n\nLocation\n\nKeizer Karelstraat 15, 9000 Gent, Belgium (Get directions)      (Right in the heart of Ghent’s tech district)\n\nWhat Happens Here\n\nCore engineering, product, and security teams\n\nEuropean sales, customer success, and support\n\nPartnerships & Alliances"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/aikido-security",
+    "title": "Aikido Security — Unicorn company profile | Dealroom",
+    "excerpts": [
+     "News\n\nBelgium's Aikido buys OutKept and Cyberly to launch worker-security unit Noon Belgian unicorn Aikido buys Warsaw's Cyberly to guard staff from AI scams\n\nKnowledge graph\n\nFounder mafias, market maps, lists and research connected to this company by Dealroom\nMarket map Security for AI Market map Security for Agents and Agents for Security - The Next Cybersecurity Frontier Jun 24, 2026 Market map The Cyber × AI Map Oct 6, 2026 Unicorn list Cybersecurity unicorns Unicorn list Unicorns in Belgium Analysis European cybersecurity funding is on track for an all-time high Sep 15, 2026\n›\n\nOpen roles\n\n76 open roles\n* Role | Team | Location | Posted\n* Staff PMM, Enterprise Marketing | Marketing | Chicago, US | yesterday\n* Account Executive (Noon) Sales | Sales | Ghent, Belgium +1 | yesterday\n* Site Reliability Engineer Engineering | Engineering | Ghent, Belgium | yesterday\n* People Operations Specialist Operations | Operations | Ghent, Belgium | yesterday\n* Content Engineer Engineering | Engineering | Remote job | 4d ago\n* Analyst Relations Lead Marketing | Marketing | Chicago, US | 5d ago\n* Customer Success Engineer Customer | Customer | Ghent, Belgium | 6d ago\n* Full Stack Developer - Core Engineering | Engineering | Ghent, Belgium | 2w ago\n* Full Stack Developer - Aikido Machine Engineering | Engineering | Ghent, Belgium | 2w ago\n* Marketing Operations Associate Marketing | Marketing | Ghent, Belgium | 2w ago\n* Webflow Designer Design | Design | Ghent, Belgium | 2w ago\n* Full Stack Developer - AI Pentest Engineering | Engineering | Ghent, Belgium | 2w ago\nFrom the company's careers page. The newest 12 of 76. Careers page ↗ More startups hiring →\n\nAikido Security in the Ghent ecosystem"
+    ]
+   },
+   {
+    "url": "https://de.aikido.dev/",
+    "title": "Aikido Security | Secure everything your devs build, ship & run.",
+    "excerpts": [
+     "Block supply chain attacks before they hit your devices. Secure everything with an install button: packages, extensions, plug-ins, and AI tools.\nDevice Protection Runtime Protection Bot Protection\nExplore Aikido Protect\n Watch video\n\nQuote\n\nFirst and last name\nJob title\nat\nCompany\n\nData\n\ndata expl\n\nData\n\ndata expl\n\nData\n\ndata expl\n\nHeading 1\n\nHeading 2"
+    ]
+   },
+   {
+    "url": "https://secondsummit.ai/job-details/sales/illinois/chicago/aikido-security-business-development-representative-us-6f9c79",
+    "title": "Business Development Representative US at Aikido Security | Chicago, IL",
+    "excerpts": [
+     "Home / Jobs / Sales / Chicago, IL / Business Development Representative US\nAS\nAikido Security\n\nBusiness Development Representative US\n\nChicago, IL · Posted Jun 10, 2026\n$70,000 to $85,000 a year\nOpen for 167 days on Nov 24, 2026\nListed on Recruitee\nLast seen open on Aikido Security's job board: Nov 24, 2026, 07:56 UTC\nApply on Aikido Security's site See your match score\n\n...\n\n167 days open on Nov 24, 2026\nPosted Jun 10, 2026; as of Nov 24, 2026, that is 167 days ago, and it was seen on Aikido Security's careers page that day.\nAt 167 days old on Nov 24, 2026, it is over the 32-day median.\n\nPosting history\n\nWhat is recorded about this posting, in order.\n1. Posted Jun 10, 2026 (167 days ago).\n2. First seen by us Oct 22, 2026.\n3. No change to pay, title or place recorded since Oct 16.\nWe record changes to postings from Oct 16, 2026; earlier history is not available. Dates of posting come from the employer."
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/aikido-security/",
+    "title": "Aikido Security Careers: 76 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Aikido Security\nCompany\nA\n\nJobs at Aikido Security\n\nAikido Security has 76 open roles right now, 27 of them remote. Most are in Sales & Business Development, Engineering and Marketing & Community. Every role here is read from Aikido Security’s own careers page and was checked on Nov 22.\nFollow Aikido Security Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Aikido Security publishes these jobs on aikidosecurity.recruitee.com (its hiring system, Recruitee). Every job below opens its posting there; you apply on that site.\nOpen roles 76\nRemote 27\nState the pay 12%\nOpen 90 days or more 38%\nThis week · steady +3 / −3\n✓ Actively hiring 3 roles posted in the last 7 days What the marks mean\nListed in: Unicorn startups\nJobs 76 Pay Tech stack Locations Similar companies Closed 3\n\n...\n\nEnglish CRM Prospecting HubSpot Application security AWS Pipeline management Python Penetration testing Spanish\nSkills mentioned most often across its open roles.\nPlaces\n\nWhere Aikido Security is hiring\n\n🇪🇺 Europe 32 🇺🇸 United States 29 🇧🇪 Belgium 29 🇺🇸 Chicago, IL 18 🇬🇧 United Kingdom 11 🇬🇧 London 11\nOpen roles in each place; a role that lists several places is counted in each.\nEmployers\n\n...\n\nHow many jobs at Aikido Security are open right now? There are 76 open jobs at Aikido Security on Jobs Every Hour as of Nov 22, 2026. 3 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Aikido Security hiring right now? Yes: 76 open jobs on its own careers page as of Nov 22, 2026; 3 were added in the last seven days and 3 closed. We re-read the page every hour.\nIs it hard to get hired at Aikido Security? The postings that state experience ask for 5 years at the median. Levels named in the titles: Lead and above 4, Senior 2. 0 of the 76 open roles are junior roles or internships.\nDoes Aikido Security pay well? 9 of its 76 open postings state a yearly US-dollar range, with a median of $225K; the middle half advertise $120K to $225K. Pay by field is in the table above.\nWhere are Aikido Security's jobs located? Europe (32), United States (29), Belgium (29), Chicago, IL (18), United Kingdom (11), London (11); 27 of its open roles are remote.\nWhere is the official Aikido Security careers page? Aikido Security publishes its jobs on aikidosecurity.recruitee.com, through the hiring system Recruitee. The 76 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Aikido Security is real?"
+    ]
+   },
+   {
+    "url": "https://cvrocket.ai/jobs/aikido-security/business-development-representative-us-8e6ae6279359",
+    "title": "Business Development Representative US at Aikido Security, Chicago, Illinois, United States | CV Rocket",
+    "excerpts": [
+     "CV Rocket\nHow it works The engine Pricing Blog Contact\nEnglish Español Português Français Deutsch Русский\nSign in Get started How it works The engine Pricing Blog Contact Sign in\nEnglish Español Português Français Deutsch Русский\nJobs / Aikido Security\nOpen now First seen62 days ago\n\nBusiness Development Representative US\n\nAikido Security 76 open roles\nPay $70,000 – $85,000 a year\nWhere Chicago, Illinois, United States\nGet the CV for this job\nFrom $25 per CV, paid once. No subscription.\nYour application Open now Business Development Representative US Aikido Security · Chicago, Illinois, United States\n\n...\n\n1. 1\n\nA CV for this posting\n\nWritten against Aikido Security's own wording, from every piece of relevant proof in your profile.\nWritten for Business Development Representative US Aikido Security\n2. 2\n\n25 readers review it\n\nRecruiter, hiring manager, skeptic and more read every draft, round after round. You get the best round.\n3. 3\n\nWe apply on Aikido Security's form"
+    ]
+   }
+  ],
+  "decision_id": "decisions_574c5219117c4921fe23fad19dce3327"
+ }
+}

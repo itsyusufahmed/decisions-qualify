@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Blue Triangle",
+  "website": "https://bluetriangle.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Blue Triangle",
+   "website": "https://bluetriangle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.731,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.6306384937397346
+   }
+  },
+  "usage": {
+   "input_tokens": 4182,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bluetriangle.com/legal-trust",
+    "title": "Legal & Trust Center - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\nBlueTriangle logo\n* Why We're Different\n* Platform\n* Overview\n* Quantify\n* Resolve\n* Validate\n* Solutions\n* Solutions Overview\n* eCommerce & Retail\n* Financial Services\n* Travel & Hospitality\n* Healthcare\n* Resources\n* Company\n* About Us\n* Partners\n* Careers\n* Contact Us\nLogin Request a Demo\n\nWelcome to the Blue Triangle Legal & Trust Center\n\nYour source for legal and trust disclosures about Blue Triangle security practices, privacy controls, and compliance.\nAbout Blue Triangle\n\nLegal Documents\n\nPrivacy Policy\n\nTerms of Use\n\nEnd User License Agreement (EULA)\n\nData Processing Addendum (DPA)\n\nTrust Documents\n\nPRIVACY & SECURITY DOCUMENT\n\nSOC-2 Report\n\nTo request an SOC-2 Report contact: compliance@bluetriangle.com\n\nISO27001\n\nTo request an ISO27001 contact: compliance@bluetriangle.com\n\nBUSINESS CONTINUITY PLANNING (BCP) STATEMENT\n\nSubprocessor List\n\nBecome a Frictionless Expert and be notified of upcoming product trainings.\n\nBlueTriangle Logo\nRevenue assurance for digital journeys: Blue Triangle connects friction, conversion, and revenue so your team can prioritize improvements and assess their impact.\n  \nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/hubfs/2022%20Content/Blue%20Triangle%20Privacy%20and%20Security%20Documentation.pdf",
+    "title": "Blue Triangle SAAS (Cloud Service) Privacy and Security Documentation Published: February 2024 Overview Blue Triangle – Blue Triangle is a",
+    "excerpts": [
+     "Blue Triangle SAAS (Cloud Service) Privacy and Security Documentation\n1\nPublished: February 2024\nOverview\nBlue Triangle – Blue Triangle is a leader in Digital Experience Monitoring; offerings include Real User Monitoring (RUM, Synthetic Monitoring, Tag Governance, Marketing Analytics, Content Security Policy (CSP), and Data Science analytics.\nDefinitions\n• “AWS” means Amazon Web Services\n• “GCP” means Google Cloud Platform\n• “Customer Data” means all information and data provided by or on behalf of a customer to Blue Triangle.\n• “Personal Data” means any information related to an identified or identifiable natural person.\n• “Personal Data Breach” means a subtype of Security Incident involving Personal Data.\n• “REST API” means the Blue Triangle authenticated API.\n• “Security Incident” means a breach of Blue Triangle’s security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, Customer Data managed or otherwise controlled by Blue Triangle."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/faq",
+    "title": "FAQ - Blue Triangle",
+    "excerpts": [
+     "What are the locations that Blue Triangle operates in?\n\nBlue Triangle operates worldwide, supporting customers and partners across North America, Europe, and Asia-Pacific.\n\nWhat kind of data does Blue Triangle capture?\n\nWe rely on revenue data collection for conversion rate curve calculations and other key reports and analytics, such as page views, sessions, etc. We can capture what you need to understand the user experience, errors, and struggles. It’s important that enough data be collected to accurately assess your customers’ sensitivity to page performance.\n\nFor the quantification of business outcomes, does Blue Triangle sample our data?\n\n...\n\nHow does Blue Triangle secure and protect customer data?\n\nBlue Triangle does not collect personally identifiable information. We encrypt and pseudonymize information as required for continuous experience optimization at collection. We are committed and strictly adhere to all applicable statutes, regulations, and standards affecting the security and protection of customer data.\n\n...\n\nHelp Center\n\nVisit our dedicated Help Center to view product documentation, user guides, knowledge base articles, and more.\nFile\nDocumentation\nGetting Started / Technical and API\nUsers\nBlue Triangle Community\nDeep dive sessions on product features and relevant topics\nMap-Guide\nGuides\nVideo tutorials and step-by-step guides on using BlueTriangle\nBadge\nWhats New?\nCheck out the latest product updates and release notes\nBook\nProduct Training\nDeep dive sessions on product features and relevant topics\nQuestion-Mark\nFAQ\nFrequently asked questions\nHelp Center\nBlueTriangle Logo\nRevenue assurance for digital journeys: Blue Triangle connects friction, conversion, and revenue so your team can prioritize improvements and assess their impact."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/",
+    "title": "Blue Triangle: Revenue Assurance Platform | Quantify and Fix ...",
+    "excerpts": [
+     "Know what to fix first.\nBlue Triangle connects digital friction to revenue using your own customers’ behavior. See where slow pages and frustrating experiences put conversion at risk, prioritize the fixes with the greatest opportunity, and assess the results after your team makes a change.\nRequest a Demo Explore the platform\nEnterprise digital brands Continuous first-party measurement\nBlue Triangle performance dashboard\nTrusted by enterprise brands\nThe Home Depot\nZales\nUrban Outfitters\nEquifax\nCARFAX\nLowe's\nDICK'S Sporting Goods\nMarriott\nStaples\nBass Pro Shops\nBJ's Wholesale\nLenovo\nFoot Locker\nAmazon\nCornerstone\n\nWhat customers say\n\n...\n\nThe assistant can explain priorities and help draft a summary for your team. Your team takes action, then uses Blue Triangle to assess the result.\nThe assistant makes your data easier to use. Blue Triangle supplies the measurements, keeps the history, and runs the revenue analysis. Together, they help your team move from a question to a better-informed decision. An assistant reading a webpage or screenshot does not have that underlying data.\nRead the August 2026 connector announcement →\nConnect Claude to your Blue Triangle account →\n\nA customer example you can inspect.\n\n...\n\nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://www.bluetriangle.com/company",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "* Contact Us\nLogin Request a Demo\nAbout Blue Triangle\n\nWe help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales. Most teams can see that something is wrong. Fewer can say what it costs, which problem to fix first, or whether a fix helped.\nWe built Blue Triangle to answer those questions with your own customers' data. Our tag collects first-party experience measurements and keeps them connected to conversion and revenue from the same sessions. Our Conversion Rate Curve compares slower and faster loads of the same page on the same device, so the estimate comes from your customers, not an industry average.\nThat gives product, eCommerce, marketing and engineering one starting point: an estimate of where friction puts revenue at risk, evidence for the next step, and a way to assess what contributed after a change ships. These are estimates for deciding where to focus, not guarantees.\nBlue Triangle recommendations ranked by estimated revenue opportunity\nLeadership\n\n...\n\nQuestions about Blue Triangle\n\nWhat does Blue Triangle do?\n\nBlue Triangle is a Revenue Assurance platform. It measures website and app experience on real visits, connects it to conversion and revenue from the same sessions, estimates where friction puts revenue at risk, and helps teams assess what changed after a fix.\n\nWhat is Revenue Assurance?\n\n...\n\nYes. Blue Triangle's MCP server lets supported assistants, including Claude, ChatGPT, Copilot and Cursor, query your measured data. The assistant explains the answer. Blue Triangle supplies the measurements, keeps the history and runs the revenue analysis.\n\nWhere is Blue Triangle based?\n\nGlen Allen, Virginia, at 4551 Cox Rd., Suite 210, Glen Allen, VA 23060.\n\nHow do I get started?\n\nRequest a demo, or ask for a free Friction Quantified Analysis . The published analysis offer is for qualifying sites with at least one million monthly page views.\n\nSee what friction costs on your site."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/about",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\nAbout Blue Triangle\n\nWe help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales. Most teams can see that something is wrong. Fewer can say what it costs, which problem to fix first, or whether a fix helped.\nWe built Blue Triangle to answer those questions with your own customers' data. Our tag collects first-party experience measurements and keeps them connected to conversion and revenue from the same sessions. Our Conversion Rate Curve compares slower and faster loads of the same page on the same device, so the estimate comes from your customers, not an industry average.\nThat gives product, eCommerce, marketing and engineering one starting point: an estimate of where friction puts revenue at risk, evidence for the next step, and a way to assess what contributed after a change ships. These are estimates for deciding where to focus, not guarantees.\nBlue Triangle recommendations ranked by estimated revenue opportunity\nLeadership\n\nMeet our leadership team\n\n...\n\nEvery Blue Triangle analysis starts with measurements collected from your own visits. Over time that becomes a history of how your customers respond to friction: when a problem started, which pages it reached and what changed after a fix. A screenshot, a public benchmark or a prompt can't supply those sessions.\n\nRecommendations checked by people\n\nAI recommendations are checked against the customer's own measured data and our documented performance rules. Claims the data doesn't support are flagged and held back. A solutions architect has the final say, and your team decides what ships.\nBlue Triangle recommendation detail with analysis and assistant panel\n\nBuilt to work with the tools you already use\n\nBlue Triangle sends recommendations to Jira, alerts to ServiceNow and PagerDuty, and links to session replays in tools such as Microsoft Clarity, FullStory and Contentsquare. Our MCP server lets supported AI assistants, including Claude, ChatGPT, Copilot and Cursor, query your measured data.\nSee our partners and integrations →\nStraight answers\n\nQuestions about Blue Triangle\n\nWhat does Blue Triangle do?\n\nBlue Triangle is a Revenue Assurance platform. It measures website and app experience on real visits, connects it to conversion and revenue from the same sessions, estimates where friction puts revenue at risk, and helps teams assess what changed after a fix.\n\nWhat is Revenue Assurance?\n\n...\n\nIn a demo, we'll walk through where friction puts conversion at risk on your site and what your team could fix first.\nRequest a Demo Get your free analysis\nRequest a Demo\nBlueTriangle Logo\nRevenue assurance for digital journeys: Blue Triangle connects friction, conversion, and revenue so your team can prioritize improvements and assess their impact.\n  \nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://help.bluetriangle.com/help-center",
+    "title": "Help Center | Blue Triangle Help Center",
+    "excerpts": [
+     "Help Center\n\nFeatured Articles\n\n* \n\nBlue Triangle's Response to PHP2Shell Vulnerabilities and Security Measures\n\nLast updated: October 22, 2026, 5:00 PM ET. Summary We have seen no indication that Blue Triangle customer data, credentials, or systems have been compromised …\n* \n\nUsing the BT MCP in Claude\n\nGet Answers From Your Site Data Just by Asking The Blue Triangle MCP can now connect Claude directly to your performance and revenue data. No dashboards to lea…\n* \n\nBlue Triangle MCP Overview\n\nOverview The Blue Triangle MCP (Model Context Protocol) Server gives AI assistants direct access to your Blue Triangle monitoring data. Use it to query site pe…\n\nTopics\n\n* \n\nRelease Notes\n\n* Release Notes - 2026\n* Release Notes - 2025\n* Release Notes - 2024\n* Release Notes - 2023\n* Release Notes - 2022\n* + 3 more pages\n* \n\nDocumentation\n\n* Getting Started\n* API Documentation\n* Blue Triangle Analytics SDK Documentation\n* Blue Triangle Data Collection\n* Blue Triangle MCP Server\n* + 8 more pages\n* \n\nGuides\n\n* General\n* Alerts & Automated Reports\n* Business Analytics\n* Dashboards\n* Executive Reports\n* + 7 more pages\n*"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/how-it-works",
+    "title": "How Blue Triangle Works | Measurement, Dollars and Follow-Up",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\n\nHow Blue Triangle Works\n\nBlue Triangle is a Revenue Assurance platform. We help you see what digital friction is costing you, fix the costliest issues first, and check what changed after you ship.\nThis page explains the method in plain language: what we collect, how dollar figures are estimated from your traffic and transactions, what the Conversion Rate Curve does and does not do, how results are assessed after a fix, and why pasting a spreadsheet into an AI chat is not the same thing.\nPerformance, Core Web Vitals and related monitoring signals stay in the picture. They are inputs to the decision, not the whole product.\n\nWhat does Blue Triangle collect?\n\nAfter you add the Blue Triangle tag to your site, and the native SDK to your apps where you use them, Blue Triangle continuously measures real visitor experiences on the properties you instrument. That includes performance metrics such as page load time, experience signals such as bounces, exits and errors, and the revenue, order and conversion events you configure.\nOn your sites, the Blue Triangle tag does not collect names, addresses, phone numbers, credit card numbers, social security numbers, pictures or social preferences, and IP addresses are pseudonymized at collection. The details are in our Privacy Policy .\nOther analytics and monitoring products collect their own data too."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/privacy-policy",
+    "title": "Privacy Policy - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\n\nPrivacy Policy\n\nLast Updated: March 15, 2021\n\nWe take the privacy of your data and your relationship with your customers very seriously, and we are committed to ensuring that your privacy is protected. Blue Triangle Technologies may change this policy by updating this page or through notifications sent by email should you provide that information.\n\n...\n\n### Microsoft Clarity Site Disclosure We improve our products and advertising by using Microsoft Clarity to see how you use our website. By using our site, you agree that we and Microsoft can collect and use this data. For more information about how Microsoft collects and uses your data, visit the Microsoft Privacy Statement . ### How to Contact Us ###### Blue Triangle Technologies, Inc. 9097 Atlee Station Rd. Ste. 304 Mechanicsville, VA 23116 E: sales@bluetriangletech.com P: +1 (877) 258-3107 F: +1 (540) 301-1747"
+    ]
+   },
+   {
+    "url": "https://help.bluetriangle.com/hc/en-us/articles/360036936533-Blue-Triangle-Overview",
+    "title": "Blue Triangle Overview – Blue Triangle Help Center",
+    "excerpts": [
+     "Blue Triangle Overview\n\nMark Heideman\n* 6 years ago\n* Updated\nFollow\n\nSummary:\n\nBlue Triangle gives you the tools to identify which pages most impact revenue and prioritize your performance improvement projects accordingly. We believe our solution has everything you need to effectively monitor, secure and optimize your site for revenue uplift. In this article, we’ll walk you through the highlights of our solution set and hopefully give you a much better understanding of what you can do within the Blue Triangle Portal.\nHere's what we'll cover:\n* Real User Monitoring\n* Revenue Opportunity, Marketing and Business Analytics\n* Synthetic Monitoring\n* Aggregate Waterfall\n* Data Science\n* Tag & Content Governance\n* Services & CSP Management\n* Issue Tracker\n* Custom Dashboards\n* Alerts\n* Reports\n* Logs\n* Additional Resources\n\nReal User Monitoring\n\nThe Site Overview Dashboard shows you the revenue and page speed performance of your site in real time. To get a high-level glance of how your site is doing, this is the place to look. Also, this is what you’ll see when you first login to the Blue Triangle Portal.\n\n...\n\nReports\n\nThe Reports section of the portal allows you to create automated reports that go straight to your inbox. You get to choose what information you want to receive and how often you want to receive it. For more information on creating and managing reports in Blue Triangle, please see our guide How to Create a Report .\n\nLogs\n\nWith so many features and functionality in Blue Triangle, it's helpful to have a log of your activity for later reference. From alerts and reports to changes in synthetic monitors, here’s a full list og logs in Blue Triangle, along with links to them in the portal:"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5a58fb63a3c03d952286f2a8528c7d15"
+ }
+}

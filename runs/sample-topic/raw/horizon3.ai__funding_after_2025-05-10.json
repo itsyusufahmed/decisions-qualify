@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Horizon3",
+  "website": "https://horizon3.ai",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Horizon3",
+   "website": "https://horizon3.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:40-05:00",
+ "http_status": 200,
+ "latency_s": 0.637,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9998836207996996
+   }
+  },
+  "usage": {
+   "input_tokens": 4929,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://horizon3.ai/news/press-release/horizon3-raises-250m-series-e-at-2b-valuation-to-lead-the-ai-vs-ai-cybersecurity-era/",
+    "title": "Horizon3 Raises $250M Series E at $2B+ Valuation | Horizon3",
+    "excerpts": [
+     "Horizon3 Raises $250M Series E at $2B+ Valuation to Lead the “AI vs. AI” Cybersecurity Era\n\nBusiness Wire\nAugust 3, 2026\nPress Releases\n\nNightDragon and NEA Co-Lead Oversubscribed Round; Company triples valuation and surpasses 7,000 customers amid 120% ARR growth\n\nSAN FRANCISCO — August 3, 2026 — Horizon3, the AI-Native Proactive Security Company behind NodeZero®, the World’s Best AI Hacker™, today announced a $250 million Series E at a valuation of more than $2 billion, tripling its valuation from $650 million at Series D in just over a year. The oversubscribed round was co-led by existing investors NightDragon and NEA, with participation from seven new investors and five returning backers. The capital underscores accelerating global demand for safe, autonomous security validation as AI-driven cyberattacks escalate.\n“We invented the concept of AI Hackers and spent six years earning the right to autonomously pentest the most critical and sensitive networks in the world — with no humans in the loop,” said Snehal Antani, Co-Founder and CEO of Horizon3. “Our massive data moat – built on 310,000 tests safely executed in production – combined with thousands of radical champions who love our product, has allowed us to achieve consistent top-tier financial and operational metrics. This round gives us the fuel to scale aggressively as the definitive leader of the AI vs. AI era.”\n\nA Defining Moment for Autonomous Security\n\nCyberattacks now move at the speed of AI, and traditional defenses cannot keep pace. Horizon3’s NodeZero platform closes that gap by autonomously and safely attacking an organization’s own production environment.\n\n...\n\nThe company was also recently named the Fastest Growing Cybersecurity Company in North America by the Deloitte Technology Fast 500 and named one of the Most Innovative companies by Fast Company in 2026.\n\nPremier Global Investor Syndicate and Board Additions\n\nThe Series E round was co-led by existing investors NightDragon and NEA, with participation from a syndicate of new and returning strategic and institutional investors:\n* New investors: Acrew Capital, Blue Cloud Ventures, Demeter Group, EDBI (Singapore), PSG, SAIC, and Sapphire Ventures\n* Existing investors: Craft Ventures, Prosperity7 Ventures, Qualcomm Ventures, Ridge Ventures, and SignalFire\nAs part of the investment, Dave DeWalt, Founder and CEO of NightDragon and former CEO of FireEye and McAfee, and Morgan Kyauk, Managing Director at NightDragon, will join Horizon3’s Board of Directors.\n“Horizon3 coined the concept of cyber warfare being AI vs.\n\n...\n\nUse of Proceeds\n\nHorizon3 will deploy the new capital across three strategic priorities:\n* Aggressive GTM Scaling: Scaling go-to-market operations — sales, marketing, and channel — to meet surging global demand across enterprise, mid-market, and federal customers.\n* International Expansion: Strategic entry into Singapore and Australia while deepening presence across EMEA.\n* Next-Gen Product Innovation: Accelerating the product roadmap to build a continuous learning loop between AI Attackers and AI Defenders — including new autonomous blue-team agents that remediate findings directly from NodeZero pentests.\n“It has never been harder for CIOs and CISOs."
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/technology/cybersecurity-firm-horizon3-crosses-2-billion-valuation-new-funding-round-2026-08-03",
+    "title": "Cybersecurity firm Horizon3 crosses $2 billion valuation in new funding round | Reuters",
+    "excerpts": [
+     "By Reuters\nAugust 3, 2026 10:38 AM EDT Updated 22 hours ago\nAug 3 (Reuters) - Cybersecurity company Horizon3 said on Monday it has raised $250 million in its latest funding round, more than ​tripling its valuation to over $2 billion in just ‌about a year.\nThe round comes amid growing demand for cybersecurity tools as hackers increasingly tap AI technology to exploit software vulnerabilities and launch ​more sophisticated attacks.\nLearn about the latest breakthroughs in AI and tech with the Reuters Artificial Intelligencer newsletter. Sign up here."
+    ]
+   },
+   {
+    "url": "https://horizon3.ai/news/press-release/horizon3-ai-raises-100m-to-cement-leadership-in-autonomous-security/",
+    "title": "Horizon3.ai Raises $100M for Autonomous Security",
+    "excerpts": [
+     "Horizon3 Raises $100M to Cement Leadership in Autonomous Security\n\nBusiness Wire\nJune 10, 2025\nPress Releases\nBusiness Wire 06/10/2025\nHorizon3, the company behind the NodeZero® Autonomous Security Platform, today announced a $100 million Series D funding round led by NEA, with participation from SignalFire, Craft Ventures and 9Yards Capital. As part of the investment, Lila Tretikov, Partner and Head of AI Strategy at NEA and former Deputy CTO of Microsoft, will join the Horizon3 Board of Directors.\nRead the entire article here ."
+    ]
+   },
+   {
+    "url": "https://cybersecuritycrunch.com/news/2026-11-13-horizon3-ai-series-e",
+    "title": "Horizon3 raised $250 million Series E in August 2026 | Cyber Security Crunch",
+    "excerpts": [
+     "Horizon3 raised $250 million Series E in August 2026\n\nNightDragon and NEA co-led the oversubscribed round, which also drew seven new investors and five returning backers.\nThreat and operations desk From the record: the event of 3 August 2026 Friday13 November 2026 Updated 14 November 2026\nHorizon3 announced a $250 million Series E on 3 August 2026, co-led by existing investors NightDragon and NEA, that valued the company at more than $2 billion. At the time of the announcement, Horizon3 protected over 7,000 organisations and its ARR had grown 120% year over year, the company said. SiliconANGLE reported that the new money brought total funding to $428.5 million.\nNew backers were Acrew Capital, Blue Cloud Ventures, Demeter Group, EDBI, PSG, SAIC and Sapphire Ventures, according to the announcement. Existing investors Craft Ventures, Prosperity7 Ventures, Qualcomm Ventures and Ridge Ventures also joined, along with SignalFire.\nHorizon3 said it would spend the money on scaling its sales, marketing and channel operations.\nHorizon3 sells NodeZero, a platform that autonomously attacks an organisation's own production environment and offers guidance on fixes. According to the company, it was FedRAMP High authorised and helped organisations meet requirements under DORA, NIS 2, NIST CSF 2.0, HIPAA, SOC 2 and GDPR.\n\nSources\n\n* Horizon3 , 3 August 2026\n* SiliconANGLE , 3 August 2026\n\nThe round\n\nAmount $250 million (announced)\nRound Series E\nLed by NightDragon , NEA\nAlso invested Acrew Capital , Blue Cloud Ventures , Demeter Group , EDBI , PSG , SAIC , Sapphire Ventures , Craft Ventures , Prosperity7 Ventures , Qualcomm Ventures , Ridge Ventures , SignalFire\nValuation more than $2 billion (as stated)\nTotal funding $428.5 million (as stated)\nAnnounced 3 August 2026\nDesk Threat and operations\nSource Horizon3, company announcement\n\nThe data\n\nCounted on 12 November 2026 from the funding rounds and acquisitions on record. The same records, with every row’s source:\n* The records this story counted (CSV)\n* Funding rounds (CSV)\n* Acquisitions (CSV)\n* The data API\n* How the record is kept and counted\nAll rounds and deals\n\nCompany record\n\nHorizon3.ai Attack simulation and pentest. Threat and operations desk\nOn record 4 deals\nLatest round Series E, $250M 3 August 2026\nWebsite horizon3.ai\nOpen the record The round on record\n\nFurther on the record\n\n* Horizon3.ai: the company's record\n* Attack simulation and pentest: the category\n* NightDragon: the investor's record\n* New Enterprise Associates: the investor's record\n\nDeals this story counted\n\n$100M Horizon3.ai Attack simulation and pentest Round Series D Lead New Enterprise Associates Inc. Date 10 Jun 2025 Desk Threat and operations $40M Horizon3.ai Attack simulation and pentest Round Series C Lead Craft Ventures LLC Date 8 Aug 2023 Desk Threat and operations $8.5M Horizon3.ai Attack simulation and pentest Round Series A Lead SignalFire Date 8 Jun 2021 Desk Threat and operations\nNext story Harmonic raised $50 million in October 2026, SiliconANGLE reported\nCyber Security Crunch\nA daily report on the business and technology of cybersecurity, with a record of every company, round, acquisition and investor behind it."
+    ]
+   },
+   {
+    "url": "https://www.fenwick.com/insights/experience/fenwick-represents-horizon3-250m-series-e-funding",
+    "title": "Fenwick Represents Horizon3 in $250M Series E Funding | Fenwick",
+    "excerpts": [
+     "3. Fenwick Represents Horizon3 in $250M Series E Funding\nShare\n   \nAugust 3, 2026\n\nFenwick Represents Horizon3 in $250M Series E Funding\n\nFenwick represented Horizon3, an AI-native proactive security company, in its $250 million Series E funding at a valuation of over $2 billion. The round was co-led by NightDragon and NEA, with participation from new investors Acrew Capital, Blue Cloud, Demeter Group, EDBI (Singapore), PSG, SAIC, and Sapphire Ventures and existing investors Craft Ventures, Prosperity7 Ventures, Qualcomm Ventures, Ridge Ventures, and SignalFire.\nHorizon3 will use the funds to scale go-to-market operations, for strategic entry into Singapore and Australia, and to accelerate the product roadmap to build a continuous learning loop between AI attackers and AI defenders. More information can be obtained from the company’s website ."
+    ]
+   },
+   {
+    "url": "https://siliconangle.com/2026/08/03/horizon3-ai-raises-250m-2b-plus-valuation-autonomous-pentesting",
+    "title": "Horizon3.ai raises $250M at $2B-plus valuation for autonomous pentesting - SiliconANGLE",
+    "excerpts": [
+     "* search Search SiliconANGLE search Submit search\nUPDATED 09:00 EDT / AUGUST 03 2026\nSECURITY\n\nHorizon3.ai raises $250M at $2B-plus valuation for autonomous pentesting\n\nAvatar photo\nby Duncan Riley\nAutonomous security solutions startup Horizon3.ai Inc. today announced it has raised $250 million in a Series E round on a valuation of more than $2 billion to build out its sales operation and expand into Australia and Singapore. Horizon3.ai closed its Series D in June 2025 at a valuation of $650 million.\nHorizon3.ai’s NodeZero platform attacks its customers’ own networks. The tests run against live production systems, and Horizon3.ai says nothing breaks. A single run chains weak credentials, misconfigurations and identity gaps into a working attack path, the same sequence a real intruder would use. Fix guidance comes with the findings.\n\n...\n\n“We invented the concept of AI Hackers and spent six years earning the right to autonomously pentest the most critical and sensitive networks in the world,” said Snehal Antani, co-founder and chief executive of Horizon3.ai. He added that the round gives the company fuel to scale as the leader of what he calls the “AI vs. AI” era.\nAntani started the company in 2019 with Anthony Pillitiere. Antani had been chief technology officer at Splunk Inc. Pillitiere came out of U.S. Special Operations Command, where he served as deputy chief technology officer.\nMost of the new capital goes to hiring in sales, marketing and channel, aimed at enterprise, mid-market and federal buyers. Singapore and Australia are the first stops in an international push that also takes in more of Europe, the Middle East and Africa. The rest funds autonomous blue-team agents, software meant to remediate what NodeZero finds without waiting on a human.\nExisting investors NightDragon and New Enterprise Associates Inc. co-led the round. New backers Acrew Capital Management, Blue Cloud Ventures, EDBI Pte. Ltd., Demeter Group, PSG Equity, SAIC Ventures and Sapphire joined, along with returning investors Craft Ventures Management, Qualcomm Ventures, Ridge Ventures and SignalFire. NightDragon founder and Chief Executive Dave DeWalt, who previously ran FireEye and McAfee, takes a board seat alongside NightDragon Managing Director Morgan Kyauk. DeWalt said Horizon3.ai’s platform is “fundamentally reshaping how the world defends its data.”\nThe Series E brings Horizon3.ai’s total funding to $428.5 million.\n\nImage: Horizon3.ai"
+    ]
+   },
+   {
+    "url": "https://cfotech.com.au/story/horizon3-raises-usd-250-million-at-over-usd-2-billion",
+    "title": "Horizon3 raises USD $250 million at over USD $2 billion",
+    "excerpts": [
+     "CFOtech Australia - Technology news for CFOs & financial decision-makers\nCFOtech Australia logo Australia Powered By TechDay logo\nGuides\nBanking Data Analytics Digital Transformation Fintech Insurance\nHorizon3 raises USD $250 million at over USD $2 billion\nSaaS Firewalls Digital Transformation\n\nHorizon3 raises USD $250 million at over USD $2 billion\n\nTue, 4th Aug 2026\nJoseph Gabriel Lagonsin JOSEPH GABRIEL LAGONSIN News Editor\nHorizon3 has raised USD $250 million in a Series E funding round, valuing the cybersecurity company at more than USD $2 billion.\nThe round was co-led by existing investors NightDragon and NEA and included seven new investors alongside five returning backers. New investors were Acrew, Blue Cloud Ventures, EDBI, Demeter Group, PSG, SAIC and Sapphire. Existing investors participating in the round were Craft Ventures, Prosperity7 Ventures, Qualcomm Ventures, Ridge Ventures and SignalFire.\nThe funding marks a sharp rise from Horizon3's USD $650 million valuation at its previous Series D round a little over a year ago. The latest round was oversubscribed.\nHorizon3 sells NodeZero, a platform that tests an organisation's production environment by simulating attacks to identify weak points and verify whether fixes have worked. The company has now carried out 310,000 tests in live production settings.\nGrowth has been rapid. Annual recurring revenue rose 120% year on year, and Horizon3 now serves more than 7,000 organisations worldwide, including multinational banks, healthcare networks and four Fortune 10 companies.\nThe fresh capital will be directed to three areas: expanding sales, marketing and channel operations; entering Singapore and Australia while extending its presence in Europe, the Middle East and Africa; and developing new product features focused on automated remediation.\nPart of that regional push will focus on Asia-Pacific. Horizon3 plans to establish its ASEAN headquarters and a Regional Centre of Excellence in Singapore, while increasing local teams in Australia, Singapore and Japan.\n\"This is a major milestone for Horizon3 in the region. It will help accelerate our growth across key markets, build critical regional skills, expand local teams in Australia, Singapore and Japan, and strengthen our presence on the ground,\" said Gareth Cox, Vice President of Sales, APJ, Horizon3.\nThe financing also brings changes to the board.\n\n...\n\n\"Horizon3 has demonstrated textbook operational excellence,\" he said. \"They have built an incredibly efficient, highly scalable go-to-market motion that will be further amplified by NightDragon's ecosystem of partners, advisors and global customers.\"\nRegional expansion\nSingapore's state-backed investment platform is among the new investors through EDBI, an arm of SG Growth Capital. The investment aligns with Horizon3's plan to use Singapore as a base for its Southeast Asian operations.\n\"Cybersecurity companies today are making long-term decisions about where to anchor their engineering, product and regional leadership capabilities. Horizon3's plans to establish its ASEAN headquarters and a Regional Centre of Excellence in Singapore demonstrate confidence in the depth of our talent, digital infrastructure and innovation ecosystem. We look forward to supporting the company's next phase of growth and its continued contribution to Singapore's cybersecurity ecosystem,\" said Li."
+    ]
+   },
+   {
+    "url": "https://www.wsj.com/pro/cybersecurity/cyber-startup-horizon3-ai-raises-250-million-e1ca54b6",
+    "title": "Exclusive | Cyber Startup Horizon3.ai Raises $250 Million - WSJ",
+    "excerpts": [
+     "The funding, a Series E round announced Monday, lifts the seven-year-old startup’s market valuation above $2 billion, up from $650 million roughly a year ago. The round was co-led by NightDragon and NEA, both of which invested in earlier rounds, along with more than a dozen new and returning investors.\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8\nAdvertisement"
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/horizon3ai",
+    "title": "Horizon3.ai | Valuation, Funding Rounds & Stock Price",
+    "excerpts": [
+     "Caplight Logo\nProducts\nSolutions\nResources\nLog in Book a demo\nCompanies Horizon3.ai\nHorizon3.ai\n\nHorizon3.ai\n\nPrivate\nSan Francisco, California Cybersecurity horizon3.ai\nLast Round\nCorporate Funding\nOct 19, 2026\nEst. Valuation\n$2B\nTotal Funding Raised\n$432M\nMomentum\nTop 1%\nof companies Caplight tracks\n\nCompany Overview\n\nHorizon3.ai operates in Cybersecurity and is based in San Francisco, California. Its latest recorded funding round was a Corporate Funding round in October 2026.\nHorizon3.ai is a cybersecurity company that provides an autonomous penetration testing platform designed to help organizations proactively identify, remediate, and verify exploitable attack vectors.\nSector\nCybersecurity\nVerticals\nVulnerability Management, Application Security, Threat Intelligence, Zero Trust\nBusiness Model\nB2B\nCustomer Profile\nSubscription SaaS\nAI Layer\nApplication\n\nHistorical Pricing\n\n...\n\nHorizon3.ai Funding Rounds\n\nHistorical fundraising activity\n* Round | Date | Amount Raised | Valuation | Investors | Sources\n* Corporate Funding | Oct 19, 2026 | Demo | Demo | Demo | Demo\n* Series E | Aug 3, 2026 | Demo | Demo | Demo | Demo\n* Corporate Funding | Jan 13, 2026 | Demo | Demo | Demo | Demo\n* Series D | Jun 10, 2025 | Demo | Demo | Demo | Demo\n* Series C | Aug 8, 2023 | Demo | Demo | Demo | Demo\n* Series B | Nov 2, 2021 | Demo | Demo | Demo | Demo\nBook a demo to see all funding rounds\nFor institutional investors. Book with your work email.\n\nKey People\n\nFounding team and executive leadership\nSnehal Antani\nCo-Founder & CEO\nFounding Team\n \nFor institutional investors. Book with your work email.\n\nHorizon3.ai Investors\n\nNotable investors and investment history\n* Investor | Rounds\n* NightDragon | Series E, Series D\n* Threshold Ventures | Series B\n* TechOperators | Series B, Series A\n* SAIC Ventures | Series E\n\n...\n\nCaplight facilitates secondary market transactions for accredited investors. When was Horizon3.ai's last funding round?\nHorizon3.ai's most recent funding round was Corporate Funding on October 19, 2026. Who are the main investors in Horizon3.ai?\nKey investors in Horizon3.ai include NightDragon, New Enterprise Associates, Craft Ventures, EDBI, SignalFire. Will Horizon3.ai IPO soon?\nNo public IPO plans have been announced for Horizon3.ai. How can I track Horizon3.ai secondary market activity?\nCaplight tracks bids, offers, and trades in Horizon3.ai's shares on secondary markets.\n\nFirmographic Details\n\nHeadquarters San Francisco, California\nEmployee Range 447\nYear Founded 2019\nLast Funding Oct 19, 2026"
+    ]
+   },
+   {
+    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/08/03/cyber-horizon3-nea-enterprise",
+    "title": "Cybersecurity startup Horizon3 raises $250M at $2B-plus valuation",
+    "excerpts": [
+     "* facebook (opens in new window) twitter (opens in new window) linkedin (opens in new window) bluesky (opens in new window)\nIllustration of two hands made out of glowing binary code typing on a keyboard. Illustration: Aïda Amer/Axios Exit Content Preview\nHorizon3.ai raised a $250 million Series E, the autonomous security startup said Monday, tripling its valuation to more than $2 billion. Why it matters : Venture dollars are pouring into cybersecurity at an incredible pace."
+    ]
+   }
+  ],
+  "decision_id": "decisions_cf65ab020b6d4b163ed17e2ff7b7cf96"
+ }
+}

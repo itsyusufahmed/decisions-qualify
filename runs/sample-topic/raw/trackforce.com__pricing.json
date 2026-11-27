@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Trackforce",
+  "website": "https://trackforce.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Trackforce",
+   "website": "https://trackforce.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.492,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6700653930141849
+   }
+  },
+  "usage": {
+   "input_tokens": 2402,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.trackforce.com/pricing/",
+    "title": "Pricing - Trackforce",
+    "excerpts": [
+     "[ Pricing ]\nTransparent & Honest Pricing\nExplore how TrackTik, a premiere solution from Trackforce, sets the standard for comprehensive and reliable security operations management.\nTrusted By\n\nTailored Pricing for\n\nYour Business Needs\nEvery security operation is unique — from team size to No two security operations are the same. TrackTik, a solution from Trackforce, provides customized pricing built to support your team size, reporting needs, and long-term business goals.\n* Get a clear, customized quote\n* See how TrackTik scales with your team\n* Understand which features bring the most value\nThe #1 trusted security workforce management solution that global leaders depend on.\nRequest Pricing Information\nOur sales team will contact you to discuss pricing options. If you’re a customer looking for support, contact support here ."
+    ]
+   },
+   {
+    "url": "https://trackforce.io/pricing",
+    "title": "Pricing That Scales With Your Productivity Goals - TrackForce",
+    "excerpts": [
+     "Pricing\n\nPrice plans that click\n\nEvery TrackForce plan includes the core monitoring, productivity, and security features your team needs — no hidden add-ons, no feature lock-ins.\nmonthly yearly\n\nEssential\n\n(Core monitoring and productivity features)\n$4.99/Monthly\n$1.00/ Monthly\nSave 80%\nEndsDec 30, 2026\n* Online Meetings\n* Searches\n* Applications\n* Device List\n* Snapshots\n* Websites\n\n...\n\n* Tasks\n* Monitoring Configuration\n* Employees\n* AI Model Settings\nChoose plan\nMost popular\n\nProfessional\n\n(Full monitoring suite with advanced security and compliance tools)\n$14.99/Monthly\n$5.00/ Monthly\nSave 67%\nEndsDec 30, 2026\n* File Transfers\n* Billing\n* Screen Records\n* Websites\n* Risk User Settings\n* Projects\n* Snapshots\n* Context Switching\n* Email Report\n* Emailing\n* Social Media\n* Device List\n* Top Supervisors"
+    ]
+   },
+   {
+    "url": "https://trackforce.io/",
+    "title": "Employee Productivity Software for Enhanced Team Performance",
+    "excerpts": [
+     "Can I integrate TrackForce with my existing tools?\n\nYes, TrackForce integrates seamlessly with popular project management, communication, and HR tools.\nLoad More\nTrackForce Logo\nPricing\n\nPrice plans that click\n\nEvery TrackForce plan includes the core monitoring, productivity, and security features your team needs — no hidden add-ons, no feature lock-ins.\nmonthly yearly\n\nEssential\n\n(Core monitoring and productivity features)\n$4.99/Monthly\n$1.00/ Monthly\nSave 80%\nEndsDec 30, 2026\n* Online Meetings\n* Searches\n* Applications\n* Device List\n* Snapshots\n* Websites\n\n...\n\n$5.00/ Monthly\nSave 67%\nEndsDec 30, 2026\n* File Transfers\n* Billing\n* Screen Records\n\n...\n\n* Custom monitoring rules & policies\nContact to Sales\n\nStart Your 30-Day\n\nFree TrackForce Trial\nMonitor employee activity, productivity trends, and performance metrics from one centralized dashboard – updated in real time for faster, smarter decisions."
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/products/tracktik/pricing",
+    "title": "TrackTik Pricing: Get a Custom Quote for Your Operation",
+    "excerpts": [
+     "No commitment. We’ll only use these details to prepare your quote.\nPrefer to talk first? Get a demo →\nWhat to expect\n\nHow to get TrackTik pricing for your operation\n\nBuilt around your operation\n\nYour quote reflects the sites you protect, your team and the modules you choose.\n\nOnly the modules you run\n\n...\n\nHow do I get TrackTik pricing?\nFill in the request pricing form on this page. A TrackTik specialist follows up within one business day to understand your operation, then shares a quote built around it along with a 30-minute walkthrough.\nWhat information do you need to prepare a quote?\nIt helps to know the sites you protect, the size of your team, the modules you are interested in, and the systems you want TrackTik to connect with, such as payroll, accounting or alarm monitoring."
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/compare-products",
+    "title": "Compare Products | Trackforce Valiant",
+    "excerpts": [
+     "Whether you are just starting your business or a global enterprise, our portfolio of products are designed to help your workforce for all types of business.\n\n...\n\nOur best-in-class guard management solution is designed for businesses that want a configurable solution to run their front-line guard operation across multiple clients, sites and posts.\n\nTrackTik\n\n...\n\nCompare Plans\n\nOur Features\n\n* ##### Features |  |  | TrackTik Logo\n\nIncident & Activity Reporting\n\nEXPAND\n* GPS & Time Stamped Incident Reports |  |  | \n* Photo Enhanced Incident Reports | 10 Photos/ Reports | Unlimited | \n* Video-Enhanced Incident Reports |  |  | \n* Automatically Generated Daily Activity Reports |  |  | \n* Automated Report Delivery |  |  | \n* Configurable Delivery of Activity Reports |  |  | \n* Configurable Reporting and Analytics |  |  | \n* Live Activity Dashboard (Client & Operations) |  |  |"
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/pricing-2",
+    "title": "Pricing | Trackforce",
+    "excerpts": [
+     "\nHonest, Clear Pricing from a Trusted Partner\n\nTrackforce’s solutions have helped thousands of companies transform and automate the way physical security management is done.\nLearn how you can keep your most important assets protected, remain compliant, and gain better visibility with the help of the industry’s most holistic solution.\n\nClients Trust Trackforce\n\nTrackforce is part of Trackforce + TrackTik’s leading security workforce management SaaS solutions.\nOur suite of solutions takes care of once-antiquated processes. This means that physical security firms and corporations can function at their best, all while increasing productivity and quality of work.\nDiscover how Trackforce can transform your business. Get your custom quote today, created specifically to meet your business’s unique needs.\nDownload Buyer’s Guide\n\nChange the way you manage physical security forever"
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/legal/terms-and-conditions",
+    "title": "Terms and Conditions of Sale - Trackforce",
+    "excerpts": [
+     "Terms of the Support Plan supersede the terms in this Agreement. 2.9. If applicable, TFV will provide Equipment Support and Maintenance Services as specified in Exhibit D. 2.10.\n\n...\n\nThereafter, Schedule/Proposal(s) shall renew (with respect to the Services identified thereon) for successive one (1) year renewal terms (each a “Renewal Term”) unless either party provides written notice to the other of its election not to renew not less than sixty (60) days prior to the expiration of the Initial Term or the then current Renewal Term, as the case may be. The per-unit pricing during any such renewal term shall increase by 5% per year over the base prices listed in the Schedules for the relevant services in the immediately prior term. 5.3. The provisions of Sections 6, 7, and 8, and any payment obligations incurred by Customer prior to or upon termination, shall survive termination of this Agreement. 5.4."
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/tracktik-security-software/back-office-operating-system-suite",
+    "title": "Back Office Operating System Suite - Trackforce",
+    "excerpts": [
+     "PTO, sick, and unplanned leave tracked in one place.\n* Self-service requests for guards via mobile\n* Real-time impact on coverage and overtime risk\n* Compliance with state and provincial leave laws\n\n...\n\nWe pair you with a dedicated implementation manager and run weekly check-ins until you’re confident.\nCan I buy modules separately, or is it a bundle?\nBoth. You can start with Scheduling alone, or Contracts and Invoicing alone, and add the others later. Most firms start with whichever pain is sharpest — usually scheduling for fast-growing operations, or invoicing for firms with cash-flow pressure.\nHow does pricing work?\nBOSS is priced per active guard, per month, with volume tiers. Contact our team for a quote specific to your operation — we’ll size it based on your guard count, site count, and which modules you need.\nHow is BOSS different from Belfry, Silvertrac, or other security software?"
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/about-us",
+    "title": "About Trackforce: 40+ Years Protecting What Matters Most",
+    "excerpts": [
+     "Get a Demo\nPricing\nGet a demo\nNew Trackforce is now home to TrackTik, GuardTek and Silvertrac. See what's changed →\nTrackforce\nCompany Overview\n\nBuilt for those who protect what matters most.\n\nWe believe every person deserves to feel safe, and every security professional deserves the tools to make that possible. Trackforce is the platform behind the people protecting our world.\nWho we are\n\n40+ years of expertise.\n\nOne modern platform.\nTrackforce brings together the security industry’s most trusted technologies – TrackTik, GuardTek (EMEA), and Silvertrac.\n\n...\n\nField-first patrol and reporting platforms come together under one global company.\nToday\n\nOne platform\n\n4,600+ customers across 50+ countries run their operations on a single, modern platform.\nTrackforce\nTrackforce’s award-winning platforms – TrackTik and GuardTek – are trusted by thousands of organizations and security companies to optimize their security operations."
+    ]
+   },
+   {
+    "url": "https://www.trackforce.com/product-solutions",
+    "title": "Workforce Management Solutions | Trackforce",
+    "excerpts": [
+     "Spinner: Black decorative\nSpinner: Black decorative\n\nSOLUTIONS\n\nConnecting Front-line\n\nEfficiency With Back-Office Intelligence.\n\nDesigned to Help Companies Operate Smarter.\n\nTrackforce is purpose-built to provide you with the tools to manage and track your workforce, connect time, labor, and guard operations to billing and payroll. Our platform gives you the visibility and control to reduce the complexity of managing the hourly workforce, while maximizing growth. We believe in eliminating the risk associated with disparity, and that is why our integrated solution connects all aspects of your workforce operations to ensure compliance and accuracy.\n\nGuard Tour Management\n\nManage and track officer activity with our Mobile and Web Guard application."
+    ]
+   }
+  ],
+  "decision_id": "decisions_ff6d8db501eba975e1b0d7fca3eaf0b1"
+ }
+}

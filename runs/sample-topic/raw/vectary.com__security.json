@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vectary",
+  "website": "https://vectary.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vectary",
+   "website": "https://vectary.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.513,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9982420767684267
+   }
+  },
+  "usage": {
+   "input_tokens": 2539,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.vectary.com/security/",
+    "title": "Security | Vectary",
+    "excerpts": [
+     "Your work is valuable, and we strive to ensure that your privacy and data are never compromised. Below are key measures we've put in place:\n\nVectary is ISO\n\n27001 certified\nISO 27001 is the globally accepted standard for assessing the life cycle of an organization’s security practices.\n\n...\n\nVectary is SOC 2\n\ncertified\nSOC 2 certification is a security standard for SaaS and cloud-based companies that ensures they manage customer data (information and the 3D files) responsibly and securely, across five principles: security, availability, processing integrity, confidentiality, and privacy.\nSee the SOC 2 certificate\n\nCompliance\n\nVectary complies with ISO 27001, GDPR, and CCPA regulations and is SOC 2 certified. These certification matter because it provides Vectary users with proof that the platform has rigorous controls in place to safeguard sensitive information, critical for businesses handling proprietary date online."
+    ]
+   },
+   {
+    "url": "https://apis.io/security/vectary/vectary-trust-center",
+    "title": "Vectary Trust Center | APIs.io",
+    "excerpts": [
+     "1. Home\n2. Vectary\n3. Security\nVectary · Trust Center\n\nVectary Trust Center\n\nTrust center\nVectary maintains a public trust center documenting SOC 2 and ISO 27001 compliance.\nCompany Design Tech 3D Design Augmented Reality 3D Configurator Product Visualization E-Commerce\nTrust center: https://www.vectary.com/security/\n\nCertifications & Compliance\n\nSOC 2 ISO 27001\n\nSource\n\nTrust Center\n\nvectary-trust-center.yml YAML JSON Download Raw ↑ Copy\ngenerated: '2026-07-21'\nmethod: searched\nprobe: true\nsource: https://www.vectary.com/security/\nurl: https://www.vectary.com/security/\ncertifications:\n- SOC 2\n- ISO 27001\ncompliance:\n- GDPR\n- CCPA\nnotes: >-\n  \"Security at Vectary\" page states Vectary is ISO 27001 certified and SOC 2\n  certified (with links to view both certificates), and complies with GDPR\n  and CCPA. Practices documented: AWS hosting across multiple data centers"
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/privacy-policy/",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. → Canvas\n\nPrivacy Policy\n\nEffective Date: August 10, 2026\nThis privacy policy (the \" Privacy Policy \") describes the processing of your personal data by Vectary, Inc. with its registered address at 1209 Orange Street, Wilmington, Delaware 19801, United States of America (the \" Company \", \" we \", or \" us \") for the purpose of providing you with our services located at www.vectary.com (the \" Site \") where you can create and share audiovisual content, using Vectary´s collaborative platform, consisting of (a) Canvas, a whiteboarding tool for research, visualization, and concept development that includes presets and artificial intelligence-enabled functionality, (b) Studio, an online editor where users can create 3D digital designs (Projects), (c)"
+    ]
+   },
+   {
+    "url": "https://vctr-website-uploads-prod.s3.eu-west-1.amazonaws.com/20250410_certificate_CA3_Vectary+Inc_BG.pdf",
+    "title": "Certificate - Vectary, Inc.",
+    "excerpts": [
+     "Certificate\n\nVectary, Inc.\n\nIdentification No.: 47946962\nJefferson Ave STE 100\n94063 Redwood City, California, USA\nSite: Vectary s.r.o., Bottova 1, 811 09 Bratislava, SK\nhas been examined and found in conformity with requirements of the standard\n\nISAE 3000 SOC for Service Organizations: Trust Services Criteria (SOC 2, Type II )\n\nfor the following range of activities:\nDevelopment, Sales and Support of Vectary SaaS solution.\n10. 04. 2025\n10. 04. 2025\n09. 04. 2027\nCertificate No.: 2504105442\nIng. Radek Nedvěd\nHead of Certification Body\nIn Prague on 10 April 2025\nThe certificate was issued by certification body TAYLLORCOX GCS\nTAYLLORCOX s.r.o. Na Florenci 1055/35, Staré Město - Praha 1, 110 00, www.tayllorcox.com\n\n...\n\nDate of the initial certification:\nDate of the current certification cycle:\nThis certificate is valid until:\nAICPA Member ID: 255983861"
+    ]
+   },
+   {
+    "url": "http://www.vectary.com/business",
+    "title": "Vectary for Business",
+    "excerpts": [
+     "Use mobile device ready spatial computing as an upgraded communication tool that minimizes production risks and sample costs.\nFind out more\nfeature\n\nDigital\n\ntwins\n\n...\n\nFind out more\n\nTrusted by companies worldwide to bring teams, ideas, and 3D design into one effective workflow.\n\nScaling 3D across the company\n\n...\n\nVectary offers a professional 3D design studio, DAM and a browser-based 3D viewer that’s fast, flexible, and built for collaboration.\n\n...\n\nVectary supports enterprise security standards:\n‍\n* Role-based access\n* Complies with SOC 2, ISO 27001, GDPR, and CCPA regulations.\n* Set up of regular security audits to remain protected and up-to-date.\n\nBring the benefits of easy 3D access across departments\n\nScan different Use Cases\nProduct development"
+    ]
+   },
+   {
+    "url": "https://saaskart.co/software/vectary",
+    "title": "Vectary Pricing, Reviews & Alternatives 2026 | Saaskart",
+    "excerpts": [
+     "Information may be incomplete or outdated. Claim this listing\n3D Modeling Website\nBest Free Tier\nFree Trial Free Version API Available Cloud SaaS SOC 2 GDPR\nweb 3d product visualization browser-based ar Vectary 3d design augmented reality 3d modeling\nOverview Pricing Features Reviews Q&A Security Alternatives 4 Compare\n\nVectary overview\n\nAbout Vectary\n\n...\n\nIts browser-based approach and collaboration lower the barrier, its AR features enable try-before-you-buy previews, and its web embedding fits digital workflows.\n\n...\n\nVectary is a browser-based 3D and AR design platform for creating 3D models, scenes, and interactive AR experiences without complex desktop software.\nDoes Vectary support AR?\nYes. Vectary lets teams create interactive augmented reality experiences and AR previews viewable on devices.\n\n...\n\nVectary collaboration Decoded by Sia · 73d ago · 3D Modeling 0\nView all 10 questions about Vectary\n\nVectary security & compliance\n\nSecurity & Compliance\n1 certified\nCompliance Standards\nSOC 2 Type II\nEnterprise\nISO 27001\nEnterprise\nGDPR Compliant"
+    ]
+   },
+   {
+    "url": "http://cdn.vectary.com/business",
+    "title": "Vectary for Business",
+    "excerpts": [
+     "Use mobile device ready spatial computing as an upgraded communication tool that minimizes production risks and sample costs.\nFind out more\nfeature\n\nDigital\n\ntwins\nModernize product development and decision-making by using 3D viewers to demonstrate appearance, behavior and reaction.\n\n...\n\nVectary offers a professional 3D design studio, DAM and a browser-based 3D viewer that’s fast, flexible, and built for collaboration."
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/business-contact/",
+    "title": "Contact Our Team | Vectary",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. → Canvas\n\nTry Workspaces\n\nfor teams\nTurn CAD files into interactive 3D web viewers that your whole team can open, share, and work with - online.\n\nStay organized with a dedicated 3D online hub\n\nWeb-based, device agnostic\n✓  No need to download an app or software, we run online ✓  Invite team members to start building and storing 3D assets together ✓  Create unlimited folders for storing models, textures, and 2D decals\n\n...\n\nKeep your work protected with enterprise-grade security\n\nStay in control of your assets, permissions, and view rights\n✓  Secure files with SSO, ISO 27001 and SOC 2 Type certification ✓  Manage user roles and access per team or project ✓  Make 3D links private and only for selected audiences\nYou may unsubscribe from receiving marketing communications any time."
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/pricing/",
+    "title": "Pricing | Vectary",
+    "excerpts": [
+     "For teams that value predictable monthly costs and maximum value.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 250\nWorkspace seats 5\n✓ Studio + Canvas AI ✓ 40,000 monthly credits ✓ Commenting & notifications ✓ CAD import & optimize Estimated generations: up to 4,000 images or 1,600 3D models per month.\n\nBusiness\n\nFlexible plans tailored to your company's specific requirements.\n\nCustom\n\nContact sales\nTailored for your business\nProjects Unlimited\nWorkspace seats Unlimited\n✓ Studio + Canvas AI ✓ User management + Custom monthly credits + Custom GenAI presets + Single sign-on (SSO) + Multiple workspaces ✓ Vectary Viewer API ✓ App-free Augmented Reality ✓ Version history ✓ WebXR\n\nAdditional packages\n\nTop-up credits\n\nNeed more credits? Additional credit packages can be purchased from your Vectary workspace.\n2,500 credits\n10,000 credits"
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/privacy-policy-2019-10-10/",
+    "title": "Privacy Policy 2019/10/10",
+    "excerpts": [
+     "This privacy policy (the Privacy policy) describes the processing of your personal data by Vectary, Inc. with its registered seat at Greentree Drive 160, Dover 199 04, United States of America (the Company , we or us ) for the purpose of providing you with our services located at www.vectary.com (the Site) where you can create and share digital designs that can be customized, downloaded and/or printed on 3D printers to create physical objects (collectively, with all other services accessible through the Site the Services).\n\n...\n\n(i) Use of Site and/or Services: Potentially personally identifiable information about your computer and about your visits to and use of our Site and/or Services (including your IP address and geographical location, device type, device screen resolution, browser type and version, operating system, referral source, length of"
+    ]
+   }
+  ],
+  "decision_id": "decisions_61cc1d0b8a05beb3aecd9ba7cb63991d"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Bitly",
+  "website": "https://bit.ly",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bitly",
+   "website": "https://bit.ly",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.562,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9991390804921345
+   }
+  },
+  "usage": {
+   "input_tokens": 2298,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bitly.com/blog/trust-safety-at-bitly",
+    "title": "Trust & Safety at Bitly: How Bitly Keeps Every Click and Scan Safe",
+    "excerpts": [
+     "Resources / Blog\n\nHow Bitly Keeps Every Click and Scan Safe\n\nBitly Products\nKelly Zitzmann\nKelly Zitzmann\nAug 11, 2026 . 4 min read\nTable of Contents\n\n...\n\nTrusted partners can flag threats directly, too, so harmful links get shut down before they spread further.\n\n**\n\n** Why didn’t I see a preview of my destination?\n\n...\n\nNone of that means a link is unsafe. It means Bitly couldn’t grab a snapshot—the safety check still ran.\n\nBacked by real scale\n\nBitly powers more than 100 billion clicks and scans and more than 2 billion links and QR Codes created annually, with 99.99% uptime, and Bitly is SOC 2 Type II compliant.\n\n...\n\nBitly’s commitment to safeguarding users as they shorten, click, and interact with URLs and QR Codes daily stems from our core belief in prioritizing their safety."
+    ]
+   },
+   {
+    "url": "https://bitly.com/blog/bitly-soc-2-compliance",
+    "title": "What Bitly's SOC 2 Compliance Means for Users",
+    "excerpts": [
+     "Developed by the American Institute of Certified Public Accountants (AICPA), SOC 2 evaluates organizations for five Trust Services Criteria:\n1. Security: Data protection from unauthorized access.\n2. Availability: Data access for the employees and users who need it.\n3. Processing integrity: Operation of company systems as expected.\n4.\n\n...\n\nWhen enterprise teams source a new B2B tech tool, they want reassurance about vendor reliability and security. SOC 2 compliance sends a clear signal: This service provider is committed to comprehensive security and has invested in software safety over time.\n\n...\n\nSOC 2 compliance works behind the scenes to strengthen our security infrastructure without affecting your day-to-day experience.\nCurrent users already trust our brand reputation.\n\n...\n\nBitly’s approach to trust, safety, and security\n\nAt Bitly, security means building controls into every part of our infrastructure—a commitment now validated by our SOC 2 compliance."
+    ]
+   },
+   {
+    "url": "https://support.bitly.com/hc/en-us/articles/360002288252-What-does-Bitly-do-to-keep-users-safe-and-secure",
+    "title": "What does Bitly do to keep users safe and secure? – Bitly Support",
+    "excerpts": [
+     "* Updated August 17, 2026 22:59\nBitly strives to proactively prevent bad actors from misusing our platform. Our Trust & Safety team enforces our policies through a combination of internal technologies, third-party vendors who specialize in abuse detection, trusted tech partners, and NGOs.\nWe encourage the public to report abusive links through this form . If you suspect a link may be unsafe, use the Bitly Link Checker to verify its destination.\nOur security team is dedicated to ensuring Bitly’s accounts, platform, and links are secure and reliable. All links are encrypted with HTTPS.\n\n...\n\nFinally, there are steps you can take to increase your account security. We recommend employing strong passwords and 2-factor authentication when signing in."
+    ]
+   },
+   {
+    "url": "https://security.bitly.com/",
+    "title": "Bitly Security & Compliance Center | Powered by SafeBase",
+    "excerpts": [
+     "Bitly Logo\n\nSecurity & Compliance Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nBitly is committed to protecting your data and earning your trust every day. As part of that commitment, we’ve achieved SOC 2 compliance—demonstrating our dedication to the security, availability, and confidentiality of our systems.\nYou can view and request access to our audit report and security documentation through this portal. Once approved, you’ll receive a secure email with access details.\n\nCompliance\n\n* CCPA\n* GDPR\n* SOC 2 Type 2\n\nBitly is reviewed and trusted by\n\n*  Rad Power Bikes\n*  Bose\n*  Curology\n*  The New York Times\n*  Marriott Bonvoy\n\nDocuments\n\nAll Public Private\nGet access Bulk download\n\nFeatured Documents\n\nREPORTS SOC 2 Report\nREPORTS Certificate of Engagement\nREPORTS Network Diagram"
+    ]
+   },
+   {
+    "url": "https://apis.io/security/bitly/bitly-trust-center",
+    "title": "Bitly Trust Center | APIs.io Security",
+    "excerpts": [
+     "1. Home\n2. Bitly\n3. Security\nBitly · Trust Center\n\nBitly Trust Center\n\nTrust center\nBitly maintains a public trust center documenting SOC 2 Type 2, GDPR, and CCPA compliance.\nLinks URL Shorteners QR Codes Analytics Marketing Link Management Webhook Attribution Agents MCP\nTrust center: https://security.bitly.com/\n\nCertifications & Compliance\n\nSOC 2 Type 2 GDPR CCPA\n\nSource\n\n...\n\nThe portal is public, but individual audit artifacts (SOC 2 report, pentest report, network\n  and data-flow diagrams, SIG self-assessment) are released on request through an approval flow\n  with delivery by secure email. The certification list itself is published without a gate.\ncertifications:\n- SOC 2 Type 2\n- GDPR\n- CCPA\ndocuments_available_on_request:\n- SOC 2 Report\n- Certificate of Engagement"
+    ]
+   },
+   {
+    "url": "http://bitly.com/pages/trust",
+    "title": "Bitly Trust Center",
+    "excerpts": [
+     "Trust & Safety Resources\n\nResources to help you feel confident in using our services.\n#### Security and trust, verified. Bitly is committed to protecting your data and earning your trust every day.  As part of that commitment, Bitly is SOC 2 compliant. Learn how we keep your data safe #### Transparency Report Learn more how Bitly shares user information View Report\n\nFrequently Asked Questions\n\nWhat does Bitly do to keep users safe and secure?\n\nBitly strives to proactively prevent bad actors from misusing our platform. Our trust & safety team enforces our policies through a combination of internal technologies, third-party vendors who specialize in abuse detection, trusted tech partners and NGOs. We also encourage the public to report abusive links through this form .\nOur security team is also dedicated to ensuring Bitly’s accounts, platform, and links are secure and reliable."
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/trust?trk=organization_guest_main-feed-card-text",
+    "title": "Bitly Trust Center",
+    "excerpts": [
+     "This Trust Center contains policies, resources, tools and tips to help you understand how important your safety is to us.\n\nTrust & Safety Resources"
+    ]
+   },
+   {
+    "url": "https://bitly.com/blog/trust-safety-abuse-system",
+    "title": "Trust & Safety Deep Dive: Our Abuse System | Bitly",
+    "excerpts": [
+     "The Crawler’s purpose is to gather information about the website whose link was shortened, like the title of the web page and the type of content hosted there. This information is then sent to the Threat Detection Service .\n\nBitly’s Threat Detection Service\n\nOur Threat Detection Service is the Trust & Safety team’s first line of defense. Its purpose is communicating with other services to discover whether a given link threatens our community.\n\nScanning for threats\n\nThe TDS leverages the information received from the Crawler and initiates a scan in order to identify and classify harmful content. Both the Crawler and the TDS scan websites for various types of abuse, such as malicious software and phishing attempts. However, unlike with the Crawler, by the time URLs enter the TDS, they are classified into specific types of abuse, which allows a more targeted and accurate abuse detection scan."
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/bitly/",
+    "title": "Bitly Trust Center - SOC 2 Type II, ISO 27001, GDPR | trustlists",
+    "excerpts": [
+     "Bitly\n\nSafeBase\nBitly's trust center is at security.bitly.com, hosted on SafeBase.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\nsecurity.bitly.com Trust Center bitly.com Website\n\nSecurity and compliance\n\nAssurance and certifications\n\nSOC 2 Type II ISO 27001\n\nPrivacy and regulatory\n\nGDPR CCPA\n\nFrequently Asked Questions\n\nDoes Bitly have SOC 2 Type II?\nThe trustlists record for Bitly includes SOC 2 Type II, ISO 27001, GDPR, and CCPA. Confirm details on their trust center at security.bitly.com. Where can I find Bitly's security documentation?\nBitly publishes a trust center on SafeBase at security.bitly.com. The listing includes SOC 2 Type II, ISO 27001, GDPR, and CCPA. How do I get Bitly's SOC 2 report?\nRequest the SOC 2 report through Bitly's trust center at security.bitly.com. trustlists links there and does not host the report. Does Bitly have ISO 27001?"
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/transparency-report",
+    "title": "Bitly Transparency Report",
+    "excerpts": [
+     "In keeping with our commitment to safety and transparency, we’ve prepared this Transparency Report detailing the number of requests received and responded to in 2025.\n\nRequests\n\nThese requests come from domestic and foreign governments, including law enforcement agencies.\n\nRequests from US entities\n\nIn 2025, we received both court orders and government subpoenas:\n* Court orders: 3\n* Government subpoenas: 4\n\nRequests from foreign governments\n\n...\n\n* Non-domesticated requests: 9\n* Domesticated Requests: 4\n\nResponses\n\nWe responded to all US requests, as well as domesticated foreign requests, as required by law.\n\n...\n\nThis Transparency Report detailed the number of legal requests from domestic and foreign governmental entities received in 2025, as well as the number of requests we responded to."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3a07adf87e65553b31656596bba5fd50"
+ }
+}

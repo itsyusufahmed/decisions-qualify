@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "DataGrail",
+  "website": "https://datagrail.io",
+  "band": "rich"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "DataGrail",
+   "website": "https://datagrail.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.86,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.05869820490630511
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.022074922371212925
+   }
+  },
+  "usage": {
+   "input_tokens": 5293,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/datagrail",
+    "title": "DataGrail careers: 5 open roles, 100% remote, pay from $130k",
+    "excerpts": [
+     "3. DataGrail\nDataGrail\n\nDataGrail careers\n\nOfficial careers page: job-boards.greenhouse.io/datagrail ↗\nDataGrail is hiring: 5 open roles as of November 21, 2026, all remote, 75% of them senior level. Posted pay runs $130k–$175k. The roles ask most for Python, Ruby and React.\n5 open roles · updated 21 Nov 2026\nMarketing & growth 2 open\nSenior Demand Generation Manager Remote Senior Product Marketing Manager Remote\nSoftware engineering 1 open\nStaff Software Engineer Remote\nCustomer success & support 1 open\nSenior Customer Success Manager Remote\nMore open roles\nIT & Business Systems Administrator Remote\nMarketing & growth 2 Software engineering 1 Customer success & support 1\n\n...\n\n* Senior Product Marketing Manager Remote Let landed apply\n10 free applications · no card\nOpen roles 5\nRemote 100%\nHeadcount 74\nFounded 2018\nUpdated 21 Nov 2026 Pay $130k–$175k\nDataGrail provides an AI-powered data privacy platform that automates privacy programs for businesses.\nNewest roles · 5 open\nMarketing & growth 2 Software engineering 1 Customer success & support 1\n\n...\n\n* Senior Product Marketing Manager Remote\nSee which fit you 10 free applications · No card\nDataGrail provides an AI-powered data privacy platform that automates privacy programs for businesses.\ndatagrail.io LinkedIn X\nDataGrail is in Compliance automation Legal and compliance\nOpen roles\n5\nFounded\n2018\nHeadcount\n74\nRemote roles\n100%\nOpen roles Remote jobs Salary FAQ\n5 open\n\nOpen roles at DataGrail\n\nChecked on DataGrail’s careers page Nov 21, 2026\nDataGrail Staff Software Engineer DataGrail Remote - United States Staff Software Engineer Remote - United States $205k–$240k 5d ago DataGrail IT & Business Systems Administrator DataGrail Remote - United States IT & Business Systems Administrator Remote - United States $130k–$175k 10w ago DataGrail Senior Customer Success Manager DataGrail Remote - United States Senior Customer Success Manager Remote - United States $120k–$140k 11w ago DataGrail Senior Demand Generation Manager DataGrail Remote - United States Senior Demand Generation Manager Remote - United States $140k–$165k 12w ago DataGrail Senior Product Marketing Manager DataGrail Remote - United States Senior Product Marketing Manager Remote - United States $150k–$170k 18w ago\n1\nApply to DataGrail with landed\nDataGrail hires through Greenhouse .landed applies on DataGrail’s own Greenhouse form, with your résumé tailored and every question answered for the role.\n1. 1 Add your résumé and the roles you want\n2. 2 landed picks the DataGrail roles that fit you\n3. 3 It applies on Greenhouse. Review each one first if you like\nStart free: 10 applications How landed applies on Greenhouse\n100% remote\n\nDataGrail remote jobs\n\n100% of DataGrail’s open roles are remote. These are the remote roles open now, read from DataGrail’s own careers page.\n\n...\n\nFrequently asked\n\nIs DataGrail hiring right now?\nYes. DataGrail has 5 open roles live on its own careers page today, and the list above refreshes daily. Does DataGrail hire remote?\nAbout 5 of DataGrail’s 5 open roles (100%) are remote. The rest are based in its offices, including San Francisco, US. Does DataGrail hire freshers?\nNot right now: none of DataGrail’s 5 open roles is marked entry level or internship. landed checks its careers page every day and can apply the day one opens. What does DataGrail pay?\nAcross the DataGrail postings that list pay, the middle of the range runs $130k–$175k. How do I apply to DataGrail?\nDataGrail takes applications on Greenhouse. Every role above links to DataGrail’s own application."
+    ]
+   },
+   {
+    "url": "https://firmhistory.com/company/datagrail/",
+    "title": "DataGrail: technology history, hiring, team and filings",
+    "excerpts": [
+     "Companies › DataGrail\nD\n\nDataGrail\n\n≈ 130 employees estimated from hiring · 51–200 people\nIn its own words: \"Powered by Vera—the complete privacy AI agent, and an unrivaled 2,500+ integrations— DataGrail solves complex privacy challenges that others can’t.\" (its homepage)\n* Website datagrail.io\n* Founded 2018 (Wikidata)\n* Headquarters San Francisco, CA (Wikidata)\n* Wikidata item Q118390931 , matched by its official website, datagrail.io\n* Tracked since October 20, 2026\n* Jobs: its Greenhouse board\n* Homepage today: our own read\n* Team: its own page\n* Identity: Wikidata\nDataGrail has 5 open jobs on its Greenhouse board, 5 of them in the US and 1 in engineering. We have read 1 capture of its homepage, from 2026 to 2026: 21 technologies in the newest, 21 technologies in all.\n* Open jobs 5\n* In the US 5\n* Engineering 1\n* Technologies now 21\n* Switches 0\n* People named 5\nAt a glance Technology Hiring Team Its size Like it Jobs\nEach dimension\n\nIn one sentence each\n\n...\n\nCaptures read\n\n* Year | Captured | Source | What it showed\n* 2026 | November 23, 2026 | our read of datagrail.io | 26 technologies | How to read this\nA technology is what the open webappanalyzer signatures detect in the page as captured: its headers, scripts and markup. A tool loaded only after the page runs its scripts is not seen, so “no longer seen” means the newest capture did not show it, not that the company stopped using it. A switch is dated between the last capture showing the old tool and the first showing the new: the move happened somewhere in that span.\n\nHiring by month\n\nAs of November 23, 2026\nOpen now, by role: software engineers 1, marketing staff 1, customer success and support staff 1.\njobs posted that month jobs open at the month’s last read before we first read the board: only jobs still open then Every month, in numbers\n* Month | Posted | Closed | Open\n* November 2026 | 1 | 0 | 5\n* September 2026 | 2 | 0 | —\n* August 2026 | 1 | 0 | —\n* July 2026 | 1 | 0 | —\nPosted counts each job once, in the month its board dates it, from the day we first saw it; closed, the jobs that left the board that month; open, the jobs on it at the month’s last read. We first read its board on October 20, 2026: before then, a month counts only the jobs still open that day.\n\nTeam\n\n* Name | Role | Source\n* Daniel Barber | CEO & Co-Founder | the company’s page\n* Eric Brinkman | Chief Product Officer | the company’s page\n* Amy Reagan Hollo | VP Operations | the company’s page\n* Jordan Tucker | VP Sales | the company’s page\n* Cathy Polinsky | Board Member | the company’s page\nLeaders first. Named in the business role the company’s own page, or the person’s own SEC filings as an officer or director, give them.\nSize\n\n...\n\nHiring now\n\n* Job | Team | Where | Posted\n* Staff Software Engineer | Engineering | Remote - United States (remote) | Nov 2026\n* IT & Business Systems Administrator | Security & IT | Remote - United States (remote) | Sep 2026\n* Senior Customer Success Manager | Customer Success | Remote - United States (remote) | Sep 2026\n* Senior Demand Generation Manager | Marketing | Remote - United States (remote) | Aug 2026\n* Senior Product Marketing Manager | Marketing | Remote - United States (remote) | Jul 2026\nFrom its board .\nJobs are read from the company’s own public job board; technologies are what we detect in captures of its homepage (Common Crawl’s, and our own read), never a copy of the page; people are named in the business role their company’s own pages or SEC filings give them."
+    ]
+   },
+   {
+    "url": "https://jobr.pro/company/1340687312/datagrail",
+    "title": "DataGrail Careers: Jobs & Open Positions (2026) | Jobr",
+    "excerpts": [
+     "Open roles (4)\n\nUS roles only: 4 · All: 4\nStaff Software Engineer Remote - United States · 5 days ago 🏡 Remote View role IT & Business Systems Manager Remote - United States · 2 months ago 🏡 Remote View role Customer Success Manager Remote - United States · 2 months ago 🏡 Remote View role Senior Demand Generation Manager Remote - United States · 2 months ago 🏡 Remote View role\n\nPast positions (2)\n\nTechnical Success Engineer Remote - United States · 2 months ago 🏡 Remote View role Mid Market Account Executive Remote - United States · 2 months ago 🏡 Remote View role\n\nSimilar companies hiring now"
+    ]
+   },
+   {
+    "url": "https://remoteroles.so/companies/datagrail",
+    "title": "DataGrail Jobs | remoteroles",
+    "excerpts": [
+     "Opportunity Remote work from LinkedIn, X, Reddit and Upwork, in one list . Find me work ×\nCompanies › DataGrail\n\nDataGrail jobs\n\ndatagrail.io · 5 live roles · 5 remote · 5 with stated pay\nDataGrail has 5 roles open, including customer success and demand generation.\n5 can be done remotely.\nAcross the 9 postings we have tracked, DataGrail hires most often for account executive, systems administration and product marketing. That works out to roughly one new role every 1 weeks.\n\nAt a glance\n\nRoles Customer Success · Demand Generation · Engineering Leadership · Product Marketing · Systems Administration\nRemote 5 of 5 (100%)\nStated pay 5 of 5 · $140,000–$180,000\nPosted 1 in the last 30 days\nVerified Nov 22, 2026\nCareers DataGrail on Greenhouse\n\n5 open roles\n\nNewest first All jobs →\n\nMarketing · 2\n\nSenior Demand Generation Manager Remote · US · Demand Generation $140,000–$165,000 added 2mo ago Senior Product Marketing Manager Remote · US · Product Marketing $150,000–$170,000 added 3mo ago\n\nSales · 1\n\n...\n\nLevels\n\nSenior 4\nMid 1\n\nHiring history\n\nAccount Executive 2 postings · last Sep 28, 2026\nSystems Administration 1 posting · open now\nProduct Marketing 1 posting · open now\nProduct Management 1 posting · last Oct 15, 2026\nOther 1 posting · last Oct 29, 2026\nEngineering Leadership 1 posting · open now\nDemand Generation 1 posting · open now\nCustomer Success 1 posting · open now"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/10061537/staff-software-engineer-datagrail",
+    "title": "Staff Software Engineer at DataGrail, $205,000–240,000 a year | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › DataGrail › Staff Software Engineer\n\nStaff Software Engineer\n\nDataGrail · United States · Remote · Full-time · Staff, 8–12 years · Listed 1 day ago\nApply now\n\nAbout this role\n\nThe Opportunity:\n\nData privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovation. DataGrail has launched the first agentic privacy platform, and we're entering a pivotal phase of growth as we scale toward the next stage of the business.\nAs a Staff Software Engineer, you'll be the technical lead for our Consent product, which shapes how people experience privacy on our customers' websites and apps.\n\n...\n\nWhat You'll Do:\n\n- Serve as technical advisor and architect for the Consent platform, setting the long-term vision and reviewing significant design decisions across runtime, ingestion, analytics, web and mobile SDKs, supply-chain controls, and regulatory frameworks like Google CMP and IAB TCF.\n- Set the architectural bar for how DataGrail exposes its platform to AI agents, from external tools like Claude, Codex, and Cursor to our own internal agents, owning authentication and authorization, agent-facing tool patterns, safety annotations, observability, and rollback paths.\n\n...\n\n- Clear written and verbal communication in a remote environment, including flagging cross-team risks early and driving issues to resolution.\n\nBonus Points\n\n- Familiarity with consent management, cookies and tracking technologies, or privacy regulations such as GDPR, CCPA, and CPRA.\n- Experience building LLM-powered product features.\n- Familiarity with GitHub Actions and Terraform.\n- Experience with Python or similar languages.\n\nWhat Success Looks Like\n\n...\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\nSalary $205,000–$240,000 Remote software engineer pay\nLocation United States\nWork model Remote\nExperience Staff, 8–12 years\nRole type Full-time\nListed Nov 16, 2026\n\nGet alerts for jobs like this\n\n* Software engineering full-time job alerts at startups in the US\n* Remote full-time job alerts at startups\n* Remote software engineering full-time job alerts\n* Software engineering full-time job alerts at AI and machine learning companies\nEmail me similar jobs"
+    ]
+   },
+   {
+    "url": "https://lvl100.careers/jobs/staff-software-engineer-datagrail-e523fbcc-183c-4897-ae9c-e21ca1c3fae8",
+    "title": "Staff Software Engineer at DataGrail | lvl100",
+    "excerpts": [
+     "lvl100 Sign in\nDataGrail\n\nStaff Software Engineer\n\n* Remote - United States · Remote\n* Full-time\n* Posted Nov 16, 2026\nApply on employer site\n\nSkills\n\n* AWS\n* CI/CD\n* Communication\n* JavaScript\n* PostgreSQL\n* React\n* Ruby\n* TypeScript\n* Customer Success\n* Git\n* Large Language Models\n* Python\n* Terraform\n\nJob description\n\nThe Opportunity:\nData privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovation.\n\n...\n\nThis is a chance to show what AI-native engineering looks like at a company where getting trust and privacy right is the product.\n\nWhat You'll Do:\n\n• Serve as technical advisor and architect for the Consent platform, setting the long-term vision and reviewing significant design decisions across runtime, ingestion, analytics, web and mobile SDKs, supply-chain controls, and regulatory frameworks like Google CMP and IAB TCF."
+    ]
+   },
+   {
+    "url": "https://roles.directory/jobs/bfc3f8b3-1e95-d725-a4c2-3a24fb75adda?from=%2Fcompanies%2Fdatagrail",
+    "title": "Staff Software Engineer at DataGrail | Roles Directory",
+    "excerpts": [
+     "roles . directory\nTop 100 Browse roles Companies\nBack to results\n\nStaff Software Engineer\n\nD\nDataGrail\nFunding stage Series C\nTeam size 51–200 employees\nLocation Remote - United States\nWorkplace Remote\nEmployment Not specified\nJob function Software Engineering\nPosted November 16, 2026\nApply on company site\n\nAbout the role\n\nThe Opportunity:\n\nData privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovation.\n\n...\n\nWhat You'll Do:\n\n* Serve as technical advisor and architect for the Consent platform, setting the long-term vision and reviewing significant design decisions across runtime, ingestion, analytics, web and mobile SDKs, supply-chain controls, and regulatory frameworks like Google CMP and IAB TCF.\n* Set the architectural bar for how DataGrail exposes its platform to AI agents, from external tools like Claude, Codex, and Cursor to our own internal agents, owning authentication and authorization, agent-facing tool patterns, safety annotations, observability, and rollback paths.\n\n...\n\n* Clear written and verbal communication in a remote environment, including flagging cross-team risks early and driving issues to resolution.\n\nBonus Points\n\n* Familiarity with consent management, cookies and tracking technologies, or privacy regulations such as GDPR, CCPA, and CPRA.\n* Experience building LLM-powered product features.\n* Familiarity with GitHub Actions and Terraform.\n* Experience with Python or similar languages.\n\nWhat Success Looks Like"
+    ]
+   },
+   {
+    "url": "https://hiddenjobs.dev/company/datagrail/jobs/senior-customer-success-manager-9286938f/",
+    "title": "Senior Customer Success Manager | Hidden Jobs",
+    "excerpts": [
+     "Hidden Jobs\nLog In\nAffiliates MCP Set alerts\n← Back to jobs\nOpen application link\nRemote job\n\nSenior Customer Success Manager\n\ndatagrail\nSupport Full-time Permanent United States\n\nJob details\n\n$150,000—$180,000 Salary\nUnited States Eligibility\nSenior Experience\nFull-time Employment\n\nAbout this role\n\nRole overview\nHelp organizations build lasting value from privacy operations software, from initial onboarding through adoption, retention, and growth. As a strategic customer partner, you will coordinate implementations, guide stakeholders through privacy workflows, identify risks early, and bring customer feedback to teams shaping the product and service experience.\nResponsibilities\n\n...\n\n- Experience working with privacy platforms or with privacy, security, legal, or compliance teams. - Familiarity with SaaS implementation workflows and customers in fast-moving or highly regulated environments.\nBenefits and work setup\nThe listing describes a remote-first setup and an OTE range of $150,000–$180,000. Listed benefits include equity, health, dental and vision coverage, a 401(k) savings plan, parental leave, wellness benefits, flexible time off, paid holidays, and a work-from-home stipend.\n\nSkills detected in the listing\n\nStakeholder Management GDPR CCPA\nDetected Oct 19, 2026\nLast verified Nov 24, 2026\n\nSimilar Jobs"
+    ]
+   },
+   {
+    "url": "https://newhopeadvocacy.org/jobs/opportunity/enterprise-account-executive-2",
+    "title": "Enterprise Account Executive - DataGrail | New Hope Advocacy",
+    "excerpts": [
+     "▶ Catch up on past sessions\n1. Home\n2. US Government & Partner Jobs\n3. Enterprise Account Executive\n\nEnterprise Account Executive\n\nDataGrail USA Posted Aug 24, 2026\nApply on Official Site\n\nPosition Description\n\nThe Opportunity:\n\nData privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovation.\n\n...\n\nDataGrail provides equal opportunities for everyone that works for us and everyone that applies to join our team, without regard to sex or gender, gender identity, gender expression, age, race, religious creed, color, national origin, ancestry, pregnancy, physical or mental disability, medical condition, genetic information, marital status, sexual orientation, any service, past, present, or future, in the uniformed services of the United States (military or veteran status), or any other consideration protected by federal, state, or local law. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\nSourced via Jobicy (US Partner)\nProceed to Application\n\nJob Overview\n\n* Employment Type full-time\n* Work Arrangement remote\n* Location USA\n* Category Technology / Management\n\nRelated Opportunities"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/2146857442/senior-product-marketing-manager-datagrail",
+    "title": "Senior Product Marketing Manager at DataGrail, $150,000–170,000 a year | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › DataGrail › Senior Product Marketing Manager\n\nSenior Product Marketing Manager\n\nDataGrail · United States · Remote · Full-time · Mid level, 2–5 years · Listed 4 months ago\nApply now\n\nAbout this role\n\nThe Opportunity:\n\nData privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovation.\n\n...\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\nSalary $150,000–$170,000 Remote marketing pay\nLocation United States\nWork model Remote\nExperience Mid level, 2–5 years\nRole type Full-time\nListed Jul 17, 2026\n\nGet alerts for jobs like this"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0f7e7a4642290e31cda3f527f7e4e30e"
+ }
+}

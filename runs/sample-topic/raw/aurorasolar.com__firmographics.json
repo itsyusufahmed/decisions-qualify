@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Aurora Solar",
+  "website": "https://aurorasolar.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aurora Solar",
+   "website": "https://aurorasolar.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:26-05:00",
+ "http_status": 200,
+ "latency_s": 0.961,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9944679222036652,
+     "canada": 0.002036063072094173,
+     "united_kingdom": 0.000234173257595238,
+     "germany": 0.00010973721368649996,
+     "france": 0.00010397045374447074,
+     "netherlands": 0.00013068480097932407,
+     "israel": 0.0004059762346578981,
+     "india": 0.00013101211662307785,
+     "australia": 0.00010451862867472917,
+     "singapore": 6.914280488292448e-05,
+     "other": 0.0007017467261472488,
+     "unknown": 0.0015050524872489994
+    },
+    "confidence": 0.9939650060403621
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.002739683781258512,
+     "51_200": 0.15745469811824012,
+     "201_1000": 0.7453386190549908,
+     "1001_plus": 0.002189902086444945,
+     "unknown": 0.09227709695906557
+    },
+    "confidence": 0.6816732738187383
+   }
+  },
+  "usage": {
+   "input_tokens": 2898,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/aurora-solar",
+    "title": "Aurora Solar | LinkedIn",
+    "excerpts": [
+     "San Francisco, California 49,674 followers\n\nThe best solar companies are powered by Aurora\n\nSee jobs Follow\n* View all 302 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\n...\n\nWebsite https://aurorasolar.com/?utm_campaign=homepage&utm_medium=social&utm_source=linkedin\nExternal link for Aurora Solar\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters San Francisco, California\nType Privately Held\nFounded 2013\nSpecialties Solar PV Design, Cloud Computing, Enterprise Saas, Solar Sales, Solar Design Customizations, Solar PV Performance Modeling, Solar Software, Solar Engineering, Solar Financial Analysis, and Solar Project Design Automation\n\nProducts\n\n### HelioScope The #1 sales & design software for commercial and industrial solar, HelioScope is a web-based sales and design tool for solar professionals with the power to completely reshape your proposal generation process."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/3610169",
+    "title": "Aurora Solar | LinkedIn",
+    "excerpts": [
+     "The best solar companies are powered by Aurora\n\nSee jobs Follow\n* View all 302 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\n...\n\nFrom its robust 3D design engine and bankable energy yield simulator to its detailed financial calculator and drag-and-drop proposal editor, HelioScope makes responding to customer requests fast, easy, and bankable."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/aurora-solar/employees",
+    "title": "Aurora Solar Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "has approximately239 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.Aurora Solar’s total headcount has declined62.7% from 641 employees in 2023 to 239 in 2026.\n\n...\n\nIs Aurora Solar hiring right now?\n\nYes, Aurora Solar isactively hiring. Aurora Solar had35 active job postings in 2026, a 141.5% increase from 2025— see job openings & hiring trends .\n\nAbout Aurora Solar’s Workforce\n\nAurora Solar, Inc. is an Information Technology Services company that employs 239 people worldwide as of June 2026. It is the 7th-largest by headcount among its peers . Founded in 1981, the company is headquartered in San Francisco, California .\nAurora Solar's workforce has declined 62.7% from 2023 to 2026, down 20.9% year over year in 2026. It fell to a low of 239 in 2026 Q2 before recovering. Its workforce is concentrated most in North America ( 84.9% ), followed by Southeast Asia ( 4.4% ) and South Asia ( 3.9% )."
+    ]
+   },
+   {
+    "url": "https://aurorasolar.com/news/aurora-solar-expands-beyond-solar/",
+    "title": "Aurora Solar Expands Beyond Solar, Adds Home Electrification, More Flexible Financing, and a Growing International Footprint  | Aurora Solar",
+    "excerpts": [
+     "* 3 min read\n\nAurora Solar Expands Beyond Solar, Adds Home Electrification, More Flexible Financing, and a Growing International Footprint\n\nNews Main\nShare\n* Facebook\n* Twitter\n* LinkedIn\n\n...\n\n22, 2026 – Aurora Solar today announced platform updates across the U.S., U.K., and Europe, reaching beyond solar + storage and into the electrified home. The 2026 Aurora Solar Snapshot found that 71% of U.S. homeowners are interested in solar. These advances help turn that interest into action, giving installers and homeowners flexible financing, accurate proposals, a low-pressure way to buy, and insight into the potential for an electrified home.\n\n...\n\nEmbedded Leads builds on that technology to deliver installers a lead capture tool they can plug into their own website to create intent and convert more of their web visitors into customers.\n\n...\n\nAvailable globally.\n* HelioScope storage for C&I installers: Peak-shaving modeling is now available for C&I installers, and storage now sits alongside design and financing in one platform."
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/aurora-solar-5040426",
+    "title": "Aurora Solar Overview, Revenue & Tech Stack | ContactOut",
+    "excerpts": [
+     "We help power thousands of solar projects every week towards our goal of making solar accessible for everyone.\nDownload Aurora Solar Employee Directory\nGet Aurora Solar Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 296 Employees Found San Francisco, United States Founded 2013 35518 Similar Companies\n296 Employees Found\n94% Email Coverage\n\n...\n\nCompany Overview Email Format Employees Technology Stack Buying Signals Headcount Decision Makers News\n\nAurora Solar Email Format\n\nThe widely used Aurora Solar email format is {first_initial}{last}@aurorasolar.com (e.g.\n\n...\n\nFounded 2013 2013\nEmployees\n201-500 employees [View all View all Aurora Solar employees](#)\nHQ\n220 Montgomery St, San Francisco, California, 94104, US 220 Montgomery St, San Francisco, California, 94104, US\nWebsite\n[aurorasolar.com/?utm\\_campaign=homepage&utm\\_medium=social&utm\\_source=linkedin](https://aurorasolar.com/?utm_campaign=homepage&utm_medium=social&utm_source=linkedin)"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/aurora-solar",
+    "title": "Aurora Solar | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nAurora Solar logo\n\nAurora Solar\n\n209 people · 12 jobs\nFollow\nAurora Solar is a fast growing technology company that builds software solutions for distributed solar and storage. To date, over 6 million solar projects have been designed in Aurora globally.\nIndustries\nSustainability\nHeadquarters\nSan Francisco, United States\nEmployees\n51-200\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nCH\nHiring!\nChristopher Hopper\nCo-founder & Executive Chairman 15\nCH\nChristopher Hopper\nCollapse\nHiring\nDirector, Product Management\nVacant position 0\nHiring\nSenior Software Engineer, Backend\nVacant position 0\nHiring\nSenior Software Engineer/developer, Frontend\nVacant position 0\nHiring\nSoftware Engineer/developer, Full Stack\nVacant position 0\nHiring\nDirector, Product Management\nVacant position 0\nHiring"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aurora-solar",
+    "title": "Aurora Solar - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "View all 5 rounds ## Key People\n* Photo of Christopher Hopper\nChristopher Hopper: Co-Founder and CEO\nPast Role: Bboxx, Founding Member\n* Photo of Katherine Burk\nKatherine Burk: Senior Product Marketing Manager ## Details\nLegal Name Aurora Solar Inc. Also Known As Aurora Operating Status Active Company Type For-profit Founders Christopher Hopper , Samuel Adeyemo\nAbout the Company\nAurora Solar develops solar industry software. It develops cloud-based software, that enables solar PV engineering design, provides workflow management functionality, and facilitates sales and customer acquisition for solar installers and financiers.\n\n...\n\nShow\nLyra Logo\nLyra Subsidiary\nFolsom Labs Logo\nFolsom Labs Subsidiary Frequently Asked Questions\nWhere is Aurora Solar 's headquarters? Aurora Solar is located in San Francisco , California , United States . Who invested in Aurora Solar ? Aurora Solar has 10 investors including Emerson Collective and Energize Capital ."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/aurora-solar",
+    "title": "Aurora Solar - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Aurora Solar serves the solar energy industry, offering tools for sales teams and installers. It was founded in 2013 and is based in San Francisco, California.\n\nHeadquarters Location\n\nSan Francisco, California, 94120,\nUnited States\nLoading...\n\nESPs containing Aurora Solar\n\nThe ESP matrix leverages data and analyst insight to identify and rank leading companies in a given technology landscape.\nPre-construction solar design & simulation software\nIndustrials / Energy Tech\n\n...\n\nhaving a negative experience with a solar professional has climbed from 20.2% in Q2 2025 to 37.5% in Q2 2026, the most recent survey.\n\n...\n\nLearn more by requesting a demo\n\nAurora Solar Frequently Asked Questions (FAQ)\n\n* When was Aurora Solar founded?\nAurora Solar was founded in 2013.\n* Where is Aurora Solar's headquarters?"
+    ]
+   },
+   {
+    "url": "https://www.solarpowerworldonline.com/2026/09/aurora-solar-updates-services-expands-to-uk/",
+    "title": "Aurora Solar updates services, expands to UK",
+    "excerpts": [
+     "Solar Power World\n \n\nAurora Solar updates services, expands to UK\n\nBy Billy Ludt | September 22, 2026\n   Share\nResidential solar design and financing company Aurora Solar has updated its services in the United States and is expanding to the United Kingdom.\n“In the U.S., the industry just went through one of its toughest stretches in recent history, and in the U.K. and Europe, the industry is rapidly evolving. That’s why our answer is to build more, not less, for the renewable energy community,” said Charlie Herche, CEO at Aurora Solar. “We’re investing across the whole Aurora Solar platform: home electrification, new financing, sharper drone design and Aurora for the U.K."
+    ]
+   },
+   {
+    "url": "https://aurorasolar.com/news/aurora-solar-announces-expansion-of-operations-in-canada/",
+    "title": "Aurora Solar Announces Expansion of Operations in Canada | Aurora Solar",
+    "excerpts": [
+     "February 16, 2023 – SAN FRANCISCO – Aurora Solar , a cloud-based platform creating a future of solar for all by powering industry professionals to make solar simple and predictable, today announced it incorporated in Ontario with dedicated Engineering, Product, and Design teams to help scale the company to its next phase of growth. Valued at over $4 billion with more than $500 million in funding, Aurora Solar’s team of 500 and growing is proud to power upwards of 100,000 solar projects every week, with 90 percent of the top 100 US residential solar installers counting on Aurora’s AI-powered software to help meet the rapid demand for solar energy.\n“We are thrilled to announce Aurora’s incorporation in Canada,” said Chris Hopper, co-founder and CEO, Aurora Solar.\n\n...\n\n“Aurora Solar’s Canadian launch marks a long-term investment in Canada, offering remote-first flexibility, and a collaborative"
+    ]
+   }
+  ],
+  "decision_id": "decisions_8d974bfa4e9a30fa8eaedbe93ba8baa5"
+ }
+}

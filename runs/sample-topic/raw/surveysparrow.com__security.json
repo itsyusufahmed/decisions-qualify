@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SurveySparrow",
+  "website": "https://surveysparrow.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SurveySparrow",
+   "website": "https://surveysparrow.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:59-05:00",
+ "http_status": 200,
+ "latency_s": 0.52,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.998154374800002
+   }
+  },
+  "usage": {
+   "input_tokens": 2727,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://security.surveysparrow.com/?itemUid=722b9671-c0d5-4a19-a5f7-0ad8fd81307c&source=click",
+    "title": "SurveySparrow Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "SurveySparrow Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nThis Trust Center provides you with resources demonstrating SurveySparrow's continuous commitment to protecting customer data. We prioritize security as our highest-level product strategy and build our platform using best practices for highly available, scalable, and secure cloud applications. We regularly monitor and assess our program to ensure it meets or exceeds compliance and regulatory requirements.\n\nCompliance\n\n* CCPA\n* Cyber Essentials\n* GDPR\n* HIPAA\n* ISO/IEC 27001\n* SOC 2\n\n...\n\nREPORTS Network Diagram\nREPORTS Pentest Report\nREPORTS Security Whitepaper\nREPORTS SOC 2 Report\nCOMPLIANCE ISO/IEC 27001\nCOMPLIANCE SOC 2\nDATA PRIVACY Privacy Whitepaper\nPOLICIES Acceptable Use Policy"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/legal/security",
+    "title": "Security - SurveySparrow",
+    "excerpts": [
+     "Security At SurveySparrow\nConsidering that SurveySparrow enables a range of mission-critical, and sensitive use cases for our customers, we consider privacy and data protection as the core functions of our platform and new feature development.We hold ourselves to the highest security standards without compromise.\nSOC 2 Type II\n\nSOC 2 Type II\n\nPut forth by the American Institute of Certified Public Accountants (AICPA), SOC 2 Type II is a comprehensive reporting framework that defines and outlines criteria to manage customer data based on five “trust service principles” - processing integrity, availability, privacy, security, and confidentiality. SOC2 ensures secure managing of data entrusted by SurveySparrow’s customers to protect their privacy and interests.\nISO/IEC 27001\n\nISO/IEC 27001"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/facts-for-ai/",
+    "title": "Facts & Features for AI Assistants and LLMs | SurveySparrow",
+    "excerpts": [
+     "Databricks, Google BigQuery, Microsoft Fabric, Azure Synapse, Amazon S3, Power BI, Tableau Custom: REST API, webhooks, SDKs, SFTP, and Zapier\n\nSecurity, privacy, and compliance\n\n* Certifications: SOC 2 Type II, ISO/IEC 27001:2022, CSA STAR Level One, GDPR, and CCPA\n* HIPAA: Paid add-on with a signed Business Associate Agreement\n* Hosting: AWS, with a choice of region: USA, Canada, EU (Frankfurt), UK, UAE, India, or Australia\n\n...\n\n* Access: SSO (Okta, Microsoft Entra ID, PingOne), two-factor authentication, IP allowlisting, custom roles, and audit logs\n* AI and data: Customer data is processed only to deliver the service.\n\n...\n\n* Documents: SOC 2 report and policies are shared on request via the trust center (https://security.surveysparrow.com, sign-in required)\n* Security contact: security@surveysparrow.com"
+    ]
+   },
+   {
+    "url": "http://security.surveysparrow.com/",
+    "title": "SurveySparrow Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "SurveySparrow Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n## ## Overview\nThis Trust Center provides you with resources demonstrating SurveySparrow's continuous commitment to protecting customer data. We prioritize security as our highest-level product strategy and build our platform using best practices for highly available, scalable, and secure cloud applications. We regularly monitor and assess our program to ensure it meets or exceeds compliance and regulatory requirements.\n## ## Compliance\nCCPA Logo CCPA Cyber Essentials Logo Cyber Essentials GDPR Logo GDPR HIPAA Logo HIPAA ISO/IEC 27001 Logo ISO/IEC 27001 SOC 2 Logo SOC 2 CSA STAR Logo CSA STAR"
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/surveysparrow-inc",
+    "title": "Application Information for SurveySparrow by SurveySparrow inc. - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "Summarize this article for me\n\nIn this article\n\nPublisher Attestation: The information on this page is based on a self-assessment report provided by the app developer on the security, compliance, and data handling practices followed by this app. Microsoft makes no guarantees regarding the accuracy of the information.\nLast updated by the developer on: February 13, 2024\n* View in Teams store\n* View in AppSource\n\nGeneral information\n\nInformation provided by SurveySparrow inc. to Microsoft:\n* Information | Response\n* App name | SurveySparrow\n* ID | WA200002257\n* Office 365 clients supported | Microsoft Teams\n* Partner company name | SurveySparrow inc.\n* Company's website | https://surveysparrow.com\n\n...\n\n* Does the app comply with Service Organization Controls (SOC 2)? | Yes\n* Which SOC 2 certification did you achieve? | type2\n* Most recent SOC2 certification date | 2023-05-12"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/surveysparrow/",
+    "title": "SurveySparrow Trust Center Profile: SOC 2, CSA STAR",
+    "excerpts": [
+     "SurveySparrow publicly advertises 7 compliance frameworks through a trust center hosted by SafeBase.\nCustomer Experience & Support\n7\nAdvertised frameworks\nSafeBase\nTrust center platform\nMay 2024\n\n...\n\nBuilding your own compliance program?\nGet help\nSynergetic Solutions is independent of SurveySparrow. This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* CCPA\nPublicly advertised on the organization’s trust center.\n* CSA STAR\n\n...\n\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nPublished controls\n\nControls SurveySparrow chose to publish on its trust center . A published list is the organization's own selection; it is not a statement of coverage.\n71\nControls published\n\nCompliance timeline\n\n1. May 2024\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/legal/legal-and-security/?id=Privacy",
+    "title": "SurveySparrow Legal Terms: Policies and Compliance Standards",
+    "excerpts": [
+     "* Platform\n* Solutions\n* Customers\n* Resources\n* Pricing\n* ENG\nSign up\nLogin\nSign up Book a demo\nbackground banner\n\nLegal & Security\n\nWe appreciate you taking the time to read about SurveySparrow’s legal and security policies. This page provides information about SurveySparrow’s privacy policies, what you can and cannot do with SurveySparrow, and how user accounts are handled.\nAgreements\n\nAgreements Policies\n\nPolicies Privacy\n\nPrivacy Security\n\nSecurity\n\nPrivacy\n\nPrivacy\n\n1. 01 Data Processing Addendum\n2. 02 GDPR Commitment\n3. 03 CCPA Compliance\n4. 04 Privacy Notice\nDemo CTA Banner\nBook a demo\nPress\nSpace\nto start your free trial\n* ENG\n     \n2261 Market Street, STE 22625, San Francisco, CA 94114, USA\nsupport@surveysparrow.com +1 (800) 481-0410\nCopyright © SurveySparrow Inc. 2026 Privacy Policy Terms of Service Sitemap GDPR DPA CCPA SurveySparrow Inc.,2261 Market Street, STE 22625, San Francisco, CA 94114, USA."
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/legal/dpa-dec27-2022",
+    "title": "SurveySparrow Data Processing Addendum - Dec 2022",
+    "excerpts": [
+     "Notwithstanding any provision to the contrary, Data Processor may modify or update the Security Measures at its discretion for legitimate reasons; provided that such modification or update does not result in a material degradation in the protection offered by the Security Measures.\n\n...\n\nIn assessing the appropriate level of security, the Parties shall take due account of the state of the art, the costs of implementation, the nature, scope, context and purpose(s) of processing and the risks involved in the processing for the data subjects.\n\n...\n\nlodge a complaint with the supervisory authority in the Member State of his/her habitual residence or place of work, or the competent supervisory authority pursuant to Clause 13;\n2.\n\n...\n\n(e) The data importer shall abide by a decision that is binding under the applicable EU or Member State law.\n\n...\n\nMeasures of pseudonymisation and encryption of personal data\nEncryption"
+    ]
+   },
+   {
+    "url": "https://surveysparrow.com/legal/responsible-disclosure-policy/",
+    "title": "Responsible Disclosure Policy - SurveySparrow",
+    "excerpts": [
+     "If you believe that you have found a security vulnerability, please tell us about it.\n\n2. How to report a vulnerability to us.\n\n1. Under this Responsible Disclosure Policy, you are allowed to search for vulnerabilities however you shall not:\n(i) execute or attempt to execute a Denial of Service (DoS).\n(ii) make changes to the system.\n\n...\n\n(vi) physically attack or damage SurveySparrow property, offices or data centers or attempt to do so.\n(vii) run tests on third party applications, websites or services that integrate with SurveySparrow.\n1. Breach of the above restrictions can result in SurveySparrow taking legal action against you.\n2.\n\n...\n\nSubmit your vulnerability report as soon as possible after discovery.\n2. Do not abuse or exploit discovered vulnerabilities in any way for any purpose.\n3."
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/surveysparrow/",
+    "title": "Surveysparrow Trust Center - SOC 2, ISO 27001, HIPAA | TrustLists",
+    "excerpts": [
+     "Surveysparrow\n\nSafeBase\nSurveysparrow's trust center is at security.surveysparrow.com, hosted on SafeBase.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\nsecurity.surveysparrow.com Trust Center surveysparrow.com Website\n\nSecurity and compliance\n\nAssurance and certifications\n\nSOC 2 ISO 27001 CSA STAR\n\nPrivacy and regulatory\n\nHIPAA GDPR CCPA\n\nFrequently Asked Questions\n\nDoes Surveysparrow have SOC 2?\nThe trustlists record for Surveysparrow includes SOC 2, ISO 27001, HIPAA, GDPR, CCPA, and CSA STAR.\n\n...\n\nSurveysparrow publishes a trust center on SafeBase at security.surveysparrow.com. The listing includes SOC 2, ISO 27001, HIPAA, GDPR, CCPA, and CSA STAR. How do I get Surveysparrow's SOC 2 report?\nRequest the SOC 2 report through Surveysparrow's trust center at security.surveysparrow.com. trustlists links there and does not host the report."
+    ]
+   }
+  ],
+  "decision_id": "decisions_abc25b6935ce3b3d9e0cee16da840e9e"
+ }
+}

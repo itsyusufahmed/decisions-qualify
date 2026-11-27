@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Authentic8",
+  "website": "https://authentic8.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Authentic8",
+   "website": "https://authentic8.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.477,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9916502575969389,
+     "canada": 0.0010188078584452667,
+     "united_kingdom": 0.0004856686318144455,
+     "germany": 0.00023635380116036908,
+     "france": 0.00020440656795958317,
+     "netherlands": 0.00029984905895027964,
+     "israel": 0.001727338106948135,
+     "india": 0.00018791258641465426,
+     "australia": 0.00016299152695029866,
+     "singapore": 0.0001520744052728546,
+     "other": 0.0014595043170987127,
+     "unknown": 0.0024148355420463056
+    },
+    "confidence": 0.9908911901057516
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0015947146004736262,
+     "51_200": 0.9614921098632473,
+     "201_1000": 0.0011719946149385953,
+     "1001_plus": 0.00046750331361184984,
+     "unknown": 0.03527367760772865
+    },
+    "confidence": 0.951865137329059
+   }
+  },
+  "usage": {
+   "input_tokens": 2747,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/authentic8",
+    "title": "Authentic8 | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nAuthentic8’s cover photo\n\nAuthentic8\n\nSoftware Development\n\nRedwood City, California 16,117 followers\n\nSilo Workspace is a fully isolated, multi-application investigation environment configured for your mission.\n\nSee jobs Follow\n* View all 124 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nAuthentic8 helps intelligence and security teams investigate the digital world without exposing who they are, where they are, or what they are working on.\n\n...\n\nWherever the trail leads, Authentic8 helps teams investigate at the source, protect the mission, and turn signals into verified intelligence.\nWebsite https://authentic8.com/\n\n...\n\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2010"
+    ]
+   },
+   {
+    "url": "https://www.authentic8.com/about",
+    "title": "About | Authentic8",
+    "excerpts": [
+     "We are proud to be part of the infrastructure that safeguards global business, national security, and local communities.\n\n750+\n\ncustomers\nacross the world’s leading government and commercial intelligence teams.\n\n32\n\nUS and international patents\nSilo’s proprietary software stack secures your investigations.\n\n4.8M\n\ninvestigative sessions\n\n...\n\nacross 180+ points of presence in 32+ countries — 100% owned and operated by Authentic8.\n\nTHE ROOTS OF AUTHENTIC8\n\nSilo was the first platform to deliver a secure, cloud-native browser and global network for isolating\n\n...\n\nToday, Silo is a fully centralized investigative platform, empowering organizations to engage directly without exposure in pursuit of critical intelligence."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/571385",
+    "title": "Authentic8 | LinkedIn",
+    "excerpts": [
+     "Silo Workspace is a fully isolated, multi-application investigation environment configured for your mission.\n\nSee jobs Follow\n* Discover all 124 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nAuthentic8 helps intelligence and security teams investigate the digital world without exposing who they are, where they are, or what they are working on.\n\n...\n\nWherever the trail leads, Authentic8 helps teams investigate at the source, protect the mission, and turn signals into verified intelligence.\nWebsite https://authentic8.com/\nExternal link for Authentic8\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2010\nSpecialties Browser Security, Internet Security, Browser Isolation, Threat Intel, managed attribution, OSINT Collection , Financial Fraud Investigation, Trust & Safety, Law Enforcement, Security Intelligence, Dark Web Research, Intelligence and Evidence Gathering, Fraud and Brand Misuse, Sensitive Online Research, Zero Trust Application Access, and Cyberthreat Intelligence"
+    ]
+   },
+   {
+    "url": "https://authentic8.com/",
+    "title": "Digital Investigations Platform | Authentic8 Silo",
+    "excerpts": [
+     "Grounded intelligence requires you to enter the threat space to ask questions, collect primary evidence, and gain context without exposing your mission.\n\n...\n\n### Stay fully protected\nInvestigate without risk. Nothing from the threat space can reach your systems. Silo Workspaces are fully isolated environments, each app running in its own secure container, separate from your network to shield you from malicious content or countermeasures. Silo Nexus AI animated logo mark\n\nReach conclusions faster\n\nLaunch Workspaces in seconds, configured for your mission.\n\n...\n\n* Build enforcement-ready evidence packages of screenshots, and other captured content organized by case and ready for legal action, marketplace takedown, and law enforcement referral\nLearn More"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/52264-81",
+    "title": "Authentic8 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Authentic8 Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2010\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 127\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Latest Deal Amount\n\n* $12M\n\n* Investors\n\n* 11\n\nAuthentic8 General Information\n\nDescription\n\nDeveloper of a virtual browser designed to eliminate cyber risks when using the web.\n\n...\n\nContact Information\n\nWebsite\n\nwww.authentic8.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 333 Twin Dolphin Drive\n* Suite 112\n* Redwood City, CA 94065\n* United States\n+1 (877)\n\n\n"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/authentic8-inc/395982058",
+    "title": "Authentic8 - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "search icon Search Log In Contact Sales Sign Up\nlogo for Authentic8\n\nAuthentic8\n\nSecurity Software · California, United States · 51-200 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n333 Twin Dolphin Dr Ste 112, Redwood Cit...\n\nPhone Number\n\n(877) 659-6535\n\nWebsite\n\nwww.authentic8.com\n\nRevenue\n\n$27.5 Million\n\nIndustry\n\nSecurity Software Software\n* About\n* Org Chart\n* Similar Companies ## About Authentic8\n\n...\n\nAuthentic8 has 51-200 employees What industry does Authentic8 belong to? Authentic8 is in the industry of: Security Software , Software What is Authentic8 competition?"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/authentic8",
+    "title": "Authentic8 company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nAuthentic8\nSave\n\nAuthentic8\n\nSave\nAuthentic8 is redefining how the browser is used with Silo, a secure browser in the cloud designed to insulate and isolate web data.\nHQ location\nRedwood City, United States\nWebsite\nauthentic8.com\nLaunch date\n2010\nEmployees\n51-200people\nJobs\nView job openings\nhttps://twitter.com/authentic8 https://www.facebook.com/authentic8 https://www.linkedin.com/company/authentic8/ https://apps.apple.com/app/id639788126\n\n...\n\nOverview Similar companies Patents (2)\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Dec 2010 | * Foundry\n* * Merus Capital | N/A | Seed\n* Aug 2017 | * ClearSky | N/A | Series B\n\n...\n\nAuthentic8 makes money through subscription fees for its Silo platform, which is tailored to meet the specific needs of its clients."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/authentic8",
+    "title": "Authentic8 - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "The company has a platform that allows for digital investigations and intelligence gathering across different web environments, as well as tools for controlling application access and isolating web links. Authentic8 serves sectors that require cybersecurity measures, including government agencies, financial institutions, and organizations involved in intelligence and evidence gathering. It was founded in 2010 and is based in Redwood City, California.\n\nHeadquarters Location\n\n333 Twin Dolphin Drive Suite 112\nRedwood City, California, 94065,\nUnited States\n877-659-6535\nLoading...\nLoading...\n\nExpert Collections containing Authentic8\n\n...\n\nAuthentic8 was founded in 2010.\n* Where is Authentic8's headquarters?\nAuthentic8's headquarters is located at 333 Twin Dolphin Drive, Redwood City.\n* What is Authentic8's latest funding round?"
+    ]
+   },
+   {
+    "url": "https://aworkado.co/companies/authentic8",
+    "title": "Authentic8: company profile, remote and hybrid jobs · Aworkado",
+    "excerpts": [
+     "Aworkado\nJobs\nCompanies Locations Advice\nAuthentic8\n\nAuthentic8\n\nSilo Workspace is a fully isolated, multi-application investigation environment configured for your mission.\nShare company\nOverview Jobs\n\nAbout Authentic8\n\nAuthentic8 helps intelligence and security teams investigate the digital world without exposing who they are, where they are, or what they are working on. Our AI-enabled digital investigations platform, Silo Workspace, gives government and commercial teams a secure, isolated environment to access the surface, deep, and dark web; engage across social\n\n...\n\nAuthentic8 Authentic8\nSilo Workspace is a fully isolated, multi-application investigation environment configured for your mission.\n\nCompany size\n\n51-200 employees\n\nFounded in\n\n2010\n\nIndustry\n\n...\n\nAuthentic8 Posted October 28, 2026\n\nCompanies like Authentic8\n\nFind your next opportunity by exploring profiles of companies that are similar to Authentic8."
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/authentic8",
+    "title": "Authentic8 — Founded 2010 | Indexed.vc",
+    "excerpts": [
+     "TRUSTED TO Secure THE MOST Sensitive DIGITAL INVESTIGATIONS\nSave\nFollow\nAuthentic8 is a cybersecurity company in Redwood City, United States, founded in 2010. It has 2 recorded funding rounds, most recently a Seed in June 2011.\nCybersecurity Identity Privacy\nShare Claim or update this profile Report data issue\nHeadquarters Redwood City, California\nEmployees 51–200\nFounded 2010\nBusiness Model B2B\nWebsite authentic8.com\nLast Round Seed Jun 2011\nRounds 2\nAbout Funding History Investors Tech & App Stack\n\n...\n\nAuthentic8 provides Silo, a centralized digital investigations platform for intelligence teams in the public and private sectors. Its cloud-native browser and global network isolate, anonymize, and geolocate web access.\n\n...\n\nFunding History\n\nData from Indexed.vc · Updated November 1, 2026 · Cite\nDebt Financing Debt Financing Oct 2025\n$12.0M\nOct 2025\n\n2 morefunding events\n\n* Seed 2011 1 investor"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f63c4b995e0bbef96963481851c144cb"
+ }
+}

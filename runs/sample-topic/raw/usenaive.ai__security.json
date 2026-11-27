@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Naïve",
+  "website": "https://usenaive.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Naïve",
+   "website": "https://usenaive.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.485,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.043179600597719234
+   }
+  },
+  "usage": {
+   "input_tokens": 2396,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://usenaive.ai/cybersecurity",
+    "title": "Cybersecurity Policy | Naïve",
+    "excerpts": [
+     "This policy summarizes our security program and the shared-responsibility model under which we protect customer data, including credentials and access tokens for connected third-party services. It is provided for informational purposes and does not modify any agreement between you and Naïve.\n\nOn this page\n\n* 1. Scope, Governance, and Responsibility\n* 2. Data Classification and Handling\n* 3. Access Control and Privileged Access Management\n* 4. Encryption of Data at Rest and in Transit\n* 5.\n\n...\n\nControls are applied on a commercially reasonable, risk-based basis.\n\n1.3 Role in Connected Financial Services\n\nWhere customers connect third-party brokerage or financial accounts (for example, via OAuth), Naïve acts only at the customer's direction.\n\n...\n\nWe classify data based on sensitivity to determine appropriate handling and protection. Customer content and credentials receive the highest level of protection.\n\n2.1 Classification Tiers"
+    ]
+   },
+   {
+    "url": "http://usenaive.ai/security",
+    "title": "Naïve | The Autonomous Company Infrastructure",
+    "excerpts": [
+     "Introducing Naïve primitives — give your agent real company infrastructure. Explore → Introducing Naïve primitives. Explore →\nSecurity & trust\n\nSecure by design.\n\nBuilt for trust.\n\n3rd party compliant infrastructure\n\nYour data is stored with established third-party infrastructure providers that maintain industry security and privacy standards. A list of subprocessors and provider attestations is available upon request at support@usenaive.ai .\n+ + + +\n\nControl your agent's autonomy, protect your business data, and scale with the same rigor as your enterprise stack.\n\nYour data is not used to train models\n\nWe do not use your proprietary business data, prompts, or agent memory to train our foundational models. Your company's intellectual property stays yours.\n\nAgent Guardrails & Approvals"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/enterprise",
+    "title": "Enterprise — Autonomy Your Board Can Sign Off On | Naïve",
+    "excerpts": [
+     "Declare identity, money, and permissions as code — then govern every action with budgets, approval policies, audit, and the security controls your organization requires before going live.\nBook a demo Read security\nControl plane acme-corp · production\nSSO enforced\nAgents 47\nSpend today $12.4k\nBlocked 3\nActive policies 4 enforced\n* Spend cap $250 / txn\n* Human approval > $500\n\n...\n\n* 10:31 ceo-runtime email.send Allowed\nCompliance RBAC · VPC · SOC-2\n\nBuilt for teams that answer to someone.\n\nCustom policies\n\nSet capability restrictions, custom spend limits, and human-in-the-loop approvals on every agent.\n\nIdentity (KYA)\n\n...\n\nEvery action logged and tied to a real stakeholder, with encryption, tenant isolation, and SOC-2 coming soon.\nEvery control is configurable per agent, team, or workspace. Read security"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/privacy",
+    "title": "Privacy Policy | naïve",
+    "excerpts": [
+     "This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our Service. By using the Service, you consent to the practices described in this policy.\n\n2. Information We Collect\n\n2.1 Information You Provide\n\n* Account information: Name, email address, password, company or organization name, and billing details when you register or update your account.\n* Content: Text, images, files, data, and other materials you upload or generate through the Service, including instructions and configurations for the AI Agent.\n\n...\n\n* Usage Data: We store the full inputs and outputs of every AI model call the Service makes (including those made by the Agent on your behalf), the Agent's actions and tool calls, snapshots of its working environment, and your approvals, rejections, edits and feedback, alongside the model, token counts and cost.\n\n...\n\nNo method of transmission or storage is 100% secure; we cannot guarantee absolute security.\n\n9. Your Rights and Choices"
+    ]
+   },
+   {
+    "url": "https://www.usenaive.ai/terms",
+    "title": "Terms of Service | naïve",
+    "excerpts": [
+     "Definitions\n\n* \"Account\" means the account you create to access and use the Service.\n* \"Company\" or \"Organization\" means the business entity that subscribes to the Service.\n\n...\n\nThese Terms are governed by and construed in accordance with the laws of the State of Delaware, United States, without regard to conflict of law principles.\n\n16. Dispute Resolution\n\n...\n\nYour use of a connected brokerage account is governed by that broker's terms.\n\n17.4 Risk Disclosure\n\n...\n\nWhere you enable them, the People, Company Data and Social Data features return information sourced from third-party data providers. Naïve does not create, verify, or warrant the accuracy, completeness, or currency of this information, and it may be incomplete or out of date. These features are made available per workspace at our discretion and may require approval before use.\n\n18.2 Not a Consumer Report\n\nThis information is not a consumer report as defined by the U.S."
+    ]
+   },
+   {
+    "url": "https://www.usenaive.ai/",
+    "title": "Naive: Build Your Autonomous Company",
+    "excerpts": [
+     "Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run Companies • Join our YC Hackathon on Nov 7th • Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run Companies • Join our YC Hackathon on Nov 7th • Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run Companies • Join our YC Hackathon on Nov 7th • Naïve raises $28.5M Series A led by Nexus VP to build Agent-Run\n\n...\n\nnaïve\nPrimitives Companies Docs\nResearch\nBlog Pricing\nDeploy a company\n\nThe Frontier of Autonomous Companies\n\nIn the next decade, agents will run entire companies. We develop the environments & infrastructure required for AI to run the world's businesses end-to-end.\nDeploy a Company\nLatest release from Oct 18, 2026\n\nOur Latest Company Templates\n\nDeploy autonomous companies with pre-built agent teams and tools.\n* Naïve Short Form v1"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/blog/introducing-governance",
+    "title": "Introducing the governance layer: approvals, logs, sessions, and jobs | Naïve",
+    "excerpts": [
+     "* › Built for fleets — the controls that make running many agents auditable instead of terrifying\nToday we're launching the governance layer — /approvals , /logs , /sessions , and /jobs . Sensitive actions freeze until a human says yes. Everything an agent does is recorded. Untrusted runtimes get short-lived, scoped access instead of your real key. And every async operation is trackable in one place. These are the controls that turn \"running an autonomous fleet\" from a leap of faith into something you can actually operate.\n\nThe problem: autonomy without controls is a liability\n\nThe more an agent can do in the real world — spend money, form companies, sign up for services, hold credentials — the more the absence of guardrails becomes the whole risk. Three questions decide whether you can actually deploy:\n* Can I stop the dangerous things?"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/docs/identity/policies",
+    "title": "Identity policies - Naive",
+    "excerpts": [
+     "Documentation Index\n\nFetch the complete documentation index at: https://vetta.sh/docs/llms.txt Use this file to discover all available pages before exploring further.\n\nIdentity policies\n\nScope which primitives, connections, and tools an identity's agents may use — enforced at the tool-call boundary.\nIdentity is available now, governed by the policy layer.\nIdentity is where an agent touches the outside world, so it is where governance matters most. Every use of an email, phone, connection, or vault primitive passes through the same policy check as any other tool call — evaluated before the action, and fail-closed if enforcement is unavailable.\n\nWhat a policy controls\n\nA policy scopes which primitives are enabled, how connections are gated, and which actions require approval:\n{\n  \"primitives\": { \"email\": true, \"connections\": true, \"vault\": true },"
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/docs",
+    "title": "Naive docs - Naive",
+    "excerpts": [
+     "Naive Managed Agents is a managed agent platform : you define an agent — model, prompt, tools, skills, budget — and run it as sessions that work for hours, pause at storage cost, and finish without a person in the loop. You pay per finished task, in real dollars, priced before each call runs.\nTwo layers, one stack. Naive Managed Agents is the autonomous-company infrastructure — the harness, the managed runtime, sessions, budgets, tools. Naive blueprints are the layer on top: the templates a whole company is installed from, and the studio you run it in. These pages are the Managed Agents reference.\nWhy you’ll see vetta . A few API identifiers still carry the old name, including the api.vetta.sh host and the Vetta-Version header. They’re the same product as Naive."
+    ]
+   },
+   {
+    "url": "https://usenaive.ai/businesses/security-agency",
+    "title": "Security Testing Agency | naïve - usenaive.ai",
+    "excerpts": [
+     "Get this company\nFrom $20/mo per company, includes $20 of credits. Pricing\nGitHub Gmail Slack\n5 Agents provisioned on deploy\n4 Apps CRM · Calendar · Ads · SEO & GEO\n\nHow to Start an AI Security Testing Agency\n\nTeam 5 agents\nPer client 2 testers\nBrowser reaches The client's own site\nSessions start Only after you approve\n1. What is an AI security testing agency?\n2.\n\n...\n\nAn AI security testing agency uses each client's live product the way a real customer would, then pushes on its edges. Every gap comes back with steps to reproduce. You approve every session.\n\n...\n\nFinds and follows up with products that need testing, and drafts every email for you to approve.\n* Client manager. Keeps each client's record, scope and deadlines true in the CRM and the calendar.\n\n...\n\nThe team, the CRM, the calendar and the other default apps are set up in one step.\n* Is this a penetration test? +\nNo."
+    ]
+   }
+  ],
+  "decision_id": "decisions_50affe53ceb38ce2bacf1ea5ce2373f4"
+ }
+}

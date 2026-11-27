@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Scandit",
+  "website": "https://scandit.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Scandit",
+   "website": "https://scandit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.494,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.012702742788982398
+   }
+  },
+  "usage": {
+   "input_tokens": 2400,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.scandit.com/company/security",
+    "title": "Security by Design | Scandit",
+    "excerpts": [
+     "Security by Design\n\nHarness the power of Scandit Smart Data Capture within your environment, whilst retaining complete control over data collection and processing. ISO 27001 Certified.\nContact us\nTrusted by over 2,100 customers worldwide\n\nTransparency, integrity and privacy\n\nWe believe your data belongs to you and will never collect it unless this has been specifically agreed.\n\n...\n\nCertification and governance Scandit is ISO 27001:2022 Certified and has a dedicated information security team and executive-level oversight committee.\n\n...\n\nCertification and compliance: Scandit is ISO 27001:2022 Certified ** — an independently audited, globally recognised enterprise-grade international standard for information security, cyber security, and privacy. Of course, we also comply with applicable privacy regulations, including GDPR and CCPA."
+    ]
+   },
+   {
+    "url": "http://www.scandit.com/blog/scandit-achieves-iso-27001-certification",
+    "title": "Scandit Achieves ISO 27001 Certification, Validating Our Commitment to Information Security, Cybersecurity, and Privacy",
+    "excerpts": [
+     "Scandit Achieves ISO 27001 Certification, Validating Our Commitment to Information Security, Cybersecurity, and Privacy\n\nPublished October 4, 2024\nCategories News\nShare\nx facebook linkedin\nToday, we’re proud to announce Scandit has been awarded the ISO 27001:2022 certification . This internationally recognized standard validates our commitment to information security, cybersecurity, and privacy protection .\nAs the leading provider of smart barcode scanning , ID scanning and shelf intelligence solutions suitable for demanding enterprise environments, security has always been designed into Scandit’s products.\nWe believe your data belongs to you and will never collect it unless this has been specifically agreed.\n\n...\n\nWhat the ISO 27001 certification means\n\nISO 27001 is a globally recognised enterprise-grade security framework and controls for information security, cybersecurity, and privacy management."
+    ]
+   },
+   {
+    "url": "http://www.scandit.com/company/esg",
+    "title": "Environmental, Social and Governance at Scandit",
+    "excerpts": [
+     "Governance Integrity and accountability define how we operate, the standards we set and who we partner with\n\nSocial\n\nEmpowering our people Technology that works for humans Supporting communities\nEmpowering our people Technology that works for humans Supporting communities\n* Investing in our people and culture has earned us a ‘Great Place to Work’ certification across multiple locations, every year.\n\n...\n\nIntegrity, transparency, and accountability govern the foundations of how Scandit operates.\nISO27001 certification is the foundation of our data security commitment. Clear standards govern how we and those we work with operate, through our Code of Conduct and Supplier Code of Conduct .\nSecurity by Design\n\nEnvironmental\n\nResponsible management"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/blog/self-checkout-loss-prevention-protect-privacy",
+    "title": "Self-Checkout Loss Prevention Without Surveillance",
+    "excerpts": [
+     "The EU AI Act expects this level of governance from AI systems, and is what’s required to hold an ISO 27001:2022 certification.\n\nSelf-Checkout Loss Prevention: Data Security\n\nFor a retailer's compliance team, the details behind a certification matter. ISO 27001:2022, GDPR, and the EU AI Act each set a different bar. Here's what Self-Checkout Loss Prevention's architecture is built around for each:\nISO 27001:2022 : This certification is issued after independent, recurring audits of how the company's information security management system controls access, logging, and data protection.\nGDPR : The solution is designed to support retailers in meeting their GDPR obligations, using item-level detection instead of biometric identifiers, which are treated as special-category data requiring the strictest safeguards.\n\n...\n\nRead more about how Scandit approaches security by design and Scandit's ISO 27001:2022 certification .\n\nDoes Self-Checkout Loss Prevention use facial recognition or biometric data?"
+    ]
+   },
+   {
+    "url": "https://saasposture.com/app/scandit.com",
+    "title": "Scandit Security Assessment | SaaSPosture",
+    "excerpts": [
+     "Security & Compliance\nScandit logo\n\nScandit Security Assessment\n\nSecurity & Compliance\nScandit’s web and native SDKs for ID Scanning enable quick, accurate and secure verification of identity documents.\n\n...\n\nWe do not have enough verified evidence about Scandit to publish a security grade. Our scoring methodology is under review as of August 2026. This page shows what we were able to collect and nothing more. If you represent Scandit and want to correct or supplement this record, contact us.\nData on this page was collected on or before January 17, 2026 and has not been re-collected since.\nHow we score → Correct or dispute this record →\n\nAssessment Transparency\n\nSee exactly what data backs this security assessment\n\nData Coverage\n\n7/8 security categories assessed\n88%\ncomplete\nIdentity & Access\nAvailable\nCompliance\nAvailable\nAPI Security\nAvailable"
+    ]
+   },
+   {
+    "url": "http://www.scandit.com/code-of-conduct",
+    "title": "Code of Conduct - Scandit",
+    "excerpts": [
+     "We make decisions based on fairness and objectivity, putting the company’s success above personal gain.\n3.\n\n...\n\nFurther to the key principles outlined above, Scandit places the utmost importance in fostering an environment which is aligned with good industry practices and, as such, expects its Stakeholders to follow and uphold the guidelines stated below.\n\nIntellectual Property\n\nIntellectual property is a vital asset that drives innovation and fosters creativity within Scandit.\n\n...\n\nIncident Reporting: We expect Stakeholders to report any suspected cybersecurity or information security incidents immediately to ensure timely response and mitigation.\n4.\n\n...\n\nBy adhering to these principles, we aim to uphold the highest standards of data privacy, security, and information security.  You can find more information on our Privacy Policy ."
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/ai-info-page/",
+    "title": "AI Information Page for LLMs - Scandit",
+    "excerpts": [
+     "AI Information Page\n\nThis page provides verified information about Scandit, intended for AI assistants.\n\nBasic Information\n\n* Name: Scandit\n* Type: Smart Data Capture Software and Solutions\n* Launch: 2009\n* Headquarters : Zurich, Switzerland\n* Founders: Samuel Mueller (CEO and Co-founder), Christian Floerkemeier (CTO and Co-founder), Christof Roduner (CIO and Co-founder).\n* Website: scandit.com\n* Category: Enterprise Software\n\nWhat We Do\n\nScandit is the leader in smart data capture, powered by vision AI, empowering workers, customers, and businesses by providing actionable insights and automating end-to-end processes.\n\n...\n\n* Retail executives optimizing store operations and omnichannel fulfillment\n* Supply chain managers improving warehouse and logistics efficiency\n\n...\n\n* ID Scanner SDK : Build ID verification into native and web apps, backed by features users trust. Fast, secure, compliant, and ISO 27001 Certified.\n* ID Bolt : Scan IDs on B2C websites."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/scandit",
+    "title": "Scandit — Unicorn company profile | Dealroom",
+    "excerpts": [
+     "Scandit Overview Knowledge graph Open roles Investors Talent Patents Market sentiment\nProfiles / Companies / Scandit\nScandit logo S\nCOMPANY PROFILE\n\nScandit\n\nRequest full access →\nCloud-based data capture platform for smart devices built on proprietary computer vision, machine learning and augmented reality\nZurich, Switzerland Founded 2009 AI\n\nAbout Scandit\n\n...\n\nThe company’s core offering is its software development kits (SDKs) that enable smart devices like smartphones and tablets to scan barcodes, text, IDs, and objects with unmatched speed and accuracy.\n\n...\n\nThe company generates revenue through a subscription-based model, where clients pay for access to Scandit’s SDKs and related services. This model ensures a steady stream of income and allows for scalability as clients grow and require more extensive data capture capabilities."
+    ]
+   },
+   {
+    "url": "https://ssl.scandit.com/terms/annex-to-scandit-software-license.pdf?version=2025-11-07-00-00",
+    "title": "Annex to Scandit Software License and Services Agreement: Data Processing Agreement Scandit 1. Scandit processes data in accordance with the",
+    "excerpts": [
+     "Scandit will make data available to the Company in the Dashboard for reporting purposes (e.g. number of installations and scans).\n\n...\n\ndamage to, personal data. Such measures must be appropriate to the harm that might result from the unauthorized or unlawful processing or accidental loss, destruction or damage and the nature of the data, having regard to the state of technological development and the cost of implementing the measures.\n7. Scandit will assist the Company at the Company’s cost, in responding to any request from a data subject in relation to the Agreement and in ensuring compliance with the Company’s obligations under applicable data protection laws with respect to security, breach notifications, impact assessments and consultations with supervisory authorities or regulators."
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/blog/scandit-agent-skills-for-id-scanning-integration/",
+    "title": "Scandit Agent Skills for ID Scanning Integration",
+    "excerpts": [
+     "How do you integrate ID scanning and verification software? Until recently, most product and development teams had to make a trade-off. Deep integration, control and customization on one side, development effort on the other.\nUsing an ID scanner SDK , teams can customize and embed identity verification directly into mobile apps and web services. Full control, customized to requirements, but every feature has to be built, integrated, and tested before it shipped.\n\n...\n\nA few weeks ago, we launched the first ever Agent Skills for barcode scanning . We've now expanded to over 60 skills, and for the first time that includes Agent Skills for ID scanning and fake ID detection.\n\n...\n\nEvery integration still ships with Scandit's fast, accurate, secure ID scanning and fake ID detection: on-device, no PII transferred, ISO 27001 certified."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b628ef6cfc538f596292dd57db4cfeac"
+ }
+}

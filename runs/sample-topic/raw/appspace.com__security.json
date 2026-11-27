@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Appspace",
+  "website": "https://appspace.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Appspace",
+   "website": "https://appspace.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.559,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9974689753680515
+   }
+  },
+  "usage": {
+   "input_tokens": 4620,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.appspace.com/legal/data-security-exhibit",
+    "title": "\n\t\t\tData Security Exhibit - Appspace\t\t",
+    "excerpts": [
+     "Data Security Exhibit\n\nAppspace Security Controls and Standards\nLast updated on October 1, 2024\nContents Table\nAppspace Security Overview\n– Overview – Background – Security Program\nGlossary of Terms Appspace Information Security Controls and Standards\n\nAppspace Security Overview\n\nOverview\nThe Appspace platform is a content management workplace experience solution provided to customers in a SaaS model. The platform requires customers to initiate access and interact with the platform through uploading relevant content, data and files to display on their internal network display devices or other devices in their corporate environment.\nThe following controls identifies security controls Appspace has in place to protect the Confidentiality, Integrity and Availability of customer data; but additionally identifies security controls customers are required to enforce on systems, files, users and data interfacing with the Appspace platform. These controls are referred to a “Complementary User Entity Controls”.\nBackground\nAppspace is currently SOC-2 Type II and ISO 27001:2022 compliant. We additionally have completed our CSA STAR Level 1 recognition; in addition to being Microsoft 365 certified the integration of our platform with specific Microsoft products.\nSecurity Program\nIn order to maintain our ISO 27001:2022 certifications; we have built an Information Security Management Systems (ISMS) program across the organization. In addition to the ISO controls we adhere to; we additionally follow the NIST 800-53 Rev 4 guidelines to implement controls across our processes, people, systems and services. For additional information; please refer to the ISO/IEC 27001:2022 standard and the NIST 800-53 Rev 4 guidelines for a list of controls we adhere to under our security program. In 2024, Appspace will move to the new ISO 27001:2022 standard.\nAppspace is audited by our third-party auditors as part of our security compliance program. For additional information, please refer to our Trust Page .\nThe controls listed in the security addendum are independently audited by a third party auditing firm to validate compliance across the ISO27xxx standards and SOC-2 Type 2.\n\n...\n\n* Independent review of information security | Appspace performs an annual SOC-2 Type II audit and Penetration Test . We have a roadmap of additional audits. We are independently audited by Microsoft as part of our Partner Certification standard.\n* Technical compliance review | Verify system consistency after a patch is applied or the instance is restarted.\n© 2026 Appspace Inc. Appspace is a registered trademark of Appspace Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/trust",
+    "title": "\n\t\t\tSecure Workplace Communication Platform | Appspace\t\t",
+    "excerpts": [
+     "\nAPPSPACE TRUST\n\nPlatform security you can count on\n\nOur team is focused on keeping Appspace as the secure, fast, compliant, and reliable platform your organization can trust.\nIntranet - Appspace Workplace Experience\nBlue circular logo for AICPA SOC with text: AICPA SOC at the center, followed by aicpa.org/soc4so. Outer ring states SOC for Service Organizations | Service Organizations.\n\nSOC-3 Type-II\n\nDownload the report\nA rectangular badge with a geometric logo and the text A-LIGN on top. Below, it reads ISO 27001 CERTIFIED in bold black letters, with a horizontal gradient bar in yellow and green.\n\nISO 27001\n\nDownload certificate\nShield-shaped badge with A-LIGN logo at the top. Text reads ISO 27017 CERTIFIED in bold. The bottom half features a gradient from orange to yellow, resembling a globe grid pattern.\n\nISO 27017\n\nDownload certificate\nBlue circular badge with STAR LEVEL ONE: SELF-ASSESSMENT around the top edge and SECURITY TRUST ASSURANCE & RISK around the bottom. Inside, STAR LEVEL ONE is written in large blue text.\n\nCloud Security Alliance\n\nLearn more\nMicrosoft 365 Certified logo\n\nMicrosoft 365\n\nCertified App\nLearn more\n\nWe take security very seriously\n\nOur team takes considerable measures to maintain the trust of our customers, including (but not limited to):\n\nRegional Data Storage\n\n...\n\nSoftware Security Testing\n\nWe run regular internal & third-party penetration testing of Appspace services for known vulnerabilities.\n\nNetwork Testing\n\nWe run regular internal & third-party penetration testing of Appspace infrastructure for known vulnerabilities.\n\nExternal Audits & Tools\n\nContinuous cycle of testing and improvement using dedicated tools and independent auditors.\n\nDedicated CloudOps Team\n\nExperts focused on continuous performance, operations, and security improvements.\n\nBuilt to Scale\n\nInfrastructure and operational controls designed to transparently grow well beyond your needs.\n\nWe expect big things from our partners\n\nWe hold our service providers to very high standards. Data centers, co-location, and managed service providers undergo regular SOC1, SOC2 and/or ISO 27001 audits to verify their practices.\n\nFrequent audits\n\nTroubleshooting teams\n\nRegular security tests\n\nIndustry compliance\n\nSEPTEMBER 2026\n\nSecurity Whitepaper\n\nCheck out our 2026 Security Whitepaper\n\nDownload\n\nFAQs\n\nWe get asked a lot of questions, so we’ve pulled them together to make it easier for you to find the answers you need. This page is updated regularly, so be sure to check back for updates.\nDoes Appspace adhere to Information security standards?\nISO27001 – The Appspace Security Team has modeled our internal security policies on the ISO27001 Certification.\n\n...\n\nPasswords are stored in a one-way hash within the Appspace platform.\nDoes Appspace audit its cloud security?\nWe have an extensive security process that includes ongoing testing of our hosted systems.  We also undertake third party independent assessments of our platform.\nCan we see the testing reports?\nWe are working on determining the best way to share reports and be open about our internal testing results in a way that is secure and makes sense for our customers and us.\nCan we undertake our own security testing?\nIn line with our End User Agreement , we currently do not allow customer-initiated testing for our hosted service."
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/wp-content/uploads/2026/09/Appspace-Security-Whitepaper.pdf",
+    "title": "Appspace Security Whitepaper",
+    "excerpts": [
+     "Introduction\n\nThe purpose of this document is to provide external parties an understanding of the security controls at Appspace. Technical and non-technical controls are implemented to safeguard the Confidentiality, Integrity and Availability (CIA) of customer data. Appspace’s ISMS security program is based on ISO, NIST, and SOC-2 Type\n2 standards. Additional information on Appspace’s security controls can be found on our Trust Page. To learn more about our product portfolio, please visit our website. For a deeper understanding of how our products work, please visit our Knowledge Center.\n\nAppspace Organizational Security Controls\n\nHuman Resource Security\n\n...\n\nInformation Security Policies and Procedures and Audits\n\nAll information security policies are reviewed annually and approved by our CISO. Policies and procedures align with ISO 27001 Clauses 4-10, Annex A controls, and SOC 2 Type 2 standards. Policies are reviewed by third-party auditors as a component of our annual external audits. See our ISO 27001 & 27017 Certificates and SOC 2 Type 2 Report.\nAppspace’s ISMS program complies with ISO 27001, ISO 27017, and SOC 2 Type 2 security standards. A third-party attestation firm tests these controls on an annual basis. In addition, an internal audit is completed annually to test the operational effectiveness of our internal controls environment. Appspace ISO 27001 and 27017 certificates can be downloaded on our Trust Page. Appspace SOC 3 Type 2 report is available on our Trust Page. Appspace SOC 2 Type 2 report can be shared with external third parties upon request and under an MNDA. Appspace is registered with the Cloud Security Alliance (CSA) and has completed a Level 1 Security Assessment. Our CAIQ v4.0.2 self-assessment can be found on CSA’s STAR Registry Listing. Additionally, Appspace is a Microsoft 365 Certified Partner. This includes an annual audit conducted by Microsoft of Appspace’s security controls against the Microsoft partner security requirements.\nIn 2025, we achieved CMMC Level 1 compliance and added DORA and NIS2 compliance to our privacy program.\n\n...\n\nVendor Management\n\nAppspace performs a third-party risk assessment for all third-party vendors upon onboarding and annually thereafter. The third-party risk assessment process aims to ensure that all third-party security controls align with Appspace’s security requirements and contractual obligations. Third-party SOC 2 Type 2 and penetration test reports are reviewed as a component of this process."
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/appspace-inc",
+    "title": "Application Information for Appspace by Appspace Inc. - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "Application Information for Appspace by Appspace Inc. - Microsoft 365 App Certification | Microsoft Learn\n\n<Publisher Attestation: The information on this page is based on a self-assessment report provided by the app developer on the security, compliance, and data handling practices followed by this app. Microsoft makes no guarantees regarding the accuracy of the information.> Last updated by the developer on: August 5, 2025\n* View in Teams store\n* View in AppSource\n::: zone pivot=\"general\"\n\nGeneral information\n\n...\n\n* Customer support contact. | legal@appspace.com\n\nQuestions\n\nQuestions or updates to any of the information you see here? Contact us!\n::: zone-end\n::: zone pivot=\"data\"\n\nHow the app handles data\n\n...\n\nQuestions or updates to any of the information you see here? Contact us!\n::: zone-end\n::: zone pivot=\"compliance\"\nThis information has been provided by Appspace regarding the compliance standards their app requires and has the certifications they have accomplished.\n* Information | Response\n* Does the app comply with the Health Insurance Portability and Accounting Act (HIPAA)? | N/A\n* Does the app comply with Health Information Trust Alliance, Common Security Framework (HITRUST CSF)? | N/A\n* Has the organization achieved a Service Organization Controls (SOC 1) Certification? | N/A\n* Has the organization achieved a Service Organization Controls (SOC 2) Certification? | Yes\n* Which SOC 2 certification did you achieve? | type2\n* Most recent SOC2 certification date | 2024-08-26\n* Has the organization achieved a Service Organization Controls (SOC 3) Certification? | Yes\n* Most recent SOC3 certification date | 2024-08-26"
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/teams/appspace-inc?pivots=general%20",
+    "title": "Application Information for Appspace by Appspace Inc. - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "* View in Teams store\n* View in AppSource\n\nGeneral information\n\nInformation provided by Appspace Inc. to Microsoft:\n* Information | Response\n* App name | Appspace\n* ID | WA200001738\n* Office 365 clients supported | Microsoft Teams\n* Partner company name | Appspace Inc.\n* Company's website | appspace.com\n* App's Terms of Use | appspace.com/legal/user-agreement/\n* Core functionality of the app | Appspace is a communication and space management platform to help your business with organization and efficiency, working from anywhere.\n* Company headquarter location | United States of America\n* App info page | appspace.com\n* What is the hosting environment or service model used to run your app? | Paas\n* Which hosting cloud providers does the app use? | GCP"
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/wp-content/uploads/2023/10/2023-Appspace-Security-Whitepaper-1.pdf",
+    "title": "[PDF] 2023 Appspace Security Whitepaper",
+    "excerpts": [
+     "Introduction\n\nThe purpose of this document is to provide external parties with an understanding of the security controls at Appspace. Technical and non-technical controls are implemented to safeguard the Confidentiality, Integrity, and Availability (CIA) of customer data. Appspace’s ISMS security program is based on ISO, NIST, and SOC-2 Type 2 standards. To learn more about our product portfolio, please visit Appspace.\nFor a deeper understanding of how our products work, please visit our Knowledge Center.\n\n...\n\nInformation Security Policies and Procedures and Audits\n\nAll information security policies are reviewed on an annual basis and approved by the CISO. All policies and procedures are reviewed by third-party auditors as part of our SOC-2 Type 2 and ISO 27001 audits.\nConfidential | © 2023 Appspace Inc. Appspace is a registered trademark of Appspace Inc. All rights reserved. 3\nAppspace’s ISMS program complies with ISO 27001, ISO 27017, and SOC 2 Type 2 security standards. These controls are tested by a third-party attestation firm on an annual basis. In addition, an internal audit is completed on an annual basis to test the operating effectiveness of our internal controls environment. Appspace ISO 27001 and 27017 certificates can be downloaded on our Trust Site. Appspace SOC 3 Type 2 report is available on our Trust Site. A copy of the SOC 2 Type 2 report can be shared with external third parties upon request and under NDA. Appspace is registered with the Cloud Security Alliance (CSA) and has completed a Level 1 Security Assessment. Our CAIQ v4.0.2 self-assessment can be found on our STAR Registry Listing. Additionally, Appspace is a Microsoft 365 Certified Partner. This includes an annual audit of Appspace security controls for the Microsoft partner security requirements."
+    ]
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365-app-certification/outlook/appspace-inc-for-outlook",
+    "title": "Application Information for Appspace for Outlook by Appspace, Inc - Microsoft 365 App Certification | Microsoft Learn",
+    "excerpts": [
+     "Questions or updates to any of the information you see here? Contact us!\nThis information has been provided by Appspace for Outlook regarding the compliance standards their app requires and has the certifications they have accomplished.\n* Information | Response\n* Does the app comply with the Health Insurance Portability and Accounting Act (HIPAA)? | N/A\n* Does the app comply with Health Information Trust Alliance, Common Security Framework (HITRUST CSF)? | N/A\n* Has the organization achieved a Service Organization Controls (SOC 1) Certification? | N/A\n* Has the organization achieved a Service Organization Controls (SOC 2) Certification? | Yes\n* Which SOC 2 certification did you achieve? | type2\n* Most recent SOC2 certification date | 2025-07-31\n* Has the organization achieved a Service Organization Controls (SOC 3) Certification? | Yes\n* Most recent SOC3 certification date | 2025-07-31"
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/wp-content/uploads/2026/11/Appspace-2026-Type-2-SOC-3-Final-Report.pdf",
+    "title": "https://www.appspace.com/wp-content/uploads/2026/11/Appspace-2026-Type-2-SOC-3-Final-Report.pdf",
+    "excerpts": [
+     "Type 2 SOC 3\n\nPrepared for:\n\nAppspace Inc.\n\nYear:\n\n2026\n\nSOC 3 FOR SERVICE ORGANIZATIONS REPORT\n\nAugust 1, 2025 to July 31, 2026\n\nProprietary and Confidential\n\nTable of Contents\n\nSECTION 1 ASSERTION OF APPSPACE INC. MANAGEMENT ............................................. 1\nSECTION 2 INDEPENDENT SERVICE AUDITOR’S REPORT .................................................\n\n...\n\nSECTION 1\n\nASSERTION OF APPSPACE INC. MANAGEMENT\n\nProprietary and Confidential\n2\nASSERTION OF APPSPACE INC. MANAGEMENT\nAugust 5, 2026 We are responsible for designing, implementing, operating, and maintaining effective controls within Appspace Inc.’s (‘Appspace’ or ‘the Company’) Appspace Workplace Experience Platform System throughout the period August 1, 2025 to July 31, 2026, to provide reasonable assurance that Appspace’s service commitments and system requirements were achieved based on the trust services criteria relevant to Security, Availability, Confidentiality, and Privacy (applicable trust services criteria) set forth in TSP section 100, 2017 Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy , in AICPA, Trust Services Criteria , and Appspace’s compliance with the commitments in its Privacy Notice. Our description of the boundaries of the system is presented below in “Appspace Inc.’s Description of Its Appspace Workplace Experience Platform System throughout the period August 1, 2025 to July 31, 2026” and identifies the aspects of the system covered by our assertion. We have performed an evaluation of the effectiveness of the controls within the system throughout the period August 1, 2025 to July 31, 2026, to provide reasonable assurance that Appspace’s service commitments and system requirements were achieved based on the trust services criteria.\n\n...\n\nProprietary and Confidential\n3\nWe assert that the controls within the system were effective throughout the period August 1, 2025 to July 31, 2026 to provide reasonable assurance that Appspace’s service commitments and system requirements were achieved based on the applicable trust services criteria and Appspace’s compliance with the commitments in its Privacy Notice, if complementary subservice organization controls and complementary user entity controls assumed in the design of Appspace’s controls operated effectively throughout that period. ___________________________ Sam Baxter Chief Information Security Officer Appspace Inc.\nProprietary and Confidential\n4"
+    ]
+   },
+   {
+    "url": "https://www.appspace.com/ai-assistants",
+    "title": "Workplace AI that gets you – and gets work done",
+    "excerpts": [
+     "Workplace Experience - Appspace - MS 365\nWorkplace Experience - Appspace - MS Teams\nWorkplace Experience - Appspace - SharePoint\nWorkplace Experience - Appspace - Slack\nWorkplace Experience - Appspace - Google\nWorkplace Experience - Appspace - SalesForce\nWorkplace Experience - Appspace - Workday\nWorkplace Experience - Appspace - Service Now\nWorkplace Experience - Appspace - Jira\nSee all integrations\n\nEnterprise security you can trust\n\nSOC 2 Type II · ISO 27001 · GDPR · SSO / SAML · Role-based access controls\nLearn more\nFAQS\n\n...\n\nDoes Appspace Intelligence support multiple languages?\nYes. Built-in translation lets content published in one language reach employees in the language they read best, without a separate translation tool or manual process.\nDoes Appspace Intelligence keep my data secure?\nYes. Appspace Intelligence runs on the same SOC 2 Type II and ISO 27001-certified platform as the rest of Appspace, and IT can enable or disable AI features by user or role with granular governance controls. When you use your own AI model, AI requests route through the provider’s API, so you can track usage and cost on that account’s dashboards.\n\nSee what the right intranet could do for your team\n\nBook a personalized demo and we’ll show you how Appspace connects every employee – from head office to the frontline.\nGet a demo\n© 2026 Appspace Inc. Appspace is a registered trademark of Appspace Inc. All rights reserved."
+    ]
+   },
+   {
+    "url": "http://docs.appspace.com/security",
+    "title": "Appspace Security - Appspace Knowledge Center",
+    "excerpts": [
+     "Appspace Security\n\nFind the Answers to all your Security Questions here.\n\nSecurity & Compliance\n\nAppspace is committed to keeping the Appspace platform secure, fast, compliant, and reliable. Our Trust page outlines the security measures Appspace has taken to create a platform you can trust. It also includes security compliance reports you can download and a list of Frequently Asked Questions.\nREAD MORE\n\nSecurity Whitepaper"
+    ]
+   }
+  ],
+  "decision_id": "decisions_0ff3f7e1aa9413e4c01b948141bf1b0a"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Blue Triangle",
+  "website": "https://bluetriangle.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Blue Triangle",
+   "website": "https://bluetriangle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.625,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.23477943725996014
+   }
+  },
+  "usage": {
+   "input_tokens": 2348,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://bluetriangle.com/faq",
+    "title": "FAQ - Blue Triangle",
+    "excerpts": [
+     "Social Share\n\nWho is Blue Triangle for?\n\nBlue Triangle is for companies across industries (eCommerce and retail, healthcare, banking, financial services, travel, hospitality, tourism, gaming, and media, to name a few) that have built a culture of continually improving their customers’ digital experience. And especially companies driven by a relentless pursuit of improving business outcomes.\nA key strength of Blue Triangle is our ability to enable cross-team collaboration. With Blue Triangle, you can go from finger-pointing to pinpointing the precise sources of customer journey friction.\n\n...\n\nWe can capture what you need to understand the user experience, errors, and struggles. It’s important that enough data be collected to accurately assess your customers’ sensitivity to page performance.\n\n...\n\nWill Blue Triangle work on my site or native app?\n\nAbsolutely! Blue Triangle supports web and native mobile applications on Android and iOS."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/contact-us",
+    "title": "Contact Blue Triangle: Sales, Support and Demos",
+    "excerpts": [
+     "Current customers can open a request in the support portal or email support@bluetriangle.com.\nOpen the support portal →\n\nPartner with Blue Triangle\n\nTechnology and services partners can send us a note with the form below. See the integrations we support today.\nSee partners and integrations →\nCurrent customer? Open a support request.\n\nReach out directly\n\nAddress-icon\nAddress\n4551 Cox Rd. Suite 210 Glen Allen, VA 23060\nPhone-icon\nPhone\n+1 (877) 258-3107\nEmail-icon\nEmail\ninfo@bluetriangle.com support@bluetriangle.com\n\nSend us a message\n\nTell us a little about your site and what you'd like to discuss.\nHelp Center\n\nFind answers in the Help Center\n\n...\n\nContact questions\n\nHow do I get product support?\n\nCurrent customers can open a request in the Blue Triangle support portal or email support@bluetriangle.com."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/about",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "We help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales. Most teams can see that something is wrong. Fewer can say what it costs, which problem to fix first, or whether a fix helped.\nWe built Blue Triangle to answer those questions with your own customers' data. Our tag collects first-party experience measurements and keeps them connected to conversion and revenue from the same sessions."
+    ]
+   },
+   {
+    "url": "https://www.bluetriangle.com/company",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "* Careers\n* Contact Us\nLogin Request a Demo\nAbout Blue Triangle\n\nWe help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales.\n\n...\n\nQuestions about Blue Triangle\n\nWhat does Blue Triangle do?\n\nBlue Triangle is a Revenue Assurance platform. It measures website and app experience on real visits, connects it to conversion and revenue from the same sessions, estimates where friction puts revenue at risk, and helps teams assess what changed after a fix."
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/products",
+    "title": "platform overview | Blue Triangle",
+    "excerpts": [
+     "Less Site Friction, More\n\nCustomer Trust And Loyalty.\nTake the smooth path to greater revenue and business opportunity.\nRequest a Demo\nHow Much is Friction Costing You? Find Out for Free\n“I have a thousand problems on my eCommerce website. I only care about the problems costing us money.”\nSenior Director of Product, Big Box Retailer\n\nThe Continuous Experience Optimization Platform\n\nYou've Been Wishing For Is Here.\n\nYou know that friction on your website, whether it’s slow pages, broken links, out-of-stock items, or something hidden deep below the surface, is costing you revenue.\n\n...\n\nBlue Triangle’s Continuous Experience Optimization Platform is the answer you seek (Zoltar the Fortune Teller – and our 100+ leading customer brands – agree).\n\n...\n\nBy unlocking and combining all your synthetic and real user monitoring data to calculate revenue opportunity and the precise cost of friction across every page and customer experience.\nWith Blue Triangle, teams can focus their efforts on creating a measurably-better frictionless digital experience and driving more revenue and customer loyalty."
+    ]
+   },
+   {
+    "url": "https://www.g2.com/products/blue-triangle/pricing",
+    "title": "Blue Triangle Pricing",
+    "excerpts": [
+     "Blue Tr... Reviews\nBlue Tr... Reviews\n\nBlue Triangle Pricing Overview\n\nedit\nFree Trial\n\nBlue Triangle Pricing Key Insights\n\nLast updated on Apr 09, 2026\nBlue Triangle offers a free trial . Information about Blue Triangle pricing, plan availability, and costs is not listed on G2 by the vendor. Buyers typically need to engage directly with the vendor to understand pricing options. Final cost negotiations to purchase Blue Triangle must be conducted with the seller.\nRated 4.7 / 5\n*Pricing information is supplied by the software provider or retrieved from publicly accessible pricing materials. Final cost negotiations must be conducted with the seller.\nPricing is based on usage, contact us for a quote on your site or app.\nPricing information for Blue Triangle is supplied by the software provider or retrieved from publicly accessible pricing materials."
+    ]
+   },
+   {
+    "url": "http://console.cloud.google.com/marketplace/product/bluetriangle-public/blue-triangle-enterprise?pli=1",
+    "title": "Marketplace – Google Cloud console",
+    "excerpts": [
+     "Skip to main content Keyboard shortcuts Accessibility Help Accessibility Feedback Console Logo\nSIGN IN\nConsole Logo\n\nProduct details\n\nView all plans # Blue Triangle Enterprise\nBlue Triangle\n\n...\n\nUse Blue Triangle’s Digital Experience Monitoring (DEM) Solutions to monitor and analyze your end-user experience with your web application. Our enterprise-grade solutions use Real User and Synthetic data in a DEM context. Blue Triangle monitor’s but also predicts and detects anomalies in your application.\n\n...\n\n* Last product update: 1/18/22\n* Category: Analytics\n* \n\nPricing\n\nEnterprise Monthly Flex Enterprise Silver Package Enterprise Gold Package Enterprise Platinum Synthetic with Tag Gov Silver Synthetic with Tag Gov Gold Synthetic with Tag Gov Platinum\n\n...\n\nWe’re currently using USD to calculate costs, which can be changed in the billing setup. Final prices in your bill will be set in accordance with your billing setup, and might be subject to exchange rates."
+    ]
+   },
+   {
+    "url": "https://craft.co/blue-triangle",
+    "title": "Blue Triangle Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Competitors\n* Supplier Risk\n\nBlue Triangle\n\nTotal Funding\n$2.1 M\n\nBlue Triangle Summary\n\nCompany Summary\n\nOverview Blue Triangle Technologies is a developer of a digital experience management platform. It offers real user monitoring (RUM) and synthetic monitoring, digital experience overview (DEO), performance budgets management, website performance monitoring, compliance and availability reporting streamlining, etc.\nType Private\nStatus Active\nFounded 2011\nHQ Mechanicsville, VA, US | view all locations\nWebsite https://bluetriangle.com/\nCybersecurity rating\nSectors * Technology\n* customer experience\n* data collection\n* data management\n\n...\n\nKey People\n\n* Lance Ullom\n\nLance Ullom, Chief Executive Officer\n\n* Linkedin\n* Daniel Foss\n\nDaniel Foss, Chief Technology Officer\n\n* Linkedin\n* Lance Buchholz\n\nLance Buchholz, Chief Revenue Officer"
+    ]
+   },
+   {
+    "url": "https://blue-triangle.com/services",
+    "title": "Blue Triangle - Services",
+    "excerpts": [
+     "Logo\n* HOME\n* ABOUT US\n* SERVICES\n* CONTACT US\n\nServices\n\nWe offer customized media and advertising solutions\n\nMedia Representation\n\nBlue Triangle offers media selling solutions and consultative approaches while partnering for Digital, Electronics, Air Time and OOH media.\nWe believe in creating a long term associations with clients and agencies while understanding their challenges and propose customized solutions aligned with their current needs and future business objectives.\n\nDigital marketing and Social media management\n\nFrom the creation of a basic post with relevant # (hashtags) to promote through their social network platform up to Lead generation based campaigns with complete reporting and Analysis, Blue Triangle could assist in regards to all the digital and social media requirements from Website development to Community Management."
+    ]
+   },
+   {
+    "url": "https://help.bluetriangle.com/help-center/the-blue-triangle-api-overview",
+    "title": "The Blue Triangle API - Overview | Blue Triangle Help Center",
+    "excerpts": [
+     "API Documentation\n\nOn this Page\n\nThe Blue Triangle API - Overview\n\nThe Blue Triangle API can be used to access all of your real user and synthetic data. In addition to standard data queries, with the API you can create and manage Site Event Markers , and access your Content Security Policy (CSP).\n\nHow to Connect to the API\n\n...\n\n-H 'X-API-Email: artificial_user@bluetriangle.com' \\\n -H 'X-API-Key: 4598b7a1dd50023bedd44c83c792d051'\nIn this example we're asking the API for a list of all Content Security Policies under the \"Demo Sports\" site. To find your site \"prefix,\" check out your profile > Default Site.\n\nHow to Find Your API Key\n\n1. Log into the Blue Triangle Portal .\n2. Click your Profile in the top right.\n3.\n\n...\n\nThe public server hostname for all endpoints is https://api.bluetriangletech.com . Each supports certain  HTTP methods, but the most common methods are GET and POST."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b5464fc15cdb6e914cfa31745da03ec8"
+ }
+}

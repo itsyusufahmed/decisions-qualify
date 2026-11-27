@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "HAAS Alert",
+  "website": "https://haasalert.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "HAAS Alert",
+   "website": "https://haasalert.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.765,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.0038121174698734946
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.022458916287430738
+   }
+  },
+  "usage": {
+   "input_tokens": 4691,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://haasalert.com/roles/revops-manager-gtm-engineer?gh_src=Third+Sphere+job+board",
+    "title": "Job Openings at HAAS Alert - RevOps Manager / GTM Engineer",
+    "excerpts": [
+     "Careers\n\nRevOps Manager / GTM Engineer\n\nAbout HAAS Alert\nHAAS Alert operates Safety Cloud®, the largest connected transportation + road safety platform in the world. We send real-time digital alerts to drivers and vehicles through their integrated screens and phones as they approach active first responder vehicles, emergency scenes, work zones, and other hazards on the road. Working with emergency responders, fleets, road operators, and automakers, our vision is singular and urgent: a connected, collision-free world where everyone gets home safely.\n‍\nWhy HAAS Alert\nYou'll join a mission-driven company whose product measurably protects first responders and roadway workers the work matters. You'll inherit a working stack and clear documentation, then get the freedom to build on top of it: new tooling, AI-driven enrichment, and GTM automation that our team has never had the bandwidth to prioritize. On a team this size, your impact is visible and fast and there's a lot of green field waiting for someone who wants to run with it.\n‍\nThe Role\nThis is a builder's seat, not a caretaker's. You'll own the GTM engine for a lean, high-velocity go-to-market team and your job is to make the revenue org measurably faster and smarter, not just keep the lights on. Yes, you'll administer and optimize the existing stack (HubSpot, RevOps.io, Gong, RevHero, and more) and own the architecture and integrations behind it. But the real value is in what you build on top: AI-driven prospecting and enrichment, automated workflows, and tooling that gives sellers superpowers they don't have today.\nYou'll partner directly with SDRs, AEs, marketing, and leadership, there's no layer of bureaucracy between you and impact. This is a startup environment: you'll wear multiple hats, prioritize ruthlessly, and ship.\n\n...\n\n‍\nWhat You'll Do\nRun the stack (the foundation)\n• Own HubSpot: administer and continuously improve our HubSpot instance: workflows, sequences, lifecycle stages, properties, lead routing, deal stages, reporting, and data hygiene. You know HubSpot backwards and forwards.\n• Own systems architecture & integrations: keep integrations across HubSpot, RevOps.io, Gong, and RevHero done right…data flowing cleanly, no silent breakages, and a stack that holds up as we scale.\n\n...\n\n• Report & forecast: build the funnel, pipeline, forecast, and activity reporting leadership relies on, and partner with sales leadership on pipeline reviews and forecast accuracy.\n‍\nBuild the engine (the impact)\n• Give sellers superpowers: stand up modern GTM tooling like Clay to power automated prospecting, list building, and data enrichment that reps don't have today.\n\n...\n\n• Strong analytical & communication skills - you turn data into clear reporting and translate between technical systems and the humans who use them.\n‍\nNice to Have\n•    Experience standing up Clay, AI enrichment, or outbound/prospecting automation.\n•    Working knowledge of SQL, Snowflake, or other data warehouses.\n•    HubSpot certifications (or willingness to earn them).\n•    Experience supporting a high-velocity outbound / SDR motion.\n‍\nMust live in the city of Chicago!\n* Hybrid, Full-Time Position\n* $90-$120k/annual depending on experience.\n\n...\n\n* 40 hours per week\n* Stock Options\n* Health, Dental, Vision insurance\n‍\n\nApply now\n\nYour application has been received, thank you\n\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/careers",
+    "title": "Careers | HAAS Alert",
+    "excerpts": [
+     "We're hiring\n\nJoin our mission-driven team\n\nAt HAAS Alert, we work tirelessly to build lifesaving mobility solutions that save lives and redefine safety for our roads\nOpenings\n\nTimely Hazard Alerts\n\nSafer Responses Graphic Safer Responses Graphic\n\nDo work that truly matters\n\nAt HAAS Alert, you’ll be part of a team working towards a shared vision of a safer and more connected future. You’ll do meaningful work in a fast-paced environment built for growth, transformation, and impact.\nAbout us\n\nTimely Hazard Alerts\n\nEmployee benefits\n\nHybrid working\nWith two days a week in our Lincoln Park, Chicago office, you’ll find a balance between building in-person connections and working remotely.\nUnlimited DTO\nHAAS Alert offers employees an unlimited Discretionary Time Off structure, giving you freedom to manage your work and life.\nHealth & wellbeing\nYour well being matters. That’s why we offer health, dental, and vision insurance, along with access to confidential counseling.\nJob openings\n\nJoin our mission in reshaping roadway safety\n\nProduct Manager\ndetails\nTechnical Delivery & Solutions Lead\ndetails\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/roles/technical-delivery-solutions-lead",
+    "title": "Job Openings at HAAS Alert - Technical Delivery & Solutions Lead",
+    "excerpts": [
+     "Careers\n\nTechnical Delivery & Solutions Lead\n\nHAAS Alert | EMEA | UK-based | Initial 6-Month Contract | Scope for Full-Time\nReporting to\nDirector of Strategy & Business Development (EMEA)\nLocation\nUK-based. Willingness to travel UK and Europe required.\nLanguages\nEnglish essential. Second European language a bonus.\nSalary\n£60,000 to £80,000 salary/year depending on experience.\nStart date\n4-8 weeks\nContract\nInitial 6-month contract, with scope to transition to a permanent full-time role.\nQuota\nNone. This is a delivery and solutions role, not a sales role.\nAbout HAAS Alert\nHAAS Alert is a road safety technology company on a mission to build a connected, collision-free world. Our Safety Cloud platform sends real-time digital alerts to drivers, connected vehicles, and navigation apps, warning approaching traffic 30 to 90 seconds before they reach an emergency scene or roadside incident.\nWe work with emergency services, highways agencies, road maintenance operators, recovery fleets and governments across the US and Europe. Our technology is live and deployed, not a pilot, not a proof of concept. We are in growth mode, and we are building the team to match.\nThe Opportunity\nHAAS Alert EMEA is a fast-growing, commercially driven team with a strong pipeline across the UK and Europe.\n\n...\n\n* A mission you can get behind. Every alert we send is a potential life saved.\n‍\n‍\n\nApply now\n\nYour application has been received, thank you\n\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/roles/product-manager",
+    "title": "Job Openings at HAAS Alert - Product Manager",
+    "excerpts": [
+     "Careers\n\nProduct Manager\n\nProduct Manager, Safety Cloud\n‍\nAbout HAAS Alert\nHAAS Alert operates Safety Cloud®, the largest connected transportation + road safety platform in the world. We send real-time digital alerts to drivers and vehicles through their integrated screens and phones as they approach active first responder vehicles, emergency scenes, work zones, and other hazards on the road. Working with emergency responders, fleets, road operators, and automakers, our vision is singular and urgent: a connected, collision-free world where everyone gets home safely. Every product decision we make is measured against that vision. Product Management at HAAS Alert is at the center of everything we do and if you’re looking for a mission oriented company with a social good responsibility through networked applications, this is your role.\n‍\nRole Summary\nSafety Cloud turns an emergency vehicle’s lights and siren into a life-saving digital alert delivered in milliseconds across our network.\n\n...\n\n* Health, Dental, Vision insurance\n‍\n\nApply now\n\nYour application has been received, thank you\n\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://www.haasalert.com/roles/product-manager?gh_src=Techstars%20job%20board",
+    "title": "Job Openings at HAAS Alert - Product Manager",
+    "excerpts": [
+     "Careers\n\nProduct Manager\n\nProduct Manager, Safety Cloud\n‍\nAbout HAAS Alert\nHAAS Alert operates Safety Cloud®, the largest connected transportation + road safety platform in the world. We send real-time digital alerts to drivers and vehicles through their integrated screens and phones as they approach active first responder vehicles, emergency scenes, work zones, and other hazards on the road. Working with emergency responders, fleets, road operators, and automakers, our vision is singular and urgent: a connected, collision-free world where everyone gets home safely. Every product decision we make is measured against that vision. Product Management at HAAS Alert is at the center of everything we do and if you’re looking for a mission oriented company with a social good responsibility through networked applications, this is your role.\n‍\nRole Summary\nSafety Cloud turns an emergency vehicle’s lights and siren into a life-saving digital alert delivered in milliseconds across our network. As Product Manager, you define the systems that make that happen. This is mission-critical work, and success means lives saved and tragedies averted.\nThis is a hands-on, in-the-room role for someone eager for a technical product role.\n\n...\n\n* Bonus: Familiarity with connected vehicle / V2X, telematics, CAD systems, OEM integrations, or public-sector procurement.\n‍\nMust live in the city of Chicago!\n* Hybrid, Full-Time Position\n* 90-150k/annual depending on experience.\n* Although only 2 days are required to be in-office (Tuesday/Wednesday), you are welcome to use our space to work whenever you'd like. We have an excellent neighborhood office space in the Lincoln Park area with free street parking.\n\n...\n\n* Stock Options\n* Health, Dental, Vision insurance\n‍\n\nApply now\n\nYour application has been received, thank you\n\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://jobs.volitioncapital.com/companies/haas-alert",
+    "title": "HAAS Alert | Volition Capital Job Board",
+    "excerpts": [
+     "* Blog\n177 Huntington Ave, 16th Floor Boston, MA 02115\n[+1 617 830 2100](tel:+1 617 830 2100) info@volitioncapital.com\n  \nhero\n\nBUSINESS IS HUMAN:\n\nVolition Capital is dedicated to helping our portfolio companies hire the best and brightest people. Take a look through the many job opportunities in our network.\nGrow with Volition.\ncompanies\nJobs\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\nHAAS Alert\nHAAS Alert\nhaasalert.com\nLocations\nIllinois Medical District, Chicago, IL, USA · Chicago, IL, USA\nindustry\nAutonomous Vehicles · Big Data · Data Integration · Developer APIs · Mobile · Navigation · Public Safety · SaaS · Smart Cities · Software Development · Transportation\nSize\n51 - 200 employees\nStage\nOther\nfounded in\n2015\nSocials\nLinkedIn Crunchbase Twitter Facebook Instagram\nAbout\nHAAS Alert’s mission is to build lifesaving mobility solutions to make vehicles and roads safer and smarter. Our vision is a connected, collision-free world where everyone gets home safely. HAAS Alert’s Safety Cloud service sends real-time digital alerts to drivers, connected cars, and autonomous vehicles via vehicle dashboards and infotainment systems, navigation applications, and smartphones to aid drivers earlier in making safer, smarter driving decisions.\n\nIs this your company?\n\nIf you're responsible for hiring at this company, make sure yourcompany and job information are always up to date to attract top talent from theVolition Capital network.\nClaim your profile now\nSomething looks off?\nOpen jobs at HAAS Alert\nSearch by title or keyword\nOn-site & Remote\nLocation\nJob function\nSeniority\nSalary\nPowered by Getro\nPowered by Getro.com\nPrivacy policy Cookie policy\n[+1 617 830 2100](tel:+1 617 830 2100) info@volitioncapital.com\nLinkedIn Facebook Twitter"
+    ]
+   },
+   {
+    "url": "https://simplify.jobs/c/HAAS-Alert",
+    "title": "Jobs and Employment at HAAS Alert | Simplify Jobs",
+    "excerpts": [
+     "Matches Jobs Autopilot Tracker Documents Services Refer\nHAAS Alert H\n\nHAAS Alert\n\nWebsite\nShare\n\nHAAS Alert\n\nWebsite\nShare\n* Overview\n* Reviews\n* Interviews\n\nOverview\n\nWork here? Claim your company\n\nAbout HAAS Alert\n\nSimplify's Rating\nNot yet rated\nWe're working on gathering enough insights on this company, check back soon!\nIndustries\nCompany Size\nN/A\nCompany Stage\nN/A\nTotal Funding\nN/A\nHeadquarters\nN/A\nFounded\nN/A\n\nGrowth & Insights\n\nGrowth & Insights\nHeadcount\n\n6 month growth\n\n-5%\n\n1 year growth\n\n-9%\n\n2 year growth\n\n-18%\n\nRecently Posted Jobs\n\nSign up to get curated job recommendations\n\nThere are no jobs for HAAS Alert right now.\n\nFind jobs on Simplify and start your career today\nWe update HAAS Alert's jobs every few hours, so check again soon! Browse all jobs"
+    ]
+   },
+   {
+    "url": "https://haasalert.com/",
+    "title": "HAAS Alert Safety Cloud® | Digital Alerting for Connected Roads",
+    "excerpts": [
+     "‍\nSAFETY CLOUD\nDigital Alerting Integrations Traffic Signal Preemption Road Fusion Dashboard Gateway Partners\nPRICING\nPublic Safety Roads Towing + Recovery Grants Refer a Fleet\nINDUSTRIES\nFire + EMS Law Enforcement Towing + Recovery DOTs Construction + Work Zone Maintenance + Utility School Bus Automotive\nresources\nNews Media Trust Center\nHAAS Alert\nAbout Giveback Merch Store Patents Careers Privacy Policy Terms of use Accessibility\nHAAS Alert\nSafety Cloud Support Knowledge Base Contact Us\nSubscribe to newsletter\nsubscribe\nEarn rewards\nRefer a fleet\nSafety Cloud dashboard\nSafety Cloud login\nHAAS international sites\n   \nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://haasalert.com/about",
+    "title": "About Us | HAAS Alert",
+    "excerpts": [
+     "Safety Cloud® by HAAS Alert is the largest vehicle-to-everything (V2X) platform in the world. Our digital alerting solution is the biggest data provider to navigation apps like Waze and available on millions of passenger vehicles, connecting thousands of emergency and roadway fleets directly to the motoring public every day.\nContact us CONNECT WITH US\n\n...\n\nMeet HAAS Alert’s founders\n\nCory co-founded HAAS Alert with Noah Levens and Jigar Patel. Once, they were a trio in college. Now, they're on a mission to bring connected safety to the masses to reduce collisions and save lives.\nHAAS Alert Careers\nSafer Responses Graphic\n\nSafety and security\n\nHAAS Alert upholds the highest compliance and data privacy standards to keep you and your crews safe on the road.\nLEARN MORE\nSafer Responses Graphic\n\nPress kit\n\nDownload our press kit to learn more about who we are and how to become an active member of our community.\ndownload now\n\nFeatured articles\n\n...\n\nCall Support\n(833) 433-4227 (HAAS)\nCopyright © 2026 HAAS, Inc."
+    ]
+   },
+   {
+    "url": "https://haasalert.eu/",
+    "title": "HAAS Alert Safety Cloud® | Digital Alerting for Connected Roads",
+    "excerpts": [
+     "Book a call to see how we can help keep your team safer on the road\nBOOK A meeting\nLatest News & Press\nIndustry\nSeptember 21, 2026\nWJ Group Integrates Safety Cloud® into AVERA\nIndustry\nJuly 20, 2026\nHAAS Alert and Australian Warning Systems Partner to Bring Safety Cloud Digital Alerting to Australia and New Zealand\nPress\nJuly 16, 2026\nHAAS Alert, BMW Group, and Škoda Accelerate Europe's Road Safety By Making Live Hazard Warnings Available Across the DFRS Ecosystem\nHAAS Alert\nNews & Press Resources Contact\nLegal\nPrivacy Policy EAA Accessibility Trust Center\nGet the latest Safety Cloud news\nsubscribe\nCopyright © 2026 HAAS, Inc."
+    ]
+   }
+  ],
+  "decision_id": "decisions_a29f05dfbc90228b01a17d3768773c39"
+ }
+}

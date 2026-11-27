@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "koppla",
+  "website": "https://koppla.de",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "koppla",
+   "website": "https://koppla.de",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:43-05:00",
+ "http_status": 200,
+ "latency_s": 0.495,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.007749645869656157
+   }
+  },
+  "usage": {
+   "input_tokens": 2589,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://security.koppla.de/?itemName=certifications&source=click",
+    "title": "koppla Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "koppla Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nIntroduction from our CTO\n\nIf you are reading this document, then you are serious about security. So am I.\nI recognise that koppla has both a legal and moral responsibility to ensure that we comply with data protection legislation and industry standards.\n\n...\n\n* GDPR\n* ISO/IEC 27001\n* TISAX\n\nkoppla is reviewed and trusted by\n\n...\n\nREPORTS Pentest Report\nCOMPLIANCE ISO/IEC 27001\nLEGAL Data Processing Agreement\nPOLICIES Acceptable Use Policy\nPOLICIES Access Control Policy\nPOLICIES Anti-Malicious Software Policy\n\n...\n\nPOLICIES Bring Your Own Device (BYOD) Policy\nView all documents\n\nRisk Profile\n\n* Data Access Level Internal\n* Impact Level Moderate\n* Recovery Time Objective 24-48 hours\n* View more\n\nProduct Security"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/security/",
+    "title": "Sicherheitsrichtlinien",
+    "excerpts": [
+     "\nSicherheitsrichtlinien\n\nOwner\nLasse Steffen\nVerification\nVerified\nLast edited time\nMarch 17, 2025 4:52 PM\nTags\nPublic\nSchutz von koppla's Informations- und IT-Vermögenswerten (einschließlich, aber nicht beschränkt auf alle Computer, mobilen Geräte, Netzwerkausrüstungen, Software und sensiblen Daten) gegen alle internen, externen, vorsätzlichen oder zufälligen Bedrohungen und zur Minderung der Risiken, die mit Diebstahl, Verlust, Missbrauch, Beschädigung oder Missbrauch dieser Systeme verbunden sind.\nGewährleisten , dass Informationen vor jeglichem unbefugten Zugriff geschützt werden. Die Nutzer dürfen nur auf die Ressourcen zugreifen, für die sie eine spezielle Zugangsberechtigung besitzen. Die Vergabe von Privilegien wird streng kontrolliert und regelmäßig überprüft.\nSchutz der VERTRAULICHKEIT von Informationen."
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/",
+    "title": "Der smarteste Terminplan für dein Bauvorhaben",
+    "excerpts": [
+     "title: Der smarteste Terminplan für dein Bauvorhaben description: koppla ist die smarteste Lösung für intuitive und kollaborative Terminplanung und Steuerung – in Echtzeit für alle Bauprojekte, Phasen und Projektbeteiligten. published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nBauterminplan-Software\n\nHalte Bauprojekte in Zeit und Budget\n\nMit koppla beschleunigen Generalunternehmen, Generalplaner, Projektentwickler und Architekten ihre Terminplanung, reduzieren Risiken im Projektablauf und steigern ihre Profitabilität.\nErstgespräch buchen\n[Produktvideo ansehen], Start Rohbau, Import mit KI, Abnahme Bauherr, Export\n\nÜber 100 Unternehmen vertrauen auf koppla.\n\n100+ Bauunternehmen nutzen koppla.\n\n...\n\nUnsere Kernfunktionen\n\nSetze Bauprojekte termingerecht und im Budget um.\n\nTerminplanung, Projektsteuerung, Standardisierung, Reportings, Sicherheit\n\nTerminplanung\n\nWenn jeder Klick sitzt"
+    ]
+   },
+   {
+    "url": "https://security.koppla.de/",
+    "title": "koppla Trust Center | Powered by SafeBase",
+    "excerpts": [
+     "koppla Logo\n\nTrust Center\n\nStart your security review\nView & download sensitive information\nAsk for information\nGet access\n​\nControl K\n​\n\nOverview\n\nIntroduction from our CTO\n\nIf you are reading this document, then you are serious about security. So am I.\nI recognise that koppla has both a legal and moral responsibility to ensure that we comply with data protection legislation and industry standards. Our company value is “do the right thing for the customer” and that means not just ticking boxes to ensure your data is safe, but questioning everything we do with the intent of making it safer.\n\n...\n\n* GDPR\n* ISO/IEC 27001\n* TISAX\n\nkoppla is reviewed and trusted by\n\n...\n\nREPORTS Pentest Report\nCOMPLIANCE ISO/IEC 27001\nLEGAL Data Processing Agreement\nPOLICIES Acceptable Use Policy\nPOLICIES Access Control Policy\nPOLICIES Anti-Malicious Software Policy"
+    ]
+   },
+   {
+    "url": "https://copla.com/blog/compliance-regulations/what-is-soc-compliance",
+    "title": "What Is SOC Compliance? A SOC 2 Guide for 2026",
+    "excerpts": [
+     "This guide explains what SOC 1, SOC 2 and SOC 3 report on, how the five Trust Services Criteria and the Type 1 and Type 2 reports work, who needs one, how the audit runs, what it costs, and where SOC 2 sits next to GDPR, ISO 27001, DORA and NIS2.\n\nWhat is SOC compliance?\n\n...\n\nCopla’s guides to the Trust Services Criteria and the SOC 2 security controls list cover each in detail.\n\nSOC 2 Type 1 vs Type 2 reports\n\nA Type 1 report gives the auditor’s opinion on whether controls were suitably designed at a single point in time. A Type 2 report, also written as a Type II report, adds testing of whether they are operating effectively over a period, commonly 3 to 12 months. Procurement teams usually ask for the Type 2."
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/impressum",
+    "title": "koppla Impressum",
+    "excerpts": [
+     "title: koppla Impressum description: \"Impressum: Hier findest du alle Angaben zu rechtlichen Hinweisen, Verantwortlichen und Datenschutz.\" published: \"Nov 13, 2026, 2:58 PM UTC\"\n\nkoppla GmbH\n\nImpressum\n\nAngaben gemäß §5 Telemediengesetz (TMG)\n\nkoppla GmbH  Schopenhauerstraße 19  14467 Potsdam  Deutschland\n\nEintragung im Handelsregister\n\nHRB 33808P  Amtsgericht Potsdam\nUSt.-ID: DE331077354  St.-Nr.: 046/112/05800\n\nVertreten durch\n\nMarco Trippler und Lasse Steffen\n\nKontakt\n\nWeb\nwww.koppla.de\nE-Mail\ninfo@koppla.de\n\nHaftung für eigene Inhalte\n\nWir sind für die eigenen Inhalte, die wir zur Nutzung bereithalten, nach den allgemeinen Gesetzen verantwortlich. Eine Gewähr oder Verantwortung für Vollständigkeit, Fehler redaktioneller und technischer Art, Auslassungen usw."
+    ]
+   },
+   {
+    "url": "https://trustlists.org/company/koppla-de/",
+    "title": "Koppla De trust center | trustlists",
+    "excerpts": [
+     "Koppla De\n\nSafeBase\nKoppla De's trust center is at security.koppla.de, hosted on SafeBase.\nDirectory review Jun 2026\nListing status Community maintained\nIs this your company? Claim listing · Suggest edit\nsecurity.koppla.de Trust Center koppla.de Website\n\nSecurity and compliance\n\nAssurance and certifications\n\nISO 27001\n\nPrivacy and regulatory\n\nGDPR\n\nFrequently Asked Questions\n\nDoes Koppla De have ISO 27001?\nThe trustlists record for Koppla De includes ISO 27001 and GDPR. Confirm details on their trust center at security.koppla.de. Where can I find Koppla De's security documentation?\nKoppla De publishes a trust center on SafeBase at security.koppla.de. The listing includes ISO 27001 and GDPR.\n\nRelated listings on SafeBase\n\n1283companies useSafeBase on trustlists\nIdscan Blink Ops Novoco Meetsoci Macstadium Clio Cloudnc Cloudstaff"
+    ]
+   },
+   {
+    "url": "http://linkedin.com/company/kopplasoftware",
+    "title": "koppla | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Join now\n\nkoppla\n\nSoftware Development\n\nBerlin, BE4,712 followers\n\nWe turn chaos into ease! The intuitive scheduling tool for construction.\n\nSee jobs Follow\n* View all 30 employees\n* Report this company\n\nAbout us\n\nkoppla is the intuitive and collaborative schedule for construction sites. Plan, manage and optimize your projects with ease. Access all information in one tool, add real-time views of your site and team up all subcontractors. Our data-driven software helps you to easily react to difficulties and re-plan construction processes. Your single source of truth that makes staying in time fun!\nWebsite https://koppla.de\nExternal link for koppla\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Berlin, BE\nType Public Company\nFounded 2020"
+    ]
+   },
+   {
+    "url": "https://www.koppla.de/preise",
+    "title": "Ein Preis für alle Nutzer. Ganz ohne versteckte Kosten.",
+    "excerpts": [
+     "title: \"koppla Preise | Unbegrenzte Nutzer & intuitive Terminplanung\" description: \"Starter-, Plus- und Enterprise-Lizenzen ✓ Bei allen Paketen: unlimitierte Nutzer ✓ alle Basis-Funktionen inklusive ✓ persönliches Onboarding ✓ Jetzt kostenlos testen.\" published: \"Jun 8, 2026, 2:38 PM UTC\"\n\nUnser Preismodell\n\nEin Preis für alle Nutzer. Ganz ohne versteckte Kosten.\n\nEhrliche und durchdachte Preise für dein Unternehmen.\nStarter\n\nab 500 € / Monat\n\nFür bis zu 5 Einzelprojekte\nUnbegrenzte Nutzer\n12 Monate Laufzeit\nInklusive\nProjektbezogene Umsetzungsbegleitung\nTechnischer Support\nZugriff auf Basis-Funktionen\nMobile App für die Baustelle\nDSGVO- und ISO27001-konform\nKontinuierliche Weiterentwicklung der Software\nJetzt anfragen\nEnterprise\n\nIndividuell\n\nFlexibel skalierbar für eure Bedürfnisse\nUnbegrenzte Nutzer und Projekte\nLangfristige strategische Partnerschaft\nInklusive\nStrategisches Onboarding für das ganze Unternehmen"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/craftdrive",
+    "title": "koppla | LinkedIn",
+    "excerpts": [
+     "The intuitive scheduling tool for construction.\n\nSee jobs Follow\n* View all 41 employees\n* Report this company\n\nAbout us\n\nkoppla is the intuitive and collaborative schedule for construction sites. Plan, manage and optimize your projects with ease. Access all information in one tool, add real-time views of your site and team up all subcontractors. Our data-driven software helps you to easily react to difficulties and re-plan construction processes. Your single source of truth that makes staying in time fun!\nWebsite https://koppla.de\nExternal link for koppla\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Berlin, BE\nType Public Company\nFounded 2020\nSpecialties Construction, ConstructionTech, Software, LEAN, IT, StartUp, Berlin, Baustelle, Communication, Platform, SaaS, Prozessoptimierung, Kommunikation,"
+    ]
+   }
+  ],
+  "decision_id": "decisions_2a24523d925963ab640dbdc0618b106b"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Dengage",
+  "website": "https://dengage.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Dengage",
+   "website": "https://dengage.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.708,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_kingdom",
+    "probabilities": {
+     "united_states": 7.341378035865748e-05,
+     "canada": 0.007052967633072086,
+     "united_kingdom": 0.991930113399036,
+     "germany": 0.00011107648121452365,
+     "france": 5.665464794747252e-05,
+     "netherlands": 6.325516726429313e-05,
+     "israel": 0.00012001363522952139,
+     "india": 6.0260783010458286e-05,
+     "australia": 4.455366226723511e-05,
+     "singapore": 2.9654805793284763e-05,
+     "other": 0.00011499886269405555,
+     "unknown": 0.00034303714211222436
+    },
+    "confidence": 0.9911964873444029
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0007113062325668033,
+     "51_200": 0.9678941943146001,
+     "201_1000": 0.006392995293730803,
+     "1001_plus": 0.00031773288745928096,
+     "unknown": 0.024683771271642795
+    },
+    "confidence": 0.95986774289325
+   }
+  },
+  "usage": {
+   "input_tokens": 3008,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://dengage.com/about",
+    "title": "About D·engage",
+    "excerpts": [
+     "Zeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency. Explore Now.\n* COMPARE US\n\n...\n\nWe help brands stand out - it’s not just about marketing: it’s about listening, learning, and speaking to customers in ways that resonate deeply. We have the numbers to prove it.\nBook a Demo\nhttp://5%20global%20offices\n\n5 Global Offices\n\nWe serve our customers with local teams across Europe, MENA, LATAM & Asia.\nhttp://30+%20countries\n\n30+ Countries\n\nWe are trusted around the world with customers in 30+ countries across 5 continents.\nhttp://170+employees\n\n170+ Employees\n\nWe embraced 72 new colleagues in 2025, with D·engage represented by 18 nationalities.\nhttp://200+%20customers\n\n200+ Customers"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/dengage",
+    "title": "Dengage | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nDengage’s cover photo\n\nDengage\n\nSoftware Development\n\nLondon, London 38,231 followers\n\nThe only All-in-One Composable AI Marketing Platform.\n\nSee jobs Follow\n* View all 156 employees\n* Report this company\n\nAbout us\n\nTransform your data into meaningful customer experiences at the moments that matter most. Our Customer Experience Data Platform (CXDP) empowers marketers to deliver personalized, data-driven 1:1 engagement across every channel.\n\n...\n\n#CustomerExperience #MarketingAutomation\nWebsite https://dengage.com\nExternal link for Dengage\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters London, London\nType Privately Held\nFounded 2018\nSpecialties SaaS, Customer Insights, Customer Data Platform, Omnichannel Marketing, Mobile Marketing, Personalized Customer Engagement, Marketing Automation, On-premise, Segmentation, Content Personalization, On-Site Marketing, On cloud, and Customer Journey"
+    ]
+   },
+   {
+    "url": "https://dengage.com/",
+    "title": "Omnichannel Marketing Automation & Customer Experience Data Platform - D·engage",
+    "excerpts": [
+     "Zeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency.\nExplore Zeki\n* Why D·engage\n\n...\n\nZeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency. Explore Now.\n* COMPARE US\n\n...\n\nD·engage is a Customer Experience Data Platform with native omnichannel engagement, built on a composable customer data layer and a star schema data model.\nBook a demo Compare Us\n\n...\n\nwhite logo lexus white logo ineo white logo enterprise white logo byd white logo burgan bank white logo\n\nPowering Smart Customer Engagement\n\nComposible CDP\n\nUnify every customer touchpoint with live, connected data. Access and activate insights instantly without duplication or migration delays.\n\n360° Personalization"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/dengage",
+    "title": "Dengage company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nDengage\nSave\n\nDengage\n\nSave\nCustomer data and omnichannel marketing software for brands.\nHQ location\nLondon, United Kingdom\nWebsite\ndengage.com\nLaunch date\nJan 2018\nEmployees\n51-200people\nEnterprise value\n$8—12m\nCompany register number\n11148746\nhttps://twitter.com/dengageglobal https://www.linkedin.com/company/dengage/\nSomething missing? Suggest an update\n* B2B\n* saas\n* subscription\n* marketing\n* crm & sales\n* uk is8 creative industries\nOverview Similar companies People\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Sep 2025 * | * Future Impact Fund\n* Turkish Development Fund\n* Maxis\n\n...\n\nDengage provides customer data and marketing automation software that helps brands unify customer information and coordinate personalised campaigns."
+    ]
+   },
+   {
+    "url": "https://dengage.com/company",
+    "title": "Company - D•engage",
+    "excerpts": [
+     "D•engage was founded in 2018 with a simple yet profound belief: customer engagement should create meaningful connections. We are more than a platform; we are a partner dedicated to helping brands build genuine relationships with their audiences. With relentless innovation and a focus on empowering businesses, we serve industries worldwide while holding true to the belief that every interaction matters.\n\nWhat We Do\n\nAt D•engage, we don’t just build tools; we create bridges between brands and their customers. Every product we design, every feature we develop, stems from one belief: that great customer engagement can transform relationships.\n\n...\n\nTrusted by leading brands worldwide in industries like ecommerce, travel, financial services, and gaming. Let's Connect\n\nOur Offices\n\nLondon\n\nUnited Kingdom\n105-111 Euston Street LONDON NW1 2EW"
+    ]
+   },
+   {
+    "url": "http://pitchbook.com/profiles/company/547248-16",
+    "title": "Dengage 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2018\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 147\nEmployees\n\n* Latest Deal Type\n\n* Later Stage VC\n\n* Investors\n\n* 4\n\nDengage General Information\n\nDescription\n\nDeveloper of data-driven automation tools designed for personalized customer engagement.\n\n...\n\nReady to get started? Request a free trial\n\nDengage FAQs\n\n* \n\nWhen was Dengage founded?\n\nDengage was founded in 2018.\n* \n\nWhere is Dengage headquartered?\n\nDengage is headquartered in London, United Kingdom.\n* \n\nWhat is the size of Dengage?\n\nDengage has 147 total employees.\n* \n\nWhat industry is"
+    ]
+   },
+   {
+    "url": "https://dengage.net/",
+    "title": "Omnichannel Marketing Automation & Customer Experience Data Platform - D·engage",
+    "excerpts": [
+     "Zeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency.\nExplore Zeki\n* Why D·engage\nCustomer Data Platform\n* On-premise / On Cloud\n* Single Customer View\n* Limitless Segmentation\nSwitch to D·engage\n* Compare\nCompare D·engage\nWondering how we compare to your current platform?\n\n...\n\nSmart, not just clever, meet Zeki AI .\nSay hello to the future! Zeki, the AI built for marketers, elevates your content creation and optimizes customer experiences—boosting productivity by up to 50% and enhancing campaign efficiency.\n\n...\n\nMarketing Automation & Customer Experience Data Platform\n\nALL YOUR DATA.\n\nEVERY CHANNEL. ONE CXDP.\nYour data is not our hostage. D·engage is a Customer Experience Data Platform with native omnichannel engagement, built on a composable customer data layer and a star schema data model.\nBook a demo Compare Us"
+    ]
+   },
+   {
+    "url": "https://clodura.ai/directory/company/dengage",
+    "title": "Dengage Overview, Competitors, News, and Employees | Clodura.AI",
+    "excerpts": [
+     "By signing up you agree to ourPrivacy Policy andTerms of Service\nAlready have an account?Log In\n<Dengage Logo>\n\nDengage\n\nIT Services and IT Consulting\n\nSpecialities :\nSaas\nCustomer insights\nCustomer data platform\nOmnichannel marketing\nMobile marketing\n+8\nLast Updated: November 20, 2025\n Sign Up to View More\nRevenue\n$5.50M\nTotal Funding\n--\nSize\n51 - 200\nAbout Us\nOrg Charts\nEmployees\nBuyer Intent\nTech Stack\n\n...\n\nLondon , Ontario , Canada\nripe@dengage.com\n dengage.com \n Sign Up to View in Detail\n\nDengage Org Chart\n\n<Logo>\n\nDengage\n\n(Information Technology and Services)\n\n51 - 200\n\nAman Dotani\nCo-Founder & CEO\n View Email\n View Contact\n \nItri Osman\nCo-Founder/CTO\n View Email\n View Contact\n \nSign Up to View More Org Chart\n\nEmployees\n\nTotal Employees: 69\nTop Contacts: 36\n* C-Level 5 | VP - Level5\n\n...\n\nWhat is Dengage's industry? +\n\nDengage operates in the It services and it consulting industry.\n\nWhat is Dengage's revenue? +\n\nDengage's revenue is $5.50m\n\nWhat is Dengage's company size? +\n\nDengage has 51 - 200 employees."
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/dengage",
+    "title": "Dengage - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "obfuscation Private Series A London , England , United Kingdom 101-250 dengage.com/  \nCRM Email Marketing Information Technology Marketing Automation Messaging ## Funding Rounds\nSeries A obfuscated\nOBF in obfuscated\nobfuscation\nView 1 round ## Details\nLegal Name Dengage Operating Status Active Company Type For-profit\nContact Email engagement@dengage.com Predictions & Insights\n\n...\n\n* Export up to 2K accounts/month\n* Search 7M+ private companies\nTry Pro Free People\nView Profiles & Contacts\nHeadcount 101-250 Contacts 22 News\n\nNews and Press\n\nNews • Sep 3, 2025\nobfuscated\n\n...\n\n1,100 Number of Organizations  • $44.1B Total Funding Amount  • 7,187 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is Dengage 's headquarters? Dengage is located in London , England , United Kingdom . Who invested in Dengage ? Dengage has 5 investors including Maxis and Turkey Development Fund . When was the last funding round for Dengage ?"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/Dengage-6277",
+    "title": "Dengage - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "Software Development 149 Employees Found London, United Kingdom Founded 2018 10 Similar Companies\n149 Employees Found\n95% Email Coverage\n$200.0K Est Revenue\n6 Office HQ\n10 Similar Companies\nJun '26 Last Verified\nCompany Overview Email Format Employees Technology Stack\n\nDengage Email Format\n\nThe widely used Dengage email format is {first}@dengage.com (e.g.\n\n...\n\nDengage – Company Information\n\nIndustry\nSoftware Development Software Development\nFounded\nFounded 2018 2018\nEmployees\n51-200 employees [View all View all Dengage employees](#)\nHQ\n105-111 Euston Street, London, London, NW1 2EW, GB 105-111 Euston Street, London, London, NW1 2EW, GB\nWebsite\n[dengage.com](https://dengage.com/) [dengage.com](https://dengage.com/)\n\n...\n\njohn@dengage.com) with 100% adoption across the company.\nWhat is Dengage customer service number?\nTo contact Dengage customer service number in your country click here to find .\nWho is the CEO of Dengage?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_7f6ba10405a7dc84eb8c1248532ec168"
+ }
+}

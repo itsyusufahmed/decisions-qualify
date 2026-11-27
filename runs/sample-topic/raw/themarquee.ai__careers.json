@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Marquee",
+  "website": "https://themarquee.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Marquee",
+   "website": "https://themarquee.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:00-05:00",
+ "http_status": 200,
+ "latency_s": 0.613,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.06629268717710048
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.01804760963295366
+   }
+  },
+  "usage": {
+   "input_tokens": 5536,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://themarquee.ai/",
+    "title": "Marquee │ Recruitment, Squad and Tactical Intelligence",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nWin the decisions\n\nthat change the season.\nMarquee turns everything your club knows and everything the data shows into clear answers across recruitment and tactical intelligence, grounded in your club's DNA.\nYour work email See it live\nSOC 2, monitored by Scytale\nJavier Sobrino\n“What impressed me about Marquee is their ability to bridge cutting-edge AI with the real-world needs of Sports organizations.\n\n...\n\nToday\n\n* Disconnected stack\nEvent, tracking, physiological data, spreadsheets and internal reports, none of them talking to each other.\n* Reports by hand\nShortlists and board decks take hours to build and days to refresh.\n* Generic metrics\nNumbers that ignore how you play and who you already have.\n* Late signal\nOpportunities surface once the market has already priced them.\n\n...\n\nLatest from Marquee\n\n* Product ### Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ### Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ### Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\nView all\n\nBacked by the capital"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/marquee-raises-6-5-million-seed",
+    "title": "Marquee Raises $6.5M to Scale AI Decision Layer in Sports",
+    "excerpts": [
+     "Marquee Raises $6.5 Million to Scale AI Decision Layer Across Global Sports\n\nFunding will accelerate product development, expand AI and engineering teams and support commercial growth following rapid adoption by professional clubs.\nJuly 30, 2026\nNEW YORK - (July 30, 2026) - Marquee, an AI-native decision layer for professional sports organizations, today announced it has raised $6.5 million in total funding. Backed by Axel Springer SE , Welltech Ventures , Apex Capital , AnD Ventures , 97212 Ventures and JCP , the funding will support accelerated research and development while expanding strategic hiring across AI, engineering and data science. Marquee will also set up commercial offices in the US and the UK.\nToday, Marquee is live with more than 20 professional clubs and federations across multiple countries, including Tier 1 clubs in the Premier League and Serie A, as well as Major League Soccer organizations.\n\n...\n\nThe company plans to deploy its service to all sports, including basketball and American football later in 2026. For more information about Marquee, please visit: themarquee.ai\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai ."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news",
+    "title": "News and Updates │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nMarquee in the news\n\n* Product ## Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ## Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ## Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\n* Product ## Built secured from day one. Now SOC 2 Type II verified. September 13, 2026 Read More\n* Partnership ## Marquee becomes the official intelligence layer of Club Atlético Lanús September 2, 2026 Read More\n* Press ## Marquee Raises $6.5 Million to Scale AI Decision Layer Across Global Sports July 30, 2026 Read More\n* Partnership ## SkillCorner users can now access their data via Marquee July 14, 2026 Read More\n* Partnership ## Marquee and Gradient Sports sign a multi-year agreement July 9, 2026 Read More\n\n...\n\n* Press ## APEX Capital joins Marquee’s pre-seed round May 5, 2026 Read More\n* Press ## Marquee raises $2M pre-seed led by AnD Ventures March 16, 2026 Read More\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://www.employbl.com/companies/marquee",
+    "title": "Marquee — Jobs, Funding & Culture",
+    "excerpts": [
+     "Employbl logo Employbl\nProduct\nFor companies Pricing Blog Docs\nSign in Sign up free\nSign up free\nCOMPANY PROFILE · UPDATED 13 SEP 2026\n\nMarquee\n\nMarquee connects all your data sources and filters them through your club's DNA. They provide a 360° view of every player with contextualized insights, letting you get back to what you do best: identifying the right talent. Your data has…\nMarquee logo\nNew York City, NY\nthemarquee.ai↗\nThis profile is unclaimed — do you work here? Claim it\nClaim it →\nFounded 2025\nHeadcount 1\nOpen roles 0\nLast raised Seed\nMarquee website\nContents\nOpen Roles Funding Locations Similar Companies\nOPEN ROLES\n\nRoles at Marquee\n\nEmploybl doesn’t track Marquee’s job board yet, so there’s nothing to show here — they may still be hiring. You can also search all jobs →\nFUNDING\n\nCapital raised\n\nTotal raised\n$5,200,000\nInvestors\n97212 Ventures APEX Capital AnD Ventures Avishai Abrahami Axel Springer Jefferson Capital Partners Growth Omer Shai Welltech Ventures\nFunding rounds\n* Seed\nDiffbot knowledge graph\n97212 Ventures , APEX Capital , Welltech Ventures , Axel Springer , AnD Ventures , Jefferson Capital Partners Growth\n$4M Jul 30, 2026\n* Pre Seed\nDiffbot knowledge graph\nAnD Ventures , Omer Shai , Avishai Abrahami\n$1.2M Feb 16, 2026\nFunding data via Diffbot , SEC EDGAR filings and company announcements — each round names its source\nSign up to see capital raised →\nTAGS\n\nCategorized in\n\nIndustry\nSales & Marketing Software Sales Tech & CRM AI Agents & Applications\nLOCATIONS\n\nWhere they work\n\nMarquee offices\nLoading map…\n* New York City, NY E 51st St\nSIMILAR COMPANIES\n\nCompanies like Marquee"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/product",
+    "title": "Product: AI Scouting and Tactical Analysis │ Marquee",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nUse 100% of your data, save 70% of your time.\n\nThe intelligence is there on day one. Marquee uses 12 proprietary AI and ML models to read event, physical, off-the-ball and financial data, alongside everything your own stack holds, then scores all of it against your club's sporting DNA. The answer is specific to you.\n01 / Onboarding\n\nDefine Your Unique Sporting DNA\n\nBefore any data is processed, Marquee captures what actually makes your club your club: your style of play, your strategic objectives, your financial reality, and the archetypes you want in every position. When football moves, the platform moves with it. A new manager, a new owner, a shift in targets, and the DNA recalibrates within hours rather than staying fixed to a profile the club has outgrown.\n02 / Data Integration\n\nPlug In Your Entire Tech Stack\n\nMarquee already reads over 90 competitions across event, physical, off-the-ball and financial sources. Connect your own providers, internal notes, scouting reports and performance records, and everything runs through one decision layer. Data agnostic, no manual data entry.\n03 / Proprietary AI\n\nConsolidated and contextualized\n\n...\n\nAnalysts\n\nEvery source pulled and normalized into one profile, so you analyze the game and not spreadsheets.\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://www.themarquee.ai/news/build-or-buy",
+    "title": "Should a football club build its own AI platform? - themarquee.ai",
+    "excerpts": [
+     "Build or buy? Inside a football operating system.\n\nAI makes software easier to start. Football makes it hard to finish.\nJonathan Hazut, Co-founder and Chief Technology Officer\nOctober 21, 2026\nA Serie A club was developing its own platform when another club hired its lead developer. The club told us:\n“We have the car, but right now we’re missing the driver.\n\n...\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai .\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written.\n\n...\n\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\nThe list above opens on the US, Canada, the UK and Europe, and Australia, and the index covers every country. Type any city, state or country into the location box to see only sales jobs near you, posted in the last 24 hours, or start with one of these:\n* New York\n* Los Angeles\n* Chicago\n* Austin\n* Toronto\n* Vancouver\n* London\n* Manchester\n* Dublin\n* Berlin\n* Amsterdam\n* Paris\n* Sydney\n* Melbourne\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n* SmartRecruiters 8 of 196\n\nWhere\n\n...\n\nGet jobs like these matched to you\n\nHiringNow reads these career sites all day and matches each new job to your resume, so you can apply while the posting is still fresh.\nGet started free\n\nMore jobs posted today\n\nAll jobs posted today\n\nBy role\n\n17 roles, busiest first\n* Entry-level jobs 298 new today\n* Sales jobs 196 new today\n* Operations jobs 132 new today\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found. ### How often is this list of sales jobs updated?\nThe list is refreshed every few minutes. HiringNow checks busy career sites every 5 to 15 minutes and quieter ones every few hours, and a job leaves the list once the employer takes it down. The time at the top of the page says when the numbers were last read.\nHiring Now\nApply before the job hits LinkedIn, Indeed and other job boards. An AI job search agent that works from the employer's own careers page, and sends nothing without your approval.\nhelp@hiringnow.ai\n* \n* \n* \nProduct"
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\n...\n\nPages with enough open roles to compare\nSoftware Engineer jobs at Rippling 82 Account Executive jobs at Rippling 26 Engineering Manager jobs at Rippling 19 Account Manager jobs at Rippling 15 Marketing Manager jobs at Rippling 6 Project Manager jobs at Rippling 6 Accountant jobs at Rippling 6 Customer Support jobs at Rippling 5\nSee how you match to open Sales Development Representative roles at Rippling — free, no spam.\nJoin Dreamwork — free →\nHiring data on this page comes from dreamwork 's index of public job postings.\nUpdated November 23, 2026"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\nWith Aerovy, OEMs:"
+    ]
+   },
+   {
+    "url": "https://techsalesjobs.org/jobs/remote/sdr-bdr",
+    "title": "Remote SDR / BDR Jobs (97 open) | TechSalesJobs.org",
+    "excerpts": [
+     "3. SDR / BDR\n4. Remote SDR / BDR Jobs\n\nRemote SDR / BDR Jobs (97 open)\n\nLast updated 2026-11-23\nBest value\n3 months of fresh tech sales jobs for $49\n30-day money-back guarantee\nStraight from company career pages. Full refund within 30 days if it's not for you.\nJoin for $49 / 3 months Cancel anytime.\n97 open tech-sales jobs at 72 companies. 21 new in the last 7 days. Top hiring companies: Atlassian (5), EvenUp (5), Alcumus (4), Codekeeper (4), Acumatica (2). 100% mention remote work. Posted ranges: median $60,000–$80,000 across 48 listings.\nThese remote listings use the existing United States applicant-eligibility rule; unqualified remote listings use the site's US default.\n\nFreshest open jobs\n\nSales Development Associate (Remote)\n\nNew\nClera\nRemote\n$60,000 - $80,000\nSales Development AssociateDepartment: EngineeringLocation: remoteCompensation: $60K – $80KEmployment Type: FullTimeAbout the RoleJoin an early-stage ...\nApply Now\nPosted 1 day ago\n\n...\n\n* Page 1 of 2\n* Next page\n\nPosted salary ranges\n\nBased on 48 salary ranges posted in job listings on TechSalesJobs.org between 2026-10-25 and 2026-11-22\n* Percentile | Posted minimum | Posted maximum\n* 25th | $54,000 | $60,000\n* 50th | $60,000 | $80,000\n* 75th | $83,500 | $117,500\nThese are amounts advertised in listings, not verified earnings or outside salary estimates.\n\n...\n\nQuestions about these listings\n\nHow many remote sdr / bdr jobs are listed?\n\n97 active, non-expired tech-sales listings are in this slice of our latest daily snapshot.\n\nWhich companies are hiring?\n\nAtlassian: 5 open listings; EvenUp: 5 open listings; Alcumus: 4 open listings; Codekeeper: 4 open listings; Acumatica: 2 open listings.\n\nHow many listings mention remote work?\n\n97 of 97 listings (100%) mention remote work.\n\nWhat salary data is available?\n\n48 parsed annual USD ranges were posted between 2026-10-25 and 2026-11-22. The median posted minimum is $60,000 and the median posted maximum is $80,000."
+    ]
+   }
+  ],
+  "decision_id": "decisions_261355c3132d7df7cea58082bd218dcb"
+ }
+}

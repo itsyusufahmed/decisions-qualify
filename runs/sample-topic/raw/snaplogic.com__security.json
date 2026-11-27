@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SnapLogic",
+  "website": "https://snaplogic.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SnapLogic",
+   "website": "https://snaplogic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.528,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9983193879438498
+   }
+  },
+  "usage": {
+   "input_tokens": 2669,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://snaplogic.com/security-standards",
+    "title": "Security Standards | SnapLogic",
+    "excerpts": [
+     "Security Overview\n\nSnapLogic uses reasonable methods designed to protect Customer Data from unauthorized access, use, and loss including physical, technical, and administrative safeguards. Customer Data is logically segregated from that of other customers.\n\nStandards and Certifications\n\nSnapLogic annually receives third party audits for compliance with AICPA SOC 2 Type 2, SSAE18 Type II, ISAE 3402 Type 2 standards, as well as the U.S. Health Insurance Portability and Accountability Act (“HIPAA”), including as amended by the Health Information Technology for Economic and Clinical Health Act (“HITECH”). SnapLogic follows OWASP coding practices for product development. The most recent certifications and/or audit summary letters are available upon Customer’s request under NDA.\n\nEncryption"
+    ]
+   },
+   {
+    "url": "https://docs.snaplogic.com/security/security-about.html",
+    "title": "Security",
+    "excerpts": [
+     "search-icon SnapLogic Logo SnapLogic Documentation\n+ _search-icon_\n\n\n+ search-icon\n+ _search-icon_\nsearch-icon close-icon\n\nSecurity\n\nCustomers entrust SnapLogic applications with integration and orchestration of their business-critical data. SnapLogic provides a secure development and deployment platform. Refer to Security Standards to find the latest information on SnapLogic's certifications and our System Organization and Controls (SOC) 3 report.\nEnvironment admins (Org admins) configure security settings. This section introduces the SnapLogic Platform and describes security features that control:\n* Secure communication\n* Pipeline Access\n* User accounts\n* Endpoint credentials\nThe migration of the legacy docs to this site is in progress. thumbsup-icon"
+    ]
+   },
+   {
+    "url": "http://snaplogic.com/products/security-compliance",
+    "title": "Security & Compliance for SnapLogic Integration Platform",
+    "excerpts": [
+     "Meet with our integration security experts\n\nBook a Demo\n\nCompliance certifications\n\nSnapLogic upholds the highest security and compliance standards so that our customers do not have to compromise data integration with security and governance.\nAICPA SOC1 Type 2 AICPA SOC 2 Type 2 AICPA SOC3 HIPAA Compliant\nGDPR Compliant SSAE 23\nAICPA SOC1 Type 2 AICPA SOC 2 Type 2 AICPA SOC3 HIPAA Compliant\nGDPR Compliant SSAE 23\nThe SnapLogic Platform for Agentic Integration is certified by third parties with SOC 1 Type 2 (ISAE 3402 / SSAE 22), SOC 2 Type 2, SOC 3, and HIPAA-HITECH. Additionally, the platform is compliant with CCPA (California Consumer Privacy Act), GDPR (EU: General Data Privacy Regulation), and general privacy standards.\nThe SnapLogic Platform runs on Amazon Web Services (AWS) cloud infrastructure, one of the most powerful and flexible cloud computing environments."
+    ]
+   },
+   {
+    "url": "https://thirdpartyindex.com/vendors/snaplogic",
+    "title": "SnapLogic subprocessors, DPA & security · Third Party Index",
+    "excerpts": [
+     "SnapLogic (snaplogic.com): subprocessors, data processing agreement, security documents and changes, as monitored by Third Party Index.\n* Page: https://thirdpartyindex.com/vendors/snaplogic\n* Documents last verified: 2026-11-20\n* Transparency rating: 72/100 (how much it publishes, not how secure it is): Subprocessor list 30/30; Processing locations 8/8; Purposes 7/7; Data processing addendum 0/12 (not found); Trust center 8/8; Privacy policy 6/6; security.txt 0/6 (not found); Security page 5/5; Status page 0/5 (not found); Vulnerability disclosure 0/5 (not found); Pages still reachable 8/8\n\n...\n\nDocuments\n\n* Document | URL | Last verified | Last changed\n* Trust center | https://trust.snaplogic.com/ | 2026-11-20 | 2026-11-20\n\n...\n\n* Terms | https://www.snaplogic.com/terms-of-use | 2026-11-20 | 2026-09-22\n* Security page | https://www.snaplogic.com/products | 2026-11-20 | 2026-10-09\n\nSubprocessors (10)"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/resources/white-papers/soc-3-report",
+    "title": "SOC 3 Report for the SnapLogic Intelligent Integration Platform",
+    "excerpts": [
+     "title: \"SOC 3 Report for the SnapLogic Intelligent Integration Platform\" url: \"https://www.snaplogic.com/resources/white-papers/soc-3-report\" date: \"2026-03-02 20:58:39\" type: \"whitepaper\"\n\nWhite Paper\n\nSOC 3 Report for the SnapLogic Intelligent Integration Platform\n\nSnapLogic is dedicated to providing and maintaining enterprise-level security controls in our Intelligent Integration Platform (IIP).\nThe System and Organization Controls (SOC 3) Report is the result of an official third-party evaluation to provide reasonable assurance that SnapLogic’s service commitments and system requirements were achieved. Our demonstration of compliance is based on the trust services criteria relevant to security, availability, confidentiality, and privacy (applicable trust services criteria), and is outlined in detail in the report.\nFor more details on SnapLogic’s commitment to security, download the SOC 3 Report.\n\nAccess the White Paper"
+    ]
+   },
+   {
+    "url": "https://docs.snaplogic.com/security/certificate-renewal.html",
+    "title": "SnapLogic certificate updates",
+    "excerpts": [
+     "SnapLogic TLS certificates are associated with SnapLogic domains and apply to communication with the control plane and with Cloudplexes. SnapLogic updates TLS certificates periodically.\n\n...\n\nThe tables on this page list the scheduled updates for SnapLogic U.S. and international domains. The .io certificates are used by FeedMasters for APIM Ultra Tasks.\nDownload the certificate chain from the links below before the renewal date and upload them to the appropriate trust stores.\n\n...\n\n* The TLS certificate for *.emea.snaplogic.io is scheduled for update during a maintenance window on November 19, 2026, from 8:30 PM to 9:30 PM PT. The current certificate expires on November 24, 2026. The new certificate will be valid until May 10, 2027.\nThere is no downtime when we update the certificates.\n\n...\n\n* 5 Oct 2026 | 26 Feb 2027 | cdn.elastic.snaplogic.com *.elastic.snaplogic.com | 30 minutes | cdn.elastic.snaplogic.com snaplogic.io.zip elastic2.snaplogic.com.zip us2.snaplogic.io.zip\n* 25 Jan 2027 | 25 Feb 2027 | *.snaplogic.io | 30 minutes\n* 14 Sep 2026 | 7 Mar 2027 | *.elastic2.snaplogic.com | 30 minutes"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/wp-content/uploads/2022/07/Security-and-Privacy-Overview-White-Paper-2022-Edit.pdf",
+    "title": "Security and Privacy Overview",
+    "excerpts": [
+     "SnapLogic’s legal department,\nin connection with the security team, is responsible for\nconfrming the implementation of these procedures.\nSnapLogic performs various types of internal and third-\nparty audits to validate compliance with SnapLogic,\ncustomer, and regulatory requirements. The SnapLogic\nplatform has been certifed by third parties for SOC2 Type\nII, HIPAA, SSAE18 Type II, and ISAE 3402 Type 2 standards.\nIt also complies with CCPA (Califronia Consumer Privacy\nAct), GDPR (EU: General Data Privacy Regulation), and\nEU-US Privacy Shield frameworks. Upon completion\nof each audit, a written report of the fndings and\nrecommendations is created and maintained in a secure\ncentral repository. If a non-compliance defciency or\nother fnding is discovered during the course of an audit,"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/wp-content/uploads/2017/11/wp-sl_securityovw-LTR_v6.pdf",
+    "title": "Security and Privacy Overview - SnapLogic",
+    "excerpts": [
+     "SnapLogic’s legal department,\nin connection with the security team, is responsible for\nconfrming the implementation of these procedures.\nSnapLogic performs various types of internal and third-\nparty audits to validate compliance with SnapLogic,\ncustomer, and regulatory requirements. The SnapLogic\nplatform has been certifed by third parties for SOC2 Type\nII, HIPAA, SSAE18 Type II, and ISAE 3402 Type 2 standards.\nIt also complies with GDPR, European Union-U.S., and\nSwiss-U.S. Privacy Shield frameworks. Upon completion\nof each audit, a written report of the fndings and\nrecommendations is created and maintained in a secure\ncentral repository. If a non-compliance defciency or\nother fnding is discovered during the course of an audit,\nSnapLogic promptly assesses, prioritizes, mitigates, or\nidentifes appropriate compensating controls."
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/wp-content/uploads/2026/07/SnapLogic-Company-Overview-2026.pdf",
+    "title": "SnapLogic Company Overview Data Sheet",
+    "excerpts": [
+     "DATA SHEET\n\nWho We Are\n\nSnapLogic powers the agentic enterprise. The company’s Agentic Integration and Applied AI Platform serves as the AI operational layer for the enterprise, securely connecting applications, data, APIs and AI agents across cloud, on-premise and hybrid environments.\n\n...\n\nToday, SnapLogic leads the market in AI-powered integration and automation, trusted by Global 2000 enterprises across Financial Services and Banking, Healthcare, Life Sciences, Retail, Manufacturing, Technology, and the Public Sector.\n\n...\n\nThat footprint supports hundreds of enterprise customers, including many Global 2000 companies that depend on the platform for mission-critical work. Every month, the platform processes billions of documents and API calls across those customer environments, reflecting the volume enterprises trust it to handle day in and day out.\n\n...\n\nAI-Native : Built AI-first from day one, the platform embeds AI capabilities directly into its core, giving every workflow native access to AI at every layer.\nTrusted: SnapLogic holds SOC 2 Type II certification, with enterprise security, compliance, and governance built in.\nRecognized: Gartner ® names SnapLogic a Leading Visionary in its Magic Quadrant™ for Data Integration and iPaaS, and includes it in its Emerging Magic Quadrants for AI Agent Development and No-Code Agent Builders."
+    ]
+   },
+   {
+    "url": "https://docs.snaplogic.com/security/certificates-about.html",
+    "title": "TLS certificates",
+    "excerpts": [
+     "Clients use TLS Certificate Authority (CA) certificates to validate responses from the SnapLogic Platform. SnapLogic periodically updates certificates for the control plane. To avoid issues, configure trust stores with the latest TLS certificates. These certificates enable secure communication with the control plane and with Cloudplexes.\nGroundplex nodes have self-signed CA certificates. You should configure clients that call Groundplex URLs to accept the self-signed certificates. For Groundplex nodes that receive requests from sources other than the control plane, we recommend use of a load balancer . With respect to TLS certificates:\nImportant: Implemented Transport Layer Security (TLS) version 1.3 to strengthen encryption standards and to improve performance for control plane communications."
+    ]
+   }
+  ],
+  "decision_id": "decisions_399fb48e25180ee5d14736d2027fe639"
+ }
+}

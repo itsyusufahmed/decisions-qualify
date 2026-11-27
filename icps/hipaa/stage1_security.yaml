@@ -1,0 +1,24 @@
+# HIPAA-gap funnel, stage 1 of 3: the security page.
+# Buyer: a compliance-automation vendor selling its HIPAA module. Its best prospect already holds SOC 2 (a compliance
+# program and budget exist) and has not stated HIPAA compliance or a BAA (the gap is the sale). Both facts live on the
+# trust center or security page, so this stage is one request per company (evidence tag: security).
+# Gates: SOC 2 must be stated; HIPAA must NOT be stated (a predicate gate with accept: [no]). No triggers: every
+# company whose gates both pass is fit and goes to stage 2. Soft criteria ride in the same request at no extra cost
+# and are used only to rank later; handles_health_data is new (2026-11-27) and has no truth table.
+# Input: the database pull (US, software, 201-5,000 employees). Output fit.csv feeds stage 2.
+
+name: hipaa-gap-stage1-security
+description: States SOC 2 and does not state HIPAA or a BAA, read from the trust center or security page.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+
+gates:
+  - criterion: states_soc2
+  - criterion: states_hipaa
+    accept: ["no"]   # quoted: bare no is a YAML boolean
+
+soft:
+  - criterion: states_iso27001
+  - criterion: has_trust_center
+  - criterion: handles_health_data

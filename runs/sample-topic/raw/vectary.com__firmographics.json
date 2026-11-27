@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Vectary",
+  "website": "https://vectary.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vectary",
+   "website": "https://vectary.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.518,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.982206949167752,
+     "canada": 0.0005396036331805365,
+     "united_kingdom": 0.00038548620099039635,
+     "germany": 0.0005497619625496606,
+     "france": 0.00012420627773739924,
+     "netherlands": 0.00020987623364869575,
+     "israel": 0.0007919305639618455,
+     "india": 0.00013139607307442112,
+     "australia": 0.00012486281132936374,
+     "singapore": 0.0001428219610335999,
+     "other": 0.010637339393999645,
+     "unknown": 0.0041557657207422615
+    },
+    "confidence": 0.9805893990920931
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9637283138205112,
+     "51_200": 0.001077552853573957,
+     "201_1000": 0.00037242355532521315,
+     "1001_plus": 0.00027581760093735617,
+     "unknown": 0.034545892169652086
+    },
+    "confidence": 0.9546603922756388
+   }
+  },
+  "usage": {
+   "input_tokens": 2758,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/vectary",
+    "title": "Vectary | LinkedIn",
+    "excerpts": [
+     "Redwood City, California 7,527 followers\n\nOnline design platform for AI-accelerated ideation, interactive 3D & AR presentations and sharing & embedding 3D content\n\nFollow\n* View all 18 employees\n\n...\n\nOr begin in Canvas with sketches, notes, and references, generate ideas and develop concepts with AI across 2D, 3D, and AR, and bring them to life in Studio.\n\n...\n\nBuilt for invention, not just marketing.\nWebsite http://www.vectary.com\nExternal link for Vectary\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2014\nSpecialties 3d design, Design software, AR, No-code, configurators, product design, 3d software, 3d animation, ui design, webgl, 3d website, 3d texture, 3d viewer, 3d optimization, 3d cms, 3d manuals, and CAD sharing\n\nLocations\n\n* Primary\n541 Jefferson Ave\nRedwood City, California 94063, US\nGet directions\n\nEmployees at Vectary\n\n* ### Jeff Hansen\n* ### Peter Bero"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/vectary",
+    "title": "Vectary — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\n3D design tool for modeling and customization that provides easy ways to create complex shapes\nRedwood City, United States Founded 2014 Consumer Services\n\nAbout Vectary\n\nVectary operates as a free online 3D design and Augmented Reality (AR) platform, catering to designers, developers, and businesses looking to create and share 3D content for the web.\n\n...\n\nThe platform also includes a 3D asset library, enabling users to either build their own models or use ready-made assets, further simplifying the design process.\n\n...\n\nAt a glance\n\nStatus Operational\nEmployees 18\nOpen positions None listed\nDealroom signal 60.7 /100\nIndustry Media\nSub-industry Content production\nSector Modeling, Hard Tech\nTechnology 3D Technology\nClient focus B2B\nLinks Website LinkedIn X\nLocal ecosystem ↗\nRevenue $1–10M Latest reported FY\nHeadcount <100 Current team size"
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/privacy-policy/",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. → Canvas\n\nPrivacy Policy\n\nEffective Date: August 10, 2026\nThis privacy policy (the \" Privacy Policy \") describes the processing of your personal data by Vectary, Inc. with its registered address at 1209 Orange Street, Wilmington, Delaware 19801, United States of America (the \" Company \", \" we \", or \" us \") for the purpose of providing you with our services located at www.vectary.com (the \" Site \") where you can create and share audiovisual content, using Vectary´s collaborative platform, consisting of (a) Canvas, a whiteboarding tool for research,\n\n...\n\nWhen you visit or interact with our pages on social media platforms, such as Facebook, LinkedIn, Twitter, Instagram, YouTube, Pinterest and other third-party platforms, you are agreeing to the platform provider’s privacy policy."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/vectary",
+    "title": "Vectary company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nVectary\nSave\n\nVectary\n\nSave\n3D design tool for modeling and customization that provides easy ways to create complex shapes.\nHQ location\nRedwood City, United States\nWebsite\nvectary.com\nLaunch date\nOct 2014\nEmployees\n11-50people\nEnterprise value\n$37m\nCompany register number\n47946962\nhttps://twitter.com/vectary https://www.facebook.com/vectary3d https://www.linkedin.com/company/vectary/\nSomething missing? Suggest an update\n\n...\n\nMade with AI Edit\nVectary operates as a free online 3D design and Augmented Reality (AR) platform, catering to designers, developers, and businesses looking to create and share 3D content for the web.\n\n...\n\nVectary's business model is primarily freemium, offering a free tier with basic functionalities and premium plans that unlock advanced features and collaborative tools."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/107767-45",
+    "title": "Vectary 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2014\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 30\nEmployees\n\n* Latest Deal Type\n\n* Series A\n\n* Latest Deal Amount\n\n* $4.6M\n\n* Investors\n\n* 5\n\nVectary General Information\n\nDescription\n\nDeveloper of a three-dimensional (3D) and augmented reality design platform intended to visualize content in an immersive manner. The company's platform offers tools for modeling and customization, as well as provides tutorials to show easy ways to create complex models, enabling users to create interactive experiences to get ideas across or solve problems for"
+    ]
+   },
+   {
+    "url": "https://eqtventures.com/company/vectary",
+    "title": "EQT Ventures - Vectary",
+    "excerpts": [
+     "Unlocking the potential of 3D\n\n* Company Name: Vectary\n* Industry: Design Tech\n* Website: https://www.vectary.com/\n* Description: 3D and Augmented Reality design platform\n* Geography: Slovakia\n* Announcement date: October 20 2020\n* Stockholm Regeringsgatan 25\n* London 30 Broadwick Street\n* Berlin Rosenstraße 16\n* Paris 13 Rue du Docteur Lancereaux\n* New York The Grace Building 1114 Avenue of the Americas 45th Floor New York, NY 10036 USA"
+    ]
+   },
+   {
+    "url": "https://content.pitchbook.com/profiles/company/107767-45",
+    "title": "Vectary",
+    "excerpts": [
+     "Vectary\nName: Vectary Legal name: Vectary Inc. Headquarters: Wilminghton, DE Website: www.vectary.com Founded: 2014 Primary industry: Information Technology > Software > Multimedia and Design\n\n...\n\nDeveloper of a three-dimensional (3D) and augmented reality design platform intended to visualize content in an immersive manner.\n\n...\n\nOwnership status: Privately Held (backing) (as of 2016-09-21) Financing status: Venture Capital-Backed (as of 2026-04-01) Last financing date: 2026-04-01 Last financing deal types: Secondary Transaction - Private Total raised: USD 14.396 million\nEmployees: 14 (as of"
+    ]
+   },
+   {
+    "url": "https://craft.co/vectary",
+    "title": "Vectary Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Craft\nAdvanced\nProduct\nSolutions\nPartners\nResources\nCompany\nToggle menu\n* Home\n* / Vectary\n\nVectary\n\nTotal Funding\n$10.1 M\n\nVectary Summary\n\nCompany Summary\n\nOverview Vectary is a provider of a 3D and augmented reality design platform with a library of scenes, models, and materials. Its solution works in the browser and enables users to create AR content for e-commerce, web or retail, as well as 3D content for graphic design, game design, or printing.\nType Private\nStatus Active\nFounded 2014\nHQ Dover, DE, US | view all locations\nWebsite https://www.vectary.com/\nCybersecurity rating\nSectors * Technology\n* 3d modeling\n* augmented reality\n* graphic design\n* platform\n* Homepage\n\n...\n\nPavol Sovis, CTO & Co-Founder\n\n* Linkedin\n\nLocations View all\n\n1 location detected\n\n* \n\nDover, DE HQ\n\nUnited States\n160 Greentree Dr"
+    ]
+   },
+   {
+    "url": "https://eqtgroup.com/about/current-portfolio/vectary",
+    "title": "Vectary | EQT Portfolio",
+    "excerpts": [
+     "EQT Logo\n* Who we are\n* What we do\n* Shareholders\n* Insights\nClose\nSearch Icons\nLP Login\nSearch Icons\nLP Login\nSearch Icons\n1. Current Portfolio /\n2. Vectary\nCurrent Portfolio\n\nVectary\n\nUnlocking the potential of 3D\nKey Facts\nSector Design Tech\nCountry Slovakia\nFund EQT Ventures II\nEntry 2020\nWebsite Vectary\nVectary\n\nDo You Want to Know More?\n\nWe are eager to explore how we can achieve great things together.\nContact us\nEQT — Better Never Ends\nGo to the top Arrow right\n©EQT AB 2026. All rights reserved."
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/vectary",
+    "title": "Vectary Overview, Address & Contact - Prospeo",
+    "excerpts": [
+     "Prospeo\n* Login\n* Get Started\nHero Section Background Hero Section Background\nVectary\n\nVectary\n\nSoftware Development • Flag of US Redwood City, California, United States • 21-50 Employees\nView Top Employees At Vectary\nCompany overview\n* Headquarters | 541 Jefferson Ave, Redwood City, California 94063, US\n* Phone number | +1421905442910\n* Website | vectary.com\n* SIC | 733\n\n...\n\nWhat is the address of Vectary?\nVectary is located in Redwood City, California, US.\nWhat is the phone number of Vectary?\nYou can reach Vectary at +1421905442910 .\nWhen was Vectary founded?\nVectary was founded in 2014 , making it 12 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Vectary have?\nVectary has approximately 21-50 employees. The company continues to grow its workforce to support its business operations and expansion.\nHow much funding has Vectary raised?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f822363566feb31add05f2c09bea0fdf"
+ }
+}

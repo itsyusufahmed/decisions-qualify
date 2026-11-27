@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Marquee",
+  "website": "https://themarquee.ai",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Marquee",
+   "website": "https://themarquee.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:00-05:00",
+ "http_status": 200,
+ "latency_s": 0.606,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9728046775653486,
+     "canada": 0.0004009171780540268,
+     "united_kingdom": 0.0003426539162158288,
+     "germany": 0.00014775357729773778,
+     "france": 0.00011807976858746865,
+     "netherlands": 0.00012322677529920457,
+     "israel": 0.020378952437416255,
+     "india": 0.00014034005413574545,
+     "australia": 0.00017152101166814215,
+     "singapore": 0.00012769196278558992,
+     "other": 0.0011021811634671019,
+     "unknown": 0.004142004589724409
+    },
+    "confidence": 0.9703323755258348
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9649717637852401,
+     "51_200": 0.0024204638884016737,
+     "201_1000": 0.0005889217580368419,
+     "1001_plus": 0.0004270997639306342,
+     "unknown": 0.03159175080439066
+    },
+    "confidence": 0.95621470473155
+   }
+  },
+  "usage": {
+   "input_tokens": 5200,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/themarqueeai",
+    "title": "Marquee | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nMarquee’s cover photo\n\nMarquee\n\nSpectator Sports\n\nNew York, NY 4,355 followers\n\nWin the decisions that change the season.\n\nFollow\n* View all 25 employees\n* Report this company\n\nAbout us\n\nMarquee helps you win the decisions that change the season. It unifies everything your club knows with everything the data shows, weighs it against your club's sporting DNA, and returns football-ready answers in seconds. Professional clubs use Marquee across recruitment, squad management, and match preparation. Recruitment: Search the market in plain football language. Get the full scout report in Player 360. See every target scored by xFit (Expected Club Fit) against your system and your squad. Opportunity Radar keeps scanning for undervalued players who fit your profile, and tells you when it finds one. Analysis: Pre-match, post-match and set-piece reports covering how a matchup is likely to break, what happened against what was expected, and where you score and concede. What changes for you: Use 100% of the data you already pay for, save 70% of your time. Powered proprietary AI and ML models, co-developed with some of the world's most respected recruitment departments. Every insight traces back to a source you can inspect. No black boxes. Learn more at themarquee.ai.\nWebsite themarquee.ai\nExternal link for Marquee\nIndustry Spectator Sports\nCompany size 11-50 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\nE 51st St\nNew York, NY 10022, US\nGet directions\n* 3 Arik Einstein\nHerzliya, Tel-Aviv District 46, IL\nGet directions\n\nEmployees at Marquee\n\n* ### Roy Geva Glasberg\n* ### Rob Greenberg\n* ### Vadim Romanov\n* ### Yuval Foox\nSee all employees\n\nUpdates\n\n* \nMarquee\n4,355 followers\n1d\n* Report this post\nUnbeaten Borussia Dortmund have a weaker side. It happens to be Borussia VfL 1900 Mönchengladbach GmbH 's favourite. Marq, Marquee’s AI agent powered by machine learning models, built this pre-match report on Borussia Dortmund automatically. Here it is from Borussia Mönchengladbach’s side, ahead of Saturday at Borussia-Park: 01 The press."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/marqueeai",
+    "title": "Marquee | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nMarquee’s cover photo\n\nMarquee\n\nSpectator Sports\n\nNew York, NY 4,314 followers\n\nWin the decisions that change the season.\n\nFollow\n* View all 19 employees\n* Report this company\n\nAbout us\n\nMarquee helps you win the decisions that change the season. It unifies everything your club knows with everything the data shows, weighs it against your club's sporting DNA, and returns football-ready answers in seconds. Professional clubs use Marquee across recruitment, squad management, and match preparation. Recruitment: Search the market in plain football language. Get the full scout report in Player 360. See every target scored by xFit (Expected Club Fit) against your system and your squad. Opportunity Radar keeps scanning for undervalued players who fit your profile, and tells you when it finds one. Analysis: Pre-match, post-match and set-piece reports covering how a matchup is likely to break, what happened against what was expected, and where you score and concede. What changes for you: Use 100% of the data you already pay for, save 70% of your time. Powered proprietary AI and ML models, co-developed with some of the world's most respected recruitment departments. Every insight traces back to a source you can inspect. No black boxes. Learn more at themarquee.ai.\nWebsite themarquee.ai\nExternal link for Marquee\nIndustry Spectator Sports\nCompany size 11-50 employees\nHeadquarters New York, NY\nType Privately Held\nFounded 2025\n\nLocations\n\n* Primary\nE 51st St\nNew York, NY 10022, US\nGet directions\n* 3 Arik Einstein\nHerzliya, Tel-Aviv District 46, IL\nGet directions\n\nEmployees at Marquee\n\n* ### Roy Geva Glasberg\n* ### Rob Greenberg\n* ### Vadim Romanov\n* ### Yuval Foox\nSee all employees\n\nUpdates\n\n* \nMarquee\n4,314 followers\n1d Edited\n* Report this post\nAI in football: build, buy or bin it? That was the question at Marquee ’s private dinner in London last week, with decision makers from clubs including Crystal Palace Football Club , Juventus Football Club , Paris Saint-Germain , Celtic Football Club , St Johnstone FC , SC Paderborn 07 GmbH & Co. KGaA , Mamelodi Sundowns F.C. , SK Sigma Olomouc and Dagenham & Redbridge Football Club . Stuart Fenton , Head of AI at Reading Football Club , shared why Reading chose to buy Marquee rather than build: what earned the trust of owners, recruitment and football staff, and how it already helps Reading win points and identify the right players."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/marquee_3",
+    "title": "Marquee company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Marquee\n\nSave\nFootball recruitment tactical AI.\nHQ location\nTel Aviv-Yafo, Israel\nWebsite\nthemarquee.ai\nLaunch date\n2025\nEmployees\n11-50people\nEnterprise value\n$26—39m\nlinkedin.com/company/marqueeai/\nSomething missing? Suggest an update\n* B2B\n* saas\n* sports\n* out of stealth\nOverview Similar companies\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Feb 2026 * | * Avishai Abrahami\n* AnD Ventures\n* Ami Serkis\n* * Omer Shai | $1.2m | Seed\n* Jul 2026 * | * Axel Springer\n* AnD Ventures\n* Well-Tech Ventures\n* Apex Capital\n* 97212 Ventures\n\n...\n\nPositioning unlocks the large share of paid sports data clubs underuse.\nMarquee sells sports intelligence software to football clubs. The business model is B2B SaaS for football recruitment and tactics.\nkeywords: football recruitment AI, club tactical intelligence, Marquee football, scouting AI soccer, opposition analysis football, squad DNA recruitment\nHeadcount\nThis is a premium feature\nUnlock Premium access to view detailed headcount data, with breakdowns by department and location."
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/",
+    "title": "Marquee │ Recruitment, Squad and Tactical Intelligence",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nWin the decisions\n\nthat change the season.\nMarquee turns everything your club knows and everything the data shows into clear answers across recruitment and tactical intelligence, grounded in your club's DNA.\nYour work email See it live\nSOC 2, monitored by Scytale\nJavier Sobrino\n“What impressed me about Marquee is their ability to bridge cutting-edge AI with the real-world needs of Sports organizations.\n\n...\n\nLatest from Marquee\n\n* Product ### Build or buy? Inside a football operating system. October 21, 2026 Read More\n* Partnership ### Reading FC and Marquee: built for the journey back September 30, 2026 Read More\n* Product ### Half a Pattern: is a squad’s weakest position the right place to sign? September 25, 2026 Read More\nView all\n\nBacked by the capital"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/about",
+    "title": "About Marquee │ The Decision Layer for Sport",
+    "excerpts": [
+     "Marquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\n\nThe AI-native decision layer for sport.\n\nFootball experts should be doing football work. Marquee gives you 70% of your time back, so you can spend it on what only you can do: the footballing decision.\n\nAbout Us\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club's sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics.\nMarquee was built inside the game, not around it. From day one, practitioners in recruitment departments across the Premier League, Serie A, the Eredivisie and MLS shaped what the platform does and how it does it. Every model was tested against the way real clubs actually work, by the people who do the work.\n\nBuilt by Experts, for Experts\n\nThe Problem\n\nClubs spend $3.5B a year on data, and a recruitment department still loses most of its week to manual work. Over half of transfers fail anyway.\n\nThe Solution\n\nAn AI-native decision layer that unifies scattered data and filters every answer through your club's sporting DNA.\n\nThe Outcome\n\nNo data collection, no black boxes. Just clean, instant insights so experts can get back to the game.\n\n...\n\nSenior Solution Architect\nChen Yanai\n\nChen Yanai\n\nSenior Data Scientist\nIdo Aviram\n\nIdo Aviram\n\nSoftware Engineer\nTal Almog\n\nTal Almog\n\nChief of Staff\nGerard Esteban\n\nGerard Esteban\n\nHead of Business Development\nFootball\nLive\nBasketball\nComing Q4 2026\nAmerican Football\nComing soon\nBaseball\nComing soon\nRugby\nComing soon\nCricket\nComing soon\n\nBacked by the capital\n\nthat knows the game.\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\nAPEX\nAxel Springer\n97212 Ventures\nAnD Ventures\nWELLtech Ventures\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://www.calcalistech.com/ctechnews/article/kbfidxotv",
+    "title": "Starting from an Arsenal fan group, Marquee says it’s the \"Claude Code\" for sports re | Ctech",
+    "excerpts": [
+     "Starting from an Arsenal fan group, Marquee says it’s the \"Claude Code\" for sports recruitment\n\nWith a $2 million Pre-Seed round led by AnD Ventures, Israeli sports tech startup Marquee looks to trounce the sticking points curbing recruitment in professional sports.\n\nCTech\n09:43, 16.03.26\n“The idea emerged when the founders, lifelong football fans, built early intelligent agents to synthesize public data for an Arsenal supporter community,” shared Marquee, a company producing an AI-native operating system for recruitment departments in pro team sports, listing itself as the first of its kind for recruitment.\n\n...\n\n1 View gallery\nMarquee Founders Marquee Founders\nMarquee Founders\n( Photo: Mor Shaul )\nThe platform's infrastructure, according to Marquee, “functions as a force multiplier for staff and automates approximately 70% of manual recruitment workflows, turning weeks of analysis into minutes.”\nYou can learn more about the company below.\nCompany Name: Marquee\nSector: Sports Tech\nProduct/Service description:\nMarquee is the operating system for professional team sports recruitment departments, serving as the first AI-native decision engine that solves the \"Data Paradox\". While clubs are flooded with data from disconnected platforms, most of them effectively use only 4% to 15% of it. Marquee acts as a platform-agnostic hub, consolidating data from any external vendor alongside a club’s private models, know-how, and unique sporting DNA.\nPositioned as a \"Claude Code for recruitment teams”, Marquee’s agentic infrastructure functions as a force multiplier for staff and automates approximately 70% of manual recruitment workflows, turning weeks of analysis into minutes. Technically, Marquee encodes players as high-dimensional vectors and utilizes transformer-based models trained on hundreds of thousands of match sequences. This allows the system to simulate team chemistry, calculate tactical fit, and provide explainable recommendations via a natural language interface. It enables clubs to save millions on the workforce, using their resources to focus on the sporting decision rather than analyzing endless spreadsheets, which ultimately results in significantly reducing the multi-million dollar risk of failed transfers.\nFounder Bios:\nDean Bracha (CEO): Bracha is a second-time entrepreneur with 11 years in business leadership.\n\n...\n\nJonathan Hazut (CTO): Hazut is an 8200 alumni and software engineer with over seven years of experience, specializing in AI products.\nYear of Founding: 2025 Last Investment Round: $2M Last Investment Stage: Pre-Seed Date of Last Investment: 25/02/2026 Total investment to date: $2M Investors: Lead: AnD Ventures. Participants: Itzik Ben Bassat, Lior Segal (Co-Founder & Managing partner, Horizon Capital), Avishai Abrahami and Omer Shai (Wix), Ami Sirkis (Founder & CEO, 365Scores), Eyal Segal (Venture capitalist, former owner of Maccabi Netanya FC). Current number of employees: 6 Open positions: N/A Website: themarquee.ai Social Media: LinkedIn\nHow was the idea born?"
+    ]
+   },
+   {
+    "url": "https://www.employbl.com/companies/marquee",
+    "title": "Marquee — Jobs, Funding & Culture",
+    "excerpts": [
+     "Employbl logo Employbl\nProduct\nFor companies Pricing Blog Docs\nSign in Sign up free\nSign up free\nCOMPANY PROFILE · UPDATED 13 SEP 2026\n\nMarquee\n\nMarquee connects all your data sources and filters them through your club's DNA. They provide a 360° view of every player with contextualized insights, letting you get back to what you do best: identifying the right talent. Your data has…\nMarquee logo\nNew York City, NY\nthemarquee.ai↗\nThis profile is unclaimed — do you work here? Claim it\nClaim it →\nFounded 2025\nHeadcount 1\nOpen roles 0\nLast raised Seed\nMarquee website\nContents\nOpen Roles Funding Locations Similar Companies\nOPEN ROLES\n\nRoles at Marquee\n\nEmploybl doesn’t track Marquee’s job board yet, so there’s nothing to show here — they may still be hiring. You can also search all jobs →\nFUNDING\n\nCapital raised\n\nTotal raised\n$5,200,000\nInvestors\n97212 Ventures APEX Capital AnD Ventures Avishai Abrahami Axel Springer Jefferson Capital Partners Growth Omer Shai Welltech Ventures\nFunding rounds\n\n...\n\n* Pre Seed\nDiffbot knowledge graph\nAnD Ventures , Omer Shai , Avishai Abrahami\n$1.2M Feb 16, 2026\nFunding data via Diffbot , SEC EDGAR filings and company announcements — each round names its source\nSign up to see capital raised →\nTAGS\n\nCategorized in\n\nIndustry\nSales & Marketing Software Sales Tech & CRM AI Agents & Applications\nLOCATIONS\n\nWhere they work\n\nMarquee offices\nLoading map…\n* New York City, NY E 51st St\nSIMILAR COMPANIES"
+    ]
+   },
+   {
+    "url": "https://www.vcbacked.co/company/marquee",
+    "title": "Marquee Funding & Investors - Venture - Series Unknown - New York | VCBacked",
+    "excerpts": [
+     "Marquee\n\n \nNew York, United States\nLast funding\n$6.5M\nVenture - Series Unknown Jul 2026\nMarquee AI is a Sports tech company that develops advanced AI platforms to analyze recruitment, scouting and performance of the player.\nArtificial Intelligence (AI) Information Technology Sports\nBacked by Jefferson Capital Partners Growth APEX Capital Axel Springer 97212 Ventures AnD Ventures\n\nAbout Marquee\n\nHow much funding has Marquee raised?\nMarquee has raised $6.5M in total funding. The most recent round was Venture - Series Unknown. The last funding was announced in July 2026. Who are Marquee's investors?\nMarquee's investors include Jefferson Capital Partners Growth, APEX Capital, Axel Springer, 97212 Ventures, AnD Ventures. Where is Marquee headquartered?\nMarquee is headquartered in New York, United States. What does Marquee do?\nMarquee AI is a Sports tech company that develops advanced AI platforms to analyze recruitment, scouting and performance of the player. What stage is Marquee at?\nMarquee is at the Venture - Series Unknown stage.\nCite this page\nFree to use in articles, research, and reference works. Stable URL — will not change.Data on this page last updated July 30, 2026 .\nMLA Copy\n\"Marquee — Funding & Investors.\" VCBacked, July 30, 2026, vcbacked.co/company/marquee. Accessed November 20, 2026.\nAPA Copy\nVCBacked. (2026). Marquee — Funding & Investors. Retrieved November 20, 2026, from vcbacked.co/company/marquee\nWikipedia (cite web) Copy\n{{cite web |title=Marquee — Funding & Investors |url=vcbacked.co/company/marquee |website=VCBacked |access-date=November 20, 2026}}\nProfile data sourced and verified per the VCbacked methodology · Last funding round dated July 30, 2026\nWork at Marquee? Request a listing update\nFounder contacts\nm***@themarquee.ai\nlinkedin.com/in/●●●●●●\nEmails, phones & LinkedIn · 41,000+ verified contacts\nGet instant access →\nSimilar in Artificial Intelligence (AI) View all\nEnd Close San Francisco $3.5M Ravical Ghent $17.0M Serval San Francisco $150.0M Opentrons Long Island City $40.0M Revi São Paulo $439K Fractile London $771.2M"
+    ]
+   },
+   {
+    "url": "https://themarquee.ai/news/marquee-raises-6-5-million-seed",
+    "title": "Marquee Raises $6.5M to Scale AI Decision Layer in Sports",
+    "excerpts": [
+     "Marquee Raises $6.5 Million to Scale AI Decision Layer Across Global Sports\n\nFunding will accelerate product development, expand AI and engineering teams and support commercial growth following rapid adoption by professional clubs.\nJuly 30, 2026\nNEW YORK - (July 30, 2026) - Marquee, an AI-native decision layer for professional sports organizations, today announced it has raised $6.5 million in total funding. Backed by Axel Springer SE , Welltech Ventures , Apex Capital , AnD Ventures , 97212 Ventures and JCP , the funding will support accelerated research and development while expanding strategic hiring across AI, engineering and data science. Marquee will also set up commercial offices in the US and the UK.\nToday, Marquee is live with more than 20 professional clubs and federations across multiple countries, including Tier 1 clubs in the Premier League and Serie A, as well as Major League Soccer organizations. While the company first launched in football (soccer), it is already developing its basketball platform in collaboration with teams from the National Basketball Association and EuroLeague as it prepares for broader multi-sport expansion.\n“Marquee stood out because they are applying AI to one of the most complex, data-rich environments in professional sports, helping organizations turn disconnected information into intelligence shaped around their specific needs,” said Steven Berelowitz, Partner at Welltech Ventures.\n\n...\n\nThe company plans to deploy its service to all sports, including basketball and American football later in 2026. For more information about Marquee, please visit: themarquee.ai\n\nAbout Marquee\n\nMarquee turns football data into decision-ready insights in seconds, unifying external and internal data and filtering it through each club’s sporting DNA. Professional clubs use Marquee for recruitment, squad planning and analytics. Learn more at themarquee.ai .\n\nSee what your data has been hiding.\n\nSee Marquee run on your club, not someone else's.\nBook a Demo\nMarquee\n* Product Product\n* About About\n* FAQ FAQ\n* News News\nSee it live\nSOC 2, monitored by Scytale\n© 2026 Marquee AI. All rights reserved.\n* \n*"
+    ]
+   },
+   {
+    "url": "https://www.tryfundable.ai/company/marquee-1",
+    "title": "Marquee, New York — Funding & Investors | Fundable",
+    "excerpts": [
+     "* Team\nMarquee logo\n\nMarquee\n\nRecent Financing\n\nSeed\n\nRecent Raise\n\n$4M\n\nMarquee is an AI soccer platform that helps recruitment departments discover, evaluate and shortlist players.\nNew York, United States\n1-10\nPrivate\nthemarquee.ai\n  PitchBook\n\nHighlights\n\nFocus Areas\nArtificial Intelligence (AI)\nInformation Technology\nSports\nRecent Investors\nAnD Ventures logo Welltech Ventures logo Axel Springer logo Apex Capital logo JCP (境成资本) logo 97212 Ventures logo\n\nFinancials\n\n$5.2M\n\nTotal Raised\n\n2\n\nFunding rounds\n\n6\n\nInvestors\n\nTeam\n\nUpgrade to view the team"
+    ]
+   }
+  ],
+  "decision_id": "decisions_41d45eb447d178b28f29885547d2ea18"
+ }
+}

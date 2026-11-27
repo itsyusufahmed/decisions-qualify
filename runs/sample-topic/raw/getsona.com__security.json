@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Sona",
+  "website": "https://getsona.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Sona",
+   "website": "https://getsona.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:38-05:00",
+ "http_status": 200,
+ "latency_s": 0.487,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.6574608979143974
+   }
+  },
+  "usage": {
+   "input_tokens": 2403,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.getsona.com/data-security",
+    "title": "Data security | Sona",
+    "excerpts": [
+     "Sona and Pineapple present: Hospitality People Insights Report H1/2025\n\nPUBLISHED: September 2025\nSona and Pineapple have collaborated for a first-of-its-kind benchmark report, based on data from over 35,000 employees.\n\n...\n\nData security at Sona ### Frequently asked questions #### How do you protect data in transit and at rest? All connections to Sona are over https using a minimum of TLS v1.2.\n\n...\n\n#### What security governance do you have in place? Governance is managed by the Information Security Working Group that meets regularly to discuss opportunities to improve our information security posture. The ISWG is chaired and coordinated by our contracted Information Security Officer who is a qualified ISO 27001 lead auditor and GDPR practitioner.\n\n...\n\n#### What user management is in place to prevent unauthorised access? At the company level we have an access control process that operates on the principle of least privilege and subject to regular reviews (frequency depends on the criticality of individual systems)."
+    ]
+   },
+   {
+    "url": "https://trust.sona.ai/",
+    "title": "Trust Center | Sona",
+    "excerpts": [
+     "Sona logo\n\nSona\n\n|\n\nTrust Center\n\nWelcome to our Trust Center — a centralized hub for showcasing our commitment to security, privacy, and compliance. Here, you’ll find transparent and up-to-date information about our security practices, compliance certifications, and data protection policies.\nRequest Access\nOverview\nControls\nSubprocessors\nReports and Documents\nFAQ\nCompliance\n\nCompliance\n\niso27001-2022 logo\nISO 27001:2022\ncyber-essentials logo\nCyber Essentials\ngdpr-2024 logo\nGDPR\nControls\n\nControls\n\nView More\nProduct Security\n|\n(6 Controls)\nSecure Software Development Lifecycle established\nPenetration Testing conducted\nChange Management procedures enforced\nVulnerability scanning procedures established\nAccess Management\n|\n\n...\n\nRequest Access\nISO IEC 27001 2022 Surveillance Year 2 Audit Report\nRequest Access\nISO_IEC 27001 Official Certificate\nDownload\nFAQ\n\nFAQ\n\nView More\nWhere can I learn more about your security measures?"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/data-security?hsLang=en",
+    "title": "Data security | Sona",
+    "excerpts": [
+     "##### Employee app See why managers and frontline employees keep saying they love it so much. ##### Standard reporting Track shift fulfilment, labour productivity, agency spend and more in one click.\n\nSSO\n\nManage access simply and securely.\n##### Integrations Sona can work hand-in-hand with your existing systems.\n\nREPORT: Rethinking Retention\n\n...\n\nData security at Sona ### Frequently asked questions #### How do you protect data in transit and at rest? All connections to Sona are over https using a minimum of TLS v1.2.\n\n...\n\n#### What user management is in place to prevent unauthorised access? At the company level we have an access control process that operates on the principle of least privilege and subject to regular reviews (frequency depends on the criticality of individual systems)."
+    ]
+   },
+   {
+    "url": "https://certreports.com/vendors/sona-systems-llc/regulations/soc-2-vendor-management",
+    "title": "Sona Systems and SOC 2 CC9.2: the vendor evidence for CC9.2 and more | CertReports",
+    "excerpts": [
+     "AICPA Trust Services Criteria (2017, revised points of focus 2022), CC9.2\n\nSona Systems against SOC 2 CC9.2’s vendor requirements\n\n2 provisions of SOC 2 CC9.2 reach the vendors you rely on.\n\n...\n\nA current SOC 2 report or ISO/IEC 27001 certificate is the usual evidence that a supplier operates appropriate security measures.\n* Security testing and documentation\nNo public evidence\nA penetration test report, a completed standard questionnaire (SIG, CAIQ, HECVAT) or security documentation shows how the supplier tests and runs its controls.\n\n...\n\nThe DPA is where processing instructions, confidentiality, security, sub-processing and audit rights are written down.\n* Published subprocessor list\nNo public evidence\nA current list of subprocessors, with purpose and location, is how a customer knows who else touches its data.\n\nQuestions buyers ask\n\nIs Sona Systems SOC 2 CC9.2 compliant?"
+    ]
+   },
+   {
+    "url": "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/196631126822513",
+    "title": "\n  Sona Workforce Management - Digital Marketplace\n",
+    "excerpts": [
+     "Description of customisation Sona is highly configurable and can be adapted for processes for each organisation.\n\nScaling\n\n...\n\nSecurity governance certified No\nSecurity governance approach Working towards ISO27001\nInformation security policies and processes At Sona, we consider data confidentiality, integrity and availability a top priority.\n\n...\n\nSona strives to achieve world-class security standards across all aspects of our business and is in the process of implementing all information security controls as defined by the International Organization for Standardization (ISO).\n\n...\n\nSona’s security practices are structured in accordance with the three information security pillars below. Each pillar contributes to the use of advanced security technology and controls, and in combination meet and exceed the stringent requirements of the ISO 27001 accreditation process."
+    ]
+   },
+   {
+    "url": "https://sona.com/security",
+    "title": "Security - Sona",
+    "excerpts": [
+     "There are three (3) primary components that track, organize, and house data and provide reporting capabilities in the SRG Platform. These components include:\nThe Sona Tracking Script (sona.js) captures all the online marketing interactions, also called touchpoints, that prospects/leads have with the customer’s\n\n...\n\nThe SRG Platform solution is hosted at data centers managed by our trusted cloud hosting provider, DigitalOcean, LLC, with United States corporate headquarters located in New York City, NY. Sona cloud service infrastructure partners maintain very strict controls around data center access, fault tolerance, environmental controls, and network security. Only approved, authorized Sona employees, cloud service provider employees, and contractors with a legitimate, documented business need\n\n...\n\nNotification of the intent to migrate the services to the disaster recovery site\nThroughout the visitor’s web session, the Sona client-side code relays the tracked information to the SRG Platform Server using HTTPS.\nHourly progress updates during the service migration"
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/sub-processors",
+    "title": "Sub-Processor List | Sona",
+    "excerpts": [
+     "Sub-Processor List\n\nA sub-processor is a third party data processor that has or will potentially have access to process data that may contain personal data from a data controller.\nSona uses certain sub-processors to achieve the service level we commit to providing to our customers.\n* Sub-processor | Data storage location | Purpose\n* Amazon Web Services (AWS) | EEA | Data hosting\n* Amplitude | USA | Analytics\n* Anthropic | USA | AI tool\n* Caxton Payments Limited | EEA | Faster payments provider\n* Clickhouse, Inc. | EEA | Raffy analytics\n* DBT | USA | Data warehousing and reporting processor\n* ElevenLabs | USA | AI voice agent provider\n* Fivetran | UK | Data warehousing and reporting processor\n* GitHub | USA | Code hosting\n* Google Analytics | EEA | Web analytics service\n* Google Cloud Platform | UK | App infrastructure\n* Google Workspaces | EEA | Office productivity and storage services"
+    ]
+   },
+   {
+    "url": "http://sona.com/",
+    "title": "Sona: B2B Revenue Attribution That Just Works",
+    "excerpts": [
+     "* Sync audiences across ad platforms, CRM, and marketing tools\n* Trigger workflows and alerts in Slack, email, or CRM automatically\n* Launch targeted campaigns and sales actions at the right time\n\n...\n\nQUESTIONS, ANSWERED\n\nFrequently asked questions\n\nIf you still have questions, don’t hesitate to contact us\nWhat data sources can Sona connect to?\n\n...\n\nIf you're running multi-channel marketing campaigns and struggling to understand what's actually driving results, Sona will deliver immediate value. Our pricing and features scale with your needs.\nHow does Sona protect our data?\nEnterprise-grade security is built into everything we do. Your data is encrypted in transit and at rest, we're SOC 2 Type II certified, and we never share your data with third parties. You maintain complete control and ownership of your data at all times.\nCan Sona replace our current analytics stack?"
+    ]
+   },
+   {
+    "url": "https://getsona.com/about/",
+    "title": "About | Sona",
+    "excerpts": [
+     "In large frontline organisations — where thousands of employees work across numerous locations — success comes down to the quality of decisions made every single day.\nThere are hundreds of these decisions to be made every day, across every location. Get them right, and your business operates efficiently: the right people in the right place at the right time, labour costs optimised, and service quality protected.\nYet most of these decisions are still made on gut feel, habit, or incomplete information.\n\n...\n\nFounded in 2021 and backed by Google's AI fund, Sona was purpose-built from day one with AI at its core.\n\nWhile legacy platforms try to retrofit AI onto decades-old infrastructure, Sona was designed for this exact moment."
+    ]
+   },
+   {
+    "url": "https://www.getsona.com/",
+    "title": "Sona | AI for better workforce decisions",
+    "excerpts": [
+     "Introducing Sona ATS - taking a candidate from application to day one\nSona\nProducts\nForecasting AI-powered labour demand forecasting Scheduling Autonomous scheduling HR Core HR built for frontline teams Payroll Payroll that just works Raffy AI Assistant Your AI workforce assistant\nATS Applicant tracking and hiring LMS Learning and compliance training Reporting Real-time insights and analytics Integrations Connect with your existing tools Employee App The app your team will actually use\nSona Forge — Enterprise App Builder Sona Forge Build custom workflows and automations\nBuilt for\n\n...\n\nSona helps large organisations improve efficiency and performance by raising the quality of workforce decisions across every location.\nBook a demo Take a tour\nClient results\n\nBusiness impact is immediate and measurable\n\nLabor costs come down. Service quality goes up. Admin that once took hours now takes minutes – or happens automatically.\n1-2%"
+    ]
+   }
+  ],
+  "decision_id": "decisions_d6a514067f22a552c28f89e604107e78"
+ }
+}

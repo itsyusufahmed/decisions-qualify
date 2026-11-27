@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Blue Triangle",
+  "website": "https://bluetriangle.com",
+  "band": "thin"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Blue Triangle",
+   "website": "https://bluetriangle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.754,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.24103270411939362
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.05335379203932976
+   }
+  },
+  "usage": {
+   "input_tokens": 5043,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://bluetriangle.com/careers",
+    "title": "Careers - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle recognized in the 2025 Gartner Magic Quadrant for Digital Experience Monitoring\nRead the report →\n\nCareers at Blue Triangle\n\nAt Blue Triangle, we’re not (necessarily) looking for ninjas, wizards, gurus or rock stars. We are, however, looking for people interested in careers who are ready to innovate how businesses analyze and optimize digital experiences.\nCurrent Openings\n\nPerks of the Job\n\nUnlimited Vacation Policy\n\nUnlimited Vacation Policy\n\nNo, that isn’t a typo.\nCompetitive Health Packages\n\nCompetitive Health Packages\n\nYou deserve to be healthy and happy.\nCollaborative Environment\n\nCollaborative Environment\n\nEvery member of our team supports each others’ goals.\nEvery Day is Casual Friday\n\nEvery Day is Casual Friday\n\nDon’t worry – If you like wearing ties we think that’s cool, too.\nWe Play Hard!\n\nWe Play Hard!\n\nPlenty of video games and team outings.\nAll-You-Can-Drink Coffee and Soda\n\nAll-You-Can-Drink Coffee and Soda\n\nGet amped up with us!\n\nSee current openings at Blue Triangle\n\nApply today!\nBlueTriangle Logo\nThe only revenue assurance platform that quantifies, prioritizes, and proves the ROI of removing friction from your customers' digital journeys.\n  \nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Community Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/about/careers",
+    "title": "Careers In Digital Revenue | Join A Collaborative Team | Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\nCareers\n\nCome help us change how the world's biggest brands think about digital revenue.\n\nWe're solving a problem that costs leading brands billions every year — and every person here has a direct impact on that mission. If that sounds like the kind of work you want to show up for, we should talk.\nAt Blue Triangle, you won't hear us talk about ninjas or rock stars. You will hear us talk about friction, revenue, and why the two are more connected than most companies realize. We're building something genuinely new — a platform that's changing how performance-driven organizations measure and act on digital experience. That takes curious, driven people who care about doing meaningful work and doing it well.\nSee Open Positions\nCulture & Benefits\n\n...\n\nSee what we're hiring for and come help us build something that matters.\nView Open Roles\nBlueTriangle Logo\nRevenue assurance for digital journeys: Blue Triangle connects friction, conversion, and revenue so your team can prioritize improvements and assess their impact.\n  \nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/",
+    "title": "Blue Triangle: Revenue Assurance Platform | Quantify and Fix ...",
+    "excerpts": [
+     "NEW — Ask your AI assistant about your Blue Triangle data. Learn more →\nRevenue Assurance Platform\n\nUnderstand what friction costs you.\n\nKnow what to fix first.\nBlue Triangle connects digital friction to revenue using your own customers’ behavior. See where slow pages and frustrating experiences put conversion at risk, prioritize the fixes with the greatest opportunity, and assess the results after your team makes a change.\nRequest a Demo Explore the platform\nEnterprise digital brands Continuous first-party measurement\nBlue Triangle performance dashboard\nTrusted by enterprise brands\nThe Home Depot\nZales\nUrban Outfitters\nEquifax\nCARFAX\nLowe's\nDICK'S Sporting Goods\nMarriott\nStaples\nBass Pro Shops\nBJ's Wholesale\nLenovo\nFoot Locker\nAmazon\nCornerstone\n\nWhat customers say\n\n...\n\nThe assistant can explain priorities and help draft a summary for your team. Your team takes action, then uses Blue Triangle to assess the result.\nThe assistant makes your data easier to use. Blue Triangle supplies the measurements, keeps the history, and runs the revenue analysis. Together, they help your team move from a question to a better-informed decision. An assistant reading a webpage or screenshot does not have that underlying data.\nRead the August 2026 connector announcement →\nConnect Claude to your Blue Triangle account →\n\nA customer example you can inspect.\n\n...\n\nRequest a Demo Explore the platform\nBlue Triangle\nBlue Triangle connects digital friction, conversion, and revenue so your team can prioritize improvements and assess their impact.\n  \nPlatform Quantify Friction Resolve Friction Validate Outcomes Conversion Rate Curve Core Web Vitals\nCompany Why We're Different About Us Partners Careers Contact Us\nResources Blog eBooks & Whitepapers Webinars Podcast Friction Quantified Analysis\nService & Support Help Center Documentation Video Tutorials Release Notes support@bluetriangle.com\n© 2026 Blue Triangle Technologies. All rights reserved.\nPrivacy Policy Terms of Use Legal & Trust Center"
+    ]
+   },
+   {
+    "url": "https://bluetriangle.com/about",
+    "title": "About - Blue Triangle",
+    "excerpts": [
+     "New\nBlue Triangle is now accessible via MCP. See how AI assistants can pull dollar-figured answers straight from your data.\nRead the announcement →\nAbout Blue Triangle\n\nWe help companies see what digital friction costs, and what to fix first.\n\nBlue Triangle is a Revenue Assurance platform. We measure the experience on your website and apps, connect it to conversion and revenue from the same visits, and help your team decide what to fix first and assess what changed afterward.\nRequest a Demo\nSee how the platform works\nBlue Triangle Revenue Assurance Dashboard\nOur mission\n\nHelp companies advance the digital experience.\n\nSlow pages and difficult journeys can cost sales. Most teams can see that something is wrong. Fewer can say what it costs, which problem to fix first, or whether a fix helped.\nWe built Blue Triangle to answer those questions with your own customers' data. Our tag collects first-party experience measurements and keeps them connected to conversion and revenue from the same sessions. Our Conversion Rate Curve compares slower and faster loads of the same page on the same device, so the estimate comes from your customers, not an industry average.\nThat gives product, eCommerce, marketing and engineering one starting point: an estimate of where friction puts revenue at risk, evidence for the next step, and a way to assess what contributed after a change ships. These are estimates for deciding where to focus, not guarantees.\nBlue Triangle recommendations ranked by estimated revenue opportunity\nLeadership\n\nMeet our leadership team\n\nLance Ullom\nLance Ullom\nChief Executive Officer\nlinkedin-icon\nLance brings deep experience in both technology and venture capital to his role leading Blue Triangle. Earlier in his career he held senior positions at E*Trade following its acquisition of Telebanc Financial Corporation, one of the first and largest online banks. He has spent 18+ years as an angel investor in the technology sector and is a Principal at Blu Venture Investors, supporting early-stage technology companies in the Mid-Atlantic region. He also serves on the boards of several public and private organizations.\nLance Buchholz\nLance Buchholz\nChief Revenue Officer\nlinkedin-icon\nLance has 20+ years of experience helping enterprises solve complex technology challenges, with stints at Wily Technology, CA Technologies, Azul, OPNET, Riverbed, and Aternity. His background spans IT infrastructure, network monitoring, end-user experience management, cloud adoption, and application performance.\n\n...\n\nAI recommendations are checked against the customer's own measured data and our documented performance rules. Claims the data doesn't support are flagged and held back. A solutions architect has the final say, and your team decides what ships.\nBlue Triangle recommendation detail with analysis and assistant panel\n\nBuilt to work with the tools you already use\n\nBlue Triangle sends recommendations to Jira, alerts to ServiceNow and PagerDuty, and links to session replays in tools such as Microsoft Clarity, FullStory and Contentsquare. Our MCP server lets supported AI assistants, including Claude, ChatGPT, Copilot and Cursor, query your measured data.\nSee our partners and integrations →\nStraight answers\n\nQuestions about Blue Triangle\n\nWhat does Blue Triangle do?\n\nBlue Triangle is a Revenue Assurance platform. It measures website and app experience on real visits, connects it to conversion and revenue from the same sessions, estimates where friction puts revenue at risk, and helps teams assess what changed after a fix.\n\nWhat is Revenue Assurance?\n\nIt's Blue Triangle's closed loop for digital revenue: Quantify friction on your data, Resolve what matters most, and Validate what contributed. Each step uses the same measurements, so the problem your team fixes is the one it measured.\n\nHow is Blue Triangle different from performance monitoring or experience analytics?"
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written.\n\n...\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n\n...\n\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site."
+    ]
+   },
+   {
+    "url": "https://www.dreamworkhq.com/c/rippling.com/jobs/sales-development-representative",
+    "title": "Sales Development Representative jobs at Rippling (23 open) | Dreamwork",
+    "excerpts": [
+     "Rippling · Sales Development Representative jobs\n\nSales Development Representative jobs at Rippling\n\n23 openroles· updated November 23, 2026\nOpen roles\n23\nTypical posted base pay\nNot enough data\nToo few listings publish an annual base salary in one currency\nTop location\nDublin\n12 of 23 roles\n\nOpen Sales Development Representative roles at Rippling\n\nShowing 23 of23\n\n...\n\n* Sales Development Representative, Outbound (Hybrid - NYC) Hybrid | New York, NY | Salary not listed | Posted 3y ago | View →\n\nFrequently asked questions\n\nHow many Sales Development Representative jobs is Rippling hiring for?\n\nRippling has 23 open Sales Development Representative roles in Dreamwork's index as of November 23, 2026.\n\nWhere are Rippling's Sales Development Representative jobs?\n\nDublin (12 roles), Ireland (12 roles), Bengaluru (4 roles), India (4 roles) and United States (3 roles).\n\nWhat counts as a Sales Development Representative job here?\n\nA listing counts when its job title contains \"sales development representative\", \"business development representative\", \"sdr\" and \"bdr\" as whole words, in any seniority.\n\nSales Development Representative jobs at every company, by place\n\n...\n\nPages with enough open roles to compare\nSoftware Engineer jobs at Rippling 82 Account Executive jobs at Rippling 26 Engineering Manager jobs at Rippling 19 Account Manager jobs at Rippling 15 Marketing Manager jobs at Rippling 6 Project Manager jobs at Rippling 6 Accountant jobs at Rippling 6 Customer Support jobs at Rippling 5\nSee how you match to open Sales Development Representative roles at Rippling — free, no spam.\nJoin Dreamwork — free →\nHiring data on this page comes from dreamwork 's index of public job postings.\nUpdated November 23, 2026"
+    ]
+   },
+   {
+    "url": "https://www.upwork.com/freelance-jobs/apply/Business-Development-Representative-B2B-SaaS_~022124697164235627051",
+    "title": "Business Development Representative (B2B, AI SaaS)",
+    "excerpts": [
+     "Log in\n{\"@context\":\"schema.org\",\"@type\":\"JobPosting\",\"url\":\"upwork.com/freelance-jobs/apply/Business-Development-Representative-B2B-SaaS_~022124697164235627051/\",\"datePosted\":\"2026-11-23T02:50:54.030Z\",\"employmentType\":[\"CONTRACTOR\",\"TEMPORARY\"],\"directApply\":true,\"hiringOrganization\":{\"@type\":\"Organization\",\"name\":\"Upwork\",\"sameAs\":\"upwork.com/\",\"logo\":\"upwork.com/images/upwork-logo-120.png\"},\"description\":\"\\u003Cp>Business Development Representative (B2B, AI SaaS)\\u003C/p>\\u003Cp>About Subsig\\u003C/p>\\u003Cp>Subsig helps brands show up in AI search."
+    ]
+   },
+   {
+    "url": "https://triangle-startups.com/jobs",
+    "title": "Triangle startup jobs",
+    "excerpts": [
+     "Triangle startup jobs\n\nCanonical URL: triangle-startups.com/jobs\n334 roles listed at 68 Triangle companies, grouped by employer. Roles come from official job boards and employer-paid listings. Listings marked Paid role are paid for by employers and accept applications through Triangle Startups. Companies can ask to run a role here at triangle-startups.com/hiring. Official board data is cached; a refresh is attempted after three days when the page is visited. 37 of 38 boards have source data dated within the past three days. Unavailable: Pluto Health. Previously verified listings are retained; they may have changed.\n\n...\n\nArpio\n\nsaas · Durham · Cloud disaster recovery platform.\n* Sales Development Representative (SDR) · Research Triangle Park, NC · remote-friendly · Full-time · Mid-level · listed 2026-11-24 · apply\n* Senior Enterprise Account Executive – Microsoft Azure · Research Triangle Park, NC · remote-friendly · Full-time · Senior · listed 2026-11-24 · apply\n\nAtsena Therapeutics"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/aerovy/e5f0e797-9a03-47f2-9544-a8775af94d88",
+    "title": "Business Development Representative @ Aerovy",
+    "excerpts": [
+     "* Aerovy\n* \n\nBusiness Development Representative\n\nLocation\n\nAtlanta HQ\n\nEmployment Type\n\nFull time\n\nLocation Type\n\nHybrid\n\nDepartment\n\nSales\n\nDeadline to Apply\n\nNovember 23, 2026 at 4:59 PM UTC\n\nCompensation\n\n* Estimated Base Salary $55K – $80K • Offers Bonus • OTE $75,000 - $100,000\nOverview Application\n\nAbout Aerovy\n\nAerovy is the operating layer for hardware OEMs. We take the signals coming off equipment in mobility, industrial, material handling, and construction, and normalize them into one model for assets, components, health, and events that holds across brands and model years.\nWith Aerovy, OEMs:"
+    ]
+   },
+   {
+    "url": "https://www.trabal.io/jobs/titles/sdr-bdr",
+    "title": "SDR & BDR jobs in Europe: 290 open, 28% in English",
+    "excerpts": [
+     "SDR & BDR jobs in Europe\n\n290 open SDR & BDRroles across Europe right now, at 136companies, collected straight from their own career pages.54were posted in the last 7 days.\nUpdated 24 November 2026 · checked every day · How we count\n\nHiring right now\n\n290 open roles\n54 new this week\n136 companies\nS Salesforce · 25 Perk (TravelPerk) logo Perk (TravelPerk) · 13 Zendesk logo Zendesk · 9 Checkout.com logo Checkout.com · 6 Fivetran logo Fivetran · 6 Aircall logo Aircall · 6 Greenly logo Greenly · 5 SoSafe logo SoSafe · 5 + 128 more\n\n...\n\nWhat an SDR or BDR does\n\nSales and business development representatives (SDRs and BDRs) open the sales process: they research companies, reach out by email, phone and LinkedIn, and book first meetings for account executives. It's the most common way into tech sales, and many SDRs move up to account executive within one or two years.\nWe count a role here when its job title says it is one (including the usual variants, abbreviations and local-language titles), so the list matches what companies actually call the job. It sits in our sales area, next to other sales, business development and partnerships roles.\n\n...\n\nWhich companies are hiring for SDR & BDR roles in Europe?\n\nRight now: Salesforce (25), Perk (TravelPerk) (13), Zendesk (9), Checkout.com (6) and Fivetran (6), and 131 more companies. Every role comes straight from the company's own career page, checked every day.\n\nWhere are most SDR & BDR jobs in Europe?\n\nDublin (52), London (48), Barcelona (42), Paris (33) and Berlin (30)."
+    ]
+   }
+  ],
+  "decision_id": "decisions_e93ec991c300d1d9b3100562faa9497d"
+ }
+}

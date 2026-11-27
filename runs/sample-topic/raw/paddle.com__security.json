@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Paddle",
+  "website": "https://paddle.com",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Paddle",
+   "website": "https://paddle.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:51-05:00",
+ "http_status": 200,
+ "latency_s": 0.694,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.998605104257975
+   }
+  },
+  "usage": {
+   "input_tokens": 4041,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.paddle.com/legal/soc-2-compliance",
+    "title": "SOC 2 compliance at Paddle | Paddle",
+    "excerpts": [
+     "We are fully committed to data privacy and security, and have successfully completed Service Organization Control (SOC) 2 Type 2 audit for 2023, following the SOC 2 Type 1 audit in 2021.\nThis audit is one of the industry's most rigorous security and compliance certifications.It evaluates an organization's controls around data security, availability, processing integrity, confidentiality, and privacy.\nThe scope of our SOC 2 Type 2 Report includes:\n* Scope: Paddle’s Paddle Platform Services System that was designed and implemented throughout the period July 1, 2022 to December 31, 2022, in accordance with the description criteria.\n* Selected SOC 2 Criteria: Security, Availability and Confidentiality (applicable trust services criteria) set\n* Examination Type: SOC 2 Type 2\n\nWhat is SOC 2?"
+    ]
+   },
+   {
+    "url": "https://security.paddle.com/",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Overview Resources Updates FAQ Subprocessors\nWelcome to Paddle's Trust Center. Our commitment to data privacy and security is embedded in every part of our business. We take the security of our platform and our customers' data seriously. Use this portal to learn about our security posture and request full access to our security documentation.\n\n...\n\nEmail us at the address listed above if you have any additional questions not answered by the information provided in this site or spot any errors. We are human and they do happen!\n\nCompliance\n\nSOC 2\nPCI DSS 4.0.1\nGDPR\nCCPA\n\nResources\n\nView all\n\nCurrent Documents\n\n2026 - PCI DSS Attestation of Compliance\n2025 - SOC 2 Type II\n2025 - Penetration Test\nPCI DSS Responsibility Matrix\n\n...\n\n* Our previous Trust Center hosted at security.paddle.com has been retired.\n* Our new Trust Center is now available at: trust.paddle.com Opens in new tab\n\nWhat if I use the old link?"
+    ]
+   },
+   {
+    "url": "https://trust.paddle.com/",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "We take the security of our platform and our customers' data seriously. Use this portal to learn about our security posture and request full access to our security documentation.\n\n...\n\nEmail us at the address listed above if you have any additional questions not answered by the information provided in this site or spot any errors. We are human and they do happen!\n\nCompliance\n\nSOC 2\nPCI DSS 4.0.1\nGDPR\nCCPA\n\nResources\n\nView all\n\nCurrent Documents\n\n2026 - PCI DSS Attestation of Compliance\n2025 - SOC 2 Type II\n2025 - Penetration Test\nPCI DSS Responsibility Matrix\n\nArchived Documents\n\n2025 - PCI DSS Attestation of Compliance\n2024 - SOC 2 Type II\n2023 - SOC 2 Type II\nPCI DSS Responsibility Matrix (Previous)\n\nUpdates\n\nView all\nGeneral\n\n...\n\n* Our previous Trust Center hosted at security.paddle.com has been retired.\n* Our new Trust Center is now available at: trust.paddle.com Opens in new tab\n\nWhat if I use the old link?"
+    ]
+   },
+   {
+    "url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/rJxecQ2yFtO4XH2FkImC3n2fkFFN94wNiPlyhbR53z8/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3K4KWBH72%2F20261122%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261122T192713Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIEi4kp%2Baz%2F4SVSLc15Q8Sk5Bhq35mOPCKZnnKWjjcoKBAiEAxICASRKtUQX0qzjX8cBEyK3x2UVaIdiXfOyIyT%2Bgbq0qgQQIYBAFGgw0NDkyMjkwMzI4MjIiDPPZbiCZ%2BDrUmlG3CyreAzDKqH4dBGQ8tDy8wLwYYwf%2FZf6B3SDJl0xDZmM9WuwyI2jpabPRKYe55ybjFtfDJwWd4YT%2FkXpv4kNN0fy23DGYclds4wRW0bA4XmDMCKZT%2F3%2BRSz0Pa5eowwEXS2GBkrYkAoztwNQpUrkE6wc5YBghOSX3s2cLey9FzoGc5Ml8h18c6nVhNFxVjYIYiTpo35cG1013%2FxZWh%2Ba671NIZd8RVmo4p70NGX4FdEGJoLqNs3kDWIx02i4ZExTEAGuIoRVS5FBJmOdsRUbyWre%2BBBgwYewkUnxGyj2690%2FJ%2FBIRN8f1rCH4YsCwFCYp7pv2YCfdRVjCzwmV7Mjpc04CdPGe7%2FHOCRnz%2Bk1nOeAorbZXzqKRryhpE%2FNpK9z2G%2FOOrFI65VAQ%2BpUtypuzadYnqMlt8EXeWcYNMUUcPxlz7FC9xJ7431Y5kP%2Bat1CEjII3KZzchKSdzK%2F0wMZHaUH4TEGT76pvItYAfVtRRAewLDUKarhzb0ukRB7BBg%2FYadMYxd824mBOjeXjXVIuO9dt686Nltv1C%2BmyKl1I%2Ba2mzp8O%2F0264vbjVExlH30iMlwEnW35KX8WG1coHM5fllMCRLiOLGD1ztqR4uzIVePllNw348Px5Ov8IZ96HBhpTRwwmYmM2AY6pQHyXJqqqPNo8aJD9LarUxVF7ziN7bXxKuS45xagvL1%2FAuqqCD%2FE80EnSX7MOBsJMJrsSStvLWeD%2B53sc3FtJlQ8Ryx3jHgN0yBtyRZE0vIQOR3%2BW4tfqiLMdwSwU68nhxSeln30HINTuL9FGZDk5pHTY4Sl7ccp3PJ4TXN1op7Sd2NT3s%2FwWX2JqTouXaIssxWIKjYoKGv3mx1WiWICW8%2FtlhKESjA%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=83ae719fc10620c0e8ee2957782742f47d3829f1e02547e8a7e9721a7695715b",
+    "title": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/rJxecQ2yFtO4XH2FkImC3n2fkFFN94wNiPlyhbR53z8/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3K4KWBH72%2F20261122%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261122T192713Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMiJHMEUCIEi4kp%2Baz%2F4SVSLc15Q8Sk5Bhq35mOPCKZnnKWjjcoKBAiEAxICASRKtUQX0qzjX8cBEyK3x2UVaIdiXfOyIyT%2Bgbq0qgQQIYBAFGgw0NDkyMjkwMzI4MjIiDPPZbiCZ%2BDrUmlG3CyreAzDKqH4dBGQ8tDy8wLwYYwf%2FZf6B3SDJl0xDZmM9WuwyI2jpabPRKYe55ybjFtfDJwWd4YT%2FkXpv4kNN0fy23DGYclds4wRW0bA4XmDMCKZT%2F3%2BRSz0Pa5eowwEXS2GBkrYkAoztwNQpUrkE6wc5YBghOSX3s2cLey9FzoGc5Ml8h18c6nVhNFxVjYIYiTpo35cG1013%2FxZWh%2Ba671NIZd8RVmo4p70NGX4FdEGJoLqNs3kDWIx02i4ZExTEAGuIoRVS5FBJmOdsRUbyWre%2BBBgwYewkUnxGyj2690%2FJ%2FBIRN8f1rCH4YsCwFCYp7pv2YCfdRVjCzwmV7Mjpc04CdPGe7%2FHOCRnz%2Bk1nOeAorbZXzqKRryhpE%2FNpK9z2G%2FOOrFI65VAQ%2BpUtypuzadYnqMlt8EXeWcYNMUUcPxlz7FC9xJ7431Y5kP%2Bat1CEjII3KZzchKSdzK%2F0wMZHaUH4TEGT76pvItYAfVtRRAewLDUKarhzb0ukRB7BBg%2FYadMYxd824mBOjeXjXVIuO9dt686Nltv1C%2BmyKl1I%2Ba2mzp8O%2F0264vbjVExlH30iMlwEnW35KX8WG1coHM5fllMCRLiOLGD1ztqR4uzIVePllNw348Px5Ov8IZ96HBhpTRwwmYmM2AY6pQHyXJqqqPNo8aJD9LarUxVF7ziN7bXxKuS45xagvL1%2FAuqqCD%2FE80EnSX7MOBsJMJrsSStvLWeD%2B53sc3FtJlQ8Ryx3jHgN0yBtyRZE0vIQOR3%2BW4tfqiLMdwSwU68nhxSeln30HINTuL9FGZDk5pHTY4Sl7ccp3PJ4TXN1op7Sd2NT3s%2FwWX2JqTouXaIssxWIKjYoKGv3mx1WiWICW8%2FtlhKESjA%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=83ae719fc10620c0e8ee2957782742f47d3829f1e02547e8a7e9721a7695715b",
+    "excerpts": [
+     "The Company also handles buyer data, including Personal Information (Pl) and payment card data, consistent with the Company's status as a merchant. A security or data breach has the potential to cause significant damage to Paddle's prospects. The Company continues to mitigate the likelihood of. occurrence by investing in appropriate technical and business controls, i.e. SOC 2 Type 2, PCI DSS v4.0 and GDPR compliant and has Cyber Insurance coverage.\nReliance on Third Parties\nThe Company relies on banks, card schemes, and multiple payment processors to execute certain components of the MoR business.\n\n...\n\nThis risk is mitigated through deep technical reviews of their website/domain and stringent supplier verification checks (KYC/KYB) to ensure that the Company only works with businesses in a manner consistent with AML and sanctions requirements."
+    ]
+   },
+   {
+    "url": "https://security.paddle.com/updates",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Use this portal to learn about our security posture and request full access to our security documentation.\n\n...\n\nEmail us at the address listed above if you have any additional questions not answered by the information provided in this site or spot any errors. We are human and they do happen!\n\nCompliance\n\nSOC 2\nPCI DSS 4.0.1\nGDPR\nCCPA\n\nResources\n\nView all\n\nCurrent Documents\n\n2026 - PCI DSS Attestation of Compliance fa-lock alpaca-fa-regular\n2025 - SOC 2 Type II fa-lock alpaca-fa-regular\n2025 - Penetration Test fa-lock alpaca-fa-regular\nPCI DSS Responsibility Matrix fa-lock alpaca-fa-regular\n\nArchived Documents\n\n2025 - PCI DSS Attestation of Compliance fa-lock alpaca-fa-regular\n2024 - SOC 2 Type II fa-lock alpaca-fa-regular\n2023 - SOC 2 Type II fa-lock alpaca-fa-regular\n\nUpdates\n\nView all\n\nTrust Center update: We’ve moved to a new home\n\nGeneral\nPublished January 28, 2026"
+    ]
+   },
+   {
+    "url": "https://trust.paddle.com/compliance",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Email us at the address listed above if you have any additional questions not answered by the information provided in this site or spot any errors. We are human and they do happen!\n\nCompliance\n\nSOC 2\nPCI DSS 4.0.1\nGDPR\nCCPA\n\nResources\n\nView all\n\nCurrent Documents\n\n2026 - PCI DSS Attestation of Compliance\n2025 - SOC 2 Type II\n2025 - Penetration Test\nPCI DSS Responsibility Matrix\n\nArchived Documents\n\n2025 - PCI DSS Attestation of Compliance\n2024 - SOC 2 Type II\n2023 - SOC 2 Type II\nPCI DSS Responsibility Matrix (Previous)\n\nUpdates\n\nView all\nGeneral\n\nTrust Center update: We’ve moved to a new home\n\nPublished January 28, 2026\nWe’ve migrated our Trust Center experience to Vanta to make it easier for customers to access our security and compliance information.\n\nWhat’s changing\n\n* Our previous Trust Center hosted at security.paddle.com has been retired."
+    ]
+   },
+   {
+    "url": "https://trust.paddle.com/resources",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Overview Resources Updates FAQ Subprocessors\n\nResources\n\nBulk download Opens in new tab\n* Current Documents\n* Archived Documents\n\nCurrent Documents\n\n|#### 2026 - PCI DSS Attestation of Compliance\nCopy link for 2026 - PCI DSS Attestation of Compliance\nIssued on 31 January 2026.\n* Request access 2026 - PCI DSS Attestation of Compliance\n* #### 2025 - SOC 2 Type II\nCopy link for 2025 - SOC 2 Type II\nSOC 2 Type II report covering a review period of 1 January 2025 to 31 December 2025.\n* Request access 2025 - SOC 2 Type II\n* #### 2025 - Penetration Test\nCopy link for 2025 - Penetration Test\nWeb application penetration test applicable to Paddle Billing and Paddle Classic, conducted in November 2025.\n* Request access 2025 - Penetration Test\n* #### PCI DSS Responsibility Matrix\nCopy link for PCI DSS Responsibility Matrix\nPaddle's current PCI DSS v4.0.1 responsibility matrix, last updated 2025"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/paddle/",
+    "title": "Paddle Trust Center Profile: SOC 2 and 16 Subprocessors",
+    "excerpts": [
+     "Publicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* PCI DSS\nPayment card industry standard for handling cardholder data securely.\n* GDPR\n\n...\n\nFour public signals on paddle.com, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n* ✓ security.txt : a contact file at /.well-known/security.txt\n* ✓ SPF : an SPF record on the domain\n* ✓ DMARC enforced : policy p=reject\n* ✗ DNSSEC : signed zone\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nCompliance timeline\n\n1. February 2026"
+    ]
+   },
+   {
+    "url": "https://trust.paddle.com/faq?s=l2kr93izs9ewwdndmyikr",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Overview Resources Updates FAQ Subprocessors\n1 result available\n\nFAQ\n\nCollapse all Expand all\n* Product Security\n\nProduct Security\n\nAre logs collected and recorded centrally?\n\n...\n\nPlease see this page for details: https://www.paddle.com/help/start/set-up-paddle/how-can-i-enable-two-factor-authentication-on-my-account\nhttps://trust.paddle.com/faq?s=tmr9sxceb2bzach7qy25jd\nIs single sign-on (SSO) supported in your product user interface?\nSSO is not currently supported for the Paddle Dashboard, but is actively being worked on.\nhttps://trust.paddle.com/faq?s=sle2axybdcm2neh3n4r6gd\nDoes your platform support role-based access control (RBAC)?\n\n...\n\nDo you perform regular data backups?\nBackups of key data sources and systems are taken on a regular basis and stored across multiple locations."
+    ]
+   },
+   {
+    "url": "https://trust.paddle.com/faq?s=0iekelb9j0of64es3nfge",
+    "title": "Trust Center - Paddle",
+    "excerpts": [
+     "Overview Resources Updates FAQ Subprocessors\n\nFAQ\n\nCollapse all Expand all\n* Corporate Security\n\nCorporate Security\n\n...\n\nPlease see this page for details: https://www.paddle.com/help/start/set-up-paddle/how-can-i-enable-two-factor-authentication-on-my-account\nhttps://trust.paddle.com/faq?s=tmr9sxceb2bzach7qy25jd\nIs single sign-on (SSO) supported in your product user interface?\nSSO is not currently supported for the Paddle Dashboard, but is actively being worked on.\nhttps://trust.paddle.com/faq?s=sle2axybdcm2neh3n4r6gd\nDoes your platform support role-based access control (RBAC)?\nPaddle's vendor dashboard offers role-based access control which allows administrators to provision different levels of access."
+    ]
+   }
+  ],
+  "decision_id": "decisions_aca83239573a68b2c3cf148a3fb0a8a4"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Lob",
+  "website": "https://lob.com",
+  "band": "rich"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lob",
+   "website": "https://lob.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.504,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9994169699633517
+   }
+  },
+  "usage": {
+   "input_tokens": 3123,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.lob.com/faq",
+    "title": "Direct Mail FAQs - Lob",
+    "excerpts": [
+     "* Developer plan — This plan costs $0 per month and is ideal for companies exploring the concept of direct mail marketing. Print and post costs are combined and are $0.77 per postcard and $0.89 per letter.\n* Small business plan — This plan costs $260 per month and is ideal for companies that send up to 3,000 monthly mailings. The combined print and post costs are $0.51 per postcard, $0.72 per letter, and $0.87 per check.\n* Growth plan — This plan costs $550 per month and is ideal for growing companies that send up to 6,000 monthly mailings. Print and post costs are $0.48 per postcard, $0.69 per letter, and $0.87 per check.\n* Enterprise plan — To discuss this plan, contact Lob ."
+    ]
+   },
+   {
+    "url": "https://www.lob.com/pricing",
+    "title": "Direct Mail Pricing | Certified Mail Cost & Price Package - Lob",
+    "excerpts": [
+     "Book a demo\n\nCompare plans and features\n\nDeveloper Plan\nGet started\nSmall Business Plan\nGet started\nGrowth Plan\nGet started\nEnterprise Plan\nBook a demo\nUser Roles & Permissions\n—\n—\nPrint + postage costs\nPostcards\nStarting at $0.905/piece\nStarting at $0.645/piece\nStarting at $0.615/piece\nCustom\nLetters\nStarting at $0.828/piece\nStarting at $0.658/piece\nStarting at $0.628/piece\nCustom\nChecks\n\n...\n\nFirst, a monthly or annual platform subscription (except on the Developer plan, which has no subscription fee) that covers software and support costs. Second, an all-in per-piece rate for each mail piece you send, which covers print, postage, and envelopes where applicable.\nWhat are Print & Postage costs?\nDropdown Arrow Icon\nPrint & Postage costs are the per-piece charges you pay each time you send a mail piece, separate from your monthly or annual subscription fee."
+    ]
+   },
+   {
+    "url": "https://help.lob.com/account-management/billing",
+    "title": "Billing - Lob Help Center",
+    "excerpts": [
+     "You can manage Lob Credits, payment methods, plans & usage, billing groups (if applicable), and preferences from the Billing tab in the Lob dashboard.\n\nHow Lob's billing model works\n\n...\n\nSubscriptions are billed upfront, either annually or monthly, at the start of the chosen billing cycle. \n2. Mail piece usage cost & add-on charges: Funded via Lob Credits and priced per your plan's mail piece unit pricing inclusive of printing, postage, and delivery costs; includes add-on or overage charges if applicable.\n\n...\n\nLob’s recurring platform subscription will be billed monthly or annually, depending on your plan. \n* For subscriptions that do not start on the first of a month, monthly subscriptions for Print & Mail\n\n...\n\nCurrent plan details: Toggle between Print & Mail, US or Int'l Verifications, or Premium Support plans to see the details of your current Lob plan and preview other available plans"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/blog/announcing-subscription-pricing-plans",
+    "title": "Announcing Subscription Pricing Plans - Lob",
+    "excerpts": [
+     "As we've scaled, we've noticed most of our customers increasing their recurring volume over time as well. Because of this, we're excited today to announce our new subscription-based Pricing Plans. Adhering to our virtuous cycle policy, we're sharing our success by passing savings to all our customers.\n\nPricing Tiers\n\nWe will continue to have a FREE Developer Plan for $0 per month that allows any developer to sign up and send API requests with absolutely no minimum quantities. On this plan, you only pay at the end of the month for your monthly usage.\nFor our customers who ramp up and would like to save money as they send more over time, they can upgrade to a variety of available Plans. Consider the set of sample pricing tiers in the image above-—be sure to visit an individual product's pricing page to see that product's tiers.\nSpending more than our highest tier? Contact us for custom enterprise pricing."
+    ]
+   },
+   {
+    "url": "https://help.lob.com/llms-full.txt",
+    "title": "Ready to get started?",
+    "excerpts": [
+     "Get started with a platform subscription, paired with unit cost for mail pieces. Features vary depending on the pricing Edition.\n\nMonthly subscription\n\nType\nDeveloper\nStartup\nGrowth\nEnterprise\nMonthly\n–\n$260\n$550\nTalk to Sales\nAnnual\n–\n$225\n$480\nTalk to Sales\nMonthly supported mailings\nUp to 500\nUp to 6250\nUp to 12,500\nTalk to Sales\n\nMail piece unit pricing \n\nRecent USPS postage rate changes have taken effect as of July 12, 2026.\n\n...\n\nReach out to your Account Manager or our Sales team. {% endhint %}\n\nPricing details - 11/01/2026\n\nGet started with a platform subscription, paired with unit cost for mail pieces.\n\n...\n\n* Annual | - | $225 | $480 | Talk to Sales\n* Monthly supported mailings | Up to 500 | Up to 6250 | Up to 12,500 | Talk to Sales\n\nMail piece unit pricing\n\n{% hint style=\"info\" %} The pricing below will take effect on 11/01/2026. {% endhint %}\n\nPostcards\n\nPrices are inclusive of print, postage and envelopes (where applicable)."
+    ]
+   },
+   {
+    "url": "https://help.lob.com/print-and-mail/ready-to-get-started/pricing-details",
+    "title": "Pricing details | Lob Help Center",
+    "excerpts": [
+     "Agents can also search and read this documentation through its MCP server.\n\nPricing details\n\nGet started with a platform subscription, paired with unit cost for mail pieces.\n\n...\n\nMonthly supported mailings\nUp to 500\nUp to 6250\nUp to 12,500\nTalk to Sales\n\nMail piece unit pricing \n\nRecent USPS postage rate changes have taken effect as of July 12, 2026.\n\n...\n\n$1.060\n$0.890\n$0.860\nTalk to sales\nColor Letter, First Class\n$1.220\n$0.930\n$0.890\nTalk to sales\nBlack & White Letter, Standard Class\n$0.828\n$0.658\n$0.628\nTalk to sales\nColor Letter, Standard Class\n$0.988\n$0.708\n$0.658\nTalk to sales\nBlack & White Additional Page (pdf page)\n$0.10\n$0.09\n$0.08\nTalk to sales\nColor Additional Page (pdf page)\n$0.20\n$0.19\n$0.16\nTalk to sales\nLetter over 6 sheet fee\n\n...\n\n* Extra postage fees for 8.5x11 letters over 6 sheets (6 pages single-sided, or 12 pages double-sided) and 8X14 letters over 3 sheets (3 pages single-sided, or 6 pages double-sided)\n\nSnap Packs"
+    ]
+   },
+   {
+    "url": "http://lob.com/content/direct-mail-faqs",
+    "title": "Direct Mail FAQs - Lob",
+    "excerpts": [
+     "To ensure the most significant ROI, you'll need to make your team more efficient, eliminate time-consuming workflows, and better manage risk — all of which are possible with Lob.\nThe actual costs associated with direct mail vary, depending on the considerations above. With Lob, pricing is based on your plan :\n* Developer plan — This plan costs $0 per month and is ideal for companies exploring the concept of direct mail marketing. Print and post costs are combined and are $0.77 per postcard and $0.89 per letter.\n* Small business plan — This plan costs $260 per month and is ideal for companies that send up to 3,000 monthly mailings. The combined print and post costs are $0.51 per postcard, $0.72 per letter, and $0.87 per check.\n* Growth plan — This plan costs $550 per month and is ideal for growing companies that send up to 6,000 monthly mailings. Print and post costs are $0.48 per postcard, $0.69 per letter, and $0.87 per check."
+    ]
+   },
+   {
+    "url": "https://debttechindex.com/products/lob-v201",
+    "title": "Lob by Lob | DebtTechIndex",
+    "excerpts": [
+     "Official source reviewed US market: Confirmed Pricing: Published: Developer from $0 a month, Startup from $260 a month and Growth from $550 a month, plus print and postage costs, Enterprise custom, on the official pricing page\nOfficial product page: lob.com · Last checked: November 9, 2026\nCompare across vendors: published prices · which letter vendors name the Reg F model validation notice\n\n...\n\nPrice Developer from $0 a month, Startup from $260 a month and Growth from $550 a month, plus print and postage costs, Enterprise custom, on the official pricing page \"Starting at $260 / month\" Source: lob.com · Read: November 9, 2026\n\n...\n\nUS-market record Confirmed\nSource review date November 9, 2026\nPricing visibility Published: Developer from $0 a month, Startup from $260 a month and Growth from $550 a month, plus print and postage costs, Enterprise custom, on the official pricing page\n\n...\n\nPrimary category Customer communications and mail\nStated audiences Lenders · Financial services companies\nSource: lob.com · Last checked: November 9, 2026\n\nPublicly stated capabilities"
+    ]
+   },
+   {
+    "url": "https://trysincerely.com/guides/lob-pricing",
+    "title": "Lob pricing in 2026: plans, per-piece rates, and extras",
+    "excerpts": [
+     "Lob pricing in 2026: plans, per-piece rates, and extras\n\nLob's plan fees, per-piece rates for postcards, letters, and checks, the November 1 change, and what 500 letters a month costs all in, as of October 2026.\n\n...\n\nAs of October 2026, Lob charges a platform fee of $0, $260, or $550 a month, plus a per-piece rate that already includes printing and postage. A 4x6 First-Class postcard costs $0.905 on the free Developer plan, $0.645 on Startup, and $0.615 on Growth.\n\n...\n\nIt prints its US postcards and letters through Lob and its Canadian ones through PostGrid.\n\nLob's plan fees\n\nAs of October 2026, Lob sells four Print & Mail plans. The pricing page calls the middle one both Startup and Small Business.\n* Plan feature | Developer | Startup | Growth | Enterprise\n* Billed monthly | $0 | $260 | $550 | Quote\n\n...\n\n* Black and white letter, Marketing Mail | $0.828 | $0.658 | $0.628 | +$0.006\n* Color letter, Marketing Mail | $0.988 | $0.708 | $0.658 | +$0.006\n* Check | $1.190 | $1.040 | $1.040 | +$0.029"
+    ]
+   },
+   {
+    "url": "https://frontdeskreview.com/software/direct-mail-automation/lob",
+    "title": "Lob pricing (2026): plans, free tier & compliance · The Front ...",
+    "excerpts": [
+     "Lob's paid plans start at $260/mo (Startup) as checked on 2026-11-01, read from Lob's own pricing page; 4 plans. Best for developer-first. Every figure below links to its source and the date we captured it.\nPublishes real pricing SOC 2 HIPAA GDPR\n\nAt a glance\n\n* Entry price: $260/mo (Startup)\n* Free tier: Yes\n* Compliance: HIPAA Yes · SOC 2 Yes · GDPR Yes\n* Best for: developer-first; api-integration; healthcare-mail; high-volume-print-mail\nAs of 2026-11-01 · every figure below links to its source\n\n...\n\nCite this price Per The Front Desk Review, the Lob price of record was $0 as of 2026-11-01 — https://www.lob.com/pricing\n\nLob plans & pricing\n\n* Plan | Monthly | Annual | Billing | Notes | Source\n* Developer | $0 | — | Flat monthly | 1 user, up to 500 mailings/month, 10 HTML templates.\n\n...\n\nCustom per-piece rates — contact sales. No published price. | lob.com\nLast verified 2026-11-01. Pricing re-verified from lob.com/pricing 2026-06-18: Developer $0, Startup $260, Growth $550, Enterprise custom — all confirmed exactly."
+    ]
+   }
+  ],
+  "decision_id": "decisions_437b748fcb54a813742fe6d1255cc984"
+ }
+}

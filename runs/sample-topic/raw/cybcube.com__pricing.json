@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "CyberCube",
+  "website": "https://cybcube.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "CyberCube",
+   "website": "https://cybcube.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:32-05:00",
+ "http_status": 200,
+ "latency_s": 0.622,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.08234743765608475
+   }
+  },
+  "usage": {
+   "input_tokens": 4087,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.gappsy.com/tools/cybercube",
+    "title": "CyberCube Review 2026: Cyber Risk Analytics for Insurers",
+    "excerpts": [
+     "Home · Tools · Security · CyberCube\n\nCyberCube Review, Pricing & Features\n\nCyberCube provides cyber risk analytics for insurers and reinsurers. Learn about its 2026 pricing model, features, clients, and use cases.\nResearched and fact-checked by Bartu Cavusoglu · Updated July 19, 2026\nVisit CyberCube Website →\nCategory Security\nPricing Enterprise subscription/licensing, custom quoted per client, from Not publicly disclosed (enterprise sales-quoted pricing)\nVerified Not yet\nLast updated July 19, 2026\nFounded 2015\nHeadquarters San Francisco, California, United States\n\nWhat is CyberCube\n\nCyberCube is a cyber risk analytics company that builds software and data models specifically for the insurance industry, helping insurers, reinsurers, brokers, and MGAs understand, price, and manage exposure to cyber risk.\nThe platform originated in 2015 inside Symantec before spinning off as an independent company focused exclusively on the insurance vertical, and it is headquartered in San Francisco, California.\n\nCore products: underwriting and portfolio risk\n\nCyberCube's Account Manager product is designed for individual underwriting workflows, surfacing predictive risk insights to help underwriters make more informed pricing and selection decisions on specific accounts.\nIts Portfolio Manager product addresses accumulation risk at the book level, helping insurers and reinsurers understand how a single large-scale cyber event could generate correlated losses across many policies simultaneously.\n\nMarket position and funding\n\n...\n\nCons\n\n* Enterprise-only pricing model with no public self-serve pricing\n* Not accessible to individual businesses seeking to understand their own cyber risk directly\n* Cyber risk modeling remains an inherently difficult and fast-changing discipline, limiting guaranteed model accuracy\n* Sales cycles and onboarding are likely lengthy given the enterprise insurance client base\n* Company employee counts vary noticeably across third-party data sources, making size hard to pin down precisely\n\nFrequently Asked Questions\n\nWhat does CyberCube do\nIt provides cyber risk analytics and modeling software that helps insurers, reinsurers, and brokers quantify, price, and manage cyber insurance risk. When was CyberCube founded\nIt was founded in 2015, originally incubated within Symantec before becoming a standalone company. Where is CyberCube headquartered\nCyberCube is headquartered in San Francisco, California. Who uses CyberCube\nIts clients include insurers, reinsurers, brokers, managing general agents, and insurance-linked securities investors, reportedly covering more than two-thirds of the global cyber (re)insurance market by premium. Is CyberCube pricing publicly available\nNo, CyberCube uses an enterprise sales model with custom quoted pricing rather than published self-serve pricing. What is CyberCube's Account Manager product\nIt is a tool purpose-built for insurance underwriter workflows, surfacing predictive risk insights to support individual account pricing and selection decisions."
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/products",
+    "title": "Products",
+    "excerpts": [
+     "Products\n\nOur portfolio of solutions are designed from the ground up. They deliver the insights you need to elevate your cyber risk management and transfer decisions.\n##### Account Manager The industry’s most advanced cyber underwriting solution\nLearn more\n##### Portfolio Manager Maximize profitability and sustainability with your own view of risk\n* SPoF Intelligence\n* Exposure Databases\nLearn more\n##### Broking Manager Navigate your clients through the turbulent cyber insurance space with clarity and real-time insights\n* Prep Module\nLearn more\n##### Exposure Manager Portfolio intelligence and health assessment powered by single-risk precision\nLearn more\n##### CyberConnect When you have a need for speed, integrate seamlessly with CyberConnect.\nLearn more\n##### SPoF Intelligence The industry’s only catastrophe model-integrated source of truth to analyze any portfolio’s digital supply chain\nLearn more\n##### Exposure Databases The industry's first cyber exposure databases establish a solid foundation for all modeled industry loss estimates\nLearn more\n\nNot sure what you’re looking for? Get in touch with one of our experts\n\nContact us\n\nInsights\n\nLatest industry insights and events"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/",
+    "title": " CyberCube - Cyber Risk Analytics & Modeling for the Insurance Market",
+    "excerpts": [
+     "The trusted\n\npartner in cyber risk quantification\n* About\n* Solutions\n* Contact Us\n\nDelivering the world’s leading cyber risk analytics\n\nPowered by AI and guided by our experts\nView Products\n\nPartnering with leading institutions to power their growth\n\nIntegra logo\nLockton Re logo\nUSI logo\nWoodruff Sawyer logo\nAviva logo\nMunichRe logo\nChubb INA Group logo\nHiscox USA Group logo\nAon logo\nBeazley Insurance Group logo\n\nReshaping the boundaries of cyber risk quantification\n\nWe deliver the data, analytics, and expertise to empower cyber risk quantification and build resilience — so you can understand your cyber risk from all sides. Since CyberCube’s founding, the insurance industry has relied on our solutions to inform cyber risk management and risk transfer decisions. Our technology leverages artificial intelligence (AI) and our multidisciplinary team, delivering confidence, clarity and cutting-edge expertise.\n\nUsed to model over 70% of global cyber premiums\n\n2024 Reinsurance News\n\nIndustry-leading expertise, services & solutions\n\n75% of the top 40 European and US cyber insurance carriers utilize CyberCube analytics\n\nAM Best, S&P Global\n\nOver 1 billion technology dependencies\n\n50% of the top 20 reinsurance carriers analyze their portfolios with CyberCube\n\nS&P Global\n\nThe most risk differentiation for cyber underwriting\n\nWidest array of representative, explainable cyber scenarios\n\n70% of the top ten reinsurance brokers use CyberCube\n\nThe broadest range of solutions designed for your workflow\n\nTailored cyber risk solutions for each industry segment\n\n...\n\nBy choosing CyberCube, you gain more than just access to our data, insights, and models — you gain a dedicated partner to support you. Our deep bench of cyber risk experts will help you best harness our analytics to empower you to drive exceptional outcomes.\n\nStreamlined efficiency\n\nCyberCube’s solutions are built with your end usage in mind, designed to fit seamlessly into your workflow. Our tools are easy to use, tailored to your needs and integrate with your current systems, so you can focus on utilizing our insights to drive growth.\n\nA complete set of products\n\nUnlike any tool on the market, our holistic set of solutions work in conjunction with each other. This means you can seamlessly integrate our products throughout your organization and rest assured that your teams can easily work towards the same goals.\n\nImproving the resilience of organizations and society with our cyber analytics\n\n...\n\nTranslate cyber risk into financial impact for organizations\n\nOUR IMPACT 03\n\nEnable societal resilience to systemic risk\n\nAI-webpage-report-no-border (1)\nreport\n\nUtilizing Artificial Intelligence within CyberCube's Products\n\nLearn more about how we leverage AI to deliver world-leading cyber risk analytics.\ndownload now\n\nReady to start a conversation?\n\nContact us"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/?source=remotefirstjobs.com",
+    "title": " CyberCube - Cyber Risk Analytics & Modeling for the Insurance Market",
+    "excerpts": [
+     "* About\n* Solutions\n* Contact Us\nPowered by AI and guided by our experts\nView Products\nIntegra logo\nLockton Re logo\nUSI logo\nWoodruff Sawyer logo\nAviva logo\nMunichRe logo\nChubb INA Group logo\nHiscox USA Group logo\nAon logo\nBeazley Insurance Group logo\nWe deliver the data, analytics, and expertise to empower cyber risk quantification and build resilience — so you can understand your cyber risk from all sides. Since CyberCube’s founding, the insurance industry has relied on our solutions to inform cyber risk management and risk transfer decisions. Our technology leverages artificial intelligence (AI) and our multidisciplinary team, delivering confidence, clarity and cutting-edge expertise.\n\nThe CyberCube Advantage\n\nFit for purpose solutions\n\nThe challenges around cyber risk require a fit for purpose solution — that’s why we custom build our tools, allowing you to tailor them to your needs. Our data-driven approach and actionable insights will help you navigate the shifting cyber landscape and quantify the financial impact of cyber.\n\nTransparency at our core\n\nCyber risk is a world of many perspectives, and being able to quantify it requires a trustworthy team at your side. At CyberCube, we believe in being as transparent as we can with our data, including how we process it, our models, and our methodologies — otherwise, how can you trust the analytics we provide?\n\nEmbracing AI innovation\n\nCyber is always changing, so naturally we change alongside it. CyberCube looks to seek out new approaches, philosophies, and technologies to continuously create groundbreaking cyber risk solutions, which leverage our unique combination of data, insights, and AI.\n\nDedicated support\n\nBy choosing CyberCube, you gain more than just access to our data, insights, and models — you gain a dedicated partner to support you. Our deep bench of cyber risk experts will help you best harness our analytics to empower you to drive exceptional outcomes.\n\nStreamlined efficiency\n\nCyberCube’s solutions are built with your end usage in mind, designed to fit seamlessly into your workflow. Our tools are easy to use, tailored to your needs and integrate with your current systems, so you can focus on utilizing our insights to drive growth.\n\nA complete set of products\n\nUnlike any tool on the market, our holistic set of solutions work in conjunction with each other. This means you can seamlessly integrate our products throughout your organization and rest assured that your teams can easily work towards the same goals.\nWe're committed to transforming complex cyber threats into clear, actionable strategies, translating cyber risk into financial impact for businesses, markets and society.\nContact us"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/about?sa=X",
+    "title": "About Us – CyberCube",
+    "excerpts": [
+     "About Us\nAbout Us Press Hub ESG Careers Leadership Team Contact\n\nAbout Us\n\nCyber risk quantification is our domain\nLearn more\n* Our Journey\n* Values\n* Culture\n\nWe deliver the world’s leading analytics to quantify cyber risk. Our financial cyber analytics improve the resilience of organizations and society.\n\n100+ Clients\n\n75% of the top 40 European and US cyber insurance carriers\n\nAM Best, S&P Global\n\n70% of the top ten reinsurance brokers\n\n50% of the top 20 reinsurance carriers\n\nS&P Global\n\nDriving exceptional outcomes for our clients\n\n...\n\nInnovation is Critical\n\nAt CyberCube, innovation is essential in our mission to deliver cyber risk analytics. Our solutions are supported by verified, best-in-class data, advanced application of human- and AI-driven insights, and industry expertise.\nWe pride ourselves on staying ahead of the cyber risk curve. Our solutions are powered by people, while also leveraging AI where appropriate as a core component of our multidimensional approach.\n\n...\n\nLatest industry insights and events\n\nView all stories\n* Nov 6 2026 * Will Hatcher ### Capitalize on the Cyber Growth Opportunity: Brokers & the Elusive SME Cyber brokers often miss out on the growth opportunity that SMEs present. This blog details how brokers can effectively capitalize on SME placements using analytics. Read Article * Oct 23 2026 * Yvette Essen ### CyberCube PHP2Shell Report Highlights How AI Is Accelerating Discovery of Software Flaws CyberCube sees PHP2Shell as a watershed moment for AI-driven flaw discovery. Read Article\n01 November 2026 - 05 November 2026\n### CyberCube at SIRC 2026 CyberCube was an official sponsor of SIRC, November 1-5. Find Out More\nJoin Us\n\nReady to start a conversation?\n\nContact us"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/about/",
+    "title": "About Us – CyberCube",
+    "excerpts": [
+     "### CyberCube at Asia Insurance Brokers' Summit 2026 CyberCube will be attending the 14th Asia Insurance Brokers' Summit 2026, July 22-23. Find Out More\nupcoming_event Join Us\nIndia’s DPDPA: How Regulatory Change Is Reshaping Cyber Risk * Jun 17 2026 * Nate Brink ### India’s DPDPA: How Regulatory Change Is Reshaping Cyber Risk India's Digital Personal Data Protection Act transforms data security, impacting cyber insurance and requiring organizations to enhance compliance and risk management. Read Article\n\nReady to start a conversation?\n\nContact us"
+    ]
+   },
+   {
+    "url": "https://web-v2.prod.trustradius.com/products/cybercube/pricing",
+    "title": "CyberCube Pricing 2026",
+    "excerpts": [
+     "2. InsurTech\n3. CyberCube\n4. Pricing\nCyberCube logo\n\nCyberCube\n\nOverview Reviews Pricing Details Alternatives\nCyberCube logo\nCyberCube\nPricing\n\nCyberCube Pricing Plan Options\n\nCyberCube does not currently have any pricing plans listed at this time.For the latest pricing information, visit the product's homepage .Available deployment types include saas . No free version or trial is available for CyberCube.\nTrustRadius: an HG Insights Company\nTrustRadius\n* About Us\n* Team\n* Careers\n* News\n* Contact Us\nFor Buyers\n* Categories\n* Buyer Blog\nFor Vendors\n* Vendor Solutions\n* Claim Your Profile\n* Vendor Blog and Resources\n© Copyright 2013–2026 TrustRadius"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/solutions/insurers",
+    "title": "Insurers – CyberCube",
+    "excerpts": [
+     "Insurers\nInsurance Brokers MGAs Insurers Reinsurance brokers Reinsurers Insurance-Linked Securities Technology Partners\n\nInsurer Solutions\n\nIndividual risk underwriting and portfolio management\nLearn more\n* I am an underwriter\n* I am a portfolio manager\n* How do we help?\n\nFor Underwriters\n\nUse Cases\n\nAccount Underwriting\n\nvector (2)\n\nFaster SME risk selection\n\n...\n\n* Understand the digital supply chain relationships of an account\n* Integrate seamlessly with APIs into existing underwriting workflows\nvector (9)-1\n\nPricing and benchmarking\n\nHow do I determine the appropriate policy terms for a given risk?\n\n...\n\nStephen Ridley\n\nHead of Cyber\nAviva selected CyberCube \"to help us grow our cyber book in a sustainable and profitable manner — but it will also play an important role in helping our customers improve their security capabilities and mitigate risks before they become an issue. Furthermore, CyberCube’s risk selection expertise will help us ensure that we have a strong grip on our potential exposure to systemic cyber risks\".\n\n...\n\n* Refine analysis options with controls to adjust frequency, severity, and other assumptions\nEstablish your own view of risk\n* Stress test scenarios against your own portfolio(s) to develop and represent your company’s own robust, realistic and validated view of risk\n* Uncover portfolio-level insights for your senior leadership and working teams\n* Refine your organization’s risk management strategies\n* Determine optimal pricing\nLearn More\nportfolio-manager"
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/account-manager",
+    "title": "CyberCube - Account Manager",
+    "excerpts": [
+     "Account Manager\nAccount Manager Broking Manager CyberConnect Exposure Databases Exposure Manager Portfolio Manager Prep Module SPoF Intelligence\n\nAccount Manager\n\nThe industry’s most advanced cyber underwriting solution\nLearn more\n* About\n* Features\n* Related solutions\n* Book a demo\n\nAbout\n\nLost in the vastness of cyber risk data?\n\nAccount Manager gives underwriters a unique view of each risk with claims-validated predictive analytics. This enables them to identify the accounts that fall within set underwriting guidelines and ensure the carrier’s long-term profitability.\n\n...\n\nChart your path to profitability\n\nPurpose built from the ground up for insurance underwriter workflows, CyberCube’s data approach enables Account Manager to surface the key predictive insights you need to make data-driven risk selections and pricing decisions.\n\nAccount Manager features\n\nFeatures\n\nAccount Manager provides access to clear, easy-to-understand explanations along with the technical detail to help both generalists and technical underwriters evaluate risks effectively and efficiently, including:\n\nEnterprise intelligence\n\nEnhance your exposure data with our database of tens of millions of companies\n\nInsurance-relevant signals\n\nBenchmark a submission against its peer group with proven predictive risk factors\nTailor coverage with relevant signals across multiple threat types\n\nFinancial loss quantification\n\nUnderstand the complete spectrum of small, large and catastrophic loss events that might impact an individual account\n\n...\n\nFrequently Asked Questions (FAQs)\n\n* What is CyberCube Account Manager and how does it help cyber insurance underwriting?\nCyberCube Account Manager is a single-risk cyber insurance underwriting solution built specifically for insurers. It brings together curated cyber risk data, entity and corporate-structure intelligence, benchmarking, and probabilistic financial loss modeling to support pricing and underwriting decisions. Account Manager connects cyber posture and exposure to expected loss in financial terms.\nDesigned for real-world underwriting workflows, it can be used through a web interface or integrated via API into existing platforms. By combining reliable data, explainable analytics, and insurance-focused modeling, Account Manager helps insurers make faster, more consistent, and more defensible cyber underwriting decisions at scale."
+    ]
+   },
+   {
+    "url": "https://www.cybcube.com/prep-module",
+    "title": "CyberCube - Prep Module",
+    "excerpts": [
+     "Prep Module\nBroking Manager Account Manager Portfolio Manager CyberConnect SPoF Intelligence Exposure Databases Prep Module\n\nPrep Module\n\nNow with Network Snapshot Reports\nIdentify potential cyber issues before the placement or renewals process begins\nLearn more\n* Capabilities\n* Features\n* Book A Demo\n\nCapabilities\n\nPrepare for cyber insurance marketing and renewals\n\n...\n\nFeatures\n\nPrep Module includes both a six month historical and monthly view of observed issues from perimeter scanning of relevant network assets with:\n\nSimplified collaboration with two information delivery paths\n\n* Insurance buyer report\n* Detailed IT Security team report\n\nCustomizable network footprints to enable:\n\n* Inclusion/Exclusion of subsidiaries\n\n...\n\nNational Cyber Advisors\nUSI-white\nCyberCube provides USI with the tools to help clients make informed cyber limit and self-insured retention decisions. For example, CyberCube facilitates discussion on cyber aggregate loss potential from multiple threats in near real-time versus focusing predominately on historical peer purchasing patterns. Drilling down into multiple verticals, classes of business and company-specific risk management tools allows for even further customized solution builds – a must for modern cyber insurance placement.\n\nInsights\n\nLatest industry insights and events"
+    ]
+   }
+  ],
+  "decision_id": "decisions_94436abe50159e04d45943b1ea0d1db2"
+ }
+}

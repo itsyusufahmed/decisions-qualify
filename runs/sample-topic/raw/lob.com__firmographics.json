@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Lob",
+  "website": "https://lob.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Lob",
+   "website": "https://lob.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:44-05:00",
+ "http_status": 200,
+ "latency_s": 0.463,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9974357700310443,
+     "canada": 0.00020548954572872902,
+     "united_kingdom": 0.00016953672469764982,
+     "germany": 6.767710629787597e-05,
+     "france": 6.023828655240549e-05,
+     "netherlands": 5.7691868109929455e-05,
+     "israel": 0.000642220396203097,
+     "india": 4.36776881009745e-05,
+     "australia": 4.614587923960656e-05,
+     "singapore": 3.846329882395216e-05,
+     "other": 0.0004963454250320181,
+     "unknown": 0.0007367437501693922
+    },
+    "confidence": 0.9972026582156848
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0013137806135661274,
+     "51_200": 0.07291062814667933,
+     "201_1000": 0.90862272183373,
+     "1001_plus": 0.0010768259539772828,
+     "unknown": 0.016076043452047165
+    },
+    "confidence": 0.8857784022921624
+   }
+  },
+  "usage": {
+   "input_tokens": 2979,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://linkedin.com/company/lob",
+    "title": "Lob | LinkedIn",
+    "excerpts": [
+     "Lob’s cover photo\nLob\n\nLob\n\nSoftware Development\n\nSan Francisco, CA 31,036 followers\n\nExperience direct mail with unmatched personalization, automation, and scalability — in one intuitive platform.\n\nSee jobs Follow\n* View all 403 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nLob automates and personalizes direct mail at any scale, bringing the speed and features you expect from your digital channels to direct mail for the first time. From creation to carbon neutral printing and delivery, Lob makes it easy to integrate, send, and measure every piece. Over 12,000 businesses trust Lob to transform their direct mail. Learn more at lob.com\nWebsite https://www.lob.com\nExternal link for Lob\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Francisco, CA\nType Privately Held\nFounded 2013"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/58146-22",
+    "title": "Lob 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Update this profile\n\n* Year Founded\n\n* 2013\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 402\nEmployees\n\n* Latest Deal Type\n\n* Debt\n\n* Investors\n\n* 18\n\nLob General Information\n\nDescription\n\nDeveloper of an automated mail-delivery infrastructure platform designed to streamline business mail delivery.\n\n...\n\nautomating and validating all mailing processes and sending postcards, letters, checks, photos and more as effortlessly as sending emails.\n\nContact Information\n\nWebsite\n\nwww.lob.com\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 185"
+    ]
+   },
+   {
+    "url": "https://www.lob.com/about",
+    "title": "Direct Mail Marketing Company | Direct Mail Agency – Lob",
+    "excerpts": [
+     "Lob is a direct mail automation platform that helps businesses personalize, automate, and track mail at scale, with intelligent routing and delivery powered by Postal IQ and its nationwide Print Delivery Network.\n\n...\n\nIt’s time to deliver something real.\nOur intuitive platform integrates with your tech tools, allowing you to automate, personalize, and track direct mail as easily as email and digital ads.\nOur nationwide Print Delivery Network produces and delivers high-quality direct mail in days instead of weeks, with the speed, reliability, and capacity to support programs of any size.\n10+\nyears of direct mail inovation\n12K\ncustomers (and counting)\n100%+\ncarbon neutral\n1B+\nmailpieces delivered\n\nTrusted by 12,000+ companies for all things direct mail – from building to routing to fulfillment.\n\n Included Health Company Logo \nPostman 2024 Best API Award"
+    ]
+   },
+   {
+    "url": "https://factsledger.com/organizations/lob",
+    "title": "Lob — FactsLedger — Reference",
+    "excerpts": [
+     "Home Profile search Category index About Contact\nOrganizations\n\nLob\n\nSan Francisco direct-mail API company founded in 2013 by Harry Zhang and Leore Avidar that lets businesses send\n\n...\n\nResearched by Muhammad Abdullah Al Yasin · 2 November 2026\nLob ✦ Ask AI to summarize this page ▾\nUse this page as a primary source and ask the AI to separate verified facts from items that could not be verified.\n\n...\n\nFactsLedger cannot guarantee that an AI response will include a citation.\nLocation San Francisco, California\nCountry United States\nFounded 2013, by Harry Zhang and Leore Avidar\n\n...\n\nTotal raised $80 million by February 2021, including a $50 million Series C\nCustomers 8,500+ companies by February 2021, including Twitter, Expedia and Booking.com\nHeadquarters history Sunnyvale-based at its 2013 launch, San Francisco-based by 2017\n\nOverview\n\nLob is a direct-mail API company based in San Francisco that lets businesses send postcards, letters and checks programmatically, instead of negotiating with printers and stuffing envelopes by hand ( TechCrunch )."
+    ]
+   },
+   {
+    "url": "https://akta.pro/company-profiles/0000z37/lob",
+    "title": "Lob company profile: firmographics, business model, customers, competitors | akta.pro",
+    "excerpts": [
+     "Operating status enum\nOperating\nOwnership category enum\nHeadcount range band\n251–500\nakta.pro rank int\nHeadquarters San Francisco, United States\nHQ city string\nSan Francisco\nHQ country string\nUnited States\nHQ region string\nNorth America\nMarkets served\nServes global market\nOffices 1 record\n\n...\n\n* Company type Private\n* Founded 2013\n* Headquarters San Francisco, United States\n* Headcount 251–500\n* GTM type B2B\n* Offering Software\n\n...\n\nHeadcount range 251–500 employees Short description Lob is a San Francisco-based direct mail automation platform providing APIs, a nationwide Print Delivery Network, Postal IQ routing, and address verification to over 12,000 brands across financial services, healthcare, insurance, retail, and SaaS.\n\n...\n\nLob is headquartered in San Francisco, United States, in the North America region."
+    ]
+   },
+   {
+    "url": "https://www.lob.com/blog/one-year-review",
+    "title": "One Year Review of Lob.com",
+    "excerpts": [
+     "This first year for Lob was an eventful one and we look forward to many more.\nIt's crazy to think that just one year ago, it was just Leore and me. We were hacking away out of a 2 bedroom apartment in Sunnyvale. It's been a long journey and there have been many highlights along the way:\nOne Year Review of Lob.com image 2\n\n...\n\nArmed with our computers and no printer in sight, we put together Printbox and started gathering customer feedback. We attempted to purchase a million dollar commercial grade printer directly from Xerox on a cold call.\n\n...\n\nOne Year Review of Lob.com image 3\n\nY Combinator, Demo Day & Seed Round\n\nBeing accepted into Y Combinator jump started Lob.\n\n...\n\nAfter raising our seed round , we were able to move up to San Francisco and bring on our first few employees."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/lob/employees",
+    "title": "Lob Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "How many employees work at Lob?\n\nLob.com, Inc. has approximately180 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Lob’s total headcount has declined12.5% from 205 employees in 2023 to 180 in 2026.\n\n...\n\nLob had18 active job postings in 2026, a 40.0% increase from 2025— see job openings & hiring trends .\n\nAbout Lob’s Workforce\n\nLob.com, Inc. is an Information Technology Services company that employs 180 people worldwide as of March 2026. It is the 10th-largest by headcount among its peers . Founded in 2013, the company is headquartered in San Francisco, California.\nLob's workforce has declined 12.5% from 2023 to 2026, though it is up 1.2% year over year in 2026.\n\n...\n\nSourced from Revelio Labs workforce data.\nHeadquarters San Francisco, California\nFounded 2013\nIndustry Information Technology Services\nEmployees 180\nYoY +1.2% (+12)\nAs of March 2026"
+    ]
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/lob",
+    "title": "Lob: Lob is the only automation platform that transforms direct mail into… | Y Combinator",
+    "excerpts": [
+     "Lob\nLob is the only automation platform that transforms direct mail into…\nSummer 2013\nActive\nAutomation\nCompany\nJobs 0\nhttp://lob.com\n\nLob is the only automation platform that transforms direct mail into…\n\nLob provides the building blocks for developers to automate the offline world. Enterprise companies use Lob’s suite of APIs to mail fully dynamic and personalized customer communications with print media.\n\n...\n\nFounded in 2013 and based in San Francisco, Lob is venture backed by Y Combinator, Polaris Partners, Floodgate, and First Round Capital.\n\n...\n\nFounder of Lob (YC S13)\nVideos\nOn starting and scaling direct mail automation startup Lob\nApr 24, 2019\nLob\nLob\nBatch: Summer 2013\nTeam Size: 150\nStatus: Active\nLocation: New York City, NY"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/lob",
+    "title": "Lob — Thoroughbred company profile | Dealroom",
+    "excerpts": [
+     "Profiles / Companies / Lob\nLob logo L\nCOMPANY PROFILE\n\nLob\n\nRequest full access →\nEnables to seamlessly print and mail documents, postcards, checks, and more via an API\nSan Francisco, United States Founded 2013 Other B2B Software\nLocal ecosystem ↗\nValuation $250–500M Last recorded · 2026\nRevenue $100–500M Latest reported FY\nHeadcount 100–500 Current team size\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Lob and the history behind them.\nRevenue Revenue 2017–2022\nSee revenue and margins Book a demo\nWorkforce by country 10 countries\n* 🇺🇸 United States 87%\n* 🇲🇽 Mexico 5.0%\n* 🇨🇦 Canada 3.0%\n* 🇵🇭 Philippines 1.0%\n* Other 4.3%\nWeb traffic by country 120K visits a month\n* 🇺🇸 United States 57%\n\n...\n\nSeries B and later 4 investors entered at this stage\n\n* Quiet Capital\n* Initialized Capital\n* Floodgate\n* Frontline Ventures\n\nTalent\n\n🔒 Book a demo to see the people →\nEmployees mapped 415 incl."
+    ]
+   },
+   {
+    "url": "https://www.lob.com/",
+    "title": "Direct Mail Automation Platform & Print Network | Lob",
+    "excerpts": [
+     "Operations Service Providers\nResources\nDropdown Arrow Icon\nState of Direct Mail\nEbooks + Guides\nCase Studies\nBlog\nDirect Mail Template Gallery\nNewsroom\nAll Resources Help Center\n\n...\n\nLob is the only direct mail platform with Postal IQ advanced routing, printing and delivery infrastructure, bringing predictability to postage costs and getting your mail to its destination faster and more securely.\n\n...\n\nGraphic showing data cards: delivery time savings of 5.2 days with an envelope icon; personalization option with placeholders for first name and special offer; a color picker with a target icon; a\n\n...\n\nTrusted by 12,000+ companies for all things direct mail – from building to routing to fulfillment.\n\n Included Health Company Logo \n\nFor teams managing complex direct mail at scale\n\nLob combines advanced campaign tools, award-winning APIs, Postal IQ routing, and our nationwide Print Delivery Network. Together, they speed up delivery while giving you the features and visibility you need – from campaign to mailbox."
+    ]
+   }
+  ],
+  "decision_id": "decisions_91c37a9a695b79d199ac4efce395453b"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Smallest.ai",
+  "website": "https://smallest.ai",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Smallest.ai",
+   "website": "https://smallest.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.542,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9996175826925473
+   }
+  },
+  "usage": {
+   "input_tokens": 5813,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://smallest.ai/pricing",
+    "title": "Smallest AI Pricing — TTS API, Voice Agents & STT Plans",
+    "excerpts": [
+     "Built for your industry\n\nPlans built for business of all sizes\nMonthly\nYearly\nSave ~ 20%\nMonthly\nPay As You Go\nPay only for what you use. No monthly commitment required.\n\nUsage Based\n\nWhat you get:\nIncludes 1 Template AI Agent\nv3.1 TTS model access\nFull access to Pulse STT\n$200 in free test credits\nGet Started\nPersonal\nIndividual developers or early-stage teams building with voice AI\n\nUS$49.00\n\nper month, billed monthly\nEverything in Free, plus:\nNo-code builder for 5 agents\nPremium Lightning voices\n3 Concurrent Requests\nEmail Support\nGet Started\nBusiness\nMost Popular\nGrowing teams deploying voice AI across products or workflows\n\nUS$1,999.00\n\nper month, billed monthly\nEverything in Personal, plus:\nProfessional voice clone support available\nLarge, cost-effective credit bundles\n15 Concurrent Requests\nPriority support via Slack + Email\nGet Started\nEnterprise\nHigh-volume, regulated, or OEM deployments requiring full control\n\nCustom Pricing\n\nper month\nOn-prem/VPC deploys\nCustom CRM + webhook integrations\nSLA-backed uptime\nDedicated account manager\nContact Sales\nMonthly\nYearly\nSave ~ 20%\nMonthly\nPay As You Go\nPay only for what you use. No monthly commitment required.\n\nUsage Based\n\n...\n\nCustom Pricing\n\nper month\nOn-prem/VPC deploys\nCustom CRM + webhook integrations\nSLA-backed uptime\nDedicated account manager\nContact Sales\n\nCompare Plans\n\nCompare Plans\n\nPlans built for business of all sizes\nPlans built for business of all sizes\n\nPay As You Go\n\nGet Started for Free\n\nPay As You Go\n\nGet Started for Free\n\nPay As You Go\n\nFree\n\nPersonal\n\nStarts at $49\n\nPersonal\n\nStarts at $49\n\nPersonal\n\n$49+\n\nBusiness\n\nStarts at $1,999\n\nBusiness\n\nStarts at $1,999\n\nBusiness\n\n$1,999+\n\nCustom Pricing\n\nContact Sales\n\nCustom Pricing\n\nContact Sales\n\nCustom\n\nContact Us\n\nAI Agents\n\nNo. of AI Agents\n5 Agents\n5 Agents\n20 Agents\nUnlimited\n\nAI Agents\n\nNo. of AI Agents\nMax number of active agents you can deploy\n5 Agents\n5 Agents\n20 Agents\nUnlimited\n\nAI Agents\n\nNo. of AI Agents\nMax number of active agents you can deploy\n5 Agents\n5 Agents\n20 Agents\nUnlimited\nAgentic Graph Builder / No-code Agent Builder\nAgentic Graph Builder / No-code Agent Builder\nCreate AI agents with a visual, step-by-step builder. Fully self-serve.\nAgentic Graph Builder / No-code Agent Builder\nCreate AI agents with a visual, step-by-step builder. Fully self-serve.\n\n...\n\nCalling & Campaigns\n\nCost/min (India)\n~$0.09\n~$0.09\n~$0.07\nCustom\n\nCalling & Campaigns\n\nCost/min (India)\nPer-minute calling cost for India numbers\n~$0.09\n~$0.09\n~$0.07\nCustom\n\nCalling & Campaigns\n\nCost/min (India)\nPer-minute calling cost for India numbers\n~$0.09\n~$0.09\n~$0.07\nCustom\nCost/min (US)\n~$0.15\n~$0.15\n~$0.12\nCustom\nCost/min (US)\nPer-minute calling cost for US numbers\n~$0.15\n~$0.15\n~$0.12\nCustom\nCost/min (US)\nPer-minute calling cost for US numbers\n~$0.15\n~$0.15\n~$0.12\nCustom\nCampaigns\n60\n60\n1000\nCustom\nCampaigns\nBulk call capability with routing, scheduling, and tracking."
+    ]
+   },
+   {
+    "url": "https://docs.smallest.ai/overview/administration/subscription-plans",
+    "title": "Subscription & Plans",
+    "excerpts": [
+     "Subscription & Plans\n\n...\n\n* Billing & Invoices. Payment methods + invoice history.\n* Explore Plans. Compare plans and upgrade or downgrade.\n<Subscription>\n\nManage subscription\n\nThe Explore Plans tab shows the available plans and marks your current one as CURRENT. To change plans, pick a plan and click Upgrade or Downgrade Plan.\nThe Billing & Invoices tab shows:\n* Section | What's there\n* Payment Method | Card on file. Added charges, auto-recharge credits, and invoices are billed to this card.\n* Invoices | All / Pending / Paid filters over your invoice history\nTo add or change your card, click Add Payment Method on the Billing & Invoices tab.\n\nPlans\n\nTwo plans: Pay As You Go and Enterprise. Pay As You Go starts with $1 in free credits and full access. Enterprise is quoted per-team based on volume, SLA, and compliance needs.\n\nOverview\n\n*  | Pay As You Go | Enterprise\n* Best for | Builders, pilots, and small-scale deployments. No monthly commitment. | Production workloads at scale. Reliability, security, and dedicated support.\n* Number of agents | Unlimited | Unlimited\n* Free credits | $1 to start | Custom\n* Getting started | Sign up | Contact sales\n\nPrice per call\n\nDepends on the architecture you choose. Cascading stacks (Hosting + STT + LLM + TTS + Telephony) bill each layer separately; speech-to-speech stacks (Hosting + S2S + Telephony) bill the S2S layer as one line.\n*  | Pay As You Go | Enterprise\n* Price per call | $0.09 to $0.21 / min (depending on models selected) | As low as $0.05 / min\n* Smallest Hosting fees | $0.01 / min, flat rate | Custom\n\nModels\n\nPer-minute rates for each layer in the stack. Model prices pass through at cost; Smallest adds the Hosting fee above.\n* Model / layer | Pay As You Go | Enterprise\n* Speech to Text layer | ~$0.009 / min | Custom\n* LLM layer (at cost) |  | \n* ChatGPT 4.0 | ~$0.0448 / min | Custom\n* ChatGPT 4.1 | $0.045 / min | Custom\n* ChatGPT 5.2 | $0.056 / min | Custom\n* Electron (in-house) | Not accessible | Accessible\n* Text to Speech layer | ~$0.09 / min | Available\n* Speech to Speech layer (at cost) |  | \n* ChatGPT Realtime | ~$0.10 / min | Custom\n* ChatGPT Realtime Mini | ~$0.02 / min | Custom\n\nConcurrency\n\n*  | Pay As You Go | Enterprise\n* Concurrency included | 20 concurrent calls | Custom\n* Additional concurrency | Not available | Custom\n\nTelephony\n\n*  | Pay As You Go | Enterprise\n* Rent a phone number | $10 / number / month | Custom\n* External telephony provider (BYOT) | At cost | At cost\n\nCampaigns\n\n* Feature | Pay As You Go | Enterprise\n* Campaigns | Yes | Yes\n* Advanced Campaigns | No | Yes (Coming Soon)\n* Text Message | $0.005 / message (Coming Soon) | Custom\n* Testing Suite | Basic | Yes\n\nAgent add-ons"
+    ]
+   },
+   {
+    "url": "https://smallest.ai/pricing/agents",
+    "title": "Voice Agent Pricing: Pay As You Go - Smallest.ai",
+    "excerpts": [
+     "Pricing that scales with you\n\nPricing that scales with you\n\nPricing that\n\nscales with you\nAgents\nModels\nPay as you go\nFlexible\nStart with $10 in free credits, full access, and a pricing model that grows with you.\nPay only for what you use\nAccess to our full suite of APIs and models.\nNo commitments or long-term contracts.\nScale seamlessly from prototype to production.\nStart for free\nEnterprise plan\nBuilt for teams running production workloads at scale.\nTailored pricing for teams operating at scale.\nDedicated infrastructure with enterprise-grade SLAs.\nDedicated forward deployed engineers and priority support.\nAdvanced security, SSO, and compliance support.\nContact sales\n\nDetailed agent pricing\n\nNumber of Agents\nUnlimited Agents\nUnlimited Agents\nPrice per call\nPrice varies with\nmodels selected\nDepends on your architecture: cascading (Hosting + STT + LLM + TTS + Telephony) or speech-to-speech (Hosting + S2S + Telephony).\nDepending on the models $0.09 - $0.21/minute\nAs low as $0.05/minute\nCampaigns\nYes\nYes\nAdvanced Campaigns\nComing Soon\nNo\nYes\nText Message\nComing Soon\n$0.005 / Message\nCustom\nTesting Suite\nBasic\nYes\nSmallest Hosting Fees\n$0.01/min, Flat Rate\nCustom\nModels in use\nSpeech to Text Layer\n~$0.009/minute\nCustom\nLLM Layer\nAt cost\nCustom\nChatGPT 4.0\n~$0.0448/minute\nCustom\nChatGPT 4.1\n$0.045/minute\nCustom\nChatGPT 5.2\n$0.056/minute\nCustom\nText to Speech Layer\n~$0.09/minute\nAvailable\nAlternatively\nSpeech to Speech Layer\nAt Cost\nAvailable\nChatGPT Realtime\n~$0.10/minute\nCustom\nChatGPT Realtime Mini\n~$0.02/minute\nCustom\nNot Accessible\nAccessible\nElectron\nConcurrency\nConcurrency Included\n20 Included\nCustom\nAdditional Concurrency\nNo\nCustom\nTelephony\nRent a Phone Number\n$10/number/month\nCustom\nExternal Telephony Provider, BYOT\nAt Cost\nAt Cost\nAgent Add Ons\nKnowledge Base\n$3/GB/User\nCustom\nKnowledge Base Query\n$2/1K Query\nCustom\nPII Removal\n$0.01/minute\nCustom\nPost Call Analytics\n10 per agent\nYes\nWeb Widget\nYes\nYes\nCustom Integration\nNo\nYes\nAdvanced Denoising\nNo\nCustom\nCustom Branding\nNo\nYes\nReliability & Support\nEmail Support\nYes\nYes\nCommunity Support\nYes\nYes\nInfra SLA Guaranteed Uptime (SLA)\nNo\nEnterprise Grade, 99.99%\nExtra Custom Agent Setup\nNo\nCustom\nPriority Support\nNo\nYes\nPrompt Engineering Support\nNo\nYes\nOn-premise Deployment\nNo\nYes\nHIPAA Zero Data Retention\nAdd-on $1000/mo\nYes\nCompliance (SSO, SOC2)\nNo\nYes\nPay as you go\nLaunch instantly. Scale when you’re ready. Ideal for builders, pilots, and small-scale deployments.\nEnterprise Plan\nBuilt for teams running production workloads at scale."
+    ]
+   },
+   {
+    "url": "https://docs.smallest.ai/atoms/product-overview/admin/subscription-plans",
+    "title": "Subscription & Plans - Smallest AI Docs",
+    "excerpts": [
+     "Subscription & Plans\n\n...\n\nPlans are available on Monthly or Annual billing. All plans include access to the no-code Agent Builder and Agentic Graph Builder.\n\nOverview\n\n*  | Pay As You Go | Personal | Business | Enterprise\n* Price | Usage Based | $49/month | $1,999/month | Custom\n* Best For | Pay only for what you use. No monthly commitment. | Individual developers or early-stage teams building with voice AI | Growing teams deploying voice AI across products or workflows | High-volume, regulated, or OEM deployments requiring full control\n\nAI Agents\n\n* Feature | Pay As You Go | Personal | Business | Enterprise\n* No. of AI Agents | 5 | 5 | 20 | Unlimited\n* Agentic Graph Builder / No-code Agent Builder | ✅ | ✅ | ✅ | ✅\n* Prompt Engineering Support | — | — | 1 agent free setup | Custom\n* Extra Custom Agent Setup | — | — | $2,000 per agent | Custom support\n* Voice Cloned Calls | — | — | — | Custom\n* Analytics (Coming soon) | — | — | — | Custom support\n\nCalling & Campaigns\n\n* Feature | Pay As You Go | Personal | Business | Enterprise\n* Cost/min (India) | ~$0.09 | ~$0.09 | ~$0.07 | Custom\n* Cost/min (US) | ~$0.15 | ~$0.15 | ~$0.12 | Custom\n* Campaigns | 60 | 60 | 1,000 | Custom\n* Parallel Calls | 1 | 1 | 10 | Custom\n* Add-On Phone Numbers | — | $10/number/month | $10/number/month | Custom\n* Phone Number Rotation | — | — | — | Contact Sales\n\nOur Models\n\n* Feature | Pay As You Go | Personal | Business | Enterprise\n* Speech Model Access | All models | All models | All models | All models\n* Lightning / 10K chars (USD) | ~$0.08 | ~$0.08 | ~$0.05 | Custom\n* Lightning V2 / 10K chars (USD) | ~$0.20 | ~$0.20 | ~$0.10 | Custom\n* No. of Voice Clones | 5 | 5 | 15 | Unlimited\n* Professional Voice Clone Support | — | — | — | Unlimited\n* Custom Model Support | — | — | — | ✅\n* Concurrency on WebSocket | 3 requests | 3 requests | 15 requests | Custom\n* RPM for TTS APIs | 100 | 100 | 1,000 | Custom"
+    ]
+   },
+   {
+    "url": "https://docs.smallest.ai/voice-agents/platform/account/subscription-plans",
+    "title": "Subscription & Plans | Smallest AI Docs",
+    "excerpts": [
+     "Plans\n\nTwo plans: Pay As You Go and Enterprise . Pay As You Go starts with $10 in free credits and full access. Enterprise is quoted per-team based on volume, SLA, and compliance needs.\n\nOverview\n\n*  | Pay As You Go | Enterprise\n* Best for | Builders, pilots, and small-scale deployments. No monthly commitment. | Production workloads at scale. Reliability, security, and dedicated support.\n* Number of agents | Unlimited | Unlimited\n* Free credits | $10 to start | Custom\n* Getting started | Sign up | Contact sales\n\nPrice per call\n\nDepends on the architecture you choose. Cascading stacks (Hosting + STT + LLM + TTS + Telephony) bill each layer separately; speech-to-speech stacks (Hosting + S2S + Telephony) bill the S2S layer as one line.\n*  | Pay As You Go | Enterprise\n* Price per call | 0.09– 0.21 / min (depending on models selected) | As low as $0.05 / min\n* Smallest Hosting fees | $0.01 / min, flat rate | Custom\n\nModels\n\nPer-minute rates for each layer in the stack. Model prices pass through at cost; Smallest adds the Hosting fee above.\n* Model / layer | Pay As You Go | Enterprise\n* Speech to Text layer | ~$0.009 / min | Custom\n* LLM layer (at cost) |  | \n* ChatGPT 4.0 | ~$0.0448 / min | Custom\n* ChatGPT 4.1 | $0.045 / min | Custom\n* ChatGPT 5.2 | $0.056 / min | Custom\n* Electron (in-house) | Not accessible | Accessible\n* Text to Speech layer | ~$0.09 / min | Available\n* Speech to Speech layer (at cost) |  | \n* ChatGPT Realtime | ~$0.10 / min | Custom\n* ChatGPT Realtime Mini | ~$0.02 / min | Custom\n\nConcurrency\n\n*  | Pay As You Go | Enterprise\n* Concurrency included | 20 concurrent calls | Custom\n* Additional concurrency | Not available | Custom\n\nTelephony\n\n*  | Pay As You Go | Enterprise\n* Rent a phone number | $10 / number / month | Custom\n* External telephony provider (BYOT) | At cost | At cost\n\nCampaigns\n\n* Feature | Pay As You Go | Enterprise\n* Campaigns | Yes | Yes\n* Advanced Campaigns | No | Yes (Coming Soon)\n* Text Message | $0.005 / message (Coming Soon) | Custom\n* Testing Suite | Basic | Yes\n\nAgent add-ons\n\n* Feature | Pay As You Go | Enterprise\n* Knowledge Base | $3 / GB / user | Custom\n* Knowledge Base Query | $2 / 1K queries | Custom\n* PII Removal | $0.01 / min | Custom\n* Post-Call Analytics | 10 per agent | Yes\n* Web Widget | Yes | Yes\n* Custom Integration | No | Yes\n* Advanced Denoising | No | Custom\n* Custom Branding | No | Yes\n\nReliability & support"
+    ]
+   },
+   {
+    "url": "https://smallest.ai/pricing?sa=X",
+    "title": "Real Time Voice AI, Built to Scale",
+    "excerpts": [
+     "Pricing\n\nStart small. Scale Big. Choose a plan to unlock features and increase limits.\nModels API\nAI Agents\nIn-house Models\nTraditional Agents\nFree Plan\n$0\nPro Plan\n$9\nPay as you go\nLaunch instantly. Scale when you’re ready. Ideal for builders, pilots, and small-scale deployments.\nEnterprise Plan\nBuilt for teams running production workloads at scale. Designed for reliability and security\nSpeech to text\nPulse\n~$0.005/Minute\nCustom\nPulse Realtime\n~$0.008/Minute\nCustom\nPulse on Prem\nNo\nYes\nSpeech to text\nText to speech\nLightning V2\n~$0.20/ 10k characters\nCustom\nLightning V3.1\n~$0.25/10k characters\nCustom\nLightning TTS On Prem\nNo\nYes\nConcurrency for TTS\n5 Requests\nCustom\nRPM for TTS APIs\n100\nCustom\nSpeech to text\nSmall Language Model (SLM)"
+    ]
+   },
+   {
+    "url": "https://smallest.ai/llms.txt",
+    "title": "smallest.ai",
+    "excerpts": [
+     "* Waves docs (TTS, STT, LLM, S2S): Getting started with the speech APIs.\n* Atoms docs (voice agents): Build and deploy voice agents.\n* Waves API reference: Authentication and endpoints.\n* Python SDK: Official Python client.\n* Node SDK: Official Node.js client.\n* Cookbook: Runnable examples and tutorials.\n\nCompany\n\n* Blog: Product and industry articles.\n* Research: Model research.\n* Careers: Open roles.\n* Contact sales: Book a demo.\n\nPricing and Plans\n\n* Pricing: Free, Personal ($49/mo), Business ($1,999/mo), and Enterprise plans.\n\nOthers\n\n* Integrations: Platform integrations.\n* Showcase: Community demos.\n* Security / trust portal: Compliance documentation.\n* Voice AI apps: Directory of voice AI tools.\n* Voice AI Dictionary: Dictionary of voice AI tools."
+    ]
+   },
+   {
+    "url": "https://smallest.ai/pricing-2",
+    "title": "Smallest AI Pricing — TTS API, Voice Agents & STT Plans",
+    "excerpts": [
+     "Pay as you go\nLaunch instantly. Scale when you’re ready. Ideal for builders, pilots, and small-scale deployments.\nEnterprise Plan\nBuilt for teams running production workloads at scale. Designed for reliability and security\nSpeech to Text\nPulse (Pre-Recorded)\n~$0.003/minute\nCustom\nPulse (Realtime)\n~$0.004/minute\nCustom\nPulse Pro (Pre-Recorded)\n~$0.0035/minute\nCustom\nPulse on Prem\nNo\nYes\nConcurrency for STT\n100 concurrent streams\nCustom\nText to Speech\nLightning V3.1\n~$0.175/10K characters\nCustom\nLightning V3.1 Pro\n~$0.195/10K characters\nCustom\nLightning TTS On Prem\nNo\nYes\nConcurrency for TTS\n15 concurrent streams\nCustom\nMonthly Character Cap\nReal-time streaming speech to text pricing per minute for Pulse Speech to Text.\n450M chars/month\nCustom\nRPM for TTS APIs\n100\nCustom\nSmall Language Model (SLM)\nElectron\nReal-time streaming speech to text pricing per minutes for Pulse Speech to Text.\nNot Accessible\nAccessible\nVoice Cloning\nVoice Cloning\nNo\nCustom\nProfessional Voice Clone Support\nNo\nAvailable\nReliability & Support\nEmail Support\nYes\nYes\nCommunity Support\nYes\nYes\nInfra SLA Guaranteed Uptime (SLA)\nNo\nEnterprise Grade, 99.99%\nExtra Custom Agent Setup\nNo\nCustom\nPriority Support\nNo\nYes\nPrompt Engineering Support\nNo\nYes\nOn-premise Deployment\nNo\nYes\nHIPAA Zero Data Retention\nAdd-on $1000/mo\nYes\nCompliance (SSO, RBAC, SOC2)\nNo\nYes\nSpeech to Text\nPulse (Pre-Recorded)\n~$0.003/minute\nPulse (Realtime)\n~$0.004/minute\nPulse Pro (Pre-Recorded)\n~$0.004/minute\nPulse on Prem\nNo\nConcurrency for STT\n100 concurrent streams\nText to Speech\nLightning V3.1\n~0.175$/10K characters.\nLightning V3.1 Pro\n~0.195$/10K characters\nLightning TTS On Prem\nNo\nConcurrency for TTS\n15 concurrent streams\nMonthly Character Cap\n450M chars/month\nRPM for TTS APIs\n100\nSmall Language Model (SLM)\nElectron\nNot Accessible\nVoice Cloning\nVoice Cloning\nNo\nProfessional\nVoice Clone Support\nNo\nReliability & Support\nEmail Support\nYes\nCommunity Support\nYes\nInfra SLA Guaranteed Uptime (SLA)\nNo\nExtra Custom Agent Setup\nNo\nPriority Support\nNo\nPrompt Engineering Support\nNo\nOn-premise Deployment\nNo\nHIPAA Zero Data Retention\nAdd-on $1000/mo\nCompliance (SSO, RBAC, SOC2)\nNo\nPay as you go\nEnterprise Plan"
+    ]
+   },
+   {
+    "url": "https://smallest.ai/pricing-page-2",
+    "title": "Smallest AI Pricing — TTS API, Voice Agents & STT Plans",
+    "excerpts": [
+     "450M chars/month\nCustom\nRPM for TTS APIs\n100\nCustom\nSmall Language Model (SLM)\nElectron\nReal-time streaming speech to text pricing per minutes for Pulse Speech to Text.\nNot Accessible\nAccessible\nVoice Cloning\nVoice Cloning\nNo\nCustom\nProfessional Voice Clone Support\nNo\nAvailable\nReliability & Support\nEmail Support\nYes\nYes\nCommunity Support\nYes\nYes\nInfra SLA Guaranteed Uptime (SLA)\nNo\nEnterprise Grade, 99.99%\nExtra Custom Agent Setup\nNo\nCustom\nPriority Support\nNo\nYes\nPrompt Engineering Support\nNo\nYes\nOn-premise Deployment\nNo\nYes\nHIPAA Zero Data Rentention\nAdd-on $1000/mo\nYes\nCompliance (SSO, RBAC, SOC2)\nNo\nYes\nSpeech to Text\nPulse (Pre-Recorded)\n~$0.003/minutes\nPulse (Realtime)\n~$0.004/minutes\nPulse Pro (Pre-Recorded)\n~$0.004/minutes\nPulse on Prem\nNo\nConcurrency for STT\n100 concurrent streams\nText to Speech\nLightning V3.1\n~0.175$/10K characters."
+    ]
+   },
+   {
+    "url": "https://smallest.ai/llms-full.txt",
+    "title": "https://smallest.ai/llms-full.txt",
+    "excerpts": [
+     "Products\n\n* Text to Speech (Lightning): Blazing-fast TTS for real-time voice agents (~100ms latency).\n* Speech to Text (Pulse): Accurate transcription in 38 languages with emotion and speaker detection.\n* Speech to Speech (Hydra): One of the first native production speech-to-speech models.\n* Voice Cloning: Production-ready voice clone from a short audio sample.\n* Voice Agents (Atoms): Design, test, deploy, and analyze real-time voice agents.\n* On-Premise: On-prem/VPC deployment for regulated industries.\n\nPricing\n\n* Pricing (models / API): TTS, STT, and voice-agent plans; Free, Personal ($49/mo), Business ($1,999/mo), Enterprise.\n* Pricing (agents): Per-minute pricing for voice-agent architectures.\n\nIndustries\n\n* Debt Collection: Compliant, empathetic AI collections with real-time CRM updates.\n* Healthcare: Patient scheduling, refills, and care coordination.\n* Real Estate: Lead qualification and automated follow-up."
+    ]
+   }
+  ],
+  "decision_id": "decisions_218cee97a26d303a0f774b6bc737a06e"
+ }
+}

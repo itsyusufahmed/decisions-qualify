@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Vectary",
+  "website": "https://vectary.com",
+  "band": "thin"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Vectary",
+   "website": "https://vectary.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:04-05:00",
+ "http_status": 200,
+ "latency_s": 0.547,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.999653948029165
+   }
+  },
+  "usage": {
+   "input_tokens": 4785,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.vectary.com/pricing/",
+    "title": "Pricing | Vectary",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. → Canvas\n\nPricing\n\nFree\n\nFor individuals. Learn the basics and start working on your first project.\nGet started for free\nThis includes:\nProjects 5\nWorkspace seats 1\n✓ Studio + Canvas ✓ Import 3D ✓ Private share links ✓ Animations & interactions ✓ Material optimization ✓ Project analyzer\nlimited -40% price\n\nStarter\n\nFor individuals and freelancers seeking to elevate their content.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 25\nWorkspace seats 2\n✓ Studio + Canvas AI ✓ 3,000 monthly credits ✓ Commenting & notifications Estimated generations: up to 300 images or 120 3D models per month.\nlimited -40% price\n\nTeam\n\nFor teams that value predictable monthly costs and maximum value.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 250\nWorkspace seats 5\n✓ Studio + Canvas AI ✓ 40,000 monthly credits ✓ Commenting & notifications ✓ CAD import & optimize Estimated generations: up to 4,000 images or 1,600 3D models per month.\n\nBusiness\n\nFlexible plans tailored to your company's specific requirements.\n\nCustom\n\nContact sales\nTailored for your business\nProjects Unlimited\nWorkspace seats Unlimited\n✓ Studio + Canvas AI ✓ User management + Custom monthly credits + Custom GenAI presets + Single sign-on (SSO) + Multiple workspaces ✓ Vectary Viewer API ✓ App-free Augmented Reality ✓ Version history ✓ WebXR\n\nAdditional packages\n\nTop-up credits\n\nNeed more credits? Additional credit packages can be purchased from your Vectary workspace.\n2,500 credits\n10,000 credits\n20,000 credits\n35,000 credits\n\nDistribution\n\nShare interactive manuals and product configurators via a public link. Infrastructure built to serve millions of views, with procurement-ready architecture.\n✓ Unbranded viewer ✓ Domain masking & CDN\nTalk to our team\nPrices do not include tax. Any applicable taxes will be added at checkout based on your location. Workspace subscriptions renew automatically at the end of each billing cycle unless canceled. Included AI credits refresh monthly and do not roll over. For more information, see the FAQ below and review our Terms of Service .\n\nCompare plans\n\nIncluded Paid option\n*  | Free | Starter | Team | Business\n*  |  |  |  | \n* Projects | 5 | 25 | 250 | Unlimited\n* Workspace seats | 1 | 2 | 5 | Unlimited"
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/pricing?hsChat=regular",
+    "title": "Pricing",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. Join the waitlist for early access to the private beta.\n\nPricing\n\nFree\n\nFor individuals. Learn the basics and start working on your first project.\n$0\n14-day trial No credit card required\n\n$25\n\n/ Month Billed monthly\nGet started for free\n✓ 5 projects ✓ Studio - best in class 3D editor ✓ Import / Export 3D ✓ Private share links ✓ Figma plugin\n\nPro AI\n\nFor individuals and freelancers seeking to elevate their content. Learn more...\nMonthly\nAnnual (Save 40%)\n\n$15\n\n/ Month Billed annually as $180 USD\n\n$25\n\n/ Month Billed monthly\nGet started\n✓ 25 projects ✓ 3000 GenAI incl. / month ✓ Generate 3D from image - GenAI ✓ Generate Images - GenAI ✓ Studio - best in class 3D editor ✓ Import/Export 3D (incl. usdz, glb, gltf) ✓ App-free Augmented Reality ✓ Share public links (fair use*) ✓ Figma plugin\n\nBusiness\n\nFor companies requiring enterprise-level scalability, security, and performance. Flexible plans built to match your specific requirements. Learn more...\nRequest a free trial\n✓ Unlimited projects ✓ User management (custom roles) ✓ Secure private link sharing ✓ Vectary Viewer API ✓ Unbranded viewer ✓ CAD import ✓ Offline CAD converter (.step) ✓ Offline Viewer App (mobile)\n✓ Commenting & notifications ✓ Linked databases (spreadsheets csv) ✓ Version history\n✓ Image to 3D with GenAI ✓ App-free Augmented Reality ✓ WebXR [BETA] ✓ Personal onboarding ✓ ISO 27001 & SOC2 certified platform ✓ Dedicated account manager ✓ Priority customer support\n+ Multiple workspaces + Extra credits + Extra views / traffic + CDN and domain masking + Single sign-on (SSO)\n\nCompare plans\n\nFully featured studio with design mode, animations, interactions and UI builder included in all plans.\nWorkspaces\nPro AI\nBusiness\nNumber of projects\n25\nunlimited\nNumber of seats\n1\ncustom\nProject version history\nAdd more seats\nRole management\nSingle sign-on (SSO)\nImport & Export\nPro AI\nBusiness\nExport 2D - render image\nExport standard 3D formats\nExport AR files (usdz, glb, gltf)\nImport 3D - mesh formats\n3D from image [GenAI BETA]\nGenerate images [GenAI BETA]\nImport 3D - CAD (step)\nOffline CAD Import\nImport Database (CSV)\nLinked Database ‍ (Spreadsheets CSV)\nSharing & Collaboration\nPro AI\nBusiness\nPreview Mode\nProject Analyzer\nPublic views limit\n25k\ncustom\nShare public links\noptional\nEmbed in web platforms\nCustom loading screen\nView in Augmented Reality\nComments in 3D\nProject cloning / templating\nUn-branded viewer\nRestricted access ** ‍** (private links)\nVectary Viewer API\nDomain masking\nCDN\nSupport\nPro AI\nBusiness\nOnline community support\nTechnical support\nSuccess manager\nOnboarding\nSubscriptions to Workspace plans renew automatically at the end of each billing cycle unless cancelled.\n\n...\n\nThis policy, however, is subject to fair use: if your workspace total traffic usage (across all your projects) exceeds 10,000 monthly views, you may be required to upgrade to a Business plan. If you anticipate having more than 100,000 views, please contact our Sales team in advance to find the best Custom plan solution for you.\nDo you have monthly and annual billing options?\nMonthly and annual billing options are available for all plans.\nAre plans recurrent?\nYes, all subscription plans are recurring. You can cancel your subscription at any time.\nCan you send me an invoice?\nIf you have paid via PayPal or credit card, you can download your invoice from the account Settings under - Plans and Billing. If you wish to pay for a Grow or Business workspace using a different payment method, please contact: sales@vectary.com\nHow do I cancel my subscription?\nTo cancel your subscription, navigate to the \"Workspace settings\" in your account. From there, click on the \"Billing\" tab. Within the Billing section, you will find the option to cancel your plan.\n\n...\n\nDo you have a special discount for schools and classes?\nVectary's Education plan is free for students and teachers and comes with limited functionality. If you need to use interactions and collaboration features such as shared workspaces within the class, there are additional costs.  Please contact sales@vectary.com for our custom pricing plans for Education. Please specify in your request: ‍ -  How long do you wish to purchase your plan for? -  How many seats you will need per Classroom? -  How many different workspaces (classrooms) do you need?\nHow can I remove the Vectary branding?\nIn some subscription plans, as well as in Education and Legacy Pro workspaces, the Vectary logo will appear on all shared links."
+    ]
+   },
+   {
+    "url": "http://app.vectary.com/pricing",
+    "title": "Pricing | Vectary",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. → Canvas\n\nPricing\n\nFree\n\nFor individuals. Learn the basics and start working on your first project.\nGet started for free\nThis includes:\nProjects 5\nWorkspace seats 1\n✓ Studio + Canvas ✓ Import 3D ✓ Private share links ✓ Animations & interactions ✓ Material optimization ✓ Project analyzer\n\nStarter\n\nFor individuals and freelancers seeking to elevate their content.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 25\nWorkspace seats 2\n✓ Studio + Canvas AI Beta ✓ 3,000 monthly credits ✓ Commenting & notifications Estimated generations: up to 370 images or 60 generated 3D models per month.\n\nTeam\n\nFor teams that value predictable monthly costs and maximum value.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 250\nWorkspace seats 5\n✓ Studio + Canvas AI Beta ✓ 40,000 monthly credits ✓ Commenting & notifications ✓ CAD import & optimize Estimated generations: up to 5,000 generated images, or 800 3D models per month.\n\nBusiness\n\nFlexible plans tailored to your company's specific requirements.\n\nCustom\n\nContact sales\nTailored for your business\nProjects Unlimited\nWorkspace seats Unlimited\n✓ Studio + Canvas AI Beta ✓ User management + Custom monthly credits + Custom GenAI presets + Single sign-on (SSO) + Multiple workspaces ✓ Vectary Viewer API ✓ App-free Augmented Reality ✓ Version history ✓ WebXR ✓ Priority Support ✓ Dedicated Success Manager + Training packages & Onboarding\n\nAdditional packages\n\nTop-up credits\n\nNeed more credits? Additional credit packages can be purchased from your Vectary workspace.\n2,500 credits\n10,000 credits\n20,000 credits\n35,000 credits\n100,000 credits\n\nDistribution\n\nShare interactive manuals and product configurators via a public link. Infrastructure built to serve millions of views, with procurement-ready architecture.\n✓ Unbranded viewer ✓ Domain masking & CDN\nTalk to our team\nPrices do not include tax. Any applicable taxes will be added at checkout based on your location. Workspace subscriptions renew automatically at the end of each billing cycle unless canceled. Included AI credits refresh monthly and do not roll over. For more information, see the FAQ below and review our Terms of Service .\n\nCompare plans\n\nIncluded Paid option\n*  | Free | Starter | Team | Business\n*  |  |  |  | \n* Projects | 5 | 25 | 250 | Unlimited\n* Workspace seats | 1 | 2 | 5 | Unlimited"
+    ]
+   },
+   {
+    "url": "http://app.vectary.com/pricing/index.html",
+    "title": "Pricing - app.vectary.com",
+    "excerpts": [
+     "For teams that value predictable monthly costs and maximum value.\n/ Month Billed monthly\nGet started\nEverything in Free, plus:\nProjects 250\nWorkspace seats 5\n✓ Studio + Canvas AI Beta ✓ 40,000 monthly credits ✓ Commenting & notifications ✓ CAD import & optimize Estimated generations: up to 5,000 generated images, or 800 3D models per month.\n\nBusiness\n\nFlexible plans tailored to your company's specific requirements.\n\nCustom\n\nContact sales\nTailored for your business\nProjects Unlimited\nWorkspace seats Unlimited\n✓ Studio + Canvas AI Beta ✓ User management + Custom monthly credits + Custom GenAI presets + Single sign-on (SSO) + Multiple workspaces ✓ Vectary Viewer API ✓ App-free Augmented Reality ✓ Version history ✓ WebXR ✓ Priority Support ✓ Dedicated Success Manager + Training packages & Onboarding\n\nAdditional packages\n\nTop-up credits\n\nNeed more credits? Additional credit packages can be purchased from your Vectary workspace.\n2,500 credits\n10,000 credits\n20,000 credits\n35,000 credits\n100,000 credits\n\nDistribution\n\nShare interactive manuals and product configurators via a public link. Infrastructure built to serve millions of views, with procurement-ready architecture.\n✓ Unbranded viewer ✓ Domain masking & CDN\nTalk to our team\nPrices do not include tax. Any applicable taxes will be added at checkout based on your location. Workspace subscriptions renew automatically at the end of each billing cycle unless canceled. Included AI credits refresh monthly and do not roll over. For more information, see the FAQ below and review our Terms of Service .\n\nCompare plans\n\nIncluded Paid option\n*  | Free | Starter | Team | Business\n*  |  |  |  | \n* Projects | 5 | 25 | 250 | Unlimited\n* Workspace seats | 1 | 2 | 5 | Unlimited"
+    ]
+   },
+   {
+    "url": "http://www.vectary.com/de/pricing",
+    "title": "Preise | Vectary",
+    "excerpts": [
+     "Wir stellen vor Vectary Canvas , ein neuer Raum für AI-beschleunigte Ideenfindung. → Canvas\n\nPreise\n\nKostenlos\n\nFür Einzelpersonen. Lerne die Grundlagen und starte dein erstes Projekt.\nKostenlos starten\nDas ist enthalten:\nProjekte 5\nWorkspace-Plätze 1\n✓ Studio + Canvas ✓ 3D-Import ✓ Private Freigabelinks ✓ Animationen & Interaktionen ✓ Materialoptimierung ✓ Projekt-Analyzer\n\nStarter\n\nFür Einzelpersonen und Freelancer, die ihre Inhalte auf ein neues Level heben wollen.\n/ Monat Monatliche Abrechnung\nJetzt starten\nAlles aus Free, plus:\nProjekte 25\nWorkspace-Plätze 2\n✓ Studio + Canvas AI Beta ✓ 3,000 monatliche Credits ✓ Kommentare & Benachrichtigungen Geschätzte Generierungen: bis zu 370 Bilder oder 60 generierte 3D-Modelle pro Monat."
+    ]
+   },
+   {
+    "url": "https://www.vectary.com/terms-of-service/",
+    "title": "Terms of Service - Vectary",
+    "excerpts": [
+     "2.1.1 Plan Types . Vectary offers two types of plans: a free plan with access to limited features of the Services (a “ Free Plan ”) and a paid professional plan that allows you to pay for access to additional features of the Services (a “ Paid Plan ”). With a Paid Plan, you may have access to additional Workspaces (defined below), which may allow you to invite other users and provide such users with role based access to a specified Workspace (for example, an “owner,” “viewer” or “editor”). ‍\n2.2 . Access Through a SNS.\n\n...\n\n9. Fees\n\n9.1 Payment . We charge the Service Subscription Fees for a Paid Plan and may charge additional amounts for certain tools or features and functionality of the Services. You agree to pay all fees or charges in accordance with the fees, charges and billing terms in effect at the time a fee or charge is due and payable, as set forth on Vectary’s Pricing Page available at vectary.com/pricing/ (the “ Pricing Page ”) or as otherwise set forth on an Order Form. Unless another payment method is authorized in the Order Form, you must provide Vectary with a valid credit card (Visa, MasterCard, or any other issuer accepted by us) (“ Payment Provider ”) as a condition to signing up for a Paid Plan.  You represent and warrant to Vectary that such information is true and that you are authorized to use the credit card."
+    ]
+   },
+   {
+    "url": "http://app.vectary.com/de/pricing",
+    "title": "Preise | Vectary",
+    "excerpts": [
+     "Team\n\nFür Teams, die Wert auf planbare monatliche Kosten und maximalen Mehrwert legen.\n/ Monat Monatliche Abrechnung\nJetzt starten\nAlles aus Free, plus:\nProjekte 250\nWorkspace-Plätze 5\n✓ Studio + Canvas AI Beta ✓ 40,000 monatliche Credits ✓ Kommentare & Benachrichtigungen ✓ CAD-Import & Optimierung Geschätzte Generierungen: bis zu 5.000 generierte Bilder oder 800 3D-Modelle pro Monat.\n\nBusiness\n\nFlexible Pläne, maßgeschneidert auf die spezifischen Anforderungen deines Unternehmens.\n\nIndividuell"
+    ]
+   },
+   {
+    "url": "https://www.beta.vectary.com/pricing/",
+    "title": "Pricing",
+    "excerpts": [
+     "Introducing Vectary Canvas , a new space for AI-accelerated ideation. Join the waitlist for early access to the private beta.\nProduct\nStudio Workspaces\nSolutions\nAI CAD importing Integrations Configurators 3D manuals Sharing & embedding Augmented Reality API\nEnterprise\nTeam solutions Use cases Customer support Security Contact sales\nExplore\nAugmented Reality 3D configurators\nResources\nBlog Case studies Help center Discord Examples\nPricing\nOpen Vectary Login Sign up\n\nPricing\n\nIf you’ve been invited to Vectary Canvas , view pricing and purchase a plan or credits directly in Canvas.\n\nFree\n\nFor individuals. Learn the basics and start working on your first project.\n$0 ‍\n\n$25\n\n/ Month Billed monthly\nGet started for free\n✓ 5 projects ✓ Studio - best in class 3D editor ✓ Import 3D ✓ Private share links ✓ Figma plugin\n\nPro AI\n\nFor individuals and freelancers seeking to elevate their content. Learn more...\nMonthly\nAnnual (Save 40%)\n\n$15\n\n/ Month Billed annually as $180 USD\n\n$25\n\n/ Month Billed monthly\nGet started\n✓ 25 projects ✓ 3000 credits incl. / month ✓ Generate 3D from image - GenAI ✓ Generate Images - GenAI ✓ Studio ✓ Import/Export 3D (incl. usdz, glb, gltf) ✓ App-free Augmented Reality ✓ Figma plugin\n\nBusiness\n\nFor companies requiring enterprise-level scalability, security, and performance. Flexible plans built to match your specific requirements. Learn more...\nRequest a free trial\n✓ Unlimited projects ✓ User management (custom roles) ✓ Secure private link sharing ✓ Vectary Viewer API ✓ Unbranded viewer ✓ CAD import ✓ Offline CAD converter (.step) ✓ Offline Viewer App (mobile)\n✓ Commenting & notifications ✓ Linked databases (spreadsheets csv) ✓ Version history\n✓ Image to 3D with GenAI ✓ App-free Augmented Reality ✓ WebXR [BETA] ✓ Personal onboarding ✓ ISO 27001 & SOC2 certified platform ✓ Dedicated account manager ✓ Priority customer support\n+ Multiple workspaces + Extra credits + Public sharing & embedding + Extra views / traffic + CDN and domain masking + Single sign-on (SSO)\n\nCompare plans\n\nFully featured studio with design mode, animations, interactions and UI builder included in all plans."
+    ]
+   },
+   {
+    "url": "http://app.vectary.com/fr/pricing",
+    "title": "Tarifs | Vectary",
+    "excerpts": [
+     "Présentation de Vectary Canvas , un nouvel espace d'idéation accélérée par l'AI. → Canvas\n\nTarifs\n\nGratuit\n\nPour les particuliers. Apprenez les bases et commencez à travailler sur votre premier projet.\nCommencez gratuitement\nCe forfait comprend :\nProjets 5\nLicences d’espace de travail 1\n✓ Studio + Canvas ✓ Importation 3D ✓ Liens de partage privés ✓ Animations & interactions ✓ Optimisation des matériaux ✓ Analyseur de projet\n\nStarter\n\nPour les particuliers et les freelances qui souhaitent sublimer leur contenu.\n/ mois Facturé mensuellement\nCommencez\nTout ce qui est inclus dans le forfait Gratuit, plus :\nProjets 25\nLicences d’espace de travail 2\n✓ Studio + Canvas AI Bêta ✓ 3,000 crédits mensuels ✓ Commentaires & notifications Générations estimées : jusqu’à 370 images ou 60 modèles 3D générés par mois.\n\nÉquipe\n\n...\n\nBusiness\n\nDes forfaits flexibles adaptés aux besoins spécifiques de votre entreprise.\n\nSur mesure\n\nContacter le service commercial\nConçu sur mesure pour votre entreprise\nProjets Illimité\nLicences d’espace de travail Illimité\n✓ Studio + Canvas AI Bêta ✓ Gestion des utilisateurs + Crédits mensuels personnalisés + Préréglages GenAI personnalisés + Authentification unique (SSO) + Espaces de travail multiples ✓ Vectary Viewer API ✓ AR sans application ✓ Historique des versions ✓ WebXR ✓ Support prioritaire ✓ Customer Success Manager dédié + Formations & Onboarding\n\nPacks supplémentaires\n\nRecharges de crédits"
+    ]
+   },
+   {
+    "url": "http://app.vectary.com/ja/pricing",
+    "title": "料金プラン | Vectary",
+    "excerpts": [
+     "新登場： Vectary Canvas 。AIで加速するアイデア創出のための、新しいスペースです。→ Canvas\n\n料金プラン\n\nFree\n\n個人向け。基本を学び、最初のプロジェクトを始めましょう。\n無料で始める\n含まれる機能：\nプロジェクト 5\nワークスペースシート 1\n✓ Studio + Canvas ✓ 3Dインポート ✓ プライベート共有リンク ✓ アニメーションとインタラクション ✓ マテリアルの最適化 ✓ プロジェクトアナライザー\n\nStarter\n\nコンテンツのクオリティを高めたい個人やフリーランサー向け。\n/ 月 月額払い\n今すぐ始める\nFreeプランのすべての機能に加え：\nプロジェクト 25\nワークスペースシート 2\n✓ Studio + Canvas AI ベータ ✓ 3,000 月間クレジット ✓ コメント&通知 生成量の目安：月間最大370枚の画像、または60個の3Dモデルの生成。"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6ade2bea0f33e70dad413ff711fe8c57"
+ }
+}

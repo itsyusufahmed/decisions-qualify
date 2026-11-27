@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Upstage",
+  "website": "https://upstage.ai",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Upstage",
+   "website": "https://upstage.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.536,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9924746464601616
+   }
+  },
+  "usage": {
+   "input_tokens": 2458,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.upstage.ai/pricing/on-prem",
+    "title": "Pricing On-premises - upstage.ai",
+    "excerpts": [
+     "Security & Compliance\n\nUpstage on-premises deployments give you full control over data, infrastructure, and compliance — with enterprise-grade protection built in.\nContact us\n\nYour data, your control\n\nKeep all data securely within your own infrastructure.\nMaintain full governance and meet internal compliance requirements without external data transfer.\n\nOptimized for your environment\n\nDeploy Upstage AI within your private cloud or data center with configurations tailored to your workload and security policies.\n\nCertified enterprise protection\n\nMeet global industry standards with advanced security, auditing, and encryption controls.\nUpstage is certified for SOC 2, HIPAA , and ISO 27001/27701 compliance.\nAICPA SOC HIPAA Mark of Trust - Multi - ISO_IEC 27001 and ISO_IEC 27701_\n\nTrusted by leading companies worldwide"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/privacy-policy/updated-jul-01-2026",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "For details on the types of auto-collection devices, collecting operators, and blocking methods, please refer to Section 8 of this Policy.\n\n...\n\nIn accordance with Article 15(1)(i) (consent) of the Personal Information Protection Act, the Company uses cookies and similar auto-collection devices, and uses analytics data within a scope that does not directly identify individuals.\n\n...\n\nThe Company does not “sell” personal information or “share” personal information for contextual behavioral advertising as defined by applicable state privacy laws.\n\n...\n\nPlease refer to Article 1 of the Basic Policy for specific retention periods.\n\n6. Automated decision-making and profiling\n\nThe Company currently does not make automated decisions with legal or similarly material impact as defined in Article 22 of the GDPR."
+    ]
+   },
+   {
+    "url": "https://upstage.ai/privacy-policy/updated-may-29-2025",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n* Contact information | https://pages.awscloud.com/DSAR_RTF.html\n* Personal information items entrusted | AI Space > Conversations entered and uploaded files when using the Chat service\n\n...\n\n* Subcontractors | Stripe\n* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n\n...\n\n* Subcontractors | Microsoft Azure\n* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n\n...\n\nAICPA SOC HIPAA Mark of Trust - Multi - ISO_IEC 27001 and ISO_IEC 27701_\n© 2026 Upstage\nPrivacy policy\nTerms of use\n   \nBusiness Information\nUpstage Co., Ltd."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/pricing/on-premises",
+    "title": "Pricing On-premises",
+    "excerpts": [
+     "Upstage delivered a robust, end-to-end architecture for our AI-driven data extraction workstream within the Verra Project Hub."
+    ]
+   },
+   {
+    "url": "https://upstage.ai/privacy-policy/updated-mar-07-2025",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n* Contact information | privacy@together.ai\n* Personal information items entrusted | Conversation content, uploaded documents, and voting results entered by a registered user in the service\n\n...\n\n* Subcontractors | FriendliAI Inc.\n* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n* Contact information | privacy@friendli.ai\n* Personal information items entrusted | Conversation content, uploaded documents, and voting content entered by a member into the service\n\n...\n\nAICPA SOC HIPAA Mark of Trust - Multi - ISO_IEC 27001 and ISO_IEC 27701_\n© 2026 Upstage\nPrivacy policy\nTerms of use\n   \nBusiness Information\nUpstage Co., Ltd."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/studio-how-it-works",
+    "title": "How Upstage Studio Works | AI Document Checks",
+    "excerpts": [
+     "Tables, scans, handwriting, multi-page files, and new layouts, without building a template for every form.\n03 →\n\nStudio checks them\n\nAgainst the PO, the contract, the policy, or the shipment record.\n\n...\n\nCatch what doesn't match before you pay for it, and bill what you're owed. Nothing slips through.\n02\n\nSave time\n\nStudio does the reading, checking, and re-keying. Your team spends its time on decisions, not data entry.\n03\n\nMove faster\n\nGet new processes live, even in regulated industries. We built the plumbing, so your team builds what sets you apart.\n1.5 min per invoice, down from 8 minutes Global semiconductor company, accounts payable\n80% faster document-to-data US lender with $200M+ deployed\n3M+ pages processed daily for 100+ enterprises\n\n...\n\nAudit logs on every action, role-based access, and SSO.\nSOC 2 Type 1 ISO 27001 ISO 27701 HIPAA compliant\nGet your demo Try Studio for free\nAlready have OCR or RPA?\n\nKeep your build. Lose the upkeep."
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/solutions/insurance",
+    "title": "Insurance - Supercharge insurance operations with AI",
+    "excerpts": [
+     "Underwriters get the full picture to price risk and quote while the broker is still waiting. Claims teams get every bill checked, so files close faster and nothing slips through.\nGet your demo\n\n...\n\nInsurance agents · this month Illustrative\n$1.27M in overbilling and duplicate claims found this month\nBilled above fee schedule $612,400 214 claims\nPossible duplicate $438,900 96 claims\n\n...\n\n10 hours or less from your team. SOC 2 Type 1 and HIPAA compliant, with cloud, VPC, or on-prem to fit your own rules.\n\nFrom scattered files to a clear decision, in claims and underwriting\n\nFor claims, agents check every bill before it is paid. For underwriting, they gather the right documents, do the research, and hand over the complete story with an analysis and a recommendation.\n\n...\n\nHold: billed above fee schedule Source: Provider bill, fee schedule\nRoute to SIU: possible duplicate Source: Claim form, CLM-4402\nUnderwriting\nACORD 125 / 140\nLoss runs\nFinancials\nInspection report"
+    ]
+   },
+   {
+    "url": "https://www.upstage.ai/products/ai-space?page_slug=ai-space",
+    "title": "Upstage AI Space - Your trusted AI for document-based work",
+    "excerpts": [
+     "Preview\n\nUpstage AI Space\n\nPreview\n\nYour trusted AI for document-based work\n\nUpstage AI Space transforms how teams work with documents. From extracting information and completing forms to drafting and review, it delivers answers you can trust—grounded in your files with citations and full traceability, so your team isn’t buried in PDFs and scattered reviews.\nBuilt for insurance and finance, AI Space scales from quick Q&A to multi‑step, human‑in‑the‑loop review flows across claims, policy review, and compliance.\n\n...\n\nAI Space turns document chaos into clarity—empowering teams to handle complex workflows with speed, accuracy, and confidence.\n\nVerified answers with full traceability\n\n...\n\nYour data stays safe with us.\n\nAll documents, chats, and extracted results are protected with enterprise-grade security and compliance with HIPAA, ISO 27001, and SOC 2.\n\nBusiness Information\nUpstage Co., Ltd."
+    ]
+   },
+   {
+    "url": "https://upstage.ai/solutions/financial-services",
+    "title": "Financial Services",
+    "excerpts": [
+     "Accelerate compliance and decision-making in your financial operations\n\nUpstage automates document-heavy financial workflows—from KYC to regulatory filings—improving accuracy, reducing manual work, and ensuring compliance without compromising security.\nContact sales\n\nAutomate financial workflows with precision\n\niPhone mockup iPhone mockup\n\nAccelerate onboarding and KYC reviews\n\nExtract and validate key fields from ID forms and financial records to reduce onboarding time and manual compliance work.\n\nStreamline audits and regulatory reporting\n\n...\n\nConnect with core healthcare systems via APIs or secure on-prem deployments.\n\nBuilt-in compliance\n\nSOC 2 certified for APIs and HIPAA-compliant for AWS deployment. HIPAA certification for APIs is in progress (expected July 2025). Region-specific data governance protocols also supported.\n\nTell us about your documents—we’ll handle the rest."
+    ]
+   },
+   {
+    "url": "https://console.upstage.ai/docs/resources/terms-and-policies/privacy-policy",
+    "title": "Privacy Policy",
+    "excerpts": [
+     "For details on the types of auto-collection devices, collecting operators, and blocking methods, please refer to Section 8 of this Policy.\ne.\n\n...\n\n* Location of the subcontractors | The United States and France.\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n\n...\n\n* Article 28-8, paragraph 1, item 3 (processing and storage for contract execution) |\n* Subcontractors | Zapier, Inc.\n* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n\n...\n\n* Legal basis for overseas transfer | Article 28-8, paragraph 1, item 3 (processing and storage for contract execution)\n* Subcontractors | Nango Inc.\n* Location of the subcontractors | The United States\n* Date and method of entrusting | Personal information may be transferred to the company's managed cloud server for processing through network transmission.\n\n...\n\nThe Company does not “sell” personal information as defined by applicable state privacy laws. Our use of advertising measurement tools may constitute “sharing” for cross-context behavioral advertising under certain state laws, and you may opt out of such sharing at any time through your cookie preferences."
+    ]
+   }
+  ],
+  "decision_id": "decisions_b92e5b6dccb278f74ba596a1e62f1ad7"
+ }
+}

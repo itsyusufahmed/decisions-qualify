@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SnapLogic",
+  "website": "https://snaplogic.com",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SnapLogic",
+   "website": "https://snaplogic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.506,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9967466093963931,
+     "canada": 0.0005257574290870871,
+     "united_kingdom": 0.0005645628753828061,
+     "germany": 4.0339889131552524e-05,
+     "france": 1.9481681453061052e-05,
+     "netherlands": 4.42486464159958e-05,
+     "israel": 0.0005889501197341226,
+     "india": 0.00012743834816892217,
+     "australia": 2.7016442589880035e-05,
+     "singapore": 3.728832578567156e-05,
+     "other": 0.0009732832353687589,
+     "unknown": 0.00030502361048910374
+    },
+    "confidence": 0.9964508466142471
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0005051862679415441,
+     "51_200": 0.0056074532721198216,
+     "201_1000": 0.9538727298214018,
+     "1001_plus": 0.005425931800557655,
+     "unknown": 0.034588698837979256
+    },
+    "confidence": 0.9423409122767523
+   }
+  },
+  "usage": {
+   "input_tokens": 2847,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://snaplogic.com/company",
+    "title": "About SnapLogic | Company Overview and Leadership",
+    "excerpts": [
+     "Enjoy the on-demand sessions to learn how to integrate agents with core business systems.\nHome ❯ Company\n\nWe Are SnapLogic\n\nSmarter workflows, empowered teams, and a workplace where ideas come to life.\nExplore Open Roles\n\nSnapLogic in a snap\n\n1\nGlobal Offices\n1 +\nGlobal Employees\n1 .\n0 T\nDocuments Processed per Month\n1st\nAI for Enterprise Integration\n\nA history of innovation\n\nWe’re on the front lines of the digital transformation of business and proud to provide a dynamic, stimulating, and rewarding work culture.\n\n...\n\nCalifornia – Headquarters\n\n1825 S. Grant St 5th Floor San Mateo, CA 94402\nMap\nSnapLogic has offices around the globe. To find your local contacts in New York, London, Sydney, Paris and many more, please call us at +1 (888) 494-1570 or email info@snaplogic.com .\nbackground graphic\nbackground graphic"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/snaplogic",
+    "title": "SnapLogic | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nSnapLogic’s cover photo\n\nSnapLogic\n\nSoftware Development\n\nSan Mateo, CA 29,238 followers\n\nBuilding the Agentic Enterprise through AI-powered integration.\n\nSee jobs Follow\n* View all 303 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\n...\n\nTrusted by global leaders such as Adobe, AstraZeneca, Verizon, and Sony, SnapLogic helps enterprises move from manual integration to autonomous intelligence. We connect everything so you can create anything.\nWebsite http://www.snaplogic.com\nExternal link for SnapLogic\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Mateo, CA\nType Privately Held\nFounded 2006\nSpecialties Cloud Integration, Enterprise Application Integration (EAI), Software as a Service (SaaS), Extract, Transform, Load (ETL), CRM Integration, iPaaS,"
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/10052820",
+    "title": "SNAPLOGIC UK LIMITED overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search for a company or officer\nSearch Advanced company search Link opens in new window\n\nSNAPLOGIC UK LIMITED\n\nCompany number 10052820\nFollow this company File for this company\n\n...\n\n* More for SNAPLOGIC UK LIMITED (10052820)\nRegistered office address 67 Clerkenwell Road, London, England, EC1R 5BL\nCompany status Active\nCompany type Private limited Company\nIncorporated on 9 March 2016\n\nAccounts\n\nNext accounts made up to 31 January 2026 due by 31 January 2027\nLast accounts made up to 31 January 2025\n\nConfirmation statement\n\nNext statement date 26 April 2027 due by 10 May 2027\nLast statement dated 26 April 2026\n\nNature of business (SIC)\n\n* 62090 - Other information technology service activities\nTell us what you think of this service (link opens a new window) Is there anything wrong with this page?"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/wp-content/uploads/2026/07/SnapLogic-Company-Overview-2026.pdf",
+    "title": "SnapLogic Company Overview Data Sheet",
+    "excerpts": [
+     "DATA SHEET\n\nWho We Are\n\nSnapLogic powers the agentic enterprise. The company’s Agentic Integration and Applied AI Platform serves as the AI operational layer for the enterprise, securely connecting applications, data, APIs and AI agents across cloud, on-premise and hybrid environments. Founded in 2006 by Gaurav Dhillon (co- founder of Informatica) and headquartered in San Mateo, California, SnapLogic pioneered the vision that integration should be fast, visual, and accessible to every team.\nToday, SnapLogic leads the market in AI-powered integration and automation, trusted by Global 2000 enterprises across Financial Services and Banking, Healthcare, Life Sciences, Retail, Manufacturing, Technology, and the Public Sector.\n\nScale & Reach\n\nSnapLogic operates globally, with teams and customers spanning North America and the EMEA and APAC regions, giving enterprises a consistent platform experience wherever their operations sit."
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/company/newsroom/press-releases/snaplogic-launches-mcp-discovery-hub-expands-ai-agent-governance",
+    "title": "SnapLogic Launches MCP Discovery Hub, Expands AI Governance",
+    "excerpts": [
+     "SnapLogic Launches MCP Discovery Hub, Adds New AI Agent-Building and Governance Capabilities\n\nLatest platform updates introduce centralized MCP discovery, expanded AI agent development, enhanced observability, and intelligent troubleshooting capabilities\n\n...\n\nLONDON – INTEGRATEAI 2026 – November 17, 2026 – SnapLogic , the AI operational layer for the Agentic Enterprise, today announced new advancements to its Agentic Integration and Applied AI Platform , including the launch of Discovery Hub, a centralized registry for discovering and reusing Model Context Protocol (MCP) servers and tools. The company also introduced expanded agent-building capabilities in SnapCode , enhanced pipeline governance and persistent conversations in SnapGPT , and plans for new Agent Observability capabilities designed to provide greater visibility into the activities of SnapLogic agents.\n\n...\n\nDiscovery Hub with third-party MCP server support, self-healing integrations and Agent Observability capabilities will be generally available in the coming months."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/51376-87",
+    "title": "SnapLogic 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "SnapLogic Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2006\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 336\nEmployees\n\n* Latest Deal Type\n\n* 2ndary - Private\n\n* Investors\n\n* 11\n\nSnapLogic General Information\n\nDescription\n\nDeveloper of a unified data and application integration platform designed to connect applications and data across enterprises.\n\n...\n\nContact Information\n\nWebsite\n\nwww.snaplogic.com\nFormerly Known As\nBrown Fox Software\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture Capital-Backed\n\nCorporate Office\n\n* 1825 South Grant Street\n* 5th Floor\n* San"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/210766",
+    "title": "SnapLogic | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nSnapLogic’s cover photo\n\nSnapLogic\n\nSoftware Development\n\nSan Mateo, CA 29,193 followers\n\nBuilding the Agentic Enterprise through AI-powered integration.\n\nSee jobs Follow\n* View all 303 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\n...\n\nLocations\n\n* Primary\n1825 Grant Street\n5th Floor\nSan Mateo, CA 94402, US\nGet directions\n\nEmployees at SnapLogic\n\n* ### Scott Olsen\n* ### Peter MacDonald\n* ### Matt Sager"
+    ]
+   },
+   {
+    "url": "https://www.snaplogic.com/contact-us",
+    "title": "Contact SnapLogic",
+    "excerpts": [
+     "title: \"Contact Us\" url: \"https://www.snaplogic.com/contact-us\" date: \"2026-10-21 17:23:25\" type: \"page\"\n\nWe’d love to hear from you.\n\n...\n\nIf you’re considering such a move or just want more information, we’re here to help.\nGeneral Inquiries\nsupport@snaplogic.com 1-888-494-1570 in the US\n\nGet in touch\n\n...\n\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\nFields marked with an asterisk (*) are required.\n\nLocations\n\nCalifornia – Headquarters\n\n1825 S. Grant St 5th Floor San Mateo, CA 94402\nMap\nSnapLogic has offices around the globe. To find your local contacts in New York, London, Sydney, Paris and many more, please call us at +1 (888) 494-1570 or email support@snaplogic.com."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/snaplogic",
+    "title": "SnapLogic - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Its main services include enabling organizations to automate processes, unify systems, and build intelligence across teams using low-code tools and natural language processing. SnapLogic serves sectors that require integration and automation solutions, including marketing, information technology (IT), operations, and analytics. SnapLogic was formerly known as Brown Fox Software. It was founded in 2006 and is based in San Mateo, California.\n\nHeadquarters Location\n\n1825 South Grant Street 5th Floor\nSan Mateo, California, 94402,\nUnited States\n888-494-1570\nLoading...\n\n...\n\nLearn more by requesting a demo\n\nSnapLogic Frequently Asked Questions (FAQ)\n\n* When was SnapLogic founded?\nSnapLogic was founded in 2006.\n* Where is SnapLogic's headquarters?\nSnapLogic's headquarters is located at 1825 South Grant Street, San Mateo.\n* What is SnapLogic's latest funding round?\nSnapLogic's latest funding round is Series H.\n* How much did SnapLogic raise?"
+    ]
+   },
+   {
+    "url": "https://companyview.io/company/snaplogic",
+    "title": "SnapLogic - Company Profile | CompanyView",
+    "excerpts": [
+     "CompanyView logo horizontal\nGet Listed Sign Up\n* Log in\n* Language English\nS\n\nSnapLogic\n\nClaim\nSnapLogic is a San Mateo, California enterprise software company founded in 2006 that provides an integration platform as a service (iPaaS) for connecting applications, data, and APIs. It now positions itself as an agentic integration platform, pairing 1,000+ pre-built connectors with no-code AI agent tooling.\n    \n\nFocus Areas\n\n100%\niPaaS 100%\n\nCompany Details\n\nHeadquarters\nSan Mateo, California, America\nYear Founded\n2006\nEmployees\n376\nWebsite www.snaplogic.com\nSource: snaplogic.com\n\nAbout This Company\n\nIntroduction\n\nSnapLogic is a commercial enterprise software company that provides an integration platform as a service (iPaaS) for connecting cloud data sources, SaaS applications, on-premises business systems, and APIs. The company is headquartered at 1825 S. Grant Street in San Mateo, California, in the United States."
+    ]
+   }
+  ],
+  "decision_id": "decisions_3b1da25f2a2ccbf6916445a7754a9b79"
+ }
+}

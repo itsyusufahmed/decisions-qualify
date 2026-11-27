@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Gushwork",
+  "website": "https://gushwork.ai",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Gushwork",
+   "website": "https://gushwork.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:39-05:00",
+ "http_status": 200,
+ "latency_s": 0.517,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.04757961711117208
+   }
+  },
+  "usage": {
+   "input_tokens": 4836,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.gushwork.ai/",
+    "title": "AI Marketing Agents for SMBs | Gushwork",
+    "excerpts": [
+     "AI Agents that Help Businesses Get More Qualified Leads\n\nGushwork’s AI agents help your business get discovered by your buyers, across AI search, Google, and paid channels, then turn that interest into marketing-qualified leads.\nBook a demo\n* 1000+ companies\n* 8000+ Leads Generated/mo\n* $10M+ Revenue Influenced\n1000+ companies8000+ Leads Generated/mo$10M+ Revenue Influenced\n1000+ companies8000+ Leads Generated/mo$10M+ Revenue Influenced\nSee It In Action\n1000+ businesses generate leads with Gushwork\n<Source Equipment><Fraxtional><Respect Manufacturing><Softrol><Sedona><Powell Systems><Narco><ePortID><MD Plastics><Fannon Products><Sedona Technologies>\n<Source Equipment><Fraxtional><Respect Manufacturing><Softrol><Sedona><Powell Systems><Narco><ePortID><MD Plastics><Fannon Products><Sedona Technologies>\nBook a demo\nWhat’s Happening?\n\nAI has changed how businesses grow\n\n<Two competitor listings side by side; AI search recommends one of them to your buyer>\nGrowing online used to mean hiring teams, managing agencies, and stitching together tools for search, ads, websites, and follow-up.\nGushwork brings all of that into one AI system, with agents that create demand, convert interest, and help your business get qualified leads without adding headcount.\nYour Competitor\nRecommended\nYour Competitor\nRecommended\nYour Competitor\nRecommended\nYour Buyer\nThe Solution\n\nOne system. Multiple agents.\n\nBuilt to run the work.\n<The Gushwork system at the centre of its Research, Design, Content, Developer, Authority and Lead Conversion agents>\nGushwork is a single AI growth system with specialized agents that work together in the background, so you do not need to manage every task, channel, or workflow.\nResearch AgentAuthority AgentDesign AgentDeveloper AgentLead Conversion AgentContent Agent\n“The first deal more than paid for the annual investment. Now the revenue generated is probably 20 to 30 times what I’ve invested.”\nRyan CimoCEO, Fraxtional\nGushwork Agent Suite\n\nMeet the agents inside Gushwork\n\nEach agent handles one part of online growth. Together, they help your business get discovered, build trust, and keep buyer interest moving.\n* \n\nMemory Agent\n\nLearns your products, services, buyers, locations, proof points, and brand voice, so every agent works with the right business context. \n* \n\nResearch Agent\n\nMaps the exact searches your buyers make before they decide who to call. \n* \n\nStrategy Agent\n\nStudies what's already ranking, finds the gaps, and builds a plan to fill them. \n* \n\nContent Agent\n\n...\n\n{\"@context\":\"schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"gushwork.ai/#organization\",\"name\":\"Gushwork\",\"url\":\"gushwork.ai/\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"gushwork.ai/#logo\",\"url\":\"gushwork.ai/logo.png\",\"width\":512,\"height\":512},\"sameAs\":[\"linkedin.com/company/gushwork\",\"x.com/gushwork\",\"instagram.com/gushwork.ai/\"],\"email\":\"growth@gushwork.ai\",\"telephone\":\"+18884515522\",\"address\":[{\"@type\":\"PostalAddress\",\"streetAddress\":\"16192 Coastal Hwy\",\"addressLocality\":\"Lewes\",\"addressRegion\":\"DE\",\"postalCode\":\"19958\",\"addressCountry\":\"US\"},{\"@type\":\"PostalAddress\",\"streetAddress\":\"578, 9th A Main Rd, Indiranagar\",\"addressLocality\":\"Bengaluru\",\"addressRegion\":\"Karnataka\",\"postalCode\":\"560038\",\"addressCountry\":\"IN\"}]},{\"@type\":\"WebSite\",\"@id\":\"gushwork.ai/#website\",\"name\":\"Gushwork\","
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/blog/crm-security",
+    "title": "CRM Security and Data Protection",
+    "excerpts": [
+     "description: Discover essential CRM security and data protection strategies. Learn common threats, layered defense frameworks, and compliance tips to safeguard customer data today.\n\nSep 11, 2026\n<CRM Security and Data Protection>Your CRM holds everything an attacker wants: customer identities, deal history, communications, and sometimes payment or regulated data. That makes it one of the highest-value targets on your network, yet many growing businesses treat it like a simple contact list.\nThe numbers back up the concern.\n\n...\n\nEvaluating CRM Providers and Maintaining Compliance\n\nBefore you sign, put security on the table. Ask providers directly:\n* Can I see your current SOC 2 report, including scope and exceptions?\n* What's your breach-notification timeline?\n* Where is data stored, and who are your subprocessors?\n* What's my responsibility versus yours for backups?\nA SOC 2 report or ISO 27001 certification is a real signal, but it only covers a defined scope at a point in time. Compliance obligations also vary by state and data type in the US. This article isn't legal advice; loop in counsel for specifics tied to your industry.\nBuild an ongoing governance rhythm:\n* Quarterly access and integration reviews\n\n...\n\nFrequently Asked Questions\n\nDoes Zoho have end-to-end encryption?\n\nZoho's encryption documentation describes TLS in transit and AES-256 at rest, plus an in-house key management system. It does not explicitly claim true end-to-end encryption, so confirm current specifics with Zoho before assuming it applies to your plan.\n\nHow secure is HubSpot?\n\nHubSpot supports SSO, optional 2FA, field-level permissions, TLS 1.2/1.3 in transit, and AES-256 at rest, per its security program page. It also holds a SOC 2 Type II report. Your configuration and connected apps remain your responsibility.\n\nCan Zoho be trusted?\n\nZoho publishes SOC 2 Type II and ISO/IEC 27001 certifications. Still, review the current certificate scope, subprocessors, and your own configuration before relying on any vendor's security posture.\n130+ Leads Generated in 11 Months\n$500K+ Revenue Generated From These Leads\n<Fraxtional>\n\nSecure Your CRM with AI-Powered Data Protection Strategies\n\nRequest a quote and our experts will contact you within 24 hours with tailored solutions and pricing.\nRequest Custom Quote\nJoin 500+ businesses growing on autopilot\n130+ Leads Generated in 11 Months\n$500K+ Revenue Generated From These Leads\n<Fraxtional>\n{\"@context\": \"schema.org\", \"@type\": \"Article\", \"headline\": \"CRM Security and Data Protection\", \"description\": \"Discover essential CRM security and data protection strategies. Learn common threats, layered defense frameworks, and compliance tips to safeguard customer data today.\", \"datePublished\": \"2026-09-11T07:03:03Z\", \"dateModified\": \"2026-09-11T07:03:03Z\", \"image\": \"file-host.link/website/gushwork-8mjwxz/assets/blog-images/773a881b-450a-4a94-8887-38b1e91be202/1789075176269508_c80d8252dc194800878f833b83dee9aa/2x_1080.webp\"}"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/terms-and-conditions",
+    "title": "Terms & Conditions | Gushwork",
+    "excerpts": [
+     "Terms & Conditions\n\nThese terms explain how we work and what we expect from anyone using our services. By accessing Gushwork, you agree to follow these guidelines so everything runs smoothly and fairly.\nEffective Date\nJuly 31, 2026\nSee all versions\nJuly 31, 2026\n* July 31, 2026\n* Oct 23, 2025\n* Sep 19, 2025\nQuick links\n1. 1. Definitions\n2. 2. Personnel\n\n...\n\n19. 19. Acceptance of Terms\nEffective Date\nJuly 31, 2026\nversion 3.0\nThese Master Services Terms (“Terms”) govern all AI-assisted managed growth, inbound demand generation, digital visibility optimization, and related professional services provided by Regents Inc. (D/B/A Gushwork) and/or its subsidiary Delfin Technologies India Private Limited (“Service Provider”). By executing an Order Form, accessing the Services, or electronically accepting these Terms, Client agrees to be bound by them. In case of conflict between these Terms and an executed Order Form, the Order Form shall control solely with respect to commercial terms.\n\n...\n\n17. 17. Miscellaneous\n18. 18. Acceptance of Terms\nOct 23, 2025\nThis version was archived\nSee current version\nversion 2.0\nThese Master Terms & Conditions (“Terms”) govern all Services provided by Regents Inc. and/or its wholly owned subsidiary Delfin Technologies India Private Limited (D/B/A Gushwork) (“Service Provider”). By executing a Service Agreement or electronically accepting these Terms, Client agrees to be bound by them.\n\n1. Definitions\n\nLink copied\n1. “Agreement” means the Master Services Agreement, including the Short-Form Service Agreement, these Master Terms & Conditions, and any Statements of Work (SOWs) executed between the Parties.\n2. “Client” means the entity identified as the customer in the Short-Form Service Agreement.\n3. “Service Provider” means Regents Inc. (D/B/A Gushwork), including its affiliates, officers, employees, and contractors.\n4. “Services” means the website development, SEO, Google Ads, content development, analytics, and other related services provided by the Service Provider under this Agreement and as detailed in applicable SOWs.\n5. “Deliverables” means the work product, reports, campaigns, creative materials, SEO content, and other tangible or intangible items developed for the Client in the course of providing the Services.\n6. “SEO Content Assets” means search engine optimization–related text, keywords, metadata, and creative content specifically created for the Client as part of the Services.\n\n...\n\n18. Acceptance of Terms\n\nLink copied\nI/We have read and agree to the Service Provider’s Master Terms & Conditions (Version 2.0,Effective October 23, 2025).\nQuick links\n1. 1. Definitions\n2. 2. Personnel\n3. 3. Confidentiality & Ownership of Materials\n4. 4. Content Rights and Platform Hosting\n5. 5. Compensation; Taxes\n6. 6. Termination & Effect of Termination (including hosting and SEO content ownership)\n\n...\n\n16. 16. SMS/MMS Communications\n17. 17. Miscellaneous\nSep 19, 2025\nThis version was archived\nSee current version\nVersion: 1.0\nThese Master Terms & Conditions (“Terms”) govern all Services provided by Regents Inc. and/or its wholly owned subsidiary Delfin Technologies India Private Limited (D/B/A Gushwork) (“Service Provider”). By executing a Service Agreement or electronically accepting these Terms, Client agrees to be bound by them.\n\n1. Definitions\n\nLink copied"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/announcement",
+    "title": "Announcements | Gushwork",
+    "excerpts": [
+     "* JUN 2026 ProductJun 2, 2026Meet AI Editor: Make Quick Page Updates in Plain EnglishAI Editor gives Gushwork customers a faster way to update page details, refresh copy, and keep their pages accurate, all by typing simple instructions.\n* FEB 2026 CompanyFeb 26, 2026Gushwork Raises $9M to Help Businesses Win the AI Search EraWe're excited to announce that Gushwork has raised $9 million in seed funding led by Susquehanna, with participation from Lightspeed, B Capital, Seaborne Capital, Beenext, Sparrow Capital, and 2.2 Capital. This investment fuels our mission to help businesses grow in the age of AI.\n“Gushwork has saved me time, money and a whole lot of headaches”\nStephanie SnyderOwner, Source Equipment"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/pricing?sa=X",
+    "title": "Pricing | Get Inbound Leads from AI Search",
+    "excerpts": [
+     "$900 /month\n\nBilled monthly. Cancel anytime.\n* Done-for-you setup. Everything from onboarding to launch.\n* Pages go live in days, not months.\n* All Gushwork Agents. Every plan includes the full system. Book a demo\n\nFeatures you get with every plan\n\n* \n\nAI Feed\n\n100+ high-quality pages published in 6 months.\n* \n\nSpam protection\n\nJunk gets filtered before it reaches your team.\n* \n\nBuyer journey tracking\n\nSee what each lead read before reaching out.\n* \n\nHigh-quality backlinks\n\nAuthority signals that help search engines trust your business.\n* \n\nCustom analytics views\n\nTrack the numbers that actually matter to your business.\n* \n\nLead dashboard"
+    ]
+   },
+   {
+    "url": "https://gushwork.ai/contact-us",
+    "title": "Gushwork | Get Inbound Leads from Google & AI Search Engines",
+    "excerpts": [
+     "“Gushwork has saved me time, money and a whole lot of headaches”\n\nStephanie Snyder,\nOwner, Source Equipment\nRegents Inc, 16192 Coastal Hwy,\nLewes, DE 19958, United States\nDelfin Technologies India Pvt Ltd, 578, 9th A Main Rd,\nIndiranagar, Bengaluru, Karnataka 560038, India\n+1 (888) 451 5522\ngrowth@gushwork.ai\n  \n© 2026 Gushwork | All Rights Reserved\nPrivacy policy Terms of use\nLead Capture From URL Parameters\n\n“Gushwork has saved me time, money and a whole lot of headaches”\n\nStephanie Snyder,\nMANAGER, Source Equipment\nTrusted by over 500+ businesses worldwide"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/service/digital-agency-usa",
+    "title": "Digital Agency USA for B2B SMB Growth",
+    "excerpts": [
+     "description: AI-powered digital agency for USA B2B SMBs. Get SEO, AEO, localized pages, lead generation, publishing, and analytics without adding headcount.\n\nDigital Agency USA for B2B SMB Growth\n\nGushwork helps B2B SMBs across the USA turn search visibility into qualified pipeline with an AI-powered growth system built for manufacturers, industrial suppliers, tech services, and professional firms. From Google and AI search discovery to localized pages, paid boost, lead capture, and reporting, your team gets agency-level growth execution without adding headcount.\nBook a Demo\n<AI digital agency dashboard for B2B lead generation>\n\nOur Digital Agency Services\n\n...\n\nMeet The Gushwork Team\n\nAI growth experts helping lean B2B teams scale.\nGushwork is an AI-powered SEO and growth partner serving B2B services worldwide, with operations connected to the USA and India. The company helps lean SMB teams compete in crowded U.S. search markets by combining proprietary AI agents, automated publishing, authority building, and conversion-focused reporting. Its platform is designed for manufacturers, industrial suppliers, law firms, financial services, tech services, and local businesses that need more qualified demand without the cost or complexity of a traditional agency.\n\n...\n\npublishing, website optimization, authority building, and analytics for B2B SMBs in the USA.\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Gushwork\",\"legalName\":\"Regents Inc & Delfin Technologies India Private Limited\",\"url\":\"gushwork.ai\",\"email\":\"growth@gushwork.ai\",\"telephone\":\"+1 (888) 451 5522\",\"sameAs\":[\"x.com/gushwork\",\"linkedin.com/company/gushwork\",\"instagram.com/gushwork.ai/\"]},\"areaServed\":[{\"@type\":\"Country\",\"name\":\"USA\"},{\"@type\":\"Country\",\"name\":\"India\"}],\"serviceType\":\"AI-powered digital agency services for B2B SMB growth and lead generation\",\"audience\":{\"@type\":\"BusinessAudience\",\"audienceType\":\"B2B SMBs, manufacturers, industrial suppliers, tech services, law firms, financial services, and local businesses\"}}"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/start",
+    "title": "AI Marketing Agents for SMBs | Gushwork",
+    "excerpts": [
+     "Buyers now use Google and AI tools like ChatGPT, Gemini, and Perplexity to research options, compare providers, and build shortlists.\nIf your business doesn’t show up during that research, competitors can win attention and consideration before your sales team even knows the opportunity exists.\n<Buyer searches on Google, ChatGPT, Gemini and Claude, each with the number of potential buyers who searched for it>\nMeet Gushwork\n\nAI agents that turn buyer searches into business growth\n\nGushwork creates and improves your pages that turn buyer questions into website visits, inquiries, and marketing-qualified leads.\n* \n\nFinds high-intent buyer searches\n\nGushwork identifies the questions, comparisons, locations, services, product categories, and use cases your buyers search before they contact a vendor.\n* \n\nCreate pages buyers actually need\n\nGushwork builds service pages, category pages, comparison pages, FAQs, blogs, and product-led pages around real buyer intent.\n* \n\nPublishes directly to your website\n\nPages go live through Gushwork’s Feed, so search engines and AI tools can read, index, and understand your business.\n* \n\nBuilds trust signals over time\n\nGushwork supports pages with backlinks, citations, internal links, and structured references that help your business earn authority.\n* \n\nUpdates pages based on performance"
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/feeds/service/us-leads-agency",
+    "title": "US Leads Agency for B2B Lead Generation Services",
+    "excerpts": [
+     "description: Gushwork delivers US B2B lead generation with AI SEO, AEO, paid boost, site optimization, instant follow-up, and reporting for qualified pipeline growth.\n\nUS Leads Agency for B2B Lead Generation Services\n\nGushwork helps US B2B companies generate qualified leads through AI-powered SEO, answer engine optimization, paid growth, website conversion, and automated follow-up. Built for manufacturers, industrial suppliers, tech services, law firms, and other SMBs, our system improves discovery across Google and AI search while helping lean teams grow pipeline without hiring a full marketing department.\nBook a Demo\n<B2B lead generation strategy dashboard>\n\n...\n\nMeet The Gushwork Team\n\nAI growth specialists supporting B2B pipeline expansion.\nGushwork, operated by Regents Inc & Delfin Technologies India Private Limited, is built for B2B companies that need growth without the cost and complexity of traditional agencies. Serving businesses across the USA and India, the team combines AI agents, SEO systems, content operations, publishing workflows, and analytics into a single growth engine. For US companies competing in crowded search results and AI answer engines, Gushwork focuses on practical outcomes: stronger visibility, better-qualified traffic, faster lead capture, and clearer reporting."
+    ]
+   },
+   {
+    "url": "https://www.gushwork.ai/solutions/enterprise-software",
+    "title": "Gushwork | Get Inbound Leads from Google & AI Search Engines",
+    "excerpts": [
+     "While others struggle with inconsistent lead flow, Gushwork's AI system automatically handles everything needed to turn your website into a predictable pipeline generator.\n01\n\nBuilding your business context\n\nGushwork’s AI lead generation system starts by building a complete picture of who you are — your products, your brand voice, your credentials, services, target states & neighbourhoods, and the type of customers you want to reach.\nList of product cards for Electra-Gear parallel shaft reducers with images of industrial machinery parts.\n02\n\nFinds what your prospective buyers are asking online\n\nOur AI scans millions of real searches happening and questions being asked right now on the internet — the exact words your ideal customers type when they need what you sell. We build a priority list of searches that matter most.\n03\n\nAnalyzes what’s showing  up today for each question\n\n...\n\nA swarm of AI agents, always working to put your site in front of high-intent buyers\n\nUnder the hood, Gushwork runs a team of specialized AI agents, each focused on one job.\nMemory Agent\nBuilds and maintains a living profile of your business — ingesting all onboarding inputs and continuously updating a shared memory layer used by every agent.\nMemory Agent Gushwork\nStrategy Agent\nTurns research into a plan. Clusters keywords, chooses page types, and maps each page to a buyer question—creating a clear, buildable content blueprint.\nBar chart showing progress levels for Category Page, Blog Page, and Service Page, with Category Page and Blog Page having similar higher progress than Service Page.\nResearch Agent\nFinds what buyers are searching for by scanning Google, ChatGPT, and AI tools."
+    ]
+   }
+  ],
+  "decision_id": "decisions_d1dcb66fecb7b1296531a83528d8b813"
+ }
+}

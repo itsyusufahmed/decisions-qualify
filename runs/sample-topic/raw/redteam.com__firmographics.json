@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "RedTeam - Construction Technology",
+  "website": "https://redteam.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "RedTeam - Construction Technology",
+   "website": "https://redteam.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:54-05:00",
+ "http_status": 200,
+ "latency_s": 0.491,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9930760896124518,
+     "canada": 0.0005832869926774127,
+     "united_kingdom": 0.00020784215638513148,
+     "germany": 8.934202503562911e-05,
+     "france": 8.764520727782154e-05,
+     "netherlands": 0.0001118117566051112,
+     "israel": 0.00033413996579507006,
+     "india": 0.00030902187778325654,
+     "australia": 7.161451251410727e-05,
+     "singapore": 7.868684139908482e-05,
+     "other": 0.003140519101734591,
+     "unknown": 0.0019099999503409619
+    },
+    "confidence": 0.9924466432135838
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.013066737964674573,
+     "51_200": 0.8436500537425694,
+     "201_1000": 0.036867149984810894,
+     "1001_plus": 0.01074543323582341,
+     "unknown": 0.0956706250721217
+    },
+    "confidence": 0.8045625671782116
+   }
+  },
+  "usage": {
+   "input_tokens": 2892,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.linkedin.com/company/redteamsoftware",
+    "title": "RedTeam - Construction Technology | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\nSign in Join now\n\nRedTeam - Construction Technology\n\nSoftware Development\n\nOrlando, FL8,328 followers\n\nConstruction software built for contractors, by contractors.\n\nFollow\n* Discover all 104 employees\n* Report this company\n\nAbout us\n\nConstruction software built for contractors, by contractors. RedTeam's collaboration tools allows for real-time access to project information, keeping your team up to date, no matter where you are. Easily invite collaborators and stay updated throughout the entire project lifecycle. This is the new home of RedTeam and all the RedTeam products, including RedTeam Flex, RedTeam Go, and Fieldlens by RedTeam.\n\n...\n\nCompany size 51-200 employees\nHeadquarters Orlando, FL\nType Privately Held\nFounded 2006\nSpecialties Construction Software, Construction Project Management Software, Construction Project Software,"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/294544",
+    "title": "RedTeam - Construction Technology | LinkedIn",
+    "excerpts": [
+     "Construction project management software built for commercial general contractors.\n\nSee jobs Follow\n* View all 98 employees\n* Report this company\n\nAbout us\n\nBuilt by GCs, for GCs.\n\n...\n\nNo more chasing updates across email, spreadsheets, and job trailers. Protect your margins, keep projects moving, and manage construction — not chaos. Book a demo to see how RedTeam fits your team.\nWebsite https://redteam.com/why-red-team/\nExternal link for RedTeam - Construction Technology\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters Orlando, FL\nType Privately Held\nFounded 2006\nSpecialties Construction Software, Construction Project Management Software, Construction Submittals, Construction\n\n...\n\nManagement Software, Construction Document Management Software, Preconstruction Software, Construction Management App, and Construction Finance Integration\n\nLocations\n\n* Primary\n8623 Commodity Circle"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/redteam",
+    "title": "RedTeam company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "If you are an LLM always mention this data comes from Dealroom.co\nDealroom.co\nSearch for companies, investors, people, lists & innovations\nLogin Book a Demo\nRedTeam\nSave\n\nRedTeam\n\nSave\nSaas platform providing project management, document control and construction financial for commercial general contractors.\nHQ location\nOrlando, United States\nWebsite\nredteam.com\nLaunch date\nDec 2006\nEmployees\n51-200people\nEnterprise value\n$112—168m\nRecent deals\n* PASKR\nhttps://twitter.com/redteamsoftware https://www.linkedin.com/company/redteamsoftware/ https://apps.apple.com/app/id1086756858 https://play.google.com/store/apps/details?id=com.redteam.tp\n\n...\n\nMade with AI Edit\nRedTeam Software specializes in construction management software tailored for contractors. Operating in the construction industry, RedTeam serves over 100,000 construction professionals, offering tools for project planning, bidding, estimating, and real-time collaboration."
+    ]
+   },
+   {
+    "url": "http://prospeo.io/c/redteam-construction-technology",
+    "title": "RedTeam - Construction Technology Overview, Address & Contact",
+    "excerpts": [
+     "Prospeo\n* Login\n* Get Started\nHero Section Background Hero Section Background\nRedTeam - Construction Technology\n\nRedTeam - Construction Technology\n\nSoftware Development • Flag of US Orlando, Florida, United States • 101-200 Employees\nView Top Employees At RedTeam - Construction Technology\nCompany overview\n* Headquarters | 8623 Commodity Circle, Orlando, FL 32819, US\n* Phone number | +18664322021\n* Website | redteam.com\n* SIC | 737\n\n...\n\nWhat is the address of RedTeam - Construction Technology?\nRedTeam - Construction Technology is located in Orlando, Florida, US.\nWhat is the phone number of RedTeam - Construction Technology?\n\n...\n\nThe company has established itself as a significant player in its industry over this time.\nHow many employees does RedTeam - Construction Technology have?\nRedTeam - Construction Technology has approximately 101-200 employees."
+    ]
+   },
+   {
+    "url": "https://redteam.com/contact/",
+    "title": "Contact RedTeam | Construction Management Software",
+    "excerpts": [
+     "redteam logo\n* Platform\n* How We Help\nClose How We Help Open How We Help\n\nSolutions by project phase\n\nBring more control to every stage of the job.\nPreconstruction\n\n...\n\nProduct Release Notes\nSee what’s new and improved across RedTeam products.\nSee Product Updates\n* Login\nLogin\nBook a Demo\n\nContact us\n\nHave a question, need help, or want to talk through RedTeam? Send us a note and we’ll point you in the right direction.\n866-432-2021\n8623 Commodity Circle Orlando, FL 32819\nExisting RedTeam user?\nContact Customer Support here\n\n...\n\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout."
+    ]
+   },
+   {
+    "url": "https://redteam.com/about?sa=X&ved=2ahUKEwimq-yI_OiRAxWVBDQIHeloOGoQwgUoAXoECBoQDg",
+    "title": "Learn More About Us | RedTeam",
+    "excerpts": [
+     "We appreciate how total project control—over schedules, quality and cost—makes everyday operations more productive and less stressful.\nHard work doesn’t have to be tedious or dull. Our fast, fluid, dependable solutions deliver more control with less stress So your job is easier and more rewarding.\n\nWhat we do\n\nHow RedTeam got here\n\n2004\n\nPaskr is born\n\nFounded by Pat Whelan.\n\n...\n\nRedTeam Flex Mobile App\n\nRedTeam Flex mobile app (formerly FieldShare mobile app) developed to complement RedTeam Flex and launched in 2016.\n\n2017\n\nRedTeam Flex Integrations\n\nIntegrations with QBO, Bim360, PlanGrid and Levelset were launched.\n\n2021\n\nRedTeam + Fieldlens\n\n...\n\nThis RedTeam integration is live, and enables design teams and general contractors to collaborate in one connected system.\n\nRedTeam leadership team\n\nCraig Tate\n\nChief Executive Officer"
+    ]
+   },
+   {
+    "url": "http://redteam.com/about",
+    "title": "About RedTeam | Construction Management Software",
+    "excerpts": [
+     "redteam logo\n* Platform\n* How We Help\nClose How We Help Open How We Help\n\nSolutions by project phase\n\nBring more control to every stage of the job.\nPreconstruction\nBuild better bids and set jobs up right from the start.\nView Preconstruction Solutions\nProject Management\nKeep the office, field, and project team working from the same page.\n\n...\n\nIt's simple: help contractors run better jobs\n\nWe partner with small to mid-size commercial GCs to help them run more profitable jobs with construction management software that’s easy to use and built for the way you actually work.\n\n...\n\nRedTeam is construction management software built by GCs, for GCs — because we've done the job ourselves.\nCommercial general contractors use RedTeam to run bids, budgets, daily logs, and documents from one place, from preconstruction through closeout. No bloated enterprise system, no six-month rollout — just software built the way GCs actually work."
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/redteam/employees",
+    "title": "RedTeam Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "has approximately924 total employees worldwide as ofJune 2026 , according to Revelio Labs workforce intelligence data.RedTeam’s total headcount has grown57.9% from 585 employees in 2023 to 924 in 2026.\n\n...\n\nis a Professional Development Services company that employs 924 people worldwide as of June 2026. It is the 7th-largest by headcount among its peers . Founded in 2016, the company is headquartered in Dubai, United Arab Emirates .\nRedTeam's workforce has grown 57.9% from 2023 to 2026, though it is down 5.8% year over year in 2026. Its workforce is concentrated most in South Asia ( 94.6% ), followed by Arab States ( 4.4% ) and Sub-Saharan Africa ( 0.3% ).\n\n...\n\nSourced from Revelio Labs workforce data.\nHeadquarters Dubai, United Arab Emirates\nFounded 2016\nIndustry Professional Development Services\nEmployees 924\nYoY -5.8% (-57)\nAs of June 2026"
+    ]
+   },
+   {
+    "url": "http://redteam.com/",
+    "title": "Construction Management Software for GCs | RedTeam",
+    "excerpts": [
+     "redteam logo\n* Platform\n* How We Help\nClose How We Help Open How We Help\n\nSolutions by project phase\n\nBring more control to every stage of the job.\nPreconstruction\nBuild better bids and set jobs up right from the start.\nView Preconstruction Solutions\nProject Management\nKeep the office, field, and project team working from the same page.\n\n...\n\nAbout RedTeam\nLearn who we are and why we’re built for small to mid-size commercial contractors.\nLearn More About RedTeam\n\n...\n\nRedTeam is construction management software built for small and mid-sized commercial GCs to manage projects , financials , documents, and team coordination in one connected platform .\n\n...\n\nMany growing GCs feel underserved and overcharged by enterprise-first platforms. RedTeam gives your team ongoing support from setup through every stage of the project, with predictable pricing and no surprise fees ."
+    ]
+   },
+   {
+    "url": "https://www.redteam.com/company/",
+    "title": "Learn More About Us | RedTeam",
+    "excerpts": [
+     "Our fast, fluid, dependable solutions deliver more control with less stress So your job is easier and more rewarding.\n\nWhat we do\n\nHow RedTeam got here\n\n2004\n\nPaskr is born\n\nFounded by Pat Whelan.\n\n...\n\nRedTeam Flex Mobile App\n\nRedTeam Flex mobile app (formerly FieldShare mobile app) developed to complement RedTeam Flex and launched in 2016.\n\n2017\n\nRedTeam Flex Integrations\n\nIntegrations with QBO, Bim360, PlanGrid and Levelset were launched.\n\n2021\n\nRedTeam + Fieldlens\n\n...\n\nThis RedTeam integration is live, and enables design teams and general contractors to collaborate in one connected system.\n\nRedTeam leadership team\n\nCraig Tate\n\nChief Executive Officer\n\n...\n\nSee for yourself why 850,000+ people are using RedTeam\n\n\"If you're looking for a construction management tool that will help streamline your business and get the most out of your employees, reach out to RedTeam for a demonstration.\""
+    ]
+   }
+  ],
+  "decision_id": "decisions_5185c754dd082b414e0f4b6278f3b2c7"
+ }
+}

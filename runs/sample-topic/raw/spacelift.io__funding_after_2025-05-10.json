@@ -1,0 +1,112 @@
+{
+ "company": {
+  "name": "Spacelift",
+  "website": "https://spacelift.io",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Spacelift",
+   "website": "https://spacelift.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.524,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9990771122399279
+   }
+  },
+  "usage": {
+   "input_tokens": 2738,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://spacelift.io/blog/series-c-infrastructure-automation",
+    "title": "Infrastructure Deserves Better. We're Building It.",
+    "excerpts": [
+     "[Virtual Event] Troubleshooting tofu: Spacelift Run Observability for OpenTofu\nRegister ➡️\nGeneral\n\nInfrastructure Deserves Better. We’re Building It.\n\nInfrastructure Deserves Better. We’re Building It.\nPawel Hytry\n10Jul2025 · 2 min read\nsaturnhead announcement\n* \n* \n* \n* \n\nTable of contents\n\n* Why Spacelift\n* What's Next\n* Thank You\nToday, I’m proud to share that Spacelift has raised $51M in Series C funding, led by Five Elms Capital, with participation from Endeavor Catalyst and Inovo VC.\nIt’s a milestone, not a destination.\nInfrastructure is at a crossroads. Complexity is accelerating. Talent is scarce. Teams are stretched. And the bar for velocity, governance, and scale has never been higher. What was once the realm of a few DevOps experts is now the beating heart of every modern company. Infrastructure is no longer just automation – it’s leverage.\n\nWhy Spacelift"
+    ]
+   },
+   {
+    "url": "http://www.foley.com/news/2025/07/foley-represents-five-elms-capital-in-51m-series-c-investment-in-spacelift",
+    "title": "Foley Represents Five Elms Capital in $51M Series C Investment in Spacelift",
+    "excerpts": [
+     "Back\nDeals and Wins\n\nFoley Represents Five Elms Capital in $51M Series C Investment in Spacelift\n\nJuly 11, 2025 Media Contacts: * http://jdilworth@foley.com\nShare on LinkedIn\nShare on Twitter\nPrint\nShare by Email\nShare\nFoley & Lardner LLP represented Five Elms Capital, a software-focused growth equity firm, in its lead investment in the $51 million Series C funding round of Spacelift, an infrastructure orchestration platform that manages the entire infrastructure lifecycle across multi-cloud and hybrid environments.\nSpacelift’s platform integrates with infrastructure management tools such as Terraform, OpenTofu, and Ansible, enabling enterprises to automate deployment and configuration, increase developer velocity, and maintain governance and compliance at scale.\n\n...\n\nThe investment, which also included participation from Endeavor Catalyst and Inovo VC, will accelerate Spacelift"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/spacelift",
+    "title": "Spacelift — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Links Website LinkedIn X\nLocal ecosystem ↗\nValuation $250–500M Last recorded · 2025\nRevenue $10–50M Latest reported FY\nHeadcount 100–500 Current team size\nTotal funding $50–100M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Spacelift and the history behind them.\nRevenue Revenue 2021–2024\n\n...\n\n* A Anduril Defence tech · Costa Mesa\n* H Helsing Defence AI · Munich\n\nFunding history\n\n4 recorded events\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n* SERIES C Other financing | Jul 2025 | $51M | $204M | Endeavor Catalyst · Five Elms Capital · Inovo.vc | ↗\n* SERIES B Other financing | Oct 2021 | $15M | $60M | Insight Partners · Hoxton Ventures · Inovo.vc · Blossom Capital | —\n*  |  |  |  |  | \n*  |  |  |  |  |"
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/spacelift-raises-51m-series-c-to-redefine-enterprise-infrastructure-automation-302501578.html",
+    "title": "Spacelift Raises $51M Series C to Redefine Enterprise Infrastructure Automation",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nSpacelift Raises $51M Series C to Redefine Enterprise Infrastructure Automation\n\nNews provided by\n\nSpacelift\nJul 10, 2025, 10:00 ET\n\nShare this article\n\n     \nShare to X\nShare this article\n* * * * *\nShare to X\nNew investment accelerates enterprise adoption and AI-powered automation, simplifying complex infrastructure management for global enterprises.\nREDWOOD CITY, Calif. , July 10, 2025 /PRNewswire/ -- Spacelift , a leading infrastructure orchestration platform, today announced it has raised $51 million in a Series C funding round. The round was led by"
+    ]
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/spacelift-launches-run-observability-turning-opentofu-traces-into-valuable-insights-for-platform-teams-302933009.html",
+    "title": "Spacelift Launches Run Observability, Turning OpenTofu Traces Into Valuable Insights for Platform Teams",
+    "excerpts": [
+     "Accessibility Statement Skip Navigation\n\nSpacelift Launches Run Observability, Turning OpenTofu Traces Into Valuable Insights for Platform Teams\n\nNews provided by\n\nSpacelift\nNov 09, 2026, 09:00 ET\n\nShare this article\n\n     \nShare this article\n* * * * *\nSpacelift is the first t o turn OpenTelemetry traces from OpenTofu into findings, showing which phase, resource or provider slowed a run and what to fix.\nSALT LAKE CITY , Nov. 9, 2026 /PRNewswire/ -- OPENTOFU DAY NORTH AMERICA — Spacelift , the infrastructure orchestration company, today announced Run Observability, built-in run analysis for"
+    ]
+   },
+   {
+    "url": "https://seedtable.com/companies/spacelift/funding-rounds",
+    "title": "Spacelift Funding Rounds | Seedtable",
+    "excerpts": [
+     "Seedtable\nSearch… ⌘K Companies Investors Rankings\n🌐 Set market\nSign In\nBack to Spacelift\n\nSpacelift Funding Rounds\n\n4rounds recorded · 73.6M USD total raised\n\nFunding History\n\nSpacelift has raised73.6M USD across 4funding rounds since 2020.Its latest round wasaSeries C of 51.0M USD announced in July 2025, led byEndeavor Catalyst, Five Elms Capital and Inovo Venture Partners.\n* Stage | Amount | Date\n* Series C | 51.0M USD | 10 Jul 2025\n* Series B | 15.0M USD | 13 Oct 2021\n* Series A | 6.0M USD | 11 Feb 2021\n* Pre Seed | 1.6M USD | 13 Nov 2020\n\n...\n\n* Series A | Blossom Capital , Hoxton Ventures , Inovo Venture Partners | 6.0M USD | 11 Feb 2021\n* Series B | Blossom Capital , Hoxton Ventures , Inovo Venture Partners +1 more | 15.0M USD | 13 Oct 2021\n* Series C | Endeavor Catalyst Lead , Five Elms Capital Lead , Inovo Venture Partners Lead | 51.0M USD | 10 Jul 2025\n* News coverage (5)"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/436117-51",
+    "title": "Spacelift 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "We’ll help you find what you need\nLearn more\n\nSpacelift Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 5. Later Stage VC (Series C) | 10-Jul-2025 | $51M |  |  | Completed | Generating Revenue\n* 4. Later Stage VC (Series B1) | 05-Apr-2023 |  |  |  | Completed | Generating Revenue\n* 3. Early Stage VC (Series B) | 12-Oct-2021 |  |  |  | Completed | Generating Revenue\n* 2. Early Stage VC (Series A) | 11-Feb-2021 | $6M | $7.6M |  | Completed | Generating Revenue\n* 1. Seed Round | 13-Aug-2020 | $1.6M | $1.6M |  | Completed | Generating Revenue\n\n..."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/spacelift-redwood-city-ca-us/fundraising",
+    "title": "Spacelift Funding History, Valuation and Investors - aVenture",
+    "excerpts": [
+     "UpdatedNov 5, 2026\n<Spacelift logo>\n\nSpacelift\n\nCalifornia-based Spacelift offers a flexible platform for Infrastructure as Code management, enhancing workflow, security, and auditability.\n* Employees\n* 96\n* Profile\n* Private company\n* Founded\n* 2020\n* HQ\n* Redwood City, CA, US 🇺🇸United States\nwebsite crunchbase facebook github linkedin twitter\nDisclosed Funding$22.6 million\nLast Deal Details$15 millionSeries B\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date | Investors\n* Series B | October 2021 | View Series B details: $15,000,000 | $22,600,000 | 4\n* Series A | February 2021 | View Series A details: $6,000,000 | $7,600,000 | 3\n* Pre-Seed | November 2020 | View Pre-Seed details: $1,600,000 | $1,600,000 | 2\n\nInvestors\n\nSpacelift has raised money from at least 4 different investors as of November 5, 2026\n* Name | Location | Links | Type | Employees | Round(s)"
+    ]
+   },
+   {
+    "url": "https://www.fundingspotter.com/news/spacelift-2026",
+    "title": "Spacelift Ltd obtains new backing for AI-driven garden design tool | Funding Spotter",
+    "excerpts": [
+     "Spacelift Ltd obtains new backing for AI-driven garden design tool\n\nPublished 24 September 2026\nAI B2C London Seed\nThe London-based startup has secured £235k in its latest financing round. Founded in April 2025, the company uses spatial technology to help homeowners scan their gardens. The platform generates bespoke project plans and visualisations tailored to specific environmental needs and personal styles to turn ideas into achievable transformations while encouraging sustainable outdoor living.\nThis additional investment brings the total capital raised by the business in 2026 to £972.7k. The firm recorded £475k during its first year of operation in 2025. Development was completed in collaboration with award-winning experts to make professional expertise more accessible and affordable.\nUsers can see high-quality outcomes before beginning physical work."
+    ]
+   }
+  ],
+  "decision_id": "decisions_fe2e4104b6a72de732bbc7092509e023"
+ }
+}

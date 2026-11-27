@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Perceptyx",
+  "website": "https://perceptyx.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Perceptyx",
+   "website": "https://perceptyx.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:52-05:00",
+ "http_status": 200,
+ "latency_s": 0.743,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.3650688603461943
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.022665972372056448
+   }
+  },
+  "usage": {
+   "input_tokens": 5157,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.perceptyx.com/careers",
+    "title": "Careers - Explore our job opportunities",
+    "excerpts": [
+     "* Company\n* Careers\n* Media\n* Our Leaders\n* Our Values\n* Security & Trust\n* Why Perceptyx\nHome Company Careers\n\nA career that makes a difference Perceptyx is a place for those who challenge the limits.\n\nView Job Openings\n\nJoin our team!\n\nLisa Sterling\n“At Perceptyx, we operate like a championship team. United by purpose, driven by performance, and fueled by the belief that how we play the game matters as much as winning it. As Pyxers, we each have a role to play, and we own it. We show up with accountability, resilience, and a relentless drive to deliver impacts.\nWe train with intention, adapt fast, and execute with excellence.\n\n...\n\nWe support you as you grow in life. Perceptyx partners with employees to support their individual goals in life - from retirement to building a family.\n\nSelf-Development Opportunities\n\nAccess to over 65,000 learning resources in our online learning program, and other opportunities for skill and capability development to enable you to achieve your career goals."
+    ]
+   },
+   {
+    "url": "https://openrolesdb.com/companies/perceptyx.com",
+    "title": "Perceptyx jobs and careers: 2 open roles, hiring trend | OpenRolesDB",
+    "excerpts": [
+     "Home / Companies / Perceptyx\n\nPerceptyx jobs and careers\n\nperceptyx.com Temecula, United States Read from Gem Since Aug 5, 2026\nFollow\nOpen roles 2\n2 functions\nNew roles, 30 days 3\nAs of the latest read\nHiring momentum Accelerating\nFrom the latest read\nLast round -\nNone matched\n\nSignals\n\nSame fields in the API\nHiring momentum Accelerating * 3 new roles in the last 30 days\n* 2 new roles per 30 days on average in the 60 days before\n* 2 open roles now\nFunding Unknown * No dated funding round on record\nFunding data by Fundup AI.\n\nOpen roles 2\n\n* Operations 1\n* Sales 1\n\nOperations 1 role\n\nTools at Perceptyx for this team (productivity, CRM, analytics; partial, from StrataDB )\nGoogle Workspace Microsoft Slack 6sense HubSpot Google Analytics Metabase Mixpanel\n* VP, Strategic Expansion USA · Remote Business Operations 8 days ago\n\nSales 1 role\n\nTools at Perceptyx for this team (CRM, email, productivity; partial, from StrataDB )\n6sense HubSpot Twilio Google Workspace Microsoft Slack\n* Enterprise Sales Development Representative Sydney, AU · Remote Sales 22 days ago\n\nOpen roles over time\n\nAug 2026 Nov 2026\n2 open roles on Nov 8, down from 7 on Aug 5.\nShow the numbers\n* Scrape date | Open | New | Closed\n* November 8, 2026 | 2 | 1 | 3\n* November 1, 2026 | 4 | 3 | 1\n* October 25, 2026 | 2 | 1 | 1\n* October 4, 2026 | 2 | 0 | 4\n* September 23, 2026 | 6 | 0 | 5\n* September 16, 2026 | 11 | 1 | 6\n* September 9, 2026 | 16 | 3 | 3\n* September 2, 2026 | 16 | 2 | 0\n* August 26, 2026 | 14 | 2 | 4\n* August 12, 2026 | 16 | 11 | 2\n* August 5, 2026 | 7 | 0 | 0\nperceptyx.com Perceptyx homepage\n\nPerceptyx as data\n\nGET  /v1/companies/perceptyx.com\n GET  /v1/companies/perceptyx.com/hiring\nOpen roles, momentum, funding and investors as JSON.\nCopy curl API docs\nGet a free API key\n\nInvestors 2\n\nDelta-v Capital Interlock Partners\nInvestor profiles on VCinfo .\n\nExpansion signals\n\n* First role in Design Nov 1, 2026 Product Designer\n* First role in Australia Oct 25, 2026 Enterprise Sales Development Representative\nA first role counts only if we had been tracking the company for at least 60 days and had seen earlier roles there (3 for a country, 5 for a team), and the role was not already open when tracking began or when the company moved to another job board.\n\nSimilar roles elsewhere\n\n* Business Operations roles, remote 1,039\n* Sales roles, remote 2,221\n* Companies hiring on Gem 131\n\n...\n\nKnow the day Perceptyx opens a role\n\nPro alerts you after each data update, by daily email or signed webhook, and puts stale risk and momentum on every role in your API and MCP lists.\n* Every page\n* CSV download\n* Alerts\n* Full context on every result\nStart Pro, $99 a month Compare plans\nOpenRolesDB\nOpen roles read from each company's own job board, week by week, with the context behind them.\n\nData\n\nJobs Companies Investors Remote roles Series A companies\n\nSignals\n\nHiring momentum Investor portfolios Expansion After funding Recently funded Check a job link Fit checker\n\nBuild\n\nAPI docs MCP server Pricing Account\n\nAbout\n\nMethodology Research Privacy Terms Contact\nEvery role links to the original posting. Funding data by Fundup AI . Investors from VCinfo . Tech stack from StrataDB ."
+    ]
+   },
+   {
+    "url": "https://simplify.jobs/c/Perceptyx",
+    "title": "Jobs and Employment at Perceptyx | Simplify Jobs",
+    "excerpts": [
+     "Matches Jobs Autopilot Tracker Documents Services Refer\nPerceptyx P\n\nPerceptyx\n\nEnterprise employee surveys and analytics platform\n\nWebsite   cb\nShare\n\nPerceptyx\n\nEnterprise employee surveys and analytics platform\n\nWebsite   cb\nShare\n* Overview\n* Reviews\n* Interviews\n\nOverview\n\nPerceptyx provides employee surveys and people analytics for enterprises to understand and improve workforce experiences. Its People Activation System combines continuous employee listening with AI coaching, behavioral nudges, and adaptive learning, delivering coaching through Microsoft Teams, Slack, email, and mobile apps. Unlike some survey vendors, it links feedback to targeted actions and learning within familiar collaboration tools to drive ongoing behavior change. Its goal is to help managers and HR leaders improve employee engagement, retention, leadership development, and the overall employee experience by turning feedback into measurable changes.\nWork here? Claim your company\n\nAbout Perceptyx\n\nSimplify's Rating\nWhy Perceptyx is rated\nB-\nRated B on Competitive Edge\nRated B on Growth Potential\nRated C on Differentiation\nIndustries\nData & Analytics Enterprise Software AI & Machine Learning\nCompany Size\n201-500\nCompany Stage\nGrowth Equity (Venture Capital)\nTotal Funding\n$7.6M\nHeadquarters\nTemecula, CA\nFounded\n2003\n\n...\n\nWhat makes Perceptyx unique\n\n* Perceptyx Anywhere launched September 29, 2026, embedding workforce-specific AI through APIs and MCP.\n* PYX Labs benchmarks 20+ LLMs against 84 employee-listening tasks with I-O psychologist judgment.\n* Perceptyx acquired Lyceum AI on March 3, 2026, unifying listening, activation, and learning.\nHelp us improve and share your feedback! Did you find this helpful?\nYes No\n\n...\n\nMedia Contact Laura Lombardi Global Head of Communications Perceptyx llombardi@perceptyx.com\nTechRseries\nSep 29th, 2026\nPerceptyx launches Perceptyx Anywhere to help organizations build AI that understands their people.\nPerceptyx launches Perceptyx Anywhere to help organizations build AI that understands their people. New architecture gives organizations the data, evaluation capabilities and workforce-specific models they need to build AI around their people.\n\n...\n\nRecently Posted Jobs\n\nSign up to get curated job recommendations\n\nThere are no jobs for Perceptyx right now.\n\nFind jobs on Simplify and start your career today\nWe update Perceptyx's jobs every few hours, so check again soon! Browse all jobs\n\nAbout Perceptyx\n\nSimplify's Rating\nWhy Perceptyx is rated\nB-\nRated B on Competitive Edge\nRated B on Growth Potential\nRated C on Differentiation\nIndustries\nData & Analytics Enterprise Software AI & Machine Learning\nCompany Size\n201-500\nCompany Stage\nGrowth Equity (Venture Capital)\nTotal Funding\n$7.6M\nHeadquarters\nTemecula, CA\nFounded\n2003"
+    ]
+   },
+   {
+    "url": "https://perceptyx.com/",
+    "title": "Perceptyx | AI-Powered Employee Experience Platform",
+    "excerpts": [
+     "* Company Show submenu for Company\nAbout Perceptyx Information about Perceptyx, including our leadership, values, culture, and commitment to security and trust.\n* Company\n* Careers\n* Media\n* Our Leaders\n* Our Values\n* Security & Trust\n* Why Perceptyx\nThe Power of Your People — Activated\n\nThe AI-Powered Employee Experience Platform That Drives Action And Builds Capability\n\n...\n\nDevelop turns the learning content your organization already owns into adaptive, one-on-one Socratic conversations that validate genuine comprehension through the dialogue itself. Develop potential ### People Activation System Learn more about the Perceptyx People Activation System\n\nAI That Connects Listening, Learning, and Activation\n\nPurpose-built AI agents turn employee insight into action, behavior change, and measurable workforce capability.\nIntelligent Nudges\nConversational Listening Agent screenshot"
+    ]
+   },
+   {
+    "url": "https://blog.perceptyx.com/perceptyx-launches-perceptyx-anywhere",
+    "title": "Perceptyx Launches Perceptyx Anywhere",
+    "excerpts": [
+     "* Company\n* Careers\n* Media\n* Our Leaders\n* Our Values\n* Security & Trust\n* Why Perceptyx\nBlog Perceptyx Launches Perceptyx Anywhere...\nPerceptyx Launches Perceptyx Anywhere to Help Organizations Build AI That Understands Their People\n\nPerceptyx Launches Perceptyx Anywhere to Help Organizations Build AI That Understands Their People\n\nPicture of Perceptyx\nPerceptyx\nSeptember 29, 2026\nNew architecture gives organizations the data, evaluation capabilities, and workforce-specific models they need to build AI around their people. TEMECULA, Calif. — September 29, 2026 — Perceptyx, the people activation company and employee experience (EX) pioneer used by more than 23 million employees across the world’s biggest enterprises, today launched Perceptyx Anywhere , giving organizations a new way to connect AI to employee intelligence, measure how it understands that intelligence, and increasingly tailor it to their workforce."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/platform/perceptyx-anywhere",
+    "title": "Perceptyx Anywhere",
+    "excerpts": [
+     "* Company Show submenu for Company\nAbout Perceptyx Information about Perceptyx, including our leadership, values, culture, and commitment to security and trust.\n* Company\n* Careers\n* Media\n* Our Leaders\n* Our Values\n* Security & Trust\n* Why Perceptyx\nHome Platform Perceptyx Anywhere\n\nBuild the Future of Work with Perceptyx Anywhere The toolkit for building and integrating workplace AI\n\nTalk to an Expert\nThe Shift\n\nAI Is Changing How Organizations Put People Data to Work\n\nHR teams are becoming builders of AI, integrating workforce data into the agents and assistants where work now gets done. Managers no longer access employee insights through a separate platform; they go to Microsoft Copilot or ChatGPT or your organization’s own internally built agent. Wherever the data is consumed, the mandate is the same: to build AI that understands your people.\nThe Architecture\n\nHeadless. Your interface, our intelligence.\n\nArchitecture\nPerceptyx Anywhere helps you build with employee experience intelligence. This doesn’t mean just moving data between systems. We bring the context, sentiment, and organizational nuance behind employee feedback into the agents, applications, and workflows your organization is creating.\nThe Toolkit\n\nBuild, Evaluate, and Improve AI Tools — With Employee Intelligence Built In\n\nPerceptyx Anywhere gives the AI you build access to employee intelligence, then helps you measure, improve, and tailor it to your workforce.\n\nConnect\n\nGive the AI systems you build and use access to Perceptyx employee intelligence through MCP and APIs.\n* Give any assistant, agent, or application you build access to Perceptyx employee experience data, insights, and action-planning capabilities. Headless by design — the dashboard becomes optional, not the destination.\n* Explore MCP\nConnect\n\nEvaluate"
+    ]
+   },
+   {
+    "url": "https://blog.perceptyx.com/perceptyx-launches-perceptyx-anywhere?hs_amp=true",
+    "title": "Perceptyx Launches Perceptyx Anywhere",
+    "excerpts": [
+     "Perceptyx Blog\n\nPerceptyx Launches Perceptyx Anywhere\n\nWritten by Perceptyx | September 29, 2026, 12:00:01 PM Z\nNew architecture gives organizations the data, evaluation capabilities, and workforce-specific models they need to build AI around their people. TEMECULA, Calif. — September 29, 2026 — Perceptyx, the people activation company and employee experience (EX) pioneer used by more than 23 million employees across the world’s biggest enterprises, today launched Perceptyx Anywhere , giving organizations a new way to connect AI to employee intelligence, measure how it understands that intelligence, and increasingly tailor it to their workforce."
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/ai-adoption-and-readiness-a-guidebook",
+    "title": "AI Adoption & Readiness: A Listening and Action Guidebook",
+    "excerpts": [
+     "* Company Show submenu for Company\nAbout Perceptyx Information about Perceptyx, including our leadership, values, culture, and commitment to security and trust.\n* Company\n* Careers\n* Media\n* Our Leaders\n* Our Values\n* Security & Trust\n* Why Perceptyx\nA Guidebook Series for Listening & Action\n\nAI Adoption & Readiness ## AI is changing how work gets done, and most organizations are investing accordingly. But technology alone doesn't determine whether that investment pays off. Employees need the skills, confidence, and support to adopt AI responsibly, and their leaders and managers play an essential role in helping new ways of working become part of everyday work."
+    ]
+   },
+   {
+    "url": "https://hiringnow.ai/jobs/sales",
+    "title": "Sales Jobs Posted Today: 190+ in the Last 24 Hours",
+    "excerpts": [
+     "3. Jobs posted today\n5. Sales\nLive from employers' career sites · Last updated November 24 at 12:03 PM UTC\n\nSales jobs posted today\n\n196 new sales jobs were posted or first found on employers' own career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Source: HiringNow's index of 247,000+ employer career sites, each checked again every 5 minutes.\nAccount executive, SDR, business development and sales leadership roles.\nHow the numbers are counted: methodology . Why \"posted today\" on a job board often isn't: the LinkedIn new jobs study and the job posting age study .\nLast 6 hours 14\nLast 24 hours 196\nLast 7 days 2,077\nJob title, skill or company\nLocation\nSearch jobs\nQuick filters Last 6 hours Remote Entry level Senior Salary stated\nDate posted\nLast 6 hours 14 Last 24 hours 196 Last 3 days 372 Last 7 days 2,077 Last 30 days 8,374\nWorkplace\nRemote 52 Hybrid 25 On-site 5\nJob type\nFull-time 93 Contract 2 Internship 2\nExperience\nIntern 3 Entry level 29 Mid level 83 Senior 24 Staff 1 Director 24 Executive 4\nOnly jobs with a salary\n\n196 sales jobs posted in the last 24 hours\n\nNewest first\nFilters Newest first Best match (search first)\n\nEarlier today\n\n...\n\n* Valvoline Global Found11 h ago ### Sales Account Manager IV GA, US business development account management consultative selling negotiation From SAP SuccessFactors Apply Found11 h ago Apply from SAP SuccessFactors\nShow more jobs\n30 of 196 shown\n\nSales jobs hiring immediately: SDR, account executive and account manager\n\nAccount executive, sales development and business development representative, account manager, sales engineer, enterprise and mid-market sales, and sales leadership roles are counted here. Customer success is on the customer service page. Sales titles carry the segment in the name more often than most, so \"enterprise\", \"SMB\", \"SDR\" or \"channel\" in the search box narrows the list well, and a company name finds a team that is hiring several reps at once. On-target earnings are shown when the employer published them, as written. Teams hiring immediately for a new quarter usually say so in the title, and part-time or commission-only roles carry their terms, so those words work in the search box. The page covers the United States, Canada, the United Kingdom and Europe, and Australia by default, with sales jobs from every other country a location search away; type a city or country to narrow it. Remote and field roles are both marked on the card. Reps know the first applications get read; the AI agent that applies for you sends yours within minutes of the posting, after you approve it.\n* Window | New sales jobs\n* Last hour | 0\n* Last 6 hours | 14\n* Last 24 hours | 196\n* Last 3 days | 372\n* Last 7 days | 2,077\n* Last 30 days | 8,374\n\nSales jobs posted today near you\n\n...\n\nToday's numbers for sales jobs\n\nEvery new job in the 24 hours to November 24 at 12:03 PM UTC, read from employers' own hiring systems.\ncarry the employer's own posting time 73 %\nstate a salary 46 %\nare fully remote 27 %\n\nHiring the most today\n\n* Glow 9 of 196\n* Bertelsmann SE & Co. KGaA 6 of 196\n* Fiserv 6 of 196\n* Twins 6 of 196\n* W.C. Bradley Co. 4 of 196\n* Clera 3 of 196\n* Hollister Incorporated 3 of 196\n\nHiring systems\n\nThe applicant tracking system each new job was read from.\n* Greenhouse 42 of 196\n* SAP SuccessFactors 42 of 196\n* Ashby 41 of 196\n* Phenom 13 of 196\n* Teamtailor 13 of 196\n* Lever 9 of 196\n\n...\n\nHow many sales jobs were posted today?\n\n196 new sales jobs were posted or first found on employers' career sites in the 24 hours to November 24 at 12:03 PM UTC, 14 of them in the last 6 hours. Over the last 7 days the count is 2,077. HiringNow refreshes this page every few minutes from its own index of employer career sites. ### How many sales jobs were posted in the last hour?\nNone in the hour to November 24 at 12:03 PM UTC; 14 came in the last 6 hours. Most sales jobs go up during the employer's working day, so the last hour is quiet overnight and at weekends. The \"Last 6 hours\" filter shows the newest ones. ### Where do these sales jobs come from?\nEvery job on this page comes from the employer's own careers site, read from its applicant tracking system, not from a job board. In the last 24 hours the most common system was Greenhouse, with 42 of the new jobs. Apply opens the job in HiringNow, where you can read the full description, tailor your resume to it, and apply on the employer's own site. ### What is the difference between \"Posted\" and \"Found\" on HiringNow?\n\"Posted\" is the time the employer published the job, read from its hiring system. \"Found\" is the time HiringNow first saw the job on the employer's site, used when the system doesn't publish a posting time. 73% of today's sales jobs carry the employer's own posting time; the rest are dated by when they were found. ### How often is this list of sales jobs updated?\nThe list is refreshed every few minutes. HiringNow checks busy career sites every 5 to 15 minutes and quieter ones every few hours, and a job leaves the list once the employer takes it down. The time at the top of the page says when the numbers were last read.\nHiring Now\nApply before the job hits LinkedIn, Indeed and other job boards. An AI job search agent that works from the employer's own careers page, and sends nothing without your approval.\nhelp@hiringnow.ai\n* \n* \n* \nProduct"
+    ]
+   },
+   {
+    "url": "https://go.perceptyx.com/perceptyx-vs-qualtrics",
+    "title": "Perceptyx vs. Qualtrics",
+    "excerpts": [
+     "Every feature, every update, every innovation answers one question: “How will this help organizations activate real behavior change at scale?” That's why you get solutions purpose-built for employee experience, not recycled customer experience features, built by a platform splitting its attention across experience management. Perceptyx AI\n\nAI Agents That Learn Your Organization’s DNA"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fa4605bc79e1e740c305f1ad578a26d2"
+ }
+}

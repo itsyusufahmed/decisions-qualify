@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Fundraise Up",
+  "website": "https://fundraiseup.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Fundraise Up",
+   "website": "https://fundraiseup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:37-05:00",
+ "http_status": 200,
+ "latency_s": 0.478,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.6951822595828885
+   }
+  },
+  "usage": {
+   "input_tokens": 2402,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://fundraiseup.com/support/pricing-faqs",
+    "title": "Pricing FAQ | Fundraise Up Knowledge Base",
+    "excerpts": [
+     "Fundraise Up\nDocs API Sign in\n\nPricing FAQ\n\nPricing\n\n1. Are there any contracts or setup fees required?\n\nNo, there are no contracts or setup fees required to use Fundraise Up.\n\n2. Is there a monthly fee?\n\nNo, there is no monthly fee.\n\n3. How much does Fundraise Up cost?\n\nFundraise Up charges a per-transaction fee based on a percentage of each transaction.\n\n4. Do you offer volume-based discounts?\n\nAs organizations grow in volume, our team is open to discussing pricing options.\n\n5. How much does an organization pay for a transaction?\n\nFundraise Up charges a static fee for every donation:\n* The standard fee for all money-based donations is 4%.\n* The standard fee for cryptocurrency donations is 5%.\nIn addition to the Fundraise Up fee, organizations are charged by payment processors (Stripe, PayPal, or Gemini)."
+    ]
+   },
+   {
+    "url": "http://fundraiseup.com/pricing",
+    "title": "Fundraise Up Pricing: 4% Fee, No Contracts | Fundraising Software for Nonprofits | Fundraise Up",
+    "excerpts": [
+     "+ Stripe or PayPal processing fees\n80% of donors cover transaction costs\n\nWhat you get\n\nAll features included\nAll payment methods, integrations, and tools — no “premium plans” or hidden upgrades.\nConstant innovation and optimization\nNew features released year-round to keep you ahead.\nRock-solid reliability\nStress-tested to handle up to 600 real-time transactions per second.\nExtra care\nWhite-glove onboarding and cost-free recurring plan migration.\nProactive partnership\nWith strategy, quarterly performance reviews, and growth planning.\nHuman technical support\nAvailable 7 days a week with a 95% satisfaction rate.\n\nWhat you’ll never get\n\nLock-in contracts\nImplementation or other surprise fees\nUpgrade pushes for “premium” features\nWeeks wasted on campaign setup or reporting\nDowntime and broken donation forms during critical giving moments"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/comparison",
+    "title": "Compare fundraising platforms | Fundraise Up",
+    "excerpts": [
+     "Why nonprofits switch to Fundraise Up\n\nSee how Fundraise Up compares to Givebutter, Donorbox, Blackbaud, Bonterra, and more — on the criteria that actually change how much you raise.\nNo contract\n\n...\n\n* Contracts / lock-in | <Yes>None | <Yes>None | <Yes>None on Standard / Pro | Annual billing\n* Pricing model | % of revenue | Free with donor tips / paid Plus | Transaction fees + paid tiers | Subscription + add-ons\n* SECURITY & COMPLIANCE |  |  |  |\n\n...\n\nFundraise Up offers native integrations with leading CRMs, including Salesforce, HubSpot, Virtuous, and others, as well as middleware and REST API options for more complex setups.\nHow is Fundraise Up priced?\nFundraise Up uses transaction-based pricing, so you pay when you raise money.\n\n...\n\napplicationCategory\":\"BusinessApplication\",\"operatingSystem\":\"Web\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://fundraiseup.com/pricing/\",\"availability\":\"https://schema.org/InStock\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or long-term contracts, and fee coverage that helps nonprofits see an effective Fundraise Up cost of around 1% on"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/llms-full.txt",
+    "title": "llms-full.txt",
+    "excerpts": [
+     "Pricing\n\nPerformance-based pricing. $0 upfront: no setup fees, no subscription, no long-term contracts. The full platform, white-glove onboarding, migration support and ongoing guidance are included from day one at no cost. No limits on users, donors or features; support has no onboarding fees or hourly charges.\nInstead of a fixed software subscription, Fundraise Up earns a small share of the donations processed through it. Every donation includes payment processing fees (like Stripe's) plus a small Fundraise Up fee. Donors are asked to cover both, and most do. The effective Fundraise Up cost is about 1% on average, not including processing fees. That is an average benchmark, not a contracted or guaranteed rate, and it varies by organization (donation size, payment method, fee coverage behavior, pricing)."
+    ]
+   },
+   {
+    "url": "http://fundraiseup.com/contact-sales",
+    "title": "Book your free donation demo | Fundraise Up",
+    "excerpts": [
+     "Up\",\"applicationCategory\":\"BusinessApplication\",\"operatingSystem\":\"Web\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://fundraiseup.com/pricing/\",\"availability\":\"https://schema.org/InStock\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or long-term contracts, and fee coverage that helps nonprofits see an effective Fundraise Up cost of around 1% on average.\"},\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.8,\"bestRating\":5,\"worstRating\":1,\"ratingCount\":89}}\n\n...\n\npriceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or long-term contracts, and fee coverage that helps nonprofits see an effective Fundraise Up cost of around 1% on"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/contact-sales/?source_agent=Blog%20Post%20-%20Message%20Bar%20Element&source_detail=Fundraise%20Up",
+    "title": "Book your free donation demo | Fundraise Up",
+    "excerpts": [
+     "By submitting this form, you agree to Fundraise Up’s Terms and Privacy Policy\nSubmit\nPlease note that we only work with countries where Stripe is available\nTrusted by the world’s top nonprofits"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/platform/payment-methods/",
+    "title": "Currency Donations: Accept Donations Online with Fundraise Up's Fundraising Payment Platform",
+    "excerpts": [
+     "Can donors change payment methods for recurring plans?\nYes. Through Donor Portal, a self-service dashboard built into Fundraise Up, donors can switch payment methods, modify their recurring giving schedule, and make other plan changes on their own without contacting your organization. It reduces the support burden on your team while keeping donors in control of their online fundraising relationship with you.\nWhat currency are my payouts in?\n\n...\n\nWhat is Fundraise Up’s pricing?\nFundraise Up is free to start — no setup fees, fixed subscriptions, or long-term contracts.\n\n...\n\nschema.org/InStock\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or long-term contracts, and fee coverage that helps nonprofits see an effective"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/platform/enterprise-support",
+    "title": "Fundraising Support for Nonprofit Enterprises | Fundraise Up",
+    "excerpts": [
+     "That’s why we pair you with a solutions engineer who will help create your migration plan, set up your account, and optimize your donation pages for maximum impact.\n\n...\n\nPlus, our 99.99% uptime guarantee has you covered.\n\nFAQ\n\nIs migration support included?\nYes. You’re paired with a solutions engineer who builds your migration plan, sets up your account, and helps optimize your donation pages, all included at no extra cost.\n\n...\n\nOur support team is available seven days a week across three continents, including during peak days like Giving Tuesday and year end.\nWhat is Fundraise Up’s pricing?\nFundraise Up is free to start — no setup fees, fixed subscriptions, or long-term contracts. We invest in helping you grow, and our industry-leading fee coverage helps donors offset both Fundraise Up and payment processing costs.\n\n...\n\nOffer\",\"url\":\"https://fundraiseup.com/pricing/\",\"availability\":\"https://schema.org/InStock\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/features",
+    "title": "Fundraising Platform Features | Engage Donors, Increase Revenue",
+    "excerpts": [
+     "The evolution of the donation form. Faster, smarter, and optimized for higher conversion.\nExplore Checkout\n<Checkout>\n\nCampaign Pages\n\nRaise more with optimized donation pages that increase conversion and unlock greater giving.\nExplore Campaign Pages\n<Campaign Pages>\n\nGift Cart\n\n...\n\nLet supporters manage recurring plans, donation dedications, Fundraisers, and donation receipts using a self-service portal.\nExplore Donor Portal\n<Donor Portal>\nCustomer success stories"
+    ]
+   },
+   {
+    "url": "https://fundraiseup.com/contact-sales?gspk=anVsaWFiZWx0cmFuMzUxNA&gsxid=f12LlUWwU6l6h0&partner_key_referral=juliabeltran3514&ps_partner_key=anVsaWFiZWx0cmFuMzUxNA&ps_source=referral&ps_xid=f12LlUWwU6l6h0&pscd=refer.fundraiseup.com",
+    "title": "Book your free donation demo | Fundraise Up",
+    "excerpts": [
+     "And with donors helping cover fees, nonprofits see an effective Fundraise Up cost of around 1% on average.\n<G2 Leader badge>\n<G2 Top 25 badge>\n<G2 Users Love Us badge>\n<G2>\n \n \n \n \n \nBy submitting this form, you agree to Fundraise Up’s Terms and Privacy Policy\nSubmit\nPlease note that we only work with countries where Stripe is available\nIncredible nonprofits partner with Fundraise Up\n<Rainforest Trust Logo>\n\n...\n\nschema.org/InStock\",\"price\":0,\"priceCurrency\":\"USD\",\"description\":\"Fundraise Up pricing with $0 upfront, no setup fees or long-term contracts, and fee coverage that helps nonprofits see an effective Fundraise Up cost of around 1% on average.\"},\"review\":[{\"@type\":\"Review\",\"itemReviewed\":{\"@id\":\"https://fundraiseup.com/#software-application\"},\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating"
+    ]
+   }
+  ],
+  "decision_id": "decisions_c643390876b923bd9c9790e10db3c433"
+ }
+}

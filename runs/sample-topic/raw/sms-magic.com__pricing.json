@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SMS-Magic",
+  "website": "https://sms-magic.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SMS-Magic",
+   "website": "https://sms-magic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.529,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9988990167852307
+   }
+  },
+  "usage": {
+   "input_tokens": 2492,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.sms-magic.com/sms-pricing",
+    "title": "SMS And Inbound Number Pricing - SMS-Magic",
+    "excerpts": [
+     "* Support icon on SMS magic Sales/Support\n* Talk to Support\n* Talk to Sales\nSMS-Magic SMS-Magic\nMENU MENU\n* Products\n* salesforce Salesforce SMS-Magic Converse\n* Zoho CRM Zoho SMS-Magic Interact\n\n...\n\n* Doc Center\n* \n\nSMS and Inbound Number Pricing\n\nOutgoing SMS Cost\nOutgoing WhatsApp Cost\nInbound SMS & WhatsApp Cost\nInbound Number\nOther Cost\nOutgoing SMS Cost\n\n...\n\n* Russia | $15.02 | A$22.24 | €13.52 | £12.27 | ₹1076.53\nOther Cost\n\nLink Shortening and Tracking Cost\n\n1  Link Shortening        $0.0020\n1 Link Tracking              $0.0020\n\nCustom Domain Short Link Cost\n\nCustom domain for short links    Starts with $5.00/mo\n\nMMS price\n\n* Source | Destination | Currency | Provider | Channel Type | Sub-Type | Direction | Rate\n* All | Australia | AUD | All | SMS Media | LongCode | Out | 0.44055\n* All | Australia | AUD | All | SMS Media | LongCode | Out | 0.44055"
+    ]
+   },
+   {
+    "url": "https://pricing.sms-magic.com/",
+    "title": "SMS Magic - Pricing | Customer Engagement Platform",
+    "excerpts": [
+     "The Multi-channel Messaging Plan for Salesforce CRM includes 12000 SMS Credits, 1 Multichannel License, 1 Virtual Phone Number, 1 WhatsApp Number, 5 Facebook Business Pages, 2000 shortened links for USA Annual Plan.\nBenefits are CRM specific, country specific and plan specific.\nYou can buy additional multichannel licenses, virtual phone numbers and message credits for more messaging needs.\nWhat do I get in SMS Conversational Plan ?\nThe SMS Conversational Plan for Salesforce CRM includes 6000 SMS Credits, 1 Conversational License, 1 Virtual Phone Number for USA Annual Plan.\nBenefits are CRM specific, country specific and plan specific.\nYou can buy additional conversational licenses, virtual phone numbers and message credits for more messaging needs.\nWhat do I get in SMS Automation Plan ?\nThe SMS Automation Plan for Salesforce CRM includes 3000 SMS Credits, 1 Automation License, 1 Virtual Phone Number for USA Annual Plan."
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.com/india-pricing",
+    "title": "India Pricing - SMS-Magic",
+    "excerpts": [
+     "* Support icon on SMS magic Sales/Support\n* Talk to Support\n* Talk to Sales\n\nPlans that work at any scale\n\nFind a conversational messaging plan that’s right for you\nAlready on an existing plan? Buy credits & more\nBest Value\nMultichannel messaging\nBundle @ ₹15000/month\n\n₹2660 /user/month\n\nMulti-channel Messaging\nBuy Now\n14 days free trial See SMS prices for all countries\nDeepen relationships with customer & prospects. Conduct 1-to-1 & group conversations across multiple channels\nEverything from SMS Conversational Messaging AND SMS Automation plus\n\n...\n\n14 days free trial See SMS prices for all countries\nExpand your messaging capabilities. Nurture relationships to help build your sales pipeline & improve conversion rates\nEverything from SMS Automation plan plus\nBuild Pipeline\nUse SMS campaigns to collect more leads\nNurture Relationships\nCreate 1-to-1 conversations\nPersonalize Engagement"
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.com/pricing",
+    "title": "Pricing | SMS Magic",
+    "excerpts": [
+     "Plans that work at any scale\n\nFind a conversational messaging plan that’s right for you\n\nAlready on an existing plan? Buy credits & more\n\nCRM: Salesforce\nDiscounts available for non-profits\n\n...\n\nWhat do I get in SMS Automation Plan ? The SMS Automation Plan for Salesforce CRM includes 3000 SMS Credits, 1 Automation License, 1 Virtual Phone Number for USA Annual Plan."
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.co/india-pricing",
+    "title": "India Pricing - SMS-Magic",
+    "excerpts": [
+     "Nurture relationships to help build your sales pipeline & improve conversion rates\nEverything from SMS Automation plan plus\nBuild Pipeline\nUse SMS campaigns to collect more leads\nNurture Relationships\nCreate 1-to-1 conversations\nPersonalize Engagement\nMore personal interactions help to close the deal\nImprove Conversion Rates\nUse analytics to optimize your sales processes\n\n...\n\nIntegrates with Your CRM\nSend campaigns directly from your CRM\nBoosts Response Rates\nPersonalize every message to increase response rates\nManage Responses"
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.co/docs/salesforce/faq-category/pricing?print=print-search",
+    "title": "FAQ Category: Pricing - SMS-Magic Salesforce Documentation",
+    "excerpts": [
+     "The Start Plan for Zoho CRM includes 1000 SMS Credits, 1 Sender ID and 1 user license for USA Annual Plan.\nBenefits change as per the plan and billing period.\nYou can buy additional basic licenses to increase users, phone lines and message credits to expand the Start plan.\n\n2. What do I get with the Grow plan ?\n\n|\nThe Grow Plan includes 5916 SMS Credits, 3 sender IDs and 3 Power user licenses for USA Annual Plan. Benefits change as per the plan name and billing period.\nYou can buy additional power licenses to increase users, phone lines and message credits to expand the Grow plan.\n\n3. What are phone lines and long codes?\n\n|\n\n...\n\nThe cost of a text message varies by country, due to the different prices for messaging across different carriers. You can click here to see costs of text messages in various countries.\n\n9."
+    ]
+   },
+   {
+    "url": "https://docs.sms-magic.com/wjXwKHXY5l0-getting-started-with-sms-magic/NPhfw3tyKZ4-pricing-explained.md",
+    "title": "https://docs.sms-magic.com/wjXwKHXY5l0-getting-started-with-sms-magic/NPhfw3tyKZ4-pricing-explained.md",
+    "excerpts": [
+     "* collection_url: https://docs.sms-magic.com/wjXwKHXY5l0-getting-started-with-sms-magic\n\nCONTENT\n\nSMS-Magic offers a range of pricing options tailored to different business needs, with specific plans focusing on various aspects of SMS and multichannel messaging. The pricing varies based on the type of plan and the features included:\n1. SMS Automation: This plan is designed to engage prospects and customers with an easy-to-use messaging application that integrates with your CRM.  This plan aims to boost response rates and manage responses efficiently.\n2. SMS Conversational Messaging: Aimed at expanding messaging capabilities to nurture relationships and help build sales pipelines. This plan includes everything from the SMS Automation plan with additional features to personalize engagement and improve conversion rates\n3."
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.com/contact",
+    "title": "Reach Out To Us - Contact Us - SMS-Magic",
+    "excerpts": [
+     "* Doc Center\n* \n\nContact Us\n\nBusiness Inquiries\n\nSend email: sales@screen-magic.com Call us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCustomer Support\n\nSend email: care@screen-magic.com Call us: US: 1-888-568-1315 | UK: 0-808-189-1305 | AUS: 1-800-823-175\n\nCareer/HR Department\n\nSend email: talent@screen-magic.com. Call us: 1-727-601-9463\nData Protection Officer (DPO): data-protection-officer@screen-magic.com Contact the Security Team: security@screen-magic.com\n\nComplete the form below and we'll get right back to you!\n\nLocations\n\nGlobal/USA Headquarters\n\n2831 St. Rose Parkway, Suite 200, Henderson, NV – 89052\n\nEMEA/APAC Development Center\n\n...\n\nMessaging Cloud\n\nGlobal Messaging\nOmnichannel\nMessage Delivery\nCompliance\nAnalytics\n\nBusiness Enquiries\n\nUS: 1-888-568-1315\nUK: 0-808-189-1305\nAUS: 1-800-823-175\nEmail: sales@sms-magic.com\n\nCompany"
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.co/docs/portal/faq-category/sms-magic-direct-pricing?print=pdf",
+    "title": "Do you offer multi-year contracts?",
+    "excerpts": [
+     "Do you offer multi-year\n\ncontracts?\n\nYes, we do offer multi-year contracts. We also offer discounts on such offers."
+    ]
+   },
+   {
+    "url": "https://www.sms-magic.co/docs/salesforce/faq/15-how-is-the-pricing-for-the-users-and-texting",
+    "title": "14. How is the pricing for the users and texting? - SMS-Magic Salesforce Documentation",
+    "excerpts": [
+     "* Home\n* FAQ\n\n14. How is the pricing for the users and texting?\n\nWe have ‘Start Your Conversation’ plan from $180 for 1 user, 1 phone number and 1000 SMS credits for sending message in USA. For other regions, check out pricing here – https://sms-magic.com/pricing\nInteract On Zoho\n* \n\nPrevious\n\n13. How can I create SMS templates?\n* \n\nNext\n\n15. Can we get a discount?\n\nAbout SMS-Magic\n\nSMS-Magic is a proven, global messaging platform provider for popular CRM platforms, with over 2000 clients across 190 countries, including small, midsize, and enterprise accounts.\n\nBusiness Enquiries\n\nUS: 1-888-568-1315 UK: 0-808-189-1305 AUS: 1-800-823-175 Sales: sales@sms-magic.com Support: care@sms-magic.com\n\nConverse Now\n\nText Converse for Demo to USA: 36343 AUS: (61) 409564682 UK & ROW: +44 7860 017509\n\nSocial Media\n\n* \n* \n* \n* \nCopyright © 2020, Screen-Magic Mobile Media Pvt. Ltd. All Rights Reserved."
+    ]
+   }
+  ],
+  "decision_id": "decisions_8d324d41824353a5c48a31bfa8c348d0"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "TwelveLabs",
+  "website": "https://twelvelabs.io",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "TwelveLabs",
+   "website": "https://twelvelabs.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.988,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.7299832024877977
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.9637304411533929
+   }
+  },
+  "usage": {
+   "input_tokens": 5529,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.landed.jobs/companies/twelve-labs",
+    "title": "TwelveLabs careers: 10 open roles, 60% remote | landed",
+    "excerpts": [
+     "3. TwelveLabs\nTwelveLabs\nAI native\n\nTwelveLabs careers\n\nOfficial careers page: jobs.ashbyhq.com/twelve-labs ↗\n10 open roles · updated 21 Nov 2026\nPay band $137k–$250k middle half, 3 roles that list pay\nVisa sponsorship H-1B sponsor 4 H-1B approvals in FY2026 to Q3\nRemote 60% of roles 6 of the 10 newest roles\nTwelveLabs is hiring: 10 open roles as of Nov 21 (2 new this week, 3 closed). Most are in Seoul, San Francisco and London; 6 are remote. TwelveLabs is on the US H-1B sponsor register.\n\n...\n\n* Senior Staff Account Executive Remote Let landed apply\n10 free applications · no card\nOpen roles 10\nRemote 60%\nHeadcount 183\nFounded 2021\nUpdated 21 Nov 2026 H-1B sponsor Pay $137k–$250k\nTwelve Labs builds multimodal AI models that understand video across sight, sound, and motion.\nNewest roles · 10 open\nSee all\nSoftware engineering 4 Sales & business development 2 Solutions & developer relations 1 Marketing & growth 1 AI & machine learning 1\n\n...\n\n* Senior Staff Account Executive Remote\nSee which fit you 10 free applications · No card\nTwelve Labs builds multimodal AI models that understand video across sight, sound, and motion.\ntwelvelabs.io LinkedIn X\nTwelveLabs is in AI native companies API platform Generative AI\nOpen roles\n10\nFounded\n2021\nHeadcount\n183\nRemote roles\n60%\nOpen roles Remote jobs FAQ\nAt a glance\n\nTwelveLabs hiring facts\n\n* Open roles | 10\n* This week | 2 new roles, 3 roles closed.\n* 12 weeks | 18 → 10 open\n* Top cities | Seoul 5 · San Francisco 1 · London 1\n* Remote | 6 roles\n* Posted pay | $137k–$250k\n* Visa | on an official sponsor register\nThis week at TwelveLabs: 2 new roles, 3 roles closed.\n10 open\n\nOpen roles at TwelveLabs\n\nChecked on TwelveLabs’s careers page Nov 21, 2026\nTwelve Labs ML Platform Engineer (Senior/Staff-level) Twelve Labs Seoul, South Korea ML Platform Engineer (Senior/Staff-level) Seoul, South Korea Pay not posted 1d ago Twelve Labs Staff ML Research Engineer, Multimodal Structure & Marengo Twelve Labs Seoul, South Korea Staff ML Research Engineer, Multimodal Structure & Marengo Seoul, South Korea\n\n...\n\n60% of TwelveLabs’s open roles are remote. These are the remote roles open now, read from TwelveLabs’s own careers page.\nTwelve Labs ML Platform Engineer (Senior/Staff-level) Twelve Labs Seoul, South Korea ML Platform Engineer (Senior/Staff-level) Seoul, South Korea Pay not posted 1d ago Twelve Labs Staff ML Research Engineer, Multimodal Structure & Marengo Twelve Labs Seoul, South Korea Staff ML Research Engineer, Multimodal Structure & Marengo Seoul, South Korea Pay not posted 5d ago Twelve Labs Partner Operations Manager Twelve Labs Remote US Partner Operations Manager Remote US $160k–$210k 1w ago Twelve Labs Senior Staff Account Executive Twelve Labs London Senior Staff Account Executive London Pay not posted 1w ago Twelve Labs Staff Solutions Architect Twelve Labs United Kingdom Staff Solutions Architect United Kingdom Pay not posted 5w ago Twelve Labs Technical Storyteller Twelve Labs Remote US Technical Storyteller Remote US $137k–$182k 7w ago\nVisa sponsorship\n\n...\n\nFrequently asked\n\nIs TwelveLabs hiring right now?\nYes. TwelveLabs has 10 open roles live on its own careers page today, and the list above refreshes daily. Does TwelveLabs hire remote?\nAbout 6 of TwelveLabs’s 10 open roles (60%) are remote. The rest are based in its offices, including San Francisco, US. Does TwelveLabs hire freshers?\nNot right now: none of TwelveLabs’s 10 open roles is marked entry level or internship. landed checks its careers page every day and can apply the day one opens. What does TwelveLabs pay?\nAcross the TwelveLabs postings that list pay, the middle of the range runs $137k–$250k. How do I apply to TwelveLabs?\nTwelveLabs takes applications on Ashby.\n\n...\n\nAstro Mechanica Astro Mechanica 27 open roles Candid Health Candid Health 27 open roles Algolia Algolia 28 open roles Disco Disco 28 open roles Harper Harper 28 open roles Listen Labs Listen Labs 28 open roles\nCompany data updated Nov 21, 2026\nBrowse every company hiring, A to Z\n\nTwelveLabs in numbers\n\nHow many open roles does TwelveLabs have?\n\nTwelveLabs has 10 open roles as of 21 Nov 2026, read from its own careers page on Ashby. The most roles are in software engineering (4), sales & business development (2) and solutions & developer relations (1). 2 of the 10 newest roles were posted in the last 7 days. 0% of roles with a stated level are entry level."
+    ]
+   },
+   {
+    "url": "https://jobbeacon.app/companies/twelve-labs",
+    "title": "TwelveLabs jobs and hiring activity",
+    "excerpts": [
+     "JobBeacon\nJobs near me Companies Roles Log in Get started\nCompany directory\nT\nValidated hiring activity\n\nTwelveLabs jobs\n\nJobBeacon found 8 active jobs at TwelveLabs across 5 locations, based on its validated career source.\nAlert me to new TwelveLabs jobs\nActive jobs 8\nLocations 5\nLast validated November 22, 2026\nLatest active roles\n\nOpen jobs at TwelveLabs\n\n8 shown\n\nML Platform Engineer (Senior/Staff-level)\n\nSeoul, South Korea\nFirst detected by JobBeacon on November 22, 2026\nApply\n\nStaff ML Research Engineer, Multimodal Structure & Marengo\n\nSeoul, South Korea\nFirst detected by JobBeacon on November 16, 2026\nApply\n\n...\n\nTechnical Storyteller\n\nRemote US\nFirst detected by JobBeacon on October 4, 2026\nApply\n\nAbout this data\n\nJobBeacon records active roles from TwelveLabs's canonical career source. This snapshot was last validated on November 22, 2026 and contains 39 roles observed over time.\nView Ashby career source\n\nHiring locations\n\n* London\n* Remote US\n* Seoul, South Korea"
+    ]
+   },
+   {
+    "url": "https://emploive.com/jobs/9843660/senior-staff-account-executive-twelvelabs",
+    "title": "Senior Staff Account Executive at TwelveLabs | Emploive",
+    "excerpts": [
+     "Jobs Job alerts Companies\nSign in Create an alert\nEmploive › Jobs › TwelveLabs › Senior Staff Account Executive\n\nSenior Staff Account Executive\n\nTwelveLabs · London, England · Hybrid · Full-time · Staff, 8–12 years · Listed 1 week ago\nApply now\n\nAbout this role\n\nWho we are\n\nVideo is 90% of the world's data. Most of it is invisible to machines. TwelveLabs builds the intelligence layer to change that. Our multimodal AI models understand video the way humans do — across sight, sound, and motion — and power production-scale AI workloads across media, entertainment, sports, security, and government.\nWe have raised more than $210 million from NEA, Radical Ventures, Amazon, NVIDIA, Snowflake, Databricks, Index Ventures, NAVER Ventures, Korea Investment Partners, Quadrille Capital, Red Bull Ventures, and AI pioneers including Fei-Fei Li, Silvio Savarese, and Alexandr Wang.\n\n...\n\nAs an Account Executive - EMEA, you will have a pivotal role in our go-to-market strategy and revenue growth across EMEA. This role covers all industries that need video understanding, including Media & Entertainment, Defence, Public Sector, Automotive, Financial Services & Insurance (FSI) and others. The UK and EU have emerged as critical growth regions for TwelveLabs, with strong engagement from leading organizations including Sky, BBC, ITV, RedBull, Canal+, and Bertelsmann, and we are now building new commercial markets in the Middle East, Germany and France. This is a unique opportunity to shape not only the sales culture of our EMEA operations but also the way that foundation models get adopted by EMEA's leading organizations and the Media Asset Management (MAM) platforms that serve them.\n\n...\n\nIf someone contacted you about this role and you’d like to verify they’re a member of our team, please email careers@twelvelabs.io\nSalary Not listed\nLocation London, England, United Kingdom\nWork model Hybrid\nExperience Staff, 8–12 years\nRole type Full-time\nListed Nov 12, 2026\n\nGet alerts for jobs like this\n\n* Full-time job alerts at startups\n* Full-time job alerts at AI and machine learning companies\n* Startup jobs in London\n* Series B startup jobs\nEmail me similar jobs\n\nTwelveLabs\n\ntwelvelabs.io · Series B · 51–200 employees\n* AI & Machine Learning\n* Developer Tools & Infrastructure\n* Media & Entertainment\nTwelveLabs develops video-native multimodal AI models and a video intelligence platform. Its tools turn video, audio, speech, and on-screen text into searchable data for analysis, discovery, compliance, content creation, and agent workflows.\nAll 8 roles at TwelveLabs"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/ml-platform-engineer-senior-staff-level-twelvelabs-2352188",
+    "title": "ML Platform Engineer (Senior/Staff-level) at TwelveLabs · TalentApply",
+    "excerpts": [
+     "All jobs\nT\n\nML Platform Engineer (Senior/Staff-level)\n\nTwelveLabs\nSeoul, South Korea Posted Nov 20, 2026\nFull-time Hybrid\nApply on TalentApply\n\nAbout this role\n\nWho we are\n영상은 전 세계 데이터의 90%를 차지하지만, 그 대부분은 아직 기계가 이해할 수 없는 영역에 머물러 있습니다.\n트웰브랩스(TwelveLabs)는 이 문제를 해결하기 위해 기계가 영상을 이해할 수 있도록 하는 AI 인프라를 구축합니다. 사람보다 더 정교하고 깊이 있게 영상을 이해하는 AI 모델을 통해 영상 속 시·청각 정보를 종합 분석하여 미디어·엔터테인먼트, 스포츠, 보안, 공공 분야 전반의 워크플로우에 적용하고 있습니다."
+    ]
+   },
+   {
+    "url": "https://theconsensus.dev/company/twelvelabs.html",
+    "title": "\n    TwelveLabs coverage and mentions - The Consensus\n  ",
+    "excerpts": [
+     "Sponsor PlanetScale PlanetScale runs MySQL and Postgres on local NVMe for the fastest database performance available in the cloud, with built-in horizontal sharding so you never outgrow it. Learn more ↗\nThe Consensus Logo\nThe trade publication for software infrastructure.\nJoin The Consensus Weekly Sign In\nHome Exclusive Jobs Funding Feed Code Sponsor\nAll Companies\nFrom public data. Report a mistake . Updated November 20, 2026\nPrivate Series B\n\nTwelveLabs\n\nWatch\nBuilding the world's most powerful video understanding platform.\nHQ 🇺🇸 San Francisco\nFounded 2021\nWebsite twelvelabs.io\nCareers ashbyhq.com\n \nOn this page: Contributes to Job openings From their blog Mentioned on\n\nMoney and attention\n\nContributes to\n\nLast 12 months\nProject Commits\nWeaviate 1\nMost focused on Focus score\nPython 10\nSnowflake 5\nDatabricks 4\n\nJob openings\n\nSee all 5 openings\nOpen roles at TwelveLabs.\nML Platform Engineer (Senior/Staff-level) ↗ senior developer Seoul November 20, 2026\nStaff ML Research Engineer, Multimodal Structure & Marengo ↗ senior research Seoul November 16, 2026\nStaff Solutions Architect ↗ solutions senior United Kingdom October 15, 2026\nSenior Backend Engineer, Forge ↗ senior developer Seoul October 15, 2026\nSenior Frontend Engineer, Forge ↗ senior developer Seoul October 15, 2026\n\nFrom their blog"
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/twelve-labs",
+    "title": "Twelve Labs jobs — 8 open roles",
+    "excerpts": [
+     "Home / Companies / Twelve Labs\nTL\nEmployer\n\nJobs at Twelve Labs\n\nSoftware and data 8 open roles board last read November 22, 2026\n* \n\nML Platform Engineer (Senior/Staff-level)\n\njobs.ashbyhq.com Remote · Seoul, South Korea 2 days ago\n* \n\nStaff ML Research Engineer, Multimodal Structure & Marengo\n\njobs.ashbyhq.com Remote · Seoul, South Korea 6 days ago\n* \n\nPartner Operations Manager\n\njobs.ashbyhq.com Remote US $160,000–$210,000 8 days ago\n* \n\nTechnical Storyteller"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/twelve-labs/",
+    "title": "Twelve Labs Careers: 8 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Jobs at Twelve Labs\n\nTwelve Labs has 8 open roles right now, 3 of them remote. Most are in Engineering, Sales & Business Development and Operations. Every role here is read from Twelve Labs’s own careers page and was checked on Nov 22.\nFollow Twelve Labs Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Twelve Labs publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby). Every job below opens its posting there; you apply on that site.\nOpen roles 8\nRemote 3\nThis week · steady +2 / −4\n✓ Few old postings 0% open 90 days or more What the marks mean\nJobs 8 Tech stack Locations Similar companies Closed 8\n\n...\n\nQuestions about jobs at Twelve Labs\n\nHow many jobs at Twelve Labs are open right now? There are 8 open jobs at Twelve Labs on Jobs Every Hour as of Nov 22, 2026. 2 of them were posted in the last seven days. The list is rebuilt every hour from the employers' own careers pages.\nIs Twelve Labs hiring right now? Yes: 8 open jobs on its own careers page as of Nov 22, 2026; 2 were added in the last seven days and 4 closed. We re-read the page every hour.\nWhere are Twelve Labs's jobs located? Asia-Pacific (4), South Korea (4), United States (2), United Kingdom (2), Europe (2), London (1); 3 of its open roles are remote.\nWhere is the official Twelve Labs careers page? Twelve Labs publishes its jobs on jobs.ashbyhq.com, through the hiring system Ashby. The 8 roles listed here were read from there, and “Apply on company site” on each job opens that posting. Jobs Every Hour lists the jobs and takes no applications itself.\nHow do I know a job offer from Twelve Labs is real? Check that the role is on jobs.ashbyhq.com, where Twelve Labs publishes its openings, and apply only there. A recruiter who writes from an unrelated address, moves the talk to a messenger at once or asks for money or documents before a contract is a warning sign; the job offer safety page lists the checks.\nAre there remote jobs at Twelve Labs? 3 of the 8 open jobs at Twelve Labs (38%) are listed as remote. Remote roles are often limited to certain countries or time zones, so check the location line of each job.\nHow do I apply for jobs at Twelve Labs? Open a job and press “Apply on company site”. You go straight to the employer's own careers page and apply there. Jobs Every Hour needs no account and charges nothing for applying."
+    ]
+   },
+   {
+    "url": "https://babblinglabs.com/companies/twelvelabs",
+    "title": "Twelve Labs jobs — 9 open roles and who to contact | Babbling Labs",
+    "excerpts": [
+     "* Senior Frontend Engineer, Forge · Seoul, South Korea\n* Senior Backend Engineer, Forge · Seoul, South Korea\n* Senior Platform Engineer · Seoul, South Korea\n\nResearch Science (1)\n\n* Staff ML Research Engineer, Multimodal Structure & Marengo · Seoul, South Korea\n\nFinance (1)\n\n* Business Systems & Analytics Lead · San Francisco\n\nPartnerships (1)\n\n* Partner Operations Manager · Remote US\n\nMarketing (1)\n\n* Technical Storyteller · Remote US\n\nSales (1)\n\n* Senior Staff Account Executive · London\n\nField Engineering (1)\n\n* Staff Solutions Architect · United Kingdom\n\nHow to reach the hiring team at Twelve Labs"
+    ]
+   },
+   {
+    "url": "https://www.choppingblock.ai/jobs/ml-platform-engineer-senior-staff-level-at-twelvelabs",
+    "title": "https://www.choppingblock.ai/jobs/ml-platform-engineer-senior-staff-level-at-twelvelabs",
+    "excerpts": [
+     "Jobs Companies\nSalaries\nMarket Hire\nBlog\nHire talent Join the community\nAll AI jobs\n\nML Platform Engineer (Senior/Staff-level)\n\nTwelveLabs\n* AI\n* Hybrid\n* Full-time\nPay\nNot stated by TwelveLabs\nLocation\nSeoul, South Korea\nPosted on\n20 November 2026\nApply now\n* Job description\n* What you would do\n* What they ask for\n\nWho we are\n\n영상은 전 세계 데이터의 90%를 차지하지만, 그 대부분은 아직 기계가 이해할 수 없는 영역에 머물러 있습니다.\n트웰브랩스(TwelveLabs)는 이 문제를 해결하기 위해 기계가 영상을 이해할 수 있도록 하는 AI 인프라를 구축합니다. 사람보다 더 정교하고 깊이 있게 영상을 이해하는 AI 모델을 통해 영상 속 시·청각 정보를 종합 분석하여 미디어·엔터테인먼트, 스포츠, 보안, 공공 분야 전반의 워크플로우에 적용하고 있습니다.\n\n...\n\nAbout the Role\n\nTwelveLabs의 AI 플랫폼을 뒷받침하는 시스템을 구축하고 운영할 ML Platform Engineer 를 찾고 있습니다. 특히 ML Platform 에 대한 강한 관점과 경험을 가진 분을 기대합니다.\n이 포지션은 매우 높은 수준의 Hands-on Engineering을 요구합니다. ML Ops, 플랫폼 인프라, 백엔드 시스템, Reliability Engineering 전반을 다루며, 실제 Production 시스템에 대해 상당한 수준의 Ownership을 갖게 됩니다.\n서로 다른 엔지니어링 영역의 경계가 명확하지 않은 상황에서도 문제를 해결할 수 있어야 합니다. Production 장애가 발생했을 때 단순히 \"담당 팀\"에 문제를 전달하는 것이 아니라, 직접 문제를 조사하고 기존 가정을 검증하며 시스템 전반을 추적해 근본 원인을 찾고, 해결이 Production에 반영될 때까지 주도적으로 문제를 해결합니다.\n또한 엔지니어들이 빠르게 개발하고 배포할 수 있도록 인프라와 내부 플랫폼을 설계하고 구축하는 동시에, Production 시스템의 Reliability, Observability, Performance 및 Operational Maturity를 지속적으로 개선합니다.\n\n...\n\nIn this role, you will\n\n* TwelveLabs의 다양한 AI 모델과 제품을 지원하는 확장 가능한 인프라 및 내부 플랫폼 설계·구축·운영\n* Incident Response부터 Root Cause Analysis 및 장기적인 개선까지 Production 시스템의 Reliability와 운영 상태에 대한 Ownership\n* 빠르고 안전한 배포를 위한 CI/CD 구축 및 원활한 운영을 위한 Observability 시스템 개선\n* Terraform 등의 도구를 활용한 확장 가능한 CI/CD Pipeline 및 Infrastructure Automation 구축\n* Production 시스템의 Reliability, Performance, Scalability 및 Cost Efficiency 개선\n\n...\n\nPreferred Qualifications\n\n* ML Ops, Infrastructure, ML Platform Engineering, DevOps 또는 유사한 Engineering Role 에서 8년 이상의 경력\n* 여러 Engineering 팀이 사용하는 Developer Platform 또는 Infrastructure Platform 구축 경험\n* High Availability가 요구되는 B2B SaaS 제품을 대규모로 운영한 경험\n* 높은 수준의 Security 및 Compliance 요구사항을 고려한 시스템 설계 경험\n* Backend Service Development 및 Distributed Systems 경험"
+    ]
+   },
+   {
+    "url": "https://attentionhead.ai/companies/twelvelabs",
+    "title": "TwelveLabs jobs: 1 open role | Attention Head",
+    "excerpts": [
+     "Companies › TwelveLabs\n\nTwelveLabs\n\ntwelvelabs.io · Hiring for AI roles\nTrack TwelveLabs 1 new this week TwelveLabs's new roles by email, the morning after we find them . Tracked companies come first in your alert email, with how their hiring moved that week. Narrow it, or keep every role.\nLocation Anywhere South Korea Remote Any Remote only Work area Any Research Level Any Staff and principal\nEmail address How often Daily Weekly\nTrack TwelveLabs We email a link to confirm it.\nLeave this empty\nOpen roles\n1\nAI roles\n1\nNew in 7 days\n1\nClosed in 7 days\n1\nLast verified\n5 h ago\n\nUS Visa filings\n\nLabor Condition Applications TwelveLabs filed with the US Department of Labor for H-1B, H-1B1 and E-3 workers, certified, for computer, data and engineering roles. They're what it applied for, not visas granted, and not a promise for any role: a posting says whether it sponsors. How these are counted .\n\n...\n\nAI work areas\n\nTrains models GPU & kernels\nRead from 3 AI roles open now or closed in the last 90 days, 3 naming a work area: 2 name training work (pre-training, post-training, GPU kernels) and 3 name building on models (agents, retrieval).\nWhat TwelveLabs' AI roles ask for: how many of its 1 open AI roles name each work area, and (+/−) how many naming it were opened and closed in the last 90 days. Read from the postings' text: what they mention, not everything the team does.\nWork area\nInference & serving 1/1 +2 −2 Model evaluation 1/1 +2 −1 Agents 1/1 +2 −2 GPU & kernels 1/1 +2 −1 Multimodal & vision 1/1 +2 −2\n\nOpen roles (AI roles only)\n\n* Staff ML Research Engineer, Multimodal Structure & Marengo\nSeoul, South Korea\n2 days ago\nIs a model wrong or missing? What's wrong? A model TwelveLabs publishes is missing Something else Details, if you like Leave this empty Send report\n\nWhere this data comes from\n\nJobs come from TwelveLabs' ashby job board, found in JobAware's board census.\nHow we found the job board\n* 2 of 11 listed roles are AI roles (18%); 0 AI self-descriptions in postings\nattention head AI jobs\nEvery AI role, read from the employer's own job board. Applications go to the employer. Run by JobAware .\nThe weekly email\nNew AI roles from employers' own job boards, every Monday. One email a week; unsubscribe in one click.\nEmail address Get it weekly\nLeave this empty\n\nAttention Head AI jobs\n\nJobs AI Index Browse Models Papers Insights\n\nHow it works\n\nMethodology Resume Workshop Status Privacy Sponsored boxes Job alerts Saved jobs\n\nAlso from JobAware"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b7c9e791642bf2c8102c2d030a304ad4"
+ }
+}

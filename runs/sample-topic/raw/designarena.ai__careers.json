@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Design Arena",
+  "website": "https://designarena.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Design Arena",
+   "website": "https://designarena.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:33-05:00",
+ "http_status": 200,
+ "latency_s": 0.533,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.10324434242644066
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.1653523764279694
+   }
+  },
+  "usage": {
+   "input_tokens": 2812,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.designarena.ai/careers",
+    "title": "Careers | DesignArena",
+    "excerpts": [
+     "New project\nSearch\nLibrary\nLeaderboards\nModels\nBlog\nMethodology\nDesignArena by Intelligence\nLeaderboards Models Blog Methodology\nen\n\nJoin Intelligence\n\nHelp define what AI becomes good at. We're building the benchmarks and arenas that shape the future of design and intelligence.\nHow we hire\nDesignArena\nThe largest crowdsourced benchmark for AI-generated design.\n© 2026 DesignArena by Intelligence\n  \n* Privacy Policy\n* Terms of Use\n* Cookie settings\nDrop to attach to your message"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/design-arena-ai",
+    "title": "Intelligence (Design Arena) | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nIntelligence (Design Arena)’s cover photo\n\nIntelligence (Design Arena)\n\nSoftware Development\n\nSan Francisco, California 5,461 followers\n\nLargest crowdsourced benchmark for AI-generated visuals. Built by Intelligence.ai\n\nFollow\n* View all 11 employees\n\n...\n\nWe bridge the gap between AI capabilities and real-world design quality by using live user feedback to drive measurable improvements in aesthetics, usability, and creativity.\n\n...\n\nFlash V2 sits on Intelligence (Design Arena) 's Pareto frontier for preference versus speed, and nothing on their board generates faster.\nIntelligence (Design Arena)\n5,461 followers\n1w\nBREAKING: Recraft V4.1 Flash V2 by Recraft has redefined the Preference vs Speed Pareto frontier on Image arena with an average of just 1.5s per generation."
+    ]
+   },
+   {
+    "url": "https://jobs.a16z.com/jobs/lmarena",
+    "title": "Careers at Arena - a16z Jobs - Andreessen Horowitz",
+    "excerpts": [
+     "Sign in\nPortfolio Team Focus Areas Content Programs Company\nTwitter Linkedin Facebook Instagram Youtube Substack\nCompanies › Arena\nArena\n\nCareers at Arena\n\nSeries B 11–50 employees Infra San Francisco, United States\nLMArena offers a platform for users to access and compare different AI models, utilizing community voting to evaluate their performance. The platform integrates user feedback and real-world data to improve the assessment of AI technologies and promote transparency.\narena.ai ↗ X ↗ LinkedIn ↗ GitHub ↗\n\nFilter jobs by role and more\n\nRoles\nSearch roles\nLocation\nSearch locations\nInternships only\nRemote options\nAll jobs\nSalary\nAny\nPosted\nAnytime\n21 jobs\nArena\n\nMachine Learning Engineer\n\nSF Bay Area, Bay Area, California, United States · Posted 5 days ago\nInfra · Series B · 11–50 employees\nApply\nInterested\nArena\nArena\n\nStaff Software Engineer - Cloud Infrastructure"
+    ]
+   },
+   {
+    "url": "https://www.fundedstartupsdaily.com/company/design-arena/",
+    "title": "Design Arena raises $7.9M Seed - Grace Li, round details and contact",
+    "excerpts": [
+     "FundedStartupsDaily / AI & Machine Learning / Design Arena\n\nDesign Arena raises $7.9M\n\nDesign Arena announced a Seed round of $7.9M on 5 August 2026.The company operates in AI & Machine Learning and is based in United States. It was founded by Grace Li, Co-Founder & CEO.\nRaised\n$7.9M\nStage\nSeed\nIndustry\nAI & Machine Learning\nCountry\nUnited States\n\nFounder\n\nGrace Li\nCo-Founder & CEO, Design Arena\n\n...\n\n* - Li built Design Arena as a crowdsourced benchmarking platform that scores AI-generated visual design through human evaluation.\n* - Design Arena raised a $7.9 million seed round led by Index Ventures to grow its design benchmarking ecosystem for AI models.\n\nSignals\n\nSeed YC Backed AI-Native Product Launch B2B\n\nRound details\n\nCompany: Design Arena\nDomain: designarena.ai\nAmount: $7.9M\nStage: Seed\nIndustry: AI & Machine Learning\nCountry: United States\nAnnounced: 5 August 2026"
+    ]
+   },
+   {
+    "url": "https://nextplay.so/jobs/49aedbfe-6243-4e6c-8b68-bcce7c65b958",
+    "title": "Machine Learning Scientist - ML Research at arena | Next Play",
+    "excerpts": [
+     "There are currently no job opportunities available. Please check back later.\n\nMachine Learning Scientist - ML Research\n\narena\n\nMachine Learning Scientist - ML Research\n\narena\nSF Bay Area Other Full-time Seed\nAbout the role\nAbout Arena Intelligence Arena is the platform for evaluating how AI models perform in the real world.\n\n...\n\nYour work will contribute to the scientific foundations of understanding AI at scale. This role is deeply interdisciplinary. You’ll work closely with engineers, product teams, marketing and the broader research community to develop\n\n...\n\nYour work will inform both the public leaderboard and the tools we provide to model developers. If you’re excited by open-ended questions, rigorous evaluation, and research that’s grounded in real-world impact, you’ll find a meaningful home here.\n\n...\n\nDevelop new metrics, methodologies, and evaluation protocols that go beyond traditional benchmarks\nAnalyze large-scale human voting and interaction data to uncover insights into model performance and user preferences"
+    ]
+   },
+   {
+    "url": "https://nextplay.so/jobs/30460a7e-7e25-4d13-89a2-ce801e37eabb",
+    "title": "Software Engineer - Marketing & Web at arena | Next Play",
+    "excerpts": [
+     "We're building a company where thoughtful, curious people from all backgrounds can do their best work together, in an office culture that radiates excellence, energy, and focus.\nAbout the Role We're looking for a frontend-specialized Software Engineer to own Arena's public web surfaces: the blog, marketing pages, and the leaderboard UI that millions of people use to judge how AI models perform. You'll Own the Arena blog end-to-end\nBuild and maintain marketing pages (product, features, resources, careers, campaign pages) in the same design system as the product\nImprove the public leaderboard frontend: tables, charts, filters, and the UX that makes evaluation data accessible\n\n...\n\nYou can describe a page or surface you owned, what happened after launch, and what you changed\nGenuine curiosity about AI evaluation and Arena's mission."
+    ]
+   },
+   {
+    "url": "https://opening.live/companies/arena",
+    "title": "https://opening.live/companies/arena",
+    "excerpts": [
+     "opening . live\nHackathons\nHome / Arena jobs\n\nArena Jobs & Careers\n\nArena has 21 open roles as of November 23, 2026, 0 posted in the last 7 days. Hiring is spread across AI & ML (4), Engineering (4), Security & IT (4), Marketing (2), People & HR (2), Sales (2), Other (1), Design (1), Data & Analytics (1) and a median posted base pay of $250k.\nopening.live Research · Updated November 23, 2026 · Synced from career pages every 10 minutes\nKey takeaways\n* 21 open roles, 0 posted in the last 7 days.\n* Hiring most in AI & ML (4), Engineering (4), Security & IT (4).\n* 0% are remote; top locations: SF Bay Area.\n* Median posted base pay is $250k (6 listings publish salary).\nOpen roles 21\n\n...\n\nArena has 21 open roles as of November 23, 2026, and 0 were posted in the last 7 days.\n\nWhich teams are hiring at Arena?"
+    ]
+   },
+   {
+    "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-machine-learning-engineer-ai-ml-data-scientist-adem/47263/96174877760",
+    "title": "Principal Machine Learning Engineer (AI-ML Data Scientist - ADEM) at Palo Alto Networks",
+    "excerpts": [
+     "If you receive an email from someone who does not have a @paloaltonetworks.com email address, please do not respond or engage.\nJob Details\n\nRevolutionizing protection.\n\nDefine what’s next in cybersecurity.\n\nPrincipal Machine Learning Engineer (AI-ML Data Scientist - ADEM)\n\nSanta Clara, California, United States of America Product Engineering Ref ID: JR-017568\nApply Save Job\nCurrent Employees, apply here\nOur Mission\n\n...\n\nThis model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes.\nJob Summary\n\nYour Career\n\nPalo Alto Networks' ADEM group is seeking an accomplished Principal AI-ML / Data Scientist to serve as a principal technical anchor for our next-generation AIOps platform. In this role, you will bridge the gap between advanced AI research and production-grade backend software engineering, turning massive system telemetry into autonomous, self-healing capabilities.\nYou will lead the technical design of intelligent, agentic workflows while simultaneously playing a pivotal role in our core backend rearchitecture."
+    ]
+   },
+   {
+    "url": "https://babblinglabs.com/companies/arenaai",
+    "title": "Arena jobs — 21 open roles and who to contact | Babbling Labs",
+    "excerpts": [
+     "Babbling Labs › Companies › Arena\n\nArena jobs\n\nCreated by researchers from UC Berkeley, LMArena is an open platform where everyone can easily access, explore, and interact with the world’s leading AI models.\nBased in San Francisco, California. 21 open roles, checked Nov 23, 2026.\nFor each role, see who to message at Arena: the hiring manager, a teammate and the recruiter, with a LinkedIn note ready to send — 132 suggested contacts across these roles.\n\nOpen roles at Arena\n\nEngineering (11)\n\n* Machine Learning Engineer · SF Bay Area\n* Staff Software Engineer - Cloud Infrastructure · SF Bay Area\n* Software Engineer - Staff Cloud Security Engineer · SF Bay Area\n* Software Engineer - Platform · SF Bay Area\n* Software Engineer - Full Stack · SF Bay Area\n* Applied AI Engineer · SF Bay Area\n* Software Engineer - Marketing & Web · SF Bay Area\n* Product Solutions Engineer · SF Bay Area"
+    ]
+   },
+   {
+    "url": "https://arena.ai/careers",
+    "title": "Arena | Benchmark & Compare the Best AI Models",
+    "excerpts": [
+     "Our core thesis is simple: to align AI with human value, we must directly measure its impact on people in the real world.\nView open roles\nThe Arena office environment\n\nOur Story\n\n...\n\nIn every decision, we weigh tradeoffs, assess risk, and choose the path that maximizes the probability that Arena succeeds. We set aside our emotions and make tough decisions in order to maximize P(Win). “Maximize P(Win)” frees us from constraints and clarifies that we must put Arena first.\n\nOwn the Outcome\n\nWe own results end to end — not just our individual slice of the work. When problems arise and we have the means to act, we do so without waiting for permission or assignment.\n\n...\n\nFeatured Roles\n\n* Software Engineer - Product Security Security SF Bay Area Full-Time\n* Software Engineer - Data Infrastructure Engineering SF Bay Area Full-Time\n* Software Engineer - Full Stack Engineering SF Bay Area Full-Time\n* Product Solutions Engineer Engineering SF Bay Area Full-Time\n* Applied AI Engineer Engineering SF Bay Area Full-Time"
+    ]
+   }
+  ],
+  "decision_id": "decisions_6c46de7a12aeb0e3498479b3d0d52b2f"
+ }
+}

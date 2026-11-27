@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Maximum",
+  "website": "https://maximum.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Maximum",
+   "website": "https://maximum.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.55,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9617669669557947,
+     "canada": 0.00030458954342106555,
+     "united_kingdom": 0.0001773524981615888,
+     "germany": 0.00011993194052694554,
+     "france": 0.00011697587493777731,
+     "netherlands": 0.004749201027838831,
+     "israel": 0.00032059476093792855,
+     "india": 0.0001672106920891143,
+     "australia": 0.00013009149748406193,
+     "singapore": 0.00019950292077551405,
+     "other": 0.023362435200208087,
+     "unknown": 0.008585147087824553
+    },
+    "confidence": 0.9582912366790487
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9404943570097165,
+     "51_200": 0.017754229569171758,
+     "201_1000": 0.0007498720990981446,
+     "1001_plus": 0.00040574812405746986,
+     "unknown": 0.04059579319795619
+    },
+    "confidence": 0.9256179462621456
+   }
+  },
+  "usage": {
+   "input_tokens": 2800,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/maximum",
+    "title": "Maximum | LinkedIn",
+    "excerpts": [
+     "Miami, Florida 720 followers\n\nPowerful infrastructure to transform the banking system.\n\nFollow\n* View all 11 employees\n* Report this company\n\nAbout us\n\nMaximum is an AI-native operating system for banks. The Maximum platform leverages AI at its core, providing an environment for banks to build and deploy custom agents to automate complex operational workflows, gain real-time visibility into customer activity, and deliver innovative financial products to drive growth for the bank. Maximum unlocks the ambition of banking leaders, delivering a comprehensive platform purpose-built to power banking for the next century.\nWebsite http://www.maximum.com\nExternal link for Maximum\nIndustry Technology, Information and Internet\nCompany size 11-50 employees\nHeadquarters Miami, Florida\nType Privately Held\nFounded 2026"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/maximum-employerbranding",
+    "title": "Maximum | LinkedIn",
+    "excerpts": [
+     "LinkedIn\n* Top Content\n* People\n* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nMaximum’s cover photo\n\nMaximum\n\nAdvertising Services\n\nFollow\n* View all 39 employees\n* Report this company\n\nAbout us\n\nMaximum was more than a business — it was a shared journey of creativity, resilience, and collaboration. From our beginnings in the Netherlands in 1999 to our final chapter in 2025, we worked alongside incredible clients and colleagues to shape ideas, build brands, and make meaningful change.\n\n...\n\nCompany size 51-200 employees\nHeadquarters Shanghai\nType Privately Held\nFounded 1999\n\nLocations\n\n* Primary\nUnit 2501\n388 Madang Road\nShanghai, 200025, CN\nGet directions\n* 15/F Soundwill Plaza II - Midtown,\n1-29 Tang Lung Street, Causeway Bay, Hong Kong\nHong Kong, HK\nGet directions\n* 6A Shenton Way, #04-09, OUE Downtown Gallery"
+    ]
+   },
+   {
+    "url": "http://www.maximum.com/",
+    "title": "Powerful infrastructure to transform the banking system.",
+    "excerpts": [
+     "American Banker Maximum Raises $30 Million to Build the AI-Native Operating System for Banks → ×\nMaximum\nLog in Request access\n\nPowerful infrastructure to transform the\n\nbanking system.\nExplore more ↓\nRequest access\nAn animated diagram illustrates Maximum's AI layer embedded across eight platform categories: Core Banking, Payments, Cards, Risk & Ops, Digital, Developer, Lending, and Wealth.\nOperating system\n\nAI-native technology for banks.\n\nAn intelligent bank operating system delivering real-time visibility, continuous monitoring and predictive reasoning for forward-thinking institutions.\nAutonomous banking\n\nPowered\n\nby agents.\nA secure environment for banks to build and deploy custom agents, automate complex operational workflows and deliver innovative financial products.\n\n...\n\nThe intelligent system built for the next century of banking.\n\nRequest access\nUnited States\nMiami New York Toronto\n\nCompany\n\nHome Newsroom Careers LinkedIn (opens in new window)\n\nLegal"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20261015654863/en/Emprise-Bank-Selects-Maximum-to-Power-Its-Next-Generation-of-Banking-Infrastructure",
+    "title": "Emprise Bank Selects Maximum to Power Its Next Generation of Banking Infrastructure",
+    "excerpts": [
+     "Oct 15, 2026 9:00 AM Eastern Daylight Time\n\nEmprise Bank Selects Maximum to Power Its Next Generation of Banking Infrastructure\n\nShare\nWICHITA, Kan.--( BUSINESS WIRE )-- Emprise Bank has announced a design partnership with Maximum, an AI-native banking infrastructure company, to transform its core banking system.\nMaximum will deliver the first AI-native operating system purpose-built for traditional banks, providing them with the speed and agility they need to deliver best-in-class customer experiences. This investment will fundamentally alter Emprise’s economics and enable it to scale its customer count by 10 times in the next 24 months while improving efficiency margins.\n\n...\n\nBased in Wichita, Kansas, Emprise Bank is FDIC insured with total assets exceeding $2.8 billion and approximately 450 employees.\nAbout Maximum\nMaximum is an AI-native operating system for banks."
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/maximum?autoPng=1&chart=global-footprint",
+    "title": "Maximum — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "COMPANY PROFILE\n\nMaximum\n\nRequest full access →\nAI-native operating system for modernizing banks.\nMiami, United States Founded 2025 Fintech\n\nAbout Maximum\n\nMaximum is a Miami AI-native operating system for banks founded by three-time fintech entrepreneur Randy Fernando (previously Vault, sold to Acorns, and Power Finance, sold to Marqeta).\n\n...\n\nSources: American Banker 3 Aug 2026; GlobeNewswire 3 Aug 2026; PYMNTS; maximum.com.\nMore Less + Source: Dealroom company data\n\n...\n\nCompany identity and context are open; selected comparison metrics preview what is available on the platform.\n* Company | Headquarters | Status | Employees | Total funding | Valuation\n\n...\n\nGlobal footprint\n\nWorkforce and web traffic by country\nWorkforce by country\n🇺🇸 United States · Miami HQ\n🔒 Book a demo for the full country breakdown →\n\nSee Maximum’s full profile on Dealroom"
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/maximum-8c88",
+    "title": "Maximum - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "View 1 round ## Details\nLegal Name Maximum Employment Marketing Group Ltd. Operating Status Active Company Type For-profit\nAbout the Company\nMaximum is an employer branding and recruitment communications company that provides employer branding, career websites, recruitment campaigns, and internal communications services. The company offers employee value proposition (EVP) development and strategic recruitment marketing communications.\n\n...\n\n784 Number of Organizations  • $520.9M Total Funding Amount  • 1,162 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is Maximum 's headquarters? Maximum is located in Shanghai , Shanghai , China . Who invested in Maximum ? Maximum has 5 investors including Plug and Play and CRV . When was the last funding round for Maximum ? Maximum closed its last funding round on obfuscated"
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/maximum_3",
+    "title": "Maximum company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "AI-native operating system for modernizing banks.\nHQ location\nMiami, United States\nWebsite\nmaximum.com\nLaunch date\n2025\nEnterprise value\n$120—180m\nhttps://www.linkedin.com/company/maximum/\n\n...\n\nThe platform is designed to replace fragmented, decades-old core banking infrastructure with a real-time, AI-first stack so banks can build and deploy custom agents — for example an OFAC/SAR\n\n...\n\nMaximum targets banks of all sizes and works with operators who helped build Fernando's earlier companies. Emerging from stealth in August 2026, Maximum raised a $30 million seed led by CRV, with Pear VC, Restive, Plug and Play Ventures, Anthemis and others, to accelerate product development, expand engineering and operations, and support bank implementations. Sources: American Banker 3 Aug 2026; GlobeNewswire 3 Aug 2026; PYMNTS; maximum.com.\nHeadcount\nThis is a premium feature"
+    ]
+   },
+   {
+    "url": "https://www.ai-market-watch.com/company/maximum",
+    "title": "Maximum - AI Startup Profile | AI Market Watch",
+    "excerpts": [
+     "Maximum is building an AI-native operating system for banks to replace legacy core banking infrastructure with a real-time, agentic AI platform. Maximum was founded in 2026. The company is led by Randy Fernando. Based in Miami, Florida, United States. Team size: 11-50. Total funding raised: $30M. Latest round: Seed. Key investors include CRV, Pear VC, Restive, Plug and Play Ventures, Anthemis Group.\nFounded 2026\nHeadquarters Miami, Florida, United States\nTeam size 11-50\nTotal funding $30M\n\nValue proposition\n\nAn AI-native operating system for banks that replaces fragmented, decades-old legacy core infrastructure with a real-time platform where AI is embedded at the foundational level, enabling banks to build and deploy custom AI agents to automate complex operational workflows, gain real-time visibility, and deliver innovative financial products."
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/maximum-miami-fl-us",
+    "title": "Maximum",
+    "excerpts": [
+     "UpdatedOct 30, 2026\n<Maximum logo>\n\nMaximum\n\nMaximum is an AI-native operating system for banks.\n* Founded\n* 2026\n* HQ\n* Miami, FL, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=518ff098beeb)United States\nwebsite linkedin twitter\nMaximum is an AI-native operating system for banks built on foundational AI. It replaces fragmented, decades-old banking infrastructure. Its platform lets banks build and deploy custom agents that automate complex workflows, show customer activity in real time, and support new financial products.\nMaximum targets banks with a real-time platform whose operating system has AI at its foundation and replaces fragmented, decades-old banking infrastructure.\n\nSimilar Companies\n\n...\n\n* Ownership\n* Venture-backed\n* Technology\n* AI Agent\n* Model\n* AI Platform\n* Customer\n* Banks\n* Tags\n* Banking\n* Core Banking\n* Headquarters\n* Miami, Florida, United States"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/maximum-games",
+    "title": "Maximum Games | LinkedIn",
+    "excerpts": [
+     "Walnut Creek, CA 7,304 followers\n\nFollow\n* View all 24 employees\n* Report this company\n\nAbout us\n\nMaximum Games is one of the fastest growing top 20 video game publishers in the world. As a global full-service publisher, we handle all levels of video game publishing across every genre and major platform.\n\n...\n\nThe Modus label leverages our global resources and expertise to ensure each title is critically and commercially successful.\nWebsite http://www.maximumgames.com\nExternal link for Maximum Games\nIndustry Computer Games\nCompany size 51-200 employees\nHeadquarters Walnut Creek, CA\nType Privately Held\nFounded 2009\nSpecialties Video Games, PC Games, Console Games, Publishing, Distribution, Publishing, Marketing, and Mobile Games\n\nLocations\n\n* Primary\n590 Ygnacio Valley Rd.\nSte. 220\nWalnut Creek, CA 94596, US\nGet directions\n* Stocks Bridge Way\nSt. Ives, England PE27 5JL, GB"
+    ]
+   }
+  ],
+  "decision_id": "decisions_fe8239ef2a8c2d83f4e785e3684f8501"
+ }
+}

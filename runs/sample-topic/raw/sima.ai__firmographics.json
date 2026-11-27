@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SiMa.ai",
+  "website": "https://sima.ai",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SiMa.ai",
+   "website": "https://sima.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.52,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9987205652408109,
+     "canada": 0.0001213511335990568,
+     "united_kingdom": 4.500834473554305e-05,
+     "germany": 0.0005890167063632297,
+     "france": 1.4541575590070317e-05,
+     "netherlands": 1.720217607487762e-05,
+     "israel": 7.030559254328709e-05,
+     "india": 8.448949862247188e-05,
+     "australia": 1.334679802339137e-05,
+     "singapore": 1.665619383878507e-05,
+     "other": 0.00018610633824763578,
+     "unknown": 0.0001214104015507967
+    },
+    "confidence": 0.9986042529899755
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0008807630781292356,
+     "51_200": 0.05683928667443324,
+     "201_1000": 0.8646849358853397,
+     "1001_plus": 0.0011947618870104526,
+     "unknown": 0.07640025247508729
+    },
+    "confidence": 0.8308561698566747
+   }
+  },
+  "usage": {
+   "input_tokens": 3056,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://sima.ai/our-family",
+    "title": "Our Story - SiMa",
+    "excerpts": [
+     "About Us | Our Story\n\nOur Story\n\nSiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency, and ease of use to Physical AI applications. Focused on scaling Physical AI across robotics, automotive, industrial automation, aerospace & defense, smart vision, and healthcare, SiMa.ai is led by seasoned technologists and backed by top-tier investors. Headquartered in San Jose, California.\nUnited States\nSiMa Technologies, Inc.  333 W. San Carlos St. Suite 1100  San Jose, CA 95110\nGermany\nSiMa Technologies 70184 Stuttgart Germany\nIndia\nSiMa.ai India Private Limited Bagmane Tech Park, Unit 02 2nd Floor, B Wing, Laurel Building CV Raman Nagar Bengaluru – 560093 Karnataka, India\nKorea\nS-06, 4F, Haesung Building 504 Teheran-ro, Gangnam-gu Seoul, Korea\nJapan\nLevel 20, Marunouchi Trust Tower – Main 1-8-3 Marunouchi, Chiyoda-ku Tokyo 100-0005 Japan\nPoland"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/sima-ai",
+    "title": "SiMa.ai — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "The company's product is built on its own MLSoC (Machine Learning System on Chip) silicon, a type of computer chip designed specifically for machine learning tasks.\n\n...\n\nThis can reduce latency and increase speed.\nSiMa.ai's business model is based on selling its MLSoC silicon and providing access to its no-code ML development platform. The company serves a wide range of clients, from individual developers to businesses looking to incorporate ML into their operations.\n\n...\n\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 235\nOpen positions 11\nDealroom signal 84.4 /100\n\n...\n\nLinks Website LinkedIn X\nLocal ecosystem ↗\nValuation $1–2.5B Last recorded · 2026\nRevenue $1–10M Latest reported FY\nHeadcount 100–500 Current team size"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/sima-ai",
+    "title": "SiMa.ai | LinkedIn",
+    "excerpts": [
+     "* Learning\n* Jobs\n* Games\n* Get the app\nSign in Join now \nSiMa.ai’s cover photo\n\nSiMa.ai\n\nSoftware Development\n\nSan Jose, California 27,695 followers\n\nScaling Physical AI\n\nSee jobs Follow\n* View all 251 employees\n* Report this company\n* Overview\n* Jobs\n\nAbout us\n\nSiMa.ai is a leader in Physical AI, delivering a purpose-built, software-centric platform that brings best-in-class performance, power efficiency, and ease of use to Physical AI applications. The company is focused on scaling Physical AI across robotics, automotive, drones, industrial automation, aerospace and defense, smart vision, and healthcare. Learn more at www.sima.ai.\nWebsite https://sima.ai\nExternal link for SiMa.ai\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters San Jose, California\nType Privately Held"
+    ]
+   },
+   {
+    "url": "https://sima.ai/",
+    "title": "Home – SiMa.ai: Scaling Physical AI",
+    "excerpts": [
+     "SiMa.ai Builds on Its Industry-First Agentic Palette Software Suite Press release Palette 3.0 Webinar Registration\nSiMa.ai\n* Markets\nMarkets\n* Drones\n* Robotics\n* Automotive\n* Smart Vision\n* Industrial\n* Government\n* Healthcare\nFeatured Capability\nConversational AI\nNatural, Multimodal interaction running fully on-device\nLearn more\n* Products\nSoftware\n* Palette\nHardware\n\n...\n\n* Buy\nAsk Palette Software Suite to build any Physical AI app\nBuild Physical AI in days/hours, not months\n\nScaling\n\nPhysical AI.\nCo-optimized platform, purpose built for complex physical AI applications. Any input.10X the performance per watt. Pushbutton experience.\nPalette Software Suite — Agentic Environment for Physical AI.\n\nAccelerate application development and deployment.\n\nHardware and software that accelerates physical AI application development and deployment."
+    ]
+   },
+   {
+    "url": "https://sima.ai/press-release/sima-ai-reaches-1-45b-valuation-with-500-million-in-total-funding-to-scale-physical-ai-in-humanoids-automotive-and-drones",
+    "title": "SiMa.ai Reaches $1.45B Valuation with $500 Million in Total Funding to Scale Physical AI in Humanoids, Automotive, and Drones - SiMa AI",
+    "excerpts": [
+     "September 28, 2026\nPress Release\nShare on:  \n### Join Our Mailing List Get the Latest on Physical AI\nFidelity Management & Research Company and Amplify co-led the oversubscribed $150 million round with AllianceBernstein, Baron Capital, J.P. Morgan, and the State of Michigan as new investors\nSAN JOSE, Calif. – Sept. 28, 2026 – SiMa.ai , a leader in Physical AI, today announced $150 million in Series C financing, bringing the total capital raised to $500 million and valuing the company at $1.45 billion. The round was co-led by Fidelity Management & Research Company and Amplify, with participation from Alter Venture Partners, Dell Technologies Capital, Maverick Capital, +ND Capital, Point72 and StepStone Group."
+    ]
+   },
+   {
+    "url": "https://sima.ai/contact/",
+    "title": "Contact Us - SiMa",
+    "excerpts": [
+     "How can we help?\n\nFill out the form and our team will get back to you as soon as possible.\nOr you can reach us at:\nSiMa Technologies Inc. Headquarters 333 W. San Carlos St. Suite 1100 San Jose, CA 95110\nFirst Name *\nLast Name *\nEmail *\nCompany *\nIndustry * Select Industry Aerospace and Defense Industrial/Manufacturing Logistics MedTech Smart Retail Automotive Transportation Security Smart Cities Robotics and Industry 4.0 Drones Healthcare Other\n\n...\n\nSoM / Devkit3.0 Product Interest Select Product SoM Devkit3.0\nHow did you hear about the Modalix Early Access Program? Select Option Event Website Social Media Referral\n\nLocations\n\nUnited States\n\nSiMa Technologies, Inc. 333 W. San Carlos St. Suite 1100  San Jose, CA 95110\n\nGermany\n\nSiMa Technologies 70184 Stuttgart Germany\n\nIndia\n\nSiMa.ai India Private Limited Bagmane Tech Park, Unit 02 2nd Floor, B Wing, Laurel Building CV Raman Nagar Bengaluru – 560093 Karnataka, India"
+    ]
+   },
+   {
+    "url": "https://sima.ai/our-story/",
+    "title": "Our Story - SiMa AI",
+    "excerpts": [
+     "Scaling Physical AI across robotics, drones, automotive, and beyond.\n“We believe Physical AI will define the next decade of computing.”\nKrishna Rangasayee — CEO and Founder, SiMa.ai\nCompany One Pager\nSiMa.ai — The Future of Physical AI\nWe started SiMa.ai with a conviction: that the next era of AI wouldn't be won in the cloud, but at the edge — in the machines that see, move, and act in the physical world. That belief has driven every decision we've made since 2018.\nToday, from our headquarters in San Jose to offices across eight countries, a team of silicon architects, ML researchers, and systems engineers is turning that conviction into the platform physical AI is built on.\n\n...\n\nAndrew Homan\n\nBoard Member\nLip-Bu Tan\n\nLip-Bu Tan\n\nBoard Member\nWhere We Are\n\nGlobal Offices\n\nUnited States\n\n333 W. San Carlos St., Suite 1100 San Jose, CA 95110\n\nGermany\n\n70184 Stuttgart Germany"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/simaai",
+    "title": "SiMa.ai - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "The company serves multiple sectors, including industrial manufacturing, smart retail, aerospace, defence, agriculture, and healthcare, with its machine learning (ML) solutions. It was founded in 2018 and is based in San Jose, California.\n\nHeadquarters Location\n\n333 West San Carlos Street Suite 1100\nSan Jose, California, 95110,\nUnited States\n408-352-5160\n\n...\n\nCB Insights Intelligence Analysts have mentioned SiMa.ai in 1 CB Insights research brief , most recently on Sep 13, 2024.\nArticle Thumbnail\nSep 13, 2024\nThe AI computing hardware market map\n\n...\n\nPhysical AI custom chip startup SiMa.ai raises $150M at $1.45B valuation\nSep 28, 2026\nPhysical AI custom chip startup SiMa.ai raises $150M at $1.45B valuation Custom physical artificial intelligence chip startup SiMa.ai Technologies Inc.\n\n...\n\nSiMa.ai was founded in 2018.\n* Where is SiMa.ai's headquarters?\nSiMa.ai's headquarters is located at 333 West San Carlos Street, San Jose."
+    ]
+   },
+   {
+    "url": "https://echoloc.ai/company/sima",
+    "title": "SiMa.ai Tech Stack (2026) — Technologies, Hiring Signals, Projects | echoloc",
+    "excerpts": [
+     "echoloc / Companies / SiMa.ai\nCompany profile\nS SiMa.ai logo\n\nSiMa.ai Tech Stack\n\nMachine learning SoC silicon and software platform for edge Physical AI\nSoftware Development San Jose, California 201–500 employees Founded 2018 Privately Held\nsima.ai LinkedIn\n\n...\n\nSiMa.ai is a privately held company founded in 2018 and headquartered in San Jose, California, with 201–500 employees. It builds an MLSoC product line combining custom silicon with a software development kit for running machine learning and computer vision workloads at the edge.\n\n...\n\nEngineering work covers chip verification, board design and test, embedded Linux and real-time operating systems, and perception and navigation software. The company hires in the United States and India.\nHeadquarters San Jose, California\nCompany Size 201–500 employees\nFounded 2018"
+    ]
+   },
+   {
+    "url": "https://craft.co/sima-ai",
+    "title": "SiMa.ai Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "* Supplier Risk\n\nSiMa.ai\n\nMarket Valuation\n$32.3 M\n2022-05-25\nTotal Funding\n$110 M\n\nSiMa.ai Summary\n\nCompany Summary\n\nOverview SiMa.ai (also known as SiMa Technologies) is a company that develops scalable edge machine learning solutions.\n\n...\n\nThe company also provides MLSoC, a system-on-chip system for image preprocessing, mask generation, post-processing, and other features. SiMa.ai caters to smart vision, industrial and robotics, drone, retail, automotive, healthcare, and government sectors.\nType Private\nStatus Active\nFounded 2018\nHQ San Jose, CA, US | view all locations\nWebsite https://sima.ai\nCybersecurity rating\nSectors * Technology\n* edge computing\n* enterprise software\n* machine learning\n* platform\n* Homepage\n\n...\n\n3 locations detected\n\n* \n\nSan Jose, CA HQ\n\nUnited States\n333 W San Carlos St # 1100\n* \n\nStuttgart, BW\n\nGermany\nFriedrichstraße 15\n* \n\nBengaluru, KA\n\nIndia"
+    ]
+   }
+  ],
+  "decision_id": "decisions_61ef0d8cc81240bb687abc755c272040"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Typeface",
+  "website": "https://typeface.ai",
+  "band": "rich"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Typeface",
+   "website": "https://typeface.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.648,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.999324487487261
+   }
+  },
+  "usage": {
+   "input_tokens": 4435,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trust.typeface.ai/",
+    "title": "TrustShare",
+    "excerpts": [
+     "* Compliance\n* Documents\nSubscribe\nUpdated 3:46 am\nSign In\n\nWelcome to Typeface’s Trust and Compliance Program\n\nAt Typeface, trust is woven into the fabric of everything we do. To keep your data safe and private, we deploy industry-leading safeguards for security and to manage our systems. To earn your trust, we make it a point to transparently share our security and compliance program with you. Please reach out to us at security@typeface.ai with any questions.\nSearch across Typeface’s security program\n5\n\nCertifications\n\nCertification Logo\n\nSOC 2 Type I · 1\n\nTypeface has successfully completed a Service Organization Control 2 (SOC 2) Type I audit of our control environment via an independent assessment by a certified auditor.\nLearn More Request Access\nCertification Logo\n\nSOC 2 Type II · 1\n\nTypeface has successfully completed a Service Organization Control 2 (SOC 2) Type II audit of our control environment via an independent assessment by a certified auditor.\nLearn More Request Access\nCertification Logo\n\nISO 27001 · 1\n\n...\n\nDocuments\n\nALL PUBLIC PRIVATE\nTypeface - Responsible AI Whitepaper\nLearn More View\nTypeface AI Acceptable Use Policy\nLearn More View\nTypeface DPA - Word\nLearn More Download\nTypeface Privacy Policy\nLearn More View\nTypeface Terms of Service\nLearn More View\nCAIQv4 - Typeface 2026\nLearn More Request Access\nModel List - October 2026 Typeface External\nLearn More Request Access\nTypeface - ISO 27001 Certificate\nLearn More Request Access"
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/security-and-governance",
+    "title": "Enterprise data security and control",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\nSECURITY & GOVERNANCE\n\nEnterprise data security and control\n\nData protection is fundamental to Typeface's enterprise platform. We've integrated security and privacy controls throughout our platform to uphold industry-leading standards and ensure complete ownership of your content.\nVisit our trust portal\nimg-product-security-governance-hero\nCOMPLIANCE & RESPONSIBLE AI\n\nSecurity, compliance & responsible AI\n\n* Maintain ISO/IEC 42001 certification for AI governance\n* Align with industry standards for security and compliance\n* Track data provenance and bias to ensure reliable AI\n* Evaluate every release for fairness and robustness\nimg-product-security-governance-compliance\nDATA GOVERNANCE\n\nYou own and control your business data\n\n* End-to-end encryption for data at rest (AES-256) and in transit (TLS 1.2+)\n* Tenant isolation to ensure data separation\n* Full ownership of all prompts, creative inputs, and outputs generated\nimg-product-security-governance-data-governance\nAUTHENTICATION\n\nMaximize control over system access\n\n* Enterprise-grade authentication with SSO available with leading identity providers\n* Granular role-based access control at organization, team, and user levels\n* Multi-factor authentication support for enhanced security\nimg-product-security-governance-authentication\nTRUST AND COMPLIANCE PROGRAM\n\nVisit our Trust Portal\n\nOur portal provides transparency into our security and compliance program. Access the latest compliance reports, security certifications, and audit documentation.\nVisit our trust portal\nimg-product-security-governance-trust-and-compliance-program\nFAQ\n\nFrequently asked questions\n\nWhat compliance certifications does Typeface have?\nTypeface is SOC 2 Type II, ISO 27001, and ISO/IEC 42001:2023 certified. Typeface’s compliance certifications and other documentation, such as our CyberGRX report, are available through our Trust Portal .\nHow can I report a security vulnerability?\nIf you discover a security vulnerability, please report it by contacting us at security@typeface.ai .\nWhat security controls does Typeface support?\nTypeface implements robust security controls, including data encryption, role-based access controls (RBAC), and regular security audits . For a full list of security measures, please refer to our Trust Portal .\nWhere is Typeface’s data hosted?\n\n...\n\nFor a detailed list, please review our Privacy Policy and Subprocessor List on our Trust Portal .\nDoes Typeface support data deletion requests?\nYes, Typeface supports data deletion requests in accordance with privacy regulations. For more information, please review our Privacy Policy or contact security@typeface.ai to submit a request.\nimage-cta-banner-get-started\n\nHave more security questions?\n\nContact our security team today with questions or report security issues to us. Reach out to us at security@typeface.ai .\nGet a demo Take a tour\n\n...\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://trust.typeface.ai/certifications/soc2type_1",
+    "title": "Typeface TrustShare | Certifications",
+    "excerpts": [
+     "* Compliance\n* Documents\nUpdated 7:30 am\nSign In\nCertification Logo ISO 27001\nAchieved\nCertification Logo ISO 27701\nAchieved\nCertification Logo ISO 42001\nAchieved\nCertification Logo SOC 2 Type I\nAchieved\nCertification Logo SOC 2 Type II\nAchieved\nCertification Logo\nSOC 2 Type I\nContinuously monitored with TrustCloud\nA System and Organization Controls (SOC) report is intended for use by organizations that provide information systems as a service to other organizations, and represents an auditor's validation of internal controls over those information systems.\nRequest Access\nAccurately crafted by\nTrustCloud Logo\nAccelerate revenue and earn trust with your own unified, joyfully-crafted trust assurance platform. Learn More"
+    ]
+   },
+   {
+    "url": "https://trust.typeface.ai/documents",
+    "title": "Typeface TrustShare | Documents",
+    "excerpts": [
+     "* Documents\nSubscribe\nUpdated 7:33 am\nSign In\n13\n\nDocuments\n\nSections\n\nDocuments\n\nSections\nSection\n* All\n* Reports\n13\nAll Documents\nAll Public Private\n* Document Name | Description | Last Updated | Actions\n* CAIQv4 - Typeface 2026 | The CAIQ, a concise security assessment aligned with industry standards, has been prefilled for your convenience | Apr 08, 2026 | \n* Model List - October 2026 Typeface External | Typeface Model List | Oct 29, 2026 | \n* Typeface - ISO 27001 Certificate | ISO 27001 Certificate | Nov 04, 2025 | \n* Typeface - Responsible AI Whitepaper | Generative AI is transforming how we create and collaborate across industries, but it's not just about making things faster. It's a non-negotiable that every piece content must reflect a company's ethics and values and promotes safe AI use. At Typeface, we providing a multi-layered, holistic framework to trust and safety in order to help enterprises use innovative AI technology responsibly while keeping their brand's integrity intact. Here’s what you’ll take away from our guide: - Fundamental principles for the ethical implementation of AI within enterprises - A framework for keeping your AI use trustworthy and safe. - An overview of Typeface's unique holistic approach - The core tenets of our responsible AI methodology - Practical considerations regarding the implementation of generative AI solutions | Sep 05, 2024 | \n* Typeface 2026 Application Pen Test | Typeface Web Application Penetration Test 2026 | Sep 08, 2026 | \n* Typeface 2026 Network Pen Test | Typeface Network Penetration Test 2026 | Sep 08, 2026 | \n* Typeface AI Acceptable Use Policy | Typeface AI Acceptable Use Policy | Sep 04, 2024 | \n* Typeface DPA - Word | Typeface Data Processing Agreement | Mar 27, 2025 | \n* Typeface ISO 42001 Certificate | Typeface ISO 420001 Certificate | Oct 23, 2025 | \n* Typeface Privacy Policy | Typeface Privacy Policy | Sep 04, 2024 | \n* Typeface SOC 2 Type 2 Report | Typeface SOC2 Type II Report | Sep 24, 2026 | \n* Typeface SubProcessor List | List of Typeface Subprocessors | Sep 05, 2024 | \n* Typeface Terms of Service | Typeface Terms of Service | Sep 04, 2024 | \nAccurately crafted by\nTrustCloud Logo\nAccelerate revenue and earn trust with your own unified, joyfully-crafted trust assurance platform. Learn More"
+    ]
+   },
+   {
+    "url": "https://trust.typeface.ai/controls",
+    "title": "Datavant TrustShare | Home - trust.typeface.ai",
+    "excerpts": [
+     "* Compliance\n* Documents\nSubscribe\nUpdated 3:14 pm\nSign In\n\nWelcome to Typeface’s Trust and Compliance Program\n\nAt Typeface, trust is woven into the fabric of everything we do. To keep your data safe and private, we deploy industry-leading safeguards for security and to manage our systems. To earn your trust, we make it a point to transparently share our security and compliance program with you. Please reach out to us at security@typeface.ai with any questions.\nSearch across Typeface’s security program\n5\n\n...\n\nDocuments\n\nALL PUBLIC PRIVATE\nTypeface - Responsible AI Whitepaper\nLearn More View\nTypeface AI Acceptable Use Policy\nLearn More View\nTypeface DPA - Word\nLearn More Download\nTypeface Privacy Policy\nLearn More View\nTypeface Terms of Service\nLearn More View\nCAIQv4 - Typeface 2026\nLearn More Request Access\nModel List - October 2026 Typeface External\nLearn More Request Access\nTypeface - ISO 27001 Certificate\nLearn More Request Access\n+ 5 more\nView All\n59\n\nContinuously Monitored Controls\n\nApplications · 6\n\nCommon web vulnerabilities\nCryptography\nDependency vulnerability monitoring\nEncryption Documentation\nSource Control\n\nBusiness Operations Process · 7\n\nBusiness Continuity / Disaster Recovery Program\nCyber Insurance\nDisaster Recovery Testing\nPolicy Management\nRisk Management\n\nCloud Infrastructure · 6\n\nFirewalls\nHost hardening\nPatch Management\nPen testing\nTLS certificates and endpoints\n\nCustomers · 4\n\nMaster Services Agreement\nPrivacy Policy\nProduct Security Controls\nTerms of Use\n\nData · 7"
+    ]
+   },
+   {
+    "url": "https://trust.typeface.ai/certifications/soc2type_2?documentId=7616f6d8-7597-4b8a-bbbe-e78cc59c11d4",
+    "title": "TrustShare - trust.typeface.ai",
+    "excerpts": [
+     "* Documents\nSubscribe\nUpdated 1:59 pm\nSign In\nAll\nCertification Logo ISO 27001\nAchieved\nCertification Logo ISO 27701\nAchieved\nCertification Logo ISO 42001\nAchieved\nCertification Logo SOC 2 Type I\nAchieved\nCertification Logo SOC 2 Type II\nAchieved\nCertification Logo\nSOC 2 Type II\nContinuously monitored with TrustCloud\nA System and Organization Controls (SOC) report is intended for use by organizations that provide information systems as a service to other organizations, and represents an auditor's validation of internal controls over those information systems.\nRequest Access\nAccurately crafted by\nTrustCloud Logo\nAccelerate revenue and earn trust with your own unified, joyfully-crafted trust assurance platform. Learn More"
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/product/trust-and-safety",
+    "title": "Typeface Generative AI Platform for Enterprise Marketing | Safe & Responsible AI ",
+    "excerpts": [
+     "Our comprehensive safety and trust framework\n\n1. 01\n\nTrusted platform\n\nSupports leading enterprise solutions with stringent standards: Enterprise trust, Industry recognition, and ISO 42001 certification.\n2. 02\n\nHuman in the loop\n\nUses feedback and reporting tools for content quality and accuracy: feedback, brand alignment, and scoring.\n3. 03\n\nBrand governance\n\n...\n\n4. 04\n\nSecure and safe AI\n\nEnsures secure, private, and responsible content workflows: content isolation, responsible AI, and C2PA.\n5. 05\n\nSafe models\n\nDeveloped with enterprise models with strong guardrails: best-in-class models and inherited trust.\nSAFETY FEATURES\n\nA focus on responsible AI\n\nTypeface’s layered security approach uses multiple checks to safeguard customers and uphold high ethical standards across all generative AI use.\nicon-product-trust-and-safety-filtering\n\n...\n\nFrequently asked questions\n\nWhat is responsible AI?\nResponsible AI is AI that is aligned with human intentions and values. It is an important area of AI governance that keeps AI systems safe, trustworthy, and unbiased.\nIs Typeface certified for responsible AI management?\nYes. Typeface is ISO 42001 certified for AI management systems, in addition to SOC 2 Type II and ISO 27001. Full compliance documentation is available through our Trust Portal .\nHow will using responsible AI benefit my business?\nImplementing responsible AI protects your brand against harmful content, including toxicity and misinformation, ensuring your content generation remains aligned with brand integrity and builds trust.\nWhat guardrails for content safety and responsible AI does Typeface implement?\n\n...\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://trust.typeface.ai/certifications",
+    "title": "TrustShare - trust.typeface.ai",
+    "excerpts": [
+     "* Documents\nSubscribe\nUpdated 8:17 am\nSign In\nAll\nCertification Logo ISO 27001\nAchieved\nCertification Logo ISO 27701\nAchieved\nCertification Logo ISO 42001\nAchieved\nCertification Logo SOC 2 Type I\nAchieved\nCertification Logo SOC 2 Type II\nAchieved\nCertification Logo ISO 27001 ISO/IEC 27001 is an internationally-recognized standard governing the strategic management of information security programs.\n\n...\n\nIt is designed for entities providing or utilizing AI-based products or services, ensuring responsible development and use of AI systems. Applies to: Achieved Certification Logo SOC 2 Type I A System and Organization Controls (SOC) report is intended for use by organizations that provide information systems as a service to other organizations, and represents an auditor's validation of internal controls over those information systems. Applies to: Achieved Certification Logo SOC 2 Type II A System and Organization Controls (SOC) report is intended for use by organizations that provide information systems as a service to other organizations, and represents an auditor's validation of internal controls over those information systems. Applies to: Achieved\nRequest Access\nAccurately crafted by\nTrustCloud Logo\nAccelerate revenue and earn trust with your own unified, joyfully-crafted trust assurance platform. Learn More"
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/product/arc-fabric",
+    "title": "Arc Fabric | The Orchestration Engine Powering Marketing Agents   (61 characters) ",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\nARC FABRIC\n\nBuilt to fit your infrastructure.\n\nReady to scale with it.\nGet a demo Take a tour\nArc Fabric is the runtime behind Typeface. It writes and runs its own code to get work done, extends into the systems you already own, and keeps IT in control at every layer.\nKEY FEATURES\n\n...\n\nExtend Typeface into your existing stack or bring external systems directly into Typeface. Import any REST API and make it immediately callable by AI agents. For deeper customization, developer-friendly APIs let you embed Typeface into internal tools, custom workflows, and third-party applications.\nLearn more\nimg-product-arc-fabric-apis-468x468\nOUR UNIQUE APPROACH\n\nWhy enterprises trust Typeface\n\nicon-product-arc-fabric-full-data-ownership\n\nFull data ownership and control\n\nEnterprise-grade encryption, logical tenant isolation, and role-based access controls give IT teams full ownership, security, and visibility.\nLearn more\nicon-product-arc-fabric-built-in-safeguards\n\nBuilt-in safeguards\n\nMulti-layer safeguards check every AI output against your brand and compliance rules, blocking out-of-policy prompts and certifying content with C2PA credentials.\nLearn more\nicon-product-arc-fabric-trust\n\nTrust woven into the fabric\n\nIndustry-leading safeguards protect your security and manage our systems, with SOC 2 Type II, ISO 27001 and ISO 42001 certifications built in from the start.\nVisit our trust portal\nEXPLORE MORE\n\n...\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   },
+   {
+    "url": "https://www.typeface.ai/solutions/it-teams",
+    "title": "Typeface for IT Teams",
+    "excerpts": [
+     "Typeface logo\nProduct Solutions Partners Resources Company\nSign in Get a demo\nTYPEFACE FOR IT\n\nTake AI from experiment to production-ready\n\nTypeface is the Orchestration Engine that enables IT teams to build, govern, and deploy brand-intelligent agents that are securely integrated into your existing infrastructure.\nGet a demo Take a tour\nimage-solutions-IT-teams-hero-1x1\nTRUSTED BY\nAsics_2.svg logo-bar-cognizant JPMC Logo-bar Johnson-controls-1.svg Coca-Cola Logo-bar Post-1 Firstsource-1.svg Google_2 Chime Logo-bar Sally Beauty Microsoft_2 logo-bar-statefarm Salesforce_2 Intel Logo-bar\nAsics_2.svg\nlogo-bar-cognizant\nJPMC Logo-bar\nJohnson-controls-1.svg\nCoca-Cola Logo-bar\nPost-1\nFirstsource-1.svg\nGoogle_2\n\n...\n\nFrequently asked questions\n\nWhere does Typeface store and process our data?\nYour data stays in your environment. Typeface supports deployment in your preferred cloud region or on-premises infrastructure. All data is encrypted at rest and in transit using AES-256 and TLS 1.2+. We never train our models on your proprietary data, and you maintain complete control over data retention and deletion policies.\nWhat certifications and compliance standards does Typeface meet?\nTypeface is compliant with SOC 2 Type II and certified to ISO 27001, ISO 27701, and ISO 42001. Certifications and supporting documentation are available in our Trust Portal .\nHow does Typeface integrate with your existing MarTech stack?\nTypeface is built for enterprise integration from the ground up.\n\n...\n\nSolutions\n\n* Marketing\n* IT Teams\n* Creative\n\nResources\n\n* Resource hub\n* Typeface Academy\n* Templates\n* Blog\n\nCompany\n\n* About us\n* Careers\n* Newsroom\n* Contact sales\nCopyright © 2026 Typeface Inc\nAll Rights Reserved | Terms of Service | Privacy Policy | AI Acceptable Use Policy\nanything imagined · anything imagined · anything imagined · anything imagined ·"
+    ]
+   }
+  ],
+  "decision_id": "decisions_f5c443dbed39938174a552cf0a6a978a"
+ }
+}

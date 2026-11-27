@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Cast AI",
+  "website": "https://cast.ai",
+  "band": "rich"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Cast AI",
+   "website": "https://cast.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:30-05:00",
+ "http_status": 200,
+ "latency_s": 0.528,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9814790925272847
+   }
+  },
+  "usage": {
+   "input_tokens": 3077,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://intel.bractonpartners.com/open/company/cast-ai-group-inc-0001800240",
+    "title": "Cast Ai Group, Inc.: funding, filings and location · Bracton Intelligence",
+    "excerpts": [
+     "is a other technology company based in Miami, Florida, incorporated in 2019. It has raised at least $1.26 billion across 12 known rounds, of which $153.5 million was reported to the SEC on 10 Form D filings, most recently in 2025.\nKubernetes optimization platform for reliability and performance. CAST AI uses SLO signals to take guardrailed actions in production.\nTotal raised\n$1.26B\n10 rounds · 8 SEC-filed, 2 press-reported\n0 company-issued · 2 editorial\n$150.6M filed with the SEC\n* Date | Round | Amount | Raised to date | Lead investor | Source\n* 2026-01-13 | Growth | $1.00B | $1.26B |  | Round page source ↗\n* 2025-05-07 | — | $71.5M | $258.6M |  | SEC Form D\n* 2025-04-30 | Series C | $108.0M | $187.1M | G2 Venture Partners and SoftBank Vision Fund 2 | Round page source ↗\n* 2024-12-30 | — | $14.0M | $79.1M |  | SEC Form D\n* 2023-11-09 | — | $35.0M | $65.1M |  | SEC Form D"
+    ]
+   },
+   {
+    "url": "http://cast.ai/blog/series-c-announcement",
+    "title": "Cast AI Raises $108M to Lead Application Performance Automation - Cast AI",
+    "excerpts": [
+     "Leading the Charge in Application Performance Automation: Our $108 Million Series C\n\nCast AI has closed a $108 million Series C round to fuel the next phase of our journey—helping applications run faster, more cost-effectively, and with greater reliability.\nYuri Frayman Avatar\nYuri Frayman\nOct 23, 2025\nTable of contents\n* Will display ToC list here.\nSoftware powers the world.\n\n...\n\nToday, I am excited to share that we have reached another key milestone in our journey: we closed an oversubscribed $108 million Series C round led by G2 Venture Partners and SoftBank Vision Fund 2, with participation from Aglaé Ventures—the venture investment company of Bernard Arnault, the chairman and CEO of LVMH—joining alongside existing partners Hedosophia, Cota Capital, Vintage Investment Partners, Creandum, and Uncorrelated Ventures."
+    ]
+   },
+   {
+    "url": "https://cast.ai/blog/cast-ai-raises-35-million-to-optimize-kubernetes-cost/",
+    "title": "CAST AI Raises $35M Series B For Kubernetes Cost Optimization",
+    "excerpts": [
+     "Today, I’m excited to share that we’ve closed…\nYuri Frayman Avatar\nYuri Frayman\nSep 22, 2026\nTable of contents\n* Will display ToC list here.\n\n...\n\nFrom day one, CAST AI has focused on reducing expenses by automating cloud infrastructure optimization – and our recent series B round validates this approach.\nToday, I’m excited to share that we’ve closed a $35M series B round from Vintage Investment Partners and existing investors Creandum and Uncorrelated Ventures. This brings our total funding raised to $73 million and comes on the heels of CAST AI being named one of 2023 Gartner® Cool Vendors™ in Cloud That Drive Business Disruption .\n\n...\n\nIt’s about creating an integrated platform where every component – from cost reporting to instance management – works in unison. With new feature releases , we’re getting one step closer to making that happen.\nWe’re using the new round of funding to accelerate our pace of innovation and save customers even more on their AWS, Azure, and Google Cloud bills."
+    ]
+   },
+   {
+    "url": "http://cast.ai/press-release/castai-strategic-investment-and-credit-facility",
+    "title": "Cast AI Announces New Strategic Investment and Credit Facility to Fuel its Global Expansion - Cast AI",
+    "excerpts": [
+     "Press release\nOctober 8, 2025\n\nCast AI Announces New Strategic Investment and Credit Facility to Fuel its Global Expansion\n\nCast AI secured an investment from Metanet to support its expansion into Korea and Southeast Asia, and a credit facility from J.P. Morgan to pursue acquisitions\nCast AI, the leading Application Performance Automation platform , today announced that it has closed an equity investment from global technology and services company Metanet, alongside a credit facility from J.P. Morgan.\nThe Metanet investment comes on the heels of Cast AI’s oversubscribed $108 million Series C round led by G2 Venture Partners and SoftBank Vision Fund 2, with participation from Aglaé Ventures, joining alongside existing partners Hedosophia, Cota Capital, Vintage Investment Partners, Creandum, and Uncorrelated Ventures."
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/399690-91",
+    "title": "Cast AI 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 9. Secondary Transaction - Private |  |  |  |  | Completed | Generating Revenue\n* 8. Later Stage VC | 12-Jan-2026 |  |  |  | Completed | Generating Revenue\n\n...\n\n* Company Name | Financing Status | Location | Employees | Total Raised | Last Financing Date/Type | Last Financing Amount\n* ScaleOps | Venture Capital-Backed | New York, NY |  |  |  |\n\n...\n\n* Artificial Intelligence & Machine Learning\n* CloudTech & DevOps\n* SaaS\n* AI Report: Fundraising Surpasses $500 Billion in 2026, a New Record November 4, 2026\n\n...\n\nThe"
+    ]
+   },
+   {
+    "url": "https://www.cast.ai/press-release/cast-ai-valued-at-over-1-billion-with-the-launch-of-its-gpu-marketplace",
+    "title": "Cast AI Valued at Over $1 Billion With the Launch of its GPU Marketplace - Cast AI",
+    "excerpts": [
+     "Press release\nJanuary 12, 2026\n\nCast AI Valued at Over $1 Billion With the Launch of its GPU Marketplace\n\nCast AI, the leading Application Performance Automation platform, today introduced OMNI Compute , a unified compute control plane that automatically discovers available resources across cloud providers and regions and transparently extends existing Kubernetes clusters to consume them. The company also announced a strategic investment from Pacific Alliance Ventures (PAV), the U.S.-based corporate venture arm of Shinsegae Group, an over $50 billion Korean conglomerate with leading businesses across retail, consumer, and digital platforms. With this round of funding, Cast AI’s valuation exceeds $1 billion.\n“Shinsegae Group’s investment, and our over one billion dollar valuation, underscore the market’s confidence in our platform vision and our ability to execute it globally,” said Cast AI Co-Founder and CEO Yuri Frayman ."
+    ]
+   },
+   {
+    "url": "https://millionrounds.com/company/cast-ai",
+    "title": "Cast AI funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "Copy link Link copied\nTop investors\nFunding summary Updated 24 Nov 2026\n$108M raised across 2 rounds since 2025, from 3 sources\nLatest round Round Jan 2026\nLed by SoftBank Vision Fund 2 and G2 Venture Partners\nBiggest round $108M Series C · Apr 2025\nInvestors 12 (2 led)\nSee who backed them ↓\n\nThe funding story\n\nEach circle is a round, placed by date and sized by amount. The line above is the running total.\n2026\n$108M Series C ? Round\nFirst round Series C, $108M Apr 2025\nBiggest round $108M Series C · Apr 2025\nBetween rounds 8 months from the last two\n\nThe rounds\n\n1. Jan 2026\nRound Amount undisclosed 1 new 2 returning\n* SoftBank Vision Fund 2 Lead\n\n...\n\nQ How much has Cast AI raised?\n\nCast AI has raised $108M across 2 rounds since 2025. One round did not disclose an amount, so the total is a floor.\n\nQ When did Cast AI last raise?"
+    ]
+   },
+   {
+    "url": "https://cast.ai/newsroom/",
+    "title": "Cast AI News & Press Releases",
+    "excerpts": [
+     "CAST RADAR : Kubernetes context for your team and AI agents. Learn more →\n\nNewsroom\n\nStay up to date with our news and media coverage.\nContact us\nMedia kit\nAugust 31, 2026\n\nWhy the era of single-model AI coding is ending\n\nJune 1, 2026\n\nHow AI is reshaping cloud economics\n\nApril 21, 2026\n\nCompanies are hoarding AI compute because of FOMO — and they’re sitting on most of it\n\nApril 29, 2026\n\nFOMO is why enterprises pay for GPUs they don’t use — and why prices keep climbing\n\n...\n\nCast AI debuts Database Optimizer to streamline cloud database caching\n\nApril 30, 2025\n\nCast AI raises $108M to get the most out of AI, Kubernetes, and other workloads\n\nApril 30, 2025\n\nCast AI secures $108 million funding to expand cloud automation\n\nApril 30, 2025\n\nCloud Startup Cast AI Gets $108 Million in SoftBank-Led Round"
+    ]
+   },
+   {
+    "url": "https://siliconangle.com/2026/01/12/cast-ai-raises-funds-pacific-alliance-ventures-1b-valuation-launch-unified-gpu-marketplace",
+    "title": "Cast AI raises funds from Pacific Alliance Ventures at $1B valuation to launch unified GPU marketplace - SiliconANGLE",
+    "excerpts": [
+     "UPDATED 08:36 EST / JANUARY 12 2026\nCLOUD\n\nCast AI raises funds from Pacific Alliance Ventures at $1B valuation to launch unified GPU marketplace\n\nby Kyt Dotson\nCast AI Group Inc. , a startup that specializes in optimizing the efficiency of cloud-native environments, today announced it raised new funding from Pacific Alliance Ventures, surpassing a $1 billion valuation, to launch a unified cloud graphics processing unit marketplace.\nFollowing last year’s $108 million Series C round led by G2 Venture Partners and SoftBank Vision Fund 2, the funds raised by the company total over $180 million. Cast AI did not reveal how much it raised in today’s strategic funding deal.\n\n...\n\n* 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network\n\nAre you an AWS customer?"
+    ]
+   },
+   {
+    "url": "https://funding.tech.eu/companies/cast-ai-6bbb78a4",
+    "title": "Cast AI funding: €147M, 4 rounds, 11 investors · Vilnius",
+    "excerpts": [
+     "Cast AI has raised €147M across 4 funding rounds from 11 investors, most recently a round in Jan 2026. Based in Vilnius, Lithuania; active in Cloud. Data as of Nov 2026.\nVilnius, Lithuania cast.ai ↗\nCloud\n← All companies\nTotal raised\n€147M\n€146,591,716\nFunding rounds\n4\nInvestors\n11\ndistinct backers\nActive since\n2023-03\nlatest 2026-01\n\nFunding by year\n\nEUR raised per year · 2026 YTD\nPNG\nCast AI — funding by year — interactive chart.\nData table\n*  | Cast AI — funding by year\n* 2023 | €52M\n* 2025 | €95M\n* 2026 | €0\n\nSignals\n\nHigh confidence\nRaise-next likelihood 40\n\n...\n\nPacific Alliance Ventures (PAV)\n* 2025-04-30 Series C €95M\nAglaé Ventures , Cota Capital , Creandum , G2 Venture Partners +4 more\n* 2023-11-07 Series B €33M\n\n...\n\n* 2026-01-14 | Other | — | Pacific Alliance Ventures (PAV) | View deal →\n* 2025-04-30 | Series C | €95M | Aglaé Ventures , Cota Capital , Creandum , G2 Venture Partners , Hedosophia , SoftBank Vision Fund 2 +2 more | View deal →"
+    ]
+   }
+  ],
+  "decision_id": "decisions_91c830d92b452a537755fd03bfc8e8a6"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Bizagi",
+  "website": "https://bizagi.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bizagi",
+   "website": "https://bizagi.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:29-05:00",
+ "http_status": 200,
+ "latency_s": 0.477,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.7476879260505818
+   }
+  },
+  "usage": {
+   "input_tokens": 4756,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.bizagi.com/en/platform/pricing",
+    "title": "Bizagi Pricing - Consumption-Based Pricing For Full Flexibility | Bizagi",
+    "excerpts": [
+     "Forrester Wave [Catch up on the latest features for business transformation](bizagi.com/en/bizagi-pulse/video-library)\nSign in Contact us\nDE EN ES PT\n\nBizagi Pricing\n\nBizagi's PaaS offers consumption-based pricing for full flexibility.\n\nView pricing brochure Request a quote\n\nStart Small and Scale\n\nOur consumption-based pricing enables you to start small at a lower initial investment, and then scale based on your needs over time. This makes transformation programs more accessible and reduces risk.\n\nShared Success\n\nPricing based on usage creates a better correlation between cost and the value delivered. Bizagi is fully driven to help you deliver platform adoption and maximum business value.\n\nUnlimited Users & Apps\n\nWith no limits on the number of users or apps within your subscription and the ability to include suppliers and partners, you're free to experiment, creating new apps and automations without incurring any immediate cost.\n\nBizagi provides an inexpensive starting point for commitment, while addressing diverse use cases and scale. The model is flexible and drives market disruption.\"\n\nQuestions about Bizagi's business orchestration platform?\n\nContact Us\nCopyright © 2026 - Bizagi | Terms of Use | Privacy Policy | Sitemap"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/bizagi-pricing-california",
+    "title": "Bizagi Price List State of California 2025/2026",
+    "excerpts": [
+     "Forrester Wave [Catch up on the latest features for business transformation](bizagi.com/en/bizagi-pulse/video-library)\nSign in Contact us\nDE EN ES PT\n\nBizagi Price List State of California 2025/2026\n\n* #### SKU # | #### Product Description | #### MSRP | #### GSA Price | #### SLP Price\n* Bizagi 60 ANNUAL BUNDLE-FED | Bizagi 60 BPU-Annual Bundle-Gov | $283,500 | $236,250 | $236,250\n* Bizagi 90 ANNUAL BUNDLE -FED | Bizagi 90 ANNUAL BUNDLE -FED | $382,725 | $318,938 | $318,938\n* Bizagi 120 ANNUAL BUNDLE-FED | Bizagi 120 BPU-Annual Bundle-Gov | $453,600 | $378,000 | $378,000\n* Bizagi 150 ANNUAL BUNDLE-FED | Bizagi 150 BPU-Annual Bundle-Gov | $548,100 | $456,750 | $456,750\n* Bizagi 180 ANNUAL BUNDLE-FED | Bizagi 180 BPU-Annual Bundle-Gov | $642,600 | $535,500 | $535,500\n* Bizagi 240 ANNUAL BUNDLE-FED | Bizagi 240 BPU-Annual Bundle-Gov | $806,400 | $672,000 | $672,000\n* Bizagi 360 ANNUAL BUNDLE-FED | Bizagi 360 BPU-Annual Bundle-Gov | $1,058,000 | $882,000 | $882,000\n* Bizagi 480 ANNUAL BUNDLE-FED | Bizagi 480 BPU-Annual Bundle-Gov | $1,209,600 | $960,000 | $960,000\n\n...\n\n* Annual Support Subscription |  |  |  | \n* PREM-GOL-SUP-GOV | Premium Gold Support Subscription-GOV (24 X 7) Sev 1 | 30% of Bizagi License Price | 25% of Bizagi License Price | 25% of Bizagi License Price\n* PREM-SIL-SUP-GOV | Premium Silver Support Subscription-GOV (8 AM - 5 PM) | 24% of Bizagi License Price | 20% of Bizagi License Price | 20% of Bizagi License Price\n\n...\n\nImplementation\n\nThe following labor categories are limited to implementation services only:\n* #### SKU # | #### Job Title | #### Job Description | #### Minimum Education / Certification Level | #### Minimum Years of Experience | #### MSRP Hourly Rate | #### SLP Contract Price/Hourly Rate (Not to Exceed Hourly Rate)\n* PROF-SERV-JC-FED | Engineer - Remote Only | Provides software Implementation and support for multiple large-scale projects that cross-cut multiple specialization and product development areas. | B.A. or B.S. degree in related field | 5 | $231 | $210\n\n...\n\nGenAI or LLM\n\n* SKU # | Bizagi - Commmercial Platform Product Description | Indicate if GenAI, LLM, both GenAI and LLM or N/A (required) | IaaS/PaaS or N/A | MSRP / List Price | GSA Price | SLP Price\n* Bizagi PaaS 60 ANNUAL BUNDLE v2 | Bizagi PaaS 60 BPU ANNUAL BUNDLE v2 | GenAI | PaaS | $283,500 | $236,250 | $236,250\n* Bizagi PaaS 120 ANNUAL BUNDLE v2 | Bizagi PaaS 120 BPU ANNUAL BUNDLE v2 | GenAI | PaaS | $453,600 | $378,000 | $378,000"
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/docs/en/subscriptions.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tLow-code Process Automation > Automation - Test and Production environments > Enterprise Subscription\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Enterprise Subscription\n\n|<< Click to Display Table of Contents >>\nNavigation: Low-code Process Automation > Automation - Test and Production environments >\n\nEnterprise Subscription |   |\n\n| --- | --- |\nOverview\nAutomation Service offers an Enterprise Subscription with a unique URL for each customer: companyname.bizagi.com . As Automation Service charges in a pay-for-what-you-use fashion, there are no limits on the number of end users nor deployed applications.\nProjects and environments for Enterprise Subscriptions are created by request (after a commercial agreement is in place). Customers choose the Performance Level that best fits their demand and budget. If required, Performance Levels can be scaled up or down.\nWith an Enterprise Subscription you receive:\n✓ An initial Testing Environment\n✓ Additional Testing Environments by request (e.g. staging, QA)\n✓ A Production Environment\n✓ The ability to select Performance Levels for each environment\n✓ An isolated cloud\n✓ Ability to scale up or down\n✓ 99.95% SLA deafult uptime .\n✓ 99.99%: SLA for customers that consume more than 500 monthly BPUs.\n✓ 99.99%: SLA for customers that consume less than 500 monthly BPUs but have aquired the Enhanced Availability Service for the production environment, with an additional cost.\n✓ Customer Portal to administer your users of the service\n✓ Management Console to administer your environment\n✓ 24/7 monitoring of the services and underlying technology\n✓ Technical Support\nThe subscription includes one or more Testing Environments to conduct user-acceptance tests, and a Production environment to run the applications and make them available for authorized production users.\nBuy a Subscription\nTo purchase an Enterprise subscription, please contact us .\nBilling info\nAutomation Service charges in a pay-for-what-you-use fashion, based on the Performance Level you choose for each of your environments.\nYou can scale up your Performance Level, during the time the subscription is active. When you scale up an environment, there is no data loss and the task goes on without significant disruption.\nYou can also scale down to reduce capacity of the Performance Level chosen, at the time of the subscription renewal.\nIf you scale up or add new environments, Bizagi invoices the yearly prorated fee, meaning Bizagi will only charge for the remaining days until the end of the subscription year. At the time of renewal, Bizagi will charge a fee for an additional year of your subscription, according to the current Performance Level of each active environment.\nFor new customers, we carry out an initial capacity estimate for testing and Production environments ( contact us if this is the case ). Customers can then request to scale the Performance Levels of each of their environments up or down to match demand.\nTo determine the BPUs you require in an environment (and therefore correct Performance Level and storage capacity required), estimate the expected number of steps your applications will execute per month, and divide this by 10,000.\nLast Updated 10/28/2026 4:05:08 PM"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/en/platform/bizagi-trial",
+    "title": "Try Bizagi's Low-Code Platform Free - Bizagi Studio Trial | Bizagi",
+    "excerpts": [
+     "Forrester Wave [Catch up on the latest features for business transformation](bizagi.com/en/bizagi-pulse/video-library)\nSign in Contact us\nDE EN ES PT\n\nStart your Bizagi trial in four simple steps\n\nClick to create you bizagi account.svg\n\nStep 1\n\nCreate or Sign in to your Bizagi account\nCreate an account\nSign in\nClick to Download Bizagi Studio\n\nStep 2\n\nGet Bizagi Studio\n\nStart building your processes\n\nStep 3\n\nStart building your processes\n\nRun your processes on the Cloud\n\nStep 4\n\nRun your processes on the Cloud\n\nDevelop process applications and collaborate in the cloud 24/7 from anywhere around the globe\n\nModel and Build your processes as much as you need. Start your Bizagi Trial only when you click in the Run on Cloud option.\n\nWhat is included in your Bizagi Trial?\n\n30 days of a single environment that will officially start when you run your project on the cloud\n1 Project wholly stored in the cloud\nInvite up to four co-workers to collaborate in your project\nA corporate email account is required to access your Bizagi Trial\nBizagi Trial\n\nBizagi Trial\n\nSign up for a Bizagi Trial\nNew project\n\nNew project\n\nCreate a new project\nBuild\n\nBuild\n\nBuild your processes\nRun on Cloud\n\nRun on Cloud\n\nRun your processes on Cloud\n▮▮\nCopyright © 2026 - Bizagi | Terms of Use | Privacy Policy | Sitemap"
+    ]
+   },
+   {
+    "url": "https://help.bizagi.com/platform/en/bm-faqs.htm",
+    "title": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tModeler > Free - Getting Started with Bizagi Modeler > Free Modeler FAQ\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+    "excerpts": [
+     "Bizagi Costs\n\n8. How much does Bizagi Modeler cost and what licensing options are available?\nBizagi Modeler is not sold separately. It is included as part of the Bizagi PaaS Platform. For pricing and licensing options, please Contact us to receive a tailored proposal based on your organization’s needs.\nVisit Bizagi Modeler plans and features to learn about what is included in the free version and the Enterprise subscription.\n9. Can you send a quote for Bizagi Simulator?\nThe Bizagi Simulator is not sold as a standalone product. It is included within the Bizagi Platform. For a commercial proposal, please Contact us .\n10. Can you provide a commercial proposal or licensing information for X number of employees?\nWe’d be happy to help! Since Bizagi Modeler is part of the Bizagi Platform, we offer tailored proposals based on your organization’s size and goals. Please Contact us for a personalized quote.\n11. Do you offer a trial or demo license, and how can I get one?\nBizagi does not offer trial licenses for the platform. However, you can explore the free version of Bizagi Modeler for process modeling. For a full platform demonstration or to discuss your needs, please Contact us .\n12. Can we schedule a call to discuss our needs?\nAbsolutely! Please Contact us to schedule a conversation with our team."
+    ]
+   },
+   {
+    "url": "https://go.bizagi.com/Brochure-BizagiPricing_LP1Registration.html",
+    "title": "Discover Bizagi's flexible, usage-based pricing model",
+    "excerpts": [
+     "bizagi-logo\n\nBrochure\n\nDiscover Bizagi's flexible, usage-based pricing model\n\nSubmit your details to receive the download\n\nBizagi’s Platform-as-a-Service (PaaS) offers consumption-based pricing that allows you to start small, scale easily, and only pay for what you use. Our shared success model ensures you realize true ROI, with faster deployment, reduced risk, and no infrastructure investment.\n\nGet:\n\n* Unlimited users and apps\n* Real-time budget visibility\n* Built-in AI capabilities without complex token costs\nMockup Image\nGet your free copy\nbizagi-logo\n|   \nPrivacy Policy | Terms and Conditions | Unsubscribe\nCopyright 2002 - Bizagi. All Rights Reserved."
+    ]
+   },
+   {
+    "url": "http://www.bizagi.com/about",
+    "title": "About | Bizagi",
+    "excerpts": [
+     "Gustavo-quote.png\n\"Bizagi was created to help businesses create better processes. We are passionate about helping our customers deliver business value from their automation projects.\nWith the evolution of automation and AI there has never been a more exciting time to be in the industry and we’re proud to be leading the market with our innovative AI strategy, focused on delivering business results.”\nGustavo Gomez CEO, Bizagi\n\nValue-driven investment\n\nCustomer success program\n\nYour success is our mission so you’ll get a dedicated Customer Success Director who will support you in identifying and delivering your first project to ensure that it delivers real value.\n\nRapid return on investment\n\nWe’ll help you deliver your first project to ensure early success, then we’ll support you to become self-sufficient for ongoing innovation.\n\nConsumption-based pricing\n\nOur consumption-based pricing model gives you unlimited users and apps and allows you to scale based on your business needs."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/bizagi-platform",
+    "title": "Bizagi Platform Review 2026: Pricing, Pros & Cons",
+    "excerpts": [
+     "⇄ search legion\nCategories Reviews Comparisons Price tracker News How we review\nHome / Business process management software / Bizagi Platform review\nReview · BPM software\nBizagi Platform\n\nBizagi Platform review\n\nA broad low-code process platform, but consumption-based billing and unpublished prices make costs hard to judge upfront.\nEdited by Jared Mousseau · Updated Nov 6, 2026 · 2 sources\nReview\n6.0 /10 Search Legion score\nWe may earn a commission if you buy through links on this page. It never changes a score or a ranking. How we make money\n\nThe bottom line\n\nStrong process-orchestration scope; unclear pricing keeps Bizagi hard to evaluate.\nBizagi Platform brings process orchestration, AI-powered automation, low-code apps, integrations, task management and governance controls into one platform. The pricing page lists unlimited users and apps, with billing based on consumption.\nMonthly and annual prices, a starting price and a free-trial term are not published on the vendor's site. Bizagi Modeler has a free version, but that is distinct from the consumption-priced platform.\n\n...\n\nWhat doesn't\n\n* Starting price is not published\n* Monthly and annual prices are not published\n* Billing is based on consumption\n* Free-trial terms are not published\n\n01 What Bizagi Platform actually does\n\nBizagi Platform is a low-code platform for orchestrating business processes that involve people, systems, bots and data. Its stated aim is to give organizations a way to connect that work, automate parts of it with AI and build apps around operational processes.\nThe product combines enterprise orchestration, AI-powered automation and low-code app development.\n\n...\n\n* No per-user or per-app ceiling listed: The published pricing information says the Platform plan includes unlimited users and unlimited apps.\nThat combination may suit organizations trying to coordinate more than one automation type in a single process environment. The trade-off is that these are broad capability descriptions: the published materials do not spell out implementation requirements or feature-level boundaries.\n\n03 Where it falls short\n\nThe biggest evaluation problem is price opacity. The published pricing information describes Bizagi Platform as consumption-based, but lists no starting price, monthly or annual rate, or billing unit beyond consumption. It also does not publish usage thresholds or caps. Unlimited users and apps do not mean unlimited cost: the available information does not show how consumption is measured or what drives the bill.\nA free Bizagi Modeler version is listed for BPMN modeling and diagramming, but that should not be read as a free Platform plan. The published details do not list a free trial for the Platform, either. With no published rate or clear usage calculator in the materials, buyers cannot readily estimate costs or compare like-for-like against subscription-priced alternatives.\nThe product descriptions also leave key technical details unspecified. They name AI automation, integrations and governance controls, but do not identify supported AI services, specific connectors, or the controls available.\n\n...\n\n04 Bizagi Platform pricing: what you'll actually pay\n\nBizagi’s published pricing details do not give a monthly or annual price. The Platform is billed based on consumption, so the amount you’ll pay depends on usage; the published pricing information does not define the meter or publish a starting price. That makes it hard to budget before a sales conversation.\nThe Bizagi Platform plan lists unlimited users and unlimited apps, but those allowances do not mean usage is free or unlimited. There is no published tier ladder here, so we can’t calculate a price jump between tiers. No add-ons are listed in the published pricing details; that does not confirm whether optional paid services exist.\nBizagi Modeler is a separate offering with a free version for BPMN modeling and diagramming. Don’t treat that as a free Platform plan for running apps. Pricing details are low-confidence, and the source does not specify billing cadence, usage rates, overages or a free trial. Get those terms in writing before comparing total cost with a fixed-price alternative.\n\n...\n\nThe available plan information lists unlimited users, unlimited apps and usage-based billing for organizations building and running apps. Bizagi Platform also offers orchestration, AI-powered automation, low-code apps, systems integration, task management and governance controls. Specific feature availability by plan is not published.\n\nSources\n\n1. Bizagi Platform homepage\n2. Bizagi Platform pricing, compiled via web search from bizagi.com, g2.com\nBIZAGI PLATFORM · PLANS Nov 6, 2026\n* Bizagi Platform Quote\n* Bizagi Modeler Quote\nFree plan YES\nTrial —\nSource: bizagi.com · confidence: low\nVisit bizagi.com ↗\nOn this page"
+    ]
+   },
+   {
+    "url": "https://marketplace.microsoft.com/en-us/marketplace/apps/bizagi.bizagi_digital_process_automation_platform?tab=Overview",
+    "title": "Bizagi Automation Platform - GBP",
+    "excerpts": [
+     "Marketplace\nProducts \n\n\n\nSign in \n All Products  Categories  Industries  Partners \nProducts\nBizagi Automation Platform - GBP\nBizagi Automation Platform - GBP image\n\nBizagi Automation Platform - GBP\n\nby Bizagi\n\nSaaS\nAzure benefit eligible\n 4.7 (256ratings)\nPricing Price varies\nGet it now\nOverview Plans + Pricing Ratings + reviews Details + support\n\nModern Apps Powered by Process\n\nBizagi brings together the best of both worlds: low-code applications and process automation. It enables rapid solution delivery while achieving business agility, operational efficiency, governance and compliance, and standardization.\nLeader in BPM, DPA, Low-Code, No-Code, Process Simulation and Process Mining - G2 2025 Spring Reports\nBizagi:\n* Shared Success Business Model with consumption-based pricing that scales with your use\n* Tames the complexity of applications, processes, governance, and experiences needed to power the modern enterprise"
+    ]
+   },
+   {
+    "url": "https://www.bizagi.com/company",
+    "title": "About | Bizagi",
+    "excerpts": [
+     "Business Orchestration for AI Impact | Bizagi Business Orchestration for AI Impact | Bizagi\n* \n* Platform Platform\n* PLATFORM CAPABILITIES\n* Platform Overview\n* Process Automation\n* Artificial Intelligence\n* Case Management\n* Business Orchestration\n* Low-Code Apps\n* Process Modeler\n* KEY FEATURES\n* AI Agents\n* AI Workers\n* AI Assistant\n* Cloud-Native PaaS\n* Governance\n* Experience Matrix\n* Integration\n* PLATFORM RESOURCES\n* Demos\n* AI Agents ROI Calculator\n* Documentation\n* Pricing\n* Trust Center\n* Support\n* Bizagi Services\nBizagi-Platform-Overview-brochure.png Platform Brochure: Your quick guide to our platform\nBizagi demos Demo Center: Browse feature and use-case demos\nDHL Logo\nSee how DHL Group orchestrates the enterprise with Bizagi\n\n5 million cases processed per year"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b0657773ba762a53ea24f45e93656a9d"
+ }
+}

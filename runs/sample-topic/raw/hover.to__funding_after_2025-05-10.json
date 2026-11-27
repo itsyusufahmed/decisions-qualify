@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Hover",
+  "website": "https://hover.to",
+  "band": "rich"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Hover",
+   "website": "https://hover.to",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.687,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.9687939819265566
+   }
+  },
+  "usage": {
+   "input_tokens": 5615,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://pitchbook.com/profiles/company/55767-16",
+    "title": "Hover (Multimedia and Design Software) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Hover (Multimedia and Design Software) Valuation & Funding\n\n* Deal Type | Date | Amount | Raised to Date | Post-Val | Status | Stage\n* 12. Debt - General | 19-Feb-2026 | $3.6M |  |  | Completed | Generating Revenue\n* 11. Mezzanine | 12-Sep-2025 |  |  |  | Completed | Generating Revenue\n* 10. Mezzanine | 10-Sep-2024 |  |  |  | Completed | Generating Revenue\n* 9. Mezzanine | 30-Sep-2022 |  |  |  | Completed | Generating Revenue\n* 8. Later Stage VC (Series D) | 17-Nov-2020 |  |  |  | Completed | Generating Revenue"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/hover-san-francisco-ca-us/fundraising",
+    "title": "Hover Funding History, Valuation and Investors - aVenture",
+    "excerpts": [
+     "UpdatedNov 13, 2026\n<Hover logo>\n\nHover\n\nHover, Inc.: Advanced 3D mapping and computer vision software for home improvement and insurance sectors.\n* Employees\n* 464\n* Profile\n* Private company\nwebsite crunchbase\nfacebook\ngithub\nlinkedin\ntwitter\nwellfound\n* Founded\n* 2011\n* HQ\n* San Francisco, CA, US United States\nDisclosed Funding$132.3 million\nLast Deal Details$60 millionSeries D\nCurrent Valuation$490,000,000Post-money\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date | Post-Money Valuation | Investors\n* Series D | November 2020 | View Series D details: $60,000,000 | $132,300,000 | $490,000,000 | 10\n* Series C | April 2019 | View Series C details: $25,000,000 | $72,300,000 | - | 3\n* Series B | January 2018 | View Series B details: $25,000,000 | $47,300,000 | - | 3\n* Series A | November 2015 | View Series A details: $6,000,000 | $22,300,000 | - | 7\n* Convertible Note | November 2013 | View Convertible Note details: $5,200,000 | $16,300,000 | - | 0\n* Series A | November 2013 | View Series A details: $5,000,000 | $11,100,000 | - | -\n* Series A | March 2013 | View Series A details: $3,000,000 | $6,100,000 | - | 0\n* Seed | December 2012 | View Seed details: $3,100,000 | $3,100,000 | - | 4\n\nInvestors\n\nHover has raised money from at least 16 different investors as of October 31, 2026\n* Name | Location | Links | Type | Employees | Round(s)\n* <Travelers> Travelers | New York City, NY, US | Website LinkedIn | Company | 32,500 | Series DLead\n* <Guidewire Software> Guidewire Software | San Mateo, CA, US | Website LinkedIn | Company | 3,415 | Series D\n\n...\n\n* <Kevin Compton> Kevin Compton | - | - | Person | - | Seed\nLoad More\n{\"@context\":\"schema.org\",\"@type\":\"Organization\",\"@id\":\"aventure.vc/companies/hover-san-francisco-ca-us#organization\",\"url\":\"aventure.vc/companies/hover-san-francisco-ca-us\",\"name\":\"Hover\",\"legalName\":\"HOVER Inc.\",\"description\":\"Hover, Inc.: Advanced 3D mapping and computer vision software for home improvement and insurance sectors.\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"images-v2.aventure.vc/logos/e-a/E-ALN0KKWPOaetQzlFGJEow.jpeg\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"images-v2.aventure.vc/logos/e-a/E-ALN0KKWPOaetQzlFGJEow.jpeg\"},\"sameAs\":[\"hover.to\",\"crunchbase.com/organization/hover-4\",\"facebook.com/hover3d\",\"github.com/hoverinc\",\"linkedin.com/company/hover-inc-\",\"x.com/hover3d\",\"wellfound.com/company/hover-3\"],\"foundingDate\":\"2011\"}\n{\"@context\":\"schema.org\",\"@type\":\"CollectionPage\",\"@id\":\"aventure.vc/companies/hover-san-francisco-ca-us/fundraising#webpage\",\"url\":\"aventure.vc/companies/hover-san-francisco-ca-us/fundraising\",\"name\":\"Hover Financing History - aVenture Research\",\"description\":\"Recorded financing events, disclosed amounts, and participants for Hover.\",\"about\":{\"@type\":\"Organization\",\"@id\":\"aventure.vc/companies/hover-san-francisco-ca-us#organization\"},\"mainEntity\":{\"@type\":\"Organization\",\"@id\":\"aventure.vc/companies/hover-san-francisco-ca-us#organization\"},\"isAccessibleForFree\":false,\"hasPart\":{\"@type\":\"WebPageElement\",\"isAccessibleForFree\":false,\"cssSelector\":\".profile-paywalled\"},\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"aVenture\",\"url\":\"aventure.vc\"},\"dateModified\":\"2026-11-14T05:20:58.377Z\"}"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/hover",
+    "title": "Hover — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "3. › Hover\n\nHover\n\nOne Connected Platform for Construction and Renovation Projects\nSave\nFollow\nHover is a computer vision company in San Francisco, United States, founded in 2011. It has raised $126.1M across 7 rounds, most recently a $60.0M Series D in November 2020.\nComputer Vision Construction Tech SaaS\nShare Claim or update this profile Report data issue\nHeadquarters San Francisco, California\nEmployees 201–500\nFounded 2011\nBusiness Model B2B\nWebsite hover.to\nTotal Funding $126.1M\nLast Round $60.0M Series D Nov 2020\nRounds 7\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\nAbout Funding History Investors Tech & App Stack\nIndexed holds 7 funding rounds and 8 investors for this company. Create a free account to use credits for reveals, or explore the API .\n\nAbout\n\nHOVER transforms smartphone photos into interactive, accurate 3D models of homes and buildings for use in construction, insurance, and remodeling. Contractors, insurance adjusters, and homeowners use the platform to generate precise measurements, design visualizations, cost estimates, and project proposals from a single mobile app. The company serves major insurers including State Farm and Nationwide, and building material brands like Owens Corning and James Hardie.\nLinkedIn X (Twitter) GitHub\n\nFunding History\n\nData from Indexed.vc · Updated October 27, 2026 · Cite\nSeries D Series D Nov 2020\n$60.0M\nNov 2020\n\n6 moreevents\n\n* Series C 2019 3 investors\n* Series B 2018 3 investors\n* Series A 2015\nFunding: Seed through Series D. Amounts, valuations, and investors where available.\nCreate Free Account\n\nInvestors"
+    ]
+   },
+   {
+    "url": "https://www.hiive.com/securities/hover-stock",
+    "title": "Hover Stock | Current Price $2.11 | Invest or Sell",
+    "excerpts": [
+     "About Hover\n\nHover offers a property data platform to insurance carriers, contractors, roofers, remodelers, homeowners, and construction technology partners. It combines computer-vision 3D property reconstruction with automated measurements and estimates.\nFounded\n2011\nEmployees\n201-500\nHeadquarters\nSan Francisco, California\nWebsite\nhover.to\n\nFunding history\n\n* Close date | Class | Total Raised | Post-money | PPS | Investors\n* November 2020 | Series D | $60M | $490M | — | Nationwide, State Farm Ventures, Travelers, Alsop Louie Partners, GV, Guidewire Software, Inc., Menlo Ventures, Standard Industries\n* April 2019 | Series C | --- Sign up to see this value | --.- Sign up to see this value | --.-- Sign up to see this value | ------- ---, ------- ---, ------- ---- Sign up to see this value\n* January 2018 | Series B | --- Sign up to see this value | --.- Sign up to see this value | --.-- Sign up to see this value | ------- ---, ------- ---, ------- ---- Sign up to see this value\n* November 2015 | Series A | --- Sign up to see this value | --.- Sign up to see this value | --.-- Sign up to see this value | ------- ---, ------- ---, ------- ---- Sign up to see this value\nShowing 4 of 5 rounds\nSign up to view all rounds View all rounds\nJoin thousands of investors and shareholders on Clarity.\n$300M+\nof monthly transaction volume i\n61%\nof US decacorns have traded on Clarity ii\n95%+\nof tier 1 VCs work with Clarity iii\n$6B+\nof closed transactions iv\ni Based on a 6-month rolling average. ii Source: CB insights list of US unicorn companies, iii Republic’s list of tier-1 venture capital firms. iv Total closed transaction volume since inception.   Last updated on: August 28, 2026"
+    ]
+   },
+   {
+    "url": "https://www.clarity.com/browse-companies/hover-stock",
+    "title": "Hover Stock | Current Price $2.08 | Invest or Sell | Clarity - Hiive",
+    "excerpts": [
+     "About Hover\n\nHover offers a property data platform to insurance carriers, contractors, roofers, remodelers, homeowners, and construction technology partners. It combines computer-vision property reconstruction with automated measurements and estimates.\nFounded\n2011\nEmployees\n201-500\nHeadquarters\nSan Francisco, California\nWebsite\nhover.to\n\nHover funding & deal history\n\n* Close date | Event type | Amount | Post-money | PPS | Known investors\n* November 2020 | Series D | $60M | $490M | — | Nationwide, State Farm Ventures, Travelers, Alsop Louie Partners, GV, Guidewire Software, Inc., Menlo Ventures, Standard Industries\n* April 2019 | Series C | $25M | — | — | Menlo Ventures, GV, Standard Industries\n* January 2018 | Series B | $25M | — | — | GV, Standard Industries, The Home Depot\n* November 2015 | Series A | $5.1M | — | — | Alsop Louie Partners, Almaz Capital, Maverick Investments\n* December 2012 | Seed | $3.1M | — | — | Almaz Capital, McKenna Management, Maurice Werdegar, de Anda Capital\nData provided for informational purposes only and should not be the basis of an investment decision. Clarity has not verified this data as accurate or up to date. Funding round data, including implied market capitalization at a given price, price per share (PPS), valuations, total raised, and investors, are estimates based on information from third-party sources believed to be reliable and will vary depending on the availability of information, funding-round data, transaction history, or shares outstanding.\n\n...\n\nHover’s most recent funding round, a $60M Series D round in November 2020, valued the company at $490M post-money. Verified Clarity users can also see its current valuation, based on the Clarity Price, as of November 23, 2026.\nHow much funding has Hover raised?\nHover has raised $118.2M across 5 funding rounds. Its most recent was a $60M Series D round in November 2020.\nWho are Hover’s investors?\nHover’s investors include Nationwide, State Farm Ventures, Travelers, Alsop Louie Partners, GV, Guidewire Software, Inc., Menlo Ventures, Standard Industries, which invested in its November 2020 round. The funding history above lists investors for every round.\nWhere is Hover headquartered?\nHover is headquartered in San Francisco, California.\nHow can I invest in Hover?"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/hover/__53HLoHapLi2_78FAfIhQB6J4kVKxKbCUubEIjcG5Rmc",
+    "title": "Hover - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website hover.to\nSocial X Facebook\nKey Metrics\nFounded Year\n2011\nLocation\nSan Francisco, United States\nStage\nSeries D\nTotal Funding\n$142M in 9 rounds\nLatest Funding Round\nSeries D, Nov 17, 2020, $*****\nInvestors\nGoogle Ventures & 24 more\nRanked\n3 rd among 846 active competitors\nEmployee Count\n483 as on Aug 31, 2026\nSimilar Companies\nMatterport & 834 more\nView Hover's full profile"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/hover-1",
+    "title": "Hover — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Dealroom.co\nProduct Reports Resources Pricing\nLogin Book a demo Demo\nProduct Reports Resources Pricing Login Book a demo\nProfiles / Companies / Hover\nHover logo H\nCOMPANY PROFILE\n\nHover\n\nRequest full access →\nProperty measurement and design software for construction professionals\nSan Francisco, United States Founded 2011 Fintech\n\nAbout Hover\n\nHover develops software that converts smartphone photos of homes and buildings into interactive 3D models. Its tools support property measurement, design visualization, cost estimates, material lists and proposals.\nThe software serves construction professionals, insurance experts and homeowners planning and scoping property projects. Hover charges per project and offers paid annual plans with additional features and discounted project pricing.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 484\nOpen positions 27\nDealroom signal 80.7 /100\nIndustry Fintech, Real Estate\nSub-industry Real Estate Software, Insurance\nSector Modeling, Insurtech Claim, House and Property Insurance, PandC Insurance\nTechnology 3D Technology, Big Data, Deep Tech\nBusiness model SaaS\nClient focus B2B, B2C\nLinks Website LinkedIn X\nLocal ecosystem ↗\nHeadcount 100–500 Current team size\nTotal funding $100–500M Disclosed equity funding\nUnlock exact values This page shows ranges. Dealroom has the exact numbers for Hover and the history behind them.\nWorkforce by country 13 countries\n\n...\n\nFunding history\n\n7 recorded events\nCompany financing events and reported valuations.\n* Deal type | Date | Amount | Valuation | Investors | Source\n* SERIES D Other financing | Nov 2020 | $60M | $240M | Standard Investments · Nationwide Ventures · Travelers · State Farm Ventures | —\n* SERIES C Other financing | Apr 2019 | $25M | $100M | Menlo Ventures | —\n*  |  |  |  |  | \n*  |  |  |  |  | \n*  |  |  |  |  | \n*  |  |  |  |  | \n*  |  |  |  |  | \nShowing the latest 2 of 7 recorded events Book a demo for the full funding history →\n\n...\n\nInvestors\n\n12 investors on the cap table\nFrom Dealroom's funding and investor records, grouped by the round each investor first entered.\n\nSeed 4 investors entered at this stage\n\n* Almaz Capital\n* MM McKenna Management\n* Kevin Compton\n* DC De Anda Capital\n\nSeries A 2 investors entered at this stage\n\n* Alsop Louie Partners\n* GV\n\nSeries B and later 6 investors entered at this stage\n\n* Menlo Ventures\n* Travelers\n* State Farm Ventures\n* Standard Investments\n* Nationwide Ventures"
+    ]
+   },
+   {
+    "url": "https://capitalatlas.ai/startups/hover",
+    "title": "Hover investors and funding rounds | Capital Atlas",
+    "excerpts": [
+     "Hover\n\nSoftware Series D San Francisco, US · hover.to\nSee the investors Find investors for my raise\nLatest round Series D\nLast raised Nov 2020\nTotal raised $119M\nInvestors 13\n\nAbout Hover\n\nHover, Inc. is a software company focused on transforming the construction and renovation industries through innovative measurement and design solutions.Founded in 2011 and headquartered in San Francisco, US, Hover, Inc. specializes in software for construction and renovation professionals.00 mn on November 17, 2020.Hover offers an integrated software platform designed for construction and renovation professionals, including contractors, builders, and insurance professionals. Its core products enable users to measure properties, create designs, and generate comprehensive takeoff lists without extensive manual effort.Hover generates revenue through a subscription-based model that grants access to its suite of software tools for the construction and insurance sectors. Clients engage under structured agreements providing direct access to the platform's capabilities.00 mn in November 2020, Hover plans to innovate its product offerings and expand into new geographic regions. The company is focused on designing new features and may target expansion into more European markets by 2022.\n\n...\n\nFunding rounds\n\n1. Series D\nNov 17, 2020\nAmount\n$60M\nInvestors\nLocked\n2. Series C\nApr 25, 2019\nAmount\n$25M\nInvestors\nLocked\n3. Series B\nJan 29, 2018\nAmount\n$25M\nInvestors\nLocked\n4. Series A\nNov 19, 2015\nAmount\n$6M\nInvestors\nLocked\n5. Seed\nOct 1, 2012\nAmount\n$3.1M\nInvestors\nLocked\n\nQuestions about Hover\n\nWho invested in Hover?\nHover has 13 investors on record across 5 venture rounds. Sign up free to see every VC on the cap table and the rounds they joined. How much funding has Hover raised?\nHover has raised 5 venture rounds. Sign up free to see how much each round raised and the total. When did Hover last raise money?\nHover's most recent round on record is a Series D, in Nov 2020."
+    ]
+   },
+   {
+    "url": "https://app.dealroom.co/companies/hover_1",
+    "title": "Hover company information, funding & investors | Dealroom.co",
+    "excerpts": [
+     "Hover\n\nSave\nProperty measurement and design software for construction professionals.\nHQ location\nSan Francisco, United States\nWebsite\nhover.to\nLaunch date\nMar 2011\nEmployees\n201-500people\nEnterprise value\n$240—360m\nJobs\nView job openings\ntwitter.com/hover3d facebook.com/hover3d linkedin.com/company/hover-inc-/ apps.apple.com/app/id942568673 play.google.com/store/apps/details?id=com.analyticadevelopment.android.hover\nSomething missing? Suggest an update\n* B2B\n* B2C\n* saas\n* subscription\n* fintech\n* real estate\n* insurance\n* real estate software\n* 3d technology\n* big data\n* deep tech\n* dt and ls\n* pandc insurance\n* house and property insurance\n* insurtech claim\n* modeling\nOverview Similar companies Patents (59)\nFunding Investors\nEdit\n* Date | Investors | Amount | Round\n* Dec 2012 | * Almaz Capital\n* McKenna Management\n* Kevin Compton\n* * De Anda Capital | $3.1m | Seed\n\n...\n\n* Apr 2019 | * Menlo Ventures | $25.0m | Series C\n* Nov 2020 | * Menlo Ventures\n* Guidewire Software\n* Alsop Louie Partners\n* Travelers\n* Standard Investments\n* State Farm Ventures\n* * Nationwide Ventures | $60.0m | Series D\n* Total Funding |  | 000k | \nUpgrade to view funding data\nUpgrade plan\nFinancials\nEstimates*\nGet premium to view all results\nEdit\nRevenues, earnings & profits over time\n\n...\n\n* R&D budget | 0000 | 0000 | 0000\nSource: Company filings or news article, Equity research estimates\nSign in to unlock notes & more\nCreate a free account to save notes, track companies, and access investor insights.\nLogin Book a Demo\nMore about Hover\nMade with AI Edit\nHover develops software that converts smartphone photos of homes and buildings into interactive 3D models. Its tools support property measurement, design visualization, cost estimates, material lists and proposals.\nThe software serves construction professionals, insurance experts and homeowners planning and scoping property projects. Hover charges per project and offers paid annual plans with additional features and discounted project pricing."
+    ]
+   },
+   {
+    "url": "https://useharvest.com/company/hover",
+    "title": "Hover Stock Price & Valuation (Nov 2026) | Harvest",
+    "excerpts": [
+     "Is Hover publicly traded?\n\nNo. Hover is a private company. Its shares don't trade on a public stock exchange, and it has no ticker symbol.\nLatest valuation $490M Latest valuation on file\nLast round price $5.45 Per share, Series D round · Nov 2020 · $490M post-money\nLast updated Nov 21, 2026 .Private-market prices are indicative estimates, not quotes.\n\nHover Stock Price History\n\n...\n\nOverview\n\nHover is a software company that provides a property intelligence platform for creating interactive 3D models of properties from smartphone photos for the construction and insurance industries.\nWebsite hover.to\nHeadquarters San Francisco, California, United States\nRegion United States\nMarket Cap\n$490.0M\nFounded\nN/A\nEmployees\nN/A\n\nHover Valuation\n\nHover was valued at $490M after its Series D round in Nov 2020, the latest valuation on file.\nHover has raised $116M across 4funding rounds on file.\nA private company's valuation is set when it raises money. Between rounds, secondary-market prices show what buyers are paying for existing shares. How private market valuations work .\n\nFunding Rounds\n\nHover has raised total funding of$116,000,000 across 4rounds from investors including GV, Alsop Louie Partners, Menlo Ventures, Canyon Oak Ventures.\nTotal Raised\n$116.0M\nLatest Round\nSeries D\n* Round | Date | Amount Raised | Valuation\n* Series D | Nov 2020 | $60,000,000 | $490,000,000\n*  |  |  | \n*  |  |  | \n*  |  |  | \n3 more rounds and 9 investors, free with an account\nSign up to see round details\n\nInvestors\n\nHover has 9 investors, including GV, Alsop Louie Partners, Menlo Ventures, Canyon Oak Ventures.\n* Investor | Type | Website\n* Alsop Louie Partners | Other | —\n*  |  | \n*  |  | \n*  |  | \n*  |  | \n8 more investors, free with an account\nSign up to see investor details"
+    ]
+   }
+  ],
+  "decision_id": "decisions_b0be9b4cdb63d5e7d5f403d792cb0a72"
+ }
+}

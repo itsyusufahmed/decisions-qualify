@@ -1,0 +1,20 @@
+# HIPAA-gap funnel, stage 2 of 3: the customers pages.
+# Asked only of stage 1's fit companies (SOC 2 yes, HIPAA no). One request per company (evidence tag: customers).
+# Gate: the company markets to the healthcare industry (a dedicated industry or solutions page, named healthcare
+# customers, or an explicit statement). Soft criteria ride along for ranking: a named large-enterprise customer and a
+# public customer list.
+# Input: stage 1's fit.csv. Output fit.csv feeds stage 3.
+
+name: hipaa-gap-stage2-customers
+description: Markets its product to the healthcare industry, per its own solutions, industry or customer pages.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+
+gates:
+  - criterion: sells_to_industry
+    params: {industry: healthcare}
+
+soft:
+  - criterion: names_enterprise_customers
+  - criterion: names_customers_publicly

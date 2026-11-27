@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Incorta",
+  "website": "https://incorta.com",
+  "band": "medium"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Incorta",
+   "website": "https://incorta.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:41-05:00",
+ "http_status": 200,
+ "latency_s": 0.441,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9521238210983626
+   }
+  },
+  "usage": {
+   "input_tokens": 2202,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://incorta.com/platform/security",
+    "title": "Analytics Data Security, Privacy & Compliance | Incorta",
+    "excerpts": [
+     "Leverage your existing security framework\nGrant access based on user- or role-based permissions by integrating with Okta, OneLogin and Microsoft Active Directory.\nSecurity, trust and transparency\nApply best practice measures to ensure data privacy, security and compliance with GDPR, CCPA and SOC 2.\n\nProtect data, manage users and scale\n\n* Easily integrate with your existing security framework including Okta, OneLogin and Microsoft Active Directory (AD) , granting access based on user- or role-based permissions\n\n...\n\n* Valid SOC 2 Type II Report, produced by an independent auditor and updated annually, represents an attestation that an organization has adhered policies and controls that align with the standards\n\n...\n\nIncorta’s SOC 2 Type II Report is available for review upon request by contacting infosec@incorta.com\nIncorta data security features"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/legal-pages/incorta-security-terms",
+    "title": "Security Terms | Incorta",
+    "excerpts": [
+     "Such safeguards are no less rigorous than those used by Incorta for its own information of a similar nature;\n4. Incorta is in and will remain in compliance with its information security program in all material respects; and\n5. Without limitation of the foregoing, Incorta has implemented and will maintain the following minimum controls with respect to Personal Data:\n‍\nSecurity Control Category\nDescription\nInformation Security Program\n\n...\n\n* Prohibit actions that can open security vulnerabilities to areas or systems that hold Personal Data\n* Securely dispose of records containing Personal Data so that the information cannot be read or reconstructed after it is no longer needed to comply with business purposes or legal obligations\n\n...\n\n* Conduct reasonable background checks (including criminal background checks) of any personnel or third parties who will have access to Personal Data or relevant information systems, and repeat the checks at appropriate and adequate intervals."
+    ]
+   },
+   {
+    "url": "https://apis.io/security/incorta/incorta-trust-center",
+    "title": "Incorta Trust Center | APIs.io Security",
+    "excerpts": [
+     "1. Home\n2. Incorta\n3. Security\nIncorta · Trust Center\n\nIncorta Trust Center\n\nTrust center\nIncorta maintains a public trust center covering its security and compliance posture.\nCompany Enterprise Analytics Business Intelligence Data Platform Data Analytics Data Integration Dashboards\nTrust center: https://www.incorta.com/security\n\nCertifications & Compliance\n\nSource\n\nTrust Center\n\nincorta-trust-center.yml YAML JSON Download Raw ↑ Copy\ngenerated: '2026-07-19'\nmethod: searched\nprobe: true\ntype: TrustCenter\nsource: https://www.incorta.com/security\nurl: https://www.incorta.com/security\n# Incorta publishes a security posture page and Security Terms. It does NOT\n# publicly assert holding named third-party certifications; the frameworks below\n# are the industry-standard safeguards Incorta states it aligns to, plus the\n# audit-report families it references in its Security Terms. Not confirmed certs.\nstandards_aligned:\n- ISO/IEC 27002:2013"
+    ]
+   },
+   {
+    "url": "https://incorta.com/security",
+    "title": "Security Terms | Incorta",
+    "excerpts": [
+     "The terms and conditions in this attachment (the “Security Terms”) shall apply when, during the course of providing Services to Customer, Incorta (a) Processes Personal Data or (b) requires access to Customer’s computer network or telecommunications systems (“Customer Network”). Nothing in these Security Terms is intended to limit or relieve Incorta of its most basic obligation to implement and maintain an effective information security program.\n\n...\n\nSuch safeguards are no less rigorous than those used by Incorta for its own information of a similar nature;\n4. Incorta is in and will remain in compliance with its information security program in all material respects; and\n5.\n\n...\n\nIn addition to any other audit obligations that may be contained in this Agreement, Customer or its designated third party, at its sole expense, may inspect (i) Incorta’s information security and"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-4vnhp7q2eyppg",
+    "title": "Incorta Open Data Delivery Platform | AWS Marketplace",
+    "excerpts": [
+     "- Prebuilt solutions: AI-driven templates that automate the ingestion, modeling, and mapping process to increase data quality and reduce data engineers overhead while delivering frequently refreshed, trusted, and secured data to your Lakehouse of choice.\nIncorta Open Data Delivery Platform Products\nThe Incorta Open Data Delivery Platform can be deployed on Incorta Cloud, a fully managed service, or On-Premise. It is available in two Tiers: Standard and Enterprise.\nBoth Standard and Premium Tier include the following features: - The complete unified data and analytics platform - SQLi and SQL-based applications to query data within Incorta - Security compliance for SOC 2, Type II, and GDPR - Data and Credential Encryption - Two Incorta Environments: Production and Development\nIncorta Open Data Delivery Platform Standard includes: - 2 Environments: 1 Production and 1 Non-production - Spark Usage: .25x - Security Compliance: Soc 2 Type II and GDPR - Industry Compliance:"
+    ]
+   },
+   {
+    "url": "https://docs.incorta.com/6.0/g-incorta-security-guide",
+    "title": "Incorta Security Guide",
+    "excerpts": [
+     "The Incorta CLI only allows for the import and export of metadata and does not expose data stored in Incorta.\n\n Authentication Types\n\nIncorta supports various types of user authentication for a given tenant. To learn more, review Tenant Security Configurations .\nIncorta supports various Authentication Types for the Incorta Analytics Services as a tenant configuration.\n\n...\n\nIncorta employs various types of preventive measures to thwart a variety of injection attacks.\n\n Reference Injection\n\nIn this type of injection attack, a reference can be a database key, a URL, a filename, or some other kind of lookup index."
+    ]
+   },
+   {
+    "url": "https://docs.incorta.com/5.2/g-incorta-security-guide",
+    "title": "Incorta Security Guide",
+    "excerpts": [
+     "Authentication is tenant specific in Incorta, and as such, is a Tenant Configuration in the Cluster Management Console.\nMetadata that describes objects in Incorta such as tenants, schemas, business schema, session variables, and dashboards are accessible using the Incorta Command Line Interface (CLI).\n\n...\n\nIncorta supports various types of user authentication for a given tenant. To learn more, review Tenant Security Configurations .\n\n...\n\n* File paths\n* URLs\n* JavaScript and other expression languages\nIncorta employs various types of preventive measures to thwart a variety of injection attacks.\n\n Reference Injection\n\nIn this type of injection attack, a reference can be a database key, a URL, a filename, or some other kind of lookup index. Incorta prevents the injection and ensures that this type of injection does not allow for command execution.\n\n...\n\nIn order to help prevent XSS attacks, Incorta sanitizes rendered data using common techniques for output escaping and input encoding. In addition, Incorta recommends the following:\n* Enable HTTPS"
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/legal/incorta-security-terms",
+    "title": "Security Terms | Incorta",
+    "excerpts": [
+     "including data centers or premises where the Personal Data is stored at or accessed from, and (ii) Incorta’s Processing practices, (“Inspection”).\n\n...\n\nGet more from Incorta\n\nThe latest news, updates and resources from Incorta in your inbox\nThis website uses cookies to enhance site navigation, analyze site usage, and assist in our marketing efforts. Please select your cookie preferences. You can read more in our Cookie Policy.\nCOOKIES SETTINGS REJECT ALL ACCEPT ALL COOKIES\nCompany Logo\n\nPrivacy Preference Center\n\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies."
+    ]
+   },
+   {
+    "url": "https://www.incorta.com/legal-pages/incorta-data-processor-agreement",
+    "title": "Data Processing Agreement | Incorta",
+    "excerpts": [
+     "Google Cloud Microsoft Azure\nCompany\nAbout\nAbout Us Leadership Careers\nGet In Touch\nContact Us Legal\nLogin Try Incorta\n\n**Data Processing Agreement\n\n**\nINCORTA, INC.\n‍\nDATA PROCESSING ADDENDUM\n‍\n\n...\n\nNotwithstanding any provision to the contrary, we may modify or update the Security Terms at our discretion provided that such modification or update does not result in a material degradation in the protection offered by the Security Terms.\n3.4. Confidentiality.\n\n...\n\nand in particular that Personal Data will be transferred to and Processed by Incorta in the United States and in other jurisdictions where Subprocessors have operations.\n\n...\n\n* 3.3 Without prejudice to the rights granted in Section 3.2 above, if the requested audit scope is addressed in a SOC, ISO, NIST, PCI DSS, HIPAA or similar audit report issued by a qualified third"
+    ]
+   },
+   {
+    "url": "https://docs.incorta.com/5.1/g-incorta-security-guide",
+    "title": "Incorta Security Guide",
+    "excerpts": [
+     "Metadata that describes objects in Incorta such as tenants, schemas, business schema, session variables, and dashboards are accessible using the Incorta Command Line Interface (CLI). The Incorta CLI only allows for the import and export of metadata and does not expose data stored in Incorta.\n\n Authentication Types\n\nIncorta supports various types of user authentication for a given tenant. To learn more, review Tenant Security Configurations .\nIncorta supports various Authentication Types for the Incorta Analytics Services as a tenant configuration.\n\n...\n\nIncorta employs various types of preventive measures to thwart a variety of injection attacks.\n\n Reference Injection"
+    ]
+   }
+  ],
+  "decision_id": "decisions_cd372ca3c207a2cec6a141c30541f069"
+ }
+}

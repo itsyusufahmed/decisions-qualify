@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Aviatrix",
+  "website": "https://aviatrix.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aviatrix",
+   "website": "https://aviatrix.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:27-05:00",
+ "http_status": 200,
+ "latency_s": 0.546,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.996365712552255,
+     "canada": 0.0003277371904558287,
+     "united_kingdom": 0.0001367162683071177,
+     "germany": 5.7093901886299906e-05,
+     "france": 4.73353735981412e-05,
+     "netherlands": 7.168077267348606e-05,
+     "israel": 0.0015279499811984342,
+     "india": 8.931431523035277e-05,
+     "australia": 6.971947464367712e-05,
+     "singapore": 6.737067779254683e-05,
+     "other": 0.0004204678571235019,
+     "unknown": 0.0008189016348355749
+    },
+    "confidence": 0.9960353227842782
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0004046428483301585,
+     "51_200": 0.0007890119028232719,
+     "201_1000": 0.9649671357882837,
+     "1001_plus": 0.0002665570386730912,
+     "unknown": 0.0335726524218898
+    },
+    "confidence": 0.9562089197353546
+   }
+  },
+  "usage": {
+   "input_tokens": 5728,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.aviatrix.com/contact-us",
+    "title": "Contact Sales &  Cloud Network  Experts",
+    "excerpts": [
+     "* Docs\n* Contact us\n* Support\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n\nContact Us Today to Future-Proof Your Cloud Network Security\n\ntrust radius\ng2\n* review icon\n4.7 rating based on 100+ user reviews\n\nOur office\n\nAviatrix Systems 2901 Tasman Drive #109 Santa Clara, CA 95054\nphonelogo\ninfo@aviatrix.com\n\nSales\n\nsales@aviatrix.com\nChat Now\nhalo\n\nSupport\n\nSupport Portal\n+1 (888) 311-8328\nhalo\n\nMedia/Analysts\n\ncorpcomms@aviatrix.com\nhalo\n\nAviatrix Certified Engineer (ACE) Program\n\nACE Portal\nhalo\n*\nHow can we help you? Select... I have a sales inquiry I need an employment verification I have a product/service for Aviatrix I have an analyst/media inquiry I am looking for a job Other (describe below)\n*\nCompany Name:\n*\nFirst Name:\n*\nLast Name:\n*\nCompany Email:\n*\nCountry: Select..."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/aviatrix-systems",
+    "title": "Aviatrix | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nAviatrix’s cover photo\n\nAviatrix\n\nSoftware Development\n\nSanta Clara, California 58,541 followers\n\nCloud Network Security\n\nSee jobs Follow\n* View all 410 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nAviatrix® is pioneering the Cloud Native Security Fabric — the architecture the Containment Era requires. The Cloud Native Security Fabric governs every workload communication path across every cloud, every VPC, every Kubernetes cluster, and every serverless function, from a single policy plane. One rule. Universal propagation. Enforced at the workload, not at a chokepoint. Trusted by more than 500 of the world's leading enterprises. For more information, visit aviatrix.ai.\nWebsite aviatrix.ai/\nExternal link for Aviatrix\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Santa Clara, California\nType Privately Held\nSpecialties Hybrid Cloud Networking, VPC Peering, AWS Direct connect, Azure ExpressRoute, AWS Marketplace, Global Transit Network, Egress Security, Multicloud, Cloud Migration, Cloud Networking, Cloud Infrastructure, cloud security, zero trust, cloud security, multi-cloud, Oracle Cloud Infrastructure, Google Cloud Platform, Network Observability, Multicloud Networking, Cloud Enablement, and Network Resiliency\n\nEmployees at Aviatrix\n\n* ### Tim McAdam\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 410 employees at Aviatrix\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n2901 Tasman Dr\nSuite 109\nSanta Clara, California 95054, US\nGet directions\n\nUpdates"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/6440846",
+    "title": "Aviatrix | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nAviatrix’s cover photo\n\nAviatrix\n\nSoftware Development\n\nSanta Clara, California 58,460 followers\n\nCloud Network Security\n\nSee jobs Follow\n* View all 419 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nAviatrix® is pioneering the Cloud Native Security Fabric — the architecture the Containment Era requires. The Cloud Native Security Fabric governs every workload communication path across every cloud, every VPC, every Kubernetes cluster, and every serverless function, from a single policy plane. One rule. Universal propagation. Enforced at the workload, not at a chokepoint. Trusted by more than 500 of the world's leading enterprises. For more information, visit aviatrix.ai.\nWebsite aviatrix.ai/\nExternal link for Aviatrix\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters Santa Clara, California\nType Privately Held\nSpecialties Hybrid Cloud Networking, VPC Peering, AWS Direct connect, Azure ExpressRoute, AWS Marketplace, Global Transit Network, Egress Security, Multicloud, Cloud Migration, Cloud Networking, Cloud Infrastructure, cloud security, zero trust, cloud security, multi-cloud, Oracle Cloud Infrastructure, Google Cloud Platform, Network Observability, Multicloud Networking, Cloud Enablement, and Network Resiliency\n\nEmployees at Aviatrix\n\n* ### Tim McAdam\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 419 employees at Aviatrix\n\n...\n\nLocations\n\n* Primary\n2901 Tasman Dr\nSuite 109\nSanta Clara, California 95054, US\nGet directions\n\nUpdates\n\n* \nAviatrix\n58,460 followers\n1d\n* Report this post\nAn AI pen-testing tool made 2,900 login attempts a minute - no lockout, no alert. That was Storm-0940 using Artex, an open source framework built for the good guys. When password spraying stalled, the agents moved to ConnectWise and got into 2,250+ downstream cloud environments in three hours."
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aviatrix/__wGatUAcNfskgGwdQOhEuY9XxaLq4mTgUoALcVF-YpyQ",
+    "title": "Aviatrix - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website aviatrix.ai\nSocial Facebook\nEmail ID *****@aviatrix.com\nPhone Number +1 **********\nRegistered Address Sherwood,Oregon\nKey Metrics\nFounded Year\n2013\nLocation\nSanta Clara, United States\nStage\nSeries E\nTotal Funding\n$346M in 6 rounds\nLatest Funding Round\nSeries E, Sep 08, 2021, $200M\nPost Money Valuation\n$2B as on Sep 08, 2021\nInvestors\nCRV & 15 more\nRanked\n5 th among 57 active competitors\nEmployee Count\n419 as on Sep 30, 2026\nSimilar Companies\nSAP Ariba & 59 more\nView Aviatrix's full profile"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aviatrix/__FGAhvyLcyjsmQli1sE27InH_1jUwvg3YVwlEw7IDoIM",
+    "title": "Aviatrix - 2026 Company Profile, Team & Competitors - Tracxn",
+    "excerpts": [
+     "Website aviatrix.com\nSocial X Facebook\nRegistered Address Sherwood,Oregon\nKey Metrics\nFounded Year\n2014\nLocation\nSanta Clara, United States\nStage\nUnfunded\nRanked\n15 th among 469 active competitors\nEmployee Count\n424 as on Feb 28, 2026\nSimilar Companies\nFortinet & 464 more\nView Aviatrix's full profile\n\nLegal entities associated with Aviatrix\n\nAviatrix is associated with 4 legal entities given below:\n* Legal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Documents"
+    ]
+   },
+   {
+    "url": "https://www.aviatrix.com/about-us/",
+    "title": "Cloud Network Innovation Leader | Aviatrix",
+    "excerpts": [
+     "We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy . You can change your cookie settings at any time by clicking “ Preferences .”\nPreferences Decline Accept\naviatrix logo Aviatrix\nPlatform\nProducts\nSolutions\nPartners\nResources\nWhy Aviatrix\nThreat Research Center\nUnder Active Attack\n1. Home\n2. Company\n3. About\n\nYour Cloud Network Security Partner\n\n...\n\n500 +\n\nEnterprise customers\n* \n\n50 +\n\nBusiness and technology partners\n* \n\n1800 +\n\nCombined years of networking experience\n\nA Name With Purpose\n\nAviatrix means female pilot — a trailblazer pushing boundaries. Our name honors our female founder and spirit of innovation. Just as aviators broke barriers, Aviatrix is revolutionizing cloud security with a Cloud Native Security Fabric built for scale, speed, and simplicity.\norange-cloud\n\nEfficient\n\nWe empower companies to work more efficiently within and across clouds.\nfour-star with hand\n\nSecure\n\nWe embed Zero Trust policies into the Cloud Native Security Fabric to secure data paths in real time.\ncomplexity\n\nModern"
+    ]
+   },
+   {
+    "url": "https://contactout.com/company/aviatrix-2091870",
+    "title": "Aviatrix - Company Profile & Staff Directory | ContactOut",
+    "excerpts": [
+     "ContactOut › Company Directory › Software Development › United States › Aviatrix\nAviatrix logo\n\nAviatrix\n\nTrusted by more than 500 of the world’s most innovative companies, Aviatrix empowers businesses to accelerate innovation, minimize downtime, and gain control of IT costs. Aviatrix delivers an enterprise-grade secure cloud network, backbone, and edge for mission-critical applications by creating a simplified and consistent networking architecture in and across cloud service providers. Combined with the Aviatrix Certified Engineer (ACE) Program, the industry’s first and only multicloud networking certification, Aviatrix helps businesses to achieve their digital transformation goals.\nDownload Aviatrix Employee Directory\nGet Aviatrix Decision Makers with Emails\nFree account • No credit card • 5 profiles/day\nSoftware Development 411 Employees Found Santa Clara, United States 33878 Similar Companies\n411 Employees Found\n87% Email Coverage\n$50.0M Est Revenue\n-12% YoY Headcount Growth\n1 Office HQ\n33878 Similar Companies\nSep '26 Last Verified\nCompany Overview Email Format Technology Stack Buying Signals Headcount Decision Makers News\n\nAviatrix Email Format\n\nThe widely used Aviatrix email format is {first_initial}{last}@aviatrix.com (e.g. jsmith@aviatrix.com), which is used 66.67% of the time. Some other used Aviatrix email formats: {first} (e.g. john@aviatrix.com)\n* {first_initial}{last} | jsmith@aviatrix.com | 66.67%\n* {first} | john@aviatrix.com | 33.33%\nAdoption = share of company emails using each format — not a verification or accuracy score.\n\nAviatrix – Company Information\n\nIndustry\nSoftware Development Software Development\nEmployees\n201-500 employees [View all View all Aviatrix employees]()\nHQ\n2901 Tasman Dr, Santa Clara, California, 95054, US 2901 Tasman Dr, Santa Clara, California, 95054, US\nContact Number\n[\\+1.844.262.3100](tel:+18442623100) [\\+1.844.262.3100](tel:+18442623100)\nWebsite\n[aviatrix.ai](aviatrix.ai/) [aviatrix.ai](aviatrix.ai/)\nKeywords\nConnectivity Cloud Migration cloud security Cloud Infrastructure SAP S/4HANA Cloud Networking AWS Marketplace Multicloud Hybrid Cloud Networking VPC Peering Azure ExpressRoute AWS Direct connect Egress Security Global Transit Network zero trust Cloudsquad\nTech Stack\nReact Hubspot Next.js Intercom Marketo Datadog Contentful Vercel ZoomInfo Apollo IO\nView all\n\n...\n\nRecent News\n\nFind Aviatrix contacts\nJul 2026\nAviatrix expands in Brazil with Flutter brand Betnacional\nThe partnership brings Aviatrix's classic crash game to Betnacional players in Brazil.\nApr 2026\nAviatrix launches AI agent containment platform for cloud workloads\nAviatrix announced a new platform designed to contain artificial intelligence agents and enforce security controls.\nFind Aviatrix contacts\n\n...\n\nDoug M DM\nDoug M\nChairman, CEO and President\nView\n(••) ••• ••• •••\n******@aviatrix.com\nMary Bell MB\nMary Bell\nOwner\nView\n(••) ••• ••• •••\n******@aviatrix.com\nKen Horner KH\nKen Horner\nChief Revenue Officer (CRO)\nView\n(••) ••• ••• •••\n******@aviatrix.com\nDownload the complete 2026 Aviatrix Employees List\nScott Trainor ST\nScott Trainor\nChief Legal Officer\nView\n(••) ••• ••• •••\n******@aviatrix.com\nAnirban Sengupta AS\nAnirban Sengupta\nCTO and SVP of Engineering\nView\n(••) ••• ••• •••\n******@aviatrix.com\nBrian Kocsy BK\nBrian Kocsy\nChief Customer Officer\nView\n(••) ••• ••• •••\n******@aviatrix.com\nVarsha Vig VV\nVarsha Vig\nChief Human Resources Officer\nView\n(••) ••• ••• •••\n******@aviatrix.com\nView all employees\n\nHeadcount by Department\n\nEngineering\n44%\nIT\n16%\nSales\n11%\nMarketing\n7%\nOther\n5%\n\nOutreach Toolkit"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/111256-84",
+    "title": "Aviatrix 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Aviatrix Comparisons\n\nDescription\nPrimary Industry\nHQ Location\nEmployees\nTotal Raised\nPost Valuation\nLast Financing Details\nAviatrix\nDeveloper of a multi-cloud native networking software designed to simplify connectivity to the cloud in a secure and sca\nBusiness/Productivity Software\nSanta Clara, CA\n438 As of 2025\nlogo\nSaint Paul, MN\nlogo\nSchaffhausen, Switzerland\nAdd Comparison\nPitchBook’s comparison feature gives you a side-by-side look at key metrics for similar companies. Personalize which data points you want to see and create visualizations instantly.\nRequest a free trial"
+    ]
+   },
+   {
+    "url": "https://siliconvalleyinvestclub.com/companies/aviatrix/",
+    "title": "Aviatrix — founder & CEO Steve Mullaney · $2B",
+    "excerpts": [
+     "Companies Data · Company profile\nAviatrix logo\n\nAviatrix\n\nDownload PDF\nCloud networking and cloud security company\nFounded 2014 HQ 2901 Tasman Dr, Suite 109, Santa Clara, California 95054, US Employees 426 Website aviatrix.com\ncloud networking cloud security multicloud enterprise software SaaS\nAviatrix — interview\nFounded 2014\nLatest valuation (Sep 8, 2021) $2B\nTotal raised to date $315M\nHeadquarters 2901 Tasman Dr, Suite 109, Santa Clara, California 95054, US\nEmployees 426\nOverview\nAviatrix Systems, Inc. is the company behind aviatrix.com and its successor domain aviatrix.ai, where it sells a cloud-native networking and security platform for enterprises operating across major public clouds.\nThe company is based in Santa Clara, California and markets multicloud networking, network security, observability, traffic control, and breach containment for cloud and AI workloads.\nCompany details\nLegal Name Aviatrix Systems, Inc.\nWebsite aviatrix.com\nFounded 2014\nHeadcount 426\nHeadquarters 2901 Tasman Drive, Suite 109, Santa Clara, California 95054, United States\nOffices No additional verified office city was confirmed in the provided results.\nSocial LinkedIn\nStructure Private company\nProducts & Services\nMain platform Cloud networking and security platform for multicloud environments.\nCloud Native Security Fabric Cloud Native Security Fabric architecture for cloud network security and breach containment.\nLeadership Leadership page for current executive team.\nHighlights\nAviatrix announced it joined the Open Information Security Foundation (OISF) to advance open-source threat detection inside the cloud. (Jun 2026)\nAviatrix launched a Containment Platform for agentic AI workloads. (Apr 2026)\nCNBC identified Sherry Wei as founder and said Steve Mullaney joined the company in 2019.\nAviatrix operates at aviatrix.ai as a cloud networking and cloud security company for enterprises across AWS, Azure, Google Cloud, and Oracle Cloud Infrastructure.\nThe company describes itself as a Cloud Network Innovation Leader building secure networking for the cloud.\nAviatrix’s 10th-anniversary post says the company launched in 2014 and traces its cloud-networking milestones through 2024.\nAviatrix announced a $200 million growth round led by TCV in September 2021.\nRevelio Labs shows workforce counts of 432 in 2023, 510 in 2024, 439 in 2025, and 426 in March 2026.\nFunding rounds All rounds → as of Aug 2026\nAmount raised Cumulative funding\nAmount raised $200M · E\nTotal funding $315M+ 4 rounds\nLargest round $200M Series E · Sep 8, 2021\nInvestors 21 21 institutional\nLatest valuation $2B Sep 8, 2021\n* Date | Round | Raised | Pre-money | Post-money | Stage | Investors\n\n...\n\n* 2019-10-28 | Series C Source | $40M | — | — | — | Lead: CRV +3 more\nEV/Rev is not disclosed for any round.\nFinancials\nWorkforce history Headcount\n* Metric | Period | Value | Source\n* Workforce history | Mar 2026 | 426 | \n* Workforce history | 2025 | 439 | \n* Workforce history | 2024 | 510 | \n* Workforce history | 2023 | 432 | \n* Latest valuation | — | $2B | Forge Global\n* Latest valuation | — | $2B | public market data\n* 2024 estimated ARR | — | $63.9M | GetLatka\n* 2023 estimated revenue milestone | — | $35.3M | GetLatka\n* Employee count (2023) | — | 432 | Revelio Labs\n* Employee count (2024) | — | 510 | Revelio Labs\n* Employee count (2025) | — | 439 | Revelio Labs\n* Employee count (March 2026) | — | 426 | Revelio Labs\nOnly publicly reported figures in the provided results are included; most revenue and ARR values are third-party estimates rather than company-reported disclosures.\nOwnership · estimated dilution\n\n...\n\n* Venture Highway ↗ | VC | 0 / 0 | — | \nPeople · headcount\nHeadcount 426 · March 2026\n* Period | Headcount | Source\n* March 2026 | 426 | Revelio Labs\n* 2025 | 439 | Revelio Labs\n* 2024 | 510 | Revelio Labs\n* 2023 | 432 | Revelio Labs\nHiring Live\nSee the company careers page for current openings.\nView careers ↗\nTechnology\nGo AWS microservices gRPC REST APIs Terraform Kubernetes Postgres\nSource: Aviatrix careers pages and job listings\nCompetitive landscape 10 tracked\n\n...\n\nJan 3, 2023 · SDxCentral Aviatrix, Equinix encrypt multicloud networking\nAug 4, 2022 · CRN Aviatrix’s IPO Plan And $50 Billion Market Cap Pursuit\nAug 4, 2022 · CRN Aviatrix CEO On Potential Post-Broadcom VMware Layoffs And Why On-Prem Market Is ‘The Titanic Going Down’\nFAQ\nWho founded Aviatrix?\nSherry Wei (Founder, Chief Technology Officer), Steve Mullaney (Co-founder, Chief Executive Officer) are the founders of Aviatrix.\nWhen was Aviatrix founded?\nAviatrix was founded in 2014.\nWhere is Aviatrix headquartered?\nAviatrix is headquartered at 2901 Tasman Drive, Suite 109, Santa Clara, California 95054, United States.\nHow much total funding has Aviatrix raised?\nAviatrix has raised $315M+ (4 rounds).\nWhat is Aviatrix’s latest valuation?"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/aviatrix",
+    "title": "Aviatrix | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nAviatrix logo\n\nAviatrix\n\n340 people · 26 jobs\nFollow\nAviatrix cloud network platform delivers advanced networking, security and operational visibility required by enterprises with the simplicity and automation of cloud.\nIndustries\nSoftware\nHeadquarters\nSanta Clara, United States\nEmployees\n201-500\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nHiring!\nDoug Merritt\nChairman, CEO And President 258\nDoug Merritt\nCollapse\nVarsha Vig\nChief Human Resources Officer 8\nCyrous Jamé\nChief Financial Officer 8\nHiring\nRegional Sales Director - East\nVacant position 0\nHiring\nMarketing Analyst\nVacant position 0\nHiring\nSenior Software Engineer\nVacant position 0\nAS\nAnirban Sengupta\nCTO And SVP Of Engineering 180\nGenia Phillips\nSr Executive Business Partner To The CEO And Chairman @ Aviatrix 0\nKen Horner\nChief Revenue Officer (cro) 36\nScott Trainor\nVice President, Head of Legal 3\nChris McHenry\nChief Product Officer 8\nJohn Qian\nChief Information Security Officer 0\nJB\nJason Berkin\nVice President Of Professional Services 2\nRaghu Jayaram\nVice President Customer Support 0\n\nBoard & advisors\n\nDevdutt Yellurkar\nExecutive Chair\nTim McAdam\nBoard Member\n\nTeams\n\nSoftware Development\n\n51people ·0jobs\nHA\n47 ### Cloud Networking\n40people ·0jobs\nFV\n36 ### Technical Operations\n20people ·0jobs\nBB\nRT\n16 ### Engineering Operations\n16people ·0jobs\nBF\n12 ### Strategic Sales\n13people ·0jobs\nTS\nBS\n9 ### Software Engineering\n10people ·0jobs\n6\nExpand (63)\n\nOffices\n\n* HQ\n37 people · 0 jobs\nMA\nWT\nSB\n33\nCompany\nAbout Contact Blog\nBusiness\nSolutions Trust Pricing\nDirectory\nCompanies People\nFeatures\nEmployer Branding Professional Networking Job Discovery\nSocial\n   \n© 2026 Orgio, Inc.\nTerms Privacy Do not sell my info"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4ce97898df57798228f1dea310cf7d23"
+ }
+}

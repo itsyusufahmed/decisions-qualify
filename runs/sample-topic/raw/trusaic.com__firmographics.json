@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Trusaic",
+  "website": "https://trusaic.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Trusaic",
+   "website": "https://trusaic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:02-05:00",
+ "http_status": 200,
+ "latency_s": 0.454,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9966116496189582,
+     "canada": 0.000331082476622497,
+     "united_kingdom": 0.00024154311334041793,
+     "germany": 0.00010587376508149518,
+     "france": 8.661717241513484e-05,
+     "netherlands": 0.00015573028600741315,
+     "israel": 0.0002664355644853018,
+     "india": 9.520023601284673e-05,
+     "australia": 9.76459566965935e-05,
+     "singapore": 8.34647975153097e-05,
+     "other": 0.000647654277642251,
+     "unknown": 0.0012771027352226464
+    },
+    "confidence": 0.9963036177661362
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0017921939531561082,
+     "51_200": 0.9861924497841544,
+     "201_1000": 0.0010019586161293286,
+     "1001_plus": 0.00038908402654869715,
+     "unknown": 0.010624313620011384
+    },
+    "confidence": 0.9827405622301929
+   }
+  },
+  "usage": {
+   "input_tokens": 2831,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://trusaic.com/",
+    "title": "Global Pay Intelligence and Compliance Platform | Trusaic",
+    "excerpts": [
+     "euptd icon ###### Complete Solution Everything you need to comply in one, enterprise-ready platform Banner icon ###### Right to Information Automated RTI workflows to your HCM or within the platform\n\nResources\n\nEU Pay Transparency Directive_ Member State Transposition Monitor Read More\n\n...\n\n“Trusaic’s intersectional pay equity analytics, along with real-time monitoring integrated with SAP has enabled us to seamlessly uphold our commitments to our employees.”\n\nJessica Croft\n\nCompensation Director\nFortune 500 Companies\n45+\nGoverned Pay Decisions\n8M+\nCountries Supported\n100+\nROI Derived\n10X+\n\nPowering Every Pay Decision\n\nPayParity® the global pay intelligence & compliance platform\nPayParity® ##### PayParity® Analyze, remediate, and prevent pay inequities with the most trusted global pay equity software for enterprises.\n\n...\n\nPowering confident, fair pay decisions for 8M+ employees across $2.5 trillion in revenue\nYuri Borges Group-455.svg\n\nYuri Borges\n\nDirector, Global HR M&A"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/trusaic",
+    "title": "Trusaic | LinkedIn",
+    "excerpts": [
+     "Los Angeles, California 33,828 followers\n\nThe World's Most Trusted Software for Pay Equity and EU Pay Transparency Compliance\n\nSee jobs Follow\n* View all 122 employees\n* Report this company\n\nAbout us\n\n...\n\nOur pay equity suite of products is augmented by Trusaic AI agents that simplify complex pay equity and transparency reporting tasks with precision. Organizations that partner with Trusaic turn every pay decision into progress.\nWebsite https://trusaic.com\nExternal link for Trusaic\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Los Angeles, California\nType Privately Held\nFounded 1999\nSpecialties Pay Equity Analysis, Pay Equity Remediation, EU Pay Transparency Compliance, Pay Transparency, Pay Equity Analysis, and Pay Equity Software"
+    ]
+   },
+   {
+    "url": "https://www.trusaic.com/about",
+    "title": "About | Trusaic",
+    "excerpts": [
+     "Sheen CEO and Founder With an extensive background in law, finance, tax, and regulatory consulting, Robert Sheen is a serial entrepreneur and philanthropist.\n\nRobert S. Sheen\n\nCEO and Founder\nRobert founded First Capitol Consulting, Inc. in 1999, serving over 5,000 global, national, and regional companies. In 2003, he founded, organized, and chartered US Metro Bank with an initial $19.6 million capital raise.\n\n...\n\nIn 2006, Robert developed TaxAdvantage® in partnership with Intuit, providing tax-centric data solutions for Intuit Employee Management Service’s 1.4 million customers. In 2019, First Capitol Consulting became Trusaic, and today is a leading software company focused on pay equity, DEI, and healthcare. Trusaic helps organizations build a better workforce so they can build a better business.\nRobert has served on the boards of MTV’s “Rock the Vote,” University of Southern California Pacific Asia Museum, Asian American Justice Center, and the Korean American Democratic Committee."
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/c/first-capitol-consulting-inc/19284929",
+    "title": "Trusaic - Overview, News & Similar companies | ZoomInfo.com",
+    "excerpts": [
+     "logo for Trusaic\n\nTrusaic Likely to Engage tag. Highly Engaged Employees\n\nBusiness Intelligence (BI) Software · California, United States · 51-200 Employees\nView Company Info for Free ## Overview\n\nHeadquarters\n\n520 S Grand Ave Ste 200, Los Angeles, Ca...\n\nPhone Number\n\n(213) 382-1115\n\nWebsite\n\n...\n\nTrusaic's NAICS: 51,513 How many employees does Trusaic have? Trusaic has 51-200 employees What industry does Trusaic belong to?\n\n...\n\nTrusaic, headquartered in Los Angeles, California, is a business intelligence software company. Their software simplifies complex data and regulations to offer"
+    ]
+   },
+   {
+    "url": "https://marketplace.workday.com/en-US/pages/partner-profile?vendor=3f3b21a6-8b76-4a7e-a6ce-f13ed3ad3ba8",
+    "title": "Workday Marketplace | Trusaic",
+    "excerpts": [
+     "PRODUCT & COMMUNITY LOGINS Evisort Workday Adaptive Planning Workday Extend Workday Peakon Workday Community\n* \n* Products\n* Services\n* Partners\n* About\n\nTrusaic\n\nTrusaic is a leading HR and compliance technology company focused on advancing social good in the workplace by solving HR’s most complex challenges across people, data, and compliance. * Overview\n* Products\n\nOverview\n\nTrusaic: Your compliance partner. From ACA to Pay Equity and Tax Credits, our expert solutions enhance workplaces and ensure confident compliance.\n\nProducts\n\nPay Equity and Pay Transparency Solutions\nPay Equity and Pay Transparency Solutions\n\nPay Equity and Pay Transparency Solutions\n\nBy Trusaic\nOur AI-powered software solutions guide global enterprises toward precise, compliant pay decisions at scale to achieve pay equity for their global workforces."
+    ]
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/trusaic",
+    "title": "Trusaic - Crunchbase Company Profile & Funding",
+    "excerpts": [
+     "obfuscation Private Los Angeles , California , United States 101-250 trusaic.com  \nCompliance Information Technology Software ## Key People\n* Photo of Robert Sheen\nRobert Sheen: CEO and Founder\nPast Role: First Capital Consulting, Inc., CEO ## Details\nLegal Name Trusaic Operating Status Active Company Type For-profit Founders Robert Sheen\nAbout the Company\nTrusaic helps organizations achieve and sustain pay equity while meeting growing global pay transparency demands. Our integrated solutions — including PayParity®, Salary Range Finder®, RAPTR™, and TrueTransparency™ — support compliance, enable data-informed decisions, and promote equitable workplaces.\n\n...\n\n9,974 Number of Organizations  • $1.2T Total Funding Amount  • 25,015 Number of Investors\nTrack\nView All Sub-Organizations Frequently Asked Questions\nWhere is Trusaic 's headquarters? Trusaic is located in Los Angeles , California , United States . Who are Trusaic 's competitors?"
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/trusaic",
+    "title": "Trusaic - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Trusaic's products are designed to meet regulatory requirements and assist in making data-informed compensation decisions. It was founded in 2019 and is based in Los Angeles, California.\n\nHeadquarters Location\n\n3530 Wilshire Blvd.\nLos Angeles, California, 90010,\nUnited States\n213-382-1115\nLoading...\n\nTrusaic's Products & Differentiators\n\n1\n1\nLoading...\n\nLatest Trusaic News\n\nThe uncomfortable truth about the EU Pay Transparency Directive? You’re probably not ready.\nJul 1, 2026\n7 min read Share this content.\n\n...\n\nLearn more by requesting a demo\n\nTrusaic Frequently Asked Questions (FAQ)\n\n* When was Trusaic founded?\nTrusaic was founded in 2019.\n* Where is Trusaic's headquarters?\nTrusaic's headquarters is located at 3530 Wilshire Blvd., Los Angeles.\n* Who are Trusaic's competitors?\nCompetitors of Trusaic include Golden and 1 more.\n* What products does Trusaic offer?"
+    ]
+   },
+   {
+    "url": "https://rocketreach.co/trusaic-profile_b45e95b6fc75532c",
+    "title": "Trusaic Information - RocketReach",
+    "excerpts": [
+     "View Top Employees from Trusaic\nTrusaic is the world's most trusted software for pay equity and EU Pay Transparency Directive compliance.\n\n...\n\nOrganizations that partner with Trusaic turn every pay decision into progress.\n* Website | https://trusaic.com\n* Revenue | $21 million\n* Employees | 122 ( 95 on RocketReach )\n* Founded | 1999\n* Address | 520 S Grand Ave 200, Los Angeles, California 90071, US\n* Phone | [+1 213-382-1115](tel:+1 213-382-1115 \"Trusaic's phone\")\n* Industry | Software Development, Regulatory Compliance, Data Quality Management, Business Intelli\n\n...\n\nFind Info\n\nTrusaic"
+    ]
+   },
+   {
+    "url": "https://trusaic.com/press-center/trusaic-expands-presence-in-european-market-with-ireland-hires",
+    "title": "Trusaic Expands Presence in European Market with Ireland Hires | Trusaic",
+    "excerpts": [
+     "LOS ANGELES – March 18, 2026 – Trusaic , the global leader in pay equity software, today announced the expansion of its European operations with key hires in Ireland, bringing dedicated local support to its growing base of European clients and strengthening its ability to address rising demand for EU Pay Transparency Directive (EUPTD) compliance support.\n\n...\n\nThe move, combined with its recent partnership with EU-based job evaluation and compensation platform gradar reflects the importance of Trusaic’s growing European customer base and the company’s active role in assisting organizations with pay transparency readiness. With the EUPTD introducing new reporting, disclosure, and remediation requirements, Trusaic’s expanded European presence will:\n* provide in-market regulatory and pay equity expertise;\n\n...\n\n“The EUPTD marks an unprecedented shift in compliance for employers. The scope of the directive is massive and the consequences of falling short are consequential both financially and reputationally,” says Robert Sheen, CEO and Founder of Trusaic."
+    ]
+   },
+   {
+    "url": "https://trusaic.com/data-processing-addendum",
+    "title": "Data Processing Addendum | Trusaic",
+    "excerpts": [
+     "Processor Personnel\nProcessor shall take reasonable steps to ensure the reliability of any employee, agent or contractor of any Processor who may have access to Client Personal Data, ensuring in each case that access is strictly limited to those individuals who need to know/access the relevant Client Personal Data, as strictly necessary for the purposes of the AGREEMENT, and to comply with all\n\n...\n\n11.1 The Processor may not transfer or authorize the transfer of Data to countries outside the EU and/or the European Economic Area (EEA) without the prior written consent of Controller. Processor and Controller agree that the Personal Data Processed under the AGREEMENT, while physically located in the EU, may be accessed by Processor from its headquarters in Los Angeles.\n11.2 The Parties agree that to the extent the GDPR categorizes such access as an international data transfer and for any other transfer of"
+    ]
+   }
+  ],
+  "decision_id": "decisions_09464379f56e730f70e3f3fe15b5a790"
+ }
+}

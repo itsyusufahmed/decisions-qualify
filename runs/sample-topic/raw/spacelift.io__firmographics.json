@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Spacelift",
+  "website": "https://spacelift.io",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Spacelift",
+   "website": "https://spacelift.io",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:58-05:00",
+ "http_status": 200,
+ "latency_s": 0.502,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9954908306463233,
+     "canada": 0.0004837875067244584,
+     "united_kingdom": 0.0006971155635329677,
+     "germany": 0.0004468260719506298,
+     "france": 0.00016251551706939038,
+     "netherlands": 0.00030004620553707645,
+     "israel": 0.0008287421716990778,
+     "india": 8.328176946472931e-05,
+     "australia": 8.01963877585469e-05,
+     "singapore": 8.373419990425848e-05,
+     "other": 0.0007327510069209441,
+     "unknown": 0.0006101729531149707
+    },
+    "confidence": 0.9950809061596254
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "51_200",
+    "probabilities": {
+     "1_50": 0.0011600532595577799,
+     "51_200": 0.8631828969063098,
+     "201_1000": 0.0010490587477455333,
+     "1001_plus": 0.0005002786916301543,
+     "unknown": 0.13410771239475658
+    },
+    "confidence": 0.8289786211328872
+   }
+  },
+  "usage": {
+   "input_tokens": 2805,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://linkedin.com/company/spacelift-io",
+    "title": "Spacelift | LinkedIn",
+    "excerpts": [
+     "Spacelift’s cover photo\n\nSpacelift\n\nSoftware Development\n\nRedwood City, California 18,417 followers\n\nThe infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities.\n\nSee jobs Follow\n* Discover all 149 employees\n* Report this company\n\nAbout us\n\nSpacelift is the infrastructure orchestration platform built for the AI-accelerated software era. Its platform manages the full lifecycle for both traditional IaC and AI-provisioned infrastructure.\n\n...\n\nWebsite https://spacelift.io\nExternal link for Spacelift\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2020\n\nProducts\n\nSpacelift\n\nSpacelift\n\nIT Process Automation Software\n\nSpacelift is an infrastructure orchestration platform that manages your entire infrastructure lifecycle — provisioning, configuration, and governance."
+    ]
+   },
+   {
+    "url": "http://spacelift.io/about-us",
+    "title": "About Spacelift | Enterprise Infrastructure Automation Redefined",
+    "excerpts": [
+     "Our mission is to set a new standard for infrastructure automation, making it accessible, understandable and powerful. By focusing on bridging human intent and infrastructure outcomes through AI, Spacelift is redefining enterprise infrastructure automation.\n\nSpacelift by the numbers\n\n948\n\nCompanies building with Spacelift to modernize infrastructure workflows\n\n107\n\nSpacelifters driving the next wave of innovation for Infrastructure teams.\n\n3M+\n\n...\n\nFrequently Asked Questions\n\n* What is Spacelift, and how does it work?\nSpacelift is an infrastructure-as-code (IaC) orchestration platform that automates plans, applies, policy checks, and drift detection while keeping full auditability."
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/34594817",
+    "title": "Spacelift | LinkedIn",
+    "excerpts": [
+     "The infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities.\n\nSee jobs Follow\n* View all 164 employees\n* Report this company\n\nAbout us\n\nSpacelift is the infrastructure orchestration platform built for the AI-accelerated software era. Its platform manages the full lifecycle for both traditional IaC and AI-provisioned infrastructure.\n\n...\n\nWebsite https://spacelift.io\nExternal link for Spacelift\nIndustry Software Development\nCompany size 51-200 employees\nHeadquarters Redwood City, California\nType Privately Held\nFounded 2020\n\nProducts\n\nSpacelift\n\nSpacelift\n\nIT Process Automation Software\n\n...\n\nJoin now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nRedwood City, California, US"
+    ]
+   },
+   {
+    "url": "https://dealroom.co/companies/spacelift",
+    "title": "Spacelift — venture-backed company profile | Dealroom",
+    "excerpts": [
+     "Request full access →\nInfrastructure orchestration software for DevOps and platform teams\nRedwood City, United States Founded 2020 Other B2B Software\n\nAbout Spacelift\n\nSpacelift develops infrastructure orchestration software for provisioning, configuration and governance. It integrates Terraform, OpenTofu, CloudFormation, Pulumi and Ansible into a shared workflow, with policy checks, drift detection and audit records.\nIts users include DevOps, platform and site reliability engineering teams at startups and enterprises. Spacelift sells subscriptions through tiered plans and also offers a free tier.\nMore Less + Source: Dealroom company data\n\nAt a glance\n\nStatus Operational\nEmployees 154"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/436117-51",
+    "title": "Spacelift 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "Spacelift Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2020\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 130\nEmployees\n\n* Latest Deal Type\n\n* Series C\n\n* Latest Deal Amount\n\n* $51M\n\n* Investors\n\n* 13\n\nSpacelift General Information\n\nDescription\n\nDeveloper of a terraforming platform intended to automate the management of cloud infrastructure.\n\n...\n\nand modules, enabling clients to perform their tasks and save time with a little development in their applications.\n\nContact Information\n\nWebsite\n\nwww.spacelift.io\nOwnership Status\nPrivately Held (backing)\nFinancing Status\nVenture"
+    ]
+   },
+   {
+    "url": "https://aworkado.co/companies/spacelift-io",
+    "title": "Spacelift: company profile, remote and hybrid jobs · Aworkado",
+    "excerpts": [
+     "Aworkado\nJobs\nCompanies Locations Advice\nSpacelift\n\nSpacelift\n\nThe infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities.\nShare company\nOverview Jobs\n\nAbout Spacelift\n\nSpacelift is the infrastructure orchestration platform built for the AI-accelerated software era.\n\n...\n\nThe infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities.\n\nCompany size\n\n51-200 employees\n\nFounded in\n\n2020\n\nIndustry\n\nSoftware Development\n\nHeadquarters\n\nRedwood City, California\n\nSocial media\n\nVisit spacelift.io\n\n5 jobs at Spacelift\n\nCheck out a wide range of remote and hybrid jobs atSpacelift, featuring flexible work schedules for different skill levels and fields.\nView all jobs at Spacelift\nPeople Partner / Hrbp (Remote, European Union)\nSenior\nContract\nRemote\nSpacelift\nSpacelift Posted November 10, 2026"
+    ]
+   },
+   {
+    "url": "https://indexed.vc/companies/spacelift",
+    "title": "Spacelift — Company Profile & Funding | Indexed.vc",
+    "excerpts": [
+     "Govern at scale.\nSave\nFollow\nSpacelift is a developer tools company in Redwood City, United States, founded in 2019. It has raised $72.0M across 3 rounds, most recently a $51.0M Series C in July 2025.\nDeveloper Tools SaaS\nShare Claim or update this profile Report data issue\nHeadquarters Redwood City, California\nEmployees 51–200\nFounded 2019\nBusiness Model B2B\nWebsite spacelift.io\nTotal Funding $72.0M\nLast Round $51.0M Series C Jul 2025\nRounds 3\nTotals include recorded grants and other qualifying funding, not just equity. What counts toward funding .\n\n...\n\nSpacelift is an enterprise infrastructure-as-code (IaC) orchestration platform that automates plans, applies, policy checks, and drift detection across Terraform, OpenTofu, Pulumi, Ansible, Kubernetes, CloudFormation, and more."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/spacelift",
+    "title": "Spacelift - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Spacelift serves developers and platform teams looking to manage their infrastructure with automated workflows and compliance measures. It was founded in 2020 and is based in Redwood City, California.\n\nHeadquarters Location\n\n541 Jefferson Avenue Suite 100\nRedwood City, California, 94063,\nUnited States\n347-560-4093\nLoading...\n\n...\n\nOct. 1, 2026 /PRNewswire/ -- Spacelift, the infrastructure orchestration company, today announced it has been named a finalist in SiliconANGLE's 2026 TechForward Awards in the AI-Driven Cloud Infrastructure category.\n\n...\n\nOur judges evaluate that evidence when deciding who deserves this recognition.\" Spacelift, headquartered in Redwood City, California, was founded in 2020 and has raised $82.3 million in venture funding.\n\n...\n\nSpacelift was founded in 2020.\n* Where is Spacelift's headquarters?\nSpacelift's headquarters is located at 541 Jefferson Avenue, Redwood City.\n* What is Spacelift's latest funding round?"
+    ]
+   },
+   {
+    "url": "https://spacelift.io/contact",
+    "title": "Contact | Spacelift",
+    "excerpts": [
+     "Meet Spacelift at AWS re:Invent 2026\nVisit us at booth #1390 ➡️\n\nContact our\n\nsales team\n\nWant to see a custom demo or get help finding the right plan? We're here to answer your questions.\nTrusted by\ncheckout logo\nlightspeed logo\nlogo-1password\nMoody's logo gray scale\nMoov logo\nAffinity logo\nPayfit-logo-padding\nalgolia logo\nPing Identity logo in gray scale\nLogixboard logo in gray scale\nRedfin logo in gray scale\nDuolingo logo in gray scale\nHandshake logo in gray scale\nSailpoint logo in gray scale\nlucid-logo\nfigma logo\nSVG version of VARNER logo\nSVG version of TrueCar logo\n\nGeneral inquiries\n\nHave a question or need additional information regarding Spacelift? Please email [info@spacelift.io](mailto: info@spacelift.io)\n\nCompany address\n\n541 Jefferson Ave. Suite 100 Redwood City CA 94063"
+    ]
+   },
+   {
+    "url": "https://medium.com/spacelift/about",
+    "title": "About Spacelift",
+    "excerpts": [
+     "Sitemap\nOpen in app\nSign up\nSign in\nGet app\nWrite\nSearch\nSign up\nSign in\nUnknown user\nSpacelift\n## Spacelift\nAbout\nSpacelift\n\nSpacelift\n\nSpacelift, the infrastructure orchestration company, helps platform teams keep pace with AI-accelerated development by automating and governing IaC pipelines and Day 2 operations, in a single integrated platform.\nConnect:\n\nEditors\n\nGosia Hytry\n## Gosia Hytry\n5 followers\nMariusz Michalowski\n## Mariusz Michalowski\n9 followers\nMariusz is a Community Manager at Spacelift.\n\n...\n\n## Spacelift\n1.3K followers\nSpacelift is the infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities so your infrastructure can keep pace.\nSpacelift is the infrastructure orchestration platform that fuses IaC and GitOps pipelines with AI deployment capabilities so your infrastructure can keep pace."
+    ]
+   }
+  ],
+  "decision_id": "decisions_34898c4f4dbbfdd6f0a578d405badab8"
+ }
+}

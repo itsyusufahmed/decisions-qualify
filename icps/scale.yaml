@@ -1,0 +1,29 @@
+# The sample rule (icps/sample.yaml) for a list of your own. Same gates, triggers, soft criteria, layout and floor as the
+# sample, so the error rate measured on the 120-company sample applies. The one difference: the funding cutoff is set as
+# months_back: 18 and resolved from the run date, instead of the sample's fixed date (which pins the cutoff to the truth
+# table's read date). Extra columns in your CSV (a segment, a source label) pass through untouched and can split the
+# funnel with `derive --by <column>`; the API never sees them.
+
+name: scale-us-midmarket-seller
+description: US headquarters, more than 50 employees, and a live seller posting or a funding round in the last 18 months.
+floor: 0.8
+layout: topic
+soft_predicate_as: noul
+
+params:
+  months_back: 18     # resolved to an ISO date from the run date, e.g. a 2026-11-25 run asks about rounds since 2025-05-25
+
+gates:
+  - criterion: hq_country
+    accept: [united_states]
+  - criterion: employee_band
+    accept: ["51_200", "201_1000", "1001_plus"]
+
+triggers:
+  - criterion: hiring_sales_now
+  - criterion: raised_since
+
+soft:
+  - criterion: states_soc2
+  - criterion: public_pricing
+  - criterion: hiring_ai_ml_now

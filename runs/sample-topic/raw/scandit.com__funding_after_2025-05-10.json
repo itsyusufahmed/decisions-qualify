@@ -1,0 +1,119 @@
+{
+ "company": {
+  "name": "Scandit",
+  "website": "https://scandit.com",
+  "band": "medium"
+ },
+ "group": "funding_after_2025-05-10",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Scandit",
+   "website": "https://scandit.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "raised_since": {
+    "type": "noul",
+    "instructions": "Has the company announced a funding round dated on or after 2025-05-10, per a dated announcement, press report or funding-database entry? Today is 2026-11-25.",
+    "criteria": {
+     "true": "A dated announcement, press report or funding-database entry shows a round on or after 2025-05-10.",
+     "false": "The most recent round on record is dated before 2025-05-10, or the company has no outside funding."
+    }
+   }
+  },
+  "advanced_settings": {
+   "after_date": "2025-05-10"
+  }
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.528,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "raised_since": {
+    "type": "noul",
+    "noul": 0.011822013264566953
+   }
+  },
+  "usage": {
+   "input_tokens": 3077,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://millionrounds.com/company/scandit",
+    "title": "Scandit funding: rounds and investors | Millionrounds",
+    "excerpts": [
+     "1. Companies\n2. Scandit\nScandit logo\nSwitzerland · Series D\n\nWho invested in Scandit\n\nA Series D startup in Switzerland, working in AI and big data & analytics, backed by 12 investors.\nFollow Contact\n    Copy link Link copied\nTop investors\nFunding summary Updated 19 Nov 2026\n$186M raised across 3 rounds since 2014, from 4 sources\n$5.5M Seed $30M Series B $150M Series D\nLatest round Series D, $150M Sept 2022\nLed by Warburg Pincus\nStep-up i 5×\nInvestors 12 (1 led)\nSee who backed them ↓\n\nThe funding story\n\nEach circle is a round, placed by date and sized by amount. The line above is the running total.\n2014 2016 2018 2020 2022\n$5.5M Seed $30M Series B $150M Series D\nFirst round Seed, $5.5M Mar 2014\nBiggest round $150M Series D · Sept 2022\n\n...\n\nScandit's most recent round was a Series D of $150M in Sept 2022, led by Warburg Pincus.\n\nQ What was Scandit's biggest round?\n\nIts most recent round, $150M in Sept 2022, is also its largest on record."
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/blog/scandit-smart-data-capture-leader-150m-series-d-investment",
+    "title": "Scandit Announces $150m Series D Investment Led by Warburg Pincus",
+    "excerpts": [
+     "Scandit Announces $150m Series D Investment Led by Warburg Pincus\n\nPublished February 9, 2022\nCategories News\nShare\nx facebook linkedin\nZurich, Switzerland, 9th February 2022 – Scandit , the global leader in smart data capture, has completed a Series D funding round of $150 million at a company valuation in excess of $1 billion. The funding round was led by Warburg Pincus, a leading global growth investor with a track record of successfully scaling high growth companies, particularly in B2B software. The funding round was significantly oversubscribed with strong participation from Scandit’s existing shareholder base, including Atomico, Forestay Capital, G2VP, GV, Kreos, NGP Capital, Schneider Electric, Sony Innovation Fund by IGV and Swisscom Ventures.\nTo date, Scandit has raised almost $300 million to fuel its global expansion, enabling smart devices to capture data on the edge from"
+    ]
+   },
+   {
+    "url": "https://aventure.vc/companies/scandit-h7csochy/fundraising",
+    "title": "Scandit Funding History, Valuation and Investors - aVenture",
+    "excerpts": [
+     "UpdatedNov 20, 2026\n<Scandit logo>\n\nScandit\n\n* Founded\n* 2009\nwebsite linkedin\nDisclosed Funding$274 million\nLast Deal Details$150 millionSeries D\nCurrent Valuation$1,000,000,000Post-money\n\nFunding History\n\n* Round | Date | Amount Raised | Raised To-Date | Post-Money Valuation | Investors\n* Series D | February 2022 | View Series D details: $150,000,000 | $274,000,000 | $1,000,000,000 | 11\n* Series C | May 2020 | View Series C details: $80,000,000 | $124,000,000 | - | 9\n* Series B | July 2018 | View Series B details: $30,000,000 | $44,000,000 | - | 3\n* Series A | January 2017 | View Series A details: $8,000,000 | $14,000,000 | - | 2\n* Angel | March 2014 | View Angel details: $6,000,000 | $6,000,000 | - | 1\n\nInvestors\n\nScandit has raised money from at least 13 different investors as of October 27, 2026"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/",
+    "title": "Smart Data Capture on Smart Devices",
+    "excerpts": [
+     "Associates each lose 4.4 hours a week to bad store data. See Scandit's new research. Read the report\nDismiss\nSmart Data Capture powered by Vision AI\n\nTurn Camera Input into Decision-Making\n\nSmart data capture powered by vision AI turns barcodes, IDs, and store data into real-time decisions - on any device, in any environment, at any scale.\nTry for free Get pricing\n\nCapture everything. Miss nothing.\n\nCapture barcodes, IDs, and label data with vision AI that improves real-world accuracy and turns each scan into insight you can act on.\nScan barcodes\nBarcode scanning proven at 80bn scans a year. Low light, damage, distance, glare, plus differentiators like AR guidance and intent detection.\nExplore Barcode Scanning Scan labels\nCapture all barcode and text data from any label simultaneously, no manual entry required.\nExplore Label Scanning Verify identity"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/blog/scandit-raises-80m-by-g2vp",
+    "title": "Scandit Raises $80M Led by G2VP to Digitally Transform Traditional Industries Through Computer Vision and Augmented Reality ",
+    "excerpts": [
+     "Scandit Raises $80M Led by G2VP to Digitally Transform Traditional Industries Through Computer Vision and Augmented Reality\n\nPublished May 26, 2020\nCategories News\nShare\nx facebook linkedin\nZurich, Switzerland – May 26, 2020 – Scandit , the leading technology platform for mobile computer vision and augmented reality (AR) solutions for enterprises, today announced it has raised $80 million in Series C related funding led by G2VP, a Silicon Valley venture capital firm of former Kleiner Perkins partners. They were joined by Atomico, GV, Kreos, NGP Capital, Salesforce Ventures and Swisscom Ventures. Scandit has previously raised $43 million.\nSince the last funding round in July 2018, Scandit has tripled recurring revenues, more than doubled the number of blue-chip enterprise customers, and doubled the size of its global team."
+    ]
+   },
+   {
+    "url": "https://bflexion.com/news/forestay-investment-scandit-goes-unicorn-series-d",
+    "title": "Forestay investment, Scandit, goes Unicorn with Series D | B-FLEXION",
+    "excerpts": [
+     "More news\nB-FLEXION's Forestay Capital first backed Scandit, the smart data capture leader, in 2020 as part of its Series C. Today, a Series D round has closed, with $150m being raised. That funding values Scandit in excess of $1bn, meaning it has reached \"Unicorn Status\".\nThe significantly oversubscribed Series D was led by global growth investor Warburg Pincus, with strong participation from Scandit’s existing shareholders. As well as Forestay, these include Atomico, G2VP, GV, Kreos, NGP Capital, Schneider Electric, Sony Innovation Fund by IGV and Swisscom Ventures.\nScandit Founders\nTo date, Scandit has raised almost $300 million to fuel its global expansion, enabling smart devices to capture data on the edge from barcodes, text, IDs and objects through computer vision in order to automate processes and provide insights that enhance customer engagement and increase worker productivity."
+    ]
+   },
+   {
+    "url": "https://capitalatlas.ai/startups/scandit",
+    "title": "Scandit investors and funding rounds | Capital Atlas",
+    "excerpts": [
+     "Scandit logo\n\nScandit\n\nSoftware Series D Zurich, Switzerland · scandit.com\nSee the investors Find investors for my raise\nLatest round Series D\nLast raised Feb 2022\nTotal raised $268M\nInvestors 11\n\n...\n\nScandit is focused on targeting specific markets in Asia-Pacific for expansion as part of its strategic growth plan.\n\nWho invested in Scandit\n\n11 investors across 4 rounds\n\nSee all investors in Scandit\n\nSign up free to see every VC on the cap table, the rounds they joined, and how much each round raised.\nWebsite\nWork email Sign up for free\n\nFunding rounds\n\n1. Series D\nFeb 9, 2022\nAmount\n$150M\nInvestors\nLocked\n2. Series C\nMay 26, 2020\nAmount\n$80M\nInvestors\nLocked\n3. Series B\nJul 25, 2018\nAmount\n$30M\nInvestors\nLocked\n4. Series A\nJan 10, 2017\nAmount\n$7.5M\nInvestors\n\n...\n\nWhen did Scandit last raise money?\nScandit's most recent round on record is a Series D, in Feb 2022. What does Scandit do?"
+    ]
+   },
+   {
+    "url": "http://www.scandit.com/press",
+    "title": "Scandit Newsroom | Scandit",
+    "excerpts": [
+     "Newsroom\n\nRecent Announcements\n\nView all announcements\nNews ### AI Plans Outrun Store Realities as Bad Stock Data Can Cost Large Retailers Millions Each Year November 10, 2026\nProduct Releases ### Scandit Enters Loss Prevention Market: Self-Checkout Solution Reduces Loss While Keeping Shopping Frictionless September 15, 2026 News ### Scandit Launches Automated, Age Verified Self-Checkout That Reduces Friction, Improves Compliance July 8, 2026\n\nAwards & Recognition\n\nDecember 2025\n\nScandit has been certified as a Great Place to Work in 7 countries – Switzerland, the USA, Poland, the UK, Finland, Italy, and Spain.\n### December 2024 We’ve achieved the ‘Great Place to Work‘ certification for 3rd year running, earning recognition across 10 countries from Switzerland to Japan Read more ### March 2024 MatrixScan Find Wins IF Design Award in the user experience (UX) category Read more"
+    ]
+   },
+   {
+    "url": "https://www.scandit.com/de/blog/scandit-smart-data-capture-leader-150m-series-d-investment/",
+    "title": "Scandit gibt eine Series-D-Investition in Höhe von 150 Millionen US-Dollar bekannt, angeführt von Warburg Pincus.",
+    "excerpts": [
+     "Angeführt wurde die neue Finanzierungsrunde von Warburg Pincus, einem weltweit tätigen Spezialisten für Wachstumsinvestitionen mit erfolgreichen Beteiligungen an wachstumsstarken Unternehmen vor allem im Bereich B2B-Software. Die Finanzierungsrunde war deutlich überzeichnet und sah eine große Beteiligung bestehender Scandit-Investoren, darunter Atomico, Forestay Capital, G2VP, GV, Kreos, NGP Capital, Schneider Electric, Sony Innovation Fund by IGV1 und Swisscom Ventures.\nInsgesamt hat Scandit bislang fast 300 Millionen Dollar für seine globale Expansion erhalten. Mit seinen Lösungen ermöglicht das Unternehmen die Erfassung von Daten aus Barcodes, Texten, Ausweisen und Objekten an der an der Edge mithilfe von Smart Devices. Die Lösungen unterstützen Firmen bei der Automatisierung von Prozessen, liefert ihnen Erkenntnisse, die die Kundenbeziehung verbessern, und macht ihre Mitarbeiter produktiver."
+    ]
+   },
+   {
+    "url": "https://scandit.com/company/",
+    "title": "About Scandit - Smart Data Capture for the Enterprise",
+    "excerpts": [
+     "Trusted by over 2,100 customers worldwide\n\nWe give superpowers to workers, customers, and businesses with Scandit Smart Data Capture, enabling unmatched speed, accuracy, and intelligence.\n\n150M+\nactive mobile devices\n2,100+\ncustomers worldwide\n50B+\nscans per year\n\nThe difference we make\n\nWith Scandit, businesses can speed up scanning workflows by 5x on any smart device, like smartphones, handheld computers, fixed cameras, and drones.\n\n...\n\nScandit, founded in 2009 by three researchers from MIT, ETH Zurich, and IBM Research, quickly evolved into a software business that places powerful data capture capabilities into the hands of workers and customers, blending the physical and digital worlds.\nToday, we are the leader in smart data capture . Our team of global experts partner with customers, integrating data capture into workflows and providing actionable insights.\nMeet the leadership team\n\nLeading investors back Scandit"
+    ]
+   }
+  ],
+  "decision_id": "decisions_294c6676f0b7614b075cd3406238023e"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "company": {
+  "name": "Matillion",
+  "website": "https://matillion.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Matillion",
+   "website": "https://matillion.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.467,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9809185290845868
+   }
+  },
+  "usage": {
+   "input_tokens": 2218,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/703311/745445030358401-pricing-document-2026-01-26-1146.pdf",
+    "title": "Matillion Pricing Model Pricing for Matillion ETL and Data Productivity Cloud is described below. Matillion ETL • It's based on",
+    "excerpts": [
+     "Matillion Pricing Model Pricing for Matillion ETL and Data Productivity Cloud is described below. Matillion ETL\n\n• It's based on consumption, so you only pay for what you use - 1 Virtual Core Hour\n\n= 1 Credit\n\n• One price across all platforms (AWS | Azure | Databricks | GCP | Snowflake) • Every Edition comes with 5 Users, additional users can be purchased as\n\nnecessary\n\n• 3 tiers of subscription (Basic | Advanced | Enterprise) • Per Second charging/hour billing - Credits per Hour - You will be charged for the\n\ncredit when you reach 60 minutes of usage\n\n• Clients can choose from Pay-Go with monthly billing, Annual Upfront or Annual\n\nMonthly\n\n• No charge for Components • Minimum credit spend (Basic edition: 500 credits a month, Advanced edition:\n\n750 credits a month, Enterprise edition: 1,000 credits a month)\n\nMatillion Data Productivity Cloud\n\n• It's based on consumption, so you only pay for what you use. Credits are\n\nconsumed by Task Hours."
+    ]
+   },
+   {
+    "url": "https://www.prophecy.ai/blog/matillion-pricing",
+    "title": "Matillion Pricing in 2026: What It Costs and How to Budget",
+    "excerpts": [
+     "Matillion prices by credits for pipeline task hours and extra developer users across three editions, and this guide shows what the pricing page confirms and what to ask sales.\nblog thumbnail image\n\n...\n\n* Scale | Larger organizations | 5 | Standard, Premium option | Custom single sign-on (SSO), hybrid deployment, lineage, streaming CDC\nMatillion doesn’t publish prices for any edition.\n\n...\n\nMaia is available on a time-bound, fair-use trial across Matillion editions, according to Matillion’s pricing page .\n\n...\n\nPublic pricing doesn’t list that fee, so ask sales for the Maia price. Price Maia next to other AI agents for data analysis before you commit.\n\n...\n\nProfessional costs $150 per user per month and includes 50 credits per user per month. The free Starter plan includes 20 credits per month and runs on embedded DuckDB."
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/pricing?sa=X&ved=2ahUKEwih8su2jIeOAxV21AIHHVQbJksQwgUoAXoECAoQDg",
+    "title": "Matillion Pricing - Cost of our Data Integration Tools",
+    "excerpts": [
+     "Pricing\n\nChoose the plan that fits your needs\n\nMatillion scales with your business needs — so does our pricing model. By enabling unlimited users, environments and scale, Matillion enables you to pay for what you need, whether it’s for a single use case or your entire data organization.\nMonthly\nAnnual\n\nDeveloper\n\nFor individuals\nStart building pipelines with essential features - ideal for light workloads and early exploration.\nTry Free\nFeatures\n* Pay as you go - $2.50/credit\n* Two users\n\n...\n\n* Built-in user management with multi-factor authentication (MFA), Google Single Sign-On (SSO), Microsoft Single Sign-On (SSO)\n* Application-level permissions\n* Built-in Git repository (Matillion hosted)\n* Pre-built connectors\n* Custom connectors\n* Real-time validation and sampling components\n* Matillion scripting components\n\nBasic\n\nFor growing teams\nAll the core tools you need to build and run production-grade pipelines with your growing team.\nContact Sales\nFeatures"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/pricing/",
+    "title": "Matillion Pricing - Cost of our Data Integration Tools",
+    "excerpts": [
+     "Flexible and transparent pricing that matches your usage\n\nData Productivity Cloud is the enterprise foundation that powers Maia. Maia works seamlessly across all three plans, with access defined by the tools available in each. No matter your plan, you only pay for the work that gets done through our consumption-based credit system—designed to scale effortlessly with your pipeline execution, team size, and project complexity.\nNEW\n\nMaia is Matillion's agentic data team\n\n...\n\nMaia is available to trial for free today in the Data Productivity Cloud.*\n*On a time-bound, fair-use basis\nTalk to sales\n\nDeveloper\n\nFor individuals\n\n...\n\nShould you need to purchase additional credits, contact us and we will guide you through the process.\n\nHow are credits consumed by the Data Productivity Cloud?\n\nCredits are consumed by:\n* Task Hours."
+    ]
+   },
+   {
+    "url": "https://matillion.com/",
+    "title": "Matillion: Data Integration and ETL, Now Autonomous",
+    "excerpts": [
+     "* Knowledge Center\n* Visit Maia.ai\nSearch\nBook a demo Free trial\n\nCloud data integration and ETL, now autonomous\n\nMatillion has helped thousands of data teams move, integrate, and manage their data for more than 15 years — and now, it's the company behind Maia, the agentic data team.\n\n...\n\nWith Maia, the Data Productivity Cloud became Maia Foundation — and we added Maia Team on top as the agentic layer that builds and manages pipelines for you.\nGroup 6452\n\nWhy we're built to win with agents\n\nThe Data Productivity Cloud was built from reusable, governed components. So instead of writing SQL from a blank page, Maia reaches for a proven component and places it on the canvas. That component-first foundation is what sets us apart from agentic tools starting from scratch — Maia builds on fifteen years of pipeline engineering, not guesswork.\nMEET MAIA\n\nYour agentic data team"
+    ]
+   },
+   {
+    "url": "https://www.matillion.com/?itm_category=databricks-ventures&itm_component=general-asset-card&itm_location=body&itm_page=databricks-ventures",
+    "title": "Matillion: Data Integration and ETL, Now Autonomous",
+    "excerpts": [
+     "Customer Center\n|\nContact\n|\nLogin\nMatillion\nMatillion Corporate & Careers Maia Product & Sales\nSearch\nProducts\nOverview Maia Team\nMaia Foundation\nConnect Transform Orchestrate\n\n...\n\nSo instead of writing SQL from a blank page, Maia reaches for a proven component and places it on the canvas.\n\n...\n\nThat component-first foundation is what sets us apart from agentic tools starting from scratch — Maia builds on fifteen years of pipeline engineering, not guesswork.\nMEET MAIA\n\nYour agentic data team\n\nMaia doesn't just speed up data engineering — it does the data engineering. It’s an AI team that plans, builds, tests, runs, and fixes your data pipelines while you steer.\n### Maia Team AI agents that plan, build, test, deploy, and fix your data pipelines. 62% of work on the platform is now delegated to agents."
+    ]
+   },
+   {
+    "url": "https://adapters.io/blog/matillion-pricing",
+    "title": "Matillion Pricing and Credits per Task Hour | Adapters",
+    "excerpts": [
+     "You prepay an annual package with included credits and burn them down by task hours as orchestration and transformation work runs, so the bill tracks how much your pipelines actually do.\n* No public price, no free production tier. Every number comes from a sales quote, and the only free option is a time-bound trial. Even the AWS Marketplace listing shows only a $0.01 usage unit, not a package price.\n* Two meters, not one.\n\n...\n\n* Flat pricing removes the guesswork. Adapters publishes $49 Starter, $149 Growth, $399 Scale, and Enterprise custom, the same regardless of connectors, with no sales call to start.\n\nHow much does Matillion cost?\n\nMatillion costs whatever your sales quote says, because the Data Productivity Cloud has no public list price and no permanent free production tier. What Matillion does publish is the consumption side: its credit consumption terms, read on 27 September 2026, charge 1 credit per orchestration task hour, 3 per transformation task hour, 1 or 2 for streaming CDC, and 70 credits a month for each developer user beyond those included."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-4bgvutjemdafu",
+    "title": "AWS Marketplace: Matillion Data Productivity Cloud with Maia",
+    "excerpts": [
+     "Maia securely connects through Matillions external application experience, helping organizations automate governed production data delivery while maintaining enterprise visibility, governance, and operational control.\n4.5\n(144)\n\n...\n\nWhat Maia does Maia brings together agentic automation, operational context, and enterprise infrastructure to deliver governed data pipelines at scale.\n\n...\n\nAWS Marketplace now accepts line of credit payments through the PNC Vendor Finance program. This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.\nFinancing for AWS Marketplace purchases\nView financing details\n\nPricing\n\n...\n\nPricing is based on actual usage, with charges varying according to how much you consume. Subscriptions have no end date and may be canceled any time.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\nUsage costs (1)\n\nInfo\n* Dimension | Cost/unit\n* Usage in cent of the product | $0.01\n\nAI Insights\n\nInfo\n\nDimensions summary"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4b895a91c4c99ec70da26ce4d0075196"
+ }
+}

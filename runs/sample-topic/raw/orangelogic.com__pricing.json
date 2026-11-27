@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Orange Logic",
+  "website": "https://orangelogic.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Orange Logic",
+   "website": "https://orangelogic.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:50-05:00",
+ "http_status": 200,
+ "latency_s": 0.583,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.28999965097230984
+   }
+  },
+  "usage": {
+   "input_tokens": 4419,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.orangelogic.com/dam-blog/dam-pricing-models",
+    "title": "DAM Pricing Models: Per User, Per Asset or Per TB? | Orange Logic",
+    "excerpts": [
+     "## See what your DAM will cost three years from now Bring your users, content volume and integrations, and an Orange Logic expert will build a cost model around how your organization will actually grow. Book a demo\nDate published: November 11, 2026\nDate updated: November 12, 2026\n\nDAM Pricing FAQs\n\nWhich DAM pricing model is cheapest?\n\nNo single DAM pricing model is cheapest for every organization. Per-user pricing usually costs least for small, stable teams. Per-TB pricing often favors organizations with many users and a modest library, while plans with asset caps suit small teams with compact libraries. Large enterprises with many users and massive libraries usually get the best value from a custom agreement that combines models and is scoped to their actual usage."
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/dam-blog/the-best-digital-asset-management-platforms-2026-orange-logic",
+    "title": "Best Digital Asset Management Software (2026): 12 Compared",
+    "excerpts": [
+     "6. Independent evidence. What do the 2026 Gartner® Magic Quadrant™ and the Forrester Wave™ Q1 2026 say?\n7. Total cost model. Is pricing published or quoted, and which capabilities sit in higher tiers or separate add-ons? Sources and dates. Capabilities, deployment and pricing come from each vendor's own product, pricing and documentation pages, checked November 17, 2026. Analyst placements come from each vendor's public announcement. Where a vendor doesn't publicly document a capability at the level needed for a fair comparison, we say \"Not publicly stated.\" ## What is the best digital asset management software in 2026? The 12 best digital asset management software platforms in 2026 are Orange Logic, Stockpress, Adobe AEM Assets, Aprimo, Bynder, Brandfolder, Canto, Frontify, CELUM, Acquia DAM, MediaValet and Tenovos.\n\n...\n\nA&E Global Media manages 754,125 photographs across 202 territories on Orange Logic, with rights tracked per region. Limits to plan around: * It's built for enterprise scale and governance, so a small team with simple needs will get more platform than it needs.\n* Pricing is custom and scoped to your requirements, not published. Pricing model: custom quote, scoped to requirements. ### 2. Stockpress: best for small and mid-sized teams that want a self-serve DAM with published pricing Best for: small and mid-sized businesses, and teams of any size with fast-growing libraries of images, video and documents. Stockpress is a self-serve DAM that lets teams organize, find and share content without the complexity or cost of a traditional DAM rollout. Unique capabilities: * Self-serve setup. Teams set it up themselves, with no implementation project."
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-a3fpuor4lyhas",
+    "title": "Orange Logic - Enterprise DAM & MAM | AWS Marketplace",
+    "excerpts": [
+     "Pricing\n\nOrange Logic - Enterprise DAM & MAM\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor, and additional usage. You pay upfront or in installments according to your contract terms with the vendor. This entitles you to a specified quantity of use for the contract duration. Usage-based pricing is in effect for overages or additional usage not covered in the contract. These charges are applied on top of the contract price. If you choose not to renew or replace your contract before the contract end date, access to your entitlements will expire.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\n36-month contract (1)\n\nInfo\n* Dimension | Description | Cost/36 months\n* Orange DAM | Digital Asset Management single source of truth | $600,000.00\n\nAdditional usage costs (1)\n\nInfo\nThe following dimensions are not included in the contract terms, which will be charged based on your usage.\n* Dimension | Cost/unit\n* Additional overage fees (See terms) | $1.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis contract-based listing has two pricing dimensions. The Orange DAM dimension is your core commitment. It gives you one digital asset management platform to store, manage, and distribute assets across teams. This is the base you contract for. The Additional overage fees dimension covers usage beyond your contracted amount. It applies only when you exceed the limits set in your terms. The two dimensions work together: you commit to the Orange DAM platform, and overage fees add on if your usage rises past agreed thresholds. Check your contract terms for how overage is measured and billed."
+    ]
+   },
+   {
+    "url": "http://searchlegion.com/reviews/orange-logic",
+    "title": "Orange Logic Review 2026: Pricing and Features | Search Legion",
+    "excerpts": [
+     "⇄ search legion\nCategories Reviews Comparisons Price tracker News How we review\nHome / Digital asset management software / Orange Logic review\nReview · DAM software\nOrange Logic\n\nOrange Logic review\n\nA broad content platform for teams that need connected assets, workflows and AI—but pricing transparency is limited.\nEdited by Jared Mousseau · Updated Nov 10, 2026 · 2 sources\nReview\n6.0 /10 Search Legion score\nWe may earn a commission if you buy through links on this page. It never changes a score or a ranking. How we make money\n\nThe bottom line\n\nStrong on connected content workflows; hard to price or assess without a custom enterprise quote.\nOrange Logic goes beyond asset storage: it brings digital asset management, metadata, rights, workflows and AI together across the content lifecycle. Its stated feature set also includes agent orchestration, team-specific environments, granular permissions and audit trails.\nThe trade-off is buying clarity. The vendor publishes no rates, billing cadence, plan tiers or add-on prices; organizations must request a custom enterprise quote. That makes value difficult to judge before a sales conversation.\n\nGood fit if\n\n* Organizations coordinating complex content workflows\n* Teams needing connected rights and metadata\n* Enterprises orchestrating AI across teams\n\nSkip it if\n\n* Buyers needing public, predictable pricing\n* Small teams seeking a self-serve plan\n* Teams with basic asset storage needs\nOrange Logic homepage Orange Logic homepage, captured Nov 10, 2026\n\nScores How it rates\n\n* Features 8\n* Ease of use 5\n* Value for money 4\n* Support 5\n* User sentiment 5\n\nWhat works\n\n* Manages assets across the content lifecycle\n* Connects metadata, rights, workflows and AI\n* Orchestrates agents across workflows, tools and teams\n* Lets teams adapt their environments independently\n* Includes granular permissions and audit trails\n\nWhat doesn't\n\n* Starting price is not published\n* Custom enterprise quote required\n* Billing cadence is not published\n* Plan limits and included amounts are not published\n* Free-trial availability is not published\n\n01 What Orange Logic actually does\n\nOrange Logic is a content platform built around digital asset management, connected context and workflow orchestration. The vendor describes it as covering the content lifecycle, rather than just storing and retrieving files. Its stated capabilities connect assets with metadata, rights, workflows and AI.\nThe platform also includes tools to design, deploy and orchestrate AI agents across workflows, tools and teams. Team-specific workflows let groups adapt their environments independently, while granular permissions control access to assets. Audit trails track actions across assets for transparency and accountability.\nThat combination puts Orange Logic in the market for organizations that need more than a central media library. The practical question is whether your teams need one platform to coordinate content operations and AI, or whether a simpler DAM would cover the work. Orange Logic’s site does not publish plan limits or prices, so buyers will need a vendor conversation to assess fit and cost.\n\n...\n\n03 Where it falls short\n\nThe main drawback is buying uncertainty. Orange Logic publishes no starting rate, plan prices, billing cadence, plan limits or add-on pricing. The listed model is a custom enterprise quote, so buyers cannot compare a public per-seat or per-storage rate against other DAM options before contacting sales.\nThere is also little public detail in the published feature information about implementation, integrations, support levels, data export or how agent usage is bounded. That does not mean those capabilities are absent; it means buyers should get answers in writing. Ask which integrations are included, what usage or storage caps apply, and whether support or implementation changes the quote.\nThe product’s broad scope may also be more than a team needs if its requirement is simply asset storage and retrieval. Orange Logic describes a platform spanning assets, context, workflows and AI, but published information does not show a smaller self-serve tier or a free trial. Without a scoped demo and a full quote, it is difficult to judge the learning curve or value.\n\n04 Orange Logic pricing: what you'll actually pay\n\nOrange Logic does not publish a starting price. The listed option is a custom enterprise quote for organizations needing content orchestration. The vendor also does not publish a billing cadence, so buyers should ask whether a proposal is billed monthly, annually or on another schedule.\nThere is no public tier ladder to compare: plan names beyond “Custom enterprise,” tier prices, included amounts and usage caps are not listed. Add-on prices are not published either. As a result, there is no disclosed jump between tiers to calculate, and no public figure we can use to estimate a typical contract. Free-trial availability is also not published.\nRequest an itemized quote that separates platform access, implementation, support and any optional services. Ask what limits apply to assets, users, storage, workflows and AI-agent usage, and whether those limits affect the price. Until Orange Logic provides those details for your needs, the starting price is simply not known—not a number buyers should infer from the platform’s enterprise positioning.\n\n...\n\nOrange Logic lists granular permissions for controlling who can access assets and audit trails for tracking actions across assets. If your requirements include particular roles, retention periods or audit exports, ask the vendor to confirm those specifics and include them in the contract.\n\nSources\n\n1. Orange Logic homepage\n2. Orange Logic pricing, compiled via web search from shade.inc, g2.com, gartner.com, amazon.com\nORANGE LOGIC · PLANS Nov 10, 2026\n* Custom enterprise Quote\nFree plan NO\nTrial —\nSource: orangelogic.com · confidence: low\nVisit orangelogic.com ↗\nOn this page\n1. Bottom line"
+    ]
+   },
+   {
+    "url": "https://orangelogic.com/",
+    "title": "Orange Logic | Digital Asset Management Software (DAM)",
+    "excerpts": [
+     "BUILT FOR EVOLUTION. PROVEN IN RESULTS.\n\nNearly three decades of scalable enterprise innovation\n\n1.\nOrange Logic customers from our earliest days remain with us nearly three decades later.\n2.\nSince Orange Logic was founded in 1998, customers have not needed to replace the platform because they outgrew it.\n3.\nThis is not a locked-in purchase. You control how it evolves. No rigid tiers.\n\nThat’s the advantage of building\n\na true content orchestration platform\n\nOur Solutions"
+    ]
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/pp/prodview-q46tbs5ysh7ji",
+    "title": "AWS Marketplace: Orange Logic: Corporate Archive - Amazon.com",
+    "excerpts": [
+     "Pricing\n\nOrange Logic: Corporate Archive\n\nInfo\nView purchase options\nPricing is based on the duration and terms of your contract with the vendor, and additional usage. You pay upfront or in installments according to your contract terms with the vendor. This entitles you to a specified quantity of use for the contract duration. Usage-based pricing is in effect for overages or additional usage not covered in the contract. These charges are applied on top of the contract price. If you choose not to renew or replace your contract before the contract end date, access to your entitlements will expire.\nAdditional AWS infrastructure costs may apply. Use the AWS Pricing Calculator to estimate your infrastructure costs.\n\n12-month contract (1)\n\nInfo\n* Dimension | Cost/12 months\n* Orange DAM Archive Solution | $85,000.00\n\nAdditional usage costs (1)\n\nInfo\nThe following dimensions are not included in the contract terms, which will be charged based on your usage.\n* Dimension | Cost/unit\n* Additional overage fees (See terms) | $1.00\n\nAI Insights\n\nInfo\n\nDimensions summary\n\nThis contract-based listing has two pricing dimensions. The Orange DAM Archive Solution is the core subscription you commit to under contract terms. It provides the digital asset management platform for preserving, organizing, and sharing archived content. The second dimension, Additional overage fees, applies only when your usage exceeds the limits set in your contract terms. It acts as a variable add-on layered on top of the base subscription, not a standalone plan. Together, the base commitment sets your covered usage, and overage fees cover anything beyond it. Refer to the listing terms for how overage is measured."
+    ]
+   },
+   {
+    "url": "https://damwiki.com/solutions/orange-logic",
+    "title": "Orange Logic (Cortex): DAM overview, deployment, pricing",
+    "excerpts": [
+     "Pricing & licensing\n\n* Quote-only ; no price list; demo-led sales (\"Book a demo\") S77 .\n* 2026-05-19: \"For Teams\" packaging — team-level deployments in four packages (DAM, MAM, Brand Experiences, Corporate Archive) that expand by adding teams or modules without re-platforming; prices not disclosed S92 .\n* Some capabilities depend on plan: a dedicated test site is included only in \"some Orange Logic plans\" S3 ; several API features must be activated by support (async batch upsert, document.updated topic, webhook predicate testing, custom CDN domains) S29 S46 S21 .\n* Trial / freemium: Not public (none found).\n\n...\n\n* 2026-09-08 | NVIDIA Nemotron models added to Agent Studio | S91 S107\nHosting regions — Not public · SaaS\nPricing Quote only quote-only; packaged by team and module (\"For Teams\", 2026)\nCompliance\n* ISO 27001\n* SOC 2 Type 2\n* CSA STAR\n* TX-RAMP\n* PCI DSS\nSAML SSO\nOn this page Key facts Naming (current and former names) Positioning Pricing & licensing Security & compliance Analyst & market recognition History\nRecent events\n2026-09-30 · Release Orange Builder previewed (AI builder for brand sites, portals and microsites using approved Orange DAM…"
+    ]
+   },
+   {
+    "url": "https://www.orangelogic.com/?hslang=en",
+    "title": "Orange Logic | Digital Asset Management Software (DAM)",
+    "excerpts": [
+     "THE ORANGE LOGIC PLATFORM ADAPTS AS YOUR ORGANIZATION EVOLVES\n\nairbnb_2100x1400\nAirbnb Logo\nA CUSTOMER SINCE 2015\n\nSTART WHERE YOU ARE\n\nGROW WITHOUT LIMITS\nDeploy with one team or across the enterprise. Expand when you are ready.\nAssets and context move together. Metadata, rights, workflows, and AI stay connected in one system.\n* Expansion from 1 to 20+ teams in a single instance at your own pace\n* Near infinite asset growth without performance loss\n* Future-focused architecture. No replatforming required\nquotes_vector\nOrange Logic is an excellent option for organizations that want to implement a comprehensive DAM system with high-touch customer experience.\"\nforrester\nREAD REPORT\nChatGPT Image Oct 22, 2026, 04_50_59 PM-4\nboeing_PNG6 (1)\nA CUSTOMER SINCE 2013\n\nPERFORMANCE AT ANY SCALE"
+    ]
+   },
+   {
+    "url": "https://www.pim-consultants.com/en/orange-logic",
+    "title": "Orange Logic: DAM software profile",
+    "excerpts": [
+     "Integration with PIM and other systems\n\nOrange Logic does not list a PIM module. According to its FAQ, DAM and PIM exchange assets and metadata via APIs, SDKs and webhooks. The integrations page lists Salsify as a PIM system; other integrations include Adobe InDesign, Premiere, Illustrator and Lightroom, Microsoft SharePoint and Office, Figma, Adobe Experience Manager, Contentful and Drupal.\n\nWho Orange Logic is suited to\n\nOrange Logic lists sectors including media and entertainment, technology, retail and consumer goods, manufacturing, healthcare, archives and museums, finance and insurance, education and non-profit organisations.\n\nPricing\n\nOrange Logic does not publish prices; its website refers to \"No rigid tiers\".\n\nOwnership\n\nBregal Sagemount invested in Orange Logic in May 2023; the amount was not disclosed.\nFind more vendors in our overview of DAM vendors . We explain how DAM and PIM work together on our PIM selection page.\n\nSources\n\n* Orange Logic: Privacy Notice (company details)\n* Orange Logic: Security and Compliance\n* Orange Logic: Infrastructure\n* Orange Logic: Integrations\n* Orange Logic: Customers\n* Business Wire: Bregal Sagemount invests in Orange Logic\nLast updated: 29 October 2026. Information based on the vendor and the sources listed.\n\nRequest the full DAM profile\n\nFree by email: the profile to save as a PDF, with all the details from our directory, including features, PIM integrations and integrators with experience in this system.\nName\nBusiness email address\nCompany\nSend me the profile for free\nWe use your details to send the profile and for a possible follow-up question. More in our privacy policy .\nVendor-neutral DAM and PIM consulting"
+    ]
+   },
+   {
+    "url": "https://apis.io/plans/orangelogic/orangelogic-plans-pricing",
+    "title": "Orange Logic Pricing & API Plans | APIs.io",
+    "excerpts": [
+     "3. Pricing Plans\nOrange Logic · Pricing Plans\n\nOrangelogic Plans Pricing\n\nOrange Logic (OrangeDAM) is sold as an enterprise platform with custom, contact-sales pricing. There is no free tier and no public self-serve signup; the API is included with a provisioned OrangeDAM instance rather than sold as a standalone metered API product. Deployments are quoted per organization based on users, storage, asset volume, modules, and support level. Third-party listings estimate starting costs around $5,000/month or $60,000+/year, but Orange Logic publishes no public rates and these figures are unverified.\nOrangelogic Plans Pricing is the machine-readable pricing-plan profile for Orange Logic on the APIs.io network, in the API Commons Plans shape.\nIt defines 1 plan, covering enterprise tiers, with named plans including Enterprise (Custom) .\n\n...\n\nPlans\n\nEnterprise (Custom) enterprise\nCustom enterprise DAM/MAM license covering the OrangeDAM platform and its REST API, quoted per organization based on users, storage, asset volume, AI and module selection, and support/SLA level. Contact Orange Logic sales for a quote.\nEnterprise Agreement (contract · year) contact sales USD\n* Full OrangeDAM Platform\n* REST API Access\n* Webhooks\n* Custom Volume and User Pricing\n* SLAs and Support\n* Dedicated Per-Instance Deployment\n\nSources\n\n* orangelogic.com/\n* g2.com/products/orange-logic-orange-dam/pricing\n* getapp.com/marketing-software/a/orangelogic-cortex/pricing/\n* aws.amazon.com/marketplace/pp/prodview-a3fpuor4lyhas\n\nWork with this as data\n\nEvery plan here is available over the APIs.io API and to AI agents over MCP.\n\nMCP server"
+    ]
+   }
+  ],
+  "decision_id": "decisions_3d9de401b665fe1fdfeb3040243e4f09"
+ }
+}

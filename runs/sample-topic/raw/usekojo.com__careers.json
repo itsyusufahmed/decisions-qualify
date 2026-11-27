@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Kojo",
+  "website": "https://usekojo.com",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Kojo",
+   "website": "https://usekojo.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:11:03-05:00",
+ "http_status": 200,
+ "latency_s": 0.473,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.06502078806043109
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.03405707272025364
+   }
+  },
+  "usage": {
+   "input_tokens": 2908,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://hirq.ai/companies/kojo",
+    "title": "Kojo Jobs: 3 Open Roles & Hiring Trend | HirQ",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Software & SaaS\n4. Kojo\nK\nSoftware & SaaS\n\nKojo jobs\n\n3 open roles on Kojo's own careers site, read daily by HirQ.\nSteady Hires via Ashby Careers site\n57 Fair\n\n...\n\nof open roles\nFollow-through ––% See it with Pro\nPay listed\n33%\nof open roles\nRepost rate\n0%\nre-listed at least once\n\nIs Kojo hiring right now?\n\nYes. Kojo has 3 open roles on its own careers site. It posted 2 new roles in the last 30 days. That is about the same as the 30 days before (2). HirQ labels it Steady with a Hiring Score of 57/100.Figures as of Nov 23, 2026.\n\nHiring trend\n\n...\n\nSee Pro plans\n\nQuestions about Kojo\n\nHow many jobs does Kojo have open?\n\n+\nKojo has 3 open roles as of Nov 23, 2026, mostly in it & systems, customer success and software engineering.\n\n...\n\nAbout this data\n* Read from Kojo's Ashby job board, last checked Nov 23, 2026.\n* Tracked by HirQ since Oct 3, 2026. 4 roles seen in total.\n* Counts updated Nov 23, 2026."
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/",
+    "title": "Kojo Construction Material Management Software",
+    "excerpts": [
+     "Who we are\n* About\n* Careers\n* Security\n* How We Support Customers\n* News and Press\nLOG IN get a demo\nGet a demo\nLOG IN\n\nTake control of your materials\n\nGet a demo\nsee it in action\n\n...\n\nAI-powered invoice processing eliminates manual data entry by scanning invoices right into the system, and flags discrepancies by matching them to POs and delivery slips — so you only pay for what was delivered. Seamless accounting integration keeps everything in sync with your system of record.\n* Eliminate manual data entry with AI-powered invoicing\n\n...\n\nCardinal Civil Contracting\nJeremy Spivey\nSoftware is a big component of the overall success and our ability to get the job done effectively.\nJeremy Spivey\n,\nPartner\nSt. Andrews Construction Services\nAimee Wren\n\"Kojo is one of those things that allows us to have an extra edge. We're spending 40 hours less doing material orders per job each year. That's a substantial amount of time savings.\""
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/careers",
+    "title": "Kojo | Careers",
+    "excerpts": [
+     "Suppliers\nintegrations\nIntegrations\narrow icon\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\n\n...\n\nChanging an industry is about solving hard problems together. Check out our open positions and help us make it easier, faster, and more sustainable to build the world around us.\n\nCurrent Openings\n\n...\n\nGuarantees 100% salary for up to 12 weeks for a birthing parent and up to 4 weeks for a non-birthing parent.\n### A culture of community\n\n...\n\nIt's time to build\n\nOur guiding mission to build sustainable solutions to the construction industry's greatest challenges.\n\n...\n\nCreate your own.\n\nWe’re always eager to connect with great talent, even if our current openings aren’t a perfect match."
+    ]
+   },
+   {
+    "url": "https://job-boards.io/companies/kojo",
+    "title": "Kojo jobs — 3 open roles",
+    "excerpts": [
+     "Home / Companies / Kojo\nKO\nEmployer\n\nJobs at Kojo\n\nSoftware and data 3 open roles board last read November 22, 2026\n* \n\nSenior Software Engineer\n\njobs.ashbyhq.com Remote · Mexico City 2 days ago\n* \n\nCustomer Success Manager, Mid Market\n\njobs.ashbyhq.com Remote · United States $90,000–$100,000 4 days ago\n* \n\nRevenue Operations Support Analyst\n\njobs.ashbyhq.com Brazil A month ago\n\nSearch every one of these at once\n\nDescribe the job you want in one sentence. We read these boards live, rank every match against what you wrote, and you keep the good ones on a board you track.\nTry a search\njob-boards .io\nOpenings are pulled from public company job-board APIs. Companies · FAQ · Privacy · Terms"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/Kojo",
+    "title": "Kojo Jobs",
+    "excerpts": [
+     "* Kojo\n\nOpen Positions (3)\n\nFilters:\nReset filters\nAll Departments Customer Success (1) Engineering (1) Operations (1)\nAll Employment Types Full time (3)\nAll Locations Brazil (1) Colombia (1) Mexico City (2) United States (1)\nAll Location Types Remote (2)\nNo filters applied\n\nCustomer Success\n\n### Customer Success Manager, Mid Market Customer Success • United States • Full time • Remote $90K – $100K • Offers Equity • Offers Commission\n\nEngineering\n\n### Senior Software Engineer Engineering • Mexico City • Full time • Remote\n\nOperations\n\n### Revenue Operations Support Analyst Operations • Brazil; Colombia; Mexico City • Full time\nPowered by\nPrivacy Policy Security Vulnerability Disclosure"
+    ]
+   },
+   {
+    "url": "https://talentapply.io/jobs/customer-success-manager-mid-market-kojo-2222315",
+    "title": "Customer Success Manager, Mid Market at Kojo · TalentApply",
+    "excerpts": [
+     "All jobs\nK\n\nCustomer Success Manager, Mid Market\n\nKojo\nRemote (United States) Posted Nov 17, 2026\nFull-time Remote\nApply on TalentApply\n\nAbout this role\n\nJob title: Customer Success Manager, Mid Market\nAbout Kojo It's time to build. Whether it's creating more housing, upgrading our infrastructure, or adapting to climate change, one thing is clear: the construction industry is at the center of solving our biggest problems. We’re making buildings cheaper and easier to build by transforming the way commercial construction companies buy their materials. Join us. Founded in 2018, Kojo is now one of the fastest-growing construction technology companies in the world.\n\n...\n\nWe're looking for a Customer Success Manager to own the long-term health and growth of a mid-market book of business.\n\n...\n\n* Developing deep Kojo product expertise to recommend workflow best practices, deliver ad hoc training across all products, and represent customer needs back to the Product team"
+    ]
+   },
+   {
+    "url": "https://www.usekojo.com/careers?ashby_jid=83d60864-5faa-48bb-99e0-a92f8ed874c0",
+    "title": "Kojo | Careers",
+    "excerpts": [
+     "solutions\nSolutions\narrow icon\nOne solution to plan, purchase, track, receive, and pay for your materials.\nPrefab\nPurchasing\nAccounting\nField\nWarehouse\nTool Tracking\nOperations\nSuppliers\nintegrations\nIntegrations\narrow icon\nKojo integrates with the ERP and Project Management systems you already use, ensuring consistent and up-to-date material cost data across your teams and systems.\n\n...\n\nChanging an industry is about solving hard problems together. Check out our open positions and help us make it easier, faster, and more sustainable to build the world around us.\n\nCurrent Openings\n\nOur benefits and perks\n\nKojo benefits and perks\n### Comprehensive benefits\nPPO and HSA medical plans, dental and vision plans, fully-covered disability and life insurance coverage.\n\n...\n\nIt's time to build\n\nOur guiding mission to build sustainable solutions to the construction industry's greatest challenges."
+    ]
+   },
+   {
+    "url": "https://www.climatetechlist.com/job/kojo-enterprise-sales-development-representative-kwkftVjnoudkG2",
+    "title": "Enterprise Sales Development Representative — Kojo — Remote (United States), Remote (Canada) | ClimateTechList live jobs tracker",
+    "excerpts": [
+     "ClimateTechList\nCompanies Jobs Latest Job Openings About Charts Submit Job Join Talent Collective\nKojo logo\nJob Posting for Kojo\n\nEnterprise Sales Development Representative\n\n...\n\nDespite this, there’s been very little innovation over the past 70 years in how materials - which constitute up to 40% of project costs - are bought and sold. This is our opportunity.\nWe're looking for an Enterprise SDR who will own outbound pipeline generation into the commercial construction market. You'll be the first voice most prospects hear from Kojo, and in a market this underserved, those conversations aren't hard sells.\n\n...\n\nYou want to learn what enterprise sales looks like from the inside, and you're drawn to a market that's been underserved for decades. Apply if you're ready to build.\nWhat you've accomplished:\n* You've made 50+ cold calls per day in a prior SDR or BDR role, and you have call recordings, connect rates, and meeting conversion numbers to back it up"
+    ]
+   },
+   {
+    "url": "https://www.climatetechlist.com/job/kojo-sales-development-representative-Jss5RF4vu1NXQM",
+    "title": "Sales Development Representative — Kojo — Remote (Canada), United States | ClimateTechList live jobs tracker",
+    "excerpts": [
+     "ClimateTechList\nCompanies Jobs Latest Job Openings About Charts Submit Job Join Talent Collective\nKojo logo\nJob Posting for Kojo\n\nSales Development Representative\n\n...\n\nDo you have the following experiences and skills? Let’s chat!\n* Experience making 75+ cold calls per day in a previous BDR or SDR role\n* Effective phone communication skills and rapport-building\n\n...\n\n* Persistence, resilience, and a willing to embrace rejection\n* Passionate about solving problems for subcontractors and impacting the construction industry for the better!\nBonus Points if you have:\n* 1+ year of full-time as a SaaS SDR or similar sales experience\n* Experience in the construction industry\n* Entrepreneurial experience\nThis role is entirely remote for candidates based in Canada. The total on-target variable compensation for this role is CA $70,000-$80,000, commensurate with experience and performance. See additional details about pay and benefits below.\n\nWorking at Kojo"
+    ]
+   },
+   {
+    "url": "https://saywise.com/o/kojo",
+    "title": "https://saywise.com/o/kojo",
+    "excerpts": [
+     "* Jobs\n* Explore\n* Hire\nLogin Sign up\n\nKojo\n\nOrganization banner\n\nOpen roles (2)\n\n* Kojo logo Mid-Market Implementation Manager Kojo + Remote (United States) + Remote · Mid-level + $80k–$100k Ashby Posted 2h 58m ago\n* Kojo logo Customer Success Manager, Mid Market Kojo + United States + Remote · Mid-level + $90k–$100k Ashby Posted 6d ago\n\nAbout\n\nKojo logo\n\nKojo\n\nKojo is the construction industry's leading materials procurement platform, powered by AI.\nKojo is the leading materials procurement platform for trade and self-perform general contractors. By connecting office teams, field crews, the warehouse, and vendors on one all-inclusive procurement platform, contractors control their procurement process from takeoff to closeout, saving on material costs, reducing waste, and increasing productivity.\nPrivate company Series C\n2 open roles: $80K–$100K\nFounded 2018\nHQ San Francisco, United States\nSize 51-200 employees"
+    ]
+   }
+  ],
+  "decision_id": "decisions_4d6b7803c0ac07eb5898d496de6d4f1a"
+ }
+}

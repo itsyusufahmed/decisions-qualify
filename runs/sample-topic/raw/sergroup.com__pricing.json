@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "SER Group",
+  "website": "https://sergroup.com",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SER Group",
+   "website": "https://sergroup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:56-05:00",
+ "http_status": 200,
+ "latency_s": 0.572,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.23394486614086188
+   }
+  },
+  "usage": {
+   "input_tokens": 2439,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.sergroup.com/en/business-platform/saas.html",
+    "title": "Doxis-as-a-service in the cloud - SER Group",
+    "excerpts": [
+     "Over 70,000 users, more than 300 million documents, 21 tenants — the company-wide Bahn Content Management (BCM) system with the Doxis platform. Learn more about BCM, which was first run in the DB System data center in 2011 and has since been completely shifted to the cloud.\nRead now\n\nYour options in the Doxis Cloud\n\nDoxis-as-a-service\n\nThe complete functional scope of the leading Doxis platform as a subscription. Implement in the cloud — hosted by SER — ECM, BPM & collaboration solutions tailored to your company’s needs.\n\nDoxis classification & extraction-as-a-service\n\nA hybrid cloud service that automatically analyzes and classifies inbound and existing documents in your on-premises system immediately, then extracts the relevant information and provides it as metadata or in workflows."
+    ]
+   },
+   {
+    "url": "https://serrgroup.com/",
+    "title": "SERR - Lead Generation Consultant, Marketing Consultant, Achieve Rapid Business Growth With Our New York City Digital Marketing Agency",
+    "excerpts": [
+     "Helping businesses deliver value to exceed customer expectations\nContact US\n\nAbout Us\n\nPassionate Marketing Experts\n\nSERR group is a marketing network with over twenty five years of a proven track record delivering, managing and implementation multi-channel marketing programs. We provide marketing services that include audits, corporate training, manage and operate social media, digital media, SEO/SEM, email, direct mail communications programs and more to increase demand generation, customer acquisition, engagement and retention by leveraging key moments across the customer journey.\n\nThe Mission\n\nAt SERR we provide marketing services that specialize in helping businesses deliver value to exceed customer expectations. When this alignment occurs, growth is exponential."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/service-delivery/consulting-implementation.html",
+    "title": "Professional Service - SER Group",
+    "excerpts": [
+     "We help over five millions users in countless projects spanning all industries and countries\nSERvice\nConsultation, implementation, direct customer support & a broad global partner network\n\nWe are there for you\n\nEnhance the impact of your Doxis solutions in your company!\nOrganizational and technological concepts, implementation, worldwide roll-out and further development: The international SER Group Professional Services team and its integration partners offer it all. Working together with you, we make sure that your Doxis platform is successfully launched and efficiently deployed: from individual solutions for special areas with short implementation times to highly complex, company-wide platforms for corporations; from on-premises to the cloud: We are there where you need us to be.\n\nYour ECM professionals\n\nSpecialized consultants\n\nOur technical consultants implement the infrastructure (databases, operating systems, etc.) that your business needs."
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/service-delivery/servicedesk.html",
+    "title": "SERviceDesk - support around the clock - SER Group",
+    "excerpts": [
+     "Enter search term and press Enter Search\nHigh quality support when you need us\n\nSERviceDesk\n\n24/7\nAround the clock service support\nFast\nResponse times of 2 hours\nDirect\nHighly quality expertise from your vendor\n\nWe are here for you\n\nBenefit from first-class support directly from your ECM software vendor\nThe ServiceDesk of SER is your central point of contact for all support requests. Depending on the maintenance contract, we are available up to 24 hours a day, 7 days a week - even on Sundays and public holidays. To ensure that your Doxis solutions run perfectly, we support you by phone, email and via our online ticket system. Through regular internal training and close cooperation with SER Professional Services and the SER development teams, we quickly find the solution to your individual questions."
+    ]
+   },
+   {
+    "url": "https://www.thesergroup.com/",
+    "title": "The SER Group | AI strategy for financial firms. Go-to-market for founders.",
+    "excerpts": [
+     "The SER Group\nAI Advisory Founders About Media Book a conversation\n+ +\nThe SER Group · AI, finance & growth\n\nAI strategy for financial firms. Go-to-market for the founders who build for them.\n\nWe advise leading hedge funds, private equity firms, banks, and family offices on AI training, strategy, and implementation, grounded in workflows we've run ourselves.\n\n...\n\nTraining & enablement Strategy & assessment Firm-wide implementation Enterprise intelligence Hedge funds · Private equity · Banks · Family offices Explore AI advisory → For founders ### Strategy, product & go-to-market For Seed through Series B+ fintech and AI founders turning early traction into a repeatable revenue motion. Product Strategy Go-to-market The first 90 days Fintech · AI · Data & infrastructure Explore founder work →\nSpencer Reich + +\nSpencer Reich Founder & CEO\nWhy The SER Group"
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/service-delivery/managed-services.html",
+    "title": "Managed service & support packages - SER Group",
+    "excerpts": [
+     "We get your admin team in shape — our Doxis experts will support you.\nPhilipp Gunzer VP Customer Operations, SER\n\nWe have the answers!\n\nTel.: [+49 228 90896 527](tel:+49 228 90896 527)\nDo you have questions about the new service packages or how to switch your Doxis license to a subscription model? Want to learn more about the new service packages or request a no-obligation offer? Call or email us and we will be happy to help!\nContact us now\n\nWhy Doxis? Just ask our customers.\n\n\"With Doxis, users have several functionalities in one system which map their workplaces digitally and efficiently. The central platform is ideal for the IT department because maintenance and management are concentrated on just one system.\"\nIvonne Berger\nProject Manager DIAS & Doxis, Aktion Mensch e.V.\n\"With ECM from SER, each employee saves on average over 100 hours every year on document searches alone!\""
+    ]
+   },
+   {
+    "url": "https://www.selecthub.com/p/enterprise-content-management-software/ser-group/",
+    "title": "SER Group Reviews 2026: Pricing, Features & More",
+    "excerpts": [
+     "\nSER Group Reviews & Pricing\n\nby SER Group | Founded 1983, Bonn, Germany\nREQUEST WITH NO OBLIGATION $ Request Pricing ondemand_video Get Free Demo\n\n...\n\nSER Group offers a comprehensive Enterprise Content Management system designed to streamline and organize organizational information effectively.\n\n...\n\nKey features include advanced search functionalities, version control, and customizable reporting tools that enhance productivity and decision-making processes.\n\n...\n\nPricing details are not publicly listed; interested parties are encouraged to contact SelectHub to receive a tailored quote based on their specific requirements.\nPRICE\n$\n$\n$\n$\n$\nCOMPANY SIZE\nS\nM\nL\n\n...\n\nBased on our most recent analysis, SER Group pricing starts at $10 (Monthly).\nGet Price Quote\nPrice $\n$\n$\n$\n$\ni Starting From $10 Pricing Model Monthly Free Trial Yes ( Request for Free )"
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/business-platform/cloud-on-premises-hybrid.html",
+    "title": "Doxis deployment: Cloud, on-premises & hybrid - SER Group",
+    "excerpts": [
+     "* Customer References\n* Idea portal\n* SER User Group\nPartner\n* Becoming a partner\n* Finding a partner\n* Partner Portal\n* About Us\n* Management\n* Social responsibility\n* Locations\n\n...\n\nParallel to this, Doxis on-premises consolidates your existing IT infrastructure and even cuts down on costs.\n\n...\n\nIn this situation, Doxis supports all important operating systems, database technologies and storage solutions.\n\nBest practice\n\nFrom the data center into the cloud\n\n70,000 users, more than 300 million documents, 21 tenants — the company-wide Bahn Content Management (BCM) system with the Doxis platform. Learn more about BCM, which was first run in the DB Systel data centers in 2011 and has since been completely shifted to the cloud.\nRead now\n\nMulti-platform support\n\nServer operating systems"
+    ]
+   },
+   {
+    "url": "https://employment.canadianeducationcouncil.org/employer/ser-group",
+    "title": "Ser group - Canadian Education Council",
+    "excerpts": [
+     "By signing up, you agree to the Terms & Conditions\nAlready have an account? Login\nJob Post\nsergroup_logo\n\nSer group\n\nSoftware Development\nGermany\ninfo@sergroup.com\nOpen Jobs - 0\nFollow us\n\nAbout Company\n\nSER is a leader and pioneer of the enterprise content management (ECM) and content services market.\n\n...\n\nServices, Cloud Ecm, Unified Platform For Ecm, Bpm, Solution Templates For Various Use Cases, Electronic Archiving, Electronic Records, Bpm\n\nBe the first to review “Ser group” Cancel reply\n\nYour Rating for this listing\nYour Rating\nName\nEmail\nSave my name, email, and website in this browser for the next time I comment.\nReview\n\nCategories:\n\nSoftware Development\n\nFounded Date:\n\n1984.0\n\nCompany Size:\n\n501-1,000 employees\n\nLocation:\n\nGermany\n\n:\n\ninfo@sergroup.com\n\nExpiry Date:\n\nNovember 23, 2026\nhttps://www.linkedin.com/company/sergroup\n\nEmployer Location\n\nContact Ser group"
+    ]
+   },
+   {
+    "url": "https://www.businesswire.com/news/home/20251202580917/en/SER-Group-Acquires-Metaforce-Supercharging-Intelligent-Document-Creation-Communication-and-Interaction-in-Doxis-Platform",
+    "title": "SER Group Acquires Metaforce, Supercharging Intelligent Document Creation, Communication and Interaction in Doxis Platform",
+    "excerpts": [
+     "The fusion of CCM/CXM and ECM technologies addresses this challenge head-on — enabling companies to generate, store and govern documents intelligently across the entire document lifecycle.\n\n...\n\n* In Legal and Sales, Doxis accelerates document preparation for contracts, proposals, and approvals, helping teams close deals faster and with greater confidence.\nA proven innovator of high-quality, low-effort customer experiences\n\n...\n\nSER’s Doxis Intelligent Content Automation platform helps enterprises to transform information into insights, automate processes and intelligently manage billions of documents every day.\n\n...\n\nBONN, Germany--( BUSINESS WIRE )--SER Group today announced it has changed its brand name to “Doxis”, uniting the company under the same brand as its flagship Intelligent Content Automation platform and solutions. The rebrand coincides with the appointment of new senior leaders in sales and AI to accelerate the company’s commercial success and innovation as “The Document Intelligence Company”."
+    ]
+   }
+  ],
+  "decision_id": "decisions_01ac02677ca4c2ae13d42adb69bd8aa4"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Bitly",
+  "website": "https://bit.ly",
+  "band": "rich"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Bitly",
+   "website": "https://bit.ly",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:28-05:00",
+ "http_status": 200,
+ "latency_s": 0.574,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9956117100529516,
+     "canada": 0.0001347152327592206,
+     "united_kingdom": 0.00012198080944537436,
+     "germany": 0.0033705993529088607,
+     "france": 3.221801615361139e-05,
+     "netherlands": 3.606841234487653e-05,
+     "israel": 0.00010087607291103276,
+     "india": 3.6784586213822614e-05,
+     "australia": 3.117419475631938e-05,
+     "singapore": 2.7298742179294457e-05,
+     "other": 0.0001588413067985763,
+     "unknown": 0.00033773322057739554
+    },
+    "confidence": 0.9952127746032199
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0005055205155407688,
+     "51_200": 0.012239800170382537,
+     "201_1000": 0.9537176799205173,
+     "1001_plus": 0.0004886555496291297,
+     "unknown": 0.03304834384393046
+    },
+    "confidence": 0.9421470999006465
+   }
+  },
+  "usage": {
+   "input_tokens": 5763,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/bitly",
+    "title": "Bitly | LinkedIn",
+    "excerpts": [
+     "* Get the app\nSign in Join now \nBitly’s cover photo\n\nBitly\n\nSoftware Development\n\nNew York, NY 49,788 followers\n\nBitly makes it easy to create branded links and QR Codes, track every click and scan, and see what’s working.\n\nSee jobs Follow\n* View all 337 employees\n* Report this company\n\nAbout us\n\nBitly is a leading marketing platform for link and QR Code management, enabling businesses of all sizes to see what’s working across online and offline channels. Powering more than 100 billion clicks and scans annually worldwide, Bitly makes it easy to create, share, and track short links and QR Codes, so brands can find what’s resonating and scale their reach. More than 3M customers rely on Bitly to connect with their audiences, from global enterprises to growing businesses, including two-thirds of the Fortune 500.\nWebsite bitly.com/\nExternal link for Bitly\nIndustry Software Development\nCompany size 201-500 employees\nHeadquarters New York, NY\nType Privately Held\nSpecialties internet, URLs, data, links, social publishing, social media, Twitter, Facebook, tracking links, analytics, social media monitoring, social media analytics, analytics, qr codes, link-in-bio, digital marketing, instagram, tik tok, landing pages, SMS, 2d barcodes, and connected packaging\n\nProducts\n\nNo more previous content\n* ### 2D Barcodes for Connected Packaging\n* Bitly, Link Management Tools\n\nBitly\n\nLink Management Tools\n\n* Bitly Analytics, Content Analytics Tools\n\nBitly Analytics\n\nContent Analytics Tools\n\n* Bitly Landing Pages, Link Management Tools\n\nBitly Landing Pages\n\nLink Management Tools\n\n* Bitly QR Codes, QR Code Generator Software\n\nBitly QR Codes\n\nQR Code Generator Software\n\n* Bitly Short Links (URL Shortener), Link Management Tools\n\nBitly Short Links (URL Shortener)\n\nLink Management Tools\n\n* QRCG by Bitly, QR Code Generator Software\n\nQRCG by Bitly\n\nQR Code Generator Software\n\nNo more next content\n\nEmployees at Bitly\n\n* ### Keith Anthony Grimaldi\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\n* \n\nLinkedIn Member\n\nView 337 employees at Bitly\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\nForgot password? Sign in\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nNew to LinkedIn? Join now\nor\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n139 5th Ave.\nNew York, NY 10010, US\nGet directions\n* 1860 Blake St\nDenver, Colorado 80202, US\nGet directions\n* Zehdenicker Straße 1\nBerlin, BE 10119, DE\nGet directions\n* Am Lenkwerk 13\nBielefeld, North Rhine-Westphalia 33609, DE\nGet directions\n\nUpdates\n\n* \nBitly\n49,788 followers\n1w\n* Report this post\nOne link, uniting an entire school. 🔗 At Sequoia High School, librarian Betsy Snow turned a single Bitly Link into an online library for 1,900 students. Since the link was so catchy, the students turned it into a chant, and a decade later, they’re still chanting it mid-lesson. One link became the one thing the whole school couldn’t forget. Read the full story and start singing along: bitly.is/SHSLI\n13 2 Comments\nLike Comment Share\n* \nBitly\n49,788 followers\n1w Edited\n\n...\n\nAffiliated pages\n\n* ### QRCG by Bitly Marketing Services\n\nSimilar pages\n\n* ### Zoom IT Services and IT Consulting San Jose, CA\n* ### QRCG by Bitly Internet Publishing Bielefeld, Deutschland\n* ### Modus Brewing Food and Beverage Services Mona Vale, NSW\n* ### Rebrandly Technology, Information and Internet\n* ### HOKA Retail Apparel and Fashion Goleta, California"
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/contact",
+    "title": "Contact Bitly",
+    "excerpts": [
+     "We’ll link you to the right person fast.\n\nFacebook\nX\nLinkedIn\nInstagram\nReddit\n Support Get answers in the Help Center Guides, troubleshooting, and account help\n Sales Talk to a representative Get started with Bitly Enterprise\n Press Contact our press team press@bitly.com\n Developers Build on the Bitly API Docs, authentication, and SDKs\n Security Report abuse or review our practices Trust Center\n\nOur offices\n\nNew York\nOffice\n250 W. 34th St. Suite 310 (3rd Floor) New York, NY 10119\nUS Headquarters\nMail only\nBitly Inc DPT 5006 601 W. 26th St. Suite 357 (3rd Floor) New York, NY 10001-1101\nEU Headquarters\nMail only\nBitly Europe Gmbh Pariser Str. 47 10719 Berlin Berlin, Germany\n\nMore than a link shortener"
+    ]
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/bitly/employees",
+    "title": "Bitly Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "excerpts": [
+     "1. Companies\n3. Bitly, Inc.\n5. Employees\n\nHow many employees work at Bitly?\n\nBitly, Inc. has approximately314 total employees worldwide as ofMarch 2026 , according to Revelio Labs workforce intelligence data.Bitly’s total headcount has declined11.3% from 354 employees in 2023 to 314 in 2026.\nData source: Revelio Labs • Coverage: Global workforce, 2023–2026 • Published August 2026\n\nIs Bitly hiring right now?\n\nYes, Bitly isactively hiring. Bitly had139 active job postings in 2026, a 23.3% increase from 2025— see job openings & hiring trends .\n\nAbout Bitly’s Workforce\n\nBitly, Inc. is an Information Technology Services company that employs 314 people worldwide as of March 2026. It is the 9th-largest by headcount among its peers . Founded in 2008, the company is headquartered in New York City, New York.\nBitly's workforce has declined 11.3% from 2023 to 2026, down 11.0% year over year in 2026. It fell to a low of 311 in 2025 Q4 before recovering. Its workforce is concentrated most in North America ( 63.3% ), followed by Western Europe ( 14.3% ) and Southeast Asia ( 11.2% ).\nBitly's functional groups are Engineering ( 44.7% ), Finance and Operations ( 37.8% ), and Sales and Marketing ( 17.5% ), with Engineering growing fastest (up 4.8% ). The average salary is $130,059, ranging from a median of $167,000 in North America to $11,000 in South Asia, down 2.5% year over year in 2026.\nBitly's active job postings rose 23.3% in 2026 to 139 , with new postings per month climbing from 36 in 2023 to 76 in 2026. Overall employee sentiment is neutral but improving.\nSourced from Revelio Labs workforce data.\nHeadquarters New York City, New York\nFounded 2008\nIndustry Information Technology Services\nEmployees 314\nYoY -11.0% (-37)\nAs of March 2026\n\nBitly workforce metrics\n\nHeadcount 314 ▼11.0% YoY\nAvg. Salary $130.1k ▼2.5% YoY\nGrowth Rate -11.0% ▼7.2pts YoY\nTenure 0.0yr Unlock Metrics\nHiring Rate 00.0% Unlock Metrics\nAttrition Rate 00.0% Unlock Metrics\nUnlock hiring rate, attrition rate, and 12 additional workforce metrics for Bitly. Compare to peers, export the dataset, and access the full quarterly history.\nUnlock Metrics\n\nBitly Annual Employee Count (2023-2026)\n\nInteractive chart of Bitly annual worldwide employee count from 2023 to 2026.\n* Bitly had 314 employees in 2026, a 11.0% decline (-37) from 2025.\n* Bitly had 311 employees in 2025, a 10.8% decline (-50) from 2024.\n* Bitly had 361 employees in 2024, a 2.3% decline (-7) from 2023.\n* Bitly had 368 employees in 2023, a 2.5% increase (+33) from 2022.\nBitly's total workforce has grown from 311 employees in 2025 to 314 in 2026. Bitly's headcount peaked at 388 in 2024 before declining in 2025 and recovering through 2026.\n\nBitly, Inc. quarterly employee count\n\n* Year | Qtr | Employees | YoY Change | YoY %\n* 2026 | Q1 | 314 | -37 | -11.0%\n* 2025 | Q4 | 311 | -50 | -10.8%\n* 2025 | Q3 | 314 | -63 | -12.6%\n* 2025 | Q2 | 322 | -66 | -12.0%\n* 2025 | Q1 | 351 | -29 | -3.7%\n* 2024 | Q4 | 361 | -7 | -2.3%\n* 2024 | Q3 | 377 | +18 | +1.5%\n* 2024 | Q2 | 388 | +34 | +4.1%\n* 2024 | Q1 | 380 | +43 | +4.1%\n* 2023 | Q4 | 368 | +33 | +2.5%\n* 2023 | Q3 | 359 | +29 | +1.3%\n* 2023 | Q2 | 354 | +35 | +1.8%\nSee Bitly's complete headcount history, including quarterly breakdowns.\nGet the Data\n\nBitly Employee Count by Region (2026)\n\nNorth America accounts for the largest share of Bitly's global workforce with approximately 63% of total employees, followed by Western Europe and Southeast Asia.\n\nBitly employees by region\n\n* Region | Employees | % of Total\n* North America | 188 | 63.3%\n\n...\n\nSimilar Information Technology Services Companies by Employee Count\n\n* Yotpo, Inc. | 695\n* Taboola.com Ltd. | 2,061\n* Branch Metrics, Inc. | 482\n* The Rocket Science Group LLC | 1,374\n* Yext, Inc. | 1,158\n* MediaRadar, Inc. | 752\n* Stirista LLC | 271\n* Wunderkind Corp. | 463\n* PubMatic, Inc. | 1,051\n* IZEA Worldwide, Inc. | 94\n\nFrequently Asked Questions About Bitly\n\nHow fast is Bitly growing? In 2026, Bitly's headcount shrank 11.0% to 314 employees, down from 351 in 2025. See the full headcount history\nWhere are Bitly employees located? Most Bitly employees are based in North America ( 63.3% of headcount), followed by Western Europe and Southeast Asia. Explore where the workforce is based\nWhat is the average salary at Bitly? The average employee salary at Bitly is approximately $130.1 k per year. Analyze the salary distribution\nHow many new job postings does Bitly open per year? In Q1 2026, Bitly opened 229 new job postings. In 2025, Bitly opened 862 new job postings — about 72 per month. Track hiring trends by role\nWhen was Bitly founded and where is it headquartered? Bitly was founded in 2008 and is headquartered in New York City, New York. Compare Bitly to industry peers\nSpeak with a workforce expert about Bitly.\nBook a Demo\nSee something that doesn't look right? Reach out and our team will review it.\nContents"
+    ]
+   },
+   {
+    "url": "https://bitly.com/pages/contact?sa=X&ved=2ahUKEwjzrdvzld2SAxWiMTQIHTWgOHwQwgUoBXoECBkQFA",
+    "title": "Contact Bitly",
+    "excerpts": [
+     "We’ll link you to the right person fast.\n\nGet Support\n\nBrowse our extensive knowledge base to find answers to all your questions and help you get the most out of Bitly.\nHelp Center\nSales\nContact a representative to get started with Bitly Enterprise.\nPress inquiries\nContact our press team.\nFollow us: Facebook twitter linkedin \nNew York\n250 W. 34th St. Suite 310 (3rd Floor) New York, NY 10119\nUS Headquarters (Mail only)\nBitly Inc DPT 5006 601 W. 26th St. Suite 357 (3rd Floor) New York, NY 10001-1101\nEU Headquarters (Mail only)\nBitly Europe Gmbh c/o BK Wirtschaftstreuhand GmbH Spichernstraße 1 10777 Berlin, Germany\n\nAny Other Questions?\n\nPlease reach out to us via our Help Center.\nHelp Center"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/43128-82",
+    "title": "Bitly 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nBitly Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2008\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 349\nEmployees\n\n* Latest Deal Type\n\n* Lev. Recap.\n\n* Financing Rounds\n\n* 10\n\n* Investments\n\n* 3\n\nBitly General Information\n\nDescription"
+    ]
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bitly/__DOnUxKFrdDxOovnQ5RtXDQOyze8wevOeGqnY7qnJ494",
+    "title": "Bitly - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "excerpts": [
+     "Website bitly.com\nSocial X Facebook\nEmail ID *****@bitly.com\nKey Metrics\nFounded Year\n2008\nLocation\nNew York City, United States\nStage\nSeries D\nTotal Funding\n$92.9M in 8 rounds\nLatest Funding Round\nSeries D, Jul 12, 2017, $*****\nInvestors\nO'Reilly AlphaTech Ventures & 29 more\nRanked\n2 nd among 756 active competitors\nEmployee Count\n336 as on Mar 31, 2026\nInvestment & Acquisitions\nEgoditor\nSimilar Companies\nBitly & 595 more\nView Bitly's full profile\n\n...\n\n* mraq{dm | Independent board member | - | Current | 4y 2m\nView details of Bitly's Founder profiles and Board Members"
+    ]
+   },
+   {
+    "url": "https://builtin.com/company/bitly",
+    "title": "Bitly Careers, Perks + Culture | Built In",
+    "excerpts": [
+     "Companies Bitly\n\nBitly\n\nSave Saved\nHQ\nNew York\n223 Total Employees\nYear Founded: 2008\nView Website\n* Overview\n* Jobs\n* Offices\n* Perks + Benefits\n* Is This Your Company? Manage Jobs\nAdTech Digital Media\nBitly is a link management platform that helps people, brands and businesses make their content connect and ignite action with every link. Personalize, share and track your content links, while capturing data and insights with every click.\n\nBitly Offices\n\nOnSite Workspace\nEmployees work from physical offices.\nTypical time on-site: None\nHQ New York, New York, USA\n\nPerks + Benefits\n\nView All\nCompensation + Total Rewards\nOffers company equity\nOffers employee stock purchase plan\nOffers performance bonuses\n+1\nFamily + Childcare Benefits\nProvides family medical leave\nOffers generous parental leave\nHealthcare Benefits\nOffers dental insurance\nOffers Flexible Spending Account (FSA)\nOffers health insurance\n+3\nJob Training + Talent Development\nJob training + conferences\nProvides tuition assistance\nOffice Perks + Extras\nProvides commuter benefits\nOffice is pet friendly\nProvides free snacks and drinks\n+2\nPromotion Policies\nProvides customized development tracks\nView all benefits"
+    ]
+   },
+   {
+    "url": "https://theorg.com/org/bitly",
+    "title": "Bitly | The Org",
+    "excerpts": [
+     "Platform\nEnrich\nPricing\nLog in Sign up\nBitly logo\n\nBitly\n\n214 people · 0 jobs\nFollow\nBitly is a URL shortening service and a link management platform.\nIndustries\nInformation Technology\nHeadquarters\nNew York, United States\nEmployees\n201-500\nLinks\n   \nOrg chart Teams Offices\nUnverified\n\nOrg chart\n\nPeter Krivkovich\nChief Financial Officer 10\nPeter Krivkovich\nCollapse\nDelaney Phelps\nPeople Specialist 0\nOran Mizrahi\nVP of Finance 3\nJerome Alabado\nVP, FP&A 4\n\nTeams\n\nEngineering and Development\n\n21people ·0jobs\nAG\n17 ### Product Management\n13people ·0jobs\nAZ\n9 ### Software Development\n13people ·0jobs\nPS\nMM\n9 ### Customer Success\n10people ·0jobs\n6 ### Account Management\n8people ·0jobs\nCI\n4 ### Customer Success and Support\n5people ·0jobs\n1\nExpand (50)\n\nOffices\n\n* HQ\n18 people · 0 jobs\n14\n* Denver\n15 people · 0 jobs\nAT\nGG\n11\n* Berlin\n14 people · 0 jobs\nPR\nVH\n10\nExpand (4)\nCompany\nAbout Contact Blog\nBusiness\nSolutions Trust Pricing\nDirectory\nCompanies People\nFeatures\nEmployer Branding Professional Networking Job Discovery\nSocial\n   \n© 2026 Orgio, Inc.\nTerms Privacy Do not sell my info"
+    ]
+   },
+   {
+    "url": "https://craft.co/bitly/locations",
+    "title": "Bitly Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "Bitly Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nBitly is headquartered in New York, 601 W. 26th Street, Suite 357, 3rd Floor, United States, and has 3 office locations.\n\nLocations\n\n* Country | City | Address\n* United States | New York | 601 W. 26th Street, Suite 357, 3rd Floor HQ\n* United States | New York | 250 W 34th St. suite 310 3rd floor\n* Germany | Berlin | Pariser Str. 47"
+    ]
+   },
+   {
+    "url": "https://prospeo.io/c/bitly",
+    "title": "Bitly Overview, Address & Contact",
+    "excerpts": [
+     "* Get Started\nHero Section Background Hero Section Background\nBitly\n\nBitly\n\nSoftware Development • Flag of US Manhattan, New York, United States • 201-500 Employees\nView Top Employees At Bitly\nCompany overview\n* Headquarters | 139 5th Ave., New York, NY 10010, US\n* Websites | bitly.com bitly.is\n* SIC | 737\n* Keywords | SMS, Social Media, Analytics, Twitter, Social Media Monitoring, Facebook, Data, Internet, Digital Marketing, Landing Pages, Social Media Analytics, Instagram, Links, Qr Codes, Social Publishing, Urls, Tracking Links, 2D Barcodes, Tik Tok, Connected Packaging, Link-In-Bio\n* Founded | 2008\n* Employees | 201-500\n* Socials | \nKey Contact at Bitly\nFlag of US\nTara Robertson\nChief Marketing Officer\nMobile @bit.ly\nView Details\nView All Employees\nEmails Format About Revenue Employees Insights Funding Tech Stack Trending Companies FAQ\n\nBitly Email Formats\n\n...\n\nAbout Bitly\n\nBitly is your all-in-one Connections Platform for Short Links, QR Codes, and Landing Pages, all backed by powerful Analytics. We bring brands, businesses, digital marketers, creators, educators and non-profits a BIT closer to their audiences. Insights and analytics behind every connection you create with Bitly and pricing packages for users of any type! Need support? bitly.is/heretohelp\nView contact profiles from Bitly\n$\nBitly revenue & valuation\n* Annual revenue | $100,000,000\n* Revenue per employee | $293,000\n* Estimated valuation ? This valuation is estimated based on industry average for the Software Development industry and current estimated revenues | $320,000,000\n* Total funding | $78,000,000\n\nEmployees by Management Level\n\nTotal employees: 201-500\nSeniority\nEmployees\nEntry\n134\nSenior\n50\nManager\n48\nShow all seniority\nSee all employees\n\nEmployees by Department\n\nBitly has 211 employees across 17 departments.\nDepartments\nNumber of employees\nEngineering & Technical\n78\nSales\n30\nOperations\n21\nShow all departments\nSee all employees\n\nFunding Data\n\n...\n\nFrequently asked questions\n\nWhat is the address of Bitly?\nBitly is located in Manhattan, New York, US.\nWhen was Bitly founded?\nBitly was founded in 2008 , making it 18 years old. The company has established itself as a significant player in its industry over this time.\nHow many employees does Bitly have?\nBitly has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.\nHow much funding has Bitly raised?\nBitly has raised a total of $78,000,000 across 2 funding rounds. This investment has helped the company grow and expand its operations.\nKey Contact at Bitly\nFlag of US\nTara Robertson\nChief Marketing Officer\nMobile @bit.ly\nView Details\nView All Employees\n4.8\n40,000 users\ntop 50\nhigh performer\nmost used\ntier 1 accuracy"
+    ]
+   }
+  ],
+  "decision_id": "decisions_8e3f53772fe46f820355cdb593dc564a"
+ }
+}

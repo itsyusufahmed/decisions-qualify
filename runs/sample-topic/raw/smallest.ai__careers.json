@@ -1,0 +1,129 @@
+{
+ "company": {
+  "name": "Smallest.ai",
+  "website": "https://smallest.ai",
+  "band": "medium"
+ },
+ "group": "careers",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Smallest.ai",
+   "website": "https://smallest.ai",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board (Ashby, Greenhouse, Lever, Workable, Rippling or similar) titled SDR, BDR, Sales Development Representative, Business Development Representative, or Account Executive? Account Manager, Customer Success, Sales Engineer, Head or VP of Sales, and Partnerships titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those titles.",
+     "false": "The careers page or job board is open and lists roles but none has one of those titles, or it says there are no openings."
+    }
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "instructions": "Is a posting live today (2026-11-25) on the company's own careers page or job board with AI, ML, Machine Learning, Data Scientist, Applied Scientist, Research Scientist, NLP, LLM or Computer Vision in the title? Data Engineer, Analytics Engineer, Data Analyst, BI and AI-sales titles do not count.",
+    "criteria": {
+     "true": "The company's own careers page or job board lists a live posting with one of those terms in its title.",
+     "false": "The careers page or job board is open and lists roles but none has one of those terms in its title, or it says there are no openings."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:57-05:00",
+ "http_status": 200,
+ "latency_s": 0.621,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hiring_sales_now": {
+    "type": "noul",
+    "noul": 0.006834252261851774
+   },
+   "hiring_ai_ml_now": {
+    "type": "noul",
+    "noul": 0.04177949279458011
+   }
+  },
+  "usage": {
+   "input_tokens": 2945,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://smallest.ai/careers",
+    "title": "Real Time Voice AI, Built to Scale - smallest.ai",
+    "excerpts": [
+     "Be the future of voice AI\n\nBe the future of voice AI\n\nJoin a team pushing the boundaries of real-time speech, conversational intelligence, and AI experiences used by millions.\nJoin a team pushing the boundaries of real-time speech, conversational intelligence, and AI experiences used by millions.\nView open positions\n\nBuild the future of voice AI.\n\nBuild the future of voice AI.\n\nOur culture is built around ownership, curiosity, and high standards. We move fast, embrace ambiguity, and tackle ambitious technical challenges with humility and rigor.\nWe care less about titles and more about impact, measuring ourselves by what we ship, what we learn, and the value we create for users.\n\n...\n\nnext in the realm of voice AI\n\nBuild the future of voice agent orchestration\n\nContact sales\n311 California Street, Suite 320 San Francisco, CA 94104\nSystem status operational"
+    ]
+   },
+   {
+    "url": "https://www.voiceaispace.com/jobs/companies/smallest-ai",
+    "title": "Voice AI Jobs at Smallest.ai: 2 Open Roles | Voice AI Space",
+    "excerpts": [
+     "* News\n* Knowledge\n* Jobs\n* Events\n* \n* More\nSubmit Partner with us\nBack to companies\n\nJobs at Smallest.ai\n\nOpen roles at Smallest.ai, refreshed daily from their careers page.\nHiring?\n\n...\n\n* Manager - Finance and Accounts Mumbai On-site 1 month ago\nPick a role on the left to read it here.\n\nIs Smallest.ai hiring?\n\nSmallest.ai has 2 open roles on Voice AI Space as of 23 November 2026.\n* · Roles are based in Mumbai (1), Bangalore (1).\n2\nopen roles\nupdated daily\n\nWhat is being hired\n\n50%\n50%\n* Engineering 1 · 50%\n* Finance & Legal 1 · 50%\n\nWhere\n\n* Mumbai 1\n* Bangalore 1\n\nCommon questions\n\nIs Smallest.ai hiring right now? Yes. Smallest.ai has 2 open roles listed as of 23 November 2026, of which 0 are fully remote.\nWhere are Smallest.ai roles based? Smallest.ai is hiring in Mumbai (1), Bangalore (1)."
+    ]
+   },
+   {
+    "url": "https://www.landed.jobs/companies/smallest-ai",
+    "title": "Smallest.ai careers: 3 open roles | landed",
+    "excerpts": [
+     "1. Home\n2. Companies\n3. Smallest.ai\nSmallest.ai\n\nSmallest.ai careers\n\nOfficial careers page: jobs.ashbyhq.com/smallest ↗\n3 open roles · updated 21 Nov 2026\n\n...\n\nlanded reads each role against your resume.\nSoftware engineering 2 Finance & accounting 1\nNewest\n* Senior SDET Bengaluru\n* Software Engineer - Systems and Reliablity Bengaluru\n* Manager - Finance and Accounts Mumbai\nBe first to the next Smallest.ai role\nSmallest.ai has 3 roles open today. landed checks its careers page every day and applies the day a role that fits you opens.\n\n...\n\nSmallest.ai has 3 open roles live on its own careers page today, and the list above refreshes daily. Does Smallest.ai hire remote?\nAlmost all of Smallest.ai’s open roles are office based right now.\n\n...\n\nSmallest.ai in numbers\n\nHow many open roles does Smallest.ai have?\n\nSmallest.ai has 3 open roles as of 21 Nov 2026, read from its own careers page on Ashby."
+    ]
+   },
+   {
+    "url": "https://careers.sierraventures.com/companies/smallest-ai",
+    "title": "Smallest.ai | Sierra Ventures Job Board",
+    "excerpts": [
+     "Sierra Ventures\nMain Menu\n\nWork with our Portfolio Companies.\n\n0\n\nJobs\n\n0\n\nCompanies\nMaking your next career move? Check out the openings at our Portfolio Companies.\nSearch jobs Explore companies Join talent network Talent\nMy job alerts\nSmallest.ai\nSmallest.ai\nsmallest.ai\nLocations\nUnion Street, San Francisco, CA, USA · San Francisco, CA, USA\nindustry\nAgentic AI · Artificial Intelligence (AI) · Generative AI · Information Technology · SaaS · Software · Speech Recognition\nSize\n11 - 50 employees\nStage\nOther\nfounded in\n2023\nSocials\nLinkedIn Crunchbase\nAbout\nSmallest.ai is a full-stack voice AI platform that owns the entire conversational loop — from raw waveform to intelligent response — enabling enterprises to build, deploy, and scale real-time, human-like voice agents. Unlike providers that solve a single slice of the stack, Smallest.ai builds every layer in-house and integrates them into one production-grade system: -"
+    ]
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/smallest",
+    "title": "Smallest  Jobs",
+    "excerpts": [
+     "* Smallest\n\nOpen Positions (2)\n\nFilters:\nReset filters\nAll Departments Engineering (1) Finance (1)\nAll Employment Types Full time (2)\nAll Locations Bengaluru (1) Mumbai (1)\nAll Location Types On-site (2)\nNo filters applied\n\nEngineering\n\n### Software Engineer - Systems and Reliablity Engineering • Bengaluru • Full time • On-site\n\nFinance\n\n### Manager - Finance and Accounts Finance • Mumbai • Full time • On-site\nPowered by\nPrivacy Policy Security Vulnerability Disclosure"
+    ]
+   },
+   {
+    "url": "https://jobseveryhour.com/companies/smallest/",
+    "title": "Smallest Careers: 3 Open Jobs, Pay & Hiring (Nov 2026)",
+    "excerpts": [
+     "Home / Companies / Smallest\nCompany\nS\n\nJobs at Smallest\n\nSmallest has 3 open roles right now. Most are in Engineering and Finance & Trading. Every role here is read from Smallest’s own careers page and was checked on Nov 22.\nFollow Smallest Get a “new roles” count for this company in My jobs. No account, no email.\nOfficial source: Smallest publishes these jobs on jobs.ashbyhq.com (its hiring system, Ashby). Every job below opens its posting there; you apply on that site.\nOpen roles 3\nRemote 0\nThis week · steady +0 / −0\nJobs 3 Tech stack Locations Similar companies\n* S Senior SDET Smallest · 🇮🇳 Bengaluru — Senior Go Python TypeScript 4w\n* S Software Engineer - Systems and Reliablity Smallest · 🇮🇳 Bengaluru — Go Python TypeScript 4w\n* S Manager - Finance and Accounts Smallest · 🇮🇳 Mumbai — Excel ACCA Google Sheets 4w\nSkills"
+    ]
+   },
+   {
+    "url": "https://earlystagestartups.com/companies/smallestai",
+    "title": "Smallest.ai Jobs and Careers - earlystagestartups.com",
+    "excerpts": [
+     "\nSmallest.ai Jobs\n\nsmallest.ai ↗ | AI & Machine Learning | 2 open roles\n\n...\n\nPosted and closed, week by week\n\nHow many roles were posted and how many closed in each week.\n* 0 Roles posted, 16 November 2026 to 22 November 2026\n* 0 Roles closed, 16 November 2026 to 22 November 2026\nWeeks run Monday to Sunday; hover over a week for its numbers.\n\nWhere the roles are moving\n\nOpen roles in each kind of work, Sunday by Sunday, from 4 October 2026 to 22 November 2026.\n4 Oct 11 Oct 18 Oct 25 Oct 1 Nov 8 Nov 15 Nov 22 Nov\nEngineering 2 2 2 2 2 2 2 2\n\n...\n\nNewest ▾\nRemote 2roles\nSoftware Engineer - Systems and Reliablity Smallest.ai Location Bengaluru, India Workplace On-site Listed 22/10"
+    ]
+   },
+   {
+    "url": "https://aitrainers.jobs/platforms/smallest-ai",
+    "title": "Smallest.ai jobs and pay: 4 open roles | aitrainers.jobs",
+    "excerpts": [
+     "* Sama\nShow all 68\n\nOpen Smallest.ai roles over time\n\nRoles listed on the platform's own job board at each hourly update\nSmallest.ai stayed at 4 from 20 Oct to 22 Nov.\n\n...\n\nRetrieved 22 November 2026 from https://aitrainers.jobs/platforms/smallest-ai#platform-roles-smallest-ai. Licensed CC BY 4.0. Copy\nShow the numbers\n* When | Smallest.ai\n* 20 Oct | \n* 21 Oct | \n* 22 Oct | \n* 23 Oct | 4\n* 24 Oct | 4\n* 25 Oct | 4\n* 25 Oct | 4\n* 26 Oct | 4\n* 27 Oct | 4\n* 28 Oct | 3\n* 29 Oct | 2\n* 30 Oct | 2\n* 31 Oct | 2\n* 1 Nov | 2\n* 2 Nov | 2\n* 3 Nov | 2\n* 4 Nov | 2\n* 5 Nov | 2\n* 6 Nov | 2\n* 7 Nov | 2\n* 8 Nov | 2\n* 9 Nov | 2\n* 10 Nov | 2\n* 11 Nov | 2\n\n...\n\nWhat kind of work does Smallest.ai offer?\n\n+\nMostly voice and audio work, language and translation work and data annotation work. Smallest.ai currently has 4 open roles listed on aitrainers.jobs."
+    ]
+   },
+   {
+    "url": "https://docs.smallest.ai/",
+    "title": "Smallest AI Documentation | Smallest AI Docs",
+    "excerpts": [
+     "It runs speech to text, the LLM turn, text to speech, and telephony for you. Configure an agent in the dashboard, or write the LLM turn yourself with the Agent Crew SDK.\n* Models are the individual engines behind it: Lightning (text to speech), Pulse (speech to text), Hydra (speech to speech), and Electron (LLM). Call them over HTTP or WebSocket from any stack, including Pipecat, LiveKit, and the Vercel AI SDK.\n\nMeet the models\n\nSeven models, four jobs. Compare them on one page , or open a card.\nLightning v3.1 Pro Text to speech Premium text to speech. Curated voices across American, British, and Indian accents, English and Hindi with code switching, plus 27 more languages.\n\n...\n\nPulse Pro Speech to text English speech to text tuned for accuracy. Pre-recorded audio only. Electron LLM OpenAI compatible LLM built for voice agents."
+    ]
+   },
+   {
+    "url": "https://earlystagestartups.com/jobs/engineering-smallestai-3fa460c9",
+    "title": "Software Engineer - Systems and Reliablity at Smallest.ai",
+    "excerpts": [
+     "Software Engineer - Systems and Reliablity\n@ Smallest.ai\n\nPay, place and type\n\nCountry\nIndia\nCity, State\nBengaluru, India\nWorkplace\nOn-site\nEmployment\nFull-time\nIndustry\nAI & Machine Learning\nSalary\nNot stated\nApply now ↗\nPosted on: October 22, 2026\n\nSoftware Engineer - Systems and Reliablity at Smallest.ai\n\nSmallest.ai is hiring a Software Engineer - Systems and Reliablity in Bengaluru, India. On-site.\n\nAbout Smallest.ai\n\nSmallest.ai is a voice AI platform that provides text-to-speech (TTS), speech-to-text (STT), and voice agents. The company focuses on small, efficient multi-modal models for real-time voice applications and builds AI infrastructure and tools for developers and businesses."
+    ]
+   }
+  ],
+  "decision_id": "decisions_2fe08d002b015e99bfbe0db1cf6d6732"
+ }
+}

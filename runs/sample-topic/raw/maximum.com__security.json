@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Maximum",
+  "website": "https://maximum.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Maximum",
+   "website": "https://maximum.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:46-05:00",
+ "http_status": 200,
+ "latency_s": 0.51,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.09404998820343403
+   }
+  },
+  "usage": {
+   "input_tokens": 2700,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://aventure.vc/companies/maximum-miami-fl-us",
+    "title": "Maximum",
+    "excerpts": [
+     "UpdatedOct 30, 2026\n<Maximum logo>\n\nMaximum\n\nMaximum is an AI-native operating system for banks.\n* Founded\n* 2026\n* HQ\n* Miami, FL, US ![](https://aventure.vc/images/flags/1.6.20/US.svg?dpl=518ff098beeb)United States\nwebsite linkedin twitter\nMaximum is an AI-native operating system for banks built on foundational AI. It replaces fragmented, decades-old banking infrastructure. Its platform lets banks build and deploy custom agents that automate complex workflows, show customer activity in real time, and support new financial products.\nMaximum targets banks with a real-time platform whose operating system has AI at its foundation and replaces fragmented, decades-old banking infrastructure.\n\nSimilar Companies\n\n...\n\nmobyanalytics.com  Maywood maywoodai.com  Poolside poolside.ai  Maxinsights maxinsights.ai  Natural natural.com  Maxed maxed.life  Agent IQ agentiq.com\n\nClassification\n\n* Industry\n* Core Banking Platform"
+    ]
+   },
+   {
+    "url": "http://investors.mediaalpha.com/news-releases/news-release-details/mediaalpha-achieves-soc-2-type-ii-attestation-zero-deficiencies",
+    "title": "MediaAlpha Achieves SOC 2 Type II Attestation With Zero Deficiencies - MediaAlpha",
+    "excerpts": [
+     "News & Events\n* News Releases\n* Events & Presentations\n\nMediaAlpha Achieves SOC 2 Type II Attestation With Zero Deficiencies\n\nSeptember 10, 2025\nPDF Version\nLOS ANGELES, Sept. 10, 2025 (GLOBE NEWSWIRE) -- MediaAlpha, Inc. (NYSE: MAX) (\"MediaAlpha\" or the \"Company\"), the leading marketing technology platform powering real-time customer acquisition for the insurance industry, today announced that it has successfully achieved SOC 2 Type II attestation with zero deficiencies. This attestation is an important validation of MediaAlpha’s strong security controls and commitment to protecting customer data.\nSOC 2 Type II is widely recognized in the U.S. as the industry standard for data protection and operational integrity reporting. By completing SOC 2 Type II with no deficiencies, MediaAlpha has demonstrated that its systems, data practices, and internal controls provide reasonable assurance to the highest industry standards."
+    ]
+   },
+   {
+    "url": "https://www.cloudflare.com/trust-hub/compliance-resources/soc-2",
+    "title": "SOC 2 FAQs | Cloudflare",
+    "excerpts": [
+     "Cloudflare's SOC 2 Type II report covers security, confidentiality, and availability controls to protect customer data and is available to download from the Cloudflare dashboard.\n\n...\n\nSOC 2 Type II is a security compliance attestation; a report created by independent, third-party auditors that validate and document Cloudflare's commitment to security.\nDownload the report\nAddress requirements\nSOC 2 Type II certification logo\n\nFrequently asked questions\n\nWhat is SOC 2 Type II?\n\n...\n\nA SOC 2 Type I is a report of the organization's readiness to meet SOC 2 Type II controls and is a point in time audit and does not provide a review of the controls over time.\n\n...\n\nCloudflare obtained the initial SOC 2 Type II validation in 2019, and we include the report as part of our compliance package for current and potential customers under a nondisclosure agreement (\"NDA\")."
+    ]
+   },
+   {
+    "url": "https://www.maxval.com/blog/maxval-announces-soc-2-type-ii-compliance-certification",
+    "title": "MaxVal Announces SOC 2 Type II Compliance Certification | MaxVal",
+    "excerpts": [
+     "\nMaxVal Announces SOC 2 Type II Compliance Certification\n\n* April 26, 2023\nLinkedIn\nX\nEmail\nCommitment to Security, Confidentiality and Availability Demonstrates Focus on Protecting Customers’ Sensitive IP Data\nLos Altos, CA, April 26, 2023: MaxVal Group, Inc. (“MaxVal”), a leading provider of intellectual property management solutions, is pleased to announce that it has achieved SOC 2 Type II compliance, demonstrating the company’s commitment to information security. MaxVal’s SOC 2 Type II compliance covers the entire company, including company-wide processes and not just applications, hosting environments, or vendors.\nSOC 2 Type II is a widely recognized industry standard for service organizations that process and store sensitive data."
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/maxio",
+    "title": "Maxio Trust Center Profile: SOC 2 and 27 Subprocessors",
+    "excerpts": [
+     "As observed on November 3, 2026 on the organization’s public trust center.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* PCI DSS\n\n...\n\nControls Maxio chose to publish on its trust center , last updated November 3, 2026. A published list is the organization's own selection, showing passing controls only; it is not a statement of coverage.\n6\nControls published\n6\nMarked passing by the platform\n* Infrastructure security\n* Organizational security\n* Product security\n* Internal security procedures\n\nCompliance timeline\n\n1. March 2026\nTrust center first observed in public web archives\n2. November 3, 2026"
+    ]
+   },
+   {
+    "url": "https://vercel.com/kb/guide/is-vercel-soc-2-compliant",
+    "title": "Does Vercel have a SOC 2 Type 2 attestation?",
+    "excerpts": [
+     "title: Does Vercel have a SOC 2 Type 2 attestation? description: Vercel holds a SOC 2 Type 2 attestation for Security, Confidentiality, and Availability. See what the report covers, how to access it, and what you still own. url: \"https://vercel.com/kb/guide/is-vercel-soc-2-compliant\" published: 2025-11-03 last_updated: 2026-09-05 authors: Sam Ko\n\n...\n\nVercel holds a SOC 2 Type 2 attestation for the Security, Confidentiality, and Availability Trust Services Criteria. On its own, a yes tells you little; the useful part is the report scope and the shared responsibility boundary that sits underneath it.\nHere's how to read that scope, access the report, and work out what your own audit still needs to cover.\n\nWhat does a SOC 2 Type 2 attestation cover?\n\nSOC 2 is an attestation, not a certification. A licensed CPA firm examines an organization's controls and issues a report with an independent opinion."
+    ]
+   },
+   {
+    "url": "http://www.maxhub.com/us/trust-center/soc2",
+    "title": "MAXHUB - SOC 2 Type I",
+    "excerpts": [
+     "SOC 2 Type I\n\n## SOC 2 Type I — independently audited by Ernst & Young\n\nQuestion we hear most often: \"We need independent assurance that the cloud platform we're connecting to our network has the right controls in place.\n\n...\n\nShort answer: a SOC 2 Type I report by Ernst & Young Hua Ming LLP, covering MAXHUB OS and MAXHUB Pivot Plus, evaluating control design across four AICPA Trust Services Criteria as of 31 December 2025.\n\nWhat SOC 2 Type I tells you\n\nSOC 2 is the de facto independent assurance framework for cloud and software service providers. A SOC 2 Type I examination evaluates whether the controls in place at a service organisation are suitably designed to meet the relevant trust services criteria as of a specific date.\n\n...\n\nA Type II report evaluates the operating effectiveness of controls over a period (typically 6–12 months). MAXHUB currently holds Type I; Type II is on our 2026/2027 roadmap."
+    ]
+   },
+   {
+    "url": "https://eucsoft.com/en/certifications/soc-2",
+    "title": "SOC 2 reports: which SaaS vendors have one, and how to get it — eucsoft",
+    "excerpts": [
+     "* DigitalOcean | Type 2 | Report on request | SOC 2 Type II | issued by our independent auditor, Schellman & Company | Stated | 2026-10-08\n* Docker | Type 2 | Report on request | SOC 2; SOC 2 Type 2 | Docker Desktop, Hub, Scout, Build Cloud, Testcontainers Cloud, Docker Hardened Images (DHI), and Offload; all of Docker Hub, including public and private repositories | — | 2026-10-08\n* Drata | Type 2 | Report on request | SOC 2 Type 2 | not stated | On request | 2026-11-09\n\n...\n\n* Typeform | Type 2 | Report on request | SOC 2 Type II | not stated | — | 2026-10-05\n* Usercentrics | Type 2 | Report on request | SOC 2 Type 2; SOC 2 Type II | Usercentrics GmbH and its affiliates | — | 2026-10-08\n\n...\n\n* Xero | Not stated | Report on request | SOC 2 | Xero’s cloud-based accounting system | — | 2026-10-08\n* Zapier | Type 2 | Report on request | SOC 2 (Type II) | Audited annually by an independent firm."
+    ]
+   },
+   {
+    "url": "https://www.nekt.com/soc2",
+    "title": "SOC 2 | Nekt",
+    "excerpts": [
+     "Use cases\nNo items found.\nCustomers Connectors Insights Pricing Docs\nLogin Get started\n\nSOC 2\n\nNekt is SOC 2 Type II compliant. Our security controls are audited by an independent CPA firm on a recurring basis.\n\nWhat is SOC 2?\n\nSOC 2 is an attestation framework from the AICPA. An independent auditor examines how a service organization handles five Trust Services Criteria: security, availability, processing integrity, confidentiality, and privacy.\n\n...\n\nAuditors pull samples and confirm the policy was followed.\nNekt holds a Type II report, the stronger of the two.\n\nWhy it matters\n\nSOC 2 isn't legally required.\n\n...\n\nWe use Scytale to monitor, collect, and submit evidence to auditors.\n\nAudit period\n\nNovember 1, 2025 – February 28, 2026. Report issued May 25, 2026.\n\nHow can I access the SOC 2 report?"
+    ]
+   },
+   {
+    "url": "https://manual.bubble.io/help-guides/optimizing-an-application/compliance/soc-2-type-ii",
+    "title": "SOC 2 Type II | Bubble Docs",
+    "excerpts": [
+     "We also continually test our security to make sure it works as it’s supposed to.\n\nWhat is SOC 2? \n\nSOC 2, short for Service Organization Control 2, is a set of standards that companies follow to manage and secure customer data.\n\n...\n\nSOC 2 audits and trust principles \n\nSOC 2 reports are issued by independent auditors who assess the effectiveness of an organization's controls according to the criteria established by the American Institute of Certified Public Accountants (AICPA) .\nSOC 2 audits are made in two different ways, Type I and Type II, each serving a different purpose:\n1. SOC 2 Type I: This is like a snapshot of a company's systems and controls at a specific moment in time.\n\n...\n\nSOC 2 Type II report \n\nIs Bubble SOC 2 compliant? \n\nYes. Specifically, Bubble is compliant with the SOC 2 Type II standard for security."
+    ]
+   }
+  ],
+  "decision_id": "decisions_429f721a96b267819a98a0bd0b09ceae"
+ }
+}

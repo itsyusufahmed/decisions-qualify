@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Disprz",
+  "website": "https://disprz.com",
+  "band": "thin"
+ },
+ "group": "security",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Disprz",
+   "website": "https://disprz.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "states_soc2": {
+    "type": "noul",
+    "instructions": "Does the company state on its website, trust center or security page that it holds a SOC 2 report (Type I or Type II)? \"In progress\" or \"working towards\" does not count.",
+    "criteria": {
+     "true": "A company-controlled page states it holds, has completed or is certified for SOC 2 Type I or Type II.",
+     "false": "The company's security, trust or compliance pages exist and make no SOC 2 claim, or say it is in progress."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:34-05:00",
+ "http_status": 200,
+ "latency_s": 0.523,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "states_soc2": {
+    "type": "noul",
+    "noul": 0.9991154594144466
+   }
+  },
+  "usage": {
+   "input_tokens": 4776,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://disprz.com/",
+    "title": "Skills & Learning Platform | Learning, Upskilling & Mobility",
+    "excerpts": [
+     "Amanda-KW Cheong\nTraining Operations Manager,  AIA Singapore\nSecurity_Bank_loo\n\"Our skilling transformation has been incredibly rewarding, with strong employee engagement throughout - and Disprz has played a key role in making it a reality.\"\nNerissa Berba\nEVP & Chief People Officer, Security Bank\nISO-9001\nISO 9001\nISO-270012022\nISO 27001:2022\nSOC-2\nSOC 2\nGDPR\nGDPR\nCCPA\nCCPA\n\nBuilt to meet the highest\n\nglobal security standards\nSee Our Security Standards\n\nConnect Disprz to the tools\n\nyour business already runs on\nExplore Integrations\nzoom\ngmeet\nteams\nokta\nslack\n\nReady to build a workforce that stays ahead\n\nSee how Disprz closes skill gaps and turns learning into measurable business results.\nBook a Demo\n\nFrequently asked questions\n\nWhat is Disprz?\nDisprz is an AI-powered learning and skilling platform that combines LMS, LXP, and AI content authoring to help enterprises build workforce capability at scale. It connects learning, skill development, and business outcomes in a single platform.\nWhat use cases is Disprz built for?\nDisprz helps mid-market and enterprise organizations scale learning, skilling, and enablement across employees, frontline teams, partners, and customers. It is used across industries such as retail, BFSI, manufacturing, IT/ITeS, and services, and supports organizations of all sizes, from growing teams to large enterprises. Companies like Amazon, Axis Bank, Starbucks, and Bharat Petroleum trust Disprz to power workforce capability at scale.\nHow does Disprz use AI in enterprise learning?\nDisprz uses AI to help organizations create learning content faster, map skills to roles, personalize learning journeys, and provide insights into workforce capability development.\nIs Disprz an LMS or an LXP?\nDisprz offers both LMS and LXP capabilities. It provides the structured learning management and training administration features of an LMS, along with the skills-driven, personalized learning experiences of an LXP. Organizations can choose to deploy the LMS, the LXP, or both together depending on their learning and skilling requirements.\nIs Disprz compliant with data privacy and security regulations?\nYes. Disprz follows enterprise-grade security practices and complies with leading standards such as SOC 2, ISO certifications, and GDPR.\nCan Disprz integrate with our HR or enterprise systems?\nYes."
+    ]
+   },
+   {
+    "url": "https://compliance.disprz.ai/",
+    "title": "Trust Vault - Disprz",
+    "excerpts": [
+     "Logo\n\nTrust Vault\n\nGet Access\n\nDisprz\n\nDisprz is a leading provider of learning & development solutions, helping organizations enhance workforce capabilities. We are committed to robust information security, holding certifications like ISO 27001: 2022, SOC 2 Type II attestation, compliance towards privacy frameworks such as GDPR, PDPA Singapore and Malaysia. Our security practices focus on data protection, privacy, & risk management. We implement encryption, access control, & incident response measures to protect sensitive data, ensu...\n\nView More\n\nCompliance\nDocuments\nControls\nSub-processors\nFAQs\n\nCompliance\n\niso 42001:2023\n\nISO 42001:2023\n\ndpdpa\n\nDPDPA\n\nsoc 2\n\nSOC 2\n\ngdpr\n\nGDPR\n\niso 27001:2022\n\nISO 27001:2022\n\nccpa\n\nCCPA\n\npdpa singapore\n\nPDPA SINGAPORE\n\nISO 9001\n\nISO 9001\n\nPDPA MALAYSIA\n\nPDPA MALAYSIA\n\nDocuments\n\nAll\n\nPublic\n\nPrivate\n\nCompliance\n\nISO 42001:2023\n\n1 document\n\nCompliance\n\nSOC 2\n\n1 document\n\nCompliance\n\nISO 27001:2022\n\n1 document\n\nCompliance\n\nISO 9001\n\n1 document\n\nCompliance\n\nGDPR\n\n1 document\n\nCompliance\n\nPDPA SINGAPORE\n\n1 document\n\nShow More\n\nControls\n\nSecurity Testing Reports\n\n2025_H2_Android_Application_Closure_Report\n2025_H2_iOS_Application_Closure_Report\n2025_H2_Web_Application_Testing_Report\n\nView all\n\nCertificates\n\nBusiness Continuity & Disaster Recovery (BCDR) Certification\n\nView all\n\nInfrastructure Security\n\nData Center\nPhysical Security\nPrivileged Access Management\n\nView all\n\nLegal\n\nTerms of Service\nPrivacy Policy\n\nView all\n\nCorporate Security\n\nEmployee Training\nSecurity Operations Center\nIncident Response\n\nView all\n\nEndpoint Security\n\n...\n\nSub-Processors\n\nView all\n\nHubspot\n\nHubspot\n\nHubspot\nGlobal\n\nEduswitch Solutions Private Limited\n\nEduswitch Solutions Private Limited\nIndia\nZenskar\n\nZenskar\n\nZenskar\nUSA\nDataBrain\n\nDataBrain\n\nDataBrain\nUSA\nAtlassian\n\nAtlassian\n\nAtlassian\nIndia\nMicrosoft\n\nMicrosoft\n\nMicrosoft\nGlobal\n\nView all\n\nFAQs\n\nView all\n\n#### Is Disprz compliant with any security framework ?\n#### Do you perform regular vulnerability assessments and penetration testing?\n#### What is your approach to data privacy and compliance with regulations like GDPR, HIPAA, etc.?\n\nView all"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/blog/disprz-achieves-soc2-compliance-certification",
+    "title": "Disprz Achieves SOC 2 Type II Compliance Certification",
+    "excerpts": [
+     "Home / Blog / Disprz Achieves SOC 2 Type II Security & Compliance Certification\n2 minutes read • Published 09 Sep 2022 • Updated 16 Nov 2026\n\nDisprz Achieves SOC 2 Type II Security & Compliance Certification\n\nShare this guide Copy   \nDebashree Patnaik Author Debashree Patnaik\nShobhit Mathur Reviewer Shobhit Mathur Chief Customer Officer\nOn this page\nSolidifying our commitment to data security and protection!\nOne of our key goals at Disprz is to ensure the security and safety of the client information on our platform. Our feature-rich, AI-powered platform has assisted organisations in elevating their L&D ecosystems and seamlessly aligning them to achieve their business objectives.\nWith over 1.8M+ users using Disprz, from frontline workers to top executives, the significance of our commitment to maintaining the platform’s safety and security cannot be overstated.\nWe are delighted to announce that as part of our ongoing commitment to offer the highest level of security and assurance, we have achieved Systems and Organization Controls (SOC 2) Type 2 compliance certification. In this blog post, we’ll explain what SOC 2 certification is, what it means for our clients and users, and walk you through our process for achieving it and upholding compliance.\n\nSOC 2 Type 2: What is it?\n\nThe American Institute of CPAs (AICPA) devised SOC 2, a voluntary compliance standard for service organizations, which outlines how businesses should manage customer data. The following Trust Services Criteria serve as the foundation for the standard: security, availability, processing integrity, confidentiality, and privacy.\nType 2 is more rigorous than Type 1 and affirms the effectiveness of the security controls over an extended period of time. For the initial audit, auditors typically recommend four months, and for subsequent audits, six months.\nA SOC 2 Type 2 report records how an organization’s internal controls protect customer data and how effectively they function. SOC 2 reports are used by businesses that use cloud service providers to evaluate and manage the risks of using external technology services.\nDisprz will continue to undergo annual audits to keep this compliance certification.\n\nWhy is SOC 2 compliance certification important?\n\n...\n\nOur path to SOC 2 compliance certification...\n\nJust a year ago, we began our journey toward SOC 2 compliance by utilizing security monitoring technologies and industry best practices. We were at ease going into the SOC 2 assessment since the basis of Disprz’s infrastructure was built using best practices.\nThe auditing procedure was demanding and complex:\n* Consistent compliance monitoring: To ensure that we are meeting the standards of SOC 2 compliance, we continuously monitor our systems.\n* Access controls: Create physical and logical barriers to prevent unauthorized personnel from gaining access to assets.\n* Continuously scanning vulnerability: We do an automated vulnerability scan to ensure that vulnerabilities are addressed as soon as feasible.\n* Tracking audit actions: With so many shifting aspects in an audit, it was beneficial to use a real-time roadmap in Disprz to keep targets structured and our team updated on our progress.\n\nConclusion\n\nWe’ve always prioritized security in Disprz. Nonetheless, with the addition of SOC 2 Type II compliance certification, we are providing our clients with the assurance that Disprz is adhering to and maintaining industry best practices in terms of security.\nNow that we’ve received our SOC 2 Type II certification, the next step is to monitor and test both cloud environments continuously and internal systems – after all, you can’t afford to be complacent about security!\nWant to learn more about our offering? Check out our solutions in action !\nAI Powered LMS CTA Banner Grey\n\nAbout the authors\n\nDebashree Patnaik\nWritten by\n\nDebashree Patnaik\n\nDebashree is a Product and Content Marketing Manager at Disprz, specializing in enterprise learning, workforce skilling, and AI-driven transformation. With experience across both B2B and B2C sectors, ...\nLinkedIn View profile\nShobhit Mathur\nReviewed by"
+    ]
+   },
+   {
+    "url": "https://disprz.com/services",
+    "title": "Integrate Disprz with Tools You Already Have | Disprz ",
+    "excerpts": [
+     "Integration hero\n\nIntegrate Disprz with the tools you already use\n\nEnsure seamless flow of data & content by integrating with your software provider.\nBook a demo\nEmployee data\n\nGet employee data from your HCM & HRMS\n\nBetter administer your organization’s L&D programs by having all employee information in one place. Assign onboarding based on joining dates. Map the job roles (in the HRMS) to the required skills (in the learning platform).\nUser experience\n\nEnable single sign-on for a seamless user experience\n\nEnsure login data is securely stored by integrating the Disprz platform with content providers. Make it easier for your employees to access their learning & upskilling programs. The integration is SAML 2.0 and OAuth 2.0 compliant, ensuring robust security and authentication.\n\nMigrate learning data and content from your current LMS\n\n...\n\nAssurances\n\nAdoption Assistance\nRequirement analysis\nStakeholder engagement\nLaunch campaigns\nContinued adoption support\nEnterprise Security\nimage3 1\nimage3 2\nGDPR guidelines compliant logo\nSOC Type II Compliant\nIntegrations\nHCM for employee data\nEarlier generation of LMS for prior learning data and content\nIdentify provider for single sign-on\nBusiness systems for performance data"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/legal/terms-of-service",
+    "title": "Policies, Terms and Conditions",
+    "excerpts": [
+     "Introduction\n\nEffective Date: 1 April 2026\nF or legacy versions of our terms of service, please click here .\nThese Global Terms of Service (the \"Terms\") are entered into by and between You (collectively referred to as \"Licensee\", \"Customer\", or \"Client\" or “Your” or “Yours”) and Us (collectively referred to as \"Company\", \"Disprz\", \"we\", \"us\" or \"our\"). The Licensor entity as specified in the Order Form shall be considered as the Company or Disprz. Unless repugnant to the context and meaning hereof, We and You may collectively be referred to as “Parties” and individually as a “ Party.”\n\n...\n\nARTICLE 8: INFORMATION SECURITY CONTROLS AND PROCESSES\n\n1. Information Security Program: We maintain a comprehensive, risk-based information security program designed to protect the confidentiality, integrity, and availability of the Platform and Your Data. This program is aligned with internationally recognized standards, including ISO/IEC 27001:2022 and SOC 2 Type II, and includes administrative, technical, and physical safeguards appropriate to the nature of the Services.\n\n...\n\n13. Your Audit Rights: We will provide You, upon written request, with available third-party compliance reports relevant to the Services (such as SOC 2 Type II, GDPR assessments, or VAPT reports, where applicable). These reports will serve as the primary proof of our compliance. If the above applicable compliance reports are not available or show issues that directly affect the Services and You require further verification for regulatory purposes, You may request an audit, provided that You give Us at least 30 business days’ prior written notice (to the extent permitted by Applicable Laws)."
+    ]
+   },
+   {
+    "url": "https://disprz.ai/why-disprz",
+    "title": "Why Disprz | The All-in-One Platform for Learning & Skilling",
+    "excerpts": [
+     "* Improved adoption, compliance tracking, and learner experience organization-wide\nRecognition & trust\n\nLoved by users across teams and enterprises\n\nRated on\n\nG2\nrating_image 4.5 Stars\nacross 75+ verified reviews\n\nEnterprise security standards\n\nBuilt to meet the highest global security and privacy standards, so learning scales without compromising trust.\nISO-9001\nISO 9001\nISO-270012022\nISO 27001:2022\nSOC-2\nSOC 2\nGDPR\nGDPR\nCCPA\nCCPA\nSee Our Security Standards\n\nBuilt for the era of autonomous enablement\n\nDisprz finds skill gaps, builds capability continuously, and delivers learning in the flow of work. See what that looks like for your teams.\nBook a Demo"
+    ]
+   },
+   {
+    "url": "https://synergetic.solutions/resources/trust-center-directory/disprz/",
+    "title": "Disprz Trust Center Profile: SOC 2 and 12 Subprocessors",
+    "excerpts": [
+     "* Contact\nTrust Center Directory / Disprz\n\nDisprz\n\nDisprz publicly advertises 6 compliance frameworks through a trust center hosted by Scrut.\nHR & Workforce\n6\nAdvertised frameworks\nScrut\nTrust center platform\nFebruary 2025\nFirst observed\nTransform your workforce with Disprz\nSummary from the company’s website.\nBuilding your own compliance program?\nGet help\nSynergetic Solutions is independent of Disprz. This profile uses public information only.\n\nPublicly advertised compliance posture\n\nAs observed on November 3, 2026 on the organization’s public trust center.\n* ISO 42001\nInternational standard for AI management systems. Adoption is early; advertising it is a notable signal.\n* SOC 2\nIndependent CPA audit of controls for security, availability, and confidentiality.\n* GDPR\nPublic claim of alignment with the EU General Data Protection Regulation.\n* ISO 27001\nInternational standard for an information security management system, certified by accredited bodies.\n* CCPA\nPublicly advertised on the organization’s trust center.\n* ISO 9001\nPublicly advertised on the organization’s trust center.\nSome documents on this trust center require a request-access step; only publicly visible claims are listed here.\n\nPublic security hygiene\n\nFour public signals on disprz.ai, one point each, checked at the November 3, 2026 refresh.\n3/4 ahead of 77% of the Trust Center Directory.\n* ✗ security.txt : a contact file at /.well-known/security.txt\n* ✓ SPF : an SPF record on the domain\n* ✓ DMARC enforced : policy p=quarantine\n* ✓ DNSSEC : signed zone\nHygiene is measured on the company domain, independent of any compliance claim. Check your own with the scorecard .\n\nCompliance timeline\n\n1. February 2025\nTrust center first observed in public web archives\n2. November 3, 2026\nPosture last observed by Trust Center Directory\n\nSubprocessors\n\nDisprz discloses 12 third-party subprocessors on its trust center, including 1 AI / LLM provider.\nCloud infrastructure on the list:\n* Amazon Web Services\n* Google Cloud\n25% chain trust: 3 of 12 disclosed subprocessors are themselves in the Trust Center Directory.\nThe rest of the subprocessor list, with purpose, location and AI-provider flags, and the dependency graph across the index are part of the directory's enriched dataset. Contact us for access.\nGet the full subprocessor list for Disprz over x402, with no account: request GET /api/trust/disprz/enriched from an x402 client. Priced per request via x402 (USDC on Base); the current price is in the 402 response.\nBuy the dataset : every profile in the directory, with full subprocessor lists, as a licensed bulk export.\n\nAbout this data\n\nThe Trust Center Directory reports only what organizations publicly advertise. A missing framework here means no public claim was observed as of November 3, 2026; it never means an organization is non-compliant. Request a correction ; corrections are verified against public evidence. Read the full methodology .\n\nLinks\n\n* Website →\n* Trust center →\n* BuiltWith profile →\n* More on Scrut →\n* Request a correction →\n\nFacts\n\nDomain disprz.ai\nSegment HR & Workforce\nTrust center platform Scrut\nTrust center first observed February 2025\nTrust center access Partially gated\nSecurity hygiene 3/4\nData as of November 3, 2026\n\n...\n\n* 100xteam\n100xteam.ai\nAdvertises 1 framework\n* 15Five\n15five.com\nAdvertises 5 frameworks\n* 2cloudnine\n2cloudnine.com\nAdvertises 2 frameworks\n* 365Talents\n365talents.com\nAdvertises 3 frameworks\n* Abilitie\nabilitie.com\nAdvertises 1 framework\n* AceUp\naceup.com\nAdvertises 3 frameworks\n© Synergetic Holdings LLC 2026 | All rights reserved.\nPrivacy policy"
+    ]
+   },
+   {
+    "url": "https://fundraisingfox.com/companies/disprz",
+    "title": "Disprz — Investors & Founders | Fundraising Fox",
+    "excerpts": [
+     "The platform is positioned around four workforce-readiness use cases: employee onboarding, talent development and skill-gap mapping, compliance training, and frontline enablement with mobile-first and offline-capable delivery. Disprz maps skills to roles, benchmarks current employee skill levels, builds learning pathways and provides analytics linking skilling activity to business performance. Announced roadmap items include a sales coach agent, conversational assessments, multi-language support and prompt-based generation. The company states ISO 9001, ISO 27001:2022, SOC 2, GDPR and CCPA compliance, and integrations with common HRIS, HCM and collaboration systems.\nAn Android app published under Heuristix Digital Technologies has more than 1 million downloads and a 4.2 rating from about 9,500 reviews; the developer also publishes white-labelled client apps such as Amiigo AI, GSF Knowledge Hub, GEESM LEAPahead, EIF Ethraa, ALM Learning and Skillup MENA LXP."
+    ]
+   },
+   {
+    "url": "https://www.caplight.com/company/disprz",
+    "title": "Disprz | Valuation, Funding Rounds & Stock Price | Caplight",
+    "excerpts": [
+     "* Silverneedle Ventures | Seed, VC Round\n* Kalysta Capital | Series A\n* IIML | Series A\nView all Investors\n\nMarket signals\n\nStructured signals derived from secondary market and firmographic data.\n* Jul 26, 2026\nMonthly visitors increased 53% MoM.\n* Jun 7, 2026\nAchieved ISO 27001, ISO 42001, and SOC 2 Type II compliance.\nView all signals\n\nDisprz Filings"
+    ]
+   },
+   {
+    "url": "https://disprz.ai/learning-experience-platform-lxp",
+    "title": "Learning Experience Platform | AI-Powered LXP | Disprz",
+    "excerpts": [
+     "Enable single sign-on for a seamless user experience\n\nEnsure login data is securely stored by integrating the Disprz platform with content providers. Make it easier for your employees to access their learning & upskilling programs. The integration is SAML 2.0 and OAuth 2.0 compliant, ensuring robust security and authentication.\n\nAssurances\n\nAdoption Assistance\nRequirement analysis\nStakeholder engagement\nLaunch campaigns\nContinued adoption support\nEnterprise Security\nimage3 1\nimage3 2\nGDPR guidelines compliant logo\nSOC Type II Compliant\nIntegrations\nHCM for employee data\nEarlier generation of LMS for prior learning data and content\nIdentify provider for single sign-on\nBusiness systems for performance data\n\nIs an AI-powered Learning Experience Platform the right fit for you?\n\nfeature image\nKnowledge Hub\n11 min read\n• 25 Jul 2023"
+    ]
+   }
+  ],
+  "decision_id": "decisions_8469e31998ce78955145a9de9a1ecd8c"
+ }
+}

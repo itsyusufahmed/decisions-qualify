@@ -1,0 +1,117 @@
+{
+ "company": {
+  "name": "Aikido",
+  "website": "https://aikido.dev",
+  "band": "medium"
+ },
+ "group": "pricing",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Aikido",
+   "website": "https://aikido.dev",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "public_pricing": {
+    "type": "noul",
+    "instructions": "Does the company's website have a public page listing plans or tiers, with or without prices? A bare \"contact sales\" form with no plans is not a pricing page.",
+    "criteria": {
+     "true": "A pricing or plans page on the company's site lists at least one plan or tier, with or without prices.",
+     "false": "The site has no pricing or plans page; pricing is only available by contacting sales, or there is no pricing link at all."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:25-05:00",
+ "http_status": 200,
+ "latency_s": 0.529,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "public_pricing": {
+    "type": "noul",
+    "noul": 0.9998480240775275
+   }
+  },
+  "usage": {
+   "input_tokens": 5523,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://www.aikido.dev/pricing?currency=eur",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "description: Aikido's pricing plans. Flat fees, no hidden charges. Free plan available. The pricing plans are designed to fit cloud-native companies of all sizes. Start free. title: Pricing | Aikido Security image: cdn.prod.website-files.com/642adcaf364024552e71df01/66e2b5612f4b7b87de7acc7f_Open%20Graph%20Image%20-%20Pricing.avif\n\n<Aikido>\nLogin\nMenu\nThank you, we’ll be in touch.\nWe will get back to you as soon as possible.\nBack to homepage\nOops! Something went wrong while submitting the form.\n<Aikido>\nEN\nLogin Start for Free No CC required\n\nPricing\n\nPentest\nAikido Platform\nEnterprise\n10% off\nAnnual\nCheckbox 8\nMonthly\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nDeveloper\n$0\n/ free forever\nIncl. 2 users\nFor devs and curious minds\nStart Free\nNo credit card required\nFree features:\nDependency Scanning (SCA)\nComplete Language Support, Reachability, License Scanning, Autofix, Breaking Changes, CI Integration, and more...\nSAST & AI SAST\nComplete Language Support, Proprietary Ruleset, Custom Rules, AI Based SAST Autofixes, AI-based False Positive Reduction, and more…\nSecrets Detection\nSecrets Detection across the SDLC (IDE, CI, Git), Secret Liveness Detection, Pre-commit Secret Blocking, and more...\nCloud\nMisconfiguration checks (CSPM), Container & Virtual Machine Scanning, Cloud Asset Graph Search, IaC, and more...\nLicense Risk\nOutdated Software & IaC\nDAST\nIDE Plugins\nRescans Every 3 Days\nIncludes:\n10 repos + fair-usage limits\n* 10 repos\n* 2 Container Images\n* 1 Domain\n* 1 Cloud Account\n* 10 AI AutoFixes/mo\n* 250k Protected Requests/mo\nBasic\n300 / month\nCustom\nTotal fee (incl. 10 users)\nChat with us or talk to a human\n10 users 15 users 20 users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nFor small teams to cover the basics\nStart Free\nBuy via AWS& Azure\nAll Free features, plus:\nPR Security Review\nSync issues to Jira, Linear & More\nSync to Drata, Vanta & More\nReports & Analytics\nCode Coverage\nPR Code Quality Checks\nAI & Bot Protection\nDevice Protection\nAikido Libraries (CVE-free)\nIncludes:\n100 repos + fair-usage limits\n* 100 repos\n* 50 Container Images\n* 3 Domains\n* 3 Cloud Accounts\n* Unlimited AI AutoFixes/mo\n* 10M Protected Requests/mo\nMost popular\nPro\n600 / month\nCustom\nTotal fee (incl. 10 users)\nChat with us or talk to a human\n10 users 15 users 20 users 25 users 30 users 35 users 40 users 45 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nFor growing teams to scale security\nStart Free\nBuy via AWS& Azure\nAll Basic features, plus:\nOn-prem Scanning\nVirtual Machine Scanning\nAttack Surface Monitoring\nMalware Detection\nAikido Images (CVE-free)\nSame-day Support\n100 credits / month included\nCredits are used for advanced AI features such as AI Pentesting, Deep PR Reviews, and AI Code Analysis.\nIncludes:\n200 repos + fair-usage limits\n* 200 repos\n* 100 Container Images\n* 10 Domains\n* 10 Cloud Accounts\n* 30 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 20M Protected Requests/mo\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n\n...\n\n* 50M Protected Requests/mo\nStartup\nStartup?\nGet up to 30% off. Conditions apply.\nApply Now\nEnterprise\nEnterprise?\nEnterprise-grade modules, tailored pricing, and FedRAMP moderate.\nView Enterprise Pricing\nView Enterprise Pricing\nNEW\nAikido Max\nAdd unlimited monthly credits for all AI features to your Aikido plan, including Deep Review. Subject to our fair use policy.\nGet a quote\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nTYPICAL Pentest\n€3.500$4,000₹265,000£3,000\nper assessment\nTime-boxed, fixed-scope security audit for a single application and its primary APIs.\n\n...\n\nVM Scaling Groups\n30\n100\nCustom\nCredits/mo\nFind out more Find out more\n100/mo\n200/mo\nCustom\nNew catalog image requests\nFind out more Find out more\n<info>\n5/mo\n10/mo\nCustom\nFIPS Images\nFind out more Find out more\n5\nCustom\nFor Agencies\nWe understand that you, as an agency, need to protect your margins. We also understand that you have many code repositories and git orgs, across multiple customers. Hence our custom offering for agencies.\nDiscover Our Agency Offer\nFor Startups\nTo make security more accessible for startups, we're offering discounts of up to 30%\nEligibility: <1.5M in funding and <10 team members. All non-profits are eligible.\nApply Now\nVia Amazon AWS Marketplace\nAikido integrates directly into your AWS environment through the AWS Marketplace. This allows you to use your Amazon billing and simplify procurement.\nBuy on AWS\n50k+\n|\nLoved by 100k+ devs\n|\n102+ badges\n|\n4.7/5\n\nTrusted by thousands of developers at world’s leading organizations"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/pricing",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "description: Aikido's pricing plans. Flat fees, no hidden charges. Free plan available. The pricing plans are designed to fit cloud-native companies of all sizes. Start free. title: Pricing | Aikido Security image: cdn.prod.website-files.com/642adcaf364024552e71df01/66e2b5612f4b7b87de7acc7f_Open%20Graph%20Image%20-%20Pricing.avif\n\nThank you, we’ll be in touch.\nWe will get back to you as soon as possible.\nBack to homepage\nOops! Something went wrong while submitting the form.\n\nPricing\n\nPentest\nAikido Platform\nEnterprise\n10% off\nAnnual\nCheckbox 8\nMonthly\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nDeveloper\n$0\n/ free forever\nIncl. 2 users\nFor devs and curious minds\nStart Free\nNo credit card required\nFree features:\nDependency Scanning (SCA)\nComplete Language Support, Reachability, License Scanning, Autofix, Breaking Changes, CI Integration, and more...\nSAST & AI SAST\nComplete Language Support, Proprietary Ruleset, Custom Rules, AI Based SAST Autofixes, AI-based False Positive Reduction, and more…\nSecrets Detection\nSecrets Detection across the SDLC (IDE, CI, Git), Secret Liveness Detection, Pre-commit Secret Blocking, and more...\nCloud\nMisconfiguration checks (CSPM), Container & Virtual Machine Scanning, Cloud Asset Graph Search, IaC, and more...\nLicense Risk\nOutdated Software & IaC\nDAST\nIDE Plugins\nRescans Every 3 Days\nIncludes:\n10 repos + fair-usage limits\n\n...\n\n* 10M Protected Requests/mo\nMost popular\nPro\n600 / month\nCustom\nTotal fee (incl. 10 users)\nChat with us or talk to a human\n10 users 15 users 20 users 25 users 30 users 35 users 40 users 45 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nFor growing teams to scale security\nStart Free\nBuy via AWS& Azure\nAll Basic features, plus:\nOn-prem Scanning\nVirtual Machine Scanning\nAttack Surface Monitoring\nMalware Detection\nAikido Images (CVE-free)\nSame-day Support\n100 credits / month included\nCredits are used for advanced AI features such as AI Pentesting, Deep PR Reviews, and AI Code Analysis.\nIncludes:\n200 repos + fair-usage limits\n* 200 repos\n* 100 Container Images\n* 15 Domains\n* 10 Cloud Accounts\n* 30 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 20M Protected Requests/mo\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nFor orgs with advanced needs\nStart Free\nBuy via AWS& Azure\nAll Pro features, plus:\nBroker for Internal Apps\nPrivate Registry Proxy\nHigher API rate limits\nFIPS Base Images\nPriority Support in Slack or MS Teams\nSIEM Integration\n200 credits / month included\nCredits are used for advanced AI features such as AI Pentesting, Deep PR Reviews, and AI Code Analysis.\nIncludes:\n500 repos + fair-usage limits\n* 500 repos\n* 200 Container Images\n* 30 Domains\n* 20 Cloud Accounts\n* 100 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 50M Protected Requests/mo\nStartup\nStartup?\nGet up to 30% off. Conditions apply.\nApply Now\nEnterprise\nEnterprise?\nEnterprise-grade modules, tailored pricing, and FedRAMP moderate.\nView Enterprise Pricing\nView Enterprise Pricing\nNEW\nAikido Max\nAdd unlimited monthly credits for all AI features to your Aikido plan, including Deep Review. Subject to our fair use policy.\nGet a quote\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nTYPICAL Pentest\n€3.500$4,000₹265,000£3,000\nper assessment\nTime-boxed, fixed-scope security audit for a single application and its primary APIs."
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/pricing?price=attack",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "description: Aikido's pricing plans. Flat fees, no hidden charges. Free plan available. The pricing plans are designed to fit cloud-native companies of all sizes. Start free. title: Pricing | Aikido Security image: cdn.prod.website-files.com/642adcaf364024552e71df01/66e2b5612f4b7b87de7acc7f_Open%20Graph%20Image%20-%20Pricing.avif\n\n<Aikido>\nLogin\nMenu\nThank you, we’ll be in touch.\nWe will get back to you as soon as possible.\nBack to homepage\nOops! Something went wrong while submitting the form.\n<Aikido>\nEN\nLogin Start for Free No CC required\n\nPricing\n\nPentest\nAikido Platform\nEnterprise\n10% off\nAnnual\nCheckbox 8\nMonthly\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nDeveloper\n$0\n/ free forever\nIncl. 2 users\nFor devs and curious minds\nStart Free\nNo credit card required\nFree features:\nDependency Scanning (SCA)\nComplete Language Support, Reachability, License Scanning, Autofix, Breaking Changes, CI Integration, and more...\nSAST & AI SAST\nComplete Language Support, Proprietary Ruleset, Custom Rules, AI Based SAST Autofixes, AI-based False Positive Reduction, and more…\nSecrets Detection\nSecrets Detection across the SDLC (IDE, CI, Git), Secret Liveness Detection, Pre-commit Secret Blocking, and more...\nCloud\nMisconfiguration checks (CSPM), Container & Virtual Machine Scanning, Cloud Asset Graph Search, IaC, and more...\nLicense Risk\nOutdated Software & IaC\nDAST\nIDE Plugins\nRescans Every 3 Days\nIncludes:\n10 repos + fair-usage limits\n* 10 repos\n* 2 Container Images\n* 1 Domain\n* 1 Cloud Account\n* 10 AI AutoFixes/mo\n\n...\n\nFor growing teams to scale security\nStart Free\nBuy via AWS& Azure\nAll Basic features, plus:\nOn-prem Scanning\nVirtual Machine Scanning\nAttack Surface Monitoring\nMalware Detection\nAikido Images (CVE-free)\nSame-day Support\n100 credits / month included\nCredits are used for advanced AI features such as AI Pentesting, Deep PR Reviews, and AI Code Analysis.\nIncludes:\n200 repos + fair-usage limits\n* 200 repos\n* 100 Container Images\n* 10 Domains\n* 10 Cloud Accounts\n* 30 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 20M Protected Requests/mo\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\n\n...\n\n* 50M Protected Requests/mo\nStartup\nStartup?\nGet up to 30% off. Conditions apply.\nApply Now\nEnterprise\nEnterprise?\nEnterprise-grade modules, tailored pricing, and FedRAMP moderate.\nView Enterprise Pricing\nView Enterprise Pricing\nNEW\nAikido Max\nAdd unlimited monthly credits for all AI features to your Aikido plan, including Deep Review. Subject to our fair use policy.\nGet a quote\n*Prices do not include withholding, import, sales, VAT, or other local taxes.\nTYPICAL Pentest\n€3.500$4,000₹265,000£3,000\nper assessment\nTime-boxed, fixed-scope security audit for a single application and its primary APIs."
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/platform-pricing",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "Pricing\n\nPentest\nAikido Platform\nEnterprise\n10% off\nAnnual\nCheckbox 8\nMonthly\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nDeveloper\n$ 0\n/ free forever\nIncl. 2 users\nFor devs and curious minds\nFree features:\nDependency Scanning (SCA)\nComplete Language Support, Reachability, License Scanning, Autofix, Breaking Changes, CI Integration, and more...\n\n...\n\n* 20M Protected Requests/mo\nStart Free\nBuy via  AWS ,  Azure &  GCP\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nSelect the number of developers covered by Aikido\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form.\nFor orgs with advanced needs\nAll Pro features, plus:\nExtended Life for Container Images\nExtended Life for Popular Libraries\nEPSS Prioritization\nBroker for Internal Apps\n∞ Cloud Rules\nIncludes:\n500 repos + fair-usage limits\n* 500 repos\n* 100 Container Images\n* 20 Domains\n* 20 Cloud Accounts\n* 20 VM groups\n* 500 AI AutoFixes/mo\n* 50M Protected Requests/mo\nStart Free\nStartup\nStartup?\nGet up to 30% off. Conditions apply.\nApply Now\nEnterprise\nEnterprise?\nEnterprise-grade modules, tailored pricing.\nView Enterprise Pricing\nView Enterprise Pricing\nStandard Pentest\n€3.500 $4,000 ₹265,000 £3,000\nper assessment\nTime-boxed, fixed-scope security audit for a single application and its primary APIs.\nOutput\nFull PDF report for SOC 2 & ISO 27001\nDepth of Test\nOne application, one set of APIs\nWhitebox testing\nBlack-box and grey-box testing also available (extra cost due to more agents required)\nEnterprise-grade accuracy\nAuditor-accepted reports\nAn audit-grade report, usable for SOC2, ISO27001, HIPAA Compliance,..."
+    ]
+   },
+   {
+    "url": "https://pt.aikido.dev/pricing",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "* 200 repos\n* 100 Container Images\n* 15 Domains\n* 10 Cloud Accounts\n* 30 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 20M Protected Requests/mo\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form."
+    ]
+   },
+   {
+    "url": "https://de.aikido.dev/pricing",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "For growing teams to scale security\nStart Free\nBuy via AWS& Azure\nAll Basic features, plus:\nOn-prem Scanning\nVirtual Machine Scanning\nAttack Surface Monitoring\nMalware Detection\nAikido Images (CVE-free)\nIncludes the full standard Aikido Images catalog, with no image limit. Extended support for end-of-life images and FIPS images are available as paid add-ons.\nSame-day Support\n100 credits / month included\nCredits are used for advanced AI features such as AI Pentesting, Deep PR Reviews, and AI Code Analysis.\nIncludes:\n200 repos + fair-usage limits\n* 200 repos\n* 100 Container Images\n* 15 Domains\n* 10 Cloud Accounts\n* 30 VM scaling groups\n* Unlimited AI AutoFixes/mo\n* 20M Protected Requests/mo\nAdvanced\n600 / month\nCustom\nTotal fee (incl. 10 users)\nCustom needs? Contact us.\n10 users 20 users 30 users 40 users 50 users 50+ users\nThank you! Your submission has been received!\nOops! Something went wrong while submitting the form."
+    ]
+   },
+   {
+    "url": "https://it.aikido.dev/pricing",
+    "title": "Pricing | Aikido Security",
+    "excerpts": [
+     "Aikido Images (CVE-free)\nFind out more Find out more \n10\n20\nCustom\nVM Scaling Groups\n30\n100\nCustom\nCredits/mo\nFind out more Find out more \n100/mo\n200/mo\nCustom\nNew catalog image requests\nFind out more Find out more \n<info>\n5/mo\n10/mo\nCustom\nFIPS Images\nFind out more Find out more \n5\nCustom\nFor Agencies\nWe understand that you, as an agency, need to protect your margins."
+    ]
+   },
+   {
+    "url": "https://help.aikido.dev/pentests/pentest-pricing",
+    "title": "Pentest Pricing | Aikido",
+    "excerpts": [
+     "# Pricing options\n\nEvery target type, at every tier and coverage level, includes a compliance-ready report and retesting.\n\n# Standard Pentest\n\nA Standard Pentest costs 4,000 credits . It's the entry tier in the traditional pricing model shown in the Pricing guide : a time-boxed assessment of one application and its primary APIs, with a fixed cost known upfront.\n\n# Rightsized Pentest\n\nA Rightsized Pentest is Aikido's recommendation when you can connect your repositories and want coverage tailored to the security-relevant parts of your application. Aikido analyzes your connected repositories, maps the possible attack vectors, ranks them by risk and likelihood, and uses that analysis to define the testing scope needed for meaningful security coverage.\n\n...\n\n* Assessment type | Best for | Credits\n* Standard Pentest | One application and its primary APIs | 4,000\n* Large app | Multiple user roles and significant business logic | 8,000\n* Complex app | A large attack surface, many endpoints, or a complex microservice architecture | 16,000\n* Enterprise app | Large-scale platforms or interconnected systems | 32,000\nThese are reference prices. Aikido confirms your exact cost before the assessment starts. If you can't connect your repositories and want advice on the right coverage, open the Intercom chat in the bottom right corner. Our team is here to help.\n\n# Paying with credits\n\nYou can check your balance, buy credits, and review transactions in your Aikido Wallet. See Wallet & Credits .\n\n# Run now, pay later"
+    ]
+   },
+   {
+    "url": "https://aikido.dev/",
+    "title": "Aikido Security | Secure everything your devs build, ship & run.",
+    "excerpts": [
+     "quickly and for free.\nSecure your code, cloud, and runtime in one central system. Connect a repo to discover what the reasoning agents find in your codebase.\nStart for Free Book a demo\nNo credit card required | Scan results in 32 seconds.\nTrusted by 150k+ orgs\nCompany\n* Platform\n* Pricing\n* About\n* Careers\n* Contact\n* Partner with us\nResources\n* Docs"
+    ]
+   },
+   {
+    "url": "https://www.aikido.dev/?sa=X",
+    "title": "Aikido Security | Secure everything your devs build, ship & run.",
+    "excerpts": [
+     "Find and fix vulnerabilities automatically.\",\n        \"applicationCategory\": \"Security\",\n        \"operatingSystem\": \"Cloud\",\n        \"provider\": {\n          \"@id\": \"aikido.dev#organization\"\n        }\n      },\n      {\n        \"@type\": \"WebSite\",\n        \"@id\": \"aikido.dev#website\",\n        \"url\": \"aikido.dev/\",\n        \"name\": \"Aikido Security\",\n        \"publisher\": {\n          \"@id\": \"aikido.dev#organization\"\n        }\n      },\n      {\n        \"@type\": \"WebPage\",\n        \"@id\": \"aikido.dev/\",\n        \"name\": \"Aikido — Security Platform for Code & Cloud\",\n        \"url\": \"aikido.dev/\",\n        \"description\": \"Secure everything, Compromise nothing."
+    ]
+   }
+  ],
+  "decision_id": "decisions_08e16faa74c4c63eb3edab3074eade3f"
+ }
+}

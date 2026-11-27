@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "SER Group",
+  "website": "https://sergroup.com",
+  "band": "medium"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "SER Group",
+   "website": "https://sergroup.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:55-05:00",
+ "http_status": 200,
+ "latency_s": 0.511,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "germany",
+    "probabilities": {
+     "united_states": 0.00014388508516641348,
+     "canada": 0.0001586246243598225,
+     "united_kingdom": 0.006236475409932366,
+     "germany": 0.9908666954425019,
+     "france": 0.00012589666562256048,
+     "netherlands": 0.0001083731206151415,
+     "israel": 0.00022133493925727846,
+     "india": 7.967594128763593e-05,
+     "australia": 5.478308996083336e-05,
+     "singapore": 4.569059957636201e-05,
+     "other": 0.00022586467121037392,
+     "unknown": 0.0017327004105092884
+    },
+    "confidence": 0.990036395028184
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "201_1000",
+    "probabilities": {
+     "1_50": 0.0004846785479093674,
+     "51_200": 0.0019742143673805827,
+     "201_1000": 0.9179492617616614,
+     "1001_plus": 0.06670893053173509,
+     "unknown": 0.012882914791313592
+    },
+    "confidence": 0.8974365772020767
+   }
+  },
+  "usage": {
+   "input_tokens": 2931,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "http://www.linkedin.com/company/sergroup",
+    "title": "SER Group | LinkedIn",
+    "excerpts": [
+     "As the leading vendor of Intelligent Content Automation software, we deliver your return on information.\n\nSee jobs Follow\n* View all 653 employees\n* Report this company\n* Overview\n* Jobs\n* Life\n\nAbout us\n\nSER is a leader and pioneer of the enterprise content management (ECM) and content services market. SER’s AI-powered Doxis Intelligent Content Automation platform and its solution suites for business-critical processes automate content understanding across enterprise ecosystems.\n\n...\n\nRegistry Court: AG Bonn Commercial Registry Number 25126 VAT ID Number: DE 226 304 630 Data Protection Policy: https://www.sergroup.com/en/data-protection-policy.html\nWebsite https://www.sergroup.com\nExternal link for SER Group\nIndustry Software Development\nCompany size 501-1,000 employees\nHeadquarters Bonn, Nordrhein-Westfalen\nType Privately Held\nFounded 1984"
+    ]
+   },
+   {
+    "url": "https://craft.co/ser-group/locations",
+    "title": "SER Group Corporate Headquarters, Office Locations and Addresses | Craft.co",
+    "excerpts": [
+     "* Competitors\n* Supplier Risk\n\nSER Group Headquarters and Office Locations\n\nHeader placeholder lorem ipsum dolor sit amet, consectetur adipiscing elit.\nButton CTA\nbanner\nSER Group is headquartered in Bonn, Joseph-Schumpeter-Allee 19, Germany, and has 20 office locations.\n\nLocations\n\n* Country | City | Address\n* Germany | Bonn | Joseph-Schumpeter-Allee 19 HQ\n* United States | Boston | 6 Liberty Sq #2817\n* Austria | Klagenfurt am Wörthersee | Schleppe-Platz 5\n* Austria | Leonding | Haidfeldstraße 33\n* Austria | Wien | Floridotower (Neu: Peak Vienna, Floridsdorfer Hauptstraße 1\n* France | Boulogne-Billancourt | 164 ter Rue d'Aguesseau\n* Germany | Berlin | Kurfürstendamm 15\n* Germany | Dresden | Bamberger Str. 7\n* Germany | Frankfurt am Main | Friedrich-Ebert-Anlage 35-37\n* Germany | Hamburg | Moorfuhrtweg 17"
+    ]
+   },
+   {
+    "url": "https://www.thesergroup.com/",
+    "title": "The SER Group | AI strategy for financial firms. Go-to-market for founders.",
+    "excerpts": [
+     "The SER Group\nAI Advisory Founders About Media Book a conversation\n+ +\nThe SER Group · AI, finance & growth\n\nAI strategy for financial firms. Go-to-market for the founders who build for them.\n\nWe advise leading hedge funds, private equity firms, banks, and family offices on AI training, strategy, and implementation, grounded in workflows we've run ourselves. And we help fintech and AI founders build the go-to-market motion that sells into those firms.\nFor financial firms → For founders →\nTwo practices\n\nBuilt on the same experience .\n\nFinancial firms bring us in to make AI work inside real workflows. Founders bring us in to sell into those same firms.\n\n...\n\nadvisory → For founders ### Strategy, product & go-to-market For Seed through Series B+ fintech and AI founders turning early traction into a repeatable revenue motion."
+    ]
+   },
+   {
+    "url": "https://news.cision.com/global/ser-group/about",
+    "title": "About the SER Group",
+    "excerpts": [
+     "About the SER Group SER is the largest German software developer and direct supplier of complete enterprise content management systems for information logistics and digital workplace. With more than 550 employees in 15 companies at 20 separate locations in Europe, SER provides its customers with personal, on-site advice, care, implementation and maintenance. According to the latest figures, SER is Germany's number one ECM developer in terms of turnover, gross profit, operating profit and number of employees. In addition, it has a network of experienced partners with representation in almost every European country. With over 2,000 successful projects and more than 1 million users, there is no doubting our achievements."
+    ]
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/12500210",
+    "title": "SER GROUP LTD overview - Find and update company information - GOV.UK",
+    "excerpts": [
+     "Search for a company or officer\nSearch Advanced company search Link opens in new window\n\nSER GROUP LTD\n\nCompany number 12500210\nFollow this company File for this company\n* Company Overview for SER GROUP LTD (12500210)\n* Filing history for SER GROUP LTD (12500210)\n* People for SER GROUP LTD (12500210)\n* More for SER GROUP LTD (12500210)\nRegistered office address Unit C, Banico House Tilson Road, Roundthorn Industrial Estate, Manchester, England, M23 9GF\nCompany status Active\nCompany type Private limited Company\nIncorporated on 5 March 2020\n\nAccounts\n\nNext accounts made up to 31 December 2026 due by 30 September 2027\nLast accounts made up to 31 December 2025\n\nConfirmation statement\n\nNext statement date 15 March 2027 due by 29 March 2027\nLast statement dated 15 March 2026\n\nNature of business (SIC)\n\n* 64209 - Activities of other holding companies not elsewhere classified"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/ser-group-ltd",
+    "title": "SER Group | LinkedIn",
+    "excerpts": [
+     "Follow\n* View 1 employee\n* Report this company\n\nAbout us\n\nThe SER Group is a UK-based organisation operating at the intersection of clean technology, logistics, and sustainable infrastructure.\n\n...\n\nWe are a purpose-led group, united by a long-term commitment to sustainability. Our focus is not only on reducing waste, but on building the infrastructure, technologies, and partnerships required to power cleaner industries, stronger supply chains, and a more sustainable future for all.\nIndustry Environmental Services\nCompany size 51-200 employees\nHeadquarters Manchester, Manchester\nType Privately Held\nFounded 2013\n\nEmployees at SER Group\n\n* ### Mohammad Raouf Hosseini\n* \n\nLinkedIn Member\n\nView 1 employees at SER Group\n\nSign in\n\nWelcome back\n\nEmail or phone\nPassword\nShow\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\nUnit C Banico House\nTilson Road"
+    ]
+   },
+   {
+    "url": "https://www.signalhire.com/companies/ser-group",
+    "title": "SER Group Information | SignalHire Company Profile",
+    "excerpts": [
+     "SER Group is a private company that has been in the industry for 42 years. The company currently specializes in the Computer Software area. The position of the Chairman & CEO is occupied by Sven Behrendt. Its headquarters is located at Bonn, North Rhine-Westphalia, DE. The number of employees ranges from 500 to 1.0K.\n\n...\n\n* ### Phone Number | 49-228-90896-0, +49 (0) 228 90896-0\n* ### Industries | Software Development\n* ### Headquarters Location | Joseph-Schumpeter-Allee 19, Bonn, Nordrhein-Westfalen, 53227 DE\n* ### Employees Size | 500-1000 employees\n* ### Specialties | Enterprise Content Management, ECM, Dokumentenmanagement\n\n...\n\nMore details can be found on the official website: sergroup.com.\nWhere is SER Group's headquarters?\nThe headquarters of SER Group are located in Bonn, Germany.\nWho is the head of SER Group?"
+    ]
+   },
+   {
+    "url": "https://craft.co/ser-group",
+    "title": "SER Group Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Subsidiaries | Craft.co",
+    "excerpts": [
+     "Overview SER Group (also known as SERgroup Holding International) is a company that develops an AI-powered intelligent content automation platform. It offers document management, invoice automation, contract management, archiving, inbound mail automation, case management, and other solutions. The company serves manufacturing, banking and financial services, insurance, logistics, healthcare, and other sectors.\nType Private\nStatus Active\nFounded 1984\nHQ Bonn, DE | view all locations\nWebsite https://www.sergroup.com/\nCybersecurity rating\nSectors * Technology\n* artificial intelligence\n* automation\n* content management\n* enterprise software\n* Homepage\n* Linkedin\n* instagram\n\n...\n\n11 22.2%\nJan, 2022\n\nLocations View all\n\n20 locations detected\n\n* \n\nBonn, NRW HQ\n\nGermany\nJoseph-Schumpeter-Allee 19\n* \n\nBoston, MA\n\nUnited States\n6 Liberty Sq #2817\n* \n\nKlagenfurt am Wörthersee, Kärnten"
+    ]
+   },
+   {
+    "url": "https://www.sergroup.com/en/about-us.html",
+    "title": "About Doxis - Doxis",
+    "excerpts": [
+     "* Videos\n* Live demo\n* Contact\nEnglish English\n\nHi! We're Doxis, The Document Intelligence Company.\n\nSome of you perhaps know us as SER, before we took the exciting step to unite our company under the Doxis brand in January 2026.\nWe're a global leader in intelligent content automation with more than 3,000 customers, over 5 million users , more than 900 employees and a shiny Gartner® Leader badge.\n\n...\n\n* We aren't just a global team of 900+ employees. We are kind and hard-working people who are obsessed with our customers' success .\n\n...\n\nOur goal is to maximize your ROI: Return on Information .\n\n900+\n\nEmployees\n\n400+\n\nCustomer experience team\n\n250+\n\nIn-house development team\n\nOur values\n\nPassion for customer success"
+    ]
+   },
+   {
+    "url": "https://people.equilar.com/bio/org/ser-group/5108670",
+    "title": "SER Group - Executive Bio, Top Executies, and Transitions - Equilar ExecAtlas",
+    "excerpts": [
+     "According to the latest figures, SER is Europe's number one independent vendor for ECM software in terms of turnover, gross profit, operating profit and number of employees. With a team of over 550 staff and a network of experienced European partners, SER provides its customers with personal consultancy services, support, implementation support and long-term maintenance.\nIndustry\nComputer Hardware, Internet Services, Software\nLocation\nBerlin, Germany\nEmployee Count\n251 - 1,000\n\nUpdates\n\nNabil Ben Abdallah\nNabil Ben Abdallah\nVice President Sales International at SER Group\nJan 14, 2026 (Website)\nYeelen Knegtering\nYeelen Knegtering\nChief AI Officer at SER Group\nJan 14, 2026 (JCATT)\nAndy Spence\nAndy Spence\nChief Revenue Officer at SER Group\nJan 14, 2026 (JCATT)\n\nFrequently Asked Questions\n\nWho is the CEO of SER Group?\nWhat did the CEO of SER Group do prior to becoming CEO?\nHow can I get in contact with the leadership of SER Group?"
+    ]
+   }
+  ],
+  "decision_id": "decisions_5b91f5942347ee5ad1bea186d163b6aa"
+ }
+}

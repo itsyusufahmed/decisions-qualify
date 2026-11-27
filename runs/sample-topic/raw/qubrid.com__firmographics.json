@@ -1,0 +1,165 @@
+{
+ "company": {
+  "name": "Qubrid AI",
+  "website": "https://qubrid.com",
+  "band": "thin"
+ },
+ "group": "firmographics",
+ "run_date": "2026-11-25",
+ "request": {
+  "state": {
+   "company": "Qubrid AI",
+   "website": "https://qubrid.com",
+   "today": "2026-11-25"
+  },
+  "questions": {
+   "hq_country": {
+    "type": "choice",
+    "instructions": "In which country is the company's headquarters, as the company itself states it on its website (about, contact or legal page) or on its LinkedIn company page? If two headquarters are listed, take the first. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "united_states": "Headquarters in the United States.",
+     "canada": "Headquarters in Canada.",
+     "united_kingdom": "Headquarters in the United Kingdom.",
+     "germany": "Headquarters in Germany.",
+     "france": "Headquarters in France.",
+     "netherlands": "Headquarters in the Netherlands.",
+     "israel": "Headquarters in Israel.",
+     "india": "Headquarters in India.",
+     "australia": "Headquarters in Australia.",
+     "singapore": "Headquarters in Singapore.",
+     "other": "Headquarters in a country not listed above.",
+     "unknown": "The evidence does not establish the headquarters country."
+    }
+   },
+   "employee_band": {
+    "type": "choice",
+    "instructions": "How many employees does the company have today, by the employee count shown on its LinkedIn company page, or by the company's own statement if there is none? Count employees, not followers or customers. Select unknown when the evidence is insufficient.",
+    "criteria": {
+     "1_50": "1 to 50 employees.",
+     "51_200": "51 to 200 employees.",
+     "201_1000": "201 to 1,000 employees.",
+     "1001_plus": "More than 1,000 employees.",
+     "unknown": "The evidence does not establish the employee count."
+    }
+   }
+  },
+  "advanced_settings": null
+ },
+ "requested_at": "2026-11-24T23:10:53-05:00",
+ "http_status": 200,
+ "latency_s": 0.454,
+ "attempts": 1,
+ "response": {
+  "mode": "fast",
+  "answers": {
+   "hq_country": {
+    "type": "choice",
+    "choice": "united_states",
+    "probabilities": {
+     "united_states": 0.9787464431202393,
+     "canada": 0.00038409032770376426,
+     "united_kingdom": 0.00026122649101323423,
+     "germany": 0.00013097472666696465,
+     "france": 8.079363939423811e-05,
+     "netherlands": 0.00010765660540140811,
+     "israel": 0.0003097977181518274,
+     "india": 0.0001967076896212898,
+     "australia": 7.858397334055757e-05,
+     "singapore": 0.0003918006951474049,
+     "other": 0.012247486494133703,
+     "unknown": 0.007064438519186448
+    },
+    "confidence": 0.9768143015857156
+   },
+   "employee_band": {
+    "type": "choice",
+    "choice": "1_50",
+    "probabilities": {
+     "1_50": 0.9652645938815057,
+     "51_200": 0.0009221556306079648,
+     "201_1000": 0.0004962814840657708,
+     "1001_plus": 0.0002860449246672884,
+     "unknown": 0.03303092407915333
+    },
+    "confidence": 0.9565807423518821
+   }
+  },
+  "usage": {
+   "input_tokens": 2944,
+   "output_tokens": 0
+  },
+  "citations": [
+   {
+    "url": "https://linkedin.com/company/qubrid",
+    "title": "Qubrid AI | LinkedIn",
+    "excerpts": [
+     "McLean, Virginia 92,723 followers\n\nFrom $5 to $5B - AI Infrastructure for All\n\nSee jobs Follow\n* View all 18 employees\n* Report this company\n\nAbout us\n\nQubrid AI provides enterprise-grade GPU Cloud infrastructure, low-latency API inference and orchestration for the world's leading open-weight models.\n\n...\n\nSupported models : Kimi K-2.6, DeepSeek v4, Qwen 3.6, Qwen Coder etc Start with $5\nWebsite https://platform.qubrid.com\nExternal link for Qubrid AI\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters McLean, Virginia\nType Privately Held\nFounded 2024\nSpecialties Artificial Intelligence, NVIDIA GPU, GPU Cloud, AI Platform, AI Models, LLM Training, Cloud\n\n...\n\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\nSee all employees\n\nLocations\n\n* Primary\n1356 Beverly Rd\n250\nMcLean, Virginia 22101, US\nGet directions\n\nUpdates\n\n* \nQubrid AI\n92,723 followers"
+    ]
+   },
+   {
+    "url": "https://linkedin.com/company/91425787",
+    "title": "Qubrid AI | LinkedIn",
+    "excerpts": [
+     "McLean, Virginia 91,985 followers\n\nFrom $5 to $5B - AI Infrastructure for All\n\nSee jobs Follow\n* Discover all 18 employees\n* Report this company\n\nAbout us\n\nQubrid AI provides enterprise-grade GPU Cloud infrastructure, low-latency API inference and orchestration for the world's leading open-weight models.\n\n...\n\n• Dedicated GPU Instances: Fixed-cost, isolated VMs for heavy production workloads.\n\n...\n\nWebsite https://platform.qubrid.com\nExternal link for Qubrid AI\nIndustry Software Development\nCompany size 11-50 employees\nHeadquarters McLean, Virginia\nType Privately Held\nFounded 2024\nSpecialties Artificial Intelligence, NVIDIA GPU, GPU Cloud, AI Platform, AI Models, LLM Training, Cloud Computing, AI Model Finetuning, GPU as a Service, AI as a Service, Inferencing, BareMetal, GPU Compute, Inference API, Serverless Endpoints, and AI Agents"
+    ]
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/533112-58",
+    "title": "Qubrid AI 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "excerpts": [
+     "* Research & Analysis\n* Related News\n* Patents\n* Service Providers\n* Signals\n* Investors\n* Lead Partners on Deals\n* Acquisitions\n* Exits\n* Affiliates\n* FAQs\n* Data Transparency\n\nQubrid AI Overview\n\nUpdate this profile\n\n* Year Founded\n\n* 2023\nYear Founded\n\n* Status\n\n* Private\n\n* Employees\n\n* 16\nEmployees\n\n* Latest Deal Type\n\n* Seed\n* (Upcoming)\n\n* Latest Deal Amount\n\n* $25M\n\nQubrid AI General Information\n\nDescription\n\nDeveloper of artificial intelligence technology intended to support data processing and automation use cases.\n\n...\n\nContact Information\n\nWebsite\n\nwww.qubrid.com\nOwnership Status"
+    ]
+   },
+   {
+    "url": "https://qubrid.co.jp/en/company",
+    "title": "Company | Qubrid Inc.",
+    "excerpts": [
+     "ABOUT US\n\nCompany\n\nA Growth Partner connecting Japan, Vietnam, and Taiwan — creating the future with IT and AI.\nCompany Name\nキューブリッド株式会社 (Qubrid Inc.)\nHead Office\nLioness Hamamatsucho 506 1-20-10 Hamamatsucho, Minato-ku Tokyo 105-0013\nBusiness Activities\n* Software Development\n* IT / DX Consulting\n* AI Solutions\n* IT Solutions\n* Lab-Style Dev / Offshore Development\n* Market Entry Support (Research & Partner Search)\n* Business Development & Matching\n\nMission\n\nExpand business possibilities through IT and AI to contribute to a richer society.\n\nVision\n\nWe aim to be a bridge between Japan and Vietnam, becoming Asia's leading IT solutions company.\n\nValues\n\nCustomer focus, innovation, teamwork, integrity, and trust — we act on these values every day.\nQubrid キューブリッド株式会社\nCreating the new normal with IT and AI."
+    ]
+   },
+   {
+    "url": "https://www.cbinsights.com/company/qubrid",
+    "title": "Qubrid - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "excerpts": [
+     "Qubrid serves sectors that require AI infrastructure and applications, including the tech industry, with a focus on GPU cloud and on-prem solutions. It was founded in 2023 and is based in McLean, Virginia.\n\nHeadquarters Location\n\n1356 Beverly Road Suite 250\nMcLean, Virginia, 22101,\nUnited States\nLoading...\nLoading...\n\nExpert Collections containing Qubrid\n\n...\n\nLearn more by requesting a demo\n\nLatest Qubrid News\n\nQubrid AI Redefines GPU Cloud with Pre-Built AI Templates, Seamless Developer Workflows and Flexible GPU Rentals\nMay 15, 2026\nMCLEAN, Va. July 24, 2025 Qubrid AI , a leader in hybrid GPU cloud solutions and AI infrastructure & tools, today announced a major upgrade to its GPU Cloud Rental Platform with the introduction of Ready-to-Deploy One-Click AI/ML Templates , a flexible developer interface , and expanded GPU rental options .\n\n...\n\n* When was Qubrid founded?\nQubrid was founded in 2023.\n* Where is Qubrid's headquarters?\nQubrid's headquarters is located at 1356 Beverly Road, McLean.\n* What is Qubrid's latest funding round?"
+    ]
+   },
+   {
+    "url": "http://qubrid.com/enterprise",
+    "title": "Enterprise - Qubrid AI",
+    "excerpts": [
+     "Enterprise\n\nQubrid supports enterprise customers deploying AI across departments, regions, and large-scale production systems.\nTALK TO SALES\nPartners\n\nEnterprise Features Scribble\n\nComprehensive infrastructure solutions tailored for high-stakes AI workloads and data-sensitive operations.\n\nDedicated GPU Clusters\n\nQubrid AI provides dedicated, high-performance GPU clusters optimized for large-scale AI training and inference. Scale seamlessly across multi-node workloads with reliable performance, fast interconnects, and efficient scheduling.\nDedicated GPU Clusters\n\nData Residency Controls\n\nMaintain strict control over where your data is stored and processed. Qubrid enables region-specific deployments to meet data sovereignty, privacy, and regulatory requirements across different geographies."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/contact",
+    "title": "Contact Us | Sales & Enterprise Support | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "Whether you’re planning a new AI initiative, scaling GPU infrastructure, or evaluating hybrid deployment options, our specialists can help you design the right architecture, pricing model, and onboarding plan.\n\nEnterprise deployments\n\nDesign reserved clusters, dedicated bare metal, or on-prem appliances with managed services.\n\nAI platform onboarding\n\n...\n\n703-570-7300\nTalk directly with our sales engineering team about your GPU needs.\ndigital@qubrid.com\nSend project details or partnership questions and we’ll respond within one business day.\n\n...\n\nGet in touch\n\n1356 Beverly Rd, Ste 250, McLean, VA 22101\n\nOur headquarters in the Washington, D.C. metro area. Meetings by appointment only.\nView in Maps\nQubrid AI Qubrid AI\nQubrid AI - The Full AI Stack is designed to give developers, researchers, and enterprises the GPU performance, AI-ready software, and cost-efficiency needed to unlock the full potential of AI."
+    ]
+   },
+   {
+    "url": "https://github.com/QubridAI-Inc",
+    "title": "Qubrid AI · GitHub",
+    "excerpts": [
+     "Organization: Qubrid AI (@QubridAI-Inc)\n\n* Page: GitHub organization profile\n* URL: https://github.com/QubridAI-Inc\n* Location: United States of America\n* Website: https://qubrid.com\n* Links: https://www.linkedin.com/company/qubrid, https://x.com/Qubrid_AI, https://www.reddit.com/r/Qubrid_AI_Platform/\n* Top languages: Python, HTML, MDX, Go\n\nRepositories\n\n* QubridAI-Inc/docs: Welcome to the official documentation repository for Qubrid AI. This repo contains setup guides, API references, SDK documentation, deployment workflows, architecture notes, integrations, examples, and operational best practices for building and scaling AI applications on Qubrid AI.\n* QubridAI-Inc/Router: Routing\n* QubridAI-Inc/qwen3.7-max: Qwen3.7-Max on Qubrid AI\n* QubridAI-Inc/.github\n* QubridAI-Inc/qubrid-oss-models: Unified repository for exploring and integrating open-source AI models available on Qubrid."
+    ]
+   },
+   {
+    "url": "https://www.qubrid.com/about",
+    "title": "About Us | A Note From Our Founder | Qubrid AI | Qubrid AI Platform",
+    "excerpts": [
+     "- Founder & CEO, Qubrid AI\nTo our partners, developers, and the global enterprise community:\nWhen I launched Qubrid AI, I saw a severe flaw crippling the artificial intelligence landscape.\n\n...\n\nBut today, the market is shifting radically toward production-scale inference. As enterprises move from building models to actually running them in real-world workflows, they face a massive wall.\n\n...\n\nThe Solution: Scalable Compute for Every Stage of the Lifecycle\n\nWe built the Qubrid AI platform to break down these walls.\n\n...\n\nOur platform is engineered to eliminate the friction of both training and inference workloads, giving you total data governance and flexible compute that scales precisely with your needs.\nWhether you are a solo developer running your first inference test or a global enterprise handling billions of daily tokens, Qubrid meets you exactly where you are:\nThe $5 Entry Way"
+    ]
+   },
+   {
+    "url": "https://settervc.com/company/qubrid",
+    "title": "Qubrid | SetterVC",
+    "excerpts": [
+     "Qubrid also operates a hybrid quantum-classical computing cloud platform integrating NVIDIA's cuQuantum SDK and CUDA Quantum, alongside the IBM Qiskit framework, to allow developers to build and test algorithms across GPU and QPU resources.\nWebsite LinkedIn\n\nOverview\n\nSuggest an edit\nCompany data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nFounded\n2023\n\n...\n\nFunding data and valuation marks are estimates and may be incomplete, stale, erroneous, or revised.\nTotal raised $1.32B across 6 rounds\nLast updated 06-25-2026\n* Date | Round | Amount Raised | Valuation | Lead Investors\n\n...\n\nIs Qubrid publicly traded? Does Qubrid have a stock ticker?\n\nNo. Qubrid is a private company and does not have a public stock ticker or trade on a public stock exchange.\n\n...\n\nFounded 2023\nHQ McLean, VA\nEmployees 11–50\nLast Round Oct 2025\nTotal Funding $1.32B\nExit Signals private\nWebsite Link\nData collected with AI, which can make mistakes."
+    ]
+   }
+  ],
+  "decision_id": "decisions_6c882706a463dc3a22a0aca33223c7a4"
+ }
+}
