@@ -11,7 +11,7 @@ Cut a wide company list down to the accounts that match an ICP with Parallel's D
 
 ## What it does
 
-A company database already knows country, industry and size, so a list is filtered on those for free. The questions that decide a deal have no column anywhere: which frameworks a trust center states, which industries the customer pages name, whether a seller role is live today. Those are what the Decisions API is asked. Each criterion in an ICP file becomes one typed question; same-topic questions share a request; a gate must hold, any one trigger suffices, soft criteria only rank. Stages chain runs so that a pointed question is paid for only on the companies where its answer still matters. Every decision carries its probabilities, the citations the API returned and its cost, and the error rate is measured on a public 120-company sample that ships with its truth table.
+A company database already knows country, industry and size, so a list is filtered on those for free. The questions that decide a deal mostly have no column anywhere: which frameworks a trust center states, which industries the customer pages name, whether a BAA is offered. Those are what the Decisions API is asked; a fact a database does carry can still be asked when the receipt from the company's own page is worth the request. Each criterion in an ICP file becomes one typed question; same-topic questions share a request; a gate must hold, any one trigger suffices, soft criteria only rank. Stages chain runs so that a pointed question is paid for only on the companies where its answer still matters. Every decision carries its probabilities, the citations the API returned and its cost, and the error rate is measured on a public 120-company sample that ships with its truth table.
 
 **Worked example.** `runs/hipaa-2026-11-27/`: a compliance vendor's list of US software companies that state SOC 2, do not state HIPAA, sell into healthcare and are growing, built from 17,801 companies on 2026-11-27.
 
@@ -133,15 +133,15 @@ A refusal counts as undetermined. The floor is a parameter of `derive`, so a str
 
 Each of these was measured on the 120-company sample. The runs are in `runs/`.
 
-1. **One request per evidence topic, not one per company.** The API shares one retrieved evidence set across every question in a request. With all seven questions in one request, the security and pricing answers came back barely better than a coin flip (SOC 2 statement 53.3%, public pricing 52.7% on asserted answers) while headquarters, headcount and funding stayed above 94%: the shared retrieval was spent on the firmographic pages. Splitting by evidence topic (5 requests per company) took the same two criteria to 95.3% and 95.5%. One request per question (7 per company) added nothing measurable (94.6% against 94.0% overall) for 40% more cost.
+1. **One request per evidence topic, not one per company.** The API shares one retrieved evidence set across every question in a request. On 120 companies, switching from one request per company to one per evidence topic (5 per company) and, in the same step, asking the three yes/no soft criteria as probabilities instead of two-level scores raised accuracy on asserted answers from 80.7% to 94.0%. These runs do not separate the two changes. The gain sits mostly on the criteria whose form also changed: SOC 2 statement 53.3% to 95.3%, public pricing 52.7% to 95.5%, while headquarters, headcount and funding stayed above 94% in both layouts. One criterion isolates the layout: the seller-hiring trigger was a probability in both runs and rose from 74.4% to 83.3%, so the layout carries part of the gain; how much of the rest is layout and how much is question form is not measured. One request per question (7 per company) added nothing measurable over topic (94.6% against 94.0% overall) for 40% more cost.
 
    | Layout | Requests per company | Accuracy on asserted | Asserted | Wrong at 0.9 | SOC 2 | Pricing | Cost per 1,000 |
    |---|---|---|---|---|---|---|---|
-   | grouped (one request, plus one for the dated question) | 2 | 80.7% | 77.1% | 39 of 416 | 53.3% | 52.7% | $2 |
+   | grouped (one request, plus one for the dated question; yes/no soft criteria as two-level scores) | 2 | 80.7% | 77.1% | 39 of 416 | 53.3% | 52.7% | $2 |
    | topic (default) | 5 | 94.0% | 80.4% | 17 of 555 | 95.3% | 95.5% | $5 |
    | split (one per question) | 7 | 94.6% | 80.5% | 19 of 534 | 93.6% | 93.4% | $7 |
 
-2. **Yes/no soft criteria are asked as `noul`, not as a two-level `score`.** In the grouped run the two-level score form was the one that failed; in a ten-company probe the same facts asked as `noul` in their own request were right 9 of 9 times on each of the two criteria. The library keeps real ordered scales (pricing transparency, how central AI is) as `score` questions.
+2. **Yes/no soft criteria are asked as `noul`, not as a two-level `score`.** In the grouped run the three criteria asked as two-level scores were the ones that failed; in a ten-company probe the same facts asked as `noul` in their own request were right 9 of 9 times on each of the two criteria, which again changed form and request together, so the form's own share of the gain is not isolated. The library keeps real ordered scales (pricing transparency, how central AI is) as `score` questions.
 
 3. **The evidence-date setting stays on for dated criteria.** With `after_date` on the funding question: 94.2% on asserted answers, 6 wrong. Without it: 92.3%, 8 wrong. Same coverage. All the remaining errors were confident false positives on companies whose last round predates the cutoff.
 
@@ -155,7 +155,7 @@ Each of these was measured on the 120-company sample. The runs are in `runs/`.
 
 8. **A negative gate can define the lead.** `accept: ["no"]` on a predicate gate keeps the companies that do *not* state a fact. The HIPAA-gap list is defined by what a trust center has not said, which no database records.
 
-**Parallel's documented pattern, and this one.** The docs describe one request per entity carrying related questions, up to 100, priced to run on every record, with CRM enrichment, eligibility checks and agent guardrails as the use cases; no page describes staging or a cascade. The one rule taken from them is to group same-topic questions in one request. Three things here are findings from the runs, not from the docs: one request per evidence topic instead of per company (decision 1, about 13 points on the truth table), stages (decision 7), and the negative gate (decision 8).
+**Parallel's documented pattern, and this one.** The docs describe one request per entity carrying related questions, up to 100, priced to run on every record, with CRM enrichment, eligibility checks and agent guardrails as the use cases; no page describes staging or a cascade. The one rule taken from them is to group same-topic questions in one request. Three things here are findings from the runs, not from the docs: one request per evidence topic instead of per company, together with yes/no facts as probabilities (decisions 1 and 2, about 13 points on the truth table between them), stages (decision 7), and the negative gate (decision 8).
 
 ## Accuracy and cost, from the sample
 
@@ -219,7 +219,7 @@ All figures from the default layout (`icps/sample.yaml`, `runs/sample-topic`), 1
 
 ## Changes from the plan
 
-1. The plan was one request per company carrying every criterion. Measured, that layout loses about 13 points of accuracy on asserted answers and most of it on two criteria. The default became one request per evidence topic; the one-request layout stays available (`layout: grouped`) and its run is published.
+1. The plan was one request per company carrying every criterion, with yes/no soft criteria as two-level scores. Measured, that combination loses about 13 points of accuracy on asserted answers, most of it on two criteria; the two changes were made together (items 1 and 2). The default became one request per evidence topic; the one-request layout stays available (`layout: grouped`) and its run is published.
 2. The plan asked soft yes/no criteria as two-level `score` questions. They are asked as `noul` by default; `soft_predicate_as: score` keeps the planned form.
 3. The plan set `after_date` on recency criteria within the same request. The API applies it to the whole call, so such questions go in their own request in every layout.
 4. The plan read the hiring truth at run time. The truth table is used as of 2026-11-10 instead, and the disagreement cells were re-read from the live boards on the run date and reported separately.
